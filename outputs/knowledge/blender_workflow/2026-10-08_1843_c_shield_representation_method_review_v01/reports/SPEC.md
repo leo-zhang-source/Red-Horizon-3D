@@ -1,0 +1,3 @@
+# C scope — P20/B39 representation method proposal
+
+Read-only independent technical critique of the single frozen B39 method/contract-change proposal. Verify the fixed 18-file/79-input packet and trace static authority claims to saved evidence. Judge whether R1–R8 define an unambiguous, checkable future full-domain and finite-surface certificate under the original design, geometry and tolerance requirements. Focus on highest source and field compatibility, no-fold bidirectional mapping, protected physical boundaries, float32 coordinate and transform budget, 1840 bridge faces/18 side segments/12 feet/vertical source layers, and finite stopping conditions. Do not run geometric probes, production scripts, model or Blender.

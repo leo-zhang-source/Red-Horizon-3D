@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-10-05_1758_mantis_blockout_v01",
+  "source_runs": [],
+  "stage": 3,
+  "status": "blockout_review_ready",
+  "current_task": "MB02_completed_for_review",
+  "spec_path": "reports/SPEC.md",
+  "plan_path": "reports/PLAN.md",
+  "manifest_path": "data/scene_manifest.json",
+  "environment_path": "data/environment.json",
+  "attempt_count": 2,
+  "repair_limit": 3,
+  "candidate": {
+    "path": "workfiles/mantis_blockout_review.blend",
+    "sha256": "b77f4a2b29854d4396c157e637b0d02f194b89f2a3469d02ff5a482c98bd3b11"
+  },
+  "accepted_checkpoint": {
+    "path": "models/checkpoints/mantis_lux_blockout_review.blend",
+    "sha256": "b77f4a2b29854d4396c157e637b0d02f194b89f2a3469d02ff5a482c98bd3b11",
+    "scope": "Stage 3 blockout, structural and assistant visual only",
+    "evidence": [
+      "data/scene_check_review.json",
+      "data/visual_review.json"
+    ]
+  },
+  "validation": {
+    "structural": {
+      "status": "passed",
+      "evidence": "data/scene_check_review.json"
+    },
+    "visual": {
+      "status": "passed",
+      "scope": "blockout",
+      "evidence": "data/visual_review.json"
+    },
+    "user_acceptance": {
+      "status": "pending"
+    }
+  },
+  "known_issues": [
+    "Fine armor detail and texture work deferred.",
+    "Full moving-part sweeps and final animation not validated.",
+    "Godot appearance, gameplay and real-time performance not tested."
+  ],
+  "blocked_reason": null,
+  "next_action": "User reviews exterior and mission layout. Continue in a new batch from this checkpoint after feedback.",
+  "previous_method": {
+    "name": "boolean_shell_openings",
+    "repairs_used": 3,
+    "status": "stopped_failed",
+    "evidence": "data/scene_check_r3.json"
+  },
+  "updated_at": "2026-10-06T01:23:46.979870+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "parts": [
+    "root",
+    "inner1",
+    "inner2",
+    "inner3"
+  ],
+  "physical_model_targets_readonly": [
+    "B14.shield.root.1",
+    "B14.shield.inner.1"
+  ],
+  "source_pieces": 87,
+  "raw_source_triangles": 3863,
+  "bridge_faces": 1840,
+  "feet": 12,
+  "all_inputs_readonly": true,
+  "output_kind": "pure_numerical_domain_graph_no_model"
+}

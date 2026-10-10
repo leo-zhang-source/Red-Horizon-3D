@@ -1,0 +1,3 @@
+# Local-stage checkpoint, not final scene
+
+`core05_outer_context_stage_checkpoint.blend` is an exact-byte archive of B32 SHA0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f. Read ../../reports/CHECKPOINT_SCOPE.md and ../../data/scene_manifest.json before reuse. Only P13 base05 outer-cap/outer.1 lower repair coarse effect and the specifically documented C protection regressions are accepted; carrier05 inherits its prior technical scope. Other1943-object contextual content is not collectively accepted. Do not resave this file/current; future edits require a new P-bound candidate.

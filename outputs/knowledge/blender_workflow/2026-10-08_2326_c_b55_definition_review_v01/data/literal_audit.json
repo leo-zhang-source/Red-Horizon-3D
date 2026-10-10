@@ -1,0 +1,24 @@
+{
+  "cases": {
+    "b55_tuple_subclass_rejected": true,
+    "empty_scope_accepted": true,
+    "five_field_hash_exact": true,
+    "fraction_tuple_set": true,
+    "historical_marker_spent": true,
+    "lf_excluded_row_sha": true,
+    "literal_reserved": true,
+    "missing_whole_scope_rejected": true,
+    "missing_whole_table_rejected": true,
+    "negative_zero_hex": true,
+    "numeric_keys": true,
+    "old_tuple_subclass_accepted": true,
+    "old_unsupported_bytes": true,
+    "parse_before_fsync_rejected": true,
+    "projection_key_collision_rejected": true,
+    "reopen_rejected": true,
+    "tamper_rejected": true
+  },
+  "old_tuple_subclass_example": "Pair(x=1, y=2)",
+  "peak_rss_raw": 13762560,
+  "scope_fixture_bytes": 74
+}

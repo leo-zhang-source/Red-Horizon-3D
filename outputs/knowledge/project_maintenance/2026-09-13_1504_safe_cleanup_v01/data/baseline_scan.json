@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-09-13T15:10:32-07:00",
+  "mode": "dry_run",
+  "candidate_count": 21,
+  "candidate_bytes": 235807,
+  "candidates": [
+    {
+      "path": ".DS_Store",
+      "rule": "metadata_junk",
+      "kind": "file",
+      "age_days": 2.65,
+      "size_bytes": 22532
+    },
+    {
+      "path": "godot_project/.DS_Store",
+      "rule": "metadata_junk",
+      "kind": "file",
+      "age_days": 3.68,
+      "size_bytes": 6148
+    },
+    {
+      "path": "outputs/.DS_Store",
+      "rule": "metadata_junk",
+      "kind": "file",
+      "age_days": 0.61,
+      "size_bytes": 18436
+    },
+    {
+      "path": "outputs/2026-09-09_1642_robot_mac_controls_v01/.DS_Store",
+      "rule": "metadata_junk",
+      "kind": "file",
+      "age_days": 0.6,
+      "size_bytes": 10244
+    },
+    {
+      "path": "outputs/art/.DS_Store",
+      "rule": "metadata_junk",
+      "kind": "file",
+      "age_days": 3.67,
+      "size_bytes": 8196
+    },
+    {
+      "path": "outputs/art/assets/.DS_Store",
+      "rule": "metadata_junk",
+      "kind": "file",
+      "age_days": 3.68,
+      "size_bytes": 6148
+    },
+    {
+      "path": "outputs/art/worlds/.DS_Store",
+      "rule": "metadata_junk",
+      "kind": "file",
+      "age_days": 3.67,
+      "size_bytes": 8196
+    },
+    {
+      "path": "outputs/art/worlds/red_horizon_hangar/.DS_Store",
+      "rule": "metadata_junk",
+      "kind": "file",
+      "age_days": 3.68,
+      "size_bytes": 14340
+    },
+    {
+      "path": "outputs/art/worlds/red_horizon_hangar/2026-09-09_1539_texture_tiling_fix_v11/scripts/__pycache__",
+      "rule": "metadata_junk",
+      "kind": "directory",
+      "age_days": 3.93,
+      "size_bytes": 47311
+    },
+    {
+      "path": "outputs/game/.DS_Store",
+      "rule": "metadata_junk",
+      "kind": "file",
+      "age_days": 3.67,
+      "size_bytes": 8196
+    },
+    {
+      "path": "outputs/game/levels/.DS_Store",
+      "rule": "metadata_junk",
+      "kind": "file",
+      "age_days": 3.67,
+      "size_bytes": 8196
+    },
+    {
+      "path": "outputs/game/levels/red_horizon_hangar/.DS_Store",
+      "rule": "metadata_junk",
+      "kind": "file",
+      "age_days": 3.67,
+      "size_bytes": 8196
+    },
+    {
+      "path": "outputs/game/levels/red_horizon_hangar/intro/.DS_Store",
+      "rule": "metadata_junk",
+      "kind": "file",
+      "age_days": 3.67,
+      "size_bytes": 8196
+    },
+    {
+      "path": "outputs/game/levels/red_horizon_hangar/intro/2026-09-09_2139_hangar_intro_stage1_v01/.DS_Store",
+      "rule": "metadata_junk",
+      "kind": "file",
+      "age_days": 3.68,
+      "size_bytes": 8196
+    },
+    {
+      "path": "outputs/game/levels/red_horizon_hangar/intro/2026-09-11_1644_preflight_stage3_v07/workfiles/capture_project/.DS_Store",
+      "rule": "metadata_junk",
+      "kind": "file",
+      "age_days": 3.68,
+      "size_bytes": 6148
+    },
+    {
+      "path": "outputs/knowledge/.DS_Store",
+      "rule": "metadata_junk",
+      "kind": "file",
+      "age_days": 2.65,
+      "size_bytes": 8196
+    },
+    {
+      "path": "outputs/knowledge/animation_workflows/.DS_Store",
+      "rule": "metadata_junk",
+      "kind": "file",
+      "age_days": 3.68,
+      "size_bytes": 8196
+    },
+    {
+      "path": "outputs/knowledge/animation_workflows/2026-09-09_1532_animation_workflow_lessons_v01/.DS_Store",
+      "rule": "metadata_junk",
+      "kind": "file",
+      "age_days": 3.68,
+      "size_bytes": 6148
+    },
+    {
+      "path": "outputs/knowledge/project_learning/.DS_Store",
+      "rule": "metadata_junk",
+      "kind": "file",
+      "age_days": 2.65,
+      "size_bytes": 8196
+    },
+    {
+      "path": "outputs/knowledge/project_learning/2026-09-10_2334_automatic_learning_v01/.DS_Store",
+      "rule": "metadata_junk",
+      "kind": "file",
+      "age_days": 2.63,
+      "size_bytes": 10244
+    },
+    {
+      "path": "outputs/knowledge/project_learning/2026-09-10_2334_automatic_learning_v01/backups/.DS_Store",
+      "rule": "metadata_junk",
+      "kind": "file",
+      "age_days": 2.63,
+      "size_bytes": 6148
+    }
+  ],
+  "protected_current_targets": [
+    "godot_project",
+    "outputs/art/assets/robot_arm/2026-09-08_1735_robot_arm_animation_v09",
+    "outputs/art/worlds/red_horizon_hangar/2026-09-09_1539_texture_tiling_fix_v11",
+    "outputs/game/levels/red_horizon_hangar/exterior/2026-09-13_1341_exterior_v01",
+    "outputs/game/levels/red_horizon_hangar/intro/2026-09-13_1459_distance_limit_off_v12",
+    "outputs/game/levels/red_horizon_hangar/robot_arm/2026-09-09_1648_robot_autoplay_sparks_v02",
+    "outputs/game/systems/mars_terrain/2026-09-12_1824_infinite_terrain_v01",
+    "outputs/knowledge/animation_workflows/2026-09-09_1532_animation_workflow_lessons_v01",
+    "outputs/knowledge/animation_workflows/2026-09-09_1532_animation_workflow_lessons_v01/reports/animation_workflow_lessons.md"
+  ],
+  "review_only": {
+    "large_files": [
+      {
+        "path": "outputs/game/levels/red_horizon_hangar/intro/2026-09-12_1355_preflight_repair_v08/data/geometry_samples_candidate1.json",
+        "size_bytes": 196733200
+      },
+      {
+        "path": "outputs/game/levels/red_horizon_hangar/intro/2026-09-12_1355_preflight_repair_v08/data/geometry_samples_sequential.json",
+        "size_bytes": 196719047
+      }
+    ],
+    "duplicate_groups": [
+      {
+        "sha256": "0a947d07ca10d2b686924d53e56f4192b139ff4627551a9d949dd1ef80484a42",
+        "size_bytes_each": 41449856,
+        "paths": [
+          "outputs/art/worlds/red_horizon_hangar/2026-09-08_2308_hangar_detail_aging_v10/godot_project/assets/Red_Horizon_ARES07_Godot_v10.glb",
+          "outputs/game/levels/red_horizon_hangar/intro/2026-09-11_1644_preflight_stage3_v07/workfiles/capture_project/assets/Red_Horizon_ARES07_Godot_v10.glb"
+        ]
+      },
+      {
+        "sha256": "f87e119bdf6ce2b86a670bab7c1f0f45893245a01c487d3a982ffaf75b9bb7f2",
+        "size_bytes_each": 39733660,
+        "paths": [
+          "outputs/game/levels/red_horizon_hangar/intro/2026-09-10_1655_hangar_latest_main_v03/exports/Red_Horizon_ARES07_v11_gameplay.glb",
+          "outputs/game/levels/red_horizon_hangar/intro/2026-09-10_2138_project_separation_v04/backups/old_game/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay.glb",
+          "outputs/game/levels/red_horizon_hangar/intro/2026-09-11_1644_preflight_stage3_v07/workfiles/capture_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay.glb"
+        ]
+      },
+      {
+        "sha256": "585d50c835c01a24425e25c08218dd36cd3376159ff2e5716f30f04bf9f98de4",
+        "size_bytes_each": 39467928,
+        "paths": [
+          "outputs/art/worlds/red_horizon_hangar/2026-09-09_1539_texture_tiling_fix_v11/godot_project/assets/Red_Horizon_ARES07_Godot_v11.glb",
+          "outputs/game/levels/red_horizon_hangar/intro/2026-09-11_1644_preflight_stage3_v07/workfiles/capture_project/assets/Red_Horizon_ARES07_Godot_v11.glb"
+        ]
+      },
+      {
+        "sha256": "7ea36082cd0584299ac398cd91f5b3e486564b8259e218e48fe2f138cc5ed75f",
+        "size_bytes_each": 21737108,
+        "paths": [
+          "outputs/art/assets/robot_arm/2026-09-08_1735_robot_arm_animation_v09/exports/Red_Horizon_ARES07_Aircraft_v09.glb",
+          "outputs/game/levels/red_horizon_hangar/intro/2026-09-11_1644_preflight_stage3_v07/workfiles/capture_project/assets/Red_Horizon_ARES07_Aircraft_v09.glb"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "target": "B16.core.contact.carrier.05",
+  "support": "B14.core.base.05",
+  "backing": "B16.core.band_backing.05",
+  "center_xy": [
+    0,
+    -67.5
+  ],
+  "inner_radius": 152,
+  "outer_radius": 162,
+  "sector_index": 5,
+  "sector_count": 24,
+  "sector_start_offset": 0.025,
+  "sector_end_offset": 0.975,
+  "angular_inset": 0.01,
+  "arc_segments": 8,
+  "lower_world_z_offset": 0.005,
+  "top_world_z": 239,
+  "cdt_local_xy_origin": [
+    25,
+    85
+  ],
+  "cdt_epsilon_m": 1e-07,
+  "numeric_height_agreement_m": 0.0001,
+  "boundary_acceptance_m": 0.0001,
+  "relative_area_acceptance": 1e-06,
+  "bearing_acceptance_m": 0.02,
+  "historical_visual_repairs": 3,
+  "previous_method_corrections": 3,
+  "new_method_initial_attempt": 1,
+  "new_method_max_corrections": 2
+}

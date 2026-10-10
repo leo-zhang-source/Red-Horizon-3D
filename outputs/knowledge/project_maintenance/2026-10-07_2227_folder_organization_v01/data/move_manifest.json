@@ -1,0 +1,20 @@
+{
+  "old_path": "outputs/2026-09-09_1642_robot_mac_controls_v01",
+  "new_path": "outputs/game/levels/red_horizon_hangar/robot_arm/2026-09-09_1642_robot_mac_controls_v01",
+  "files_sha256": {
+    "backups/README.md": "7482a45f490fb34e95ee0729cbe26f84e5e90bdca53564079f111bd19bf3fc3d",
+    "backups/robot_arm.gd": "9f5feb4bcdaaca0c06972fc9d9cf64f3e128a727e1d6d4a52c4a16df020bb297",
+    "data/validation.json": "71e980a132a6d4a2327062bdc05c45da5504f1483e7385180615f910ed9ecd5e",
+    "logs/validation.log": "5fd728d7d7d02a2d45b260b116e89a8093b98d5eaf2e772248cf776683c2c5c4",
+    "reports/README.md": "0e1e8a6c405b35583e1e8a17f7ac342cbcd341c7361ca62161454e73d400bbcd",
+    "reports/mac_controls.md": "ebb4c76c431b3fc97a32137dd67eb7714cddfbc5db31ad2d10d0abbf517b8cbc",
+    "scripts/robot_arm.gd": "4257c5fc0b8101c95080e4c0132a8b7ceff4eb7a4a2d20614f6abb4262e61b01",
+    "scripts/validate_mac_controls.gd": "7e87de63f39b7916f98d1f69e99491cf457685dfb48f008d5f47d9262c3ee921"
+  },
+  "protected_sha256": {
+    "godot_project/project.godot": "e4fa59170cfc386ebba274a846bc614a2f17c416c847e2b4b47c3933c97262e5",
+    "godot_project/main.tscn": "f8fe2fdab7cf75800fd5c4e34faf379b1adb52a8dc1eeda17e43415c125b4fe0",
+    "README.md": "e54f8f3f7fc23a2e61a7cbe36469cae353d153e685f646c446e17cf205bb1242"
+  },
+  "reason": "File the Mac robot-arm controls run with the other hangar robot-arm runs."
+}

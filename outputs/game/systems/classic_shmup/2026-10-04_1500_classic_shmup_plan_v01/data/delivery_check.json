@@ -1,0 +1,13 @@
+{
+  "scope": "document_delivery_only",
+  "checks": {
+    "two_nonempty_plans": true,
+    "protected_runtime_files_unchanged": true,
+    "new_scene_not_created": true,
+    "registered_as_pending_review": true,
+    "current_combat_unchanged": true
+  },
+  "protected_file_count": 767,
+  "changed_files": [],
+  "gameplay_tested": false
+}

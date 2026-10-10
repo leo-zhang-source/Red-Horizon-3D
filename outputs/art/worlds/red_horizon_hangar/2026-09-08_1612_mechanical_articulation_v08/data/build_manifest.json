@@ -1,0 +1,617 @@
+{
+  "source": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/worlds/red_horizon_hangar/2026-09-08_0759_material_surface_refinement_v07/models/Red_Horizon_ARES07_Aircraft_v07.blend",
+  "source_sha256": "ba61121f209e0f9043b9c6485efffc28eda8242d5e88980ea10f6f3ae564277e",
+  "output": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/worlds/red_horizon_hangar/2026-09-08_1612_mechanical_articulation_v08/models/Red_Horizon_ARES07_Aircraft_v08.blend",
+  "new_detail_objects": [
+    "Robot_Joint_0_GearCase",
+    "Robot_Joint_0_RotorCap",
+    "Robot_Joint_0_RearBearing",
+    "Robot_Joint_0_CoverBolt_01",
+    "Robot_Joint_0_CoverBolt_02",
+    "Robot_Joint_0_CoverBolt_03",
+    "Robot_Joint_0_CoverBolt_04",
+    "Robot_Joint_0_CoverBolt_05",
+    "Robot_Joint_0_CoverBolt_06",
+    "Robot_Link_0_Clevis_-1",
+    "Robot_Link_0_Clevis_1",
+    "Robot_Link_0_ServiceLid",
+    "Robot_Joint_1_GearCase",
+    "Robot_Joint_1_RotorCap",
+    "Robot_Joint_1_RearBearing",
+    "Robot_Joint_1_CoverBolt_01",
+    "Robot_Joint_1_CoverBolt_02",
+    "Robot_Joint_1_CoverBolt_03",
+    "Robot_Joint_1_CoverBolt_04",
+    "Robot_Joint_1_CoverBolt_05",
+    "Robot_Joint_1_CoverBolt_06",
+    "Robot_Link_1_Clevis_-1",
+    "Robot_Link_1_Clevis_1",
+    "Robot_Link_1_ServiceLid",
+    "Robot_Joint_2_GearCase",
+    "Robot_Joint_2_RotorCap",
+    "Robot_Joint_2_RearBearing",
+    "Robot_Joint_2_CoverBolt_01",
+    "Robot_Joint_2_CoverBolt_02",
+    "Robot_Joint_2_CoverBolt_03",
+    "Robot_Joint_2_CoverBolt_04",
+    "Robot_Joint_2_CoverBolt_05",
+    "Robot_Joint_2_CoverBolt_06",
+    "Robot_Link_2_Clevis_-1",
+    "Robot_Link_2_Clevis_1",
+    "Robot_Link_2_ServiceLid",
+    "Robot_Joint_3_GearCase",
+    "Robot_Joint_3_RotorCap",
+    "Robot_Joint_3_RearBearing",
+    "Robot_Joint_3_CoverBolt_01",
+    "Robot_Joint_3_CoverBolt_02",
+    "Robot_Joint_3_CoverBolt_03",
+    "Robot_Joint_3_CoverBolt_04",
+    "Robot_Joint_3_CoverBolt_05",
+    "Robot_Joint_3_CoverBolt_06",
+    "Robot_Link_3_Clevis_-1",
+    "Robot_Link_3_Clevis_1",
+    "Robot_Link_3_ServiceLid",
+    "Robot_Base_FixedFlange",
+    "Robot_Base_SlewRing",
+    "Robot_Base_AnchorSeat_6.12_2.98",
+    "Robot_Base_AnchorBolt_6.12_2.98",
+    "Robot_Base_AnchorSeat_6.12_4.42",
+    "Robot_Base_AnchorBolt_6.12_4.42",
+    "Robot_Base_AnchorSeat_7.48_2.98",
+    "Robot_Base_AnchorBolt_7.48_2.98",
+    "Robot_Base_AnchorSeat_7.48_4.42",
+    "Robot_Base_AnchorBolt_7.48_4.42",
+    "Robot_ShoulderHydraulic_Barrel",
+    "Robot_ShoulderHydraulic_Gland",
+    "Robot_ShoulderHydraulic_Rod",
+    "Robot_ShoulderHydraulic_BaseEye",
+    "Robot_ShoulderHydraulic_BasePin",
+    "Robot_ShoulderHydraulic_BaseStandOff",
+    "Robot_ShoulderHydraulic_RodEye",
+    "Robot_ShoulderHydraulic_RodPin",
+    "Robot_ShoulderHydraulic_RodStandOff",
+    "Robot_ElbowHydraulic_Barrel",
+    "Robot_ElbowHydraulic_Gland",
+    "Robot_ElbowHydraulic_Rod",
+    "Robot_ElbowHydraulic_BaseEye",
+    "Robot_ElbowHydraulic_BasePin",
+    "Robot_ElbowHydraulic_BaseStandOff",
+    "Robot_ElbowHydraulic_RodEye",
+    "Robot_ElbowHydraulic_RodPin",
+    "Robot_ElbowHydraulic_RodStandOff",
+    "Robot_Tool_SlideHousing",
+    "Robot_Tool_GuideRail",
+    "Robot_Tool_JawCarriage_0",
+    "Robot_Tool_JawCarriage_1"
+  ],
+  "controls": [
+    {
+      "name": "CTRL_Robot_Root",
+      "parent": null,
+      "axis": "ASSEMBLY",
+      "note": "Whole maintenance robot assembly"
+    },
+    {
+      "name": "CTRL_Robot_01_BaseYaw",
+      "parent": "CTRL_Robot_Root",
+      "axis": "Z",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Robot_02_BasePitch",
+      "parent": "CTRL_Robot_01_BaseYaw",
+      "axis": "Y",
+      "note": "Rigid FK joint; local Y hinge; separate stator and rotor"
+    },
+    {
+      "name": "CTRL_Robot_03_Shoulder",
+      "parent": "CTRL_Robot_02_BasePitch",
+      "axis": "Y",
+      "note": "Rigid FK joint; local Y hinge; separate stator and rotor"
+    },
+    {
+      "name": "CTRL_Robot_04_Elbow",
+      "parent": "CTRL_Robot_03_Shoulder",
+      "axis": "Y",
+      "note": "Rigid FK joint; local Y hinge; separate stator and rotor"
+    },
+    {
+      "name": "CTRL_Robot_05_Wrist",
+      "parent": "CTRL_Robot_04_Elbow",
+      "axis": "Y",
+      "note": "Rigid FK joint; local Y hinge; separate stator and rotor"
+    },
+    {
+      "name": "Robot_ShoulderHydraulic_BasePin",
+      "parent": "CTRL_Robot_02_BasePitch",
+      "axis": "ASSEMBLY",
+      "note": "Cylinder base anchor"
+    },
+    {
+      "name": "Robot_ShoulderHydraulic_RodPin",
+      "parent": "CTRL_Robot_03_Shoulder",
+      "axis": "ASSEMBLY",
+      "note": "Cylinder rod anchor"
+    },
+    {
+      "name": "Robot_ShoulderHydraulic_BarrelAim",
+      "parent": "Robot_ShoulderHydraulic_BasePin",
+      "axis": "ASSEMBLY",
+      "note": ""
+    },
+    {
+      "name": "Robot_ShoulderHydraulic_RodAim",
+      "parent": "Robot_ShoulderHydraulic_RodPin",
+      "axis": "ASSEMBLY",
+      "note": ""
+    },
+    {
+      "name": "Robot_ElbowHydraulic_BasePin",
+      "parent": "CTRL_Robot_03_Shoulder",
+      "axis": "ASSEMBLY",
+      "note": "Cylinder base anchor"
+    },
+    {
+      "name": "Robot_ElbowHydraulic_RodPin",
+      "parent": "CTRL_Robot_04_Elbow",
+      "axis": "ASSEMBLY",
+      "note": "Cylinder rod anchor"
+    },
+    {
+      "name": "Robot_ElbowHydraulic_BarrelAim",
+      "parent": "Robot_ElbowHydraulic_BasePin",
+      "axis": "ASSEMBLY",
+      "note": ""
+    },
+    {
+      "name": "Robot_ElbowHydraulic_RodAim",
+      "parent": "Robot_ElbowHydraulic_RodPin",
+      "axis": "ASSEMBLY",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Robot_06_ToolRoll",
+      "parent": "CTRL_Robot_05_Wrist",
+      "axis": "X",
+      "note": "Tool carriage; local X roll preparation"
+    },
+    {
+      "name": "CTRL_Robot_Jaw_1",
+      "parent": "CTRL_Robot_06_ToolRoll",
+      "axis": "Y",
+      "note": "Independent jaw slide, matched Y motion"
+    },
+    {
+      "name": "CTRL_Robot_Jaw_2",
+      "parent": "CTRL_Robot_06_ToolRoll",
+      "axis": "Y",
+      "note": "Independent jaw slide, matched Y motion"
+    },
+    {
+      "name": "CTRL_Aircraft_Root",
+      "parent": null,
+      "axis": "ASSEMBLY",
+      "note": "Aircraft assembly; do not move during environment review"
+    },
+    {
+      "name": "CTRL_Aircraft_Canopy_Hinge",
+      "parent": "CTRL_Aircraft_Root",
+      "axis": "X",
+      "note": "Aft canopy hinge; fixed rim stays on aircraft"
+    },
+    {
+      "name": "CTRL_Aircraft_DorsalHatch_Hinge",
+      "parent": "CTRL_Aircraft_Root",
+      "axis": "Y",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Aircraft_Nose_GearHinge",
+      "parent": "CTRL_Aircraft_Root",
+      "axis": "X",
+      "note": "Retraction pivot prepared; torque linkage IK is not solved"
+    },
+    {
+      "name": "CTRL_Aircraft_Nose_WheelSpin",
+      "parent": "CTRL_Aircraft_Nose_GearHinge",
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Aircraft_Nose_WheelSpin.001",
+      "parent": "CTRL_Aircraft_Nose_GearHinge",
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Aircraft_Port_GearHinge",
+      "parent": "CTRL_Aircraft_Root",
+      "axis": "X",
+      "note": "Retraction pivot prepared; torque linkage IK is not solved"
+    },
+    {
+      "name": "CTRL_Aircraft_Port_WheelSpin",
+      "parent": "CTRL_Aircraft_Port_GearHinge",
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Aircraft_Port_WheelSpin.001",
+      "parent": "CTRL_Aircraft_Port_GearHinge",
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Aircraft_Starboard_GearHinge",
+      "parent": "CTRL_Aircraft_Root",
+      "axis": "X",
+      "note": "Retraction pivot prepared; torque linkage IK is not solved"
+    },
+    {
+      "name": "CTRL_Aircraft_Starboard_WheelSpin",
+      "parent": "CTRL_Aircraft_Starboard_GearHinge",
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Aircraft_Starboard_WheelSpin.001",
+      "parent": "CTRL_Aircraft_Starboard_GearHinge",
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Crane_Root",
+      "parent": null,
+      "axis": "ASSEMBLY",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Crane_BridgeTravel",
+      "parent": "CTRL_Crane_Root",
+      "axis": "Y",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Crane_TrolleyTravel",
+      "parent": "CTRL_Crane_BridgeTravel",
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Crane_Hoist",
+      "parent": "CTRL_Crane_TrolleyTravel",
+      "axis": "Z",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Crane_RunwayWheel_Spin",
+      "parent": "CTRL_Crane_BridgeTravel",
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Crane_RunwayWheel.001_Spin",
+      "parent": "CTRL_Crane_BridgeTravel",
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Crane_RunwayWheel.002_Spin",
+      "parent": "CTRL_Crane_BridgeTravel",
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Crane_RunwayWheel.003_Spin",
+      "parent": "CTRL_Crane_BridgeTravel",
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Crane_LoadCable_Upper",
+      "parent": "CTRL_Crane_TrolleyTravel",
+      "axis": "ASSEMBLY",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Crane_LoadCable_Lower",
+      "parent": "CTRL_Crane_Hoist",
+      "axis": "ASSEMBLY",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Crane_LoadCable.001_Upper",
+      "parent": "CTRL_Crane_TrolleyTravel",
+      "axis": "ASSEMBLY",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Crane_LoadCable.001_Lower",
+      "parent": "CTRL_Crane_Hoist",
+      "axis": "ASSEMBLY",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Door_FailOpen_Root",
+      "parent": null,
+      "axis": "ASSEMBLY",
+      "note": "Fail-open locked assembly; clearance must remain 13 x 7 m"
+    },
+    {
+      "name": "CTRL_Door_Stage_01_LOCKED",
+      "parent": "CTRL_Door_FailOpen_Root",
+      "axis": "ASSEMBLY",
+      "note": "Safety pawls engaged: locked rest stage. Repair/release required before animation."
+    },
+    {
+      "name": "CTRL_Door_Telescopic_01_EndRoller_West_Spin",
+      "parent": "CTRL_Door_Stage_01_LOCKED",
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Door_Telescopic_01_EndRoller_East_Spin",
+      "parent": "CTRL_Door_Stage_01_LOCKED",
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Door_Stage_02_LOCKED",
+      "parent": "CTRL_Door_FailOpen_Root",
+      "axis": "ASSEMBLY",
+      "note": "Safety pawls engaged: locked rest stage. Repair/release required before animation."
+    },
+    {
+      "name": "CTRL_Door_Telescopic_02_EndRoller_West_Spin",
+      "parent": "CTRL_Door_Stage_02_LOCKED",
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Door_Telescopic_02_EndRoller_East_Spin",
+      "parent": "CTRL_Door_Stage_02_LOCKED",
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Door_Stage_03_LOCKED",
+      "parent": "CTRL_Door_FailOpen_Root",
+      "axis": "ASSEMBLY",
+      "note": "Safety pawls engaged: locked rest stage. Repair/release required before animation."
+    },
+    {
+      "name": "CTRL_Door_Telescopic_03_EndRoller_West_Spin",
+      "parent": "CTRL_Door_Stage_03_LOCKED",
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Door_Telescopic_03_EndRoller_East_Spin",
+      "parent": "CTRL_Door_Stage_03_LOCKED",
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Door_Stage_04_LOCKED",
+      "parent": "CTRL_Door_FailOpen_Root",
+      "axis": "ASSEMBLY",
+      "note": "Safety pawls engaged: locked rest stage. Repair/release required before animation."
+    },
+    {
+      "name": "CTRL_Door_Telescopic_04_EndRoller_West_Spin",
+      "parent": "CTRL_Door_Stage_04_LOCKED",
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Door_Telescopic_04_EndRoller_East_Spin",
+      "parent": "CTRL_Door_Stage_04_LOCKED",
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Door_Stage_05_LOCKED",
+      "parent": "CTRL_Door_FailOpen_Root",
+      "axis": "ASSEMBLY",
+      "note": "Safety pawls engaged: locked rest stage. Repair/release required before animation."
+    },
+    {
+      "name": "CTRL_Door_Telescopic_05_EndRoller_West_Spin",
+      "parent": "CTRL_Door_Stage_05_LOCKED",
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Door_Telescopic_05_EndRoller_East_Spin",
+      "parent": "CTRL_Door_Stage_05_LOCKED",
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Door_Stage_06_LOCKED",
+      "parent": "CTRL_Door_FailOpen_Root",
+      "axis": "ASSEMBLY",
+      "note": "Safety pawls engaged: locked rest stage. Repair/release required before animation."
+    },
+    {
+      "name": "CTRL_Door_Telescopic_06_EndRoller_West_Spin",
+      "parent": "CTRL_Door_Stage_06_LOCKED",
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Door_Telescopic_06_EndRoller_East_Spin",
+      "parent": "CTRL_Door_Stage_06_LOCKED",
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_MaintenancePlatform_Caster_Spin",
+      "parent": null,
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_MaintenancePlatform_Caster.001_Spin",
+      "parent": null,
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_MaintenancePlatform_Caster.002_Spin",
+      "parent": null,
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_MaintenancePlatform_Caster.003_Spin",
+      "parent": null,
+      "axis": "X",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Rear_PersonnelDoor_Hinge",
+      "parent": null,
+      "axis": "Z",
+      "note": ""
+    },
+    {
+      "name": "CTRL_Crane_WinchSpin",
+      "parent": "CTRL_Crane_TrolleyTravel",
+      "axis": "X",
+      "note": "Independent winch rotation"
+    }
+  ],
+  "materials": [
+    {
+      "material": "Robot | enamel over industrial steel",
+      "source": "Paint | safety ochre metal",
+      "metallic": 0.36,
+      "roughness_target": [
+        0.33,
+        0.46
+      ]
+    },
+    {
+      "material": "Robot | cast bearing housings",
+      "source": "Aircraft | load-bearing gunmetal",
+      "metallic": 0.8,
+      "roughness_target": [
+        0.27,
+        0.38
+      ]
+    },
+    {
+      "material": "Robot | machined steel",
+      "source": "Aircraft | worn machined rims",
+      "metallic": 0.86,
+      "roughness_target": [
+        0.23,
+        0.32
+      ]
+    },
+    {
+      "material": "Robot | hydraulic rod steel",
+      "source": "Metal | exposed edges",
+      "metallic": 0.88,
+      "roughness_target": [
+        0.18,
+        0.26
+      ]
+    },
+    {
+      "material": "Aircraft | main oxblood armor — v08 aircraft",
+      "source": "Aircraft | main oxblood armor",
+      "metallic": 0.7,
+      "roughness_target": [
+        0.35,
+        0.46
+      ]
+    },
+    {
+      "material": "Aircraft | secondary burnt umber armor — v08 aircraft",
+      "source": "Aircraft | secondary burnt umber armor",
+      "metallic": 0.68,
+      "roughness_target": [
+        0.38,
+        0.49
+      ]
+    },
+    {
+      "material": "Aircraft | removable muted copper panels — v08 aircraft",
+      "source": "Aircraft | removable muted copper panels",
+      "metallic": 0.73,
+      "roughness_target": [
+        0.32,
+        0.43
+      ]
+    },
+    {
+      "material": "Aircraft | load-bearing gunmetal — v08 aircraft",
+      "source": "Aircraft | load-bearing gunmetal",
+      "metallic": 0.82,
+      "roughness_target": [
+        0.27,
+        0.38
+      ]
+    },
+    {
+      "material": "Aircraft | worn machined rims — v08 aircraft",
+      "source": "Aircraft | worn machined rims",
+      "metallic": 0.87,
+      "roughness_target": [
+        0.22,
+        0.32
+      ]
+    },
+    {
+      "material": "Aircraft | dark engine gunmetal — v08 aircraft",
+      "source": "Aircraft | dark engine gunmetal",
+      "metallic": 0.8,
+      "roughness_target": [
+        0.31,
+        0.42
+      ]
+    },
+    {
+      "material": "Metal | exposed edges — v08 aircraft",
+      "source": "Metal | exposed edges",
+      "metallic": 0.85,
+      "roughness_target": [
+        0.23,
+        0.34
+      ]
+    }
+  ],
+  "rest_matrix_errors": {},
+  "fk_tests": [
+    {
+      "controller": "CTRL_Robot_03_Shoulder",
+      "test_radians": 0.12,
+      "child_followed": 0.2786712646484375,
+      "rest_restored": true
+    },
+    {
+      "controller": "CTRL_Robot_01_BaseYaw",
+      "test_radians": 0.1,
+      "child_followed": 0.4124104976654053,
+      "rest_restored": true
+    },
+    {
+      "controller": "CTRL_Aircraft_Canopy_Hinge",
+      "test_radians": 0.1,
+      "child_followed": 0.28866517543792725,
+      "rest_restored": true
+    },
+    {
+      "controller": "CTRL_Aircraft_DorsalHatch_Hinge",
+      "test_radians": 0.1,
+      "child_followed": 0.29553478956222534,
+      "rest_restored": true
+    }
+  ],
+  "door_panel_min_z": 7.491215705871582,
+  "door_aabb_clearance_hits": [],
+  "original_objects": 2252,
+  "final_objects": 2400
+}

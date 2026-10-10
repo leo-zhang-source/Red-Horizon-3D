@@ -1,0 +1,23 @@
+{
+  "role": "P",
+  "assignment": "P17_CORE_CHECKPOINT_SECTOR06_PROBE",
+  "status": "environment_blocked_after_three_capacity_interruptions",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_1741_core_checkpoint_sector06_plan_v17/reports/TASK_CONTRACT.md",
+    "sha256": "03f30e298c3232c0a41fafff2854d992ca9eeb7f09ca4350d2c1f7646f783619"
+  },
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36",
+  "source": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/workfiles/outer_local_initial.blend",
+    "sha256": "0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f"
+  },
+  "geometry_attempt_budget": 0,
+  "checkpoint_acceptance_scope": [
+    "P13 base05 outer72-to32 repair",
+    "P13 outer.1 lower-only adaptation",
+    "C32 listed protected regression"
+  ],
+  "next_action": "Await service recovery and authorized B continuation; reconcile stale B state against preserved actual files before further work",
+  "updated_at": "2026-10-09T00:53:23.352422+00:00",
+  "interrupted_inventory": "data/interrupted_inventory.json"
+}

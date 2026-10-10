@@ -1,0 +1,38 @@
+{
+  "contract": "P01-r1",
+  "A": "01a1149d-1e3e-70b0-958c-31c56f941ff9",
+  "P": "01a11a3c-0039-74d2-bbd6-3ea560c215ce",
+  "C": "01a119ef-aef0-74e0-8cdd-26096f530faa",
+  "mother_scene_writer": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+  "B_SURFACE": {
+    "thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+    "status": "accepted_v17_diagnosis_script_preparation",
+    "assignment": "P01_B_SURFACE_DIAG",
+    "output_root": "outputs/art/assets/mantis_lux/2026-10-07_2351_surface_propulsion_v17"
+  },
+  "B_WEAPONS": {
+    "thread_id": "01a11a48-c1a8-7c22-a651-aa3e545ca499",
+    "status": "R3_inspect_completed_method_report_in_progress",
+    "assignment": "P01_B_WEAPONS_DIAG",
+    "output_root": "outputs/art/assets/mantis_lux/2026-10-07_2351_weapons_module_v15"
+  },
+  "B_CORE": {
+    "thread_id": "01a11a48-c47c-7eb3-8021-e089b2447a10",
+    "status": "R3_inspect_completed_diagnostic_render_pending",
+    "assignment": "P01_B_CORE_DIAG",
+    "output_root": "outputs/art/assets/mantis_lux/2026-10-07_2351_core_module_v16"
+  },
+  "authorization_basis": "A-created P task explicitly relays latest user instruction to immediately run A→P→multiple B→C workflow; authorizes real chats and messaging; first send plan to A and wait for role registration + fidelity confirmation",
+  "control_writer": "P serialized task insertion; B/C send registration JSON",
+  "model_writes_by_P": false,
+  "planning_contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/data/plan_release.json",
+    "sha256": "2c03f716255f221db9eb3017105012beaeb1287c03e0f9c3f1e7c504f72e38ab"
+  },
+  "dispatch_time": "2026-10-08T06:53:09.940002+00:00",
+  "acknowledgments": {
+    "B_CORE": "Direct message: 已接单; v16 preparing inspect; no config/model writes",
+    "B_WEAPONS": "Direct message: 已接单; v15 preparing inspect; concept images actually viewed",
+    "B_SURFACE": "Direct message: v17 SPEC/PLAN/state/ownership actual files; no config/registry writes"
+  }
+}

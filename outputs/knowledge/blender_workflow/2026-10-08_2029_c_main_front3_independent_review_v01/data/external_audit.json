@@ -1,0 +1,12 @@
+{
+  "pose_count": 117,
+  "owned_mesh_checks": 2574,
+  "external_meshes": 1857,
+  "external_triangles": 96573,
+  "exact_coordinate_scale": "151115727451828646838272",
+  "candidate_pairs": 1527520,
+  "author_candidate_counts_equal": 2574,
+  "conflicts": [],
+  "degenerate_unknown": [],
+  "scope": "Actual B42 world triangles against all frozen current non-owned and restored external meshes at 117 discrete poses; strict AABB broad-phase and independent exact integer SAT; contact counts as nonseparated; no solid containment or continuous bound"
+}

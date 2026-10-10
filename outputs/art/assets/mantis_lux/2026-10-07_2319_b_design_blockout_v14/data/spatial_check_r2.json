@@ -1,0 +1,243 @@
+{
+  "poses": [
+    {
+      "weapon": "laser",
+      "yaw_deg": -25,
+      "elevation_deg": 0,
+      "intersection_triangle_pairs": 0
+    },
+    {
+      "weapon": "laser",
+      "yaw_deg": -25,
+      "elevation_deg": 20,
+      "intersection_triangle_pairs": 0
+    },
+    {
+      "weapon": "laser",
+      "yaw_deg": 0,
+      "elevation_deg": 0,
+      "intersection_triangle_pairs": 0
+    },
+    {
+      "weapon": "laser",
+      "yaw_deg": 0,
+      "elevation_deg": 20,
+      "intersection_triangle_pairs": 0
+    },
+    {
+      "weapon": "laser",
+      "yaw_deg": 25,
+      "elevation_deg": 0,
+      "intersection_triangle_pairs": 0
+    },
+    {
+      "weapon": "laser",
+      "yaw_deg": 25,
+      "elevation_deg": 20,
+      "intersection_triangle_pairs": 0
+    },
+    {
+      "weapon": "turret0",
+      "yaw_deg": -25,
+      "elevation_deg": 0,
+      "intersection_triangle_pairs": 0
+    },
+    {
+      "weapon": "turret0",
+      "yaw_deg": -25,
+      "elevation_deg": 20,
+      "intersection_triangle_pairs": 0
+    },
+    {
+      "weapon": "turret0",
+      "yaw_deg": 0,
+      "elevation_deg": 0,
+      "intersection_triangle_pairs": 0
+    },
+    {
+      "weapon": "turret0",
+      "yaw_deg": 0,
+      "elevation_deg": 20,
+      "intersection_triangle_pairs": 0
+    },
+    {
+      "weapon": "turret0",
+      "yaw_deg": 25,
+      "elevation_deg": 0,
+      "intersection_triangle_pairs": 0
+    },
+    {
+      "weapon": "turret0",
+      "yaw_deg": 25,
+      "elevation_deg": 20,
+      "intersection_triangle_pairs": 0
+    },
+    {
+      "weapon": "turret1",
+      "yaw_deg": -25,
+      "elevation_deg": 0,
+      "intersection_triangle_pairs": 0
+    },
+    {
+      "weapon": "turret1",
+      "yaw_deg": -25,
+      "elevation_deg": 20,
+      "intersection_triangle_pairs": 0
+    },
+    {
+      "weapon": "turret1",
+      "yaw_deg": 0,
+      "elevation_deg": 0,
+      "intersection_triangle_pairs": 0
+    },
+    {
+      "weapon": "turret1",
+      "yaw_deg": 0,
+      "elevation_deg": 20,
+      "intersection_triangle_pairs": 0
+    },
+    {
+      "weapon": "turret1",
+      "yaw_deg": 25,
+      "elevation_deg": 0,
+      "intersection_triangle_pairs": 0
+    },
+    {
+      "weapon": "turret1",
+      "yaw_deg": 25,
+      "elevation_deg": 20,
+      "intersection_triangle_pairs": 0
+    }
+  ],
+  "all_pose_collision_free": true,
+  "exhaust_rays": [
+    {
+      "side": -1,
+      "x_offset": -65,
+      "z_offset": -12,
+      "blocked": false
+    },
+    {
+      "side": -1,
+      "x_offset": -65,
+      "z_offset": 0,
+      "blocked": false
+    },
+    {
+      "side": -1,
+      "x_offset": -65,
+      "z_offset": 12,
+      "blocked": false
+    },
+    {
+      "side": -1,
+      "x_offset": 0,
+      "z_offset": -12,
+      "blocked": false
+    },
+    {
+      "side": -1,
+      "x_offset": 0,
+      "z_offset": 0,
+      "blocked": false
+    },
+    {
+      "side": -1,
+      "x_offset": 0,
+      "z_offset": 12,
+      "blocked": false
+    },
+    {
+      "side": -1,
+      "x_offset": 65,
+      "z_offset": -12,
+      "blocked": false
+    },
+    {
+      "side": -1,
+      "x_offset": 65,
+      "z_offset": 0,
+      "blocked": true
+    },
+    {
+      "side": -1,
+      "x_offset": 65,
+      "z_offset": 12,
+      "blocked": false
+    },
+    {
+      "side": 1,
+      "x_offset": -65,
+      "z_offset": -12,
+      "blocked": false
+    },
+    {
+      "side": 1,
+      "x_offset": -65,
+      "z_offset": 0,
+      "blocked": true
+    },
+    {
+      "side": 1,
+      "x_offset": -65,
+      "z_offset": 12,
+      "blocked": false
+    },
+    {
+      "side": 1,
+      "x_offset": 0,
+      "z_offset": -12,
+      "blocked": false
+    },
+    {
+      "side": 1,
+      "x_offset": 0,
+      "z_offset": 0,
+      "blocked": false
+    },
+    {
+      "side": 1,
+      "x_offset": 0,
+      "z_offset": 12,
+      "blocked": false
+    },
+    {
+      "side": 1,
+      "x_offset": 65,
+      "z_offset": -12,
+      "blocked": false
+    },
+    {
+      "side": 1,
+      "x_offset": 65,
+      "z_offset": 0,
+      "blocked": false
+    },
+    {
+      "side": 1,
+      "x_offset": 65,
+      "z_offset": 12,
+      "blocked": false
+    }
+  ],
+  "all_exhaust_clear": false,
+  "entry_new_object_aabb_overlaps": [],
+  "plinth_surface_ranges": [
+    {
+      "weapon": "laser",
+      "min_surface_gap_m": 0.09999847412109375,
+      "max_surface_gap_m": 45.8438720703125
+    },
+    {
+      "weapon": "turret0",
+      "min_surface_gap_m": 0.099761962890625,
+      "max_surface_gap_m": 50.9134521484375
+    },
+    {
+      "weapon": "turret1",
+      "min_surface_gap_m": 0.099884033203125,
+      "max_surface_gap_m": 50.913330078125
+    }
+  ],
+  "scope": "18 static extreme/neutral poses against actual hull, armor, fin, spine, core, propulsion and entry geometry; no full swept motion/rig validation. Read-only temporary transforms, no blend saved."
+}

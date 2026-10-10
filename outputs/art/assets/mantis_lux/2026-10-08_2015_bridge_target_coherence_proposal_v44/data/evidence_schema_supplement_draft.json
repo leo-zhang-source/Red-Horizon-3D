@@ -1,0 +1,197 @@
+{
+  "version": "B44-coherence-proposal-1",
+  "status": "proposal_only_not_implemented_not_approved",
+  "actual_geometry_records": false,
+  "rule_count": 1,
+  "types": {
+    "Q": "reduced pair of decimal strings [numerator,positive denominator]",
+    "target_value": "exact rational interpretation of frozen binary64",
+    "ID": "stable original or explicit completion ID",
+    "scope": "old reference domains and physical L atlas are distinct, neither silently drops positive regions"
+  },
+  "tables": {
+    "frozen_bridge_reference": {
+      "required_fields": [
+        "id",
+        "input_path",
+        "input_sha256",
+        "json_pointer",
+        "world_domain",
+        "bottom_vertices",
+        "local_tw",
+        "vertex_pairing",
+        "bottom_plane",
+        "top_offset"
+      ],
+      "status": "definition_only"
+    },
+    "parameter_atlas": {
+      "required_fields": [
+        "rectangle_extents",
+        "original_U_ids",
+        "positive_cells",
+        "edges",
+        "points",
+        "all_covering_ids",
+        "coverage_certificate"
+      ],
+      "status": "definition_only"
+    },
+    "canonical_chart": {
+      "required_fields": [
+        "fixed_diagonal",
+        "original_L_corners",
+        "parameter_corners",
+        "affine_matrices",
+        "exact_inverses",
+        "positive_determinants",
+        "shared_curve_equality",
+        "boundary_order"
+      ],
+      "status": "definition_only"
+    },
+    "auxiliary_height": {
+      "required_fields": [
+        "node_id",
+        "parameter_coordinate",
+        "all_source_values",
+        "minimum_original_id",
+        "selected_height",
+        "conforming_edges",
+        "triangulation_ids",
+        "affine_fields",
+        "continuity_certificates"
+      ],
+      "status": "definition_only"
+    },
+    "physical_bridge_atlas": {
+      "required_fields": [
+        "L_id",
+        "count_once_cells",
+        "old_target_inside_outside_overlap",
+        "positive_Q_ids",
+        "line_point_strata",
+        "bidirectional_coverage"
+      ],
+      "status": "definition_only"
+    },
+    "completion_targets": {
+      "required_fields": [
+        "new_id",
+        "domain",
+        "surface_role",
+        "W_chart_ids",
+        "h_chart_ids",
+        "original_U_provenance",
+        "affine_field",
+        "nominal_top_offset",
+        "whole_boundary_traces"
+      ],
+      "status": "definition_only"
+    },
+    "original_reference_correspondence": {
+      "required_fields": [
+        "original_T_id",
+        "unchanged_S",
+        "A_i",
+        "P_h_mapping",
+        "positive_image",
+        "all_domain_coverage",
+        "whole_edge_order",
+        "geometry_error_ids"
+      ],
+      "status": "definition_only"
+    },
+    "side_reference_correspondence": {
+      "required_fields": [
+        "side",
+        "segment_id",
+        "unchanged_C_j",
+        "original_ab_length",
+        "normalization_formula",
+        "breakpoint_order",
+        "common_G_curve",
+        "full_interval_partition",
+        "geometry_error_ids"
+      ],
+      "status": "definition_only"
+    },
+    "interface_compatibility": {
+      "required_fields": [
+        "reference_ids",
+        "interface_kind",
+        "original_curves",
+        "common_G_K_curve",
+        "parameter_correspondence",
+        "full_segmentation",
+        "difference_coefficients",
+        "protected_identity"
+      ],
+      "status": "definition_only"
+    },
+    "error_ledger": {
+      "required_fields": [
+        "reference_id",
+        "domain",
+        "reference_S",
+        "common_G_or_K_star",
+        "XYZ_difference_coefficients",
+        "total_geometry_upper",
+        "E64_upper",
+        "E32_upper",
+        "simulated_total_upper",
+        "Eeval_null",
+        "actual_status_unverified"
+      ],
+      "status": "definition_only"
+    },
+    "first_failure": {
+      "required_fields": [
+        "stage",
+        "check_id",
+        "exact_domain_or_edge",
+        "original_ids",
+        "conflicting_values",
+        "completed_blocks",
+        "unperformed_stages",
+        "resources",
+        "input_hashes"
+      ],
+      "status": "definition_only"
+    }
+  },
+  "invariants": [
+    "All1840 original domains/values remain immutable labeled references",
+    "Only physical Q obtains new completion target IDs; old target domains not expanded",
+    "Parameter P_h is auxiliary/correspondence; old S is never overwritten",
+    "All old references, all18 curves and original plate interface share one continuous representation within one total20micrometre geometry bound",
+    "Actual physical L counts once; multiple reference constraints do not duplicate physical area",
+    "No H+.25 inside bridge, no area threshold, no nearest extension",
+    "Geometry20+storage80 and total100 micrometres unchanged; Eeval null",
+    "No numeric/model authorization follows from this proposal"
+  ],
+  "proposed_future_limits": {
+    "new_numeric_executions": 1,
+    "model_budget": 0,
+    "wall_seconds": 1800,
+    "worker_seconds": 1680,
+    "supervisor_seconds": 1740,
+    "RSS_bytes": 8589934592,
+    "early_RSS_bytes": 6442450944,
+    "proof_triangles": 100000,
+    "events": 200000,
+    "mapping_records": 200000,
+    "edge_segments": 200000,
+    "finite_triangles": 20000,
+    "vertices": 15000,
+    "fraction_bits": 2048,
+    "each_pair_category": 2000000,
+    "Bernstein_levels": 8,
+    "single_evidence_bytes": 268435456,
+    "total_evidence_bytes": 2147483648
+  },
+  "current_authorized_budgets": {
+    "numeric": 0,
+    "model": 0
+  }
+}

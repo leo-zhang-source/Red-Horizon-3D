@@ -1,0 +1,23 @@
+{
+  "title": "B54 complete-source qualification and independent target one-shot registration",
+  "status": "prepared_pending_P_execution_review",
+  "version": "v54",
+  "source_runs": [
+    "2026-10-08_2255_support_target_freeze_plan_v35",
+    "2026-10-08_2223_integrated_support_proposal_v52"
+  ],
+  "primary_outputs": [
+    "data/registration_request.json",
+    "reports/SPEC.md",
+    "reports/ALGORITHM.md",
+    "reports/RESOURCE_PROTOCOL.md",
+    "data/state_prepared.json"
+  ],
+  "tags": [
+    "mantis_lux",
+    "main_mount",
+    "exact_source",
+    "registration_only",
+    "no_model"
+  ]
+}

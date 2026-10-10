@@ -1,0 +1,232 @@
+{
+  "task": "P14_SHIELD_DOMAIN_DIAGNOSIS",
+  "status": "expected original assertion reproduced; complete provenance output failed; no retry",
+  "files": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1723_shield_domain_diagnosis_v33/data/diagnostic_registration.json",
+      "sha256": "0152b75ae4727479c66f412a6d84364d5a5316248f3eca6ddb9636c8b38c9042"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1723_shield_domain_diagnosis_v33/data/dispatch.json",
+      "sha256": "4fb4e430c671617cad1a6afa1b1b0dfcf8e67466465bf031a8e778f9cabb763c"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1723_shield_domain_diagnosis_v33/data/execution_started.json",
+      "sha256": "a47b8152b4cc5bc295083cd8dd101b7378197b582ec4726eaed6b78a7ede4277"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1723_shield_domain_diagnosis_v33/data/inputs.json",
+      "sha256": "20bc87cf8433526fd73cc378c30eb61abe5a89bd2955a362ee69a1e54f4281f0"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1723_shield_domain_diagnosis_v33/data/instrumentation_diff.txt",
+      "sha256": "d88e566278698c7257c85bdc3f9e3aba69fdf668d2281fecdcaf252c517065ef"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1723_shield_domain_diagnosis_v33/data/scene_manifest.json",
+      "sha256": "03d040e729d06a4e8d6fe2099df79b20d83b5deee49c2b3f52749f3d508559ff"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1723_shield_domain_diagnosis_v33/data/state.json",
+      "sha256": "a83421bb45f56608f95e132053901384e924494b924083bec508a083d46c18ed"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1723_shield_domain_diagnosis_v33/logs/01_prepare_trace_source.log",
+      "sha256": "6507f81ef68affc3a873188c241df6a8e18566f1c134753b58a0bce7a39576c8"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1723_shield_domain_diagnosis_v33/logs/02_prepare_complete_instrumentation.log",
+      "sha256": "5fc024d8dd55a423f485190ba569025b377dbe3d1272839f54353123476e6c7b"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1723_shield_domain_diagnosis_v33/logs/03_prepare_registration.log",
+      "sha256": "c398fb6918554ca57135dd62592bfb5f3395a962461d9669aa89ceae5cc01561"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1723_shield_domain_diagnosis_v33/logs/04_trace_failed_node.log",
+      "sha256": "3dba55fccc2ff31abdab3840cff264e19ccf822ce3cbe2404fa45ddc4267fb15"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1723_shield_domain_diagnosis_v33/reports/DIAGNOSTIC_FAILURE.md",
+      "sha256": "e5d4117b31342472a18ac5b11e0ef9b18f8bbe58e6c94c0f3e8f8d3fe6072e3d"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1723_shield_domain_diagnosis_v33/reports/PLAN.md",
+      "sha256": "4e507bffb720cb18fe0e2629ddd25b8a06bd11f69079f18bb91351782a6b08d0"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1723_shield_domain_diagnosis_v33/reports/SPEC.md",
+      "sha256": "92ebd6ef4c8af654b7cd6182f9d33b365e75c1b4dbc741891f3765b8ac6810c2"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1723_shield_domain_diagnosis_v33/scripts/draw_trace.py",
+      "sha256": "2f0a9f0603d54f93e2ea9ce46f1ee303bdb63d4c5c0cd2f6cb6282ee469cb9c8"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1723_shield_domain_diagnosis_v33/scripts/freeze_failure.py",
+      "sha256": "d89db01de5597a2922fdf04c5f5e40445ee1bc4b3ecbefb796c97be9f6ef5a2b"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1723_shield_domain_diagnosis_v33/scripts/prepare_registration.py",
+      "sha256": "0dacf3832422b38f5b32bf6489168cc2ebf20f2135fb8b249c2d54260c1639d5"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1723_shield_domain_diagnosis_v33/scripts/prepare_trace_source.py",
+      "sha256": "c717857818b7cf171609ec280f83f901f117a9ea75e3478879247ef72cdde6bb"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1723_shield_domain_diagnosis_v33/scripts/trace_failed_node.py",
+      "sha256": "d9c7b8cc1cefbac9922da05c370dabb659de66278fbf8725a819af274fdae290"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1723_shield_domain_diagnosis_v33/scripts/trace_helpers.txt",
+      "sha256": "54bdffac7701bd093bd0e9604209c309119a7058642dc6a29d6de6a973f7061e"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1723_shield_domain_diagnosis_v33/scripts/verify_failure.py",
+      "sha256": "909cafc9bad8d79ecf27bd084375d684824c921eb56b37789b0ee816be46702b"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_1723_shield_domain_diagnosis_plan_v14/reports/A_DIRECTION_RECEIVED.md",
+      "sha256": "3dc346723058fa5af79f8f7c4ca4c17ea8a0860bab4c0efe908ff23e800d512d"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_0354_shield_final_correction_plan_v11/reports/TASK_CONTRACT.md",
+      "sha256": "2f4d4b948776842e82b08627ed80d61974de4d1c5ddf65c51844a31b0c9f4fbd"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0354_shield_final_correction_v30/data/fixed_handoff.json",
+      "sha256": "9ca5a508b2675bff832d3658e6f8b73638118ea7288eca29687722c9cabc49d2"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0354_shield_final_correction_v30/reports/FAILURE_HANDOFF.md",
+      "sha256": "e61de4881ab20b544dcda8e834469333921563951e81130bd133d6954ba9c57b"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0354_shield_final_correction_v30/scripts/compile_mesh.py",
+      "sha256": "211d349617884837d2912b0c542c453dc86206daf857595c95000a7480434666"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0354_shield_final_correction_v30/data/parameters.json",
+      "sha256": "ac125e8d716513ed0f3cb539ecb52cf3b33b8ab29cb9d6b6bb3dff322ee745b1"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0354_shield_final_correction_v30/data/failure_diagnosis.json",
+      "sha256": "bea7f168c784753b4b6b6b4bdae976d031e74332808639246df7e81da74a6bec"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0354_shield_final_correction_v30/data/original_plane_diagnosis.json",
+      "sha256": "4d3683c650967cd9274bad740c9a65ae5dd7dbbcc3c8282d99151324ed2d7127"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_0808_c_shield_compiler_failure_review_v01/reports/FAILURE_METHOD_REVIEW.md",
+      "sha256": "e2da3fd7052461e8a8b60923dc78e29d0cf381dcdaa86d65945021eb3176fe5d"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_0808_c_shield_compiler_failure_review_v01/data/audit.json",
+      "sha256": "89ae58cafe2662a666d7ce833fe77ccda71e700dc15256ceec3637a88a40da78"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+      "sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+      "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_0256_shield_partition_review_v13/reports/DECISION.md",
+      "sha256": "248d163212e63e594b216a158c19a6b60edbc1cc236170a9ed5585a5c44d1a7d"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_0302_c_shield_partition_review_v01/reports/B26_REVIEW.md",
+      "sha256": "38bcb2522a4eb22b3f6d67951b1b2f0bfdecb2744d0be23ff27006b30cb7830e"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_0302_c_shield_partition_review_v01/reports/B27_REVIEW.md",
+      "sha256": "533f1d037b5d64a49980dea7b872807c1389e9050729abffbdaa626fa643757c"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_0302_c_shield_partition_review_v01/data/b26_audit.json",
+      "sha256": "32014628c2cbdaff01580d6015536016d0b94884328f1018fea4213d6e072432"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_0302_c_shield_partition_review_v01/data/b27_audit.json",
+      "sha256": "542fb987cb5b67eddb4632cef4e498e74a227c82db0afb1fec61a2d5dd358626"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0225_shield_partition_proposal_v26/data/fixed_handoff.json",
+      "sha256": "6255454933e9315394c23d41d17f51a7c40c0418bfbb5dc311800f4bc06f46d3"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0259_shield_local_bridge_proposal_v27/data/fixed_handoff.json",
+      "sha256": "a766edaedf99d77b873eccf322f391e1fe047ff90ea26bfc0c07b4e652471200"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0259_shield_local_bridge_proposal_v27/data/updated_proposal_final_v3.json",
+      "sha256": "397d55f18100b73485ac53359d2726e4d9d92be1063cfe05bbeecaa6388fa708"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0259_shield_local_bridge_proposal_v27/data/bridge_proposal_v3.json",
+      "sha256": "648bb96e358963ee8113b612f837513612391e9015e4f7c36686d352980a5c28"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0259_shield_local_bridge_proposal_v27/data/float32_audit.json",
+      "sha256": "cd403d589363430f39b85dbb6e60a7536e2385f77fb67dd88714e254831e789c"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0259_shield_local_bridge_proposal_v27/reports/PROPOSAL.md",
+      "sha256": "7b861b5dc492143cdc0c6c710afd14347b10eee750cfb1052aa58b0b3f386430"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0259_shield_local_bridge_proposal_v27/reports/IMPLEMENTATION_PLAN.md",
+      "sha256": "9f3eb18b1e28be64913ba47ff08027c6e88014624a7168860a76bb394dc7b400"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_0347_surface_object_mapping_v01/reports/MAPPING_DRAFT.md",
+      "sha256": "32a32feeb1372ab5dc56cfffed6abac8d8060676c00e9286a7ecdf53ed697713"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_0347_surface_object_mapping_v01/data/mapping.json",
+      "sha256": "1268ea59d8ccaa4368e323ff9dc5f3637fb0869a2a497fd4c25346a7fc1b32bf"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+      "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+      "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0135_shield_source_probe_v23/data/source_geometry.json",
+      "sha256": "accc01aa261b1174d3e3aa2f1afb55f563ff4f3b08ac99c7ebd5daf7d8a526ba"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_1723_shield_domain_diagnosis_plan_v14/reports/TASK_CONTRACT.md",
+      "sha256": "cbb38324e9e6088187ecde6788078dc6ad656d894354456ac5509d30452be032"
+    }
+  ],
+  "primary_report": "reports/DIAGNOSTIC_FAILURE.md",
+  "diagnostic_executions": 1,
+  "diagnostic_budget_remaining": 0,
+  "model_budget": 0,
+  "candidate": null,
+  "incident_trace": null,
+  "draw_trace_executed": false,
+  "replacement_method_proposed": false,
+  "missing_deliverables": [
+    "complete incident trace",
+    "evidence diagrams",
+    "one trace-supported replacement method and full-domain validation plan"
+  ],
+  "registered_input_mismatches": [],
+  "excluded_self_references_or_unfinished_logs": [
+    "data/fixed_handoff.json",
+    "logs/05_freeze_failure.log",
+    "logs/06_verify_failure.log"
+  ],
+  "next_action": "P decides whether a separately bounded instrumentation repair may run; no automatic diagnostic retry or model execution"
+}

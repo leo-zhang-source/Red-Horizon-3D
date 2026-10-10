@@ -1,0 +1,311 @@
+{
+  "adapter": "Apple M4 (Apple9)",
+  "completed": true,
+  "match": {
+    "avg_ms": 8.37,
+    "fight_time": 50.46,
+    "frames": 6026,
+    "frames_over_16_7ms": 4,
+    "hits_taken": 0,
+    "max_ms": 71.73,
+    "p50_ms": 8.5,
+    "p95_ms": 9.11,
+    "p99_ms": 9.48,
+    "peak_enemy_rounds": 342,
+    "result": "胜利",
+    "slow_frames": [
+      [
+        8.02,
+        71.7,
+        173
+      ],
+      [
+        12.97,
+        32.2,
+        166
+      ],
+      [
+        20.01,
+        71.6,
+        176
+      ],
+      [
+        32.01,
+        65.1,
+        172
+      ]
+    ]
+  },
+  "match_shot_20": "renders/preview/m20_match_r3.png",
+  "match_shot_32": "renders/preview/m32_match_r3.png",
+  "match_shot_8": "renders/preview/m08_match_r3.png",
+  "project": "Red Horizon 3D combat v01 copy",
+  "undrawn_waits": 0,
+  "views": [
+    {
+      "aircraft_box_px": [
+        495.0,
+        412.0,
+        290.0,
+        187.0
+      ],
+      "aircraft_fully_on_screen": true,
+      "aircraft_width_fraction": 0.227,
+      "camera": "(0.0, 23.6773, -24.95)",
+      "core_screen_fraction": [
+        0.5,
+        0.685
+      ],
+      "enemy_box_px": [
+        562.0,
+        311.0,
+        156.0,
+        35.0
+      ],
+      "enemy_covered_by_aircraft_box": 0.0,
+      "enemy_rounds": 173,
+      "file": "renders/preview/v01_centre_r3.png",
+      "fov": 65.0,
+      "frames_drawn": 8,
+      "id": "v01_centre",
+      "live_rounds_behind_core": 0,
+      "origin": "(0.0, 11.6773, 0.55)"
+    },
+    {
+      "aircraft_box_px": [
+        228.0,
+        337.0,
+        340.0,
+        154.0
+      ],
+      "aircraft_fully_on_screen": true,
+      "aircraft_width_fraction": 0.266,
+      "camera": "(5.113395, 28.01595, -24.95)",
+      "core_screen_fraction": [
+        0.342,
+        0.562
+      ],
+      "enemy_box_px": [
+        594.0,
+        299.0,
+        157.0,
+        33.0
+      ],
+      "enemy_covered_by_aircraft_box": 0.0,
+      "enemy_rounds": 173,
+      "file": "renders/preview/v02_top_left_r3.png",
+      "fov": 65.0,
+      "frames_drawn": 8,
+      "id": "v02_top_left",
+      "live_rounds_behind_core": 0,
+      "origin": "(14.6097, 20.3546, 0.55)"
+    },
+    {
+      "aircraft_box_px": [
+        712.0,
+        337.0,
+        340.0,
+        154.0
+      ],
+      "aircraft_fully_on_screen": true,
+      "aircraft_width_fraction": 0.266,
+      "camera": "(-5.113395, 28.01595, -24.95)",
+      "core_screen_fraction": [
+        0.658,
+        0.562
+      ],
+      "enemy_box_px": [
+        529.0,
+        299.0,
+        157.0,
+        33.0
+      ],
+      "enemy_covered_by_aircraft_box": 0.0,
+      "enemy_rounds": 173,
+      "file": "renders/preview/v03_top_right_r3.png",
+      "fov": 65.0,
+      "frames_drawn": 8,
+      "id": "v03_top_right",
+      "live_rounds_behind_core": 0,
+      "origin": "(-14.6097, 20.3546, 0.55)"
+    },
+    {
+      "aircraft_box_px": [
+        246.0,
+        452.0,
+        325.0,
+        204.0
+      ],
+      "aircraft_fully_on_screen": true,
+      "aircraft_width_fraction": 0.254,
+      "camera": "(5.113395, 21.33865, -24.95)",
+      "core_screen_fraction": [
+        0.347,
+        0.749
+      ],
+      "enemy_box_px": [
+        595.0,
+        320.0,
+        156.0,
+        36.0
+      ],
+      "enemy_covered_by_aircraft_box": 0.0,
+      "enemy_rounds": 173,
+      "file": "renders/preview/v04_bottom_left_r3.png",
+      "fov": 65.0,
+      "frames_drawn": 8,
+      "id": "v04_bottom_left",
+      "live_rounds_behind_core": 0,
+      "origin": "(14.6097, 7.0, 0.55)"
+    },
+    {
+      "aircraft_box_px": [
+        709.0,
+        485.0,
+        321.0,
+        217.0
+      ],
+      "aircraft_fully_on_screen": true,
+      "aircraft_width_fraction": 0.25,
+      "camera": "(-5.113395, 19.33865, -24.95)",
+      "core_screen_fraction": [
+        0.651,
+        0.803
+      ],
+      "enemy_box_px": [
+        530.0,
+        328.0,
+        156.0,
+        37.0
+      ],
+      "enemy_covered_by_aircraft_box": 0.0,
+      "enemy_rounds": 173,
+      "file": "renders/preview/v05_bottom_right_r3.png",
+      "fov": 65.0,
+      "frames_drawn": 8,
+      "id": "v05_bottom_right",
+      "live_rounds_behind_core": 0,
+      "origin": "(-14.6097, 3.0, 0.55)"
+    },
+    {
+      "aircraft_box_px": [
+        487.0,
+        417.0,
+        306.0,
+        199.0
+      ],
+      "aircraft_fully_on_screen": true,
+      "aircraft_width_fraction": 0.239,
+      "camera": "(0.0, 23.6773, -31.1125)",
+      "core_screen_fraction": [
+        0.5,
+        0.697
+      ],
+      "enemy_box_px": [
+        567.0,
+        309.0,
+        146.0,
+        32.0
+      ],
+      "enemy_covered_by_aircraft_box": 0.0,
+      "enemy_rounds": 173,
+      "file": "renders/preview/v06_nearest_r3.png",
+      "fov": 65.0,
+      "frames_drawn": 8,
+      "id": "v06_nearest",
+      "live_rounds_behind_core": 0,
+      "origin": "(0.0, 11.6773, -6.7)"
+    },
+    {
+      "aircraft_box_px": [
+        502.0,
+        408.0,
+        276.0,
+        176.0
+      ],
+      "aircraft_fully_on_screen": true,
+      "aircraft_width_fraction": 0.215,
+      "camera": "(0.0, 23.6773, -18.7875)",
+      "core_screen_fraction": [
+        0.5,
+        0.674
+      ],
+      "enemy_box_px": [
+        556.0,
+        312.0,
+        168.0,
+        37.0
+      ],
+      "enemy_covered_by_aircraft_box": 0.0,
+      "enemy_rounds": 173,
+      "file": "renders/preview/v07_farthest_r3.png",
+      "fov": 65.0,
+      "frames_drawn": 8,
+      "id": "v07_farthest",
+      "live_rounds_behind_core": 0,
+      "origin": "(0.0, 11.6773, 7.8)"
+    },
+    {
+      "aircraft_box_px": [
+        249.0,
+        335.0,
+        322.0,
+        145.0
+      ],
+      "aircraft_fully_on_screen": true,
+      "aircraft_width_fraction": 0.252,
+      "camera": "(5.113395, 28.01595, -18.7875)",
+      "core_screen_fraction": [
+        0.348,
+        0.555
+      ],
+      "enemy_box_px": [
+        591.0,
+        301.0,
+        169.0,
+        36.0
+      ],
+      "enemy_covered_by_aircraft_box": 0.0,
+      "enemy_rounds": 173,
+      "file": "renders/preview/v08_far_top_left_r3.png",
+      "fov": 65.0,
+      "frames_drawn": 8,
+      "id": "v08_far_top_left",
+      "live_rounds_behind_core": 0,
+      "origin": "(14.6097, 20.3546, 7.8)"
+    },
+    {
+      "aircraft_box_px": [
+        495.0,
+        412.0,
+        290.0,
+        187.0
+      ],
+      "aircraft_fully_on_screen": true,
+      "aircraft_width_fraction": 0.227,
+      "camera": "(0.0, 23.6773, -24.95)",
+      "core_screen_fraction": [
+        0.5,
+        0.685
+      ],
+      "enemy_box_px": [
+        562.0,
+        308.0,
+        156.0,
+        34.0
+      ],
+      "enemy_covered_by_aircraft_box": 0.0,
+      "enemy_rounds": 337,
+      "file": "renders/preview/v09_after_pass_r3.png",
+      "fov": 65.0,
+      "frames_drawn": 8,
+      "id": "v09_after_pass",
+      "live_rounds_behind_core": 0,
+      "origin": "(0.0, 11.6773, 0.55)"
+    }
+  ],
+  "window": [
+    1280,
+    720
+  ]
+}

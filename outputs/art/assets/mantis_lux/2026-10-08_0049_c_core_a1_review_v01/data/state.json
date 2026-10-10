@@ -1,0 +1,17 @@
+{
+  "task": "P01_CORE_CONTACT_SAMPLE_C_A1_TARGETED_REVIEW",
+  "status": "a1_targeted_visual_failed_report_ready",
+  "candidate": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/workfiles/core_contact_a1.blend",
+  "candidate_sha256": "85b7a24633dc6d658dc16fe224641a6d552afe731807a552c00c0d031c583215",
+  "fixed_handoff": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/data/a1_fixed_failure.json",
+  "fixed_handoff_sha256": "e4627bf833e1d283f6a4cab13df0014579db8afa59f094fc9cc87d922767d44a",
+  "attempts_by_C": 0,
+  "model_modified_by_C": false,
+  "program_check": "19_handoff_hashes_match; no independent C Blender geometry check",
+  "visual_check": "six a1 views compared with v10 concept and two fixed R3 views; first piece failed, local design direction retainable",
+  "user_acceptance": "pending",
+  "report": "reports/CORE_A1_REVIEW.md",
+  "hash_evidence": "data/handoff_check.json",
+  "visual_evidence": "data/visual_review.json",
+  "next_step": "B corrects same bounded sample; C independently checks next fixed candidate under registered read-only task"
+}

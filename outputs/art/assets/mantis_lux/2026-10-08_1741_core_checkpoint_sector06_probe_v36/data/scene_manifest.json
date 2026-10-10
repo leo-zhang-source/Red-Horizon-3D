@@ -1,0 +1,103 @@
+{
+  "assignment": "P17_CORE_CHECKPOINT_SECTOR06_PROBE",
+  "checkpoint": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36/models/checkpoints/core05_outer_context_stage_checkpoint.blend",
+    "sha256": "0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f"
+  },
+  "source": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/workfiles/outer_local_initial.blend",
+    "sha256": "0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f"
+  },
+  "accepted_region_scopes": {
+    "B14.core.base.05": "P13 32new outercap triangles replacing72 with unchanged34boundary; local coarse visual+technical acceptance only",
+    "B16.core.contact.outer.1": "P13 lowerZ/incidentlower-sidewall adaptation, wholeupper/XYprotected; local coarse visual+technical acceptance only",
+    "B16.core.contact.carrier.05": "inherited scoped technical acceptance and C32 complete regression; not final/user acceptance"
+  },
+  "A_decision": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_1739_core_outer_stage_acceptance_v18/reports/DECISION.md",
+    "sha256": "0e458952d84370e05ad3607468c258ee52218889dd5ea3e8cf52be2a834619a7"
+  },
+  "C_actual_reopen_report": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1722_c_core_outer_initial_review_v01/reports/INDEPENDENT_REVIEW.md",
+    "sha256": "6edc7ba0bb61b20321db4a7bca8c61f8db01e7aaa982907cd3d3665d4e10b253"
+  },
+  "C_actual_scene": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1722_c_core_outer_initial_review_v01/data/actual_scene.json",
+    "sha256": "11449dbc1ffc9572b3cda6d6316092b565b8a8ced08be6daa798bbbbc304056a"
+  },
+  "P13_contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_0400_core_outer_repair_plan_v13/reports/TASK_CONTRACT.md",
+    "sha256": "04f48580fad6c2755bb141ce61b59a180d42450bf03e87326271cdcb6914c256"
+  },
+  "all_context_scene_objects": 1943,
+  "whole_context_accepted": false,
+  "final_user_acceptance": false,
+  "new_model_attempts": 0,
+  "next_readonly_primary": [
+    "B14.core.base.06",
+    "B16.core.contact.carrier.06",
+    "B16.core.band_backing.06"
+  ],
+  "new_model_writer": null,
+  "recovery": "Read reports/CHECKPOINT_SCOPE.md; preserve exact checkpoint, future authorized edits in new batch only",
+  "context_object_ids": "data/context_ids.json",
+  "actual_extraction": "data/actual_sector06.json",
+  "actual_diagnosis": "data/diagnosis.json",
+  "actual_nearest_layers": "data/contact_layer_audit.json",
+  "actual_pair_audit": "data/pair_audit06.json",
+  "next_task_proposal": "reports/NEXT_LOCAL_TASK.md",
+  "sector06_status": "diagnosed_unaccepted",
+  "actual06_source_triangle_ids": [
+    157,
+    159,
+    160,
+    161,
+    163,
+    164,
+    165,
+    167,
+    168,
+    169,
+    171,
+    172,
+    173,
+    175,
+    176,
+    177,
+    179,
+    180,
+    181,
+    183,
+    184,
+    185,
+    187,
+    188,
+    189,
+    192,
+    193,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    206,
+    207,
+    222,
+    223,
+    224,
+    225,
+    228,
+    229,
+    234,
+    235,
+    236,
+    237,
+    239,
+    240,
+    241
+  ],
+  "model_attempts_in_batch": 0
+}

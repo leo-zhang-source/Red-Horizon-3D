@@ -1,0 +1,85 @@
+{
+  "scope": "existing actual artifacts and role conclusions; no new model/check run",
+  "files": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/reports/DELIVERY.md",
+      "sha256": "10484d1c7cc0f966ab0a3db2e0f79247e332218c3bec48fbfd1fee93aae9503e"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/reports/VISUAL_REVIEW.md",
+      "sha256": "cc4b4fa98ae9ebb58eaa7eb12f9ffbc4ddd8fa5bdf03e6a814a04c89424a3de6"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/data/build_result.json",
+      "sha256": "94a45ccedc4b47a86e157bd4e7d0acdbbe064e572e30a134a00e4903a3c9a060"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/data/reopen_check.json",
+      "sha256": "5c3cbbd550e2b03f49e9441598fdc62cf1a3685671b0d105bae06ba56ef1fcb4"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/data/module_mesh.json",
+      "sha256": "de645b19948eff541bff08e39e955f674f816359023d9d567db4fe4de74b218b"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/workfiles/carrier06_correction1.blend",
+      "sha256": "5d8cf2eb4ac3872e927a6e2437762a8efe3032258555d078fde61650aeda34a0"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/reports/DELIVERY.md",
+      "sha256": "cc2d085515e498e498b2ccb43a95ee151dc986bc4f1b2c2cce524174ca54aa34"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/data/fixed_handoff.json",
+      "sha256": "7d7f3d81425ad086c4827f90ceaa61f5a69a9f7ab30289be7dce1024141f8019"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/workfiles/carrier06_context_diagnostic.blend",
+      "sha256": "aa325e1a086d31728cd472a10da5ac92fcf7abc6210e9e5d173ba9e0479898f3"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/reports/INDEPENDENT_REVIEW.md",
+      "sha256": "dedbb977e3b92e11a3713499024386857905f0a0c0cd8c680557550a229c4354"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/data/actual_scene.json",
+      "sha256": "68968cad2fd11b23f9dc5d2246558ddd5586ce82cb8686ab2fe289e2b3055929"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/data/structure_audit.json",
+      "sha256": "0118dda33adf1ebba27280d47aefde04b6a840995a03a209f0e8cf7b81b8a4e4"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/data/contact_audit.json",
+      "sha256": "e9d001ee47831cfd318bb543b78e549f6d9872f966adc54609767eb419cd4729"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/data/all_checks_result.json",
+      "sha256": "31e1e3fd605ba4956b6c6f5a116ac34a28c1df58ca3624b3fa846be3b4a29933"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38/reports/A_STAGE_CONCLUSION.md",
+      "sha256": "518b1be739de32647bd167ae04f190af0c7cc390682aaa2466c70741bf330595"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/renders/preview/carrier06_low.png",
+      "sha256": "93765982a398be55e452920f6e1556ca13e5a0ee3fa287eb7c718ceec0d59ea7"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/renders/preview/carrier06_top.png",
+      "sha256": "120139e2e41ab863610a38d9361f30c415be7e0f2b11451a437e4d38460c5e7b"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/renders/preview/full_core.png",
+      "sha256": "0277f873206cba705f14c64f1cfded47ad703ad55d91b44718abd1a0abd884d5"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/scripts/audit_pairs.py",
+      "sha256": "fd6dcdb5c06638c861462d8f8ffc08bf34cc755376e81609de7e831b65470fc4"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/scripts/audit_pairs_unrun_diagnostic.py",
+      "sha256": "c8905f2947147f436395fd7480eb906a30ec9ea31a90f3a0ac6ab4d9f50146b3"
+    }
+  ]
+}

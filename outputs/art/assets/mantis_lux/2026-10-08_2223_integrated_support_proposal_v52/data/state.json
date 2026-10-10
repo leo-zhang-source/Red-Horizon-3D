@@ -1,0 +1,36 @@
+{
+  "assignment": "P33_INTEGRATED_SUPPORT_REVISION",
+  "role": "B_WEAPONS",
+  "stage": "fixed 2D proposal pending P/C/A",
+  "SPEC": "reports/SPEC.md",
+  "PLAN": "reports/PLAN.md",
+  "manifest": "data/scene_manifest.json",
+  "candidate": null,
+  "last_accepted_checkpoint": "unchanged",
+  "attempts": {
+    "model": 0,
+    "Blender": 0,
+    "production_numeric": 0,
+    "model_render": 0,
+    "correction_used": 2,
+    "remaining_reserved_not_authorized": 1
+  },
+  "programmatic": "document/schema/input SHA and 95/136 ledger passed; no new actual geometry validation",
+  "visual": "B viewed both final opaque 2D plates; design acceptance pending, actual visibility unverified",
+  "user_acceptance": "existing v09 design retained; B52 shape/air/Aplan not accepted",
+  "next": "freeze to P; P register; C technical/image review; A shape/air/Aplan decision",
+  "unknown": [
+    "actual target areas",
+    "full source feasibility",
+    "exact air connectivity/visibility",
+    "95 internal pair outcomes",
+    "Mask/copper/containment",
+    "continuous E1",
+    "entry",
+    "new material/light visual result"
+  ],
+  "source_candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/workfiles/main_mount_correction2.blend",
+    "sha256": "fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a"
+  }
+}

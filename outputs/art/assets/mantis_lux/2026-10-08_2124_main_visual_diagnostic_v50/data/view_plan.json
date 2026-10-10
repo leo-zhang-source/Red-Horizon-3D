@@ -1,0 +1,47 @@
+{
+  "views": [
+    {
+      "id": "main_side",
+      "location": [
+        600,
+        -780,
+        125
+      ],
+      "target": [
+        0,
+        -780,
+        125
+      ],
+      "ortho_scale": 320
+    },
+    {
+      "id": "low_aft",
+      "location": [
+        210,
+        -1080,
+        120
+      ],
+      "target": [
+        0,
+        -790,
+        104
+      ],
+      "ortho_scale": 310
+    },
+    {
+      "id": "context",
+      "existing_camera": "V06_stern"
+    }
+  ],
+  "pose": "neutral",
+  "root_setters": 0,
+  "resolution": [
+    1200,
+    825
+  ],
+  "samples": 20,
+  "engine": "CYCLES",
+  "device": "CPU",
+  "lighting": "unchanged",
+  "caption": "Frozen candidate diagnostic; continuous/internal checks incomplete; not accepted"
+}

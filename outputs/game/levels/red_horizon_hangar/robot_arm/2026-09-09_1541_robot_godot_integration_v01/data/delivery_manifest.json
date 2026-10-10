@@ -1,0 +1,27 @@
+{
+  "current_scene": "v11",
+  "external_update_during_task": true,
+  "v11_main_scene_preserved": true,
+  "project_change_against_v11": "run/main_scene only",
+  "asset_sha256": "975e79a3e6e7923710856665f8792effd2cba1d07b74c9bc3594254ee60e0eb3",
+  "main_scene_sha256": "beb00f93ddec430a59a6773c567f30cde147f2f6754471a0e12634de2adece94",
+  "files": {
+    "godot_project/robot_arm/hangar_with_robot.gd.uid": "9bb7a596a620bfc99cfcf1390d63c27aa2cd221cd71ea3a92e7a65fc7a66ffb0",
+    "godot_project/robot_arm/hangar_with_robot.tscn": "869261fec6c718e44da01b06a1345c0b658e9bc0d5c3662963423a782ccb5de7",
+    "godot_project/robot_arm/validate_integration.gd": "333e6cd03ca50d8db934fc53b4f05f3ebad4d92bae574ede3c5129cd4430fbc7",
+    "godot_project/robot_arm/README.md": "7482a45f490fb34e95ee0729cbe26f84e5e90bdca53564079f111bd19bf3fc3d",
+    "godot_project/robot_arm/robot_arm.tscn": "da6299ed47a48d1d6c2c56f2852227c998aae505365bc5188ad3653f5fe86396",
+    "godot_project/robot_arm/hangar_with_robot.gd": "51f4831c9ec79c73b7e42dafb722ced0fe43e7d4618d457dcb7295638542caa2",
+    "godot_project/robot_arm/robot_arm.gd": "9f5feb4bcdaaca0c06972fc9d9cf64f3e128a727e1d6d4a52c4a16df020bb297",
+    "godot_project/robot_arm/validate_integration.gd.uid": "93b6d4a845d07ef0662c81075ecbae1c1801266c1ca9a53b000bd10f1988f628",
+    "godot_project/robot_arm/robot_arm.gd.uid": "4077f44ac3227c136d908965c830f3024909b737121b70941c15974689f649d4"
+  },
+  "validation": {
+    "checks": 27,
+    "collision_build_ms": 314,
+    "collision_triangles": 291748,
+    "failures": [],
+    "max_blender_error_m": 2.09211452784075e-06,
+    "static_hidden": 95
+  }
+}

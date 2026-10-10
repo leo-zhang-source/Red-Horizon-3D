@@ -1,0 +1,42 @@
+{
+  "assignment": "P06_SINGLE_CARRIER_TRIAL",
+  "role": "B_CORE",
+  "status": "author_initial_trial_passed_fixed_handoff_pending_C_actual_reopen",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_0207_single_carrier_trial_plan_v06/reports/TASK_CONTRACT.md",
+    "sha256": "019697cd09a364b9bf62abc01394e1ca5ad1d2452fa38a407143b5aff0900a6d"
+  },
+  "spec_path": "reports/SPEC.md",
+  "plan_path": "reports/PLAN.md",
+  "parameters_path": "data/parameters.json",
+  "manifest_path": "data/scene_manifest.json",
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/workfiles/carrier05_t0.blend",
+    "sha256": "ddfff263629ee9fe39ca54d20e36f2cba6ef2679ed7bd4404ea68233d5ba3df4"
+  },
+  "source": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/workfiles/core_contact_a4.blend",
+    "sha256": "44cdea121e1513a8f996003796221b91357bc4a8217681fe622a25edf7307dfb"
+  },
+  "historical_visual_repairs": 3,
+  "previous_method_initial_plus_corrections": [
+    1,
+    3
+  ],
+  "new_method_attempt": 1,
+  "new_method_corrections": 0,
+  "max_corrections": 2,
+  "accepted_checkpoint": null,
+  "validation": {
+    "author": "14checks_passed_plus_exhaustive_self_intersection",
+    "visual": "4original_light_and2final_diagrams_seen_scope_limited_top_occluded",
+    "C": "pending_actual_Blender_reopen_required",
+    "user": "not_run"
+  },
+  "next_action": "P dispatches C actual reopen; no checkpoint or next object until separate release",
+  "known_issues": [
+    "Original self-BVH returned0candidate pairs; supplemented exhaustive118828pair check passed",
+    "Original local top is occluded; actual-wire and source data complement it",
+    "Inherited carrier06/base visual/optics/emission remain failed"
+  ]
+}

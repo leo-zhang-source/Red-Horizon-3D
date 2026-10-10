@@ -1,0 +1,95 @@
+{
+  "status": "planned only; no resulting scene",
+  "mapping": [
+    {
+      "physical_object_name": "B14.shield.root.1",
+      "object_asset_id": "B14.shield.root.1",
+      "logical_part_id": "B26.root.1",
+      "part_code": 1,
+      "feet": [
+        {
+          "logical_id": "B26.root.1.foot.1",
+          "foot_code": 1
+        },
+        {
+          "logical_id": "B26.root.1.foot.2",
+          "foot_code": 2
+        },
+        {
+          "logical_id": "B26.root.1.foot.3",
+          "foot_code": 3
+        },
+        {
+          "logical_id": "B26.root.1.foot.4",
+          "foot_code": 4
+        }
+      ],
+      "bridge_domain": null
+    },
+    {
+      "physical_object_name": "B14.shield.inner.1",
+      "object_asset_id": "B14.shield.inner.1",
+      "logical_part_id": "B26.inner.1",
+      "part_code": 1,
+      "feet": [
+        {
+          "logical_id": "B26.inner.1.foot.1",
+          "foot_code": 1
+        },
+        {
+          "logical_id": "B26.inner.1.foot.2",
+          "foot_code": 2
+        },
+        {
+          "logical_id": "B26.inner.1.foot.3",
+          "foot_code": 3
+        },
+        {
+          "logical_id": "B26.inner.1.foot.4",
+          "foot_code": 4
+        }
+      ],
+      "bridge_domain": {
+        "id": "B27.inner1.bridge",
+        "attribute_value": 1
+      }
+    },
+    {
+      "physical_object_name": "B14.shield.inner.1",
+      "object_asset_id": "B14.shield.inner.1",
+      "logical_part_id": "B26.inner.2",
+      "part_code": 2,
+      "feet": [
+        {
+          "logical_id": "B26.inner.2.foot.1",
+          "foot_code": 1
+        },
+        {
+          "logical_id": "B26.inner.2.foot.2",
+          "foot_code": 2
+        }
+      ],
+      "bridge_domain": null
+    },
+    {
+      "physical_object_name": "B14.shield.inner.1",
+      "object_asset_id": "B14.shield.inner.1",
+      "logical_part_id": "B26.inner.3",
+      "part_code": 3,
+      "feet": [
+        {
+          "logical_id": "B26.inner.3.foot.1",
+          "foot_code": 1
+        },
+        {
+          "logical_id": "B26.inner.3.foot.2",
+          "foot_code": 2
+        }
+      ],
+      "bridge_domain": null
+    }
+  ],
+  "expected_objects": 1959,
+  "actual_candidate": null,
+  "no_scene_saved": true
+}

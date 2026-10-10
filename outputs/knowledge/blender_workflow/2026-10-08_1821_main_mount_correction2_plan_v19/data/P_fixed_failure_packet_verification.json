@@ -1,0 +1,14 @@
+{
+  "handoff": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/fixed_handoff.json",
+    "sha256": "8f7b40be1cd40993c8d85e40c61522b8ba1afa172dc36f8c79375b6967f5a44d"
+  },
+  "files": 132,
+  "inputs": 113,
+  "verified": 245,
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/workfiles/main_mount_correction2.blend",
+    "sha256": "fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a"
+  },
+  "scope": "hash integrity only; failed motion gate remains; no model or numerical checks executed"
+}

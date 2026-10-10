@@ -1,0 +1,89 @@
+{
+  "input_count": 33,
+  "original_source_fields": "immutable",
+  "roles": [
+    {
+      "surface_role": "original_bridge_lower",
+      "id_pattern": "bridge.orig.i.lower",
+      "B40_B44_table": "references.bridge_bottom"
+    },
+    {
+      "surface_role": "original_bridge_upper",
+      "id_pattern": "bridge.orig.i.upper",
+      "B40_B44_table": "references.bridge_top"
+    },
+    {
+      "surface_role": "completion_bridge_lower",
+      "id_pattern": "bridge.completion.c.lower",
+      "B40_B44_table": "completion_targets.lower"
+    },
+    {
+      "surface_role": "completion_bridge_upper",
+      "id_pattern": "bridge.completion.c.upper",
+      "B40_B44_table": "completion_targets.upper"
+    },
+    {
+      "surface_role": "side_lower_curve",
+      "id_pattern": "bridge.side.side.j.lower_curve",
+      "B40_B44_table": "protected_boundary"
+    },
+    {
+      "surface_role": "side_upper_curve",
+      "id_pattern": "bridge.side.side.j.upper_curve",
+      "B40_B44_table": "protected_boundary"
+    },
+    {
+      "surface_role": "bridge_vertical_band",
+      "id_pattern": "bridge.side.side.j.vertical",
+      "B40_B44_table": "plate_side/bridge_side"
+    },
+    {
+      "surface_role": "original_plate_lower",
+      "id_pattern": "plate.part.k.lower",
+      "B40_B44_table": "plate_declared.lower"
+    },
+    {
+      "surface_role": "original_plate_upper",
+      "id_pattern": "plate.part.k.upper",
+      "B40_B44_table": "plate_declared.upper"
+    },
+    {
+      "surface_role": "plate_exterior_vertical",
+      "id_pattern": "plate.part.edge.vertical",
+      "B40_B44_table": "plate_side"
+    },
+    {
+      "surface_role": "internal_bridge_plate",
+      "id_pattern": "interface.bridge_plate.segment",
+      "B40_B44_table": "internal_attachment"
+    },
+    {
+      "surface_role": "foot_sole",
+      "id_pattern": "foot.f.sole",
+      "B40_B44_table": "foot_sole"
+    },
+    {
+      "surface_role": "foot_upper_attachment",
+      "id_pattern": "foot.f.upper",
+      "B40_B44_table": "foot_upper"
+    },
+    {
+      "surface_role": "foot_wall",
+      "id_pattern": "foot.f.edge.wall",
+      "B40_B44_table": "foot_side"
+    },
+    {
+      "surface_role": "plate_foot_attachment",
+      "id_pattern": "interface.plate_foot.f",
+      "B40_B44_table": "attachment_topology"
+    }
+  ],
+  "normative_documents": [
+    "reports/FULL_RULE_SPEC.md",
+    "reports/ROLE_AND_ERROR_LEDGER.md",
+    "reports/EVIDENCE_SCHEMA_AND_PSEUDOCODE.md"
+  ],
+  "prior_B41_executions": 1,
+  "prior_budget_reset": false,
+  "new_geometry_instances": 0
+}

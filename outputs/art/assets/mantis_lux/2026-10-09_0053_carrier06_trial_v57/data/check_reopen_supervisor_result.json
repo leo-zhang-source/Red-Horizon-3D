@@ -1,0 +1,13 @@
+{
+  "task_id": "P38_B57_CHECK",
+  "worker_exit_code": 0,
+  "stop_reason": null,
+  "seconds": 1.662091958,
+  "sampled_peak_group_rss_bytes": 356270080,
+  "rss_samples": 6,
+  "rss_limit_bytes": 3221225472,
+  "measurement_limit": "sampled process-group RSS; unobserved peaks cannot be certified",
+  "inner_log": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/logs/16_check_reopen_worker.log",
+  "candidate_attempt": "read_only_reopen_check_no_geometry_attempt",
+  "success": true
+}

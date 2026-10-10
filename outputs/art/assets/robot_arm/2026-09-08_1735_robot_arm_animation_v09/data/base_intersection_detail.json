@@ -1,0 +1,190 @@
+[
+  {
+    "base_pitch": 30,
+    "pair": [
+      "Robot_ArmSegment_0",
+      "Robot_RotaryBase"
+    ],
+    "intersection_points": 50,
+    "min": [
+      6.840906620025635,
+      3.5199999809265137,
+      0.9799998998641968
+    ],
+    "max": [
+      6.990583896636963,
+      3.879999876022339,
+      0.9800001382827759
+    ],
+    "max_pivot_radius": 0.19163042789283108,
+    "max_axis_offset": 0.1800000190734865
+  },
+  {
+    "base_pitch": 30,
+    "pair": [
+      "Robot_ArmSegment_0",
+      "Robot_Base_SlewRing"
+    ],
+    "intersection_points": 0
+  },
+  {
+    "base_pitch": 35,
+    "pair": [
+      "Robot_ArmSegment_0",
+      "Robot_RotaryBase"
+    ],
+    "intersection_points": 50,
+    "min": [
+      6.8332133293151855,
+      3.5199999809265137,
+      0.9799998998641968
+    ],
+    "max": [
+      6.998071670532227,
+      3.879999876022339,
+      0.9800001382827759
+    ],
+    "max_pivot_radius": 0.19907885541380113,
+    "max_axis_offset": 0.1800000190734865
+  },
+  {
+    "base_pitch": 35,
+    "pair": [
+      "Robot_ArmSegment_0",
+      "Robot_Base_SlewRing"
+    ],
+    "intersection_points": 38,
+    "min": [
+      6.924550533294678,
+      3.528236150741577,
+      0.9250000715255737
+    ],
+    "max": [
+      6.962274074554443,
+      3.8717637062072754,
+      0.9250000715255737
+    ],
+    "max_pivot_radius": 0.17876762722503803,
+    "max_axis_offset": 0.17176384925842303
+  },
+  {
+    "base_pitch": 40,
+    "pair": [
+      "Robot_ArmSegment_0",
+      "Robot_RotaryBase"
+    ],
+    "intersection_points": 50,
+    "min": [
+      6.827472686767578,
+      3.5199999809265137,
+      0.9800000190734863
+    ],
+    "max": [
+      7.008087158203125,
+      3.879999876022339,
+      0.9800001382827759
+    ],
+    "max_pivot_radius": 0.20904608258973273,
+    "max_axis_offset": 0.1800000190734865
+  },
+  {
+    "base_pitch": 40,
+    "pair": [
+      "Robot_ArmSegment_0",
+      "Robot_Base_SlewRing"
+    ],
+    "intersection_points": 48,
+    "min": [
+      6.903021335601807,
+      3.5220415592193604,
+      0.9250000715255737
+    ],
+    "max": [
+      6.968047142028809,
+      3.877958297729492,
+      0.9250000715255737
+    ],
+    "max_pivot_radius": 0.18402399630270963,
+    "max_axis_offset": 0.17795844078063983
+  },
+  {
+    "base_pitch": 45,
+    "pair": [
+      "Robot_ArmSegment_0",
+      "Robot_RotaryBase"
+    ],
+    "intersection_points": 50,
+    "min": [
+      6.822963237762451,
+      3.5199999809265137,
+      0.9799998998641968
+    ],
+    "max": [
+      7.021281719207764,
+      3.879999876022339,
+      0.9800000190734863
+    ],
+    "max_pivot_radius": 0.2221837043813172,
+    "max_axis_offset": 0.1800000190734865
+  },
+  {
+    "base_pitch": 45,
+    "pair": [
+      "Robot_ArmSegment_0",
+      "Robot_Base_SlewRing"
+    ],
+    "intersection_points": 50,
+    "min": [
+      6.886111259460449,
+      3.5199999809265137,
+      0.9249999523162842
+    ],
+    "max": [
+      6.9733781814575195,
+      3.879999876022339,
+      0.9250001907348633
+    ],
+    "max_pivot_radius": 0.18890474043304545,
+    "max_axis_offset": 0.1800000190734865
+  },
+  {
+    "base_pitch": 50,
+    "pair": [
+      "Robot_ArmSegment_0",
+      "Robot_RotaryBase"
+    ],
+    "intersection_points": 50,
+    "min": [
+      6.819277286529541,
+      3.5199999809265137,
+      0.9799999594688416
+    ],
+    "max": [
+      7.0386271476745605,
+      3.879999876022339,
+      0.9800001978874207
+    ],
+    "max_pivot_radius": 0.23946380696121392,
+    "max_axis_offset": 0.1800000190734865
+  },
+  {
+    "base_pitch": 50,
+    "pair": [
+      "Robot_ArmSegment_0",
+      "Robot_Base_SlewRing"
+    ],
+    "intersection_points": 50,
+    "min": [
+      6.872288227081299,
+      3.5199999809265137,
+      0.9249999523162842
+    ],
+    "max": [
+      6.981564044952393,
+      3.879999876022339,
+      0.9250001907348633
+    ],
+    "max_pivot_radius": 0.19644462754334502,
+    "max_axis_offset": 0.1800000190734865
+  }
+]

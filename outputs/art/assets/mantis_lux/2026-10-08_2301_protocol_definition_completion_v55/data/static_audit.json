@@ -1,0 +1,862 @@
+{
+  "fixed_refs": [
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2048_bridge_common_representation_decision_v24/reports/DECISION.md",
+      "sha256": "fb396b4f4172e7571ac475dc16e90fdcd3dcb405f84867e177381d7dc0a7e612"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2114_c_bridge_four_definitions_review_v01/reports/INDEPENDENT_FOUR_DEFINITION_REVIEW.md",
+      "sha256": "2f1d0a533392544d9b37e1545a0044f2e373d6825467aaf7f02b816be9072fd0"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2114_c_bridge_four_definitions_review_v01/data/static_definition_audit.json",
+      "sha256": "77a9ca79d4f915a7ff72929237755ef44b72263491fc63d268b581ae7ca92e24"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2048_bridge_rule_precision_v46/data/fixed_handoff.json",
+      "sha256": "30e035cbd3175a176a57d9988683a80f4ca8933e60e922147bf1c1aa6a78c584"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2048_bridge_rule_precision_v46/reports/FULL_RULE_SPEC.md",
+      "sha256": "06aaa9bbdb0254c5a6ec9218d95dc042daa0acc56920cf88cf00d9cf28265609"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2048_bridge_rule_precision_v46/data/evidence_schema.json",
+      "sha256": "9e75ddf918133c4441a51ba1ce35fbea504a2aed848e5a4a368a73bcf79ef1a1"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1852_shield_contract_completion_v40/reports/IMPLEMENTATION_CONTRACT_DRAFT.md",
+      "sha256": "15a50c76f282e0b8dc7963f06c43827e9ccd49da2ec5e05cce9b2d93cbd29d6c"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_1921_shield_finite_execution_plan_v22/reports/TASK_CONTRACT.md",
+      "sha256": "472e6346cb76d84124ab0da44002a39de313ccbc930f977acfc07222644c05e7"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1921_shield_finite_execution_v41/data/final_handoff.json",
+      "sha256": "882fcc94776735bdaaefe7cf855cf125a92cb1e23af47c612a2d51033defbd88"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2233_evidence_protocol_revision_plan_v34/reports/A_DIRECTION.md",
+      "sha256": "0e25e71548e361d092054698d545bd6cc5d6256fafbe2bb763d788ecbe6a5112"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2118_bridge_coherent_numeric_plan_v29/reports/TASK_CONTRACT.md",
+      "sha256": "49ca1539a754204249fc0c4e3576acc4b3ab62f002b7ebcd6ae8b4f3e1828c60"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2118_bridge_coherent_numeric_plan_v29/reports/P_C_TO_A_RESOURCE_STOP_HANDOFF.md",
+      "sha256": "f78eb7c4d0d3529a5cb51a4521b394e45e1a0a356c9b81234c9d7db61d8515e0"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2118_bridge_coherent_numeric_plan_v29/reports/P_POSTRUN_CLOCK_LIMITATION.md",
+      "sha256": "d2869cbe375b4a360a6db2e2735166a9f4c5a4078f44e9e8e6c17e21a7aaf24d"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/data/final_handoff_r2.json",
+      "sha256": "e0e75555f270bfcde751a9c9f8066b88a0b4442b2d497c5586e7be1b6991103a"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/reports/RESULT_R2.md",
+      "sha256": "e38cb3b4291ce6e1358c9a423c353ddcd543a16ef8ca361a689f967157275410"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/data/registration_request.json",
+      "sha256": "605884723e3f7ad99f191d8acd9b9bfc1f631c9810686f3e187ea39237da533f"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2221_c_b48_r2_resource_stop_review_v01/reports/B48_R2_RESOURCE_STOP_REVIEW.md",
+      "sha256": "f7330658a2eb3eb7a0e6ece219fa74dbd590e6345e1bfe504cb493aa0dbeb3a1"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2221_c_b48_r2_resource_stop_review_v01/data/bindings_and_receipts.json",
+      "sha256": "bd2afea7b0c3b5d96eba77563419a6bc771eda7d49545633ba120c0fe5ad6934"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2221_c_b48_r2_resource_stop_review_v01/data/jsonl_prefix_audit.json",
+      "sha256": "fe9a299e137626930f8a45d84c9790fbd962e94f958d37195c18e0a8684af105"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2221_c_b48_r2_resource_stop_review_v01/data/clock_resource_audit.json",
+      "sha256": "ce066fb8c37eb25302c3777e1cce83f13c0346c799f70ba65bec8404d153d640"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2301_protocol_definition_completion_plan_v36/reports/A_TECHNICAL_REVISION_DIRECTION.md",
+      "sha256": "83b3cb5c138eb8f6bce0063a840d95fb96ce950dd852d4082c5b22096f0654cc"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2233_evidence_protocol_revision_plan_v34/reports/TASK_CONTRACT.md",
+      "sha256": "ffb4988c22b5b793db5e23b950f643872af364a0e0019569c29711a46633ec3a"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2233_evidence_protocol_revision_plan_v34/reports/P_C_B53_TO_A_DECISION_HANDOFF.md",
+      "sha256": "f3ba95aa79c4360046f09fd8cd036c144fc91941b6a87f2ba2a798e374382578"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2233_evidence_protocol_revision_plan_v34/data/inherited_limits.json",
+      "sha256": "e95fdcf184cc35b88db7a4b90529288ff8d20192ef1812a3811f34a969b871f0"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2233_evidence_protocol_proposal_v53/data/fixed_handoff.json",
+      "sha256": "446efd77e86d0fdc6dec02e11d196f55fcb0a3003a6abdd3faa96d28bbaec79b"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2251_c_b53_evidence_protocol_review_v01/reports/B53_PROTOCOL_REVIEW.md",
+      "sha256": "a6ccbc6f5a39c6d63a799489b4c9bc8ed1440457d361e9e0bb9181ca0b2d1d01"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2251_c_b53_evidence_protocol_review_v01/data/static_audit.json",
+      "sha256": "7f21f2ccf06f71c929dcf4e4864b58e0e5976ae4e25932650eaa3c7321828ce6"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2251_c_b53_evidence_protocol_review_v01/data/literal_counterexamples.json",
+      "sha256": "b7b53e5dcc4fbd021ae91b02bd13d2a04f7e1433486b923e47d3059d7892815e"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2251_c_b53_evidence_protocol_review_v01/data/assessment.json",
+      "sha256": "6a6ac9acae9d3ab8a7b6375db30b39d42a1ea6d41b86b03bd981d8c85bd76b15"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2233_evidence_protocol_proposal_v53/reports/PROPOSAL.md",
+      "sha256": "be9d32ee8e92ca400eef989dad34ec97abe8902a2a7e590c3ed02245180b3189"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2233_evidence_protocol_proposal_v53/reports/SCHEMA.md",
+      "sha256": "3e4d6e68bb10d47a757ead5fbb5b3b092cb1ddde47a8c8366d5d3be02f45296e"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2233_evidence_protocol_proposal_v53/reports/BUDGET.md",
+      "sha256": "285d0845b0054005ce5614f9896bda8826a2f9a684381191cc02152a5392ec59"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2233_evidence_protocol_proposal_v53/reports/STATE_PROTOCOL.md",
+      "sha256": "172419d94f92c40561079e0e0252898af3ea7f312172f161eb4cf9afec92f5a8"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2233_evidence_protocol_proposal_v53/reports/VALIDATION.md",
+      "sha256": "17cfdbe2d421fc2bf8bfbefb8f6be1ac44c1eb29355f4d7c07849848d4ef4ec8"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2233_evidence_protocol_proposal_v53/data/schema.json",
+      "sha256": "02955c2567d3ed1b1d83997699b147ca7d257d74d94c460a22c422adff6c86a6"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2233_evidence_protocol_proposal_v53/data/budget_ledger.json",
+      "sha256": "e75437df1dcf3c300e69c469dc0c2ae543b91d22ebde6b3171fb0d6d046427b6"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2233_evidence_protocol_proposal_v53/data/validation_matrix.json",
+      "sha256": "0ac3ce33c8c2037e2027793af67f9ce6763477eb6737283cd3b114b27f1219ab"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2233_evidence_protocol_proposal_v53/data/static_audit.json",
+      "sha256": "9fc65c1e0497e0cee7b29d46a944da8dff875ee7bbc6c3146b83966cdf473a11"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2301_protocol_definition_completion_plan_v36/reports/TASK_CONTRACT.md",
+      "sha256": "275a2c67e50eea4f3be16d0c0143124183b3442bf74486e6d1999708f29c0699"
+    }
+  ],
+  "verified_fixed_refs": 39,
+  "source_refs": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/atlas.py",
+      "sha256": "634be2c6c7d73dacdd58a7421c3703b971a9af7d33a362aabab325234f045348"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/check_coherent.py",
+      "sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/check_fields.py",
+      "sha256": "40b5d1e746935e46288e6ef9f8e2b9183c10a41e20a8cb6aa8e5bdf1a4ae1565"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/check_representation.py",
+      "sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/coherent_bridge.py",
+      "sha256": "3804dbceb2dd105615a14acd4e6cdbea126a5a9e7765cf426a3fa0109fcc067f"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/completion_gates.py",
+      "sha256": "c24de5c25b0b87c128e2a604f8efdc44d18b2a274021c1f3bed96411d06e3efe"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/evidence.py",
+      "sha256": "61af8c48af6b32adde044cc5d3aa134eb10f73af06bd833986a424f2f12af95e"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/exact_math.py",
+      "sha256": "59f26e18185cb6a5bf1e6495cfa313854558d23d8a6db3cc23e8a43dbdabbaff"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/planar.py",
+      "sha256": "c61c96d805583047cffce09c125989d401b810b4132ca30358745ba09e3b08cf"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/prepare_metadata.py",
+      "sha256": "d729973d83fdeeddf1173b83cec4c70c18fe6e15667d9e91505dfdf65bbd185d"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/prepare_r2_metadata.py",
+      "sha256": "0603a0e2a47fd64f05b75439d132eb89b9f6571bcff0025761718920cc275b7a"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/prepare_registration.py",
+      "sha256": "80650f9b8179f36a10c0639ec4a63558a4fe1571fec0a63502a70740594729ac"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/qualify.py",
+      "sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/represent.py",
+      "sha256": "b8588191ccf75172530fca0f286b4df649c04a1500d9fb7ed82b50be8acd4777"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/revision_controls.py",
+      "sha256": "644fcabad73336d9c13c9bdab4ac0d08bf21d247075b0991740df365771d6f6e"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/run_bounded.py",
+      "sha256": "29b0b739edf61de744c31588971f6d19114a70cf0386b60ee83c94f5063ddda4"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/set_containment.py",
+      "sha256": "3e18eb9b58e1a0395f61d7506786c0208c6be8c5df18bf435bf67236452dcbaa"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/synthetic_controls.py",
+      "sha256": "8ca91022915df132f85051d6db12379ccaf8e520944b9479f3d548ba142fc40a"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/verify_registration.py",
+      "sha256": "cbad48837c5e45f607607b55ad0737124d58fcbf1a74a5e9bf6cbf22298af75a"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/worker.py",
+      "sha256": "dfaf0dedefbce1cae9cbee8017b6270d0ba512f22a0440f6e97e3629d1e61ed8"
+    }
+  ],
+  "direct_emit_sites": [
+    {
+      "table": "arrangement_steps",
+      "site": "atlas.py:22",
+      "function": "split_domains",
+      "script_sha256": "634be2c6c7d73dacdd58a7421c3703b971a9af7d33a362aabab325234f045348",
+      "expression": "E.emit('arrangement_steps',{'constraint_id':cid,'old':poly,'new':pieces,'line':line})"
+    },
+    {
+      "table": "highest_splits",
+      "site": "atlas.py:39",
+      "function": "highest_split",
+      "script_sha256": "634be2c6c7d73dacdd58a7421c3703b971a9af7d33a362aabab325234f045348",
+      "expression": "E.emit('highest_splits',{'left':a['id'],'right':b['id'],'old':p,'new':cc,'difference':diff})"
+    },
+    {
+      "table": "role_mapping",
+      "site": "check_coherent.py:68",
+      "function": "error",
+      "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+      "expression": "E.emit('role_mapping',{'id':mid,'surface_role':role,'derived_from':rid,'reference_parameter_domain':domain,'reference_S':S,'candidate_G':G,'K_star_mapping':ks,'K_sim_mapping':sim,'actual_storage_basis_ids':ids,'weights':lams,'whole_domain_partition_piece':domain,'whole_boundary':list(edges(domain)) if len(domain)>2 else domain,'geometry_error_id':mid+'.'+rid,'exterior_or_internal':'internal' if face in R.virtual or face.get('internal') else 'exterior','extra':extra})"
+    },
+    {
+      "table": "geometry_error",
+      "site": "check_coherent.py:69",
+      "function": "error",
+      "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+      "expression": "E.emit('geometry_error',{'id':mid+'.'+rid,'role_id':mid,'S_values':S,'G_values':G,'K_star_values':ks,'G_minus_S':[sub(a,b) for a,b in zip(G,S)],'K_star_minus_G':[sub(a,b) for a,b in zip(ks,G)],'bernstein_vectors_Kstar_minus_S':d,'exact_norm_bound':upper_sqrt(max(dot(x,x) for x in d)),'same_cumulative_budget':True,'all_XYZ':True})"
+    },
+    {
+      "table": "role_inventory_result",
+      "site": "check_coherent.py:323",
+      "function": "finish",
+      "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+      "expression": "self.E.emit('role_inventory_result',{'counts':dict(self.role_counts),'completion_roles_not_applicable_only_if_Q_empty':not self.B.completions,'reference_labels_never_replaced':True})"
+    },
+    {
+      "table": "independent_Q_certificate",
+      "site": "check_coherent.py:50",
+      "function": "preflight",
+      "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+      "expression": "E.emit('independent_Q_certificate',{'id':q['id'],'old_positive_overlap':False,'inside_L':True,'boundary_membership_separate':True})"
+    },
+    {
+      "table": "independent_original_edge_semantics",
+      "site": "check_coherent.py:59",
+      "function": "preflight",
+      "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+      "expression": "E.emit('independent_original_edge_semantics',{'id':er['id'],'left':left,'right':right,'expected_class':expected,'side_probe_rule':'exact open halfedge side with half minimum positive intersection with all original support lines','derived_from_original_inputs_not_K':True})"
+    },
+    {
+      "table": "edge_classification_v2",
+      "site": "check_coherent.py:170",
+      "function": "edge_classification",
+      "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+      "expression": "E.emit('edge_classification_v2',rec)"
+    },
+    {
+      "table": "volume_side_occupancy",
+      "site": "check_coherent.py:318",
+      "function": "internal_volume",
+      "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+      "expression": "E.emit('volume_side_occupancy',{'id':a['id'],'surface_role':a['role'],'actual_storage_basis_ids':a.get('actual_storage_basis_ids',a.get('vertex_ids')),'weights':a.get('weights','identity_boundary_vertices'),'simulated_triangle':xyz,'whole_boundary':boundary,'centroid':m,'inside_crossings':crossings,'proof':'nondegenerate connected triangle interior, no shell contact except approved boundary, interior sample strictly inside a closed component; hence entire open interface inside, with volume on both sides','no_exterior_face_created':True})"
+    },
+    {
+      "table": "exterior_band_actual_support",
+      "site": "check_coherent.py:338",
+      "function": "exterior_band_support",
+      "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+      "expression": "E.emit('exterior_band_actual_support',{'id':record['id']+'.'+stage,'domain':domain,'actual_face_partition':pieces,'stage':stage,'exterior_not_virtual_internal':True})"
+    },
+    {
+      "table": "independent_h_partition_pairs",
+      "site": "check_coherent.py:33",
+      "function": "preflight",
+      "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+      "expression": "E.emit('independent_h_partition_pairs',r)"
+    },
+    {
+      "table": "role_partition_pairs",
+      "site": "check_coherent.py:100",
+      "function": "partition",
+      "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+      "expression": "E.emit('role_partition_pairs',dict(r,role=tag))"
+    },
+    {
+      "table": "thickness_pair",
+      "site": "check_coherent.py:214",
+      "function": "side_roles",
+      "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+      "expression": "E.emit('thickness_pair',{'id':seg['id']+'.'+str(s0),'paired_domain':[s0,s1],'nominal_vector':[0,0,3],'ideal_vectors':[sub(u[0],l[0]) for l,u in zip(lows,ups)],'actual_vectors':[sub(self.interpolate_chain(hi,s,True)[0],self.interpolate_chain(lo,s,True)[0]) for s in (s0,s1)],'independent_thickness_budget':None})"
+    },
+    {
+      "table": "thickness_pair",
+      "site": "check_coherent.py:275",
+      "function": "paired_faces",
+      "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+      "expression": "E.emit('thickness_pair',{'id':tag+'.'+a['id']+'.'+b['id'],'domain':q,'upper_id':a['id'],'lower_id':b['id'],'nominal_vector':[0,0,thickness],'ideal_identity':True,'actual_difference_vectors':actual,'actual_residuals':[sub(tuple(x),(0,0,thickness)) for x in actual],'actual_exact_nominal':all(tuple(x)==(0,0,thickness) for x in actual),'separate_tolerance':None})"
+    },
+    {
+      "table": "internal_shell_intersection_subset",
+      "site": "check_coherent.py:316",
+      "function": "internal_volume",
+      "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+      "expression": "E.emit('internal_shell_intersection_subset',dict(subset,internal_id=a['id'],face_id=f['id']))"
+    },
+    {
+      "table": "edge_classification_v2",
+      "site": "check_coherent.py:153",
+      "function": "edge_classification",
+      "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+      "expression": "E.emit('edge_classification_v2',rec)"
+    },
+    {
+      "table": "role_mapping",
+      "site": "check_coherent.py:202",
+      "function": "side_roles",
+      "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+      "expression": "E.emit('role_mapping',{'surface_role':role,'derived_from':seg['id'],'full_interval_piece':[s0,s1],'reference_S':original,'candidate_G':G,'K_star_mapping':star,'K_sim_mapping':stored,'actual_storage_basis_ids':ids,'weights':[w for p,w in values],'closed_endpoints_both_kept':True})"
+    },
+    {
+      "table": "role_mapping",
+      "site": "check_coherent.py:206",
+      "function": "side_roles",
+      "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+      "expression": "E.emit('role_mapping',record)"
+    },
+    {
+      "table": "edge_classification_v2",
+      "site": "check_coherent.py:232",
+      "function": "auxiliary_curves",
+      "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+      "expression": "E.emit('edge_classification_v2',rec)"
+    },
+    {
+      "table": "bridge_plate_original_interface_errors",
+      "site": "check_coherent.py:211",
+      "function": "side_roles",
+      "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+      "expression": "E.emit('bridge_plate_original_interface_errors',{'id':rid+'.'+ref['id'],'original_reference_id':ref['id'],'reference_S':S,'K_star_mapping':xyz,'domain':[uv[k] for k in inds]})"
+    },
+    {
+      "table": "edge_classification_v2",
+      "site": "check_fields.py:55",
+      "function": "check",
+      "script_sha256": "40b5d1e746935e46288e6ef9f8e2b9183c10a41e20a8cb6aa8e5bdf1a4ae1565",
+      "expression": "E.emit('edge_classification_v2',rec)"
+    },
+    {
+      "table": "expected_plate_interfaces",
+      "site": "check_fields.py:30",
+      "function": "derive",
+      "script_sha256": "40b5d1e746935e46288e6ef9f8e2b9183c10a41e20a8cb6aa8e5bdf1a4ae1565",
+      "expression": "E.emit('expected_plate_interfaces',rec)"
+    },
+    {
+      "table": "partitions",
+      "site": "check_representation.py:19",
+      "function": "partitions",
+      "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+      "expression": "E.emit('partitions',{'id':f['id']+'.uv_partition','kind':'face_uv','owner_id':f['id'],'member_ids':[m['id'] for m in maps],'sum_area':total,'expected_area':Q(1,2),'no_overlap':'complete exact pair tree','inside_standard_triangle':'every mapped vertex nonnegative barycentric','inverse_cover':'closed finite union of nonoverlapping triangles inside simplex with same exact area'})"
+    },
+    {
+      "table": "halfedges",
+      "site": "check_representation.py:34",
+      "function": "topology",
+      "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+      "expression": "E.emit('halfedges',{'id':'edge.%d.%d'%e,'edge':e,'incident':v})"
+    },
+    {
+      "table": "vertex_links",
+      "site": "check_representation.py:48",
+      "function": "topology",
+      "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+      "expression": "E.emit('vertex_links',{'vertex_id':v,'link_edges':[[a,b] for a,q in link.items() for b in q if a<b],'connected':True})"
+    },
+    {
+      "table": "topology",
+      "site": "check_representation.py:58",
+      "function": "topology",
+      "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+      "expression": "E.emit('topology',{'id':'component.%d'%len(components),'part_ids':sorted(parts),'face_ids':sorted(comp),'V':len(vs),'E':len(es),'F':len(comp),'euler':2,'genus':0,'volume':vol,'expected_M_spec_sha256':R.expected_sha})"
+    },
+    {
+      "table": "reference_coverage",
+      "site": "check_representation.py:175",
+      "function": "reference_completeness",
+      "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+      "expression": "E.emit('reference_coverage',{'id':rid+'.coverage','reference_id':rid,'derived_from':ref['derived_from'],'surface_role':ref['surface_role'],'expected_active_area':expected,'external_mapping_ids':[m['id'] for m in maps],'internal_attachment_ids':[a['id'] for a in attachments],'actual_active_area':actual,'bridge_priority_applied':ref['kind']=='plate_declared' and ref['part_id']=='B26.inner.1'})"
+    },
+    {
+      "table": "bridge_correspondence",
+      "site": "check_representation.py:177",
+      "function": "reference_completeness",
+      "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+      "expression": "E.emit('bridge_correspondence',{'id':'bridge.%04d'%s['id'],'original_surface_id':s['id'],'reference_ids':[lower,upper],'mapping_ids':[m['id'] for m in R.maps if lower in m['reference_ids'] or upper in m['reference_ids']],'target_nominal_thickness':Q(3),'component_id':'B26.inner.1'})"
+    },
+    {
+      "table": "edge_maps",
+      "site": "check_representation.py:186",
+      "function": "edge_correspondence",
+      "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+      "expression": "E.emit('edge_maps',{'id':'edge.%d.%d'%key,'interval':[Q(0),Q(1)],'sides':sides,'shared_storage_ids':[a,b],'ideal_coefficients':[v['V_star'],sub(w['V_star'],v['V_star'])],'simulated_coefficients':[v['V32_Q'],sub(w['V32_Q'],v['V32_Q'])],'evaluated_coefficients':None,'actual_status':'unverified'})"
+    },
+    {
+      "table": "protected_ring_correspondence",
+      "site": "check_representation.py:205",
+      "function": "edge_correspondence",
+      "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+      "expression": "E.emit('protected_ring_correspondence',{'id':rid,'part_id':pid,'layer':layer,'original_endpoints':[a,b],'ordered_chain':chain,'full_interval':[Q(0),Q(1)]})"
+    },
+    {
+      "table": "whole_foot_minimum_distance",
+      "site": "check_representation.py:231",
+      "function": "minimum_distances",
+      "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+      "expression": "E.emit('whole_foot_minimum_distance',{'foot_id':fid,'minimum_squared':best,'witness':best_record,'meaning':'global minimum only; full bearing proved separately'})"
+    },
+    {
+      "table": "attachment_topology",
+      "site": "check_representation.py:24",
+      "function": "partitions",
+      "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+      "expression": "E.emit('attachment_topology',{'id':foot['id']+'.attachment_topology','foot_id':foot['id'],'domain':ring(foot['polygon_xy']),'attachment_ids':[a['id'] for a in attached],'area':actual,'boundary_edges':list(edges(ring(foot['polygon_xy']))),'foot_wall_faces':[f['id'] for f in R.faces if f['role']=='foot_side' and any(k.startswith(foot['id']+'.') for k in f['references'])],'plate_cutout_boundary':'same lower layer vertex IDs, complete halfedge test','exterior_face_ids_for_internal_area':[]})"
+    },
+    {
+      "table": "K_pair_coverage",
+      "site": "check_representation.py:68",
+      "function": "intersections",
+      "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+      "expression": "E.emit('K_pair_coverage',r)"
+    },
+    {
+      "table": "K_source_pair_coverage",
+      "site": "check_representation.py:74",
+      "function": "intersections",
+      "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+      "expression": "E.emit('K_source_pair_coverage',r)"
+    },
+    {
+      "table": "containment",
+      "site": "check_representation.py:91",
+      "function": "containment",
+      "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+      "expression": "E.emit('containment',{'point_component':i,'against_component':j,'point':p,'direction':direction,'crossings':crossings,'classification':'outside' if len(crossings)%2==0 else 'inside'})"
+    },
+    {
+      "table": "bridge_side_correspondence",
+      "site": "check_representation.py:218",
+      "function": "edge_correspondence",
+      "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+      "expression": "E.emit('bridge_side_correspondence',{'id':'bridge.'+side+'.%04d'%si,'original_side_segment':s,'ordered_edge_segments':segments,'full_interval':[Q(0),Q(1)]})"
+    },
+    {
+      "table": "partition_pairs",
+      "site": "check_representation.py:18",
+      "function": "partitions",
+      "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+      "expression": "E.emit('partition_pairs',dict(r,face_id=f['id']))"
+    },
+    {
+      "table": "contact_regions",
+      "site": "check_representation.py:140",
+      "function": "physical",
+      "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+      "expression": "E.emit('contact_regions',{'id':f['id']+'.'+r['id'],'face_id':f['id'],'source_id':r['id'],'domain':domain,'gap_values':gaps,'minimum':min(gaps),'maximum':max(gaps),'within_002_subdomain':near,'target_sole_offset':Q(1,200),'stage':'simulated'})"
+    },
+    {
+      "table": "minimum_distance_pairs",
+      "site": "check_representation.py:229",
+      "function": "minimum_distances",
+      "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+      "expression": "E.emit('minimum_distance_pairs',rec)"
+    },
+    {
+      "table": "minimum_distance_pairs",
+      "site": "check_representation.py:228",
+      "function": "minimum_distances",
+      "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+      "expression": "E.emit('minimum_distance_pairs',{'foot_id':fid,'face_id':face['id'],'source_id':r['id'],'excluded_lower_bound_squared':lower,'current_best_squared':best})"
+    },
+    {
+      "table": "fixed_K_region_definition",
+      "site": "coherent_bridge.py:132",
+      "function": "make_regions",
+      "script_sha256": "3804dbceb2dd105615a14acd4e6cdbea126a5a9e7765cf426a3fa0109fcc067f",
+      "expression": "E.emit('fixed_K_region_definition',{'method':'maximal_patch_components_across_nonprotected_edges_then_boundary_only_retriangulation_with_W_lift','patch_regions':self.region_of_patch,'no_alternate':True})"
+    },
+    {
+      "table": "parameter_chart",
+      "site": "coherent_bridge.py:29",
+      "function": "construct",
+      "script_sha256": "3804dbceb2dd105615a14acd4e6cdbea126a5a9e7765cf426a3fa0109fcc067f",
+      "expression": "E.emit('parameter_chart',chart)"
+    },
+    {
+      "table": "structural_node",
+      "site": "coherent_bridge.py:64",
+      "function": "construct",
+      "script_sha256": "3804dbceb2dd105615a14acd4e6cdbea126a5a9e7765cf426a3fa0109fcc067f",
+      "expression": "E.emit('structural_node',{'node_key':u,'all_source_keys':provenance,'auxiliary_arrangement_sources':sorted(self.nodes[u]),'closed_U_container_ids':self.node_sources[u],'all_original_Z_values':[(s['id'],height(s['b'],u)) for s in owners],'selected_min_integer_id':owners[0]['id'],'h_exact':self.h[u]})"
+    },
+    {
+      "table": "original_edge_classification",
+      "site": "coherent_bridge.py:115",
+      "function": "classify_original_edges",
+      "script_sha256": "3804dbceb2dd105615a14acd4e6cdbea126a5a9e7765cf426a3fa0109fcc067f",
+      "expression": "E.emit('original_edge_classification',rec)"
+    },
+    {
+      "table": "side_chain",
+      "site": "coherent_bridge.py:44",
+      "function": "construct",
+      "script_sha256": "3804dbceb2dd105615a14acd4e6cdbea126a5a9e7765cf426a3fa0109fcc067f",
+      "expression": "E.emit('side_chain',rec)"
+    },
+    {
+      "table": "world_chart",
+      "site": "coherent_bridge.py:79",
+      "function": "construct",
+      "script_sha256": "3804dbceb2dd105615a14acd4e6cdbea126a5a9e7765cf426a3fa0109fcc067f",
+      "expression": "E.emit('world_chart',patch)"
+    },
+    {
+      "table": "completion_target",
+      "site": "coherent_bridge.py:146",
+      "function": "find_completion",
+      "script_sha256": "3804dbceb2dd105615a14acd4e6cdbea126a5a9e7765cf426a3fa0109fcc067f",
+      "expression": "E.emit('completion_target',rec)"
+    },
+    {
+      "table": "Q_boundary_strata",
+      "site": "coherent_bridge.py:163",
+      "function": "find_completion",
+      "script_sha256": "3804dbceb2dd105615a14acd4e6cdbea126a5a9e7765cf426a3fa0109fcc067f",
+      "expression": "E.emit('Q_boundary_strata',{'dimension':0,'point':p,'old_closed_owners':owners,'new_target_required':not owners,'boundary_source':sid})"
+    },
+    {
+      "table": "Q_boundary_strata",
+      "site": "coherent_bridge.py:165",
+      "function": "find_completion",
+      "script_sha256": "3804dbceb2dd105615a14acd4e6cdbea126a5a9e7765cf426a3fa0109fcc067f",
+      "expression": "E.emit('Q_boundary_strata',{'dimension':1,'edge':[u,v],'old_closed_owners':owners,'new_target_required':not owners,'boundary_source':sid})"
+    },
+    {
+      "table": "references",
+      "site": "coherent_bridge.py:170",
+      "function": "install_references",
+      "script_sha256": "3804dbceb2dd105615a14acd4e6cdbea126a5a9e7765cf426a3fa0109fcc067f",
+      "expression": "self.E.emit('references',rec)"
+    },
+    {
+      "table": "parameter_support_edges",
+      "site": "planar.py:57",
+      "function": "arrange",
+      "script_sha256": "c61c96d805583047cffce09c125989d401b810b4132ca30358745ba09e3b08cf",
+      "expression": "E.emit('parameter_support_edges',{'id':sid,'endpoints':[a,b],'ordered_nodes':seq})"
+    },
+    {
+      "table": "ear_hole_connections",
+      "site": "planar.py:109",
+      "function": "strict_ears",
+      "script_sha256": "c61c96d805583047cffce09c125989d401b810b4132ca30358745ba09e3b08cf",
+      "expression": "E.emit('ear_hole_connections',{'atom':atom_id,'hole':ri,'selected_key':key,'candidate_keys':[x[0] for x in sorted(choices)]})"
+    },
+    {
+      "table": "ear_collinear_removal",
+      "site": "planar.py:118",
+      "function": "strict_ears",
+      "script_sha256": "c61c96d805583047cffce09c125989d401b810b4132ca30358745ba09e3b08cf",
+      "expression": "E.emit('ear_collinear_removal',{'atom':atom_id,'occurrence':walk[i],'retained_in_edge_ledger':True})"
+    },
+    {
+      "table": "h_ear_sequence",
+      "site": "planar.py:135",
+      "function": "strict_ears",
+      "script_sha256": "c61c96d805583047cffce09c125989d401b810b4132ca30358745ba09e3b08cf",
+      "expression": "E.emit('h_ear_sequence',{'atom':atom_id,'selected_key':key,'valid_keys':[x[0] for x in sorted(choices)],'rejections':rejections,'triangle':t})"
+    },
+    {
+      "table": "parameter_segment_pair_coverage",
+      "site": "planar.py:43",
+      "function": "arrange",
+      "script_sha256": "c61c96d805583047cffce09c125989d401b810b4132ca30358745ba09e3b08cf",
+      "expression": "E.emit('parameter_segment_pair_coverage',r)"
+    },
+    {
+      "table": "parameter_zero_strata",
+      "site": "planar.py:68",
+      "function": "arrange",
+      "script_sha256": "c61c96d805583047cffce09c125989d401b810b4132ca30358745ba09e3b08cf",
+      "expression": "E.emit('parameter_zero_strata',{'cycle':cycle,'dimension':'line_or_point','sources':[sorted(edge_sources.get(tuple(sorted((a,b))),[])) for a,b in edges(cycle)]})"
+    },
+    {
+      "table": "source_sheet_connectivity",
+      "site": "qualify.py:26",
+      "function": "load_inventory",
+      "script_sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2",
+      "expression": "E.emit('source_sheet_connectivity',{'id':'original_sheets','triangles':[{'id':r['id'],'sheet_id':r['sheet_id']} for r in raw],'rule':'same source object plus transitive exact shared 3D edge; no proximity merge'})"
+    },
+    {
+      "table": "atlas_domain_partition",
+      "site": "qualify.py:89",
+      "function": "qualify_part",
+      "script_sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2",
+      "expression": "E.emit('atlas_domain_partition',{'id':pid+'.atlas_partition','domain':domain,'cell_ids':[c['id'] for c in qualified],'boundary_constraint_ids':[b[0] for b in boundaries],'proof':'initial exact ear triangulation plus recorded convex halfplane splits; every split preserves both closed halves and positive interiors without overlap'})"
+    },
+    {
+      "table": "bridge_plane_audit",
+      "site": "qualify.py:42",
+      "function": "load_inventory",
+      "script_sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2",
+      "expression": "E.emit('bridge_plane_audit',{'id':'bridge.audit.%04d'%s['id'],'surface':s['id'],'bottom_vertices':v,'priority_field':pl,'stored_plane':stored,'residuals':residual,'extrema':[min(residual),max(residual)]})"
+    },
+    {
+      "table": "boundary_highest",
+      "site": "qualify.py:114",
+      "function": "closed_boundary_sources",
+      "script_sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2",
+      "expression": "E.emit('boundary_highest',{'cell_id':cell['id'],'point':p,'highest_z':hi,'highest_ids':ids,'all_covering_heights':heights,'interior_H_at_point':height(cell['highest_field'],p)})"
+    },
+    {
+      "table": "original_sources",
+      "site": "qualify.py:14",
+      "function": "load_inventory",
+      "script_sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2",
+      "expression": "E.emit('original_sources',dict(rec,vertex_indices=t['vertex_indices'],vertices_binary64_hex=[[bithex(x,64) for x in p] for p in v],vertices_Q=v,z_interval=[min(p[2] for p in v),max(p[2] for p in v)]))"
+    },
+    {
+      "table": "declared_sources",
+      "site": "qualify.py:33",
+      "function": "load_inventory",
+      "script_sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2",
+      "expression": "E.emit('declared_sources',{'id':base,'part_id':p['id'],'source':s['source'],'plane':tuple(Q(x) for x in s['plane']),'domain':s['polygon'],'derived_ids':[base+'.lower',base+'.upper']})"
+    },
+    {
+      "table": "references",
+      "site": "qualify.py:45",
+      "function": "load_inventory",
+      "script_sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2",
+      "expression": "E.emit('references',r)"
+    },
+    {
+      "table": "atlas_cells",
+      "site": "qualify.py:87",
+      "function": "qualify_part",
+      "script_sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2",
+      "expression": "E.emit('atlas_cells',cell)"
+    },
+    {
+      "table": "references",
+      "site": "qualify.py:35",
+      "function": "load_inventory",
+      "script_sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2",
+      "expression": "E.emit('references',r)"
+    },
+    {
+      "table": "references",
+      "site": "qualify.py:39",
+      "function": "load_inventory",
+      "script_sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2",
+      "expression": "E.emit('references',r)"
+    },
+    {
+      "table": "source_relations",
+      "site": "qualify.py:78",
+      "function": "qualify_part",
+      "script_sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2",
+      "expression": "E.emit('source_relations',rec)"
+    },
+    {
+      "table": "references",
+      "site": "qualify.py:74",
+      "function": "qualify_part",
+      "script_sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2",
+      "expression": "E.emit('references',r)"
+    },
+    {
+      "table": "error_bounds",
+      "site": "represent.py:143",
+      "function": "bound",
+      "script_sha256": "b8588191ccf75172530fca0f286b4df649c04a1500d9fb7ed82b50be8acd4777",
+      "expression": "E.emit('error_bounds',rec)"
+    },
+    {
+      "table": "physical_regions",
+      "site": "represent.py:67",
+      "function": "add_part",
+      "script_sha256": "b8588191ccf75172530fca0f286b4df649c04a1500d9fb7ed82b50be8acd4777",
+      "expression": "E.emit('physical_regions',{'id':g['id'],'role':role,'field':g['field'],'loops':g['loops'],'triangles':ts,'members':[c['id'] for c,r in g['members']]})"
+    },
+    {
+      "table": "finite_vertices",
+      "site": "represent.py:107",
+      "function": "finalize_vertices",
+      "script_sha256": "b8588191ccf75172530fca0f286b4df649c04a1500d9fb7ed82b50be8acd4777",
+      "expression": "E.emit('finite_vertices',rec)"
+    },
+    {
+      "table": "finite_faces",
+      "site": "represent.py:111",
+      "function": "finalize_vertices",
+      "script_sha256": "b8588191ccf75172530fca0f286b4df649c04a1500d9fb7ed82b50be8acd4777",
+      "expression": "E.emit('finite_faces',rec)"
+    },
+    {
+      "table": "attachment_triangles",
+      "site": "represent.py:154",
+      "function": "internal_mapping",
+      "script_sha256": "b8588191ccf75172530fca0f286b4df649c04a1500d9fb7ed82b50be8acd4777",
+      "expression": "E.emit('attachment_triangles',{'id':virtual[-1][0],'foot_id':fid,'domain':t,'boundary_vertex_ids':ids,'ideal':xyz,'simulated':sim,'exterior_face_id':None})"
+    },
+    {
+      "table": "physical_edges",
+      "site": "represent.py:38",
+      "function": "add_part",
+      "script_sha256": "b8588191ccf75172530fca0f286b4df649c04a1500d9fb7ed82b50be8acd4777",
+      "expression": "E.emit('physical_edges',{'id':'bridge.'+side+'.%04d'%i,'class':'protected_interface','source':s,'retention_required':True,'reason':'A2048/B46 fixed18 side reference correspondences; actual retention independently checked later'})"
+    },
+    {
+      "table": "internal_attachments",
+      "site": "represent.py:43",
+      "function": "add_part",
+      "script_sha256": "b8588191ccf75172530fca0f286b4df649c04a1500d9fb7ed82b50be8acd4777",
+      "expression": "E.emit('internal_attachments',self.attachments[-1])"
+    },
+    {
+      "table": "physical_edges",
+      "site": "represent.py:61",
+      "function": "add_part",
+      "script_sha256": "b8588191ccf75172530fca0f286b4df649c04a1500d9fb7ed82b50be8acd4777",
+      "expression": "E.emit('physical_edges',{'id':g['id']+'.loop.%04d.edge.%05d'%(li,i),'class':'protected_field_or_support_boundary','endpoints':[a,b],'field':g['field'],'part_id':pid,'reason':'boundary of maximal exact equal-field/support/interface region','retained_parameter_curve':True})"
+    },
+    {
+      "table": "mappings",
+      "site": "represent.py:130",
+      "function": "mapping",
+      "script_sha256": "b8588191ccf75172530fca0f286b4df649c04a1500d9fb7ed82b50be8acd4777",
+      "expression": "E.emit('mappings',record)"
+    },
+    {
+      "table": "attachment_mappings",
+      "site": "represent.py:162",
+      "function": "internal_mapping",
+      "script_sha256": "b8588191ccf75172530fca0f286b4df649c04a1500d9fb7ed82b50be8acd4777",
+      "expression": "E.emit('attachment_mappings',{'id':mid,'attachment_id':a['id'],'attachment_triangle_id':tid,'domain':q,'lambda_at_vertices':lam,'image_uv':[(l[1],l[2]) for l in lam],'attachment_topology_id':a['attachment_topology_id'],'exterior_face_id':None,'reference_ids':a['reference_ids']})"
+    },
+    {
+      "table": "expected_M",
+      "site": "worker.py:41",
+      "function": "main",
+      "script_sha256": "dfaf0dedefbce1cae9cbee8017b6270d0ba512f22a0440f6e97e3629d1e61ed8",
+      "expression": "E.emit('expected_M',expected)"
+    }
+  ],
+  "pair_tree_calls": [
+    {
+      "site": "check_coherent.py:33",
+      "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+      "expression": "pair_tree(list(boxes),list(boxes),boxes,boxes,lambda r:E.emit('independent_h_partition_pairs',r),leaf,E.reserve,'h_partition',True)"
+    },
+    {
+      "site": "check_coherent.py:100",
+      "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+      "expression": "pair_tree(list(boxes),list(boxes),boxes,boxes,lambda r:E.emit('role_partition_pairs',dict(r,role=tag)),leaf,E.reserve,'role_partition',True)"
+    },
+    {
+      "site": "check_representation.py:68",
+      "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+      "expression": "pair_tree(list(fb),list(fb),fb,fb,lambda r:E.emit('K_pair_coverage',r),leaf,E.reserve,'K_self',True)"
+    },
+    {
+      "site": "check_representation.py:74",
+      "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+      "expression": "pair_tree(list(fb),list(rb),fb,rb,lambda r:E.emit('K_source_pair_coverage',r),original_leaf,E.reserve,'K_source')"
+    },
+    {
+      "site": "check_representation.py:18",
+      "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+      "expression": "pair_tree(list(boxes),list(boxes),boxes,boxes,lambda r:E.emit('partition_pairs',dict(r,face_id=f['id'])),leaf,E.reserve,'partition',True)"
+    },
+    {
+      "site": "planar.py:43",
+      "script_sha256": "c61c96d805583047cffce09c125989d401b810b4132ca30358745ba09e3b08cf",
+      "expression": "pair_tree(order,order,boxes,boxes,lambda r:E.emit('parameter_segment_pair_coverage',r),leaf,E.reserve,'parameter_arrangement',True)"
+    }
+  ],
+  "required_stages": [
+    "original_plate_field_support_edges",
+    "fixed_inventory_and_derived_references",
+    "original_protected_edge_derivation",
+    "full_R_P_h_W_Q_construction",
+    "independent_R_P_h_W_partition",
+    "B26.root.1.source_qualification",
+    "B26.inner.1.source_qualification",
+    "B26.inner.2.source_qualification",
+    "B26.inner.3.source_qualification",
+    "finite_storage",
+    "full_point_mappings_and_error",
+    "internal_attachment_mappings_and_error",
+    "bidirectional_partitions_and_attachment_domains",
+    "all_declared_and_bridge_reference_coverage",
+    "shared_and_protected_edge_correspondence",
+    "all_actual_protected_and_new_edge_classification",
+    "all_G_auxiliary_curves_no_new_ridge",
+    "full_original_bridge_XYZ_mapping",
+    "all_Q_lower_upper_mapping",
+    "full_18_side_and_bridge_plate_roles",
+    "all_plate_and_foot_role_ledger",
+    "full_3m_and_foot_thickness_pairs",
+    "topology",
+    "all_3D_pair_checks",
+    "component_containment",
+    "all_internal_full_domain_volume_occupancy",
+    "complete_post_storage_source_and_whole_sole_bearing",
+    "whole_foot_minimum_3D_distance",
+    "complete_15_role_inventory"
+  ],
+  "production_numeric": 0
+}

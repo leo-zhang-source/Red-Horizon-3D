@@ -1,0 +1,18 @@
+{
+  "task_id": "C_P06_CARRIER05_T0_REVIEW",
+  "status": "single_target_technical_pass_with_visual_scope_limit",
+  "candidate": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/workfiles/carrier05_t0.blend",
+  "candidate_sha256": "ddfff263629ee9fe39ca54d20e36f2cba6ef2679ed7bd4404ea68233d5ba3df4",
+  "handoff_check": "data/handoff_check.json",
+  "actual_scene": "data/actual_scene.json",
+  "actual_audit": "data/actual_audit.json",
+  "report": "reports/CORE_CARRIER_T0_REVIEW.md",
+  "programmatic_status": "passed_12_independent_checks_actual_blender_reopen",
+  "visual_status": "target_visible_views_no_new_major_issue_top_occluded_whole_core_failed",
+  "accepted_checkpoint": null,
+  "checkpoint_recommendation": "P may register carrier.05 target-only technical checkpoint; no whole-core acceptance",
+  "C_attempts": 1,
+  "B_model_attempts": 1,
+  "B_local_corrections": 0,
+  "next_step": "P records bounded conclusion; inherited carrier06/base/optics/emission and whole-core visuals remain open"
+}

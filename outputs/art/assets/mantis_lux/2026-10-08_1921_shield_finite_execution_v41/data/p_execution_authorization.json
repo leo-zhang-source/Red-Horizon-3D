@@ -1,0 +1,15 @@
+{
+  "task": "P22_SHIELD_FINITE_EXECUTION",
+  "registration_sha256": "0a9b84e6036b7b8729cfaf15af5c6bdcd29cba233d797b7ac5f0b46c503d0c1d",
+  "authorized": true,
+  "registered_task_id": "B41_FINITE_NUMERIC_ONCE",
+  "P_registration_log": "outputs/knowledge/blender_workflow/2026-10-08_1921_shield_finite_execution_plan_v22/logs/04_register_B41_project_guard_runtime_manifest.log",
+  "normalized_registration": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_1921_shield_finite_execution_plan_v22/data/B41_normalized_registration_v2.json",
+    "sha256": "961ec188fc58cdf89212242eb1248c9ddac79500d69e6c2f9915da5dd56b13a1"
+  },
+  "numeric_budget": 1,
+  "model_budget": 0,
+  "slot": "B42 completed and explicitly released; B41 owns sole heavy numeric slot",
+  "issued_utc": "2026-10-09T02:46:47.809519+00:00"
+}

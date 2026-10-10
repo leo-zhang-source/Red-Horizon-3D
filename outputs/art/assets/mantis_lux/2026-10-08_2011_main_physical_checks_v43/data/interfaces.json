@@ -1,0 +1,670 @@
+{
+  "checks": [
+    {
+      "interface": "bearing-frame total",
+      "pose": -25,
+      "area_exact": "403086841824907199276163675963474332445202439420341168609384000994897864379/130250886127735266866887888138013854107692199815373543160371405966540800",
+      "area_m2": 3094.6955817990015,
+      "expected_m2": 3094.70414954,
+      "relative_error": 2.7685169839793058e-06,
+      "passed": true
+    },
+    {
+      "interface": "titanium-frame",
+      "pose": -25,
+      "area_exact": "15215005359622421249426653283028859/5480881830153242843617842692096",
+      "area_m2": 2776.0141216540364,
+      "expected_m2": 2776.02832137,
+      "relative_error": 5.115119271088667e-06,
+      "passed": true
+    },
+    {
+      "interface": "bronze-frame",
+      "pose": -25,
+      "area_exact": "26484883483839957115653774983192555658217123194190356912553762325239402704793572512281924661627/83107700936829589702524806643115329325699161815720933100147343765724953489138487772210790400",
+      "area_m2": 318.68146014496534,
+      "expected_m2": 318.67582817,
+      "relative_error": 1.7673053515469232e-05,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot -1",
+      "pose": -25,
+      "area_exact": "257698030593/1073741824",
+      "area_m2": 239.9999933252111,
+      "expected_m2": 240.0,
+      "relative_error": 2.7811620384454728e-08,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot 1",
+      "pose": -25,
+      "area_exact": "257698030593/1073741824",
+      "area_m2": 239.9999933252111,
+      "expected_m2": 240.0,
+      "relative_error": 2.7811620384454728e-08,
+      "passed": true
+    },
+    {
+      "interface": "bearing-frame total",
+      "pose": -20,
+      "area_exact": "894977544587469452517837911167844423/289197246221036518200112696000512",
+      "area_m2": 3094.695942932419,
+      "expected_m2": 3094.70414954,
+      "relative_error": 2.6518229804210255e-06,
+      "passed": true
+    },
+    {
+      "interface": "titanium-frame",
+      "pose": -20,
+      "area_exact": "6740340294671365916916666898536971903667843054408979661680476561473022675913/2428063783590880270490933115554527009645242416798035803443339809221771264",
+      "area_m2": 2776.0145100896116,
+      "expected_m2": 2776.02832137,
+      "relative_error": 4.975194338689885e-06,
+      "passed": true
+    },
+    {
+      "interface": "bronze-frame",
+      "pose": -20,
+      "area_exact": "35014522897864135256666490005772684012530751823121306785691759101183278586366554322786456558217/109873118698871301702774660925997661651581592349788097721708096428858618663951419216563798016",
+      "area_m2": 318.68143284280717,
+      "expected_m2": 318.67582817,
+      "relative_error": 1.7587379749989937e-05,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot -1",
+      "pose": -20,
+      "area_exact": "2061582695019/8589934592",
+      "area_m2": 239.9998129134765,
+      "expected_m2": 240.0,
+      "relative_error": 7.795271812938153e-07,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot 1",
+      "pose": -20,
+      "area_exact": "1030793722103/4294967296",
+      "area_m2": 240.0003657916095,
+      "expected_m2": 240.0,
+      "relative_error": 1.5241317062949142e-06,
+      "passed": true
+    },
+    {
+      "interface": "bearing-frame total",
+      "pose": -15,
+      "area_exact": "26274763738102667347425633869688383/8490254544439961563424620544000",
+      "area_m2": 3094.696819815526,
+      "expected_m2": 3094.70414954,
+      "relative_error": 2.368473404797478e-06,
+      "passed": true
+    },
+    {
+      "interface": "titanium-frame",
+      "pose": -15,
+      "area_exact": "56192757670696343138679097609267096483575199408230483168323772697839101637483/20242222341519615871889070592343712430648659325032558550130431326546821120",
+      "area_m2": 2776.0172140505133,
+      "expected_m2": 2776.02832137,
+      "relative_error": 4.001154959818129e-06,
+      "passed": true
+    },
+    {
+      "interface": "bronze-frame",
+      "pose": -15,
+      "area_exact": "318796335366369072027213961718406037514022746145154939478799734606149525410631611975036003877819/1000366291407559988496385380376385946366711937116061778773835347057113494330522994938478592000",
+      "area_m2": 318.67960576501275,
+      "expected_m2": 318.67582817,
+      "relative_error": 1.1854036857568308e-05,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot -1",
+      "pose": -15,
+      "area_exact": "515395281731/2147483648",
+      "area_m2": 239.9996303631924,
+      "expected_m2": 240.0,
+      "relative_error": 1.540153364961346e-06,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot 1",
+      "pose": -15,
+      "area_exact": "128848803831/536870912",
+      "area_m2": 239.9995994400233,
+      "expected_m2": 240.0,
+      "relative_error": 1.6689999029040337e-06,
+      "passed": true
+    },
+    {
+      "interface": "bearing-frame total",
+      "pose": -12.5,
+      "area_exact": "8241078467462426503261199269440533/2662963994966977576212927348736",
+      "area_m2": 3094.7014240666144,
+      "expected_m2": 3094.70414954,
+      "relative_error": 8.806894791053735e-07,
+      "passed": true
+    },
+    {
+      "interface": "titanium-frame",
+      "pose": -12.5,
+      "area_exact": "728377493732845005304613304846925834598600937597881832099566068665036842932817/262381481140854300288097163454262540966755989764531104622559406967371071488",
+      "area_m2": 2776.024781039444,
+      "expected_m2": 2776.02832137,
+      "relative_error": 1.2753222036573002e-06,
+      "passed": true
+    },
+    {
+      "interface": "bronze-frame",
+      "pose": -12.5,
+      "area_exact": "405022244987670112398139480350031085843073582615843412243850623936306523800864106326699957355109/1270950519436522977674044836113791461541602367016987824017705312907921229475572547693823655936",
+      "area_m2": 318.67664302717077,
+      "expected_m2": 318.67582817,
+      "relative_error": 2.5570096591899393e-06,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot -1",
+      "pose": -12.5,
+      "area_exact": "2061582841719/8589934592",
+      "area_m2": 239.9998299916042,
+      "expected_m2": 240.0,
+      "relative_error": 7.083683158271014e-07,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot 1",
+      "pose": -12.5,
+      "area_exact": "64424595239/268435456",
+      "area_m2": 240.00031962618232,
+      "expected_m2": 240.0,
+      "relative_error": 1.331775759657224e-06,
+      "passed": true
+    },
+    {
+      "interface": "bearing-frame total",
+      "pose": -10,
+      "area_exact": "25429555068880226928843113126186221/8217124307752473890463651201024",
+      "area_m2": 3094.702491586823,
+      "expected_m2": 3094.70414954,
+      "relative_error": 5.357388290284242e-07,
+      "passed": true
+    },
+    {
+      "interface": "titanium-frame",
+      "pose": -10,
+      "area_exact": "9467485159671137943775343436640457/3410446008651387411949533790208",
+      "area_m2": 2776.025521487414,
+      "expected_m2": 2776.02832137,
+      "relative_error": 1.0085929470822102e-06,
+      "passed": true
+    },
+    {
+      "interface": "bronze-frame",
+      "pose": -10,
+      "area_exact": "32489414107198928496662620676557080994791422362924625/101950931995694988903234759682314384658582908960768",
+      "area_m2": 318.67697009940855,
+      "expected_m2": 318.67582817,
+      "relative_error": 3.583357467454711e-06,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot -1",
+      "pose": -10,
+      "area_exact": "2061582305349/8589934592",
+      "area_m2": 239.99976754991803,
+      "expected_m2": 240.0,
+      "relative_error": 9.685420081950724e-07,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot 1",
+      "pose": -10,
+      "area_exact": "515396489215/2147483648",
+      "area_m2": 240.00019264174625,
+      "expected_m2": 240.0,
+      "relative_error": 8.026739427198967e-07,
+      "passed": true
+    },
+    {
+      "interface": "bearing-frame total",
+      "pose": -5,
+      "area_exact": "7023938973006488029149580731635279/2269662205211221668360884322304",
+      "area_m2": 3094.7067615961905,
+      "expected_m2": 3094.70414954,
+      "relative_error": 8.440406785973234e-07,
+      "passed": true
+    },
+    {
+      "interface": "titanium-frame",
+      "pose": -5,
+      "area_exact": "7085525814136876773795448750656441/2552391415210419152915645071360",
+      "area_m2": 2776.0341818704737,
+      "expected_m2": 2776.02832137,
+      "relative_error": 2.111109756590989e-06,
+      "passed": true
+    },
+    {
+      "interface": "bronze-frame",
+      "pose": -5,
+      "area_exact": "107456661718240216131723841511452968930171953882781839/337200840469954468229057879783857448354152877916160",
+      "area_m2": 318.6725797257166,
+      "expected_m2": 318.67582817,
+      "relative_error": 1.0193569754052737e-05,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot -1",
+      "pose": -5,
+      "area_exact": "1030791942573/4294967296",
+      "area_m2": 239.9999514624942,
+      "expected_m2": 240.0,
+      "relative_error": 2.0223960746079682e-07,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot 1",
+      "pose": -5,
+      "area_exact": "1030791812059/4294967296",
+      "area_m2": 239.99992107483558,
+      "expected_m2": 240.0,
+      "relative_error": 3.288548517351349e-07,
+      "passed": true
+    },
+    {
+      "interface": "foundation lower complete area",
+      "pose": 0,
+      "area_exact": "237096170775965/68719476736",
+      "area_m2": 3450.203378102233,
+      "expected_m2": 3450.20334,
+      "relative_error": 1.1043474561847638e-08,
+      "passed": true
+    },
+    {
+      "interface": "seat-foundation direct support",
+      "pose": 0,
+      "area_exact": "76612457544086086219867/37247654998937960448",
+      "area_m2": 2056.8397539729826,
+      "expected_m2": 2056.8401343515634,
+      "relative_error": 1.849334688436263e-07,
+      "passed": true
+    },
+    {
+      "interface": "foundation direct contact fraction",
+      "pose": 0,
+      "area_exact": "76612457544086086219867/128511985103722270302870",
+      "area_m2": 0.5961502927703749,
+      "expected_m2": 0.5961504,
+      "relative_error": 1.7987008836151732e-07,
+      "passed": true
+    },
+    {
+      "interface": "foundation real cantilever fraction",
+      "pose": 0,
+      "area_exact": "51899527559636184083003/128511985103722270302870",
+      "area_m2": 0.4038497072296251,
+      "expected_m2": 0.4038496,
+      "relative_error": 2.655187107397256e-07,
+      "passed": true
+    },
+    {
+      "interface": "foundation-bearing",
+      "pose": 0,
+      "area_exact": "221792704670319/68719476736",
+      "area_m2": 3227.508636632687,
+      "expected_m2": 3227.50839677,
+      "relative_error": 7.431822240034251e-08,
+      "passed": true
+    },
+    {
+      "interface": "slot bottom",
+      "pose": 0,
+      "area_exact": "7328424964703/17179869184",
+      "area_m2": 426.5704753752216,
+      "expected_m2": 426.5705947,
+      "relative_error": 2.7973043596072877e-07,
+      "passed": true
+    },
+    {
+      "interface": "bearing-frame total",
+      "pose": 0,
+      "area_exact": "12015745362787193888197271/3882670878047780995072",
+      "area_m2": 3094.711279991043,
+      "expected_m2": 3094.70414954,
+      "relative_error": 2.3040816498524158e-06,
+      "passed": true
+    },
+    {
+      "interface": "titanium-frame",
+      "pose": 0,
+      "area_exact": "11277844616080636481340039/4062562911152607592448",
+      "area_m2": 2776.0418392834067,
+      "expected_m2": 2776.02832137,
+      "relative_error": 4.8695156684000674e-06,
+      "passed": true
+    },
+    {
+      "interface": "bronze-frame",
+      "pose": 0,
+      "area_exact": "2285816027646862059287831171743925/7173000406223420309923774332928",
+      "area_m2": 318.66944070763583,
+      "expected_m2": 318.67582817,
+      "relative_error": 2.0043761714957783e-05,
+      "passed": true
+    },
+    {
+      "interface": "neutral titanium",
+      "pose": 0,
+      "area_exact": "11277844616080636481340039/4062562911152607592448",
+      "area_m2": 2776.0418392834067,
+      "expected_m2": 2776.042348873151,
+      "relative_error": 1.8356699218702494e-07,
+      "passed": true
+    },
+    {
+      "interface": "neutral bronze",
+      "pose": 0,
+      "area_exact": "2285816027646862059287831171743925/7173000406223420309923774332928",
+      "area_m2": 318.66944070763583,
+      "expected_m2": 318.6697446132903,
+      "relative_error": 9.536696206447344e-07,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot -1",
+      "pose": 0,
+      "area_exact": "240",
+      "area_m2": 240.0,
+      "expected_m2": 240.0,
+      "relative_error": 0.0,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot 1",
+      "pose": 0,
+      "area_exact": "240",
+      "area_m2": 240.0,
+      "expected_m2": 240.0,
+      "relative_error": 0.0,
+      "passed": true
+    },
+    {
+      "interface": "bearing-frame total",
+      "pose": 5,
+      "area_exact": "7023938973006488029149580731635279/2269662205211221668360884322304",
+      "area_m2": 3094.7067615961905,
+      "expected_m2": 3094.70414954,
+      "relative_error": 8.440406785973234e-07,
+      "passed": true
+    },
+    {
+      "interface": "titanium-frame",
+      "pose": 5,
+      "area_exact": "7085525814136876773795448750656441/2552391415210419152915645071360",
+      "area_m2": 2776.0341818704737,
+      "expected_m2": 2776.02832137,
+      "relative_error": 2.111109756590989e-06,
+      "passed": true
+    },
+    {
+      "interface": "bronze-frame",
+      "pose": 5,
+      "area_exact": "107456661718240216131723841511452968930171953882781839/337200840469954468229057879783857448354152877916160",
+      "area_m2": 318.6725797257166,
+      "expected_m2": 318.67582817,
+      "relative_error": 1.0193569754052737e-05,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot -1",
+      "pose": 5,
+      "area_exact": "1030791812059/4294967296",
+      "area_m2": 239.99992107483558,
+      "expected_m2": 240.0,
+      "relative_error": 3.288548517351349e-07,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot 1",
+      "pose": 5,
+      "area_exact": "1030791942573/4294967296",
+      "area_m2": 239.9999514624942,
+      "expected_m2": 240.0,
+      "relative_error": 2.0223960746079682e-07,
+      "passed": true
+    },
+    {
+      "interface": "bearing-frame total",
+      "pose": 10,
+      "area_exact": "25429555068880226928843113126186221/8217124307752473890463651201024",
+      "area_m2": 3094.702491586823,
+      "expected_m2": 3094.70414954,
+      "relative_error": 5.357388290284242e-07,
+      "passed": true
+    },
+    {
+      "interface": "titanium-frame",
+      "pose": 10,
+      "area_exact": "9467485159671137943775343436640457/3410446008651387411949533790208",
+      "area_m2": 2776.025521487414,
+      "expected_m2": 2776.02832137,
+      "relative_error": 1.0085929470822102e-06,
+      "passed": true
+    },
+    {
+      "interface": "bronze-frame",
+      "pose": 10,
+      "area_exact": "32489414107198928496662620676557080994791422362924625/101950931995694988903234759682314384658582908960768",
+      "area_m2": 318.67697009940855,
+      "expected_m2": 318.67582817,
+      "relative_error": 3.583357467454711e-06,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot -1",
+      "pose": 10,
+      "area_exact": "515396489215/2147483648",
+      "area_m2": 240.00019264174625,
+      "expected_m2": 240.0,
+      "relative_error": 8.026739427198967e-07,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot 1",
+      "pose": 10,
+      "area_exact": "2061582305349/8589934592",
+      "area_m2": 239.99976754991803,
+      "expected_m2": 240.0,
+      "relative_error": 9.685420081950724e-07,
+      "passed": true
+    },
+    {
+      "interface": "bearing-frame total",
+      "pose": 12.5,
+      "area_exact": "8241078467462426503261199269440533/2662963994966977576212927348736",
+      "area_m2": 3094.7014240666144,
+      "expected_m2": 3094.70414954,
+      "relative_error": 8.806894791053735e-07,
+      "passed": true
+    },
+    {
+      "interface": "titanium-frame",
+      "pose": 12.5,
+      "area_exact": "104053927676120326504504445464682973679026773306530520054762529968901670784231/37483068734407617220080303554326985784880301086065361204032540212444790784",
+      "area_m2": 2776.024781039444,
+      "expected_m2": 2776.02832137,
+      "relative_error": 1.2753222036572585e-06,
+      "passed": true
+    },
+    {
+      "interface": "bronze-frame",
+      "pose": 12.5,
+      "area_exact": "57860320712524085696394103381250065932191269068709080512080560181909591040165485395041852372787/181564359919502604553105371628187213679099299178338852353207976357419710340015193035372494848",
+      "area_m2": 318.67664302717077,
+      "expected_m2": 318.67582817,
+      "relative_error": 2.5570096591895764e-06,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot -1",
+      "pose": 12.5,
+      "area_exact": "64424595239/268435456",
+      "area_m2": 240.00031962618232,
+      "expected_m2": 240.0,
+      "relative_error": 1.331775759657224e-06,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot 1",
+      "pose": 12.5,
+      "area_exact": "2061582841719/8589934592",
+      "area_m2": 239.9998299916042,
+      "expected_m2": 240.0,
+      "relative_error": 7.083683158271014e-07,
+      "passed": true
+    },
+    {
+      "interface": "bearing-frame total",
+      "pose": 15,
+      "area_exact": "26274763738102667347425633869688383/8490254544439961563424620544000",
+      "area_m2": 3094.696819815526,
+      "expected_m2": 3094.70414954,
+      "relative_error": 2.368473404797478e-06,
+      "passed": true
+    },
+    {
+      "interface": "titanium-frame",
+      "pose": 15,
+      "area_exact": "56192757670696120003735095277385344342707387303978112895796698658423452562283/20242222341519535487232856524009839912917388843069422770888154252071403520",
+      "area_m2": 2776.0172140505133,
+      "expected_m2": 2776.02832137,
+      "relative_error": 4.001154959817876e-06,
+      "passed": true
+    },
+    {
+      "interface": "bronze-frame",
+      "pose": 15,
+      "area_exact": "318796335366367805339001592980387742193129613844038502640130418038892734512795598496338901664699/1000366291407556015903896955886718942014463605061470269914959218538212399684151989535506432000",
+      "area_m2": 318.67960576501275,
+      "expected_m2": 318.67582817,
+      "relative_error": 1.1854036857566099e-05,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot -1",
+      "pose": 15,
+      "area_exact": "128848803831/536870912",
+      "area_m2": 239.9995994400233,
+      "expected_m2": 240.0,
+      "relative_error": 1.6689999029040337e-06,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot 1",
+      "pose": 15,
+      "area_exact": "515395281731/2147483648",
+      "area_m2": 239.9996303631924,
+      "expected_m2": 240.0,
+      "relative_error": 1.540153364961346e-06,
+      "passed": true
+    },
+    {
+      "interface": "bearing-frame total",
+      "pose": 20,
+      "area_exact": "894977544587469452517837911167844423/289197246221036518200112696000512",
+      "area_m2": 3094.695942932419,
+      "expected_m2": 3094.70414954,
+      "relative_error": 2.6518229804210255e-06,
+      "passed": true
+    },
+    {
+      "interface": "titanium-frame",
+      "pose": 20,
+      "area_exact": "518487714974723592496561321076042411588367671938220618221964609103090192301/186774137199299612497222542769078005338210864749337250523977252316643328",
+      "area_m2": 2776.0145100896116,
+      "expected_m2": 2776.02832137,
+      "relative_error": 4.975194338689824e-06,
+      "passed": true
+    },
+    {
+      "interface": "bronze-frame",
+      "pose": 20,
+      "area_exact": "83496169987214981564237636455706918877821116548875696615504275691171198882996924825379115516979/262005129205002381735186774270023509135292736125724031663355528630919595227097180250352648192",
+      "area_m2": 318.68143284280717,
+      "expected_m2": 318.67582817,
+      "relative_error": 1.7587379749989412e-05,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot -1",
+      "pose": 20,
+      "area_exact": "1030793722103/4294967296",
+      "area_m2": 240.0003657916095,
+      "expected_m2": 240.0,
+      "relative_error": 1.5241317062949142e-06,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot 1",
+      "pose": 20,
+      "area_exact": "2061582695019/8589934592",
+      "area_m2": 239.9998129134765,
+      "expected_m2": 240.0,
+      "relative_error": 7.795271812938153e-07,
+      "passed": true
+    },
+    {
+      "interface": "bearing-frame total",
+      "pose": 25,
+      "area_exact": "3627781576424149061632282931239611794211781853045552074430057222290699050131/1172257975149612318181406034544334189765599390238498734275099278652211200",
+      "area_m2": 3094.6955817990015,
+      "expected_m2": 3094.70414954,
+      "relative_error": 2.768516983979194e-06,
+      "passed": true
+    },
+    {
+      "interface": "titanium-frame",
+      "pose": 25,
+      "area_exact": "15215005359622421249426653283028859/5480881830153242843617842692096",
+      "area_m2": 2776.0141216540364,
+      "expected_m2": 2776.02832137,
+      "relative_error": 5.115119271088667e-06,
+      "passed": true
+    },
+    {
+      "interface": "bronze-frame",
+      "pose": 25,
+      "area_exact": "238363951354558580608817288474555041163175881540394158103618151349593320262147222486412589170003/747969308431463063674777273993214497300900852898180070542064112422433581023526603577727385600",
+      "area_m2": 318.68146014496534,
+      "expected_m2": 318.67582817,
+      "relative_error": 1.7673053515470316e-05,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot -1",
+      "pose": 25,
+      "area_exact": "257698030593/1073741824",
+      "area_m2": 239.9999933252111,
+      "expected_m2": 240.0,
+      "relative_error": 2.7811620384454728e-08,
+      "passed": true
+    },
+    {
+      "interface": "yoke foot 1",
+      "pose": 25,
+      "area_exact": "257698030593/1073741824",
+      "area_m2": 239.9999933252111,
+      "expected_m2": 240.0,
+      "relative_error": 2.7811620384454728e-08,
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "yaw_positions_checked": 13,
+  "method": "Exact Fraction actual B42 world vertices; exact horizontal plane identity, signed orientation and convex triangle intersections; no Z tolerance or ideal transforms",
+  "seconds": 2.07399829197675,
+  "limits": [
+    "Area checks only; finite joint/contact mask and exposed copper/titanium duplicate/crossing checks are stage5 requirements",
+    "No total-area replacement for component/pose tests",
+    "Full source and actual stack from stage1, no structural stress certification"
+  ]
+}

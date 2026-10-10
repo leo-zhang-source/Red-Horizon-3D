@@ -1,0 +1,19 @@
+{
+  "role": "P",
+  "assignment": "P15_LOW_MAIN_MOUNT_PROPOSAL",
+  "status": "C_numeric_key_geometry_verified_A_moving_frame_scope_pending",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_1727_low_main_mount_plan_v15/reports/TASK_CONTRACT.md",
+    "sha256": "96fada5e7c1f9879619bce21cee3894ea1c969c8e1e957d5fe9e05996ece946e"
+  },
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_1727_low_main_mount_proposal_v34",
+  "model_budget": 0,
+  "P02_corrections_used": 1,
+  "P02_corrections_remaining": 2,
+  "candidate": null,
+  "next_action": "A decides exact moving-frame overhang/cantilever scope; fullSAT/internal checks remain explicit, no model release",
+  "handoff": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1727_low_main_mount_proposal_v34/data/fixed_handoff.json",
+    "sha256": "01debf45c09374397ffac578dd502134dc5cf52fab4a5a0cf20927b55e625b4c"
+  }
+}

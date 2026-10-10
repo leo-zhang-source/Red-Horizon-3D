@@ -1,0 +1,24 @@
+{
+  "assignment": "P13_CORE_OUTER_LOCAL_REPAIR",
+  "status": "initial_candidate_complete_pending_C_actual_reopen_and_visual_review",
+  "model_attempts": 1,
+  "model_attempt_budget": 1,
+  "automatic_geometry_corrections": 0,
+  "historical_P01_corrections": 3,
+  "historical_v14_visual_repairs": 3,
+  "P06_corrections": 0,
+  "next": "P/C receive fixed packet; C independently reopens candidate and reviews actual images",
+  "automatic_geometry_corrections_used": 0,
+  "candidate": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/workfiles/outer_local_initial.blend",
+  "candidate_sha256": "0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f",
+  "raw_primary_check": "17of18 pass; strict native attribute-name mismatch preserved",
+  "supplementary_semantic_audit": "passed: original implicit material0 now explicit per-face0; C to verify",
+  "actual_pair_audit": "passed zero self/current/baseline/new-neighbor intersections",
+  "visual_review": "five actual images viewed; dense needle wedges reduced but broader diagonal facets remain; foot/top occluded",
+  "acceptance": "unaccepted candidate; no C/user acceptance",
+  "limits": [
+    "No full-core acceptance",
+    "No additional geometry correction released",
+    "No export/current/game change"
+  ]
+}

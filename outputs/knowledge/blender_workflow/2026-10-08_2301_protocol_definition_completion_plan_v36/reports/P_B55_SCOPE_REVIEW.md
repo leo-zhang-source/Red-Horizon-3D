@@ -1,0 +1,7 @@
+# P对B55固定EP1.1的范围审读
+
+包SHA c20d58508f8200d01d36225edb4f0f9bb55732582c856c9ffa07f8eba8594f11；log03核43本批+60外部=103唯一引用全部一致。P完整阅读PROPOSAL、SCOPES_AND_COMPLETENESS、REFERENCES、EQUIVALENCE_AND_HASH、STREAM_AND_MARKER、VALIDATION、IMPLEMENTATION_REMAINS及SPEC/PLAN/state；不是生产核或C独检。
+
+B逐六补点给出I0–I5无环完整性义务、PA/HP/FP/KS/KO/RP六调用及RP四子族、66表/79site通用origin与semantic_refs、旧JSON Π_old投影、准确五字段行SHA、同scope连续流/外排有限索引，以及marker前原始字节hash与持久后解释。每逻辑record连sidecar计4MiB，索引/别名/期望/临时仍计表256MiB/总2GiB；新typed AST与大量origin可能增加成本，最坏需求不能保证容纳。99literal与旧default独立参照有记录，尚未证明真实义务集合/数学leaf或生产资源。
+
+交C精核闭合，尤其不得让“按原事件独立重算”沦为无具体规则或循环自签：每个动态scope、引用namespace/context/基数及非pair事件须可由固定输入/已独立齐套父义务导出；表映射须与原20脚本真实字段一致。新失败边界/旧值投影不得改变数学或偷偷放宽验收。C对六处逐项给闭合/具体缺项，不要求本轮先实施全套生产系统。同范围普通技术缺项P/B/C直接闭环；只有语义/设计或新增额度变更才交A。B54任务独立，本轮生产/model/Blender/render0。

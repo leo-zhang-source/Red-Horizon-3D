@@ -1,0 +1,386 @@
+{
+  "status": "single point input inspection only; no mesh compiler retry or model operation",
+  "xy": [
+    572.4270629882812,
+    -155.94488525390625
+  ],
+  "failed_spread_m": 0.07573994237563397,
+  "nearest_pieces": [
+    {
+      "index": 49,
+      "source": {
+        "source_object": "hull.upper",
+        "triangle_index": 1096,
+        "polygon_index": 552,
+        "normal": [
+          -0.3523048629684177,
+          -0.3131599247676545,
+          -0.8819365878839143
+        ]
+      },
+      "plane": [
+        -0.3994673401788725,
+        -0.3550821329672224,
+        314.35817009773973
+      ],
+      "point_distance_to_piece_m": 5.027996148835903e-05,
+      "point_inside_piece": false,
+      "extrapolated_bottom_at_point": 141.3154962806929,
+      "piece_area": 1912.7970955108885,
+      "piece_boundary": {
+        "boundary": [
+          [
+            528.7186000634406,
+            -175.25787387342194
+          ],
+          [
+            445.5,
+            -131.25
+          ],
+          [
+            576.0774378455244,
+            -154.33187379905846
+          ],
+          [
+            528.7186000634406,
+            -175.25787387342194
+          ]
+        ],
+        "holes": []
+      }
+    },
+    {
+      "index": 48,
+      "source": {
+        "source_object": "hull.upper",
+        "triangle_index": 1093,
+        "polygon_index": 550,
+        "normal": [
+          -0.3534720346481018,
+          -0.33884560562818034,
+          -0.8719181018124368
+        ]
+      },
+      "plane": [
+        -0.4053959126589382,
+        -0.3886209093764994,
+        312.59738473389143
+      ],
+      "point_distance_to_piece_m": 2.2238036829686716,
+      "point_inside_piece": false,
+      "extrapolated_bottom_at_point": 141.39123622306855,
+      "piece_area": 8728.840973503424,
+      "piece_boundary": {
+        "boundary": [
+          [
+            386.693907160669,
+            -42.75230796491945
+          ],
+          [
+            534.8059163323275,
+            -108.7591768676437
+          ],
+          [
+            588.5220300000001,
+            -148.8331
+          ],
+          [
+            576.0774378455244,
+            -154.33187379905846
+          ],
+          [
+            445.5,
+            -131.25
+          ],
+          [
+            355.65798912332974,
+            -37.5299167790775
+          ],
+          [
+            386.693907160669,
+            -42.75230796491945
+          ]
+        ],
+        "holes": []
+      }
+    },
+    {
+      "index": 50,
+      "source": {
+        "source_object": "hull.upper",
+        "triangle_index": 1097,
+        "polygon_index": 552,
+        "normal": [
+          -0.3523048319574043,
+          -0.3131598506288038,
+          -0.8819366265971782
+        ]
+      },
+      "plane": [
+        -0.399467287481551,
+        -0.3550820333169343,
+        314.35815970018336
+      ],
+      "point_distance_to_piece_m": 47.78515732599102,
+      "point_inside_piece": false,
+      "extrapolated_bottom_at_point": 141.31550050855674,
+      "piece_area": 1278.8908196233383,
+      "piece_boundary": {
+        "boundary": [
+          [
+            497.05461280118413,
+            -189.24893933946024
+          ],
+          [
+            445.5,
+            -131.25
+          ],
+          [
+            528.7186000634406,
+            -175.25787387342194
+          ],
+          [
+            497.05461280118413,
+            -189.24893933946024
+          ]
+        ],
+        "holes": []
+      }
+    },
+    {
+      "index": 47,
+      "source": {
+        "source_object": "hull.upper",
+        "triangle_index": 1092,
+        "polygon_index": 550,
+        "normal": [
+          -0.35347210620804626,
+          -0.3388458259232445,
+          -0.8719179871910213
+        ]
+      },
+      "plane": [
+        -0.40539604802373114,
+        -0.3886212131199096,
+        312.59742409290027
+      ],
+      "point_distance_to_piece_m": 60.347673953700905,
+      "point_inside_piece": false,
+      "extrapolated_bottom_at_point": 141.3912454628378,
+      "piece_area": 1581.8001619729341,
+      "piece_boundary": {
+        "boundary": [
+          [
+            463.69681,
+            -55.70953000000001
+          ],
+          [
+            534.8059163323275,
+            -108.7591768676437
+          ],
+          [
+            386.693907160669,
+            -42.75230796491945
+          ],
+          [
+            463.69681,
+            -55.70953000000001
+          ]
+        ],
+        "holes": []
+      }
+    },
+    {
+      "index": 26,
+      "source": {
+        "source_object": "hull.upper",
+        "triangle_index": 656,
+        "polygon_index": 328,
+        "normal": [
+          -0.15049440118600255,
+          -0.1337728010542245,
+          -0.9795183882448422
+        ]
+      },
+      "plane": [
+        -0.15364122102461716,
+        -0.13656997424410414,
+        233.52235484692827
+      ],
+      "point_distance_to_piece_m": 82.40246516785733,
+      "point_inside_piece": false,
+      "extrapolated_bottom_at_point": 167.12135090449905,
+      "piece_area": 4724.929167473646,
+      "piece_boundary": {
+        "boundary": [
+          [
+            476.13070689698066,
+            -198.49438701117188
+          ],
+          [
+            320.0,
+            -109.06565859999999
+          ],
+          [
+            445.5,
+            -131.25
+          ],
+          [
+            497.05461280118413,
+            -189.24893933946024
+          ],
+          [
+            476.13070689698066,
+            -198.49438701117188
+          ]
+        ],
+        "holes": []
+      }
+    },
+    {
+      "index": 27,
+      "source": {
+        "source_object": "hull.upper",
+        "triangle_index": 657,
+        "polygon_index": 328,
+        "normal": [
+          -0.15049454119155592,
+          -0.1337730528452682,
+          -0.9795183323470776
+        ]
+      },
+      "plane": [
+        -0.15364137272545753,
+        -0.13657023909366478,
+        233.52237450520545
+      ],
+      "point_distance_to_piece_m": 105.27795731421709,
+      "point_inside_piece": false,
+      "extrapolated_bottom_at_point": 167.12132502704407,
+      "piece_area": 4943.455655368503,
+      "piece_boundary": {
+        "boundary": [
+          [
+            460.8822,
+            -205.2321
+          ],
+          [
+            451.1231712166015,
+            -204.13803825364337
+          ],
+          [
+            320.0,
+            -160.06301879999998
+          ],
+          [
+            320.0,
+            -109.06565859999999
+          ],
+          [
+            476.13070689698066,
+            -198.49438701117188
+          ],
+          [
+            460.8822,
+            -205.2321
+          ]
+        ],
+        "holes": []
+      }
+    },
+    {
+      "index": 19,
+      "source": {
+        "source_object": "hull.upper",
+        "triangle_index": 640,
+        "polygon_index": 320,
+        "normal": [
+          -0.15240689219218082,
+          -0.14610040010146988,
+          -0.9774593660620944
+        ]
+      },
+      "plane": [
+        -0.15592146076228702,
+        -0.1494695382479855,
+        232.84513387455078
+      ],
+      "point_distance_to_piece_m": 129.30706352142838,
+      "point_inside_piece": false,
+      "extrapolated_bottom_at_point": 167.15048002458872,
+      "piece_area": 989.5354680056344,
+      "piece_boundary": {
+        "boundary": [
+          [
+            355.65798912332974,
+            -37.5299167790775
+          ],
+          [
+            445.5,
+            -131.25
+          ],
+          [
+            330.4797492367902,
+            -33.29319280331876
+          ],
+          [
+            355.65798912332974,
+            -37.5299167790775
+          ]
+        ],
+        "holes": []
+      }
+    },
+    {
+      "index": 20,
+      "source": {
+        "source_object": "hull.upper",
+        "triangle_index": 641,
+        "polygon_index": 320,
+        "normal": [
+          -0.1524068757956166,
+          -0.1461003806651485,
+          -0.9774593715238082
+        ]
+      },
+      "plane": [
+        -0.15592144311637443,
+        -0.1494695175282688,
+        232.84512873275952
+      ],
+      "point_distance_to_piece_m": 129.30706352142838,
+      "point_inside_piece": false,
+      "extrapolated_bottom_at_point": 167.15048175266156,
+      "piece_area": 5277.243714728171,
+      "piece_boundary": {
+        "boundary": [
+          [
+            330.4797492367902,
+            -33.29319280331876
+          ],
+          [
+            445.5,
+            -131.25
+          ],
+          [
+            320.0,
+            -109.06565859999999
+          ],
+          [
+            320.0,
+            -31.529773078527565
+          ],
+          [
+            330.4797492367902,
+            -33.29319280331876
+          ]
+        ],
+        "holes": []
+      }
+    }
+  ],
+  "input_mismatches": [],
+  "candidate_exists": false,
+  "compiled_mesh_exists": false,
+  "scope_limit": "Actual incident compiler cell IDs were not dumped by the immutable script. This point-only original-input inspection does not prove which fallback/polygonization event selected a wrong field or authorize repair."
+}

@@ -1,0 +1,134 @@
+{
+  "source": "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay.glb",
+  "mesh_nodes": 2451,
+  "unique_meshes": 2451,
+  "meshes_used_more_than_once": 0,
+  "primitives": 2530,
+  "materials": 54,
+  "images": 29,
+  "triangles": 340418,
+  "tiny_part_threshold_m": 0.35,
+  "tiny_parts": 399,
+  "zones": [
+    {
+      "zone": "飞机 ARES-07",
+      "meshes": 343,
+      "triangles": 62496,
+      "tiny_parts": 102
+    },
+    {
+      "zone": "机库大门（失效开启）",
+      "meshes": 336,
+      "triangles": 43006,
+      "tiny_parts": 87
+    },
+    {
+      "zone": "墙体",
+      "meshes": 222,
+      "triangles": 35248,
+      "tiny_parts": 0
+    },
+    {
+      "zone": "屋顶桁架/屋面",
+      "meshes": 213,
+      "triangles": 23004,
+      "tiny_parts": 0
+    },
+    {
+      "zone": "柱子/连接件",
+      "meshes": 176,
+      "triangles": 19008,
+      "tiny_parts": 0
+    },
+    {
+      "zone": "做旧散布物",
+      "meshes": 167,
+      "triangles": 7310,
+      "tiny_parts": 66
+    },
+    {
+      "zone": "东侧走廊+楼梯",
+      "meshes": 158,
+      "triangles": 23112,
+      "tiny_parts": 0
+    },
+    {
+      "zone": "地面/标线",
+      "meshes": 126,
+      "triangles": 18436,
+      "tiny_parts": 0
+    },
+    {
+      "zone": "电源/冷却/液压柜",
+      "meshes": 120,
+      "triangles": 13880,
+      "tiny_parts": 53
+    },
+    {
+      "zone": "储物区",
+      "meshes": 119,
+      "triangles": 18000,
+      "tiny_parts": 3
+    },
+    {
+      "zone": "静态机械臂（运行时隐藏）",
+      "meshes": 95,
+      "triangles": 15696,
+      "tiny_parts": 48
+    },
+    {
+      "zone": "控制室",
+      "meshes": 80,
+      "triangles": 10280,
+      "tiny_parts": 0
+    },
+    {
+      "zone": "行车吊",
+      "meshes": 61,
+      "triangles": 11248,
+      "tiny_parts": 0
+    },
+    {
+      "zone": "维修平台+楼梯",
+      "meshes": 57,
+      "triangles": 9900,
+      "tiny_parts": 8
+    },
+    {
+      "zone": "工具桌/工具墙/工具车",
+      "meshes": 42,
+      "triangles": 7828,
+      "tiny_parts": 26
+    },
+    {
+      "zone": "损坏区",
+      "meshes": 33,
+      "triangles": 4742,
+      "tiny_parts": 2
+    },
+    {
+      "zone": "灯具",
+      "meshes": 28,
+      "triangles": 4144,
+      "tiny_parts": 0
+    },
+    {
+      "zone": "其他",
+      "meshes": 26,
+      "triangles": 8980,
+      "tiny_parts": 4
+    },
+    {
+      "zone": "货箱/掩体",
+      "meshes": 25,
+      "triangles": 2828,
+      "tiny_parts": 0
+    },
+    {
+      "zone": "火星外景",
+      "meshes": 24,
+      "triangles": 1272,
+      "tiny_parts": 0
+    }
+  ]
+}

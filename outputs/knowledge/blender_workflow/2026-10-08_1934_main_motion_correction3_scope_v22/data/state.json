@@ -1,0 +1,16 @@
+{
+  "role": "A",
+  "status": "withdrawn_unissued_draft",
+  "model_operations": false,
+  "input_is_failed_candidate": true,
+  "used_before_build": 2,
+  "allowed_builds": 0,
+  "remaining_after_build": null,
+  "threshold_changed": false,
+  "design_shape_changed": false,
+  "technical_acceptance": "unverified",
+  "visual_acceptance": "unverified",
+  "next_actor": "P",
+  "reserved_not_authorized": 1,
+  "reason": "C pose provenance clarification; no saved model fault established"
+}

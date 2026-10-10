@@ -1,0 +1,230 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "Required collections",
+      "pass_check": true,
+      "detail": [
+        "Architecture",
+        "Aircraft",
+        "Machinery",
+        "Props",
+        "Structural",
+        "Environment",
+        "Lighting"
+      ]
+    },
+    {
+      "check": "Meaningful object names",
+      "pass_check": true,
+      "detail": []
+    },
+    {
+      "check": "Metric units",
+      "pass_check": true,
+      "detail": "1 Blender unit = 1 metre"
+    },
+    {
+      "check": "Final saved build identity",
+      "pass_check": true,
+      "detail": {
+        "file": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/worlds/red_horizon_hangar/2026-09-07_0219_aircraft_refinement_v02/models/Red_Horizon_ARES07_Aircraft_v02.blend",
+        "tag": "ARES07_FINAL_20260907",
+        "generator_sha256": "69cc59e918e27f43998da6274f9455a08c05faf27528c12e9e50f643f4fcb3bf"
+      }
+    },
+    {
+      "check": "Aircraft dimensions",
+      "pass_check": true,
+      "detail": {
+        "xyz_m": [
+          10.781,
+          11.5,
+          4.645
+        ],
+        "max_height": 4.645392894744873
+      }
+    },
+    {
+      "check": "Landing gear grounded",
+      "pass_check": true,
+      "detail": {
+        "lowest_aircraft_point": -5.245366363482162e-09
+      }
+    },
+    {
+      "check": "Human-height camera",
+      "pass_check": true,
+      "detail": "1.75m"
+    },
+    {
+      "check": "Aircraft can pass jammed door",
+      "pass_check": true,
+      "detail": "11m span x 4.75m height clear through door thickness"
+    },
+    {
+      "check": "Route / Entry_to_aircraft",
+      "pass_check": true,
+      "detail": {
+        "swept_clearance_width_m": 0.7,
+        "floor_samples": 39,
+        "collisions": [],
+        "floor_gaps": [],
+        "headroom_hits": []
+      }
+    },
+    {
+      "check": "Route / Aircraft_circulation",
+      "pass_check": true,
+      "detail": {
+        "swept_clearance_width_m": 0.7,
+        "floor_samples": 139,
+        "collisions": [],
+        "floor_gaps": [],
+        "headroom_hits": []
+      }
+    },
+    {
+      "check": "Route / To_stores",
+      "pass_check": true,
+      "detail": {
+        "swept_clearance_width_m": 0.7,
+        "floor_samples": 41,
+        "collisions": [],
+        "floor_gaps": [],
+        "headroom_hits": []
+      }
+    },
+    {
+      "check": "Route / To_stair",
+      "pass_check": true,
+      "detail": {
+        "swept_clearance_width_m": 0.7,
+        "floor_samples": 32,
+        "collisions": [],
+        "floor_gaps": [],
+        "headroom_hits": []
+      }
+    },
+    {
+      "check": "Route / West_narrow_service",
+      "pass_check": true,
+      "detail": {
+        "swept_clearance_width_m": 0.7,
+        "floor_samples": 36,
+        "collisions": [],
+        "floor_gaps": [],
+        "headroom_hits": []
+      }
+    },
+    {
+      "check": "Route / Catwalk_to_control",
+      "pass_check": true,
+      "detail": {
+        "swept_clearance_width_m": 0.7,
+        "floor_samples": 28,
+        "collisions": [],
+        "floor_gaps": [],
+        "headroom_hits": []
+      }
+    },
+    {
+      "check": "Stairs / MaintenancePlatform_Access",
+      "pass_check": true,
+      "detail": {
+        "rise_m": 0.16499999999999998,
+        "tread_m": 0.27,
+        "width_m": 1.15,
+        "errors": []
+      }
+    },
+    {
+      "check": "Stairs / EastStair_Lower",
+      "pass_check": true,
+      "detail": {
+        "rise_m": 0.17333333333333334,
+        "tread_m": 0.32,
+        "width_m": 2.2,
+        "errors": []
+      }
+    },
+    {
+      "check": "Stairs / EastStair_Upper",
+      "pass_check": true,
+      "detail": {
+        "rise_m": 0.17333333333333334,
+        "tread_m": 0.32,
+        "width_m": 2.2,
+        "errors": []
+      }
+    },
+    {
+      "check": "Connection / Lower flight to mid landing",
+      "pass_check": true,
+      "detail": "Walking surfaces continuous within 4cm tolerance"
+    },
+    {
+      "check": "Connection / Upper flight to top landing",
+      "pass_check": true,
+      "detail": "Walking surfaces continuous within 4cm tolerance"
+    },
+    {
+      "check": "Connection / Top landing to catwalk",
+      "pass_check": true,
+      "detail": "Walking surfaces continuous within 4cm tolerance"
+    },
+    {
+      "check": "Connection / Catwalk through control doorway",
+      "pass_check": true,
+      "detail": "Walking surfaces continuous within 4cm tolerance"
+    },
+    {
+      "check": "Stair array counts",
+      "pass_check": true,
+      "detail": {
+        "MaintenancePlatform_Access_TreadModule": [
+          10
+        ],
+        "EastStair_Lower_TreadModule": [
+          15
+        ],
+        "EastStair_Upper_TreadModule": [
+          15
+        ]
+      }
+    },
+    {
+      "check": "Supported elevated structures",
+      "pass_check": true,
+      "detail": {
+        "load_columns": 20,
+        "footings": "Floor anchored with knee braces and under-deck bearers"
+      }
+    },
+    {
+      "check": "Required functional / abandonment areas",
+      "pass_check": true,
+      "detail": [
+        "Aircraft_Main",
+        "Robot_ServiceBase",
+        "Crane_HoistTrolley",
+        "ControlRoom_Floor",
+        "Catwalk_East",
+        "Door_BuckledSideLeaf",
+        "Damage_TornWallPanel",
+        "Damage_TiltedLiftDeck",
+        "Damage_DetachedLightHousing",
+        "Door_DustDrift_West",
+        "StorageRack_0_Shelf"
+      ]
+    }
+  ],
+  "stats": {
+    "objects": 1609,
+    "meshes": 414,
+    "shared_mesh_instances": 1267,
+    "cameras": 5,
+    "evaluated_triangles": 191264
+  },
+  "scope": "Geometric route sweeps and measurement checks; not an engine playtest or complete mesh intersection proof."
+}

@@ -1,0 +1,13 @@
+{
+  "task_id": "B33_TRACE_FAILED_NODE",
+  "B_request_sha256": "0152b75ae4727479c66f412a6d84364d5a5316248f3eca6ddb9636c8b38c9042",
+  "registration_sha256": "5be6ffdeb83b4ba61224507f57b00384b3c64487593ef27ca0728492cfffa851",
+  "scope_review": "accepted_one_numeric_diagnostic_no_model",
+  "findings": [
+    "Read full trace_failed_node.py and instrumentation_diff; frozen polygonization/field/earclip and threshold behavior preserved up to known failed node.",
+    "Only exclusive execution marker and incident trace outputs; production vertex/face assembly and compiled mesh writes removed; no bpy/Blender/subprocess.",
+    "Expected original assertion is caught solely to record failure and stop; unexpected exception remains failure. Existing prior-node numeric height computations are not mesh/model creation.",
+    "Line proximity ancestry is labelled candidate provenance, not exact unique proof; C must judge trace and method proposal.",
+    "One diagnostic execution, zero model budget, no alternate compiler execution or automatic retry."
+  ]
+}

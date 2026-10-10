@@ -1,0 +1,58 @@
+{
+  "recorded_at": "2026-10-09T19:33:54.730447-07:00",
+  "scope": "two proposal documents only; no workflow activation",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "ecc6e0b977e520147a726642bb79614a6701916846483de91c4be6ed9cc8572d"
+    },
+    {
+      "path": "docs/BLENDER_MODELING_PLAN.md",
+      "sha256": "b98a8ae4fb8ec14d3914dbd3e14dea478778a99460174af6d6c250b97cbe8777"
+    },
+    {
+      "path": "docs/MODELING_GOVERNANCE.md",
+      "sha256": "2cc581b07f26ff39d4cc169ac5cc0652d59d696e499fbb50fabf3fc9f2a65d49"
+    },
+    {
+      "path": "docs/C_MODEL_REVIEW_GUIDANCE.md",
+      "sha256": "6ea1c6075c50ca68ca691b56740355d64d92848e4c7a64192a2fc72eb6280013"
+    },
+    {
+      "path": "docs/learning/AUTOMATIC_WORKFLOW.md",
+      "sha256": "d962243f5158bb098ccddc9adc5b42812256d4019315760d88bf23a0fd148575"
+    },
+    {
+      "path": "docs/learning/ERROR_LOG.md",
+      "sha256": "4277320863212fe388f8b2128e58f86fb7e94aecdb9494006e3bda3686630bc1"
+    },
+    {
+      "path": "docs/learning/LESSONS.md",
+      "sha256": "98ec0b75252e54e5b7a446fb2a5d6ebeef9aad142af2aaf28e574bff9b88caf8"
+    },
+    {
+      "path": "config/blender_workflow_control.json",
+      "sha256": "3c80320f284917265d011c501cd15a31f7782b81669c2a2cb1548ecb508c256b"
+    },
+    {
+      "path": "tools/project_journal.py",
+      "sha256": "2369d289c637486a6e11a64565b6fb3eef3d4c3bf1b74e15ff79c183a60933cb"
+    },
+    {
+      "path": "tools/blender_workflow_guard.py",
+      "sha256": "4cca924657c855f3a20bde13bff94e76a4e58ab7ae04cc008535a9a95cd67101"
+    },
+    {
+      "path": "docs/run_registry.json",
+      "sha256": "128c8154b8003bb5b4203c01b575b9b98f25dff3b3cc6b8d597370c124c78f2e"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_bounded_workflow_trial_v01/data/state.json",
+      "sha256": "bb36e6833c3582fdb04ff8790ca39a65907ea2e20066b63de1a7f25459658e21"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_bounded_workflow_trial_v01/reports/EVALUATION.md",
+      "sha256": "0bcb6b352f34ed46a2a4f219d1b026ee69eede8f269e366e7f8a94b0fb33ee7c"
+    }
+  ]
+}

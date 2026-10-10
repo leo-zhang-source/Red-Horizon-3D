@@ -1,0 +1,3 @@
+# C scope — B41 first bridge target failure
+
+P22 `C_BRIDGE_TARGET_FAILURE_TASK.md` assigns a read-only independent diagnosis of the frozen B41 first failure `bridge_target_uncovered`, cell `B26.inner.1.atlas.000210`. The fixed handoff SHA-256 is `882fcc94776735bdaaefe7cf855cf125a92cb1e23af47c612a2d51033defbd88`. Check its exact four-point domain against the approved inner-1 physical domain, B27 local bridge boundary, all 1,840 bottom-target triangles and 18 fixed side segments. Distinguish actual uncovered positive area from a checker, coordinate or historical target-expression issue. The single numeric budget is spent, model budget remains zero. No Blender, target rewrite, gap fill, B arrangement rerun or design decision is authorized.

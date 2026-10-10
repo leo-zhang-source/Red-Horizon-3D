@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "checks": {
+    "file_reopened": true,
+    "gap_1": true,
+    "parent_1": true,
+    "gap_30": true,
+    "parent_30": true,
+    "gap_60": true,
+    "parent_60": true,
+    "open_gap_18m": true,
+    "lift_travel_3m": true,
+    "render_exists": true,
+    "no_missing_dependencies": true
+  }
+}

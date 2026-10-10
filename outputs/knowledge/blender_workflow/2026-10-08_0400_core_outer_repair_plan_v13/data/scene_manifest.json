@@ -1,0 +1,19 @@
+{
+  "target_objects": [
+    "B14.core.base.05",
+    "B16.core.contact.outer.1"
+  ],
+  "protected_object_count": 1941,
+  "base_region_ref": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/data/diagnostic_analysis.json",
+    "sha256": "53d2c8925a7d7ed2d2f4097ddb9b0c8bd2482c0130c7ca3b8e44f4559a78781b"
+  },
+  "shoe_protected_ref": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/data/protected_upper_records.json",
+    "sha256": "7c14970b62d2cf07368612fda5650b9a59d9d20c0182b3ca3bc79d6e8cd0f26b"
+  },
+  "shoe_map_ref": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/data/interface_map.json",
+    "sha256": "a144830f2ad2e678a0da449f5a67827c1df57edb13724570510d0789bfbe1297"
+  }
+}

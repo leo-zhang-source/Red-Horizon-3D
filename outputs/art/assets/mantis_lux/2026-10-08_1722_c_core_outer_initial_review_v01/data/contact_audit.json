@@ -1,0 +1,51 @@
+{
+  "checks": {
+    "shoe_projection_contiguous": true,
+    "full_shoe_base_coverage": true,
+    "full_shoe_five_mm_contact": true,
+    "carrier_3640_lower": true,
+    "carrier_3640_top": true,
+    "carrier_roles_complete": true
+  },
+  "passed": true,
+  "shoe_base": {
+    "lower_triangles": 164,
+    "top_triangles": 164,
+    "projected_lower_area_m2": 123.62865640651762,
+    "projected_top_area_m2": 123.62865640651762,
+    "lower_triangle_sum_area_m2": 123.62865640651762,
+    "lower_overlap_area_m2": 0,
+    "top_missing_from_lower_area_m2": 0.0,
+    "lower_missing_from_top_area_m2": 0.0,
+    "base_coverage_missing_m2": 0.0,
+    "overlap_piece_area_m2": 123.62865640651756,
+    "lower_triangles_with_base_overlap": 164,
+    "minimum_analytic_gap_m": 0.004695423388795916,
+    "maximum_analytic_gap_m": 0.005013419146791875,
+    "negative_examples": []
+  },
+  "carrier": {
+    "roles": {
+      "lower": 130,
+      "top": 130,
+      "wall": 228,
+      "unknown": 0
+    },
+    "lower": {
+      "samples": 3640
+    },
+    "top": {
+      "samples": 3640
+    },
+    "lower_gap_range_m": [
+      0.004975304404183589,
+      0.005034544354799664
+    ],
+    "top_gap_range_m": [
+      0.0050048828125,
+      0.0050048828125
+    ],
+    "maximum_sample_reconstruction_error_m": 3.145720107178122e-05
+  },
+  "source": "Independent C analytic overlay of actual evaluated meshes; ray-hit extraction from independently reopened Blender candidate"
+}

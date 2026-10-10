@@ -1,0 +1,18 @@
+{
+  "role": "C_independent_visual_review",
+  "candidate_sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+  "handoff_sha256": "0c133f4c475aa4ebbd8794345d79e3e56c504dd3c426cd1fa988a93fc967d69e",
+  "views_seen": ["hero", "top", "stern", "side", "propulsion", "fin", "spine", "repair_zone"],
+  "design_reference_seen": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+  "stage_design_visual": "failed",
+  "preserve": ["v06 broad hull silhouette", "two flat wide cyan outlet shapes and recessed dark cavity", "directional bow and wing plates where continuous", "eight swept fin distribution", "thin bronze spine inlay"],
+  "blocking_issues": ["SURF-C01", "SURF-C02", "SURF-C03", "SURF-C04", "SURF-C05", "SURF-C06"],
+  "first_article_scope": {
+    "decision": "appropriate_for_highest_risk_only",
+    "required": ["restore 22 protected originals from v06", "local right shield inner/root patch", "real geometry and same-view visual verification"],
+    "still_open": ["left shield root degenerate face", "three-zone armor composition", "propulsion shoulder integration", "eight fin roots", "both low tapered spines"]
+  },
+  "blender_run_by_C": false,
+  "geometry_numbers_source": "B17 author diagnosis, not C independent Blender measurement",
+  "user_acceptance": "pending"
+}

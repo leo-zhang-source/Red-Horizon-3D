@@ -1,0 +1,225 @@
+{
+  "scope": "readonly actual v06/R3 extraction; failed A4 never used as normal envelope",
+  "footprints": {
+    "B14.shield.root.1": {
+      "polygon_xy": [
+        [
+          256,
+          -20
+        ],
+        [
+          464,
+          -55
+        ],
+        [
+          590,
+          -149
+        ],
+        [
+          461,
+          -206
+        ],
+        [
+          238,
+          -181
+        ]
+      ],
+      "signed_area": -43587.0,
+      "area": 43587.0,
+      "winding": "CW",
+      "outline_provenance": {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/build.py",
+        "sha256": "81f3aabae427c119414847f570913e98da22e4a202ff964a665b3f8cc57e822b"
+      },
+      "query_count": 1946,
+      "query_success": 1946,
+      "query_failed": 0,
+      "highest_z_range": [
+        131.3183117622163,
+        213.0
+      ],
+      "multilayer_grid_queries": 1741,
+      "discontinuity_pairs": 5
+    },
+    "B14.shield.inner.1": {
+      "polygon_xy": [
+        [
+          246,
+          -215
+        ],
+        [
+          464,
+          -238
+        ],
+        [
+          561,
+          -340
+        ],
+        [
+          460,
+          -438
+        ],
+        [
+          263,
+          -371
+        ]
+      ],
+      "signed_area": -46546.5,
+      "area": 46546.5,
+      "winding": "CW",
+      "outline_provenance": {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/build.py",
+        "sha256": "81f3aabae427c119414847f570913e98da22e4a202ff964a665b3f8cc57e822b"
+      },
+      "query_count": 2067,
+      "query_success": 2067,
+      "query_failed": 0,
+      "highest_z_range": [
+        88.64294271988614,
+        208.24228887181454
+      ],
+      "multilayer_grid_queries": 1813,
+      "discontinuity_pairs": 47
+    }
+  },
+  "neighbors": {
+    "B14.shield.upper.1": {
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "eligible_as_valid_neighbor": true,
+      "interior_top_query_hits": 117,
+      "thickness_success": 116,
+      "thickness_failed": 1,
+      "normal_thickness_summary": {
+        "min": 2.59463317489624,
+        "median": 2.5989278087615966,
+        "max": 2.729846549987793
+      },
+      "top_z_range": [
+        92.5341796875,
+        173.8974609375
+      ]
+    },
+    "B14.shield.lower.1": {
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "eligible_as_valid_neighbor": true,
+      "interior_top_query_hits": 116,
+      "thickness_success": 116,
+      "thickness_failed": 0,
+      "normal_thickness_summary": {
+        "min": 2.537534547805786,
+        "median": 2.5985422859191893,
+        "max": 5.56494910812378
+      },
+      "top_z_range": [
+        37.9720458984375,
+        187.0267333984375
+      ]
+    },
+    "B14.shield.outer.1": {
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "eligible_as_valid_neighbor": true,
+      "interior_top_query_hits": 62,
+      "thickness_success": 59,
+      "thickness_failed": 3,
+      "normal_thickness_summary": {
+        "min": 2.3379805812835692,
+        "median": 2.596200538635254,
+        "max": 5.314125610351563
+      },
+      "top_z_range": [
+        56.5380859375,
+        121.797119140625
+      ]
+    },
+    "B14.shoulder.inner.1": {
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "eligible_as_valid_neighbor": true,
+      "interior_top_query_hits": 201,
+      "thickness_success": 200,
+      "thickness_failed": 1,
+      "normal_thickness_summary": {
+        "min": 2.575608325958252,
+        "median": 2.599246097564697,
+        "max": 7.293172908782959
+      },
+      "top_z_range": [
+        135.8970947265625,
+        194.2174072265625
+      ]
+    },
+    "B14.spear.flank.1": {
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "eligible_as_valid_neighbor": true,
+      "interior_top_query_hits": 180,
+      "thickness_success": 179,
+      "thickness_failed": 1,
+      "normal_thickness_summary": {
+        "min": 2.5663283596038817,
+        "median": 2.597982717514038,
+        "max": 2.6816325912475585
+      },
+      "top_z_range": [
+        119.5289306640625,
+        196.96337890625
+      ]
+    }
+  },
+  "input_hashes_before": {
+    "baseline": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a",
+    "original_candidate": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+    "failed_candidate": "2f7f39dfab9de26d6f7d0e58e000984502f9eca17b523c33c6ec8fe081cf88cc",
+    "fixed_failure": "e5fcb83e66f69d5d61ad866043c64bf2d0849169ac5612da8c598eb822324a9a",
+    "B_proposal": "f9075e053e712609c89618f264da7a46df47a03eb5dde2280ce28becdb911bb3",
+    "A_decision": "cf6d959e5baae3bf38c3aa028374e2ce32eff689b3f4bb00469de214bd520fd5",
+    "A_brief": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86",
+    "v09_concept": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a",
+    "P_contract": "f6b9c70e55a8d6878c401f55b769a05be10f58bb896cd9738e443811b3076728",
+    "original_design_build": "81f3aabae427c119414847f570913e98da22e4a202ff964a665b3f8cc57e822b",
+    "frozen_footprint_parameters": "4ff3ab55b221af56ccae7bce36df3905d10dafad08fb99b0a21f8067b1947f62"
+  },
+  "input_hashes_after": {
+    "baseline": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a",
+    "original_candidate": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+    "failed_candidate": "2f7f39dfab9de26d6f7d0e58e000984502f9eca17b523c33c6ec8fe081cf88cc",
+    "fixed_failure": "e5fcb83e66f69d5d61ad866043c64bf2d0849169ac5612da8c598eb822324a9a",
+    "B_proposal": "f9075e053e712609c89618f264da7a46df47a03eb5dde2280ce28becdb911bb3",
+    "A_decision": "cf6d959e5baae3bf38c3aa028374e2ce32eff689b3f4bb00469de214bd520fd5",
+    "A_brief": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86",
+    "v09_concept": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a",
+    "P_contract": "f6b9c70e55a8d6878c401f55b769a05be10f58bb896cd9738e443811b3076728",
+    "original_design_build": "81f3aabae427c119414847f570913e98da22e4a202ff964a665b3f8cc57e822b",
+    "frozen_footprint_parameters": "4ff3ab55b221af56ccae7bce36df3905d10dafad08fb99b0a21f8067b1947f62"
+  },
+  "environment": {
+    "blender": "5.2.1 LTS",
+    "binary": "/Applications/Blender.app/Contents/MacOS/Blender",
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+    "renderer": "CYCLES"
+  },
+  "performance": {
+    "seconds": 0.34708912498899736,
+    "rss_bytes": 442204160
+  },
+  "model_changed": false,
+  "status": "measured; numeric support proposal pending"
+}

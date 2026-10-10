@@ -1,0 +1,15 @@
+{
+  "task_id": "C_P03_CARRIER_SOURCE_METHOD_REVIEW",
+  "status": "read_only_preflight_sufficient_for_bounded_trial",
+  "source_batch": "outputs/art/assets/mantis_lux/2026-10-08_0132_carrier_source_probe_v22",
+  "source_candidate_sha256": "44cdea121e1513a8f996003796221b91357bc4a8217681fe622a25edf7307dfb",
+  "audit": "data/audit.json",
+  "report": "reports/CARRIER_SOURCE_REVIEW.md",
+  "modeling_attempts": 0,
+  "programmatic_status": "frozen_JSON_independently_recomputed",
+  "independent_blender_status": "not_run_no_registered_C_inspect_task",
+  "visual_status": "not_applicable_no_new_model",
+  "original_source_feasible_false_retained": true,
+  "accepted_checkpoint": null,
+  "next_step": "P reviews bounded draft and releases separately if warranted; future C actual Blender candidate verification required"
+}

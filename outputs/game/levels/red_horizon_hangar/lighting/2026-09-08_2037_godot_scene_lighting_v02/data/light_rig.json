@@ -1,0 +1,183 @@
+{
+  "energy_k": 0.005,
+  "ambient_energy": 1.0,
+  "tonemap": "AgX",
+  "tonemap_exposure": 0.90125,
+  "camera": "Camera_01_Player_175cm",
+  "camera_v_fov_deg": 47.52,
+  "viewport": [
+    1920,
+    1080
+  ],
+  "renderer": "forward_plus",
+  "gi": "none",
+  "glow": 0.1,
+  "fill": 0.1,
+  "warm": 0.4,
+  "sky_color": [
+    0.5,
+    0.42,
+    0.38
+  ],
+  "sky_energy": 1.9,
+  "blender_world_color": [
+    0.344,
+    0.176,
+    0.096
+  ],
+  "lights": [
+    {
+      "name": "Aircraft_Service_Key",
+      "godot_type": "spot",
+      "watts": 2800.0,
+      "energy": 14.0,
+      "shadow": true,
+      "spot_angle": 66.0,
+      "range": 34.0
+    },
+    {
+      "name": "Aircraft_Warm_Rim",
+      "godot_type": "spot",
+      "watts": 3300.0,
+      "energy": 6.6,
+      "shadow": false,
+      "spot_angle": 70.0,
+      "range": 30.0
+    },
+    {
+      "name": "ControlRoom_CeilingGlow",
+      "godot_type": "spot",
+      "watts": 550.0,
+      "energy": 2.75,
+      "shadow": false,
+      "spot_angle": 70.0,
+      "range": 22.0
+    },
+    {
+      "name": "Hangar_SoftBounce",
+      "godot_type": "omni",
+      "watts": 1000.0,
+      "energy": 4.0,
+      "shadow": false,
+      "spot_angle": null,
+      "range": 46.0
+    },
+    {
+      "name": "Lamp_Area_-9_-19",
+      "godot_type": "spot",
+      "watts": 1000.0,
+      "energy": 2.0,
+      "shadow": false,
+      "spot_angle": 78.0,
+      "range": 30.0
+    },
+    {
+      "name": "Lamp_Area_-9_-7",
+      "godot_type": "spot",
+      "watts": 1700.0,
+      "energy": 8.5,
+      "shadow": true,
+      "spot_angle": 78.0,
+      "range": 30.0
+    },
+    {
+      "name": "Lamp_Area_-9_6",
+      "godot_type": "spot",
+      "watts": 1700.0,
+      "energy": 8.5,
+      "shadow": false,
+      "spot_angle": 78.0,
+      "range": 30.0
+    },
+    {
+      "name": "Lamp_Area_9_-19",
+      "godot_type": "spot",
+      "watts": 1000.0,
+      "energy": 2.0,
+      "shadow": false,
+      "spot_angle": 78.0,
+      "range": 30.0
+    },
+    {
+      "name": "Lamp_Area_9_-7",
+      "godot_type": "spot",
+      "watts": 1700.0,
+      "energy": 8.5,
+      "shadow": true,
+      "spot_angle": 78.0,
+      "range": 30.0
+    },
+    {
+      "name": "Lamp_Area_9_19",
+      "godot_type": "spot",
+      "watts": 1000.0,
+      "energy": 5.0,
+      "shadow": false,
+      "spot_angle": 78.0,
+      "range": 30.0
+    },
+    {
+      "name": "Lamp_Area_9_6",
+      "godot_type": "spot",
+      "watts": 1700.0,
+      "energy": 8.5,
+      "shadow": false,
+      "spot_angle": 78.0,
+      "range": 30.0
+    },
+    {
+      "name": "Mars_Entrance_Key",
+      "godot_type": "spot",
+      "watts": 16000.0,
+      "energy": 32.0,
+      "shadow": true,
+      "spot_angle": 62.0,
+      "range": 110.0
+    },
+    {
+      "name": "Mars_LowSun",
+      "godot_type": "sun",
+      "watts": 1.5,
+      "energy": 0.6,
+      "shadow": true,
+      "spot_angle": null,
+      "range": null
+    },
+    {
+      "name": "West_RoofBreach_Daylight",
+      "godot_type": "spot",
+      "watts": 4200.0,
+      "energy": 8.4,
+      "shadow": true,
+      "spot_angle": 54.0,
+      "range": 50.0
+    },
+    {
+      "name": "GIFill_FloorBounce_Fore",
+      "godot_type": "spot(GI stand-in)",
+      "watts": null,
+      "energy": 17.0,
+      "shadow": false,
+      "spot_angle": 100.0,
+      "range": 34.0
+    },
+    {
+      "name": "GIFill_FloorBounce_Aft",
+      "godot_type": "spot(GI stand-in)",
+      "watts": null,
+      "energy": 12.0,
+      "shadow": false,
+      "spot_angle": 100.0,
+      "range": 34.0
+    },
+    {
+      "name": "GIFill_BackWall",
+      "godot_type": "spot(GI stand-in)",
+      "watts": null,
+      "energy": 9.5,
+      "shadow": false,
+      "spot_angle": 105.0,
+      "range": 26.0
+    }
+  ]
+}

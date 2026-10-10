@@ -1,0 +1,45 @@
+{
+  "run_id": "2026-10-06_2021_orientation_fix_v06",
+  "source_runs": [
+    "2026-10-06_1734_exterior_detail_v04",
+    "2026-10-06_2009_bow_propulsion_v05"
+  ],
+  "status": "orientation_corrected_user_review_pending",
+  "attempt_count": 2,
+  "repair_limit": 3,
+  "accepted_checkpoint": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+    "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a",
+    "scope": "19 actual scene checks, 7 inspected views; user appearance review pending"
+  },
+  "validation": {
+    "structural": "passed: data/check_reopen.json",
+    "visual": "passed: data/visual_review.json",
+    "standalone": "passed: data/module_check.json",
+    "glb": "passed: data/export_check.json",
+    "package": "passed: data/delivery_check.json",
+    "user_acceptance": "pending"
+  },
+  "repair_count": 1,
+  "next_action": "Review correction. Future work must use pointed +Y bow convention in docs/MANTIS_ORIENTATION.md.",
+  "candidate": "workfiles/candidate.blend",
+  "schema_version": 1,
+  "updated_at": "2026-10-06T20:31:46.565527-07:00",
+  "stage": "exterior orientation correction delivered",
+  "current_task": "V06-ORIENTATION-CORRECTION",
+  "spec_path": "reports/SPEC.md",
+  "plan_path": "reports/PLAN.md",
+  "manifest_path": "data/scene_manifest.json",
+  "environment_path": "data/source_snapshot.json",
+  "orientation": {
+    "bow": "+Y pointed",
+    "stern": "-Y broad",
+    "exhaust": "-Y"
+  },
+  "known_issues": [
+    "No animation or Godot validation",
+    "Existing laser and inlet remain at historical broad-end locations; no interior reroute in this correction"
+  ],
+  "blocked_reason": null,
+  "candidate_sha256": "122c63e5f52109b6d887e2a3d74a85bb877fe8127c195749c925d25e3401acd8"
+}

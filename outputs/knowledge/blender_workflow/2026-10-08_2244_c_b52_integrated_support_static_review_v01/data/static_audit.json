@@ -1,0 +1,39 @@
+{
+  "scope": "document identities and row equality only; no proposed geometry evaluated",
+  "counts": {
+    "bound_files": 38,
+    "bound_inputs": 41,
+    "owned": 25,
+    "meshes": 22,
+    "roots": 3,
+    "protected": 1913,
+    "old_pair_proofs": 231,
+    "invalidated": 95,
+    "conditional": 136,
+    "original_licenses": 10,
+    "original_interface_rows": 73
+  },
+  "checks": {
+    "fixed_handoff_self_sha": true,
+    "binding_count_38_41": true,
+    "all_79_binding_hashes": true,
+    "five_changed_exact": true,
+    "25_entries_match_25_original_ids": true,
+    "22_meshes_3_roots_17_unchanged": true,
+    "geometry_change_flags_exact": true,
+    "protected_1913_same_source": true,
+    "nine_optical_ids_same_B34": true,
+    "roots_and_actions_same_B34": true,
+    "original_seat_constraints_same_B34": true,
+    "original_bearing_inlay_yoke_foot_same_B34": true,
+    "original_B34_seat_exact": true,
+    "original_ten_licenses_exact": true,
+    "invalid_95_indices_exact": true,
+    "invalid_95_rows_match_C2214": true,
+    "invalid_95_rows_match_original_pair_details": true,
+    "conditional_136_exact_complement": true,
+    "B43_all_73_rows_preserved_actual_expected": true,
+    "old_1pct_55pct_retained": true
+  },
+  "binding_mismatches": []
+}

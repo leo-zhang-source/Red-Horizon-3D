@@ -1,0 +1,35 @@
+{
+  "seq": 1,
+  "scope": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "meta": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+  "payload": [
+    "dict",
+    [
+      [
+        "id",
+        [
+          "str",
+          "x"
+        ]
+      ],
+      [
+        "v",
+        [
+          "list",
+          [
+            [
+              "str",
+              "1"
+            ],
+            [
+              "str",
+              "2"
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "sha256": "274b0ca13b54b4e6a7bc6eb76384f16ba3a0410fb79e59e0c2fe9608cde041a0"
+}

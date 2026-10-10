@@ -1,0 +1,96 @@
+{
+  "task_id": "B29_INSPECT_OUTER_SHOE_SCOPE",
+  "task": {
+    "operation": "inspect",
+    "role": "B",
+    "thread_id": "01a11a48-c47c-7eb3-8021-e089b2447a10",
+    "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+    "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+    "writes_model": false,
+    "write_scope": null,
+    "planning_assignment_id": "P10_OUTER_SHOE_SCOPE_PROBE",
+    "planning_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_0336_outer_shoe_scope_plan_v10/reports/TASK_CONTRACT.md",
+      "sha256": "61d86ac781e9f4632d680cdea58874891609531e1e9770d4cee73095f4884cd1"
+    },
+    "design_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+      "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+    },
+    "design_references": [
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+        "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+        "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+        "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+        "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+      }
+    ],
+    "task_evidence": {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/reports/SPEC.md",
+      "sha256": "42dbaff2b3b25f0c5835882007b1e83a51d115823bf9efa6cac2dbca59575cba"
+    },
+    "inputs": [
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/data/fixed_handoff.json",
+        "sha256": "3a13b35b68bb5f7308b267007609256a5524e9760d647b57396bd037f55751ae"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/reports/DIAGNOSIS.md",
+        "sha256": "eefec4f44028751d0103b10d7c2da56a7d91db8f7a7af8bb1a3765b75b93f8a6"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/data/outer_shoe_scope.json",
+        "sha256": "e3f5246e5aaa787024ac939ce8508e4b46357eaaf9b41d7b2a87fb6176cdbf05"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/workfiles/carrier05_t0.blend",
+        "sha256": "ddfff263629ee9fe39ca54d20e36f2cba6ef2679ed7bd4404ea68233d5ba3df4"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+        "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+        "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/data/inputs.json",
+        "sha256": "4171af308220ed692de92eb56d5bf8f224ed7d8658b6b29de7ab35b7a066237c"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/scripts/inspect_shoe.py",
+        "sha256": "5564402a6521cadb8da501f1b2eb0593ccb445ccd553e00af9cf57e470f4b415"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/scripts/read_utils.py",
+        "sha256": "61db908dfc488dc6616af221dc49ada6809b1d569d52e06b40fd31dff08d23e1"
+      }
+    ],
+    "commands_sha256": [
+      "d68b7d3fb42d640e02679905e0600d085742668858232b37fa5fbbb8a2b29de5"
+    ],
+    "visual_acceptance": [
+      "Read-only root-cause diagnosis; no new rendering or appearance acceptance"
+    ]
+  },
+  "argv": [
+    "/Applications/Blender.app/Contents/MacOS/Blender",
+    "-b",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/scripts/inspect_shoe.py"
+  ],
+  "review_note": "Read-only t0 full outer.1 raw/eval local/world topology; base05+brace0 references only. Whole1943 snapshot and input bytes exact. Full upper/lower/sidewall vertex and incident edge mappings, actual164/34 crosscheck, world-Z thickness over all upper/lower triangle intersections and full actual top-to-brace underside contact polygon overlay. No create/edit/save/render."
+}

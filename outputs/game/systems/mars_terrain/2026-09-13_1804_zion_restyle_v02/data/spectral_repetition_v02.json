@@ -1,0 +1,89 @@
+{
+  "tag": "v02",
+  "band_m": [
+    30,
+    400
+  ],
+  "maps": {
+    "new_badland_v02": {
+      "autocorr_second_peak": 0.254,
+      "autocorr_second_peak_at_m": 60.5,
+      "central_lobe_m": 60.0,
+      "concentration_top1pct": 0.2497,
+      "anisotropy": 3.128,
+      "ring_peak": 38.32,
+      "ring_peak_wavelength_m": 178.9,
+      "dominant_wavelength_m": 190.2,
+      "dominant_direction_deg": 21.8,
+      "rms_m": 8.5,
+      "origin": [
+        2338.0,
+        -3612.0
+      ]
+    },
+    "new_dune_site_v02": {
+      "autocorr_second_peak": 0.247,
+      "autocorr_second_peak_at_m": 96.2,
+      "central_lobe_m": 96.0,
+      "concentration_top1pct": 0.3958,
+      "anisotropy": 2.686,
+      "ring_peak": 130.56,
+      "ring_peak_wavelength_m": 178.9,
+      "dominant_wavelength_m": 161.9,
+      "dominant_direction_deg": 108.4,
+      "rms_m": 3.58,
+      "origin": [
+        -14912.0,
+        -16512.0
+      ]
+    },
+    "new_slickrock_v02": {
+      "autocorr_second_peak": 0.214,
+      "autocorr_second_peak_at_m": 299.8,
+      "central_lobe_m": 100.0,
+      "concentration_top1pct": 0.332,
+      "anisotropy": 2.281,
+      "ring_peak": 84.24,
+      "ring_peak_wavelength_m": 178.9,
+      "dominant_wavelength_m": 134.5,
+      "dominant_direction_deg": 66.8,
+      "rms_m": 8.89,
+      "origin": [
+        6388.0,
+        -4512.0
+      ]
+    },
+    "old_badland_site": {
+      "autocorr_second_peak": 0.483,
+      "autocorr_second_peak_at_m": 40.5,
+      "central_lobe_m": 40.0,
+      "concentration_top1pct": 0.2693,
+      "anisotropy": 3.143,
+      "ring_peak": 26.1,
+      "ring_peak_wavelength_m": 97.0,
+      "dominant_wavelength_m": 100.4,
+      "dominant_direction_deg": 11.3,
+      "rms_m": 6.58,
+      "origin": [
+        2338.0,
+        -3612.0
+      ]
+    },
+    "old_dune_site": {
+      "autocorr_second_peak": 0.49,
+      "autocorr_second_peak_at_m": 36.1,
+      "central_lobe_m": 36.0,
+      "concentration_top1pct": 0.223,
+      "anisotropy": 2.909,
+      "ring_peak": 6.53,
+      "ring_peak_wavelength_m": 125.8,
+      "dominant_wavelength_m": 73.7,
+      "dominant_direction_deg": 30.3,
+      "rms_m": 4.19,
+      "origin": [
+        -14912.0,
+        -16512.0
+      ]
+    }
+  }
+}

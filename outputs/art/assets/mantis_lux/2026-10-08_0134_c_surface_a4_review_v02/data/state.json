@@ -1,0 +1,17 @@
+{
+  "task": "P01_SURFACE_RESTORE_SHIELD_SAMPLE_C_A4_REVIEW",
+  "status": "a4_visual_failed_method_precision_pending",
+  "candidate": "outputs/art/assets/mantis_lux/2026-10-08_0012_surface_contact_sample_v20/workfiles/candidate_a4.blend",
+  "candidate_sha256": "2f7f39dfab9de26d6f7d0e58e000984502f9eca17b523c33c6ec8fe081cf88cc",
+  "fixed_handoff_original": "outputs/art/assets/mantis_lux/2026-10-08_0012_surface_contact_sample_v20/data/fixed_handoff.json",
+  "fixed_handoff_first_check": "104/105 match, freeze log SHA mismatch; retained",
+  "fixed_handoff_revised": "outputs/art/assets/mantis_lux/2026-10-08_0012_surface_contact_sample_v20/data/fixed_handoff_r2.json",
+  "fixed_handoff_revised_sha256": "da0585c4322987bb09998736171b67bd0f93bbfc25eb240d1902b46e79fd66b8",
+  "model_modified_by_C": false,
+  "program_check": "revised handoff 105/105 hashes match; no C Blender scene check",
+  "visual_check": "six a4 views compared with R3 and v09; failed",
+  "method_check": "conditional planning suitability, exact source/support footprint and numeric envelope still required before B task",
+  "user_acceptance": "pending",
+  "report": "reports/SURFACE_A4_REVIEW.md",
+  "next_step": "P requests read-only source/support footprint evidence, then freezes technical contract; C independently checks next candidate"
+}

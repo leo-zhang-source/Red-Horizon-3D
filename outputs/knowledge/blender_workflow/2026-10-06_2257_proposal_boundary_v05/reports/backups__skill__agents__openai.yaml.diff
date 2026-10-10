@@ -1,0 +1,9 @@
+--- backups/skill/agents/openai.yaml
++++ /Users/leozhang/.codex/skills/blender-modular-workflow/agents/openai.yaml
+@@ -1,4 +1,4 @@
+ interface:
+   display_name: "Blender 模块化建模"
+-  short_description: "分阶段推进复杂资产与大型场景，结合多视角验收、检查点和中断恢复"
+-  default_prompt: "使用 $blender-modular-workflow，按当前项目规格与状态推进 Blender 建模，执行多视角检查并保存可续作检查点。"
++  short_description: "承接已授权模型任务的建模方法：构建、实检、局部修正与可恢复交付"
++  default_prompt: "使用 $blender-modular-workflow，先核对本轮是设计方案还是已获授权的建模任务。方案阶段先交方案；进入建模阶段后按分工执行、检查并保存可续作记录。"

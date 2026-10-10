@@ -1,0 +1,157 @@
+{
+  "passed": true,
+  "scope": "static design stage; not motion clearance, independent reviewer or user approval",
+  "checks": [
+    {
+      "name": "all source objects exact evaluated geometry transforms hierarchy materials properties visibility camera light data",
+      "passed": true,
+      "detail": {
+        "count": 2675,
+        "bad": []
+      }
+    },
+    {
+      "name": "source materials and world unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "new objects within design namespace",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all new objects follow intended legacy mounts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no action or drivers authored",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source yaw pitch scale retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique stable IDs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "new solid evaluated meshes manifold and nondegenerate",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "budget <=400 new <=3600 total <=400000 triangles",
+      "passed": true,
+      "detail": {
+        "new": 290,
+        "total": 2971,
+        "triangles": 191663
+      }
+    },
+    {
+      "name": "preserved hull 1800m by 2610m",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "new coarse parts outside protected portal box",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual exhaust axes remain -Y and 500m ray bundle clear",
+      "passed": true,
+      "detail": {
+        "axes": {
+          "-1": [
+            8.742277657347586e-08,
+            -1.0,
+            0.0
+          ],
+          "1": [
+            8.742277657347586e-08,
+            -1.0,
+            0.0
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "name": "frozen v06 source hash unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "728 Godot files unchanged",
+      "passed": true,
+      "detail": {
+        "count": 728,
+        "bad": []
+      }
+    },
+    {
+      "name": "external image dependencies available",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "actual_new_envelopes": {
+    "design_services": [
+      [
+        -460.54150390625,
+        -468.53076171875,
+        -131.931884765625
+      ],
+      [
+        519.1505737304688,
+        262.4581604003906,
+        206.19126892089844
+      ]
+    ],
+    "design_propulsion": [
+      [
+        -399.2099609375,
+        -753.8699951171875,
+        -130.72853088378906
+      ],
+      [
+        399.21002197265625,
+        -573.5,
+        -85.9754638671875
+      ]
+    ],
+    "design_laser": [
+      [
+        -100.5,
+        -831.0,
+        25.0
+      ],
+      [
+        100.5,
+        -706.0,
+        54.20000076293945
+      ]
+    ],
+    "design_turrets": [
+      [
+        -697.5,
+        -414.1199951171875,
+        191.0193328857422
+      ],
+      [
+        697.5,
+        -298.5,
+        231.72943115234375
+      ]
+    ]
+  },
+  "seconds": 3.7085956249793526,
+  "peak_rss_bytes": 601767936
+}

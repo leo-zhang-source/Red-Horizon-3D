@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checks": {
+    "exact_module_object_set": true,
+    "geometry_materials_parents_and_properties_exact": true,
+    "world_transforms_equal_after_origin_translation": true,
+    "yaw_parent": true,
+    "recoil_detail_parent": true,
+    "origin_mount": true
+  },
+  "objects": 38,
+  "module_meshes": 29,
+  "max_transform_error": 3.814697265625e-06,
+  "bad": []
+}

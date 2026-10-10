@@ -1,0 +1,23 @@
+{
+  "task": "P35_SUPPORT_TARGET_FREEZE",
+  "B_thread": "01a11a48-c1a8-7c22-a651-aa3e545ca499",
+  "phase": "registration_prepared_pending_P_review_and_one_shot_order",
+  "production_numeric_used": 0,
+  "model_used": 0,
+  "Blender_used": 0,
+  "render_used": 0,
+  "prior_model_used": 2,
+  "reserved_model_slot": 1,
+  "current_candidate": null,
+  "source_checkpoint_read_only": "B38 frozen JSON and B31 complete source; no new .blend",
+  "spec": "reports/SPEC.md",
+  "plan": "reports/PLAN.md",
+  "manifest": "data/scene_manifest.json",
+  "synthetic_passed": 80,
+  "synthetic_evidence": "data/synthetic/attempt3",
+  "C_actual_review": "not begun",
+  "user_visual_acceptance": "not asserted",
+  "blocker": "P must review all executable inputs and register exact request, then issue single heavy-slot execution command",
+  "next_action": "P review then explicit authorization matching registration SHA; no actual numerical probe before that",
+  "recovery": "any existing/corrupt production_attempt_started.json consumes the one attempt regardless of this preparation state"
+}

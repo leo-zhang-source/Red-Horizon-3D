@@ -1,0 +1,15 @@
+{
+  "task": "P01_CORE_CONTACT_SAMPLE_C_A3_TARGETED_REVIEW",
+  "status": "a3_visual_failed_report_ready",
+  "candidate": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/workfiles/core_contact_a3.blend",
+  "candidate_sha256": "b4b473cdc57e095215036993e393cd2d931fd327f5364a2f587c30ccee2115b0",
+  "fixed_handoff": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/data/a3_fixed_failure.json",
+  "fixed_handoff_sha256": "6c708e834dac5f10961e0bbef0d429ae77cbabf655b6c7d327b894a82157c64f",
+  "attempts_by_C": 0,
+  "model_modified_by_C": false,
+  "program_check": "25 fixed-file hashes match; no C Blender scene check",
+  "visual_check": "six a3 views compared with four a1 views and v10 concept; partial improvement, still failed",
+  "user_acceptance": "pending",
+  "report": "reports/CORE_A3_REVIEW.md",
+  "next_step": "P manages B final permitted local correction or method review; C checks next fixed candidate only after P handoff"
+}

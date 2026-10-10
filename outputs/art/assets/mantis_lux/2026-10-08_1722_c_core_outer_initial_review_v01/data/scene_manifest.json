@@ -1,0 +1,11 @@
+{
+  "source_context": "B28 carrier05 scoped checkpoint, full context otherwise unaccepted",
+  "candidate_context": "B32 P13 single isolated first candidate, unaccepted",
+  "only_allowed_geometry_targets": ["B14.core.base.05", "B16.core.contact.outer.1"],
+  "base_scope": "Original 72 outer upper faces may be retopologized within exact 34-edge boundary; original 305 other polygons, including 97 inner and 61 carrier source, preserved",
+  "shoe_scope": "Original lower vertices 0-99 Z may change; original 200 XY and all upper vertices 100-199/top faces/perimeter, transform, materials and brace interface protected",
+  "protected_non_target_objects": 1941,
+  "special_interfaces": ["B16.core.contact.carrier.05", "B16.core.band_backing.05", "B14.core.brace.0"],
+  "protected_scene": ["camera", "lighting", "world", "materials", "collections", "entry", "other core sectors"],
+  "C_write_scope": "this review batch reports/data/logs/scripts only; no .blend write"
+}

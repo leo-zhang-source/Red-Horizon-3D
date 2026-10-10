@@ -1,0 +1,762 @@
+{
+ "v01/01_door_eye": {
+  "mean_ground_srgb": [
+   0.3722,
+   0.1875,
+   0.1069
+  ],
+  "ground_px_share": 0.593
+ },
+ "v01/03_apron_out": {
+  "mean_ground_srgb": [
+   0.4084,
+   0.2244,
+   0.1136
+  ],
+  "ground_px_share": 0.533
+ },
+ "v01/05_back_at_hangar": {
+  "mean_ground_srgb": [
+   0.372,
+   0.1424,
+   0.0507
+  ],
+  "ground_px_share": 0.57
+ },
+ "v01/06_overview_300m": {
+  "mean_ground_srgb": [
+   0.526,
+   0.4124,
+   0.3609
+  ],
+  "ground_px_share": 0.507
+ },
+ "v01/13_flight_low": {
+  "mean_ground_srgb": [
+   0.4027,
+   0.1489,
+   0.031
+  ],
+  "ground_px_share": 0.519
+ },
+ "v01/14_flight_high": {
+  "mean_ground_srgb": [
+   0.4565,
+   0.3073,
+   0.2458
+  ],
+  "ground_px_share": 0.493
+ },
+ "v01/16_side_700m": {
+  "mean_ground_srgb": [
+   0.4747,
+   0.1489,
+   0.0013
+  ],
+  "ground_px_share": 0.63
+ },
+ "v01/20_badlands_close": {
+  "mean_ground_srgb": [
+   0.4343,
+   0.1512,
+   0.0224
+  ],
+  "ground_px_share": 0.616
+ },
+ "v01/21_badlands_mid": {
+  "mean_ground_srgb": [
+   0.4293,
+   0.2393,
+   0.1594
+  ],
+  "ground_px_share": 0.632
+ },
+ "v01/20_slickrock_close": {
+  "mean_ground_srgb": [
+   0.3729,
+   0.1157,
+   0.0181
+  ],
+  "ground_px_share": 0.632
+ },
+ "v01/21_slickrock_mid": {
+  "mean_ground_srgb": [
+   0.4011,
+   0.2352,
+   0.1681
+  ],
+  "ground_px_share": 0.651
+ },
+ "v01/20_mesa_close": {
+  "mean_ground_srgb": [
+   0.4059,
+   0.1303,
+   0.01
+  ],
+  "ground_px_share": 0.63
+ },
+ "v01/21_mesa_mid": {
+  "mean_ground_srgb": [
+   0.399,
+   0.2179,
+   0.1433
+  ],
+  "ground_px_share": 0.633
+ },
+ "v01/20_canyon_close": {
+  "mean_ground_srgb": [
+   0.4659,
+   0.1517,
+   0.0081
+  ],
+  "ground_px_share": 0.667
+ },
+ "v01/21_canyon_mid": {
+  "mean_ground_srgb": [
+   0.424,
+   0.2277,
+   0.1423
+  ],
+  "ground_px_share": 0.656
+ },
+ "v01/20_old_dune_site_close": {
+  "mean_ground_srgb": [
+   0.4472,
+   0.1527,
+   0.0186
+  ],
+  "ground_px_share": 0.593
+ },
+ "v01/21_old_dune_site_mid": {
+  "mean_ground_srgb": [
+   0.4231,
+   0.2322,
+   0.1501
+  ],
+  "ground_px_share": 0.621
+ },
+ "v01/20_crater_close": {
+  "mean_ground_srgb": [
+   0.3095,
+   0.0846,
+   0.0058
+  ],
+  "ground_px_share": 0.667
+ },
+ "v01/21_crater_mid": {
+  "mean_ground_srgb": [
+   0.3591,
+   0.183,
+   0.1119
+  ],
+  "ground_px_share": 0.667
+ },
+ "P/01_door_eye": {
+  "mean_ground_srgb": [
+   0.3778,
+   0.1971,
+   0.1168
+  ],
+  "ground_px_share": 0.588
+ },
+ "P/03_apron_out": {
+  "mean_ground_srgb": [
+   0.4304,
+   0.2648,
+   0.1557
+  ],
+  "ground_px_share": 0.522
+ },
+ "P/05_back_at_hangar": {
+  "mean_ground_srgb": [
+   0.5111,
+   0.4171,
+   0.3396
+  ],
+  "ground_px_share": 0.58
+ },
+ "P/06_overview_300m": {
+  "mean_ground_srgb": [
+   0.5556,
+   0.4601,
+   0.4023
+  ],
+  "ground_px_share": 0.502
+ },
+ "P/13_flight_low": {
+  "mean_ground_srgb": [
+   0.4809,
+   0.3888,
+   0.3187
+  ],
+  "ground_px_share": 0.509
+ },
+ "P/14_flight_high": {
+  "mean_ground_srgb": [
+   0.5289,
+   0.4346,
+   0.3733
+  ],
+  "ground_px_share": 0.486
+ },
+ "P/16_side_700m": {
+  "mean_ground_srgb": [
+   0.4607,
+   0.3844,
+   0.3169
+  ],
+  "ground_px_share": 0.517
+ },
+ "P/20_badlands_close": {
+  "mean_ground_srgb": [
+   0.4743,
+   0.3725,
+   0.2967
+  ],
+  "ground_px_share": 0.618
+ },
+ "P/21_badlands_mid": {
+  "mean_ground_srgb": [
+   0.5066,
+   0.4018,
+   0.3348
+  ],
+  "ground_px_share": 0.639
+ },
+ "P/20_slickrock_close": {
+  "mean_ground_srgb": [
+   0.4827,
+   0.4,
+   0.335
+  ],
+  "ground_px_share": 0.614
+ },
+ "P/21_slickrock_mid": {
+  "mean_ground_srgb": [
+   0.4964,
+   0.4077,
+   0.3529
+  ],
+  "ground_px_share": 0.633
+ },
+ "P/20_mesa_close": {
+  "mean_ground_srgb": [
+   0.4338,
+   0.3353,
+   0.2703
+  ],
+  "ground_px_share": 0.667
+ },
+ "P/21_mesa_mid": {
+  "mean_ground_srgb": [
+   0.4841,
+   0.3866,
+   0.3281
+  ],
+  "ground_px_share": 0.663
+ },
+ "P/20_canyon_close": {
+  "mean_ground_srgb": [
+   0.4754,
+   0.3874,
+   0.3184
+  ],
+  "ground_px_share": 0.663
+ },
+ "P/21_canyon_mid": {
+  "mean_ground_srgb": [
+   0.508,
+   0.4147,
+   0.3508
+  ],
+  "ground_px_share": 0.659
+ },
+ "P/20_old_dune_site_close": {
+  "mean_ground_srgb": [
+   0.5035,
+   0.3914,
+   0.3002
+  ],
+  "ground_px_share": 0.667
+ },
+ "P/21_old_dune_site_mid": {
+  "mean_ground_srgb": [
+   0.5205,
+   0.4183,
+   0.3423
+  ],
+  "ground_px_share": 0.638
+ },
+ "P/20_crater_close": {
+  "mean_ground_srgb": [
+   0.499,
+   0.4011,
+   0.326
+  ],
+  "ground_px_share": 0.632
+ },
+ "P/21_crater_mid": {
+  "mean_ground_srgb": [
+   0.5037,
+   0.4067,
+   0.3463
+  ],
+  "ground_px_share": 0.641
+ },
+ "W/01_door_eye": {
+  "mean_ground_srgb": [
+   0.3805,
+   0.1979,
+   0.1167
+  ],
+  "ground_px_share": 0.588
+ },
+ "W/03_apron_out": {
+  "mean_ground_srgb": [
+   0.4415,
+   0.2683,
+   0.1557
+  ],
+  "ground_px_share": 0.522
+ },
+ "W/05_back_at_hangar": {
+  "mean_ground_srgb": [
+   0.5964,
+   0.4442,
+   0.3382
+  ],
+  "ground_px_share": 0.58
+ },
+ "W/06_overview_300m": {
+  "mean_ground_srgb": [
+   0.5877,
+   0.4694,
+   0.4024
+  ],
+  "ground_px_share": 0.502
+ },
+ "W/13_flight_low": {
+  "mean_ground_srgb": [
+   0.5586,
+   0.4106,
+   0.3184
+  ],
+  "ground_px_share": 0.509
+ },
+ "W/14_flight_high": {
+  "mean_ground_srgb": [
+   0.5736,
+   0.447,
+   0.3733
+  ],
+  "ground_px_share": 0.486
+ },
+ "W/16_side_700m": {
+  "mean_ground_srgb": [
+   0.5491,
+   0.4086,
+   0.3177
+  ],
+  "ground_px_share": 0.517
+ },
+ "W/20_badlands_close": {
+  "mean_ground_srgb": [
+   0.564,
+   0.4005,
+   0.297
+  ],
+  "ground_px_share": 0.618
+ },
+ "W/21_badlands_mid": {
+  "mean_ground_srgb": [
+   0.5642,
+   0.4198,
+   0.3358
+  ],
+  "ground_px_share": 0.639
+ },
+ "W/20_slickrock_close": {
+  "mean_ground_srgb": [
+   0.5798,
+   0.4299,
+   0.3319
+  ],
+  "ground_px_share": 0.614
+ },
+ "W/21_slickrock_mid": {
+  "mean_ground_srgb": [
+   0.5538,
+   0.425,
+   0.3526
+  ],
+  "ground_px_share": 0.633
+ },
+ "W/20_mesa_close": {
+  "mean_ground_srgb": [
+   0.5265,
+   0.3647,
+   0.2727
+  ],
+  "ground_px_share": 0.667
+ },
+ "W/21_mesa_mid": {
+  "mean_ground_srgb": [
+   0.5449,
+   0.4053,
+   0.3293
+  ],
+  "ground_px_share": 0.663
+ },
+ "W/20_canyon_close": {
+  "mean_ground_srgb": [
+   0.5647,
+   0.4145,
+   0.3187
+  ],
+  "ground_px_share": 0.663
+ },
+ "W/21_canyon_mid": {
+  "mean_ground_srgb": [
+   0.5665,
+   0.4316,
+   0.3508
+  ],
+  "ground_px_share": 0.659
+ },
+ "W/20_old_dune_site_close": {
+  "mean_ground_srgb": [
+   0.5932,
+   0.4174,
+   0.3019
+  ],
+  "ground_px_share": 0.667
+ },
+ "W/21_old_dune_site_mid": {
+  "mean_ground_srgb": [
+   0.5844,
+   0.4344,
+   0.3415
+  ],
+  "ground_px_share": 0.638
+ },
+ "W/20_crater_close": {
+  "mean_ground_srgb": [
+   0.5963,
+   0.4324,
+   0.3237
+  ],
+  "ground_px_share": 0.632
+ },
+ "W/21_crater_mid": {
+  "mean_ground_srgb": [
+   0.5646,
+   0.4254,
+   0.3465
+  ],
+  "ground_px_share": 0.641
+ },
+ "R/01_door_eye": {
+  "mean_ground_srgb": [
+   0.3822,
+   0.1956,
+   0.1133
+  ],
+  "ground_px_share": 0.588
+ },
+ "R/03_apron_out": {
+  "mean_ground_srgb": [
+   0.4481,
+   0.259,
+   0.1409
+  ],
+  "ground_px_share": 0.522
+ },
+ "R/05_back_at_hangar": {
+  "mean_ground_srgb": [
+   0.6451,
+   0.3718,
+   0.224
+  ],
+  "ground_px_share": 0.58
+ },
+ "R/06_overview_300m": {
+  "mean_ground_srgb": [
+   0.6095,
+   0.4447,
+   0.3693
+  ],
+  "ground_px_share": 0.502
+ },
+ "R/13_flight_low": {
+  "mean_ground_srgb": [
+   0.6208,
+   0.3528,
+   0.219
+  ],
+  "ground_px_share": 0.509
+ },
+ "R/14_flight_high": {
+  "mean_ground_srgb": [
+   0.6094,
+   0.4142,
+   0.3241
+  ],
+  "ground_px_share": 0.486
+ },
+ "R/16_side_700m": {
+  "mean_ground_srgb": [
+   0.6186,
+   0.3403,
+   0.1921
+  ],
+  "ground_px_share": 0.517
+ },
+ "R/20_badlands_close": {
+  "mean_ground_srgb": [
+   0.6352,
+   0.3334,
+   0.1799
+  ],
+  "ground_px_share": 0.618
+ },
+ "R/21_badlands_mid": {
+  "mean_ground_srgb": [
+   0.6092,
+   0.3734,
+   0.2684
+  ],
+  "ground_px_share": 0.639
+ },
+ "R/20_slickrock_close": {
+  "mean_ground_srgb": [
+   0.6353,
+   0.3516,
+   0.2037
+  ],
+  "ground_px_share": 0.614
+ },
+ "R/21_slickrock_mid": {
+  "mean_ground_srgb": [
+   0.5844,
+   0.3763,
+   0.2825
+  ],
+  "ground_px_share": 0.633
+ },
+ "R/20_mesa_close": {
+  "mean_ground_srgb": [
+   0.569,
+   0.2788,
+   0.1402
+  ],
+  "ground_px_share": 0.667
+ },
+ "R/21_mesa_mid": {
+  "mean_ground_srgb": [
+   0.5729,
+   0.3525,
+   0.2579
+  ],
+  "ground_px_share": 0.663
+ },
+ "R/20_canyon_close": {
+  "mean_ground_srgb": [
+   0.6228,
+   0.3422,
+   0.1962
+  ],
+  "ground_px_share": 0.663
+ },
+ "R/21_canyon_mid": {
+  "mean_ground_srgb": [
+   0.6114,
+   0.3864,
+   0.2805
+  ],
+  "ground_px_share": 0.659
+ },
+ "R/20_old_dune_site_close": {
+  "mean_ground_srgb": [
+   0.6613,
+   0.3478,
+   0.1832
+  ],
+  "ground_px_share": 0.667
+ },
+ "R/21_old_dune_site_mid": {
+  "mean_ground_srgb": [
+   0.6339,
+   0.392,
+   0.2758
+  ],
+  "ground_px_share": 0.638
+ },
+ "R/20_crater_close": {
+  "mean_ground_srgb": [
+   0.6492,
+   0.3557,
+   0.2028
+  ],
+  "ground_px_share": 0.632
+ },
+ "R/21_crater_mid": {
+  "mean_ground_srgb": [
+   0.5939,
+   0.3739,
+   0.2762
+  ],
+  "ground_px_share": 0.641
+ },
+ "Rp/01_door_eye": {
+  "mean_ground_srgb": [
+   0.3824,
+   0.1956,
+   0.1132
+  ],
+  "ground_px_share": 0.588
+ },
+ "Rp/03_apron_out": {
+  "mean_ground_srgb": [
+   0.4486,
+   0.259,
+   0.1407
+  ],
+  "ground_px_share": 0.522
+ },
+ "Rp/05_back_at_hangar": {
+  "mean_ground_srgb": [
+   0.6486,
+   0.3717,
+   0.2223
+  ],
+  "ground_px_share": 0.58
+ },
+ "Rp/06_overview_300m": {
+  "mean_ground_srgb": [
+   0.6158,
+   0.4444,
+   0.3675
+  ],
+  "ground_px_share": 0.502
+ },
+ "Rp/13_flight_low": {
+  "mean_ground_srgb": [
+   0.6349,
+   0.352,
+   0.2114
+  ],
+  "ground_px_share": 0.509
+ },
+ "Rp/14_flight_high": {
+  "mean_ground_srgb": [
+   0.6184,
+   0.4137,
+   0.3208
+  ],
+  "ground_px_share": 0.486
+ },
+ "Rp/16_side_700m": {
+  "mean_ground_srgb": [
+   0.6353,
+   0.3391,
+   0.1807
+  ],
+  "ground_px_share": 0.517
+ },
+ "Rp/20_badlands_close": {
+  "mean_ground_srgb": [
+   0.6489,
+   0.3328,
+   0.173
+  ],
+  "ground_px_share": 0.618
+ },
+ "Rp/21_badlands_mid": {
+  "mean_ground_srgb": [
+   0.6228,
+   0.3727,
+   0.2639
+  ],
+  "ground_px_share": 0.639
+ },
+ "Rp/20_slickrock_close": {
+  "mean_ground_srgb": [
+   0.6412,
+   0.3513,
+   0.2001
+  ],
+  "ground_px_share": 0.614
+ },
+ "Rp/21_slickrock_mid": {
+  "mean_ground_srgb": [
+   0.5965,
+   0.3754,
+   0.2777
+  ],
+  "ground_px_share": 0.633
+ },
+ "Rp/20_mesa_close": {
+  "mean_ground_srgb": [
+   0.5995,
+   0.2765,
+   0.1231
+  ],
+  "ground_px_share": 0.667
+ },
+ "Rp/21_mesa_mid": {
+  "mean_ground_srgb": [
+   0.592,
+   0.3513,
+   0.2512
+  ],
+  "ground_px_share": 0.663
+ },
+ "Rp/20_canyon_close": {
+  "mean_ground_srgb": [
+   0.6386,
+   0.3412,
+   0.1866
+  ],
+  "ground_px_share": 0.663
+ },
+ "Rp/21_canyon_mid": {
+  "mean_ground_srgb": [
+   0.6227,
+   0.3857,
+   0.2757
+  ],
+  "ground_px_share": 0.659
+ },
+ "Rp/20_old_dune_site_close": {
+  "mean_ground_srgb": [
+   0.6809,
+   0.3475,
+   0.1722
+  ],
+  "ground_px_share": 0.667
+ },
+ "Rp/21_old_dune_site_mid": {
+  "mean_ground_srgb": [
+   0.6448,
+   0.3917,
+   0.2712
+  ],
+  "ground_px_share": 0.638
+ },
+ "Rp/20_crater_close": {
+  "mean_ground_srgb": [
+   0.6522,
+   0.3556,
+   0.2013
+  ],
+  "ground_px_share": 0.632
+ },
+ "Rp/21_crater_mid": {
+  "mean_ground_srgb": [
+   0.6073,
+   0.3731,
+   0.2715
+  ],
+  "ground_px_share": 0.641
+ }
+}

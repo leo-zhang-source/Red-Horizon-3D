@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "scope": "architectural layout and selected structural detail",
+  "reviewer": "assistant viewed actual rendered images",
+  "views": [
+    {
+      "path": "renders/preview/r3/exterior.png",
+      "observation": "Original exterior silhouette, main laser and narrow frontal inlet visually unchanged."
+    },
+    {
+      "path": "renders/preview/r3/architecture.png",
+      "observation": "Open route-only overview reviewed. Useful for room adjacency, but hides structural plates and is not used as the main architecture illustration."
+    },
+    {
+      "path": "renders/preview/r3/atrium.png",
+      "observation": "Three gallery levels, two stacked U-stairs, turn landings and lift shaft visible; landing interfaces legible."
+    },
+    {
+      "path": "renders/preview/r3/core_access.png",
+      "observation": "Original external core wall obscures the stair; replaced as a primary review angle by structure/core_stair."
+    },
+    {
+      "path": "renders/preview/r3/section.png",
+      "observation": "Route-only sectional overview reviewed; structural plates hidden, use structure/assembly for construction continuity."
+    },
+    {
+      "path": "renders/preview/r3/lower.png",
+      "observation": "Lower engineering rooms and hub adjacency inspected; isolated plan intentionally hides other floors and stairs."
+    },
+    {
+      "path": "renders/preview/r3/main.png",
+      "observation": "Hangar entry airlock, cargo, fabrication and central main level inspected."
+    },
+    {
+      "path": "renders/preview/r3/upper.png",
+      "observation": "Archive, control and reserve data with upper atrium adjacency inspected."
+    },
+    {
+      "path": "renders/preview/r3/stairs_eye.png",
+      "observation": "Actual intact atrium from standing height: treads, landings, head space and stacked levels visible; no geometry hidden."
+    },
+    {
+      "path": "renders/preview/r3/engineering.png",
+      "observation": "Intact coolant room from eye height: heat-exchanger fins, supply riser, overhead ribs and clear center aisle visible."
+    },
+    {
+      "path": "renders/preview/structure/assembly.png",
+      "observation": "Stepped inspection cutaway retains continuous deck plates, aft pressure wall and original lower hull; interior blocks visibly sit within the vessel. Section cuts are render-only."
+    },
+    {
+      "path": "renders/preview/structure/core_stair.png",
+      "observation": "Camera inside intact core: upper entry, proper slab opening, stairs down to original core floor visible; no masking of original walls."
+    },
+    {
+      "path": "renders/preview/structure/utilities.png",
+      "observation": "Underfloor power/coolant trunks and hull supports isolated for inspection; no claim of full functional simulation."
+    }
+  ],
+  "user_acceptance": "pending",
+  "limitations": [
+    "fictional pressure/thermal/structural concept, not engineering certification",
+    "coarse compartment art remains",
+    "no gameplay or elevator animation validation"
+  ]
+}

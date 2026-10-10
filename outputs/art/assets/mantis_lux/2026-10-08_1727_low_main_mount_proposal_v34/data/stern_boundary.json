@@ -1,0 +1,177 @@
+{
+  "method": "actual source-triangle XY intervals at each frame vertex;0.5deg yaw plus exact vertexYcritical angles; no extrapolated deck",
+  "outside_vertex_pose_cases": 188,
+  "worst_sampled_necessary_translation": {
+    "vertex": 40,
+    "yaw_deg": 25.0,
+    "x": -31.45204881220664,
+    "y": -828.6329235045129,
+    "actual_same_x_source_start_y": -825.0,
+    "necessary_forward_shift_at_this_pose": 3.63292350451286
+  },
+  "central_actual_source_start_y": -825.0,
+  "examples": [
+    {
+      "vertex": 40,
+      "yaw_deg": 25.0,
+      "x": -31.45204881220664,
+      "y": -828.6329235045129,
+      "actual_same_x_source_start_y": -825.0,
+      "necessary_forward_shift_at_this_pose": 3.63292350451286
+    },
+    {
+      "vertex": 56,
+      "yaw_deg": -25.0,
+      "x": 31.452048812206623,
+      "y": -828.6329235045129,
+      "actual_same_x_source_start_y": -825.0,
+      "necessary_forward_shift_at_this_pose": 3.63292350451286
+    },
+    {
+      "vertex": 55,
+      "yaw_deg": -25.0,
+      "x": 26.34313001135944,
+      "y": -828.5775285558339,
+      "actual_same_x_source_start_y": -825.0,
+      "necessary_forward_shift_at_this_pose": 3.577528555833851
+    },
+    {
+      "vertex": 41,
+      "yaw_deg": 25.0,
+      "x": -26.343130011359463,
+      "y": -828.5775285558337,
+      "actual_same_x_source_start_y": -825.0,
+      "necessary_forward_shift_at_this_pose": 3.5775285558337373
+    },
+    {
+      "vertex": 40,
+      "yaw_deg": 24.5,
+      "x": -31.796709328428808,
+      "y": -828.3569469837716,
+      "actual_same_x_source_start_y": -825.0,
+      "necessary_forward_shift_at_this_pose": 3.3569469837716497
+    },
+    {
+      "vertex": 56,
+      "yaw_deg": -24.5,
+      "x": 31.79670932842879,
+      "y": -828.3569469837715,
+      "actual_same_x_source_start_y": -825.0,
+      "necessary_forward_shift_at_this_pose": 3.356946983771536
+    },
+    {
+      "vertex": 41,
+      "yaw_deg": 24.5,
+      "x": -26.687501653568887,
+      "y": -828.3461373056364,
+      "actual_same_x_source_start_y": -825.0,
+      "necessary_forward_shift_at_this_pose": 3.3461373056363755
+    },
+    {
+      "vertex": 55,
+      "yaw_deg": -24.5,
+      "x": 26.68750165356887,
+      "y": -828.3461373056364,
+      "actual_same_x_source_start_y": -825.0,
+      "necessary_forward_shift_at_this_pose": 3.3461373056363755
+    },
+    {
+      "vertex": 39,
+      "yaw_deg": 25.0,
+      "x": -36.25806718955348,
+      "y": -828.3066317342837,
+      "actual_same_x_source_start_y": -825.0,
+      "necessary_forward_shift_at_this_pose": 3.3066317342836555
+    },
+    {
+      "vertex": 57,
+      "yaw_deg": -25.0,
+      "x": 36.258067189553444,
+      "y": -828.3066317342837,
+      "actual_same_x_source_start_y": -825.0,
+      "necessary_forward_shift_at_this_pose": 3.3066317342836555
+    },
+    {
+      "vertex": 42,
+      "yaw_deg": 25.0,
+      "x": -20.98051246788314,
+      "y": -828.1409803718842,
+      "actual_same_x_source_start_y": -825.0,
+      "necessary_forward_shift_at_this_pose": 3.1409803718842113
+    },
+    {
+      "vertex": 54,
+      "yaw_deg": -25.0,
+      "x": 20.980512467883123,
+      "y": -828.1409803718842,
+      "actual_same_x_source_start_y": -825.0,
+      "necessary_forward_shift_at_this_pose": 3.1409803718842113
+    },
+    {
+      "vertex": 41,
+      "yaw_deg": 24.000000000000004,
+      "x": -27.029840939202522,
+      "y": -828.1117496947483,
+      "actual_same_x_source_start_y": -825.0,
+      "necessary_forward_shift_at_this_pose": 3.111749694748255
+    },
+    {
+      "vertex": 55,
+      "yaw_deg": -24.000000000000004,
+      "x": 27.029840939202504,
+      "y": -828.1117496947483,
+      "actual_same_x_source_start_y": -825.0,
+      "necessary_forward_shift_at_this_pose": 3.111749694748255
+    },
+    {
+      "vertex": 40,
+      "yaw_deg": 24.000000000000004,
+      "x": -32.13894840212965,
+      "y": -828.0779732791409,
+      "actual_same_x_source_start_y": -825.0,
+      "necessary_forward_shift_at_this_pose": 3.077973279140906
+    },
+    {
+      "vertex": 56,
+      "yaw_deg": -24.000000000000004,
+      "x": 32.13894840212963,
+      "y": -828.0779732791409,
+      "actual_same_x_source_start_y": -825.0,
+      "necessary_forward_shift_at_this_pose": 3.077973279140906
+    },
+    {
+      "vertex": 39,
+      "yaw_deg": 24.5,
+      "x": -36.599697310606565,
+      "y": -827.9887277477575,
+      "actual_same_x_source_start_y": -825.0,
+      "necessary_forward_shift_at_this_pose": 2.98872774775748
+    },
+    {
+      "vertex": 57,
+      "yaw_deg": -24.5,
+      "x": 36.59969731060654,
+      "y": -827.9887277477575,
+      "actual_same_x_source_start_y": -825.0,
+      "necessary_forward_shift_at_this_pose": 2.98872774775748
+    },
+    {
+      "vertex": 42,
+      "yaw_deg": 24.5,
+      "x": -21.32127874891266,
+      "y": -827.9564028164611,
+      "actual_same_x_source_start_y": -825.0,
+      "necessary_forward_shift_at_this_pose": 2.95640281646115
+    },
+    {
+      "vertex": 54,
+      "yaw_deg": -24.5,
+      "x": 21.321278748912636,
+      "y": -827.9564028164611,
+      "actual_same_x_source_start_y": -825.0,
+      "necessary_forward_shift_at_this_pose": 2.95640281646115
+    }
+  ],
+  "interpretation": "a quantified real upper-frame projection overhang. Fixed foot andfoundation circle still fully source-covered. If upper-frame no-overhang is mandatory, at least the given positive-Y shift is necessary under this unchanged ellipse; not sufficient proof and not applied. Full source/other boundary/height/motion checks would be required under any changed parameters.",
+  "not_claimed": "global minimum design change or global impossibility; continuous nonpenetration remains separately certified"
+}

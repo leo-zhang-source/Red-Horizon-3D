@@ -1,0 +1,160 @@
+{
+  "task": "P01_B_SURFACE_DIAG",
+  "status": "diagnosis_complete_model_not_accepted",
+  "fixed_candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+    "sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+    "status": "frozen_failed_candidate_not_checkpoint"
+  },
+  "source_hashes": {
+    "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a",
+    "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749"
+  },
+  "roles": {
+    "B": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+    "P": "01a11a3c-0039-74d2-bbd6-3ea560c215ce",
+    "C": "pending_independent_review"
+  },
+  "evidence_files": [
+    {
+      "path": "data/aperture_diagnosis.json",
+      "sha256": "e8cd48f26f3f1fe8233877c3c92d2e8ade3b408407a30fa39111f06713566f2a"
+    },
+    {
+      "path": "data/contact_diagnosis.json",
+      "sha256": "ff9faa5c0ddc2775d5a7ced4111071d720b52393ad1ff085ef63e5f2187638d0"
+    },
+    {
+      "path": "data/inspect_result.json",
+      "sha256": "a906f95b521172345fa5d03330262e95f5563a0964e89483740921c6c7388dbc"
+    },
+    {
+      "path": "data/inspect_task.json",
+      "sha256": "3b0253fa161d39bc45e7f24144abc76beb3015eef0eadf2e700e650ab514ac63"
+    },
+    {
+      "path": "data/interfaces_diagnostic.json",
+      "sha256": "bdc83913a48b3692e699d32422a94879aea7c9874a2fa47d81b6edecc39a4522"
+    },
+    {
+      "path": "data/ownership.json",
+      "sha256": "14ed6e96fdcc6b3a7a7bf11a726c727debaf62666d3eda5d0a61321f5851aa19"
+    },
+    {
+      "path": "data/patch_sampling_diagnosis.json",
+      "sha256": "3a2544897b20cb8f4505cc70aaed18a2a7a014ff53bb5951801969bbf5f6b04a"
+    },
+    {
+      "path": "data/render_result.json",
+      "sha256": "a32ac2033560bb2bf20935367b846a2c933b9aae47c86c1ef154365e10722838"
+    },
+    {
+      "path": "data/render_task.json",
+      "sha256": "bf492fbda1ab6b87e61dd46115b68ee21fb2c46dbd68d16731f3f26fcea74c98"
+    },
+    {
+      "path": "data/restore_geometry.json",
+      "sha256": "4410148bc297f3a6a8b3b46a5e766ff02f4bbc0a7cfa71b80017da476d1228f8"
+    },
+    {
+      "path": "data/source_shell_geometry.json",
+      "sha256": "e80566217348e168b96fe015ce81d729cc90f403592ee8d1fbafca4245e7ac97"
+    },
+    {
+      "path": "data/state.json",
+      "sha256": "544e4922d71f5c4e9392fd08ce7741ee2a6dfe0862a7397d74216e5f7a537d4f"
+    },
+    {
+      "path": "logs/01_prepare_inspect.log",
+      "sha256": "9e3d5eb038db3086f8e283d1a2f21ccb437aa05a28acc9d47981e9d91f602546"
+    },
+    {
+      "path": "logs/01b_prepare_inspect.log",
+      "sha256": "df02378283ee0b01d16d16344619262e3ffc3ddc13d203306153a408aee9331a"
+    },
+    {
+      "path": "logs/02_inspect_r3.log",
+      "sha256": "64b49f65e6fd240933fada4f6b6169343d967356fce9ccb6601c86a20d9c5e3c"
+    },
+    {
+      "path": "logs/03_prepare_render.log",
+      "sha256": "f29bf230e6b4485f278239de06ab0da47acb0dcfc7389debf1e2df3a7e3de976"
+    },
+    {
+      "path": "logs/04_render_r3.log",
+      "sha256": "d7f6137ed3113cbe810d90edcc197a797fbac1ab09b0e385672e9187d7e39fd5"
+    },
+    {
+      "path": "renders/preview/fin.png",
+      "sha256": "ca3aa59db3f456bfc1075abac9247cfd7dc7f04644e7bbb2991556fe6b241555"
+    },
+    {
+      "path": "renders/preview/hero.png",
+      "sha256": "8fdae9fccff4f5108a9add20714cb4a7250b2fc12787aeab06e881dba810b48f"
+    },
+    {
+      "path": "renders/preview/propulsion.png",
+      "sha256": "b0788bd0fef301fbb3353789b7b821e328867f7e8c51fb2bd11dd10544fdeb58"
+    },
+    {
+      "path": "renders/preview/repair_zone.png",
+      "sha256": "f2018db62c1a30a0c89517d0f1fc4f1fa8e3de96eb4daeb4c7ef0bdf5a48c528"
+    },
+    {
+      "path": "renders/preview/side.png",
+      "sha256": "07f1245ea508b7cb465a2f9038b4536933fac406ef7ce3dd9edba9cddd98fc63"
+    },
+    {
+      "path": "renders/preview/spine.png",
+      "sha256": "4685432900313037e81c984793901a1a5c2baf65cdc546f5aeb6a257c4b90433"
+    },
+    {
+      "path": "renders/preview/stern.png",
+      "sha256": "64fed0ead3deacece10535e90511eabbd61f01d6cdd3b2c23ba3f2ea392521b3"
+    },
+    {
+      "path": "renders/preview/top.png",
+      "sha256": "f2615dc4e8f75f1f649dbda2e9bacd58127ca15f3807810d6d2bdba608d08f66"
+    },
+    {
+      "path": "reports/METHOD_REVIEW.md",
+      "sha256": "615c167dcfad595e803ae449b7e16885105f2b72e3b54c84238f93ea49c2dbd0"
+    },
+    {
+      "path": "reports/PLAN.md",
+      "sha256": "8cfe9d1ceee63b647a198a7534d64f2dfd851d8836c157a6ed7ab74810db12ac"
+    },
+    {
+      "path": "reports/SPEC.md",
+      "sha256": "129fcb0fab68d04c56b95042286432b125c0d79b08cb9fe5601262086ba83829"
+    },
+    {
+      "path": "reports/VISUAL_REVIEW.md",
+      "sha256": "b5bbf621abf4a2016ec954c80412563530d9d025b6e20bb344314c5985d28eab"
+    },
+    {
+      "path": "scripts/inspect_surface.py",
+      "sha256": "0bdb4c9a9368dbc916197f7b105b162b54e9ab49052e0366650ddd9965a5ac7b"
+    },
+    {
+      "path": "scripts/prepare_inspect_task.py",
+      "sha256": "e610168b25ef0e5425cbf1d603d8c3c39a11d1b8276cbb322c23cf603edd9ae5"
+    },
+    {
+      "path": "scripts/prepare_render_task.py",
+      "sha256": "dc0687edaba3f8aa959a200ef34ac7c2466aa0827baf3832a37454f0c5bd51c4"
+    },
+    {
+      "path": "scripts/render_surface_readonly.py",
+      "sha256": "a91f1c5f4c7fd5989873c861c6837f7e29a476d239f770bf3cfee88d0bd26865"
+    }
+  ],
+  "recommended_next": "Restore22 and right inner shield panel local method first article; P assignment required; no global R4",
+  "limitations": [
+    "Source/candidate not saved or changed",
+    "Raw boundary Z offsets are not full evaluated bearing gap approval",
+    "No belly inspection, full entry intersection or engine acceptance",
+    "C and user acceptance pending"
+  ],
+  "resource_slots": "released"
+}

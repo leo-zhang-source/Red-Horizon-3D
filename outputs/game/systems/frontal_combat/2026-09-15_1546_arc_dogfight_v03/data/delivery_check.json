@@ -1,0 +1,44 @@
+{
+  "checks": {
+    "protected_files_unchanged": true,
+    "tested_copy_matches_delivery": true,
+    "arc_checks": true,
+    "m5_checks": true,
+    "current_link": true,
+    "f5_scene_preserved": true
+  },
+  "changed_game_files": [
+    "godot_project/战斗/combat_dash.gd",
+    "godot_project/战斗/bullet_field_3d.gd",
+    "godot_project/战斗/combat_input.gd",
+    "godot_project/战斗/combat_gun_3d.gd",
+    "godot_project/战斗/combat_player_3d.gd",
+    "godot_project/战斗/combat_camera_3d.gd",
+    "godot_project/场景/正面弹幕测试/enemy_gunship_3d.gd",
+    "godot_project/场景/正面弹幕测试/arena_dressing.gd",
+    "godot_project/场景/正面弹幕测试/frontal_combat_test.gd"
+  ],
+  "new_game_files": [
+    "godot_project/战斗/enemy_fire_pattern.gd.uid",
+    "godot_project/战斗/enemy_fire_pattern.gd"
+  ],
+  "unexpected_changes": [],
+  "copy_mismatch": [],
+  "arc_check_count": 31,
+  "m5_check_count": 27,
+  "human_feel_verified": false,
+  "real_fps_verified": false,
+  "delivered_hashes": {
+    "godot_project/战斗/combat_dash.gd": "116826ce7c8620fe80ef14b2f2b77639d7aefebb3f326a7dfe567196c00c15a5",
+    "godot_project/战斗/bullet_field_3d.gd": "8785aceebeabbd8f5da02cd72b1c7188658bdd910f78371b0bcdd4781da79978",
+    "godot_project/战斗/combat_input.gd": "da2339872d1d979e0ee8deaf31da08d429da870d945581db89284bb2cfce3ee7",
+    "godot_project/战斗/combat_gun_3d.gd": "9d39d3e88cfa1652c63fd6c1f43e5096761137093c8b9fd4327a6b254825f1ba",
+    "godot_project/战斗/combat_player_3d.gd": "ec114fbbdba979f7a4eb98b8a3da7ef5ceb0418a244a9dd2e0e7199234630a85",
+    "godot_project/战斗/combat_camera_3d.gd": "18326a6a4ab51e1ee7e538d94ffbcda8993e5e615861d29e137548e091a06e74",
+    "godot_project/场景/正面弹幕测试/enemy_gunship_3d.gd": "16cf55932f1a0b95940bb578a050eee3286d78157c2ee7495c6f197648c6a651",
+    "godot_project/场景/正面弹幕测试/arena_dressing.gd": "5843623d7546399c92a02055d6e62674f78a5670cb8f095690e12cafae69cc77",
+    "godot_project/场景/正面弹幕测试/frontal_combat_test.gd": "b9a13b967559e267c1b469c16c11405f13470223ffd8e191dcb6cf0e6bc11b90",
+    "godot_project/战斗/enemy_fire_pattern.gd.uid": "dcfcc2f42bb02b7ce1ac028ca1bece34e9c9f1c0d2990accd80d65c65dd76dcb",
+    "godot_project/战斗/enemy_fire_pattern.gd": "fb205dee56cb82ea463dcdb6d0cac5022d723053f8539d295d4aeb7c658a40b2"
+  }
+}

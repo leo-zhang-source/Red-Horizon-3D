@@ -1,0 +1,22 @@
+[
+  {
+    "check": "full_inventory",
+    "status": "pass",
+    "detail": {
+      "parts": 4,
+      "source_pieces": 87,
+      "raw_triangles": 3863,
+      "raw_projection_types": {
+        "Polygon": 3427,
+        "LineString": 436
+      },
+      "bridge_faces": 1840,
+      "feet": [
+        4,
+        4,
+        2,
+        2
+      ]
+    }
+  }
+]

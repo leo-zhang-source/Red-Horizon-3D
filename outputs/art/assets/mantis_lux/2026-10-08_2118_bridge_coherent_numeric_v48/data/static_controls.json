@@ -1,0 +1,139 @@
+{
+  "status": "passed",
+  "count": 26,
+  "production_geometry_executions": 0,
+  "production_inputs_read": 0,
+  "file_access_during_fixtures": "forbidden",
+  "results": [
+    {
+      "id": "exact_binary64_rational",
+      "status": "passed",
+      "source": "synthetic_literal_only"
+    },
+    {
+      "id": "tiny_positive_cross",
+      "status": "passed",
+      "source": "synthetic_literal_only"
+    },
+    {
+      "id": "segment_cross_exact",
+      "status": "passed",
+      "source": "synthetic_literal_only"
+    },
+    {
+      "id": "segment_overlap_endpoints",
+      "status": "passed",
+      "source": "synthetic_literal_only"
+    },
+    {
+      "id": "rational_bit_capacity",
+      "status": "passed",
+      "source": "synthetic_literal_only"
+    },
+    {
+      "id": "rational_operation_capacity",
+      "status": "passed",
+      "source": "synthetic_literal_only"
+    },
+    {
+      "id": "unique_ear_numeric_key",
+      "status": "passed",
+      "source": "synthetic_literal_only"
+    },
+    {
+      "id": "canonical_hole_bridge_and_weak_ears",
+      "status": "passed",
+      "source": "synthetic_literal_only"
+    },
+    {
+      "id": "nonlinear_collinear_height_retained",
+      "status": "passed",
+      "source": "synthetic_literal_only"
+    },
+    {
+      "id": "DCEL_T_and_shared_node",
+      "status": "passed",
+      "source": "synthetic_literal_only"
+    },
+    {
+      "id": "synthetic_complete_flat_bridge_double_Z",
+      "status": "passed",
+      "source": "synthetic_literal_only"
+    },
+    {
+      "id": "synthetic_nonparallelogram_two_chart_inverse",
+      "status": "passed",
+      "source": "synthetic_literal_only"
+    },
+    {
+      "id": "synthetic_finite_bridge_full_XYZ_sides_thickness",
+      "status": "passed",
+      "source": "synthetic_literal_only"
+    },
+    {
+      "id": "allocation_reservation_stops_at_cap",
+      "status": "passed",
+      "source": "synthetic_literal_only"
+    },
+    {
+      "id": "finite_vertex_cap_before_dictionary_insertion",
+      "status": "passed",
+      "source": "synthetic_literal_only"
+    },
+    {
+      "id": "synthetic_tiny_world_Q_not_culled",
+      "status": "passed",
+      "source": "synthetic_literal_only"
+    },
+    {
+      "id": "original_fold_nodes_protected_and_independently_derived",
+      "status": "passed",
+      "source": "synthetic_literal_only"
+    },
+    {
+      "id": "normal_parallel",
+      "status": "passed",
+      "source": "synthetic_literal_only"
+    },
+    {
+      "id": "normal_opposite_not_same",
+      "status": "passed",
+      "source": "synthetic_literal_only"
+    },
+    {
+      "id": "normal_true_fold",
+      "status": "passed",
+      "source": "synthetic_literal_only"
+    },
+    {
+      "id": "convex_subtract_tiny_positive",
+      "status": "passed",
+      "source": "synthetic_literal_only"
+    },
+    {
+      "id": "triangle_distance_above",
+      "status": "passed",
+      "source": "synthetic_literal_only"
+    },
+    {
+      "id": "3D_vertical_intersection",
+      "status": "passed",
+      "source": "synthetic_literal_only"
+    },
+    {
+      "id": "conservative_norm_bound",
+      "status": "passed",
+      "source": "synthetic_literal_only"
+    },
+    {
+      "id": "float_storage_not_nominal_exact",
+      "status": "passed",
+      "source": "synthetic_literal_only"
+    },
+    {
+      "id": "all_local_python_AST_parse",
+      "status": "passed",
+      "source": "code_only"
+    }
+  ]
+}

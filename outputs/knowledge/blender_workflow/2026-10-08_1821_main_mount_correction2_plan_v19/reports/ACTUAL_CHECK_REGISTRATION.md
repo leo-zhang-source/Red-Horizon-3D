@@ -1,0 +1,5 @@
+# B38 actual numeric sequence registered
+
+P read final10 stage scripts and dependencies, retained prior submission and resolved identified source coverage limitations by explicit exact source-domain/boundary/thickness/stack proof and conservative complete original-source interval bounds. Runtime input is successful actual_r3 only. Registry SHA bb55c6af41c70151fd966daaeb3288451d3fd4b7ee905354976d15c25b5f4d1b; guard log11 passed. B alone runs B38_ACTUAL_NUMERIC_CHECKS.300s/stage,1200s whole sequence,3GiB observed single-worker RSS sampled250ms; failed measurement/first stage failure stops. Sampling is not kernel peak enforcement. No automatic retry/model mutation.
+
+Static scope release is not proof of numerical correctness or quality. Actual results, remaining uncertainty, all1090 motion cells and full source/contact evidence must be fixed and reviewed by C. A-approved frame free span retained, no all-projection support requirement. Model candidate, previous failed check evidence and P02used2/reserved1 remain unchanged. Visual/original7views and C/A acceptance pending.

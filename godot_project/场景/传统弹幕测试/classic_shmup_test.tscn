@@ -1,0 +1,6 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://场景/传统弹幕测试/classic_shmup_test.gd" id="1"]
+[ext_resource type="Resource" path="res://战斗/传统弹幕/classic_config.tres" id="2"]
+[node name="ClassicShmupTest" type="Node3D"]
+script = ExtResource("1")
+config = ExtResource("2")

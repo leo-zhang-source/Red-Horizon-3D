@@ -1,0 +1,11 @@
+{
+  "batch_id": "2026-10-06_232738",
+  "manifest": ".cleanup_quarantine/2026-10-06_232738/manifest.json",
+  "moved_count": 3,
+  "file_count": 48,
+  "bytes": 45015298,
+  "all_hashes_verified": true,
+  "retention_days": 30,
+  "restore_command": "python3 tools/project_cleanup.py restore 2026-10-06_232738 --apply",
+  "preserved": "v08 reports/data/logs, v06/v07 original assets, workflow fixes; no permanent deletion"
+}

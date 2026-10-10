@@ -1,0 +1,107 @@
+[
+  {
+    "path": "models/Red_Horizon_ARES07_Aircraft_v09.blend",
+    "bytes": 2682175,
+    "sha256": "f16ffba9f2eb4429c94e3806a43200847e36a095e9f275ed33f1414cfd682ffd"
+  },
+  {
+    "path": "exports/Red_Horizon_ARES07_Aircraft_v09.glb",
+    "bytes": 21737108,
+    "sha256": "7ea36082cd0584299ac398cd91f5b3e486564b8259e218e48fe2f138cc5ed75f"
+  },
+  {
+    "path": "exports/RobotArm_ARES_Service_v09.glb",
+    "bytes": 2692832,
+    "sha256": "975e79a3e6e7923710856665f8792effd2cba1d07b74c9bc3594254ee60e0eb3"
+  },
+  {
+    "path": "workfiles/RobotArm_v09_candidate_01.blend",
+    "bytes": 1131438,
+    "sha256": "1a9be54d5ba47387aa7bac56beb423e3bfe607e12acde8360945ae76cd1d5222"
+  },
+  {
+    "path": "workfiles/RobotArm_v09_candidate_02.blend",
+    "bytes": 1131431,
+    "sha256": "8a9b43ca40f1a3b14f4badfd0cf8b4ebd317a592e69842f5a46245cd4e84e9b1"
+  },
+  {
+    "path": "workfiles/RobotArm_v09_candidate_03.blend",
+    "bytes": 1131971,
+    "sha256": "062723f4d1b1a4d3d51702a3283a64b3cceeb0ddc9fb8aabdd2036f4f4c7e753"
+  },
+  {
+    "path": "workfiles/RobotArm_v09_stage1_folded.blend",
+    "bytes": 1133053,
+    "sha256": "ea30400cdbc78c8c47b7c834fae047464ad3398ed17f0e47580ad5b30e583c72"
+  },
+  {
+    "path": "workfiles/RobotArm_v09_stage2_rig.blend",
+    "bytes": 1293165,
+    "sha256": "2d8de92520bc5fcf0b7888607736b37f6552fe14dbab206f520e7157c2b3118f"
+  },
+  {
+    "path": "workfiles/RobotArm_v09_stage3_attachments.blend",
+    "bytes": 1330707,
+    "sha256": "73dee5fcb3417b30120c6bcc8cf2418a3fef702d764cc98d298beadd5c6f6595"
+  },
+  {
+    "path": "reports/robot_arm_animation_v09_delivery.md",
+    "bytes": 9285,
+    "sha256": "145a934bcd3d66f75e193133650f135d50d1116a39db05e3eff8e447c952d2f1"
+  },
+  {
+    "path": "previews/Robot_Maintenance_Blender_v09.mp4",
+    "bytes": 265990,
+    "sha256": "f2d9dd54883c76c07bb3cd8ffac9e45a3fc8feecf8dd8c6a770ced49d8622747"
+  },
+  {
+    "path": "previews/Robot_Maintenance_Godot_v09.mp4",
+    "bytes": 1310641,
+    "sha256": "ebed113b18936f5b7e6f8a0b080e7bfa9a58c5fa7deabaa9df436297953e961f"
+  },
+  {
+    "path": "previews/index.html",
+    "bytes": 3533,
+    "sha256": "976cc93a26ae5ba8601bb8e811b5383bc43ed95161c99a6f3ebcc722c4608ff2"
+  },
+  {
+    "path": "godot/Red_Horizon_ARES07_Aircraft_v09.glb.import",
+    "bytes": 1208,
+    "sha256": "8288394d6ce051c56d1c12d830ba8703c0573fdda708dc643eb8ece785ed6d97"
+  },
+  {
+    "path": "godot/RobotArm_ARES_Service_v09.glb.import",
+    "bytes": 1189,
+    "sha256": "78dfe55d8b070a1c3667b7b0df066856d401cf7847f12758b05ff79b033fd235"
+  },
+  {
+    "path": "godot/automated_validation.gd",
+    "bytes": 6002,
+    "sha256": "5230d4c1990172680cab40b3aed992b4a846e4fb0c945ef645f92c9811487ef0"
+  },
+  {
+    "path": "godot/inspect_import.gd",
+    "bytes": 530,
+    "sha256": "5d6cbad388b0cee89d6f15c79d48af86d951c024635c5a64095f71775a3a2487"
+  },
+  {
+    "path": "godot/robot_animation_test.gd",
+    "bytes": 5348,
+    "sha256": "782ccaa8dea9789815ca0867a1875b3ffe25f7d3a942ebcbe2c5d062ee14f775"
+  },
+  {
+    "path": "godot/robot_animation_test.tscn",
+    "bytes": 199,
+    "sha256": "23c2f39b10430a6e182c9b6a290e5dfcf452ffa20e5af4fc2dec71c31fce8a1f"
+  },
+  {
+    "path": "godot/validate_test_controls.gd",
+    "bytes": 1753,
+    "sha256": "27860a6d268feff89d9e613d7ea97547380eebcf4e4ea4ce3de9878a64df80fd"
+  },
+  {
+    "path": "backups/v08_frozen_input.blend",
+    "bytes": 1130801,
+    "sha256": "c7a8e8b0170659bd477e521e3bc6493cce26da77b707adee84cd70e67a460f38"
+  }
+]

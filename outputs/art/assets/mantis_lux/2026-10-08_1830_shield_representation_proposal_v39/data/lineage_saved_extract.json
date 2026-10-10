@@ -1,0 +1,807 @@
+{
+  "scope": "static saved objects only; equality is structural binary64 JSON equality, not geometric equivalence",
+  "source0004": {
+    "domain_index": 4,
+    "source": {
+      "source_object": "hull.upper",
+      "triangle_index": 131,
+      "polygon_index": 65,
+      "normal": [
+        0.0,
+        -0.0,
+        -1.0
+      ]
+    },
+    "plane": [
+      0.0,
+      -0.0,
+      213.0
+    ],
+    "polygon": {
+      "boundary": [
+        [
+          243.2205200093437,
+          -141.0555415015407
+        ],
+        [
+          257.0400085,
+          -138.8999939
+        ],
+        [
+          286.84298658076744,
+          -185.72097343258048
+        ],
+        [
+          277.35982522335655,
+          -184.6578385340217
+        ],
+        [
+          240.31895083740773,
+          -167.0084105513141
+        ],
+        [
+          243.19781000000003,
+          -141.25867000000002
+        ],
+        [
+          243.2205200093437,
+          -141.0555415015407
+        ]
+      ],
+      "holes": []
+    },
+    "area": 1050.502327146918
+  },
+  "original_triangle": {
+    "source_object": "hull.upper",
+    "triangle_index": 131,
+    "polygon_index": 65,
+    "vertex_indices": [
+      260,
+      262,
+      263
+    ],
+    "vertices": [
+      [
+        257.0400085449219,
+        -138.89999389648438,
+        213.0
+      ],
+      [
+        290.0,
+        -190.68069458007812,
+        213.0
+      ],
+      [
+        200.0,
+        -147.79702758789062,
+        213.0
+      ]
+    ]
+  },
+  "matching_probe_entries": [
+    {
+      "source_object": "hull.upper",
+      "triangle_index": 131,
+      "polygon_index": 65,
+      "vertices": [
+        [
+          257.0400085449219,
+          -138.89999389648438,
+          213.0
+        ],
+        [
+          290.0,
+          -190.68069458007812,
+          213.0
+        ],
+        [
+          200.0,
+          -147.79702758789062,
+          213.0
+        ]
+      ],
+      "den": -3246.8177638985217,
+      "normal": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "bbox": [
+        [
+          200.0,
+          -190.68069458007812
+        ],
+        [
+          290.0,
+          -138.89999389648438
+        ]
+      ]
+    }
+  ],
+  "visible_domain_index": 4,
+  "visible_domain": {
+    "source": {
+      "source_object": "hull.upper",
+      "triangle_index": 131,
+      "polygon_index": 65,
+      "normal": [
+        0.0,
+        -0.0,
+        -1.0
+      ]
+    },
+    "polygon_xy": [
+      [
+        239.6024464,
+        -166.6670068
+      ],
+      [
+        242.4524459,
+        -141.1753448
+      ],
+      [
+        257.0400085,
+        -138.8999939
+      ],
+      [
+        287.3602893,
+        -186.5336647
+      ],
+      [
+        279.4310228,
+        -185.6447335
+      ]
+    ],
+    "holes_xy": [],
+    "world_vertices": [
+      [
+        239.6024464,
+        -166.6670068,
+        213.0
+      ],
+      [
+        242.4524459,
+        -141.1753448,
+        213.0
+      ],
+      [
+        257.0400085,
+        -138.8999939,
+        213.0
+      ],
+      [
+        287.3602893,
+        -186.5336647,
+        213.0
+      ],
+      [
+        279.4310228,
+        -185.6447335,
+        213.0
+      ]
+    ],
+    "plane_coefficients": [
+      0.0,
+      -0.0,
+      213.0
+    ],
+    "projected_area": 1076.4848876809085,
+    "surface_area": 1076.4848876809085
+  },
+  "root_region_summary": [
+    {
+      "id": "root.region.1",
+      "domain_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        51,
+        52,
+        53,
+        54
+      ],
+      "area": 43347.181428065545,
+      "source_ids": [
+        [
+          "hull.upper",
+          104
+        ],
+        [
+          "hull.upper",
+          105
+        ],
+        [
+          "hull.upper",
+          129
+        ],
+        [
+          "hull.upper",
+          130
+        ],
+        [
+          "hull.upper",
+          131
+        ],
+        [
+          "hull.upper",
+          158
+        ],
+        [
+          "hull.upper",
+          159
+        ],
+        [
+          "hull.upper",
+          184
+        ],
+        [
+          "hull.upper",
+          185
+        ],
+        [
+          "hull.upper",
+          186
+        ],
+        [
+          "hull.upper",
+          187
+        ],
+        [
+          "hull.upper",
+          212
+        ],
+        [
+          "hull.upper",
+          213
+        ],
+        [
+          "hull.upper",
+          214
+        ],
+        [
+          "hull.upper",
+          215
+        ],
+        [
+          "hull.upper",
+          622
+        ],
+        [
+          "hull.upper",
+          624
+        ],
+        [
+          "hull.upper",
+          625
+        ],
+        [
+          "hull.upper",
+          640
+        ],
+        [
+          "hull.upper",
+          641
+        ],
+        [
+          "hull.upper",
+          642
+        ],
+        [
+          "hull.upper",
+          643
+        ],
+        [
+          "hull.upper",
+          644
+        ],
+        [
+          "hull.upper",
+          645
+        ],
+        [
+          "hull.upper",
+          646
+        ],
+        [
+          "hull.upper",
+          656
+        ],
+        [
+          "hull.upper",
+          657
+        ],
+        [
+          "hull.upper",
+          658
+        ],
+        [
+          "hull.upper",
+          659
+        ],
+        [
+          "hull.upper",
+          660
+        ],
+        [
+          "hull.upper",
+          661
+        ],
+        [
+          "hull.upper",
+          668
+        ],
+        [
+          "hull.upper",
+          669
+        ],
+        [
+          "hull.upper",
+          670
+        ],
+        [
+          "hull.upper",
+          671
+        ],
+        [
+          "hull.upper",
+          672
+        ],
+        [
+          "hull.upper",
+          673
+        ],
+        [
+          "hull.upper",
+          689
+        ],
+        [
+          "hull.upper",
+          690
+        ],
+        [
+          "hull.upper",
+          691
+        ],
+        [
+          "hull.upper",
+          696
+        ],
+        [
+          "hull.upper",
+          697
+        ],
+        [
+          "hull.upper",
+          698
+        ],
+        [
+          "hull.upper",
+          699
+        ],
+        [
+          "hull.upper",
+          700
+        ],
+        [
+          "hull.upper",
+          701
+        ],
+        [
+          "hull.upper",
+          1092
+        ],
+        [
+          "hull.upper",
+          1093
+        ],
+        [
+          "hull.upper",
+          1096
+        ],
+        [
+          "hull.upper",
+          1097
+        ]
+      ]
+    }
+  ],
+  "frozen_outline": {
+    "boundary": [
+      [
+        243.19781000000003,
+        -141.25867000000002
+      ],
+      [
+        256.65728,
+        -20.87114
+      ],
+      [
+        463.69681,
+        -55.70953000000001
+      ],
+      [
+        588.5220300000001,
+        -148.8331
+      ],
+      [
+        460.8822,
+        -205.2321
+      ],
+      [
+        274.91228,
+        -184.38345
+      ],
+      [
+        240.24737000000002,
+        -167.64866
+      ],
+      [
+        243.19781000000003,
+        -141.25867000000002
+      ]
+    ],
+    "holes": []
+  },
+  "saved_stage_equalities": {
+    "v1_v2_sourcepieces": true,
+    "v2_v3_sourcepieces": true,
+    "v3_final_sourcepieces": true,
+    "v1_v2_outline": true,
+    "v2_final_outline": true
+  },
+  "sourcepieces_canonical_hashes": {
+    "B26_v1": "c08aed605ff1cfbe7797e9a34787a7f3077e26278277454c220e71a2c0563626",
+    "B26_v2": "c08aed605ff1cfbe7797e9a34787a7f3077e26278277454c220e71a2c0563626",
+    "B27_v3": "c08aed605ff1cfbe7797e9a34787a7f3077e26278277454c220e71a2c0563626",
+    "B27_final": "c08aed605ff1cfbe7797e9a34787a7f3077e26278277454c220e71a2c0563626"
+  },
+  "graph_source0004": {
+    "id": "B26.root.1.source.0004",
+    "rings": [
+      [
+        [
+          "8557561275647957/35184372088832",
+          "-1240737664345473/8796093022208"
+        ],
+        [
+          "2260947825195135/8796093022208",
+          "-4887109068514095/35184372088832"
+        ],
+        [
+          "5046195185464783/17592186044416",
+          "-3267237916975997/17592186044416"
+        ],
+        [
+          "2439682823287997/8796093022208",
+          "-6497070100100479/35184372088832"
+        ],
+        [
+          "4227735693130539/17592186044416",
+          "-1469021514700463/8796093022208"
+        ],
+        [
+          "8556762238229069/35184372088832",
+          "-4970097606053531/35184372088832"
+        ]
+      ]
+    ],
+    "metadata": {
+      "kind": "source",
+      "source": {
+        "source_object": "hull.upper",
+        "triangle_index": 131,
+        "polygon_index": 65,
+        "normal": [
+          0.0,
+          -0.0,
+          -1.0
+        ]
+      },
+      "domain_index": 4
+    }
+  },
+  "C_audit_keys": [
+    "checks",
+    "passed",
+    "exact_area",
+    "area_m2",
+    "witness",
+    "centroid",
+    "root_membership",
+    "root_cell_intersection_area",
+    "source_piece_witness_owners",
+    "source_piece_centroid_owners",
+    "positive_source_piece_intersections",
+    "source_piece_convex_count",
+    "raw_source",
+    "failure_edge_provenance",
+    "all_graph_edge_origin_entries",
+    "bad_saved_edge_provenance",
+    "recomputed_nodes",
+    "longest_edge_m",
+    "altitude_relative_to_longest_edge_m",
+    "binary64_alias",
+    "float32_alias",
+    "scope"
+  ],
+  "C_saved_audit": {
+    "checks": {
+      "saved_graph_failure_cell_identity": true,
+      "independent_shoelace_positive_exact_area": true,
+      "witness_and_centroid_strictly_inside_root": true,
+      "entire_positive_cell_inside_approved_root": true,
+      "all_51_source_piece_polygons_exactly_triangulated": true,
+      "no_declared_piece_owner_at_two_points": true,
+      "entire_positive_cell_has_zero_source_piece_intersection": true,
+      "three_failure_edges_have_frozen_provenance": true,
+      "all_saved_graph_edges_have_some_origin": true,
+      "all_three_vertices_recomputed_from_original_constraints": true
+    },
+    "passed": true,
+    "exact_area": "4466429450689198827676896473938579267458488405502775/5055801181794483752338667625135290020856167076443227064692331511808",
+    "area_m2": 8.834266400293661e-16,
+    "witness": [
+      "2466488675605448402414132585147923574375017014394020008126422206671551464550915094166781509305465146715772259400233/10141429808252061299367906468470976990927116346680738513565099495451327833213972553214282557771644917376801046528",
+      "-178941860002993858096697514110841021062325813648292316831450227288105026339049658989111098661137066167423708421681/1267678726031507662420988308558872123865889543335092314195637436931415979151746569151785319721455614672100130816"
+    ],
+    "centroid": [
+      "279586929550659593243513358523056218002518662364881884877/1149556097014848035618949239764172039225779161925681152",
+      "-486687280909184702376032734141720874459129009947781369327/3448668291044544106856847719292516117677337485777043456"
+    ],
+    "root_membership": {
+      "witness": "inside",
+      "centroid": "inside"
+    },
+    "root_cell_intersection_area": "4466429450689198827676896473938579267458488405502775/5055801181794483752338667625135290020856167076443227064692331511808",
+    "source_piece_witness_owners": [],
+    "source_piece_centroid_owners": [],
+    "positive_source_piece_intersections": [],
+    "source_piece_convex_count": 48,
+    "raw_source": {
+      "bbox_candidates": 32,
+      "witness_owners": [
+        {
+          "object": "hull.upper",
+          "triangle": 131,
+          "polygon": 65,
+          "projection_area": "871561007001/536870912"
+        },
+        {
+          "object": "hull.upper",
+          "triangle": 145,
+          "polygon": 72,
+          "projection_area": "4985653949043/4294967296"
+        },
+        {
+          "object": "hull.lower",
+          "triangle": 131,
+          "polygon": 65,
+          "projection_area": "871561007001/536870912"
+        },
+        {
+          "object": "hull.lower",
+          "triangle": 145,
+          "polygon": 72,
+          "projection_area": "4985653949043/4294967296"
+        }
+      ],
+      "positive_intersections": [
+        {
+          "object": "hull.upper",
+          "triangle": 131,
+          "polygon": 65,
+          "intersection_area": "4466429450689198827676896473938579267458488405502775/5055801181794483752338667625135290020856167076443227064692331511808",
+          "intersection_area_m2": 8.834266400293661e-16
+        },
+        {
+          "object": "hull.upper",
+          "triangle": 145,
+          "polygon": 72,
+          "intersection_area": "4466429450689198827676896473938579267458488405502775/5055801181794483752338667625135290020856167076443227064692331511808",
+          "intersection_area_m2": 8.834266400293661e-16
+        },
+        {
+          "object": "hull.lower",
+          "triangle": 131,
+          "polygon": 65,
+          "intersection_area": "4466429450689198827676896473938579267458488405502775/5055801181794483752338667625135290020856167076443227064692331511808",
+          "intersection_area_m2": 8.834266400293661e-16
+        },
+        {
+          "object": "hull.lower",
+          "triangle": 145,
+          "polygon": 72,
+          "intersection_area": "4466429450689198827676896473938579267458488405502775/5055801181794483752338667625135290020856167076443227064692331511808",
+          "intersection_area_m2": 8.834266400293661e-16
+        }
+      ]
+    },
+    "failure_edge_provenance": [
+      {
+        "edge_id": 0,
+        "nodes": [
+          130,
+          129
+        ],
+        "origins": [
+          {
+            "constraint": "B26.root.1.outline",
+            "constraint_metadata": {
+              "type": "approved_outline"
+            },
+            "original_segment": 0,
+            "edge_is_subsegment": true,
+            "original_matches_saved_constraint_edge": true,
+            "saved_constraint_matches_frozen_input": true
+          }
+        ]
+      },
+      {
+        "edge_id": 190,
+        "nodes": [
+          129,
+          131
+        ],
+        "origins": [
+          {
+            "constraint": "B26.root.1.source.0004",
+            "constraint_metadata": {
+              "kind": "source",
+              "source": {
+                "source_object": "hull.upper",
+                "triangle_index": 131,
+                "polygon_index": 65,
+                "normal": [
+                  0.0,
+                  -0.0,
+                  -1.0
+                ]
+              },
+              "domain_index": 4
+            },
+            "original_segment": 20,
+            "edge_is_subsegment": true,
+            "original_matches_saved_constraint_edge": true,
+            "saved_constraint_matches_frozen_input": true
+          }
+        ]
+      },
+      {
+        "edge_id": 653,
+        "nodes": [
+          131,
+          130
+        ],
+        "origins": [
+          {
+            "constraint": "B26.root.1.raw.0129",
+            "constraint_metadata": {
+              "kind": "raw_source_domain",
+              "source": {
+                "source_object": "hull.upper",
+                "triangle_index": 129,
+                "polygon_index": 65
+              }
+            },
+            "original_segment": 159,
+            "edge_is_subsegment": true,
+            "original_matches_saved_constraint_edge": true,
+            "saved_constraint_matches_frozen_input": true
+          },
+          {
+            "constraint": "B26.root.1.raw.0131",
+            "constraint_metadata": {
+              "kind": "raw_source_domain",
+              "source": {
+                "source_object": "hull.upper",
+                "triangle_index": 131,
+                "polygon_index": 65
+              }
+            },
+            "original_segment": 159,
+            "edge_is_subsegment": true,
+            "original_matches_saved_constraint_edge": true,
+            "saved_constraint_matches_frozen_input": true
+          },
+          {
+            "constraint": "B26.root.1.raw.2038",
+            "constraint_metadata": {
+              "kind": "raw_source_domain",
+              "source": {
+                "source_object": "hull.lower",
+                "triangle_index": 129,
+                "polygon_index": 65
+              }
+            },
+            "original_segment": 159,
+            "edge_is_subsegment": true,
+            "original_matches_saved_constraint_edge": true,
+            "saved_constraint_matches_frozen_input": true
+          },
+          {
+            "constraint": "B26.root.1.raw.2040",
+            "constraint_metadata": {
+              "kind": "raw_source_domain",
+              "source": {
+                "source_object": "hull.lower",
+                "triangle_index": 131,
+                "polygon_index": 65
+              }
+            },
+            "original_segment": 159,
+            "edge_is_subsegment": true,
+            "original_matches_saved_constraint_edge": true,
+            "saved_constraint_matches_frozen_input": true
+          }
+        ]
+      }
+    ],
+    "all_graph_edge_origin_entries": 1860,
+    "bad_saved_edge_provenance": [],
+    "recomputed_nodes": {
+      "129_outline_source": [
+        "8556762238229069/35184372088832",
+        "-4970097606053531/35184372088832"
+      ],
+      "130_outline_raw": [
+        "21302006448125865614957314539782373437/87583097213723934846655903351963648",
+        "-6177040602938067460129447931290540965/43791548606861967423327951675981824"
+      ],
+      "131_source_raw": [
+        "37440240765063570291727261469743327/153935370107837326130556442771456",
+        "-32570155485506619089842664726644997/230903055161755989195834664157184"
+      ]
+    },
+    "longest_edge_m": 0.20439403601938294,
+    "altitude_relative_to_longest_edge_m": 8.644348506779226e-15,
+    "binary64_alias": true,
+    "float32_alias": true,
+    "scope": "Exact frozen input/graph audit; no B graph reconstruction, no float32 mapping stage, no model."
+  }
+}

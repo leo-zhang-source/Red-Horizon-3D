@@ -1,0 +1,628 @@
+{
+  "chart_mode": "chart_r2",
+  "sun": {
+    "color": [
+      1.0,
+      0.629999995231628,
+      0.379999995231628
+    ],
+    "elevation_deg": 52.2057711656138,
+    "energy": 0.600000023841858,
+    "to_sun": [
+      -0.540957391262054,
+      0.790216743946075,
+      0.287963032722473
+    ]
+  },
+  "environment": {
+    "background": [
+      0.5,
+      0.419999986886978,
+      0.379999995231628
+    ],
+    "background_energy": 1.89999997615814,
+    "exposure": 0.901250004768372,
+    "fog_density": 0.00350000010803342,
+    "fog_enabled": true,
+    "tonemap": 4
+  },
+  "ramp": [
+    {
+      "albedo_linear": 0.0299999993294477,
+      "rendered_srgb": [
+        0.0902,
+        0.0275,
+        0.0
+      ]
+    },
+    {
+      "albedo_linear": 0.0599999986588955,
+      "rendered_srgb": [
+        0.1529,
+        0.0667,
+        0.0235
+      ]
+    },
+    {
+      "albedo_linear": 0.100000001490116,
+      "rendered_srgb": [
+        0.2196,
+        0.1059,
+        0.051
+      ]
+    },
+    {
+      "albedo_linear": 0.150000005960464,
+      "rendered_srgb": [
+        0.2824,
+        0.149,
+        0.0824
+      ]
+    },
+    {
+      "albedo_linear": 0.200000002980232,
+      "rendered_srgb": [
+        0.3333,
+        0.1843,
+        0.1059
+      ]
+    },
+    {
+      "albedo_linear": 0.280000001192093,
+      "rendered_srgb": [
+        0.4039,
+        0.2314,
+        0.1451
+      ]
+    },
+    {
+      "albedo_linear": 0.360000014305115,
+      "rendered_srgb": [
+        0.4627,
+        0.2745,
+        0.1765
+      ]
+    },
+    {
+      "albedo_linear": 0.449999988079071,
+      "rendered_srgb": [
+        0.5176,
+        0.3137,
+        0.2078
+      ]
+    },
+    {
+      "albedo_linear": 0.550000011920929,
+      "rendered_srgb": [
+        0.5686,
+        0.3529,
+        0.2392
+      ]
+    },
+    {
+      "albedo_linear": 0.660000026226044,
+      "rendered_srgb": [
+        0.6118,
+        0.3922,
+        0.2706
+      ]
+    },
+    {
+      "albedo_linear": 0.800000011920929,
+      "rendered_srgb": [
+        0.6549,
+        0.4353,
+        0.3098
+      ]
+    },
+    {
+      "albedo_linear": 1.0,
+      "rendered_srgb": [
+        0.7059,
+        0.4902,
+        0.3608
+      ]
+    }
+  ],
+  "tilt_luma_vs_flat": {
+    "flat": 1.0,
+    "sun30": 1.218,
+    "sun60": 0.34,
+    "away30": 0.733,
+    "side30": 0.931,
+    "side30b": 0.424
+  },
+  "solved": [
+    {
+      "name": "bryce_badlands_0",
+      "target_srgb": [
+        0.8431,
+        0.6856,
+        0.5605
+      ],
+      "share": 0.2457,
+      "albedo_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_srgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reachable_per_channel": [
+        false,
+        false,
+        false
+      ],
+      "predicted_srgb": [
+        0.7059,
+        0.4902,
+        0.3608
+      ]
+    },
+    {
+      "name": "bryce_badlands_1",
+      "target_srgb": [
+        0.9077,
+        0.7522,
+        0.6174
+      ],
+      "share": 0.2301,
+      "albedo_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_srgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reachable_per_channel": [
+        false,
+        false,
+        false
+      ],
+      "predicted_srgb": [
+        0.7059,
+        0.4902,
+        0.3608
+      ]
+    },
+    {
+      "name": "bryce_badlands_2",
+      "target_srgb": [
+        0.7756,
+        0.6217,
+        0.5041
+      ],
+      "share": 0.1928,
+      "albedo_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_srgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reachable_per_channel": [
+        false,
+        false,
+        false
+      ],
+      "predicted_srgb": [
+        0.7059,
+        0.4902,
+        0.3608
+      ]
+    },
+    {
+      "name": "bryce_badlands_3",
+      "target_srgb": [
+        0.6722,
+        0.5529,
+        0.4528
+      ],
+      "share": 0.1189,
+      "albedo_linear": [
+        0.8679,
+        1.0,
+        1.0
+      ],
+      "albedo_srgb": [
+        0.9395,
+        1.0,
+        1.0
+      ],
+      "reachable_per_channel": [
+        true,
+        false,
+        false
+      ],
+      "predicted_srgb": [
+        0.6722,
+        0.4902,
+        0.3608
+      ]
+    },
+    {
+      "name": "bryce_badlands_4",
+      "target_srgb": [
+        0.5582,
+        0.4796,
+        0.3855
+      ],
+      "share": 0.1165,
+      "albedo_linear": [
+        0.5295,
+        0.9614,
+        1.0
+      ],
+      "albedo_srgb": [
+        0.7545,
+        0.9828,
+        1.0
+      ],
+      "reachable_per_channel": [
+        true,
+        true,
+        false
+      ],
+      "predicted_srgb": [
+        0.5582,
+        0.4796,
+        0.3608
+      ]
+    },
+    {
+      "name": "bryce_badlands_5",
+      "target_srgb": [
+        0.9474,
+        0.8431,
+        0.7139
+      ],
+      "share": 0.096,
+      "albedo_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_srgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reachable_per_channel": [
+        false,
+        false,
+        false
+      ],
+      "predicted_srgb": [
+        0.7059,
+        0.4902,
+        0.3608
+      ]
+    },
+    {
+      "name": "bryce_badlands_vivid",
+      "target_srgb": [
+        0.883,
+        0.6643,
+        0.5125
+      ],
+      "share": 0.15,
+      "albedo_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_srgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reachable_per_channel": [
+        false,
+        false,
+        false
+      ],
+      "predicted_srgb": [
+        0.7059,
+        0.4902,
+        0.3608
+      ]
+    },
+    {
+      "name": "bryce_badlands_vivid3",
+      "target_srgb": [
+        0.8543,
+        0.6047,
+        0.4477
+      ],
+      "share": 0.03,
+      "albedo_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_srgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reachable_per_channel": [
+        false,
+        false,
+        false
+      ],
+      "predicted_srgb": [
+        0.7059,
+        0.4902,
+        0.3608
+      ]
+    },
+    {
+      "name": "zion_slickrock_0",
+      "target_srgb": [
+        0.7716,
+        0.6181,
+        0.5118
+      ],
+      "share": 0.2336,
+      "albedo_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_srgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reachable_per_channel": [
+        false,
+        false,
+        false
+      ],
+      "predicted_srgb": [
+        0.7059,
+        0.4902,
+        0.3608
+      ]
+    },
+    {
+      "name": "zion_slickrock_1",
+      "target_srgb": [
+        0.7276,
+        0.5736,
+        0.4704
+      ],
+      "share": 0.214,
+      "albedo_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_srgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reachable_per_channel": [
+        false,
+        false,
+        false
+      ],
+      "predicted_srgb": [
+        0.7059,
+        0.4902,
+        0.3608
+      ]
+    },
+    {
+      "name": "zion_slickrock_2",
+      "target_srgb": [
+        0.8169,
+        0.6633,
+        0.5542
+      ],
+      "share": 0.2039,
+      "albedo_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_srgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reachable_per_channel": [
+        false,
+        false,
+        false
+      ],
+      "predicted_srgb": [
+        0.7059,
+        0.4902,
+        0.3608
+      ]
+    },
+    {
+      "name": "zion_slickrock_3",
+      "target_srgb": [
+        0.6784,
+        0.5243,
+        0.4263
+      ],
+      "share": 0.1562,
+      "albedo_linear": [
+        0.8922,
+        1.0,
+        1.0
+      ],
+      "albedo_srgb": [
+        0.951,
+        1.0,
+        1.0
+      ],
+      "reachable_per_channel": [
+        true,
+        false,
+        false
+      ],
+      "predicted_srgb": [
+        0.6784,
+        0.4902,
+        0.3608
+      ]
+    },
+    {
+      "name": "zion_slickrock_4",
+      "target_srgb": [
+        0.6142,
+        0.4637,
+        0.3736
+      ],
+      "share": 0.0968,
+      "albedo_linear": [
+        0.6679,
+        0.9035,
+        1.0
+      ],
+      "albedo_srgb": [
+        0.8367,
+        0.9563,
+        1.0
+      ],
+      "reachable_per_channel": [
+        true,
+        true,
+        false
+      ],
+      "predicted_srgb": [
+        0.6142,
+        0.4637,
+        0.3608
+      ]
+    },
+    {
+      "name": "zion_slickrock_5",
+      "target_srgb": [
+        0.8702,
+        0.7223,
+        0.6109
+      ],
+      "share": 0.0956,
+      "albedo_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_srgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reachable_per_channel": [
+        false,
+        false,
+        false
+      ],
+      "predicted_srgb": [
+        0.7059,
+        0.4902,
+        0.3608
+      ]
+    },
+    {
+      "name": "zion_slickrock_vivid",
+      "target_srgb": [
+        0.7952,
+        0.6161,
+        0.5031
+      ],
+      "share": 0.15,
+      "albedo_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_srgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reachable_per_channel": [
+        false,
+        false,
+        false
+      ],
+      "predicted_srgb": [
+        0.7059,
+        0.4902,
+        0.3608
+      ]
+    },
+    {
+      "name": "zion_slickrock_vivid3",
+      "target_srgb": [
+        0.7918,
+        0.6004,
+        0.4844
+      ],
+      "share": 0.03,
+      "albedo_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_srgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reachable_per_channel": [
+        false,
+        false,
+        false
+      ],
+      "predicted_srgb": [
+        0.7059,
+        0.4902,
+        0.3608
+      ]
+    }
+  ],
+  "v01_colours_rendered_flat": {
+    "dust": [
+      0.3457,
+      0.0796,
+      0.0024
+    ],
+    "sand": [
+      0.483,
+      0.1525,
+      0.0229
+    ],
+    "rock": [
+      0.2202,
+      0.0547,
+      0.0024
+    ],
+    "pale": [
+      0.4588,
+      0.1754,
+      0.0473
+    ],
+    "crater_floor": [
+      0.2609,
+      0.0547,
+      0.0
+    ]
+  }
+}

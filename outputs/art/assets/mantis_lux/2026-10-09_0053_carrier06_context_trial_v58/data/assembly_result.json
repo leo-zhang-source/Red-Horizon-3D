@@ -1,0 +1,22 @@
+{
+  "inputs": {
+    "source": {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36/models/checkpoints/core05_outer_context_stage_checkpoint.blend",
+      "sha256": "0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f"
+    },
+    "candidate": {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/workfiles/carrier06_correction1.blend",
+      "sha256": "5d8cf2eb4ac3872e927a6e2437762a8efe3032258555d078fde61650aeda34a0"
+    }
+  },
+  "output": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/workfiles/carrier06_context_diagnostic.blend",
+    "sha256": "aa325e1a086d31728cd472a10da5ac92fcf7abc6210e9e5d173ba9e0479898f3"
+  },
+  "target": "B16.core.contact.carrier.06",
+  "candidate_geometry_digest": "213617dc0d4eefceedea8fb307b57476a7333c7f20e31eb6c35f25542081dd39",
+  "seconds": 0.3325274579692632,
+  "blender": "5.2.1 LTS",
+  "status": "diagnostic_pending_reopen_and_C",
+  "geometry_reconstruction": false
+}

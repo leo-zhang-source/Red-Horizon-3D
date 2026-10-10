@@ -1,0 +1,23 @@
+{
+  "assignment": "P38_CORE06_MODULE",
+  "status": "bounded_trial_stopped_user_paused_C_structure_failed_candidate_retained",
+  "checkpoint_path": "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36/models/checkpoints/core05_outer_context_stage_checkpoint.blend",
+  "checkpoint_sha256": "0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f",
+  "initial_attempts_used": 1,
+  "local_corrections_used": 1,
+  "hard_stop_at": "2026-10-09T01:53:48-07:00",
+  "candidate": "workfiles/carrier06_correction1.blend",
+  "candidate_sha256": "5d8cf2eb4ac3872e927a6e2437762a8efe3032258555d078fde61650aeda34a0",
+  "payload_sha256": "de645b19948eff541bff08e39e955f674f816359023d9d567db4fe4de74b218b",
+  "program_checks": "Author actual Blender reopen equals pre-save whole1943-object snapshot; nonmanifold0 and positive volume. C independent actual structure FAILED: 4 degenerate triangles and top/bottom residual projected overlap each 6.821729e-6m2. C source-footprint original false boolean came from an extra 1e-5m2 area gate C/P withdrew; actual boundary Hausdorff 4.442934e-6m is within original 1e-4m representation criterion, raw false preserved and no rerun after stop. C full bottom/base and top/backing contact subchecks passed without penetration; pair audit stopped at degenerates and is unverified.",
+  "visual_review": "Early original-light top/low/full images actually viewed; low-angle red seam dark discontinuity unresolved, occluded interface not accepted",
+  "C_review": "independent_structure_failed_contact_subchecks_passed_pair_audit_unverified",
+  "A_effect_review": "early_visible_shape_no_new_bump_occluded_interface_unaccepted",
+  "B_SURFACE_context": "diagnostic_assembly_saved_context_check_not_run",
+  "trial_control": "user_paused_trial_inactive_allowlist_empty",
+  "active_B_CORE_processes": 0,
+  "failure_history": "Initial supervised prepare stopped at top-triangle role count; old malformed face orientation puts top ID411 in role=lower. No initial module_mesh.json or Blender candidate was created. Unique correction selected all actual Z239 top triangles and generated payload.",
+  "affected_preflight": "data/planar_feasibility.json used the old role-filtered top set and is only historical read-only analysis; corrected payload uses all250 actual Z239 top triangles",
+  "evidence": ["logs/03_prepare_worker.log", "logs/04_prepare_supervised.log", "data/initial_attempt_started.json", "logs/05_correction1_worker.log", "logs/07_correction1_supervised.log", "data/correction1_started.json", "logs/09_apply_worker.log", "logs/10_apply_supervised.log", "data/build_result.json", "logs/14_render_supervised.log", "data/render_metrics.json", "reports/VISUAL_REVIEW.md", "logs/17_check_reopen_supervised.log", "data/reopen_check.json"],
+  "next": "Stop. Preserve candidate, scripts, images and logs. Only explicit user resume plus new P authorization may continue; no geometry attempts remain in P38."
+}

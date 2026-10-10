@@ -1,0 +1,69 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "historical Mantis and Godot files unchanged",
+      "passed": true,
+      "detail": {
+        "count": 1436,
+        "bad": []
+      }
+    },
+    {
+      "name": "AGENTS unrelated game and output rules unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pre-edit backups match recorded hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "installed skill equals exported snapshot",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "modified Python entry and tests parse",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer project stays proposal-only without assigned model work",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual former build command is rejected without running Blender",
+      "passed": true,
+      "detail": "Project is proposal-only: no modeling, animation or new-design rendering."
+    },
+    {
+      "name": "frozen candidate retained unapproved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "formal current artifacts unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "23 behavioral and runner tests passed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "skill format validated",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reports and outer control references exist",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "scope": "Author workflow/code/package checks. No model execution; no independent agent or B/C production validation."
+}

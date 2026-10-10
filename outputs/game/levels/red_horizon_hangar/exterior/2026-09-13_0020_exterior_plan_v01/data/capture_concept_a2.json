@@ -1,0 +1,386 @@
+{
+  "adapter": "Apple M4 (Apple9)",
+  "completed": true,
+  "concept": "res://_plan/concept_arch_a.gd",
+  "concept_build_ms": 118.78,
+  "concept_stats": {
+    "arch": {
+      "crown_top_y": 21.67,
+      "half_span": 19.3,
+      "radius": 34.0408333333333,
+      "rise": 6.0,
+      "soffit_y": 15.8541265796355,
+      "z_front": 31.61,
+      "z_rear": -31.1
+    },
+    "extra_nodes": 65,
+    "lights": 4,
+    "shell_triangles": 6070,
+    "surfaces": {
+      "accent": {
+        "triangles": 848,
+        "vertices": 1696
+      },
+      "apron": {
+        "triangles": 36,
+        "vertices": 72
+      },
+      "clad": {
+        "triangles": 418,
+        "vertices": 836
+      },
+      "concrete": {
+        "triangles": 72,
+        "vertices": 144
+      },
+      "dark": {
+        "triangles": 60,
+        "vertices": 120
+      },
+      "flood": {
+        "triangles": 36,
+        "vertices": 72
+      },
+      "hazard": {
+        "triangles": 48,
+        "vertices": 96
+      },
+      "paint_white": {
+        "triangles": 24,
+        "vertices": 48
+      },
+      "paint_yellow": {
+        "triangles": 36,
+        "vertices": 72
+      },
+      "roof": {
+        "triangles": 504,
+        "vertices": 1008
+      },
+      "steel": {
+        "triangles": 3892,
+        "vertices": 7784
+      },
+      "window": {
+        "triangles": 96,
+        "vertices": 192
+      }
+    }
+  },
+  "first_settle_s": 1.703,
+  "on_top": true,
+  "only": [
+    "e3_west_sunlit",
+    "e8_breach_closeup",
+    "i1_door_eye",
+    "i2_platform",
+    "i3_chase_cam",
+    "i4_ceiling",
+    "i5_overview",
+    "i6_apron_out",
+    "i7_breach_from_floor",
+    "i8_breach_looking_up"
+  ],
+  "quality_preset": {
+    "index": 1,
+    "name": "中"
+  },
+  "ready_ms": 1569.803,
+  "undrawn_waits": 40000,
+  "views": [
+    {
+      "at": [
+        0.0,
+        9.0,
+        -2.0
+      ],
+      "fov": 62.0,
+      "id": "e3_west_sunlit",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "metrics": {
+        "draw_shadow": 7068.0,
+        "draw_visible": 2670.0,
+        "frame_ms": 21.7,
+        "objects_visible": 2675.0,
+        "primitives_shadow": 899814.0,
+        "primitives_visible": 466610.0,
+        "samples": 24
+      },
+      "mode": "concept_a2",
+      "pos": [
+        -85.0,
+        12.0,
+        18.0
+      ],
+      "terrain_settle_s": 0.281
+    },
+    {
+      "at": [
+        -16.0,
+        12.0,
+        -21.0
+      ],
+      "fov": 62.0,
+      "id": "e8_breach_closeup",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "metrics": {
+        "draw_shadow": 7929.0,
+        "draw_visible": 2688.0,
+        "frame_ms": 20.47,
+        "objects_visible": 2693.0,
+        "primitives_shadow": 999356.0,
+        "primitives_visible": 470440.0,
+        "samples": 24
+      },
+      "mode": "concept_a2",
+      "pos": [
+        -52.0,
+        26.0,
+        -48.0
+      ],
+      "terrain_settle_s": 0.105
+    },
+    {
+      "at": [
+        0.0,
+        3.0,
+        120.0
+      ],
+      "fov": 75.0,
+      "id": "i1_door_eye",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "metrics": {
+        "draw_shadow": 1019.0,
+        "draw_visible": 545.0,
+        "frame_ms": 14.1,
+        "objects_visible": 545.0,
+        "primitives_shadow": 151140.0,
+        "primitives_visible": 205374.0,
+        "samples": 24
+      },
+      "mode": "concept_a2",
+      "pos": [
+        0.0,
+        1.70000004768372,
+        16.0
+      ],
+      "terrain_settle_s": 0.095
+    },
+    {
+      "at": [
+        0.0,
+        3.0,
+        60.0
+      ],
+      "fov": 75.0,
+      "id": "i2_platform",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "metrics": {
+        "draw_shadow": 3428.0,
+        "draw_visible": 1143.0,
+        "frame_ms": 29.73,
+        "objects_visible": 1143.0,
+        "primitives_shadow": 447969.0,
+        "primitives_visible": 301666.0,
+        "samples": 24
+      },
+      "mode": "concept_a2",
+      "pos": [
+        -5.98999977111816,
+        3.26999998092651,
+        -1.9099999666214
+      ],
+      "terrain_settle_s": 0.056
+    },
+    {
+      "at": [
+        0.0,
+        2.40000009536743,
+        3.0
+      ],
+      "fov": 75.0,
+      "id": "i3_chase_cam",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "metrics": {
+        "draw_shadow": 3826.0,
+        "draw_visible": 1728.0,
+        "frame_ms": 27.68,
+        "objects_visible": 1728.0,
+        "primitives_shadow": 544089.0,
+        "primitives_visible": 399000.0,
+        "samples": 24
+      },
+      "mode": "concept_a2",
+      "pos": [
+        0.0,
+        6.19999980926514,
+        -10.0
+      ],
+      "terrain_settle_s": 0.1
+    },
+    {
+      "at": [
+        2.0,
+        15.0,
+        -12.0
+      ],
+      "fov": 75.0,
+      "id": "i4_ceiling",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "metrics": {
+        "draw_shadow": 0.0,
+        "draw_visible": 0.0,
+        "frame_ms": 0.0,
+        "objects_visible": 0.0,
+        "primitives_shadow": 0.0,
+        "primitives_visible": 0.0,
+        "samples": 0
+      },
+      "mode": "concept_a2",
+      "pos": [
+        0.0,
+        2.0,
+        5.0
+      ],
+      "terrain_settle_s": 0.03
+    },
+    {
+      "at": [
+        4.0,
+        1.5,
+        8.0
+      ],
+      "fov": 75.0,
+      "id": "i5_overview",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "metrics": {
+        "draw_shadow": 0.0,
+        "draw_visible": 0.0,
+        "frame_ms": 0.0,
+        "objects_visible": 0.0,
+        "primitives_shadow": 0.0,
+        "primitives_visible": 0.0,
+        "samples": 0
+      },
+      "mode": "concept_a2",
+      "pos": [
+        -15.0,
+        9.5,
+        -26.0
+      ],
+      "terrain_settle_s": 0.162
+    },
+    {
+      "at": [
+        0.0,
+        6.0,
+        400.0
+      ],
+      "fov": 75.0,
+      "id": "i6_apron_out",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "metrics": {
+        "draw_shadow": 0.0,
+        "draw_visible": 0.0,
+        "frame_ms": 0.0,
+        "objects_visible": 0.0,
+        "primitives_shadow": 0.0,
+        "primitives_visible": 0.0,
+        "samples": 0
+      },
+      "mode": "concept_a2",
+      "pos": [
+        0.0,
+        1.70000004768372,
+        44.0
+      ],
+      "terrain_settle_s": 0.091
+    },
+    {
+      "at": [
+        -15.0,
+        15.0,
+        -21.0
+      ],
+      "fov": 75.0,
+      "id": "i7_breach_from_floor",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "metrics": {
+        "draw_shadow": 0.0,
+        "draw_visible": 0.0,
+        "frame_ms": 0.0,
+        "objects_visible": 0.0,
+        "primitives_shadow": 0.0,
+        "primitives_visible": 0.0,
+        "samples": 0
+      },
+      "mode": "concept_a2",
+      "pos": [
+        -6.0,
+        1.70000004768372,
+        -8.0
+      ],
+      "terrain_settle_s": 0.145
+    },
+    {
+      "at": [
+        -15.5,
+        17.0,
+        -22.0
+      ],
+      "fov": 75.0,
+      "id": "i8_breach_looking_up",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "metrics": {
+        "draw_shadow": 0.0,
+        "draw_visible": 0.0,
+        "frame_ms": 0.0,
+        "objects_visible": 0.0,
+        "primitives_shadow": 0.0,
+        "primitives_visible": 0.0,
+        "samples": 0
+      },
+      "mode": "concept_a2",
+      "pos": [
+        -13.5,
+        1.70000004768372,
+        -16.5
+      ],
+      "terrain_settle_s": 0.003
+    }
+  ],
+  "window": [
+    3420,
+    2146
+  ]
+}

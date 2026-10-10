@@ -1,0 +1,167 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "Original file unchanged",
+      "pass": true,
+      "detail": "391edd30823e38dded042138af437171bbdeff465de30c405113409cc9c692d2"
+    },
+    {
+      "check": "No ScaleHuman objects",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "Shared cockpit glass retained",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "check": "Glass is closed with outward normals",
+      "pass": true,
+      "detail": {
+        "nonmanifold_edges": 0,
+        "signed_volume": 0.10323218393501707
+      }
+    },
+    {
+      "check": "No duplicate glass triangles",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "No glass self intersections",
+      "pass": true,
+      "detail": {
+        "pairs": 0,
+        "examples": []
+      }
+    },
+    {
+      "check": "Glazing clearance / Aircraft_Main",
+      "pass": true,
+      "detail": {
+        "triangle_intersections": 0
+      }
+    },
+    {
+      "check": "Glazing clearance / Aircraft_CanopyArmoredFrame",
+      "pass": true,
+      "detail": {
+        "triangle_intersections": 0
+      }
+    },
+    {
+      "check": "Glazing clearance / Aircraft_CanopyCenterSpine",
+      "pass": true,
+      "detail": {
+        "triangle_intersections": 0
+      }
+    },
+    {
+      "check": "Glazing clearance / Aircraft_CanopyRearHoop",
+      "pass": true,
+      "detail": {
+        "triangle_intersections": 0
+      }
+    },
+    {
+      "check": "Glazing clearance / Aircraft_Canopy_AftSealFrame",
+      "pass": true,
+      "detail": {
+        "triangle_intersections": 0
+      }
+    },
+    {
+      "check": "PowerCable_ToAircraft solid clearance",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "check": "PowerCable_ToAircraft above floor",
+      "pass": true,
+      "detail": {
+        "lowest_surface_z": 0.0063890814781188965,
+        "radius": 0.02500000037252903
+      }
+    },
+    {
+      "check": "Damage_HangingPowerCable solid clearance",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "check": "Damage_HangingPowerCable above floor",
+      "pass": true,
+      "detail": {
+        "lowest_surface_z": 4.390270233154297,
+        "radius": 0.032999999821186066
+      }
+    },
+    {
+      "check": "Aircraft silhouette bounds unchanged",
+      "pass": true,
+      "detail": {
+        "before": [
+          [
+            -5.38908576965332,
+            -6.203399658203125,
+            -5.245366363482162e-09
+          ],
+          [
+            5.38908576965332,
+            5.300000190734863,
+            4.645392894744873
+          ]
+        ],
+        "after": [
+          [
+            -5.390298843383789,
+            -6.199999809265137,
+            -5.245366363482162e-09
+          ],
+          [
+            5.390298843383789,
+            5.300000190734863,
+            4.645392894744873
+          ]
+        ],
+        "delta": [
+          [
+            -0.00121307373046875,
+            0.0033998489379882812,
+            0.0
+          ],
+          [
+            0.00121307373046875,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    {
+      "check": "Surroundings preserved during edit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "Reopened file: protected objects identical",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "Reopened file: control room glass identical",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "All original geometric routes and stairs",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "aircraft_objects": 161,
+  "scene_triangles": 191264,
+  "file": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/worlds/red_horizon_hangar/2026-09-07_0219_aircraft_refinement_v02/models/Red_Horizon_ARES07_Aircraft_v02.blend"
+}

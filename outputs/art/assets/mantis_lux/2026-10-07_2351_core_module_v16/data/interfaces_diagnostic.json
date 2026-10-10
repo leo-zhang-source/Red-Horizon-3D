@@ -1,0 +1,248 @@
+{
+  "status": "measured_R3_diagnostic_not_frozen_for_assembly",
+  "source": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+    "sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+    "status": "candidate_not_accepted"
+  },
+  "unit": "meter",
+  "axis": "+Y bow/-Y stern/+Z up",
+  "center_xy": [
+    0,
+    -67.5
+  ],
+  "module_aabb": [
+    [
+      -196.0,
+      -263.5,
+      197.7162628173828
+    ],
+    [
+      196.0,
+      128.5,
+      280.79998779296875
+    ]
+  ],
+  "max_radial_footprint": 196.39820109831757,
+  "groups": {
+    "base.": {
+      "mesh_count": 24,
+      "aabb": [
+        [
+          -192.99586486816406,
+          -260.495849609375,
+          197.7162628173828
+        ],
+        [
+          192.99586486816406,
+          125.49586486816406,
+          239.0
+        ]
+      ],
+      "radius_min": 150.99999169559067,
+      "radius_max": 193.00001853810468
+    },
+    "emitter.": {
+      "mesh_count": 24,
+      "aabb": [
+        [
+          -164.96170043945312,
+          -232.46170043945312,
+          243.0
+        ],
+        [
+          164.96170043945312,
+          97.46170043945312,
+          249.0
+        ]
+      ],
+      "radius_min": 149.99999118308278,
+      "radius_max": 165.00000718891286
+    },
+    "pressure.": {
+      "mesh_count": 24,
+      "aabb": [
+        [
+          -163.98265075683594,
+          -231.48265075683594,
+          255.0
+        ],
+        [
+          163.98265075683594,
+          96.48265075683594,
+          268.0
+        ]
+      ],
+      "radius_min": 123.99998942891024,
+      "radius_max": 164.00001116726713
+    },
+    "basin.": {
+      "mesh_count": 24,
+      "aabb": [
+        [
+          -122.99736785888672,
+          -190.49737548828125,
+          234.0
+        ],
+        [
+          122.99736785888672,
+          55.49736785888672,
+          240.0
+        ]
+      ],
+      "radius_min": 79.99999215154646,
+      "radius_max": 123.00001043258774
+    },
+    "shallow_lens": {
+      "mesh_count": 1,
+      "aabb": [
+        [
+          -79.0,
+          -146.5,
+          242.0
+        ],
+        [
+          79.0,
+          11.5,
+          279.0
+        ]
+      ],
+      "radius_min": 0.0,
+      "radius_max": 79.00001010868384
+    },
+    "bright_center": {
+      "mesh_count": 1,
+      "aabb": [
+        [
+          -10.0,
+          -77.5,
+          279.0
+        ],
+        [
+          10.0,
+          -57.5,
+          280.79998779296875
+        ]
+      ],
+      "radius_min": 9.999998882648635,
+      "radius_max": 10.000001464223836
+    },
+    "brace.": {
+      "mesh_count": 16,
+      "aabb": [
+        [
+          -196.0,
+          -263.5,
+          218.0
+        ],
+        [
+          196.0,
+          128.5,
+          280.0
+        ]
+      ],
+      "radius_min": 112.69538114436682,
+      "radius_max": 196.39820109831757
+    }
+  },
+  "contact_footprint": {
+    "179": {
+      "unique_samples": 216,
+      "gap_range": [
+        -2.3837890625,
+        1.000274658203125
+      ],
+      "source_shell_z_range": [
+        200.300048828125,
+        213.00003051757812
+      ],
+      "classification": "lower return edge; possible load path, local penetration observed"
+    },
+    "192": {
+      "unique_samples": 216,
+      "gap_range": [
+        0.5582733154296875,
+        0.8002471923828125
+      ],
+      "source_shell_z_range": [
+        197.15798950195312,
+        213.00003051757812
+      ],
+      "classification": "outer lower foot edge; all sampled points separated >0.55m"
+    },
+    "193": {
+      "unique_samples": 216,
+      "gap_range": [
+        5.999725341796875,
+        6.00030517578125
+      ],
+      "source_shell_z_range": [
+        196.916259765625,
+        213.00003051757812
+      ],
+      "classification": "upper outer bevel edge, not bearing; 6m gap is intentional height and not contact failure"
+    }
+  },
+  "emission": {
+    "radii": [
+      150,
+      165
+    ],
+    "z": [
+      243,
+      249
+    ],
+    "radial_test_length": 300,
+    "ray_count": 216,
+    "blocked_against_baseline_complete_shell_and_R3_armor_spines": 0,
+    "not_tested": [
+      "continuous angles/heights",
+      "future restored surface assembly"
+    ],
+    "full_clearance_accepted": false,
+    "supplement_full_R3_scene_blocked": 48,
+    "supplement_blockers": [
+      "B14.core.brace.inset.0",
+      "B14.core.brace.inset.1",
+      "B14.core.brace.inset.2",
+      "B14.core.brace.inset.3",
+      "B14.core.brace.inset.4",
+      "B14.core.brace.inset.5",
+      "B14.core.brace.inset.6",
+      "B14.core.brace.inset.7"
+    ]
+  },
+  "material_roles": {
+    "purple_armor": [
+      "B14.ceramic_violet",
+      "B14.violet"
+    ],
+    "dark_structure": [
+      "B14.titanium"
+    ],
+    "bronze_support": [
+      "B14.muted_bronze"
+    ],
+    "red_energy": [
+      "B14.coral",
+      "B14.ruby_lens",
+      "B14.core_light"
+    ]
+  },
+  "adjacent_keepout": {
+    "measurement_only": true,
+    "shell_footprint_radius": 193,
+    "brace_radial_extent": 196.39820109831757,
+    "core_z_top": 280.79998779296875,
+    "rule": "Surface/spines must respect true emitter first-path clearance, with final interfaces reviewed by P/C. Do not shrink core to resolve overlaps."
+  },
+  "proportion": {
+    "base_outer_diameter": 386,
+    "lens_diameter": 158,
+    "lens_to_base_diameter": 0.40932642487046633,
+    "lens_rise": 37,
+    "lens_rise_to_lens_diameter": 0.23417721518987342,
+    "full_z_range_over_base_diameter": 0.21524281081758015,
+    "note": "Full Z range is not the same as protrusion over a curved deck. Design 15-20% is a visual intention, not isolated pass/fail."
+  }
+}

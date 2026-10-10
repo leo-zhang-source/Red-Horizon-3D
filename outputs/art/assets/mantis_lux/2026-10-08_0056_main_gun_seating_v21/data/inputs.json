@@ -1,0 +1,129 @@
+{
+  "baseline": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+    "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a"
+  },
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_weapon_support_sample_v19/workfiles/main_support_a1.blend",
+    "sha256": "dc89c71110b9367c0d0b3674d60e108cf1ebc1c3e9129c8d2a7761f0ecd7693b"
+  },
+  "planning_contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_0056_main_gun_layout_plan_v02/reports/TASK_CONTRACT.md",
+    "sha256": "8bcef3d5966a6f9a3ff0ecc813f4bccee813aeb7c45263c8969b93ab006ca276"
+  },
+  "assignment_id": "P02_MAIN_GUN_SEATING",
+  "design_brief": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+    "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+  },
+  "design_references": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+      "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+      "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+      "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+      "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+    }
+  ],
+  "A_decision": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_0051_main_gun_boundary_v08/reports/DECISION.md",
+    "sha256": "1a1924329ac0f204c373560fa2b634d8770131479667ec976902868cfb432b6f"
+  },
+  "groups": {
+    "interface_roots": [
+      "B14.laser.platform",
+      "B14.laser.yaw",
+      "B14.laser.pitch"
+    ],
+    "editable_support": [
+      "B14.laser.fitted_plinth",
+      "B14.laser.foundation",
+      "B14.laser.bearing",
+      "B14.laser.bearing_inlay",
+      "B14.laser.yoke.-1",
+      "B14.laser.yoke.1",
+      "B14.laser.yoke_trim.-1",
+      "B14.laser.yoke_trim.1",
+      "B14.laser.trunnion.-1",
+      "B14.laser.trunnion.1",
+      "B14.laser.axle_cap.-1",
+      "B14.laser.axle_cap.1",
+      "B15.laser.support.fore_web.-1",
+      "B15.laser.support.aft_web.-1",
+      "B15.laser.support.fore_web.1",
+      "B15.laser.support.aft_web.1"
+    ],
+    "rigid_body_only": [
+      "B14.laser.optical_hull",
+      "B14.laser.rear_collar",
+      "B14.laser.muzzle_armor",
+      "B14.laser.focus_bezel",
+      "B14.laser.focus_outer",
+      "B14.laser.focus_red",
+      "B14.laser.recessed_lens",
+      "B14.laser.inner_optic",
+      "B14.laser.dorsal_cap"
+    ]
+  },
+  "allowed_ids": [
+    "B14.laser.fitted_plinth",
+    "B14.laser.foundation",
+    "B14.laser.bearing",
+    "B14.laser.bearing_inlay",
+    "B14.laser.yoke.-1",
+    "B14.laser.yoke.1",
+    "B14.laser.yoke_trim.-1",
+    "B14.laser.yoke_trim.1",
+    "B14.laser.trunnion.-1",
+    "B14.laser.trunnion.1",
+    "B14.laser.axle_cap.-1",
+    "B14.laser.axle_cap.1",
+    "B15.laser.support.fore_web.-1",
+    "B15.laser.support.aft_web.-1",
+    "B15.laser.support.fore_web.1",
+    "B15.laser.support.aft_web.1"
+  ],
+  "mutable_ids": [
+    "B14.laser.platform",
+    "B14.laser.yaw",
+    "B14.laser.pitch",
+    "B14.laser.fitted_plinth",
+    "B14.laser.foundation",
+    "B14.laser.bearing",
+    "B14.laser.bearing_inlay",
+    "B14.laser.yoke.-1",
+    "B14.laser.yoke.1",
+    "B14.laser.yoke_trim.-1",
+    "B14.laser.yoke_trim.1",
+    "B14.laser.trunnion.-1",
+    "B14.laser.trunnion.1",
+    "B14.laser.axle_cap.-1",
+    "B14.laser.axle_cap.1",
+    "B15.laser.support.fore_web.-1",
+    "B15.laser.support.aft_web.-1",
+    "B15.laser.support.fore_web.1",
+    "B15.laser.support.aft_web.1",
+    "B14.laser.optical_hull",
+    "B14.laser.rear_collar",
+    "B14.laser.muzzle_armor",
+    "B14.laser.focus_bezel",
+    "B14.laser.focus_outer",
+    "B14.laser.focus_red",
+    "B14.laser.recessed_lens",
+    "B14.laser.inner_optic",
+    "B14.laser.dorsal_cap"
+  ],
+  "C_review": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0017_c_weapons_stage_review_v01/reports/WEAPONS_STAGE_REVIEW.md",
+    "sha256": "4c2b48a28e2f1167a5137179c455503b8e5fbed7a686f2b333397836b3e8447d"
+  }
+}

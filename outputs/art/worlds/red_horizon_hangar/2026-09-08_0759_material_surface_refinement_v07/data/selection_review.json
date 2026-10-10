@@ -1,0 +1,1955 @@
+{
+  "armor": [
+    "Aircraft_CantedTailFin",
+    "Aircraft_CantedTailFin.001",
+    "Aircraft_EngineArmor",
+    "Aircraft_EngineArmor.001",
+    "Aircraft_Main",
+    "Aircraft_Port_SweptWing",
+    "Aircraft_Starboard_SweptWing"
+  ],
+  "dark": [
+    "Aircraft_BellyKeel",
+    "Aircraft_EngineCore",
+    "Aircraft_EngineCore.001",
+    "Aircraft_ExhaustRecess",
+    "Aircraft_ExhaustRecess.001",
+    "Aircraft_IntakeDark",
+    "Aircraft_IntakeDark.001"
+  ],
+  "round": [
+    "Aircraft_EngineBand",
+    "Aircraft_EngineBand.001",
+    "Aircraft_EngineBand.002",
+    "Aircraft_EngineBand.003",
+    "Aircraft_EngineBand.004",
+    "Aircraft_EngineBand.005",
+    "Aircraft_EngineBand.006",
+    "Aircraft_EngineBand.007",
+    "Aircraft_EngineBand.008",
+    "Aircraft_EngineBand.009",
+    "Aircraft_EngineCore",
+    "Aircraft_EngineCore.001",
+    "Aircraft_ExhaustInner",
+    "Aircraft_ExhaustInner.001",
+    "Aircraft_ExhaustRim",
+    "Aircraft_ExhaustRim.001",
+    "Aircraft_Nose_GearPiston",
+    "Aircraft_Nose_Tyre",
+    "Aircraft_Nose_Tyre.001",
+    "Aircraft_Nose_WheelHub",
+    "Aircraft_Nose_WheelHub.001",
+    "Aircraft_Port_GearPiston",
+    "Aircraft_Port_Tyre",
+    "Aircraft_Port_Tyre.001",
+    "Aircraft_Port_WheelHub",
+    "Aircraft_Port_WheelHub.001",
+    "Aircraft_Starboard_GearPiston",
+    "Aircraft_Starboard_Tyre",
+    "Aircraft_Starboard_Tyre.001",
+    "Aircraft_Starboard_WheelHub",
+    "Aircraft_Starboard_WheelHub.001",
+    "Door_DetachedRoller_Axle",
+    "Door_DetachedRoller_Rim",
+    "Door_DetachedRoller_Tyre",
+    "Door_HydraulicCylinder",
+    "Door_HydraulicPiston",
+    "Door_Telescopic_01_EndRoller_East",
+    "Door_Telescopic_01_EndRoller_West",
+    "Door_Telescopic_02_EndRoller_East",
+    "Door_Telescopic_02_EndRoller_West",
+    "Door_Telescopic_03_EndRoller_East",
+    "Door_Telescopic_03_EndRoller_West",
+    "Door_Telescopic_04_EndRoller_East",
+    "Door_Telescopic_04_EndRoller_West",
+    "Door_Telescopic_05_EndRoller_East",
+    "Door_Telescopic_05_EndRoller_West",
+    "Door_Telescopic_06_EndRoller_East",
+    "Door_Telescopic_06_EndRoller_West",
+    "MaintenancePlatform_Caster",
+    "MaintenancePlatform_Caster.001",
+    "MaintenancePlatform_Caster.002",
+    "MaintenancePlatform_Caster.003"
+  ],
+  "bevel": [
+    "Aircraft_DorsalAccessPlate",
+    "Aircraft_EngineBand",
+    "Aircraft_EngineBand.001",
+    "Aircraft_EngineBand.002",
+    "Aircraft_EngineBand.003",
+    "Aircraft_EngineBand.004",
+    "Aircraft_EngineBand.005",
+    "Aircraft_EngineBand.006",
+    "Aircraft_EngineBand.007",
+    "Aircraft_EngineBand.008",
+    "Aircraft_EngineBand.009",
+    "Aircraft_ExhaustInner",
+    "Aircraft_ExhaustInner.001",
+    "Aircraft_ExhaustRecess",
+    "Aircraft_ExhaustRecess.001",
+    "Aircraft_Nose_WheelHub",
+    "Aircraft_Nose_WheelHub.001",
+    "Aircraft_Port_WheelHub",
+    "Aircraft_Port_WheelHub.001",
+    "Aircraft_Starboard_WheelHub",
+    "Aircraft_Starboard_WheelHub.001",
+    "Aircraft_WingLeadingWear",
+    "Aircraft_WingLeadingWear.001",
+    "Aircraft_WingServicePanel",
+    "Aircraft_WingServicePanel.001"
+  ],
+  "rubber": [
+    "Aircraft_Nose_Tyre",
+    "Aircraft_Nose_Tyre.001",
+    "Aircraft_Port_Tyre",
+    "Aircraft_Port_Tyre.001",
+    "Aircraft_Starboard_Tyre",
+    "Aircraft_Starboard_Tyre.001",
+    "MaintenancePlatform_Caster",
+    "MaintenancePlatform_Caster.001",
+    "MaintenancePlatform_Caster.002",
+    "MaintenancePlatform_Caster.003"
+  ],
+  "oil": [
+    "Floor_OilStain",
+    "Floor_OilStain.001",
+    "Floor_OilStain.002",
+    "Floor_OilStain.003",
+    "Floor_OilStain.004",
+    "Floor_OilStain.005"
+  ],
+  "door": [
+    "Door_Telescopic_01_Armor_01",
+    "Door_Telescopic_01_Armor_02",
+    "Door_Telescopic_01_Armor_03",
+    "Door_Telescopic_01_Armor_04",
+    "Door_Telescopic_02_Armor_01",
+    "Door_Telescopic_02_Armor_02",
+    "Door_Telescopic_02_Armor_03",
+    "Door_Telescopic_02_Armor_04",
+    "Door_Telescopic_03_Armor_01",
+    "Door_Telescopic_03_Armor_02",
+    "Door_Telescopic_03_Armor_03",
+    "Door_Telescopic_03_Armor_04",
+    "Door_Telescopic_04_Armor_01",
+    "Door_Telescopic_04_Armor_02",
+    "Door_Telescopic_04_Armor_03",
+    "Door_Telescopic_04_Armor_04",
+    "Door_Telescopic_05_Armor_01",
+    "Door_Telescopic_05_Armor_02",
+    "Door_Telescopic_05_Armor_03",
+    "Door_Telescopic_05_Armor_04",
+    "Door_Telescopic_06_Armor_01",
+    "Door_Telescopic_06_Armor_02",
+    "Door_Telescopic_06_Armor_03",
+    "Door_Telescopic_06_Armor_04"
+  ],
+  "armor_users": [
+    "Aircraft_CantedTailFin",
+    "Aircraft_CantedTailFin.001",
+    "Aircraft_EngineArmor",
+    "Aircraft_EngineArmor.001",
+    "Aircraft_IntakeSurround",
+    "Aircraft_IntakeSurround.001",
+    "Aircraft_Main",
+    "Aircraft_Port_NoseShoulderChine",
+    "Aircraft_Port_SweptWing",
+    "Aircraft_Starboard_NoseShoulderChine",
+    "Aircraft_Starboard_SweptWing"
+  ],
+  "yellow": [
+    {
+      "name": "Aircraft_Port_Cannon_ServiceWitnessMark_0",
+      "collections": [
+        "Aircraft"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Aircraft_Port_Cannon_ServiceWitnessMark_1",
+      "collections": [
+        "Aircraft"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Aircraft_Port_Cannon_ServiceWitnessMark_2",
+      "collections": [
+        "Aircraft"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Aircraft_RescueStripe",
+      "collections": [
+        "Aircraft"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Aircraft_RescueStripe.001",
+      "collections": [
+        "Aircraft"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Aircraft_ServiceSocketLockRing",
+      "collections": [
+        "Aircraft"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Aircraft_Starboard_Cannon_ServiceWitnessMark_0",
+      "collections": [
+        "Aircraft"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Aircraft_Starboard_Cannon_ServiceWitnessMark_1",
+      "collections": [
+        "Aircraft"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Aircraft_Starboard_Cannon_ServiceWitnessMark_2",
+      "collections": [
+        "Aircraft"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Aircraft_WheelChock",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Aircraft_WheelChock.001",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Aircraft_WheelChock.002",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Aircraft_WheelChock.003",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Aircraft_WheelChock.004",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Aircraft_WheelChock.005",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Apron_EdgeStripe",
+      "collections": [
+        "Environment"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "Apron_EdgeStripe.001",
+      "collections": [
+        "Environment"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "BayCorner_HazardStripe",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "BayCorner_HazardStripe.001",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "BayCorner_HazardStripe.002",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "BayCorner_HazardStripe.003",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "BayCorner_HazardStripe.004",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "BayCorner_HazardStripe.005",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "BayCorner_HazardStripe.006",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "BayCorner_HazardStripe.007",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "BayCorner_HazardStripe.008",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "BayCorner_HazardStripe.009",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "BayCorner_HazardStripe.010",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "BayCorner_HazardStripe.011",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "BayCorner_HazardStripe.012",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "BayCorner_HazardStripe.013",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "BayCorner_HazardStripe.014",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "BayCorner_HazardStripe.015",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "BayCorner_HazardStripe.016",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "BayCorner_HazardStripe.017",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "BayCorner_HazardStripe.018",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "BayCorner_HazardStripe.019",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "BayCorner_HazardStripe.020",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "BayCorner_HazardStripe.021",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "BayCorner_HazardStripe.022",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "BayCorner_HazardStripe.023",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "Catwalk_InnerGuard_North_Post_00",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_InnerGuard_North_Post_01",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_InnerGuard_North_Post_02",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_InnerGuard_North_Post_03",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_InnerGuard_North_Post_04",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_InnerGuard_North_Post_05",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_InnerGuard_North_Post_06",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_InnerGuard_North_Rail",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_InnerGuard_North_Rail.001",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_InnerGuard_South_Post_00",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_InnerGuard_South_Post_01",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_InnerGuard_South_Post_02",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_InnerGuard_South_Post_03",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_InnerGuard_South_Post_04",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_InnerGuard_South_Post_05",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_InnerGuard_South_Post_06",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_InnerGuard_South_Rail",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_InnerGuard_South_Rail.001",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_NorthEnd_Post_00",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_NorthEnd_Post_01",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_NorthEnd_Post_02",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_NorthEnd_Rail",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_NorthEnd_Rail.001",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_OuterGuard_Post_00",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_OuterGuard_Post_01",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_OuterGuard_Post_02",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_OuterGuard_Post_03",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_OuterGuard_Post_04",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_OuterGuard_Post_05",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_OuterGuard_Post_06",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_OuterGuard_Post_07",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_OuterGuard_Post_08",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_OuterGuard_Post_09",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_OuterGuard_Post_10",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_OuterGuard_Post_11",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_OuterGuard_Post_12",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_OuterGuard_Rail",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_OuterGuard_Rail.001",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_WalkingStrip",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_WalkingStrip.001",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_WalkingStrip.002",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_WalkingStrip.003",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Catwalk_WalkingStrip.004",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Column_SafetySleeve",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Column_SafetySleeve.001",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Column_SafetySleeve.002",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Column_SafetySleeve.003",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Column_SafetySleeve.004",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Column_SafetySleeve.005",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Column_SafetySleeve.006",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Column_SafetySleeve.007",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Column_SafetySleeve.008",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Column_SafetySleeve.009",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Column_SafetySleeve.010",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Column_SafetySleeve.011",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Column_SafetySleeve.012",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Column_SafetySleeve.013",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Column_SafetySleeve.014",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Column_SafetySleeve.015",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Column_SafetySleeve.016",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Column_SafetySleeve.017",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Column_SafetySleeve.018",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Column_SafetySleeve.019",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Column_SafetySleeve.020",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Column_SafetySleeve.021",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "ControlRoom_DoorThreshold",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Cover_EngineCradleUpright",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Cover_EngineCradleUpright.001",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Cover_SealedAmmoPallet_IDLabel",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Cover_SealedAmmoPalletUpper_IDLabel",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Cover_TransitSpares_IDLabel",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Crane_BridgeGirder",
+      "collections": [
+        "Overhead_Crane"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Crane_BridgeGirder.001",
+      "collections": [
+        "Overhead_Crane"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Crane_HookBlock",
+      "collections": [
+        "Overhead_Crane"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Door_SafetyCable_PanelClevis",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Door_SafetyCable_WallClevis",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Door_SafetyPawl_Heel_East",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Door_SafetyPawl_Heel_West",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Door_SafetyPawl_Toe_East",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Door_SafetyPawl_Toe_West",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Lower_Handrail",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Lower_Handrail.001",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Lower_MidRail",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Lower_MidRail.001",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Lower_RailPost",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Lower_RailPost.001",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Lower_RailPost.002",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Lower_RailPost.003",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Lower_RailPost.004",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Lower_RailPost.005",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Lower_RailPost.006",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Lower_RailPost.007",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Lower_YellowNosing",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Upper_Handrail",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Upper_Handrail.001",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Upper_MidRail",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Upper_MidRail.001",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Upper_RailPost",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Upper_RailPost.001",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Upper_RailPost.002",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Upper_RailPost.003",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Upper_RailPost.004",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Upper_RailPost.005",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Upper_RailPost.006",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Upper_RailPost.007",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EastStair_Upper_YellowNosing",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EnginePanelCradle_Support",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "EnginePanelCradle_Support.001",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Floor_MaintenanceDesignation",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "Floor_StoresDesignation",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "MaintenanceBay_EndEdge",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "MaintenanceBay_EndEdge.001",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "MaintenanceBay_LongEdge",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "MaintenanceBay_LongEdge.001",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "floor"
+    },
+    {
+      "name": "MaintenancePlatform_Access_Handrail",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MaintenancePlatform_Access_Handrail.001",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MaintenancePlatform_Access_MidRail",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MaintenancePlatform_Access_MidRail.001",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MaintenancePlatform_Access_RailPost",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MaintenancePlatform_Access_RailPost.001",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MaintenancePlatform_Access_RailPost.002",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MaintenancePlatform_Access_RailPost.003",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MaintenancePlatform_Access_RailPost.004",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MaintenancePlatform_Access_RailPost.005",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MaintenancePlatform_Access_TopTerminalPost_L",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MaintenancePlatform_Access_TopTerminalPost_R",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MaintenancePlatform_Access_YellowNosing",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MaintenancePlatform_PortOuter_Post_00",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MaintenancePlatform_PortOuter_Post_01",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MaintenancePlatform_PortOuter_Post_02",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MaintenancePlatform_PortOuter_Post_03",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MaintenancePlatform_PortOuter_Post_04",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MaintenancePlatform_PortOuter_Rail",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MaintenancePlatform_PortOuter_Rail.001",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MaintenancePlatform_PortRear_Post_00",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MaintenancePlatform_PortRear_Post_01",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MaintenancePlatform_PortRear_Post_02",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MaintenancePlatform_PortRear_Rail",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MaintenancePlatform_PortRear_Rail.001",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MidLanding_Guard_Post_00",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MidLanding_Guard_Post_00.001",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MidLanding_Guard_Post_01",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MidLanding_Guard_Post_01.001",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MidLanding_Guard_Post_02",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MidLanding_Guard_Post_02.001",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MidLanding_Guard_Rail",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MidLanding_Guard_Rail.001",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MidLanding_Guard_Rail.002",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "MidLanding_Guard_Rail.003",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "RearWall_FacilityType",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Robot_ArmSegment_0",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Robot_ArmSegment_1",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Robot_ArmSegment_2",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Robot_ArmSegment_3",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Robot_ServiceBase",
+      "collections": [
+        "Machinery"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "ServiceCabinet_01_Warning_0",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "ServiceCabinet_02_Warning_0",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "ServiceCabinet_02_Warning_1",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "ServiceCabinet_03_Warning_0",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "ServiceCabinet_03_Warning_1",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "ServiceCabinet_03_Warning_2",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Storage_Ammo_0_15_0_IDLabel",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Storage_Ammo_0_15_1_IDLabel",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Storage_Ammo_0_15_2_IDLabel",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Storage_Ammo_0_1_0_IDLabel",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Storage_Ammo_0_1_1_IDLabel",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Storage_Ammo_0_1_2_IDLabel",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Storage_Ammo_0_28_0_IDLabel",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Storage_Ammo_0_28_2_IDLabel",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Storage_Ammo_1_15_0_IDLabel",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Storage_Ammo_1_15_1_IDLabel",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Storage_Ammo_1_15_2_IDLabel",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Storage_Ammo_1_1_0_IDLabel",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Storage_Ammo_1_1_1_IDLabel",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Storage_Ammo_1_1_2_IDLabel",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Storage_Ammo_1_28_0_IDLabel",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Storage_Ammo_1_28_1_IDLabel",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "Storage_Ammo_1_28_2_IDLabel",
+      "collections": [
+        "Props"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "StorageRack_ShelfLip",
+      "collections": [
+        "Props"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "StorageRack_ShelfLip.001",
+      "collections": [
+        "Props"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "StorageRack_ShelfLip.002",
+      "collections": [
+        "Props"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "StorageRack_ShelfLip.003",
+      "collections": [
+        "Props"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "StorageRack_ShelfLip.004",
+      "collections": [
+        "Props"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "StorageRack_ShelfLip.005",
+      "collections": [
+        "Props"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "Stores_Identification",
+      "collections": [
+        "Architecture"
+      ],
+      "decision": "retain"
+    },
+    {
+      "name": "TopLanding_InnerGuard_Post_00",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "TopLanding_InnerGuard_Post_01",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "TopLanding_InnerGuard_Post_02",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "TopLanding_InnerGuard_Rail",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "TopLanding_InnerGuard_Rail.001",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "TopLanding_OuterGuard_Post_00",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "TopLanding_OuterGuard_Post_01",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "TopLanding_OuterGuard_Post_02",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "TopLanding_OuterGuard_Rail",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    },
+    {
+      "name": "TopLanding_OuterGuard_Rail.001",
+      "collections": [
+        "Structural"
+      ],
+      "decision": "metal"
+    }
+  ],
+  "rust_light": [
+    "Column_BoltedJoint",
+    "Column_BoltedJoint.001",
+    "Column_BoltedJoint.002",
+    "Column_BoltedJoint.003",
+    "Column_BoltedJoint.004",
+    "Column_BoltedJoint.005",
+    "Column_BoltedJoint.006",
+    "Column_BoltedJoint.007",
+    "Column_BoltedJoint.008",
+    "Column_BoltedJoint.009",
+    "Column_BoltedJoint.010",
+    "Column_BoltedJoint.011",
+    "Column_BoltedJoint.012",
+    "Column_BoltedJoint.013",
+    "Column_BoltedJoint.014",
+    "Column_BoltedJoint.015",
+    "Column_BoltedJoint.016",
+    "Column_BoltedJoint.017",
+    "Column_BoltedJoint.018",
+    "Column_BoltedJoint.019",
+    "Column_BoltedJoint.020",
+    "Column_BoltedJoint.021",
+    "Column_BoltedJoint.022",
+    "Column_BoltedJoint.023",
+    "Column_BoltedJoint.024",
+    "Column_BoltedJoint.025",
+    "Column_BoltedJoint.026",
+    "Column_BoltedJoint.027",
+    "Column_BoltedJoint.028",
+    "Column_BoltedJoint.029",
+    "Column_BoltedJoint.030",
+    "Column_BoltedJoint.031",
+    "Column_BoltedJoint.032",
+    "Column_BoltedJoint.033",
+    "Column_BoltedJoint.034",
+    "Column_BoltedJoint.035",
+    "Column_BoltedJoint.036",
+    "Column_BoltedJoint.037",
+    "Column_BoltedJoint.038",
+    "Column_BoltedJoint.039",
+    "Column_BoltedJoint.040",
+    "Column_BoltedJoint.041",
+    "Column_BoltedJoint.042",
+    "Column_BoltedJoint.043",
+    "Column_BoltedJoint.044",
+    "Column_BoltedJoint.045",
+    "Column_BoltedJoint.046",
+    "Column_BoltedJoint.047",
+    "Column_BoltedJoint.048",
+    "Column_BoltedJoint.049",
+    "Column_BoltedJoint.050",
+    "Column_BoltedJoint.051",
+    "Column_BoltedJoint.052",
+    "Column_BoltedJoint.053",
+    "Column_BoltedJoint.054",
+    "Column_BoltedJoint.055",
+    "Column_BoltedJoint.056",
+    "Column_BoltedJoint.057",
+    "Column_BoltedJoint.058",
+    "Column_BoltedJoint.059",
+    "Column_BoltedJoint.060",
+    "Column_BoltedJoint.061",
+    "Column_BoltedJoint.062",
+    "Column_BoltedJoint.063",
+    "Column_BoltedJoint.064",
+    "Column_BoltedJoint.065",
+    "Door_TrackAnchor",
+    "Door_TrackAnchor.001",
+    "West_PipeClamp",
+    "West_PipeClamp.001",
+    "West_PipeClamp.002",
+    "West_PipeClamp.003",
+    "West_PipeClamp.004",
+    "West_PipeClamp.005",
+    "West_PipeClamp.006",
+    "West_PipeClamp.007",
+    "West_PipeClamp.008",
+    "West_PipeClamp.009",
+    "West_PipeClamp.010",
+    "West_PipeClamp.011",
+    "West_PipeClamp.012",
+    "West_PipeClamp.013",
+    "West_PipeClamp.014",
+    "West_PipeClamp.015",
+    "West_PipeClamp.016",
+    "West_PipeClamp.017",
+    "West_PipeClamp.018",
+    "West_PipeClamp.019",
+    "West_PipeClamp.020",
+    "West_PipeClamp.021",
+    "West_PipeClamp.022",
+    "West_PipeClamp.023",
+    "West_PipeClamp.024",
+    "West_PipeClamp.025",
+    "West_PipeClamp.026",
+    "West_PipeClamp.027",
+    "West_PipeClamp.028",
+    "West_PipeClamp.029",
+    "West_PipeClamp.030",
+    "West_PipeClamp.031"
+  ],
+  "rust_heavy": [
+    "Aircraft_ExposedEngineRib",
+    "Aircraft_ExposedEngineRib.001",
+    "Aircraft_ExposedEngineRib.002",
+    "Aircraft_ExposedEngineRib.003",
+    "Aircraft_ExposedEngineRib.004",
+    "Damage_BuckledWallStud",
+    "Damage_BuckledWallStudReturn",
+    "Damage_LiftScissorA",
+    "Damage_LiftScissorB",
+    "Damage_MetalDebris_00",
+    "Damage_MetalDebris_01",
+    "Damage_MetalDebris_02",
+    "Damage_MetalDebris_03",
+    "Damage_MetalDebris_04",
+    "Damage_MetalDebris_05",
+    "Damage_MetalDebris_06",
+    "Damage_MetalDebris_07",
+    "Damage_MetalDebris_08",
+    "Damage_MetalDebris_09",
+    "Damage_MetalDebris_10",
+    "Damage_MetalDebris_11",
+    "Damage_MetalDebris_12",
+    "Damage_MetalDebris_13",
+    "Damage_MetalDebris_14",
+    "Damage_MetalDebris_15",
+    "Damage_MetalDebris_16",
+    "Damage_TornWallPanel",
+    "Door_GroundedFragment_02",
+    "Door_GroundedFragment_03",
+    "Door_GroundedFragment_05",
+    "Door_GroundedFragment_06",
+    "Door_GroundedFragment_08",
+    "Door_GroundedFragment_09",
+    "Door_RollerScrape_0",
+    "Door_RollerScrape_1",
+    "Door_RollerScrape_2",
+    "Door_TornBracket_WallHalf"
+  ]
+}

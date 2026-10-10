@@ -1,0 +1,130 @@
+{
+  "assignment": "P09_CORE_CHECKPOINT_BASE_PROBE",
+  "candidate_sha256": "ddfff263629ee9fe39ca54d20e36f2cba6ef2679ed7bd4404ea68233d5ba3df4",
+  "target_only": "B16.core.contact.carrier.05",
+  "append_only_when_separately_authorized": [
+    "B16.core.contact.carrier.05"
+  ],
+  "reference_only": "All1942other objects must never be appended as part of this single-carrier delivery",
+  "target_properties": {
+    "name": "B16.core.contact.carrier.05",
+    "parent": null,
+    "world": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "basis": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "materials": [
+      "B14.titanium"
+    ],
+    "used_material_indices": [
+      0
+    ],
+    "visibility": [
+      false,
+      false,
+      false
+    ],
+    "props": {
+      "asset_id": "B16.core.contact.carrier.05",
+      "module": "core_contact_sample"
+    },
+    "collections": [
+      "B18_CORE_CONTACT_SAMPLE"
+    ],
+    "modifiers": []
+  },
+  "topology": {
+    "nonmanifold_edges": 0,
+    "inconsistent_edge_orientation": 0,
+    "degenerate_triangles": 0,
+    "duplicate_triangles": 0,
+    "connected_components": [
+      246
+    ],
+    "signed_volume": 400.2790837057158,
+    "vertices": 246,
+    "triangles": 488
+  },
+  "source_provenance": "data/provenance_t0.json",
+  "actual_geometry": "data/check_t0.json:actual_target_geometry",
+  "interface_samples": [
+    "data/lower_samples_t0.json",
+    "data/top_samples_t0.json"
+  ],
+  "assembly_authorized": false,
+  "checkpoint_accepted": true,
+  "C_actual_reopen_required": false,
+  "checkpoint": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/models/checkpoints/carrier05_context_technical_checkpoint.blend",
+    "sha256": "ddfff263629ee9fe39ca54d20e36f2cba6ef2679ed7bd4404ea68233d5ba3df4"
+  },
+  "acceptance_scope": "carrier05 only structural/contact/no new visible protrusion; hidden top/whole context excluded",
+  "C_actual_reopen_evidence": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0237_c_single_carrier_t0_review_v01/reports/CORE_CARRIER_T0_REVIEW.md",
+      "sha256": "0aff8b92a351aa0a86c491db985f202b5600d395bbceb9fa03a1a80e238b1a80"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0237_c_single_carrier_t0_review_v01/data/actual_audit.json",
+      "sha256": "40c660885cf599cf4730cb777e150e1f245bde5ef7a8d8416855eefdaa932e8d"
+    }
+  ],
+  "protected_context_list": "data/protected_context_ids.json",
+  "C_actual_reopen_completed": true,
+  "C_actual_reopen_required_for_future_changed_checkpoint": true,
+  "diagnosis_protection": {
+    "base05_all_inner_upper_triangles": "data/diagnostic_analysis.json/protected_upper_inner_ids",
+    "carrier_61_whole_source_faces": "data/base_summary.json/accepted_carrier_support",
+    "outer_cap_proposal_only": "data/diagnostic_analysis.json/proposed_outer_ids",
+    "outer_shoe_scope_conflict": "B16.core.contact.outer.1 lower contact needs explicit next task;117/1148 preflight samples would fail",
+    "repair_authorized": false
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "candidate_sha256": "fded2c7295acfe6b67723269365182b27255028e0e3f0d3a0785e71d24c3d2f6",
+  "input_geometry_sha256": "5f2e48b05b6b5b13a2683e3744e95c078d1aaf1939cef30f4ad819d16421b8c8",
+  "method": "all actual plinth triangle AABBs in independent5m hash, then same Decimal80 exact-input predicates; no blanket shared-vertex/edge pair exclusion",
+  "triangles": 4228,
+  "aabb_candidate_pairs": 50021,
+  "legal_shared_topology_pairs": 44640,
+  "disjoint_pairs": 5381,
+  "illegal_pairs": [],
+  "passed": true,
+  "seconds": 2.6867755,
+  "scope": "entire actual plinth only; other12 supports retain original author tests; original log22 and failure JSON unchanged; material coplanar risk remains"
+}

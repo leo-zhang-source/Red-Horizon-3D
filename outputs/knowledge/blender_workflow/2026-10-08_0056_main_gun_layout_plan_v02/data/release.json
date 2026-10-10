@@ -1,0 +1,56 @@
+{
+  "assignment_id": "P02_MAIN_GUN_SEATING",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_0056_main_gun_layout_plan_v02/reports/TASK_CONTRACT.md",
+    "sha256": "8bcef3d5966a6f9a3ff0ecc813f4bccee813aeb7c45263c8969b93ab006ca276"
+  },
+  "input_hash_checks": 9,
+  "exact_unique_ids": 28,
+  "attribute_groups": {
+    "interface_roots": [
+      "B14.laser.platform",
+      "B14.laser.yaw",
+      "B14.laser.pitch"
+    ],
+    "editable_support": [
+      "B14.laser.fitted_plinth",
+      "B14.laser.foundation",
+      "B14.laser.bearing",
+      "B14.laser.bearing_inlay",
+      "B14.laser.yoke.-1",
+      "B14.laser.yoke.1",
+      "B14.laser.yoke_trim.-1",
+      "B14.laser.yoke_trim.1",
+      "B14.laser.trunnion.-1",
+      "B14.laser.trunnion.1",
+      "B14.laser.axle_cap.-1",
+      "B14.laser.axle_cap.1",
+      "B15.laser.support.fore_web.-1",
+      "B15.laser.support.aft_web.-1",
+      "B15.laser.support.fore_web.1",
+      "B15.laser.support.aft_web.1"
+    ],
+    "rigid_body_only": [
+      "B14.laser.optical_hull",
+      "B14.laser.rear_collar",
+      "B14.laser.muzzle_armor",
+      "B14.laser.focus_bezel",
+      "B14.laser.focus_outer",
+      "B14.laser.focus_red",
+      "B14.laser.recessed_lens",
+      "B14.laser.inner_optic",
+      "B14.laser.dorsal_cap"
+    ]
+  },
+  "A_decision": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_0051_main_gun_boundary_v08/reports/DECISION.md",
+    "sha256": "1a1924329ac0f204c373560fa2b634d8770131479667ec976902868cfb432b6f"
+  },
+  "source_author_check": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_weapon_support_sample_v19/data/check_a1_detail.json",
+    "sha256": "15a4dc1841e0c0b017b4628e07d4ffe85989e7a4f8b4b5b45cbf27066bd490f0"
+  },
+  "B_readback": "actual message confirms three roots,12 supports+4 webs,9 rigid body objects; no missing ID",
+  "time": "2026-10-08T08:03:24.506436+00:00",
+  "model_execution": "not performed; B must submit separate technical task"
+}

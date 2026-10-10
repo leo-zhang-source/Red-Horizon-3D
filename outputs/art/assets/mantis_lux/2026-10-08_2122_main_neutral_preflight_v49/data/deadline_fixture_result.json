@@ -1,0 +1,13 @@
+{
+  "passed": 6,
+  "fixtures": [
+    "audit_within_deadline",
+    "expired_at_entry",
+    "expired_after_reads",
+    "expired_at_exit",
+    "post_audit_deadline",
+    "inclusive_boundary"
+  ],
+  "production_geometry_runs": 0,
+  "Blender_runs": 0
+}

@@ -1,0 +1,9 @@
+{
+  "run_id": "2026-10-08_2117_c_e0_g0_mapping_review_v01",
+  "title": "C independent B47 E0 and G0 mapping review",
+  "status": "complete_static_review",
+  "version": "v01",
+  "source_runs": ["2026-10-08_2055_main_evidence_audit_v47", "2026-10-08_2055_main_evidence_audit_plan_v28", "2026-10-08_2050_c_continuous_method_review_v01"],
+  "primary_outputs": ["reports/INDEPENDENT_E0_G0_REVIEW.md", "data/static_e0_g0_audit.json"],
+  "tags": ["mantis_lux", "C", "weapon_mount", "E0", "G0", "readonly"]
+}

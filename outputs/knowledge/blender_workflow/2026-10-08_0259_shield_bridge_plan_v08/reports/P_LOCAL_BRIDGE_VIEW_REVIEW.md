@@ -1,0 +1,7 @@
+# P actually viewed B27 numeric diagrams
+
+P opened all three referenced PNGs. These are numeric proposal diagrams, not Blender model renders. The plan restores main-face continuity inside unchanged external edges; purple boundary labels an analysis zone, not a raised strip. Footprints and approved partition seams appear retained. Transverse sections display a continuous 3m proposed body, low clearance on both sides and narrow deep source cracks at midpoint/worst positions. The full-length centerline reveals the inherited lower layer across much of the microscopic source crack rather than concealing it. The 200-micrometre magnification is explicitly labeled; it is not the physical bridge width, which is 3.5m.
+
+No visible proposal conflict with A0256 local same-body direction. Exact boundary/footprint/source preservation and all-domain no-penetration remain C numeric audit requirements. This preliminary visual reading does not accept a model, geometry, assembly or source repair. Bind final fixed packet and check diagram SHA unchanged before using it in model contract.
+
+P additionally opened all three final v3 images under previews/final. Same bounded plan/section conclusions apply; frozen refs in data/viewed_final_v3_diagrams.json. The final full-length view continues to expose the inherited lower crack layer; no raised visible bridge strip is drawn. Fixed PROPOSAL v3 read in full. Float32 drift is disclosed, and exact common-edge implementation remains for C and the eventual actual-model check.

@@ -1,0 +1,10 @@
+# P handoff snapshot
+
+A remains designer, P planner, the three existing real B chats technical authors, C independent reader. User-approved v09/v10 design and actual-source orientation remain binding. No new user design approval is requested for routine authorized tasks.
+
+- Surface B: P18/B37 now prepares one source-domain-labelled common-graph numerical implementation; A1753 authorizes one data execution only after P static code/resource review. B35 failed-event diagnosis verified by C1746; auxiliary line47 metric remains unreproduced and historic edge ancestry unproven. No model attempt remains. All old B30/B33 failures stay frozen.
+- Weapons B: P15/B34 preparing the fixed single low layout. Current report: height ceiling182.5m maintained, fixed-seat thickness21.123793m; actual continuous moving-frame stern overhang3.632923505m at yaw±25. Fixed support domains covered. Need final fixed full packet, C continuous-certificate/support/containment/entry audit, then A decides moving overhang design boundary. No correction2 build dispatched.
+- Core B: P13/B32 local base05 outer and outer.1 lower scope passed independent C32 actual-scene checks and A1739 blockout effect review. B36 exact-byte contextual checkpoint SHA0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f independently verified by P17/log03. It is not whole-core or final acceptance. P17/B36_INSPECT_SECTOR06 revised actual-evaluated bounds extractor registered P17/log04; B to run and diagnose own sector06 sources, without copying05 measurements.
+- C1746 report final and registered, lesson9b6c57619186. Next reviews depend on B fixed packet. Only one heavy numeric task/renderer resource at a time, current renderer slot free; project_journal itself serializes subprocesses. No claim of simultaneous Blender execution.
+
+P18 source refs verified44/44; registry/index rebuilt log02. All modules still incomplete; no assembly/current/export/Godot action. F5 and old2D untouched. Next: B37 code registration, B34 fixed packet/C, B36 actual diagnosis. A receives design conflicts with concrete evidence; no automatic model-budget reset.

@@ -1,0 +1,439 @@
+{
+  "status": "proposal_only_no_candidate_geometry",
+  "source_parameters": "outputs/art/assets/mantis_lux/2026-10-08_1727_low_main_mount_proposal_v34/data/proposed_parameters.json",
+  "changes": [
+    {
+      "id": "B14.laser.fitted_plinth",
+      "field": "fixed_seat.upper_planes",
+      "before": {
+        "plateau": [
+          0,
+          0,
+          80.5
+        ],
+        "aft_longitudinal": [
+          0,
+          1.005502953211931,
+          881.2836908722468
+        ],
+        "right_chamfer": [
+          -1.6,
+          0,
+          144.5
+        ],
+        "left_chamfer": [
+          1.6,
+          0,
+          144.5
+        ]
+      },
+      "after": {
+        "plateau": [
+          0,
+          0,
+          74.0
+        ],
+        "aft_longitudinal": [
+          0,
+          1.005502953211931,
+          874.7836908722468
+        ],
+        "right_chamfer": [
+          -1.6,
+          0,
+          138.0
+        ],
+        "left_chamfer": [
+          1.6,
+          0,
+          138.0
+        ]
+      },
+      "effect": "降低原楔面；保留真实源域和0.5m最小座厚，不靠外包蒙皮隐藏楔台"
+    },
+    {
+      "id": "B14.laser.foundation",
+      "field": "foundation.z",
+      "before": [
+        80.5,
+        83
+      ],
+      "after": {
+        "bottom": "max(74.0, S(x,y)+0.5)",
+        "top": 83.0
+      },
+      "effect": "环壁名义最大厚9m；在升高舰面处收短，保留后扇区开放空气；S为原始全源最高有效表面，不用单一近似平面替代"
+    },
+    {
+      "id": "B21.laser.support.yaw_bridge",
+      "field": "yaw_frame.ellipse",
+      "before": [
+        64,
+        32
+      ],
+      "after": {
+        "planar_domain": "union of regular 64-gon radius 35 centred (0,-789), and rectangle [-60,60] x [-799,-779]",
+        "z": [
+          84.5,
+          87.5
+        ],
+        "polygon_phase": "theta_i=2*pi*i/64, i=0..63; exact same phase as original bearing"
+      },
+      "effect": "取消宽椭圆盘前后长边；中心圆层配横向连续托梁，非相交网格叠放"
+    },
+    {
+      "id": "B14.laser.yoke.-1",
+      "field": "yokes.yz_profile",
+      "before": [
+        [
+          -799,
+          87.5
+        ],
+        [
+          -779,
+          87.5
+        ],
+        [
+          -734,
+          107
+        ],
+        [
+          -732,
+          126
+        ],
+        [
+          -748,
+          137
+        ],
+        [
+          -764,
+          134
+        ],
+        [
+          -780,
+          106
+        ],
+        [
+          -803,
+          100
+        ],
+        [
+          -803,
+          94
+        ]
+      ],
+      "after": [
+        [
+          -799,
+          87.5
+        ],
+        [
+          -779,
+          87.5
+        ],
+        [
+          -738,
+          98
+        ],
+        [
+          -732,
+          108
+        ],
+        [
+          -732,
+          126
+        ],
+        [
+          -748,
+          137
+        ],
+        [
+          -764,
+          134
+        ],
+        [
+          -782,
+          114
+        ],
+        [
+          -799,
+          106
+        ]
+      ],
+      "effect": "后脚竖向增厚、拓宽斜臂下轮廓；足底20m和X厚12m不变，不拉动轴帽"
+    },
+    {
+      "id": "B14.laser.yoke.1",
+      "field": "yokes.yz_profile",
+      "before": [
+        [
+          -799,
+          87.5
+        ],
+        [
+          -779,
+          87.5
+        ],
+        [
+          -734,
+          107
+        ],
+        [
+          -732,
+          126
+        ],
+        [
+          -748,
+          137
+        ],
+        [
+          -764,
+          134
+        ],
+        [
+          -780,
+          106
+        ],
+        [
+          -803,
+          100
+        ],
+        [
+          -803,
+          94
+        ]
+      ],
+      "after": [
+        [
+          -799,
+          87.5
+        ],
+        [
+          -779,
+          87.5
+        ],
+        [
+          -738,
+          98
+        ],
+        [
+          -732,
+          108
+        ],
+        [
+          -732,
+          126
+        ],
+        [
+          -748,
+          137
+        ],
+        [
+          -764,
+          134
+        ],
+        [
+          -782,
+          114
+        ],
+        [
+          -799,
+          106
+        ]
+      ],
+      "effect": "后脚竖向增厚、拓宽斜臂下轮廓；足底20m和X厚12m不变，不拉动轴帽"
+    }
+  ],
+  "unchanged": {
+    "body_ids": [
+      "B14.laser.optical_hull",
+      "B14.laser.rear_collar",
+      "B14.laser.muzzle_armor",
+      "B14.laser.focus_bezel",
+      "B14.laser.focus_outer",
+      "B14.laser.focus_red",
+      "B14.laser.recessed_lens",
+      "B14.laser.inner_optic",
+      "B14.laser.dorsal_cap"
+    ],
+    "body_delta_from_B24": [
+      0,
+      -8,
+      0
+    ],
+    "shaft_delta_from_B24": [
+      0,
+      -16,
+      -14
+    ],
+    "root_transforms": "exact B38 actual roots, including platform Z62.76020431518555 (not B34 ideal decimal)",
+    "world_yaw": [
+      -25,
+      25
+    ],
+    "pitch": [
+      0,
+      20
+    ],
+    "fixed_seat_footprint": [
+      [
+        -54,
+        -824
+      ],
+      [
+        54,
+        -824
+      ],
+      [
+        66,
+        -812
+      ],
+      [
+        66,
+        -764
+      ],
+      [
+        54,
+        -752
+      ],
+      [
+        -54,
+        -752
+      ],
+      [
+        -66,
+        -764
+      ],
+      [
+        -66,
+        -812
+      ]
+    ],
+    "fixed_seat_bottom_gap": 0.008,
+    "fixed_seat_floor_upper_minimum": 0.5,
+    "fixed_seat_max_allowed_vertical_solid_thickness": 22.142,
+    "foundation_radii": [
+      14,
+      36
+    ],
+    "bearing": {
+      "id": "B14.laser.bearing",
+      "cross_section_radius_z": [
+        [
+          14,
+          83
+        ],
+        [
+          35,
+          83
+        ],
+        [
+          35,
+          84
+        ],
+        [
+          33,
+          84
+        ],
+        [
+          33,
+          84.5
+        ],
+        [
+          14,
+          84.5
+        ]
+      ],
+      "material": "B14.titanium"
+    },
+    "inlay": {
+      "id": "B14.laser.bearing_inlay",
+      "radii": [
+        33,
+        35
+      ],
+      "z": [
+        84,
+        84.5
+      ],
+      "material": "B14.muted_bronze"
+    },
+    "yoke_x_intervals": [
+      [
+        -60,
+        -48
+      ],
+      [
+        48,
+        60
+      ]
+    ],
+    "yoke_contact_patches": [
+      {
+        "x": [
+          -60,
+          -48
+        ],
+        "y": [
+          -799,
+          -779
+        ],
+        "z": 87.5,
+        "area": 240
+      },
+      {
+        "x": [
+          48,
+          60
+        ],
+        "y": [
+          -799,
+          -779
+        ],
+        "z": 87.5,
+        "area": 240
+      }
+    ],
+    "foundation_partial_contact_fraction_min": 0.55,
+    "interface_area_tolerance_fraction": 0.01,
+    "materials": "all exact original bindings and datablocks",
+    "license_count": 10,
+    "new_ids": [],
+    "removed_ids": []
+  },
+  "unknown": [
+    "new actual contact areas and open-air extent",
+    "new complete self/cross intersection and containment",
+    "continuous motion and E1",
+    "original lighting visual success",
+    "entry clearance"
+  ],
+  "diagram_only_source_plane": [
+    0,
+    0.4572270911429639,
+    423.5043805274179
+  ],
+  "interface_scope_decisions_required": {
+    "frame_contact": {
+      "old_actual_total": 3094.71128,
+      "proposed_nominal_total_from_B34": 3227.5083967717715,
+      "old_actual_Ti_Cu": [
+        2776.041839,
+        318.669441
+      ],
+      "proposed_nominal_Ti_Cu": [
+        2800.9378020575236,
+        426.57059471424776
+      ],
+      "tolerance_fraction_unchanged": 0.01,
+      "status": "explicit changed target pending P/C/A; not old-target pass"
+    },
+    "foundation_seat_contact": {
+      "old_actual_planar_area": 2056.839754,
+      "new_surface": "piecewise nonhorizontal; true area and XY footprint fraction must be separately reported",
+      "footprint_fraction_min_unchanged": 0.55,
+      "status": "original band not relaxed, new target semantics pending P/C/A"
+    },
+    "air": "partial upper 6.5m occupation explicitly proposed; no closure; A scope decision"
+  }
+}

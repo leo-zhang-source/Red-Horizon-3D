@@ -1,0 +1,17 @@
+{
+  "assignment": "P11_SHIELD_FINAL_CORRECTION",
+  "r3": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+  "v06": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+  "proposal": "outputs/art/assets/mantis_lux/2026-10-08_0259_shield_local_bridge_proposal_v27/data/updated_proposal_final_v3.json",
+  "bridge": "outputs/art/assets/mantis_lux/2026-10-08_0259_shield_local_bridge_proposal_v27/data/bridge_proposal_v3.json",
+  "mapping": "outputs/knowledge/blender_workflow/2026-10-08_0347_surface_object_mapping_v01/data/mapping.json",
+  "targets": [
+    "B14.shield.root.1",
+    "B14.shield.inner.1"
+  ],
+  "candidate": "workfiles/candidate_final.blend",
+  "xy_grid_m": 6.103515625e-05,
+  "position_tolerance_m": 0.0001,
+  "numeric_python": "/Library/Developer/CommandLineTools/usr/bin/python3",
+  "attempt_limit": 1
+}

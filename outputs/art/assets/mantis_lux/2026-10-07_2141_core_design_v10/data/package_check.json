@@ -1,0 +1,81 @@
+{
+  "scope": "proposal_package_only_not_model_or_game_acceptance",
+  "passed": true,
+  "checks": [
+    {
+      "name": "All design and legacy source inputs unchanged",
+      "passed": true,
+      "detail": 9
+    },
+    {
+      "name": "Prior Mantis assets and proposals unchanged",
+      "passed": true,
+      "detail": {
+        "count": 692,
+        "changed": []
+      }
+    },
+    {
+      "name": "No model artifacts in new run",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "No modeling authorization or dispatch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Current proposal points to v10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "User acceptance and inner method not advanced",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Proposal fingerprint matches",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Exact exterior core read-only reference, excluding interior",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Concept image and prompt saved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Static review page local resources resolve",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Design report links resolve",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Formal model pointer retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Registry and actual status agree",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Legacy evidence is source-only, no implementation claim",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "browser_interaction": "not_tested_known_local_URL_policy",
+  "user_acceptance": "pending"
+}

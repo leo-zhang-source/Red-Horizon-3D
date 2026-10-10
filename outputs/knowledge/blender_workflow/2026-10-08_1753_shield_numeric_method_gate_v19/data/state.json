@@ -1,0 +1,8 @@
+{
+  "role": "A",
+  "status": "one_no_model_full_domain_numeric_validation_allowed",
+  "model_operations": false,
+  "model_attempt_budget": 0,
+  "numeric_execution_budget": 1,
+  "next_action": "P bounded numeric task to B; C independent audit; later model eligibility separate A decision"
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "automation_id": "automation-2",
+  "last_checked_at": "2026-10-10T02:26:16.053Z",
+  "baseline_established": true,
+  "last_observed_node": "P38_stage_failed_stopped_and_archived",
+  "already_reported_in_current_chat": true,
+  "notified_this_check": false,
+  "suppression_reason": "暂停及P/B/C停止状态未变；控制、P最终状态/报告和C结论SHA一致，无新节点或观察故障。",
+  "reported_summary": {
+    "phase": "user_paused",
+    "trial_active": false,
+    "stage_passed": false,
+    "defects": "4退化三角及残余投影重叠；相交与试装验收未完成",
+    "preservation": "C确认B57非目标1942对象保护；不代替B58检查",
+    "efficiency": "约22分钟实际看图，26分23秒停止；无同条件提效证据",
+    "next": "等待用户明确指示；D未启用"
+  },
+  "latest_archive_details": {
+    "completed_at": "2026-10-09T08:27:07.523523+00:00",
+    "elapsed_including_document_closeout": "约33分20秒",
+    "first_image_written": "01:14:19 PDT，约20分31秒；与约22分钟实际看图是不同节点"
+  },
+  "evidence": [
+    {
+      "path": "config/blender_workflow_control.json",
+      "sha256": "3c80320f284917265d011c501cd15a31f7782b81669c2a2cb1548ecb508c256b"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38/data/state.json",
+      "sha256": "8c05fa7138ac5a8774f676297153befbeabdb139fae5cb5f470965860b948bec"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38/reports/TRIAL_RESULT.md",
+      "sha256": "793d7827813e6d49987e193d559a1067030d7c6e74f94ea860bf787ad2b5375d"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/reports/INDEPENDENT_REVIEW.md",
+      "sha256": "dedbb977e3b92e11a3713499024386857905f0a0c0cd8c680557550a229c4354"
+    }
+  ]
+}

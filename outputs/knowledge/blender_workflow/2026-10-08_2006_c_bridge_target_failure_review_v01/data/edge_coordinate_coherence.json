@@ -1,0 +1,57 @@
+{
+  "local_end_edge": [
+    [
+      454.09479114777395,
+      -411.3500966314159
+    ],
+    [
+      456.25655224450645,
+      -408.5974997900841
+    ]
+  ],
+  "surface_1824_edge": [
+    [
+      454.09479114777395,
+      -411.3500966314159
+    ],
+    [
+      454.36501128034064,
+      -411.006022032011
+    ]
+  ],
+  "surface_1824_local_tw": [
+    [
+      203.875794,
+      0.0
+    ],
+    [
+      205.87457617134925,
+      0.0
+    ],
+    [
+      205.87457617134925,
+      0.4375
+    ]
+  ],
+  "triangle_third_cross_against_local_edge_exact": [
+    "1999250109951",
+    "309485009821345068724781056"
+  ],
+  "triangle_third_cross_against_local_edge_float": 6.459925510140532e-15,
+  "triangle_third_signed_perpendicular_m": 1.8456929719909047e-15,
+  "witness_cross_against_target_edge_float": [
+    -8.074906752417711e-16,
+    0.0,
+    0.0,
+    -1.310978988473544e-27
+  ],
+  "witness_cross_against_local_edge_float": [
+    0.0,
+    6.459925510106422e-15,
+    1.04878320834084e-26,
+    0.0
+  ],
+  "target_edge_length_m": 0.43750000000000755,
+  "local_edge_length_m": 3.5000000586079953,
+  "grid_coordinate_origin": "B27 local_bridge_v3.py:20 xy() constructs local corners; :64-67 independently evaluates xy(t,w) at each grid point; binary64 results are not required to be exactly collinear in rational interpretation"
+}

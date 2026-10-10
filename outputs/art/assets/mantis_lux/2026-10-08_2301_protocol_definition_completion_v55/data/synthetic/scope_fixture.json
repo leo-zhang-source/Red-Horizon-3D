@@ -1,0 +1,379 @@
+{
+  "primitive": {
+    "seed": [
+      0,
+      1,
+      2
+    ],
+    "bridge_ids": [
+      7,
+      9
+    ]
+  },
+  "observed": {
+    "sources": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "segments": [
+      0,
+      1,
+      2
+    ],
+    "patches": [
+      0,
+      1,
+      2
+    ],
+    "faces": [
+      {
+        "id": "f0",
+        "role": "upper"
+      },
+      {
+        "id": "f1",
+        "role": "lower"
+      },
+      {
+        "id": "f2",
+        "role": "side"
+      }
+    ],
+    "maps": [
+      {
+        "face": "f0",
+        "index": 0
+      },
+      {
+        "face": "f0",
+        "index": 1
+      },
+      {
+        "face": "f1",
+        "index": 0
+      },
+      {
+        "face": "f1",
+        "index": 1
+      }
+    ],
+    "role_jobs": [
+      {
+        "key": [
+          "original_U",
+          7,
+          "lower"
+        ],
+        "pieces": 2
+      },
+      {
+        "key": [
+          "original_U",
+          7,
+          "upper"
+        ],
+        "pieces": 2
+      },
+      {
+        "key": [
+          "original_U",
+          9,
+          "lower"
+        ],
+        "pieces": 2
+      },
+      {
+        "key": [
+          "original_U",
+          9,
+          "upper"
+        ],
+        "pieces": 2
+      },
+      {
+        "key": [
+          "completion",
+          "q0",
+          "lower"
+        ],
+        "pieces": 0
+      },
+      {
+        "key": [
+          "completion",
+          "q0",
+          "upper"
+        ],
+        "pieces": 0
+      },
+      {
+        "key": [
+          "exterior_band",
+          "side0",
+          "star"
+        ],
+        "pieces": 1
+      },
+      {
+        "key": [
+          "exterior_band",
+          "side0",
+          "simulated"
+        ],
+        "pieces": 1
+      },
+      {
+        "key": [
+          "thickness",
+          "f0"
+        ],
+        "pieces": 1
+      }
+    ]
+  },
+  "expected": {
+    "PA": [
+      {
+        "key": [
+          "PA"
+        ],
+        "left": [
+          0,
+          1,
+          2
+        ],
+        "right": [
+          0,
+          1,
+          2
+        ],
+        "self": true
+      }
+    ],
+    "HP": [
+      {
+        "key": [
+          "HP"
+        ],
+        "left": [
+          0,
+          1,
+          2
+        ],
+        "right": [
+          0,
+          1,
+          2
+        ],
+        "self": true
+      }
+    ],
+    "KS": [
+      {
+        "key": [
+          "KS"
+        ],
+        "left": [
+          0,
+          1,
+          2
+        ],
+        "right": [
+          0,
+          1,
+          2
+        ],
+        "self": true
+      }
+    ],
+    "KO": [
+      {
+        "key": [
+          "KO"
+        ],
+        "left": [
+          0,
+          1,
+          2
+        ],
+        "right": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "self": false
+      }
+    ],
+    "FP": [
+      {
+        "key": [
+          "FP",
+          "f0"
+        ],
+        "left": [
+          0,
+          1
+        ],
+        "right": [
+          0,
+          1
+        ],
+        "self": true
+      },
+      {
+        "key": [
+          "FP",
+          "f1"
+        ],
+        "left": [
+          0,
+          1
+        ],
+        "right": [
+          0,
+          1
+        ],
+        "self": true
+      }
+    ],
+    "RP": [
+      {
+        "key": [
+          "RP",
+          "original_U",
+          7,
+          "lower"
+        ],
+        "left": [
+          0,
+          1
+        ],
+        "right": [
+          0,
+          1
+        ],
+        "self": true
+      },
+      {
+        "key": [
+          "RP",
+          "original_U",
+          7,
+          "upper"
+        ],
+        "left": [
+          0,
+          1
+        ],
+        "right": [
+          0,
+          1
+        ],
+        "self": true
+      },
+      {
+        "key": [
+          "RP",
+          "original_U",
+          9,
+          "lower"
+        ],
+        "left": [
+          0,
+          1
+        ],
+        "right": [
+          0,
+          1
+        ],
+        "self": true
+      },
+      {
+        "key": [
+          "RP",
+          "original_U",
+          9,
+          "upper"
+        ],
+        "left": [
+          0,
+          1
+        ],
+        "right": [
+          0,
+          1
+        ],
+        "self": true
+      },
+      {
+        "key": [
+          "RP",
+          "completion",
+          "q0",
+          "lower"
+        ],
+        "left": [],
+        "right": [],
+        "self": true
+      },
+      {
+        "key": [
+          "RP",
+          "completion",
+          "q0",
+          "upper"
+        ],
+        "left": [],
+        "right": [],
+        "self": true
+      },
+      {
+        "key": [
+          "RP",
+          "exterior_band",
+          "side0",
+          "star"
+        ],
+        "left": [
+          0
+        ],
+        "right": [
+          0
+        ],
+        "self": true
+      },
+      {
+        "key": [
+          "RP",
+          "exterior_band",
+          "side0",
+          "simulated"
+        ],
+        "left": [
+          0
+        ],
+        "right": [
+          0
+        ],
+        "self": true
+      },
+      {
+        "key": [
+          "RP",
+          "thickness",
+          "f0"
+        ],
+        "left": [
+          0
+        ],
+        "right": [
+          0
+        ],
+        "self": true
+      }
+    ]
+  }
+}

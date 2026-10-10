@@ -1,0 +1,24 @@
+{
+  "run_id": "2026-10-08_2011_main_physical_checks_v43",
+  "title": "B weapons P24 actual source interface-area and sampled external front checks",
+  "status": "fixed_first3_subchecks_pass_continuous_unknown_C_review_pending",
+  "source_run": "2026-10-08_1935_main_pose_validation_v42",
+  "main_artifacts": [
+    "reports/HANDOFF.md",
+    "reports/SPEC_R2.md",
+    "data/fixed_handoff.json",
+    "data/exact_source_coverage.json",
+    "data/interfaces.json",
+    "data/external_samples.json",
+    "data/input_integrity_r2.json"
+  ],
+  "tags": [
+    "mantis_lux",
+    "B_WEAPONS",
+    "P24",
+    "first3_subchecks",
+    "continuous_unknown",
+    "C_review_pending"
+  ],
+  "note": "P serial registration only.3front subchecks pass, actual interface AREA subset; full eight-stage/continuous/internal containment/entry/render not accepted. Model0."
+}

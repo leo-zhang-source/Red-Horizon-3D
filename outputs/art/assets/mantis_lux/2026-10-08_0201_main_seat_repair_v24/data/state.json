@@ -1,0 +1,55 @@
+{
+  "role": "B_WEAPONS",
+  "assignment": "P05_MAIN_SEAT_REPAIR",
+  "status": "diagnostic_handoff_frozen_visual_and_coplanar_failed",
+  "model_attempt": "P02 correction1 saved once; no repair run",
+  "candidate": {
+    "candidate": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/workfiles/main_seat_correction1.blend",
+    "sha256": "fded2c7295acfe6b67723269365182b27255028e0e3f0d3a0785e71d24c3d2f6",
+    "source": {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0056_main_gun_seating_v21/workfiles/main_seating_l0.blend",
+      "sha256": "40f4ce91f48f5b07a39a784b07d960b57772ec3f443fe56a5d37567bd4b87de6"
+    },
+    "attempt": "P02 correction1",
+    "deleted_owned": [
+      "B15.laser.support.fore_web.-1",
+      "B15.laser.support.fore_web.1",
+      "B15.laser.support.aft_web.-1",
+      "B15.laser.support.aft_web.1"
+    ],
+    "non_target_differences": [],
+    "objects": 1938,
+    "seat_source_cells": 13,
+    "seat_planar_polygons": 522,
+    "seat_lower_triangles": 2026,
+    "seat_boundary_edges": 88,
+    "seconds": 0.9534695000038482,
+    "rss_bytes": 368328704,
+    "technical_status": "reopened scoped checks and exact seat review complete; coplanar duplication unresolved",
+    "visual_status": "B viewed all7 original-light views plus v09/l0; fails low seat silhouette; C/A pending"
+  },
+  "program": "original25/26 retained; full seat exact check passes; real bearing/inlay coplanar duplication unresolved; no overall pass",
+  "visual": "B viewed all7 original-light views plus v09/l0; fails low seat silhouette; C/A pending",
+  "next": "P receives fixed packet; C independent review/A design disposition; no correction2 authorized",
+  "technical_spec": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/reports/SPEC_PROPOSAL_V2.md",
+    "sha256": "eefc7f688df2fabd66fe06390c6f67c61fd75f9fd894b746791cb5bef0b97d6b"
+  },
+  "parameters": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/parameters_v2.json",
+    "sha256": "2f0e8587163d612c2ba3686b6404c9598aeb76d03402d4b0ce2c048467eddfb6"
+  },
+  "excluded_method": "inclined yaw rejected: heading/elevation/roll coupling",
+  "diagnostic_evidence": [
+    "data/check_correction1_v2.json",
+    "data/self_pair_geometry.json",
+    "data/self_pair_decimal_analysis.json",
+    "reports/SELF_PAIR_DIAGNOSIS.md",
+    "data/all_seat_decimal_check.json",
+    "renders/preview/correction1/metrics.json",
+    "reports/CORRECTION1_VISUAL_REVIEW.md",
+    "reports/INSET_REPAIR_PROPOSAL.md"
+  ],
+  "heavy_render_slot": "released",
+  "running_processes": []
+}

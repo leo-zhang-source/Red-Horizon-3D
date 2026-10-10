@@ -1,0 +1,37 @@
+# P17 sector06 actual-scene diagnosis
+
+B_CORE completed the registered read-only task `P17_CORE_CHECKPOINT_SECTOR06_PROBE`. Source is the exact archived B32 contextual stage checkpoint SHA `0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f`. P17 contract and all13 source/A/C/design references are in `data/inputs.json`; C32 actually reopened the B32 source/candidate and A1739 accepted only the base05 outer cap plus outer.1 lower shoe local blockout effect. B17 copied bytes once and did not resave via Blender. Sector06 extraction has **zero model changes**. Whole core, final surface, other sectors and user acceptance remain open.
+
+## Actual read and boundaries
+
+Registered `B36_INSPECT_SECTOR06` reopened the checkpoint in Blender5.2.1LTS. Its whole-scene before/after object/material/world/datablock snapshot is exact across1943 objects; checkpoint and all frozen source bytes match before/after. It computed **world bounds from evaluated mesh vertices for every scene mesh**, saved all bounds, then selected every AABB neighbor of actual base06/carrier06/backing06. It also extracted accepted05/outer.1/carrier05 and actual hull geometry for reference. This includes13 actual mesh records. `data/actual_sector06.json` contains full raw and evaluated world/local vertices, polygons, actual triangles/normals, transforms, parents, material values, modifiers and attributes. Source/client arrays are evidence, not regenerated mesh.
+
+| Actual object | Evaluated vertices / triangles | Structural result |
+|---|---:|---|
+| B14.core.base.06 |194 /384|Closed oriented solid, nonmanifold0; signed volume≈35941.39m³. No model acceptance implied.|
+| B16.core.contact.carrier.06 |346 /690|**6 nonmanifold edges and10 actual triangle self contacts/overlaps**; one lower triangle has upward normal. Its calculated signed volume≈400.27m³ is **not a valid closed-solid volume**.|
+| B16.core.band_backing.06 |72 /140|Closed oriented solid, nonmanifold0; context only.|
+
+The carrier's failed region is at world X≈−26.63,Y≈82.14,Z≈238.82–239.00. Its six broken edges, actual triangle IDs and XYZ are in `diagnosis.json`; ten pair-test hits include positive-area coplanar overlap and nonshared segment hits in `pair_audit06.json`. The independent pair method enumerates6,409,313 possible self/cross evaluated triangle pairs with complete AABB broad phase and explicit geometric contact tests. Base06/backing06 self hits0 and all tested cross-object hits0; the carrier alone has10 self hits. Shared-vertex identity is not a blanket exemption. This is actual extracted geometry, not B's earlier nominal05 estimate.
+
+## 06 footprint and contact layers
+
+Carrier flat top is actual world Z239m. It has250 intended top triangles,250 intended lower triangles and190 mixed/side triangles. Both top and lower **projected unions** are359.025909475m². Their raw area sums are359.034276855m² each: about**0.008367380m²** of duplicate projected coverage per surface. The top and lower each have7 positive-area overlap pairs; there are no uncovered per-top-triangle lower areas, but coverage plus overlap is not a clean solid. Do not mistake the one-to-one per-triangle coverage for manifold closure.
+
+Actual lower-to-base06 upper intersections use **50 actual base06 source triangles**, explicitly listed in `completed_scope_stats.json`. They cover the whole intended lower union to rounding-scale area residue2.94e−9m². Signed gap over all actual source-overlap polygon vertices is **+0.004436932 to +0.005694735m**, with no gap above0.02m or below−0.0001m. These values show that current local bearing is near contact on every measured sheet; overlapping sheets and nonmanifold edges still fail structure. Rebuilding should target source-relative +0.005m with the original0.02m bearing and0.0001m source/boundary requirements, not copy the61-face05 source partition. Current 50 source face IDs and the source footprint are from06 only.
+
+The top footprint over base06 has actual height separation **0.182405–2.039285m**; this is geometric internal space, not a new support requirement. A simple top-minus-lower vertex range is0.177002–2.033997m, but the old carrier is nonmanifold so this is **not** a certified whole-solid minimum thickness. The top has an actual complete nearest underside layer of backing06 at **+0.005004883m** over its union domain. This close backing layer has16 actual triangle IDs; all other projected backing layers start at least3.994995m farther away. Preserve the backing, top elevation/domain and intended nearby contact while repairing only the carrier.
+
+Base06 bottom faces sit above the nearest actual hull roof by **+0.004416326–0.005713205m** over the full base06 lower footprint1796.404052m². The nearest11 hull roof faces have geometric normals with Z−1 to−0.936; orientation alone therefore selects the **wrong hull layer**. The first source interpretation in `domain_relations.json` selected farther upward-normal hull faces≈10.5m away, and likewise farther backing layers up to≈10m. Those numbers are retained as a failed classification result, **not current nearest contact**. `contact_layer_audit.json` tests all nonvertical actual source faces, partitions cells by signed height, proves close-layer union coverage of every target triangle without mixed/negative cells, and shows all excluded layers entirely farther. No physical tolerance was relaxed to correct the source choice.
+
+## Base surface and accepted adjacency
+
+The base06 inner upper band is comparatively consistent:111 internal edges, maximum normal change0.4011°, zero above20°. Its outer upper band has91 internal edges, maximum48.9213°,24 above20°. Mixed-band edges around the actual r≈178m,Z≈234m seam are separately recorded as the intended macro knee; they are not counted as intra-band defects. This outer-cap faceting remains a separate visual/geometry task. Base06 is not accepted merely because it is closed. No numerical rule or footprint from sector05 is applied to06.
+
+All three06 target bounds are separated from accepted base05/outer.1/carrier05 by positive AABB lower bounds; the minimum recorded is1.976m. No exact common world vertices or actual cross-object pair hits with accepted05 objects were found. These are preservation facts for the **current checkpoint**, not permission to rebuild across the seam or apply a shared ring formula. Future candidate checks still compare all accepted05 region records and1942 non-target objects exactly.
+
+## Actual viewed evidence and limits
+
+B viewed `renders/preview/actual_sector06_failure_map_v2.png`, a numeric plot from actual Blender triangles. It locates the 06 carrier's top/lower mesh inside the base sector and enlarges the broken seam. Yellow marks nonmanifold edges; red marks affected actual intersection geometry. v1 remains as an exploratory diagram whose clipped plot lines overlapped header labels; v2 confines each panel to its own viewport. The figure does not display material/light appearance or prove new geometry would look right. No new existing-shape Blender render or new-shape render was run. Human visual judgement for a repaired model remains a later task.
+
+The read-only phase has no model or performance conclusion in Blender viewport/Godot. Numerical triangle intersection has finite1e−7m/1e−8m² precision and does not establish structural strength. This diagnosis identifies a specific next local repair; it does not claim carrier06, base06, neighboring optics/emission, full ring or whole-core acceptance.

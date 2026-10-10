@@ -1,0 +1,26 @@
+{
+  "C_refs": [
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2214_c_b51_support_proposal_review_v01/reports/B51_STATIC_REVIEW.md",
+      "sha256": "b99e7d93bd1faa21c4c6b5609cf291e046a296b12d79fb2143ae6a453c6de1f3"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2214_c_b51_support_proposal_review_v01/data/static_audit.json",
+      "sha256": "67124db68e61f15b0e853e3107fb07a16da18d12c60ab31b65b67c995b093723"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2214_c_b51_support_proposal_review_v01/data/affected_old_pair_proofs.json",
+      "sha256": "a9f86b0d6ec4d62bbc89e2c2f723fe1a79c1dfd1acd056a23c8e4d679faebb5d"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2214_c_b51_support_proposal_review_v01/data/visual_receipt.json",
+      "sha256": "41db9af4f4ece64fda0ba450918e307f2c30b52bc674b40f53058fdc0cc39227"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2214_c_b51_support_proposal_review_v01/data/registry_metadata.json",
+      "sha256": "b2bcd37d337a22c2cc1b0e001ceb73f64a3dc25b3246aaa2f4d12e9e5740e8aa"
+    }
+  ],
+  "status": "fixed_C_static_review_verified_not_model_release",
+  "next": "A combined effect/scope decision; no B second version before decision"
+}

@@ -1,0 +1,231 @@
+{
+  "status": "worker_failed",
+  "worker_started": true,
+  "worker_exit_code": 1,
+  "stop": null,
+  "exceptions": [],
+  "termination_events": [],
+  "elapsed_seconds": 2.309480625,
+  "peak_tree_rss_bytes_sampled": 125730816,
+  "peak_unknown": false,
+  "rss_samples": 19,
+  "rss_poll_seconds": 0.1,
+  "recent_samples": [
+    {
+      "elapsed_seconds": 0.018797042,
+      "tree_rss_bytes": 18628608,
+      "pids": [
+        23555,
+        23556,
+        23557
+      ],
+      "child_observed": true,
+      "alive_before_sample": true
+    },
+    {
+      "elapsed_seconds": 0.144378709,
+      "tree_rss_bytes": 65142784,
+      "pids": [
+        23555,
+        23556,
+        23560
+      ],
+      "child_observed": true,
+      "alive_before_sample": true
+    },
+    {
+      "elapsed_seconds": 0.278797042,
+      "tree_rss_bytes": 85917696,
+      "pids": [
+        23555,
+        23556,
+        23561
+      ],
+      "child_observed": true,
+      "alive_before_sample": true
+    },
+    {
+      "elapsed_seconds": 0.407345042,
+      "tree_rss_bytes": 92782592,
+      "pids": [
+        23555,
+        23556,
+        23562
+      ],
+      "child_observed": true,
+      "alive_before_sample": true
+    },
+    {
+      "elapsed_seconds": 0.5331606249999999,
+      "tree_rss_bytes": 92553216,
+      "pids": [
+        23555,
+        23556,
+        23563
+      ],
+      "child_observed": true,
+      "alive_before_sample": true
+    },
+    {
+      "elapsed_seconds": 0.658682,
+      "tree_rss_bytes": 93143040,
+      "pids": [
+        23555,
+        23556,
+        23564
+      ],
+      "child_observed": true,
+      "alive_before_sample": true
+    },
+    {
+      "elapsed_seconds": 0.780299459,
+      "tree_rss_bytes": 97533952,
+      "pids": [
+        23555,
+        23556,
+        23565
+      ],
+      "child_observed": true,
+      "alive_before_sample": true
+    },
+    {
+      "elapsed_seconds": 0.905580375,
+      "tree_rss_bytes": 101171200,
+      "pids": [
+        23555,
+        23556,
+        23566
+      ],
+      "child_observed": true,
+      "alive_before_sample": true
+    },
+    {
+      "elapsed_seconds": 1.031665292,
+      "tree_rss_bytes": 101171200,
+      "pids": [
+        23555,
+        23556,
+        23567
+      ],
+      "child_observed": true,
+      "alive_before_sample": true
+    },
+    {
+      "elapsed_seconds": 1.157274667,
+      "tree_rss_bytes": 103727104,
+      "pids": [
+        23555,
+        23556,
+        23568
+      ],
+      "child_observed": true,
+      "alive_before_sample": true
+    },
+    {
+      "elapsed_seconds": 1.28365825,
+      "tree_rss_bytes": 105742336,
+      "pids": [
+        23555,
+        23556,
+        23569
+      ],
+      "child_observed": true,
+      "alive_before_sample": true
+    },
+    {
+      "elapsed_seconds": 1.408708834,
+      "tree_rss_bytes": 106905600,
+      "pids": [
+        23555,
+        23556,
+        23570
+      ],
+      "child_observed": true,
+      "alive_before_sample": true
+    },
+    {
+      "elapsed_seconds": 1.52874325,
+      "tree_rss_bytes": 106987520,
+      "pids": [
+        23555,
+        23556,
+        23571
+      ],
+      "child_observed": true,
+      "alive_before_sample": true
+    },
+    {
+      "elapsed_seconds": 1.653565625,
+      "tree_rss_bytes": 107085824,
+      "pids": [
+        23555,
+        23556,
+        23572
+      ],
+      "child_observed": true,
+      "alive_before_sample": true
+    },
+    {
+      "elapsed_seconds": 1.778444625,
+      "tree_rss_bytes": 107249664,
+      "pids": [
+        23555,
+        23556,
+        23573
+      ],
+      "child_observed": true,
+      "alive_before_sample": true
+    },
+    {
+      "elapsed_seconds": 1.903740167,
+      "tree_rss_bytes": 109674496,
+      "pids": [
+        23555,
+        23556,
+        23578
+      ],
+      "child_observed": true,
+      "alive_before_sample": true
+    },
+    {
+      "elapsed_seconds": 2.029516875,
+      "tree_rss_bytes": 125730816,
+      "pids": [
+        23555,
+        23556,
+        23582
+      ],
+      "child_observed": true,
+      "alive_before_sample": true
+    },
+    {
+      "elapsed_seconds": 2.161798042,
+      "tree_rss_bytes": 125730816,
+      "pids": [
+        23555,
+        23556,
+        23583
+      ],
+      "child_observed": true,
+      "alive_before_sample": true
+    },
+    {
+      "elapsed_seconds": 2.286356209,
+      "tree_rss_bytes": 17301504,
+      "pids": [
+        23555,
+        23584
+      ],
+      "child_observed": false,
+      "alive_before_sample": false
+    }
+  ],
+  "ceiling_seconds": 1800,
+  "ceiling_tree_rss_bytes": 8589934592,
+  "early_wall_stop_seconds": 1740,
+  "early_RSS_stop_bytes": 6442450944,
+  "monitoring_limit": "Sampled tree RSS, not a kernel hard residency cap. Null peak means child was never observed. Transient peaks between samples are unmeasured.",
+  "input_mismatches_before": [],
+  "input_mismatches_after": [],
+  "model_budget": 0
+}

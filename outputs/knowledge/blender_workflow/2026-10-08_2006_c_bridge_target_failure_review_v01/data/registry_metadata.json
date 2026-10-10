@@ -1,0 +1,17 @@
+{
+  "run_id": "2026-10-08_2006_c_bridge_target_failure_review_v01",
+  "title": "C independent B41 bridge target first-failure diagnosis",
+  "status": "complete_diagnosis_B41_stopped_unverified_later_stages",
+  "version": "v01",
+  "source_runs": [
+    "2026-10-08_1921_shield_finite_execution_v41",
+    "2026-10-08_1921_shield_finite_execution_plan_v22",
+    "2026-10-08_0259_shield_local_bridge_proposal_v27"
+  ],
+  "primary_outputs": [
+    "reports/INDEPENDENT_BRIDGE_TARGET_DIAGNOSIS.md",
+    "data/independent_witness_geometry_v2.json",
+    "data/edge_coordinate_coherence.json"
+  ],
+  "tags": ["mantis_lux", "C", "shield", "bridge", "numeric_failure", "readonly"]
+}

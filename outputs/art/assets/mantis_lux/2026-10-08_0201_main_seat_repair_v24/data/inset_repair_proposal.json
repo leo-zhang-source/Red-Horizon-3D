@@ -1,0 +1,66 @@
+{
+  "status": "PROPOSAL_ONLY_NOT_AUTHORIZED_NO_CORRECTION2",
+  "input_candidate_sha256": "fded2c7295acfe6b67723269365182b27255028e0e3f0d3a0785e71d24c3d2f6",
+  "one_mutable_object": "B14.laser.bearing",
+  "unchanged_visible_insert": "B14.laser.bearing_inlay",
+  "bearing_cross_section_r_z": [
+    [
+      9,
+      77.3
+    ],
+    [
+      20,
+      77.3
+    ],
+    [
+      20,
+      79.3
+    ],
+    [
+      18,
+      79.3
+    ],
+    [
+      18,
+      79.5
+    ],
+    [
+      9,
+      79.5
+    ]
+  ],
+  "segments": 64,
+  "construction": "Closed L-section annulus; subtract only radial18..20/Z79.3..79.5 socket from titanium bearing, retain existing bronze insert exact bytes/local geometry and existing world transforms. Reuse actual insert boundary positions for mating surfaces where numeric float alignment matters.",
+  "visible_exterior": "titanium r20 wall Z77.3..79.3 meets unchanged bronze r20 wall Z79.3..79.5 at edge; top titanium r9..18 meets unchanged bronze r18..20 at edge. No duplicated external surface.",
+  "intentional_internal_mating_regions": [
+    "insert bottom Z79.3,r18..20 to socket floor",
+    "insert inner wall r18,Z79.3..79.5 to socket wall"
+  ],
+  "contact_graph_change": {
+    "previous_direct_bearing_to_frame_area_m2": 1000.5589684841547,
+    "new_titanium_bearing_to_frame_m2": 762.1812832026633,
+    "new_bronze_insert_to_frame_m2": 238.37768528149138,
+    "sum_must_preserve_m2": 1000.5589684841547,
+    "new_insert_to_bearing_floor_m2": 238.37768528149138,
+    "interpretation": "No lost support area; material-separated complementary load path must be explicitly approved in updated P contract/check graph. Original1000.559 direct bearing check cannot be silently rewritten."
+  },
+  "preservation": [
+    "original3mounts/3roots/9 optical pieces/1913 non-targets",
+    "seat,foundation,frame,U arms and all poses",
+    "bronze shader and exact visible outer insert dimensions",
+    "total occupied external bearing+insert envelope/union volume"
+  ],
+  "new_checks_needed": [
+    "actual mesh closed/oriented/positive volume/manifold/no self-intersection",
+    "independent AABB+high precision exterior coplanar area zero, with internal contacts classified by exact stated regions",
+    "exact complementary frame contact areas each1% plus total1% and substrate floor matching",
+    "non-target/protected geometry exact, static and motion regressions in affected bearing interfaces",
+    "original-light7views show retained bronze appearance without shimmer risk"
+  ],
+  "not_proved": [
+    "stress/load capacity",
+    "actual repaired mesh",
+    "actual exterior0overlap until built/reopened",
+    "visual approval"
+  ]
+}

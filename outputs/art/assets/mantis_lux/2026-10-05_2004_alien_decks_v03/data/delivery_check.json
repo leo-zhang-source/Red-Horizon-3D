@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "data/check_reopen.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "data/export_check.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "data/visual_review.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "data/hub_reopen.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "review links exist",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "deliverables present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen source and both projects unchanged after delivery",
+      "passed": true,
+      "detail": {
+        "protected_count": 555,
+        "changed": []
+      }
+    }
+  ],
+  "sha256": {
+    "models/vertical_hub_v03.blend": "6d6a3100861624fd531c4b527eb55614773fe25e6f5502f1413bec46d7fa0e65",
+    "models/checkpoints/mantis_lux_v03_review.blend": "525919bea994529babbf0fc84db4b0798f993985eb7ab19f33b1019dc6ff8b2d",
+    "exports/mantis_lux_blockout.glb": "498f9341afdcf571d5b9039fff9b0ef97adf4fdcd4b44c55d941517e13dbfc26"
+  }
+}

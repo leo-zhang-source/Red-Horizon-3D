@@ -1,0 +1,92 @@
+{
+  "task_id": "B18_core_contact_check_a2",
+  "task": {
+    "operation": "check",
+    "role": "B",
+    "thread_id": "01a11a48-c47c-7eb3-8021-e089b2447a10",
+    "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+    "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+    "writes_model": false,
+    "write_scope": null,
+    "planning_assignment_id": "P01_CORE_CONTACT_SAMPLE",
+    "planning_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/LOCAL_CORE_CONTACT_SAMPLE.md",
+      "sha256": "2adfc9f9c8705bc17e54344c4a91e10c7e65a5cedda4d47fa1834c8eff92e385"
+    },
+    "design_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+      "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+    },
+    "design_references": [
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+        "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+        "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+        "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+        "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+      }
+    ],
+    "task_evidence": {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/reports/SPEC.md",
+      "sha256": "a51f3e9c831a30283e3c2b420b8bb025f96c48d0135ab937ee44a90063962223"
+    },
+    "inputs": [
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+        "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+        "sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+        "status": "candidate_not_accepted"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/data/inputs.json",
+        "sha256": "76e34118f271076cb0a6feed04e12b45306d95f9fd3409644570b68bbd439118"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/scripts/model_utils.py",
+        "sha256": "0358edd446e45f70cf51e9063db3cef33cc99f4c38daede0d158f01f62856dd7"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/scripts/check_sample_a2.py",
+        "sha256": "0dc86603a6c1636dc34f8ef1a30da8616e47991d097ebb1d03686c74db6d90d4"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/workfiles/core_contact_a2.blend",
+        "sha256": "0f33f4f7c7778b45f261f47ba9356380af1eecb3c024a922a10c7af69e34ab9f"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/data/scene_manifest_a2.json",
+        "sha256": "3f8c342f261d11b6940cf5835ee6901b3205dd06ebf87a343b42bbb9e9ea1f1f"
+      }
+    ],
+    "commands_sha256": [
+      "063842ced5d5ed0f261940121d75c3d3b4da2495730f9d6384a85af8dec063f4"
+    ],
+    "visual_acceptance": [
+      "Low wide two-sector foundation seated on complete source shell",
+      "One broad brace with clear outer/shoulder/inner bearing patches",
+      "Dark structural emitter backing while red band remains visible",
+      "Other22 sectors, seven braces and optics unchanged"
+    ]
+  },
+  "argv": [
+    "/Applications/Blender.app/Contents/MacOS/Blender",
+    "-b",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/scripts/check_sample_a2.py"
+  ],
+  "review_note": "a2 read-only check; same original check thresholds, extra crossing coordinates; own unchanged check helper, no builder functions invoked. All a1 evidence retained."
+}

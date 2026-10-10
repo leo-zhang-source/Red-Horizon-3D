@@ -1,0 +1,17 @@
+{
+  "bounds_error_m": {
+    "Aircraft_Nose_GearPiston": 0.0021584234200418,
+    "Aircraft_Port_SweptWing": 0.000000238418579101562,
+    "Aircraft_Port_Tyre": 0.000000245756240246919,
+    "MaintenancePlatform_Access_TreadModule": 0.000000119209289550781,
+    "MaintenancePlatform_Port_Deck": 0.0,
+    "PowerCable_ToAircraft": 1.70865595340729,
+    "Robot_ServiceBase": 0.0
+  },
+  "checks": 2467,
+  "failures": [
+    "v11 Blender/Godot bounds match: PowerCable_ToAircraft"
+  ],
+  "mesh_count": 2451,
+  "textured_surfaces": 2500
+}

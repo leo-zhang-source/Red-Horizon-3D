@@ -1,0 +1,25 @@
+{
+  "run_id": "2026-10-08_2124_main_visual_diagnostic_v50",
+  "title": "B weapons P31 frozen B38 original-light three-view diagnostic",
+  "status": "pending_review",
+  "source_runs": [
+    "2026-10-08_1821_main_mount_correction2_v38"
+  ],
+  "main_artifacts": [
+    "reports/PREVIEW_INDEX.md",
+    "reports/VISUAL_REVIEW.md",
+    "renders/preview/main_side.png",
+    "renders/preview/low_aft.png",
+    "renders/preview/context.png",
+    "data/fixed_handoff.json"
+  ],
+  "tags": [
+    "mantis_lux",
+    "B_WEAPONS",
+    "P31",
+    "visual_diagnostic",
+    "model0",
+    "not_accepted"
+  ],
+  "note": "B actual image review found disk/wedge appearance and dark support detail; C/A pending. No model save or correction3."
+}

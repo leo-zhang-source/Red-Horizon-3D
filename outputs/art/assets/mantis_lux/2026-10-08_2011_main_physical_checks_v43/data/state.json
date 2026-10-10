@@ -1,0 +1,22 @@
+{
+  "assignment": "P24_MAIN_PHYSICAL_CHECKS",
+  "role": "B_WEAPONS",
+  "status": "fixed_first3_subchecks_pass_continuous_unknown_C_review_pending",
+  "model_budget": 0,
+  "P02_used": 2,
+  "reserved_not_authorized": 1,
+  "production_runs": 1,
+  "stage1": "actual_exact_source_coverage_thickness_solid_stack_pass",
+  "stage2": "actual_interface_area_subcheck73pass; full finite_contact/complement_pending",
+  "stage3": "117actual_poses2574checks_external_surface_pass",
+  "stage4": "unknown_pending_valid_actual_Euler_full_domain_bound",
+  "stages5to8": "not_run",
+  "render": "not_run_not_registered",
+  "C_review": "not_run",
+  "next": "P packet check then C independent review; continuous proof and remaining checks require separate P registration",
+  "candidate_unchanged": true,
+  "inputs_before_after": {
+    "count": 365,
+    "mismatches": 0
+  }
+}

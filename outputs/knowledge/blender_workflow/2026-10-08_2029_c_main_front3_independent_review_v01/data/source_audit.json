@@ -1,0 +1,74 @@
+{
+  "source_triangles": 1931,
+  "zero_projected_source_triangles": 218,
+  "results": [
+    {
+      "object": "B14.laser.fitted_plinth",
+      "bottom_triangles": 188,
+      "boundary_edges": 48,
+      "source_positive_pairs": 490,
+      "projected_area_exact": "77309409519/8388608",
+      "minimum_source_gap_exact": "1101009715/137868476416",
+      "uncovered": [],
+      "penetrations": [],
+      "seat_nominal_lower_failures": [],
+      "seat_nominal_upper_coverage_pass": true,
+      "seat_highest_source_gap_below_physical_0_02_proved": true,
+      "boundary_uncovered": [],
+      "thickness": {
+        "max_exact": "1384369/65536",
+        "min_exact": "64487/131072",
+        "top_missing": [],
+        "below_22_142": true,
+        "within_original_1e_4_representation": true
+      },
+      "fixed_stack": {
+        "direct_area_exact": "76612457544086086219867/37247654998937960448",
+        "solid_max_exact": "1548209/65536",
+        "within_original_1e_4_representation": true,
+        "air_counted": false
+      },
+      "author_parity": {
+        "bottom_count": true,
+        "boundary_count": true,
+        "footprint_area": true,
+        "minimum_gap": true,
+        "missing_count": true,
+        "penetration_count": true,
+        "boundary_failure_count": true,
+        "thickness_max": true,
+        "thickness_min": true,
+        "thickness_upper_coverage": true,
+        "stack_max": true,
+        "direct_area": true
+      }
+    },
+    {
+      "object": "B14.laser.foundation",
+      "bottom_triangles": 128,
+      "boundary_edges": 128,
+      "source_positive_pairs": 366,
+      "projected_area_exact": "237096170775965/68719476736",
+      "minimum_source_gap_exact": "177522083967/137868476416",
+      "uncovered": [],
+      "penetrations": [],
+      "seat_nominal_lower_failures": [],
+      "seat_nominal_upper_coverage_pass": null,
+      "seat_highest_source_gap_below_physical_0_02_proved": null,
+      "boundary_uncovered": [],
+      "thickness": null,
+      "fixed_stack": null,
+      "author_parity": {
+        "bottom_count": true,
+        "boundary_count": true,
+        "footprint_area": true,
+        "minimum_gap": true,
+        "missing_count": true,
+        "penetration_count": true,
+        "boundary_failure_count": true
+      }
+    }
+  ],
+  "failures": [],
+  "scope": "Exact rational frozen source/seat/foundation projected domain; zero-projection line checks; physical gap and nominal representation separately; no finite joint or continuous-motion claim"
+}

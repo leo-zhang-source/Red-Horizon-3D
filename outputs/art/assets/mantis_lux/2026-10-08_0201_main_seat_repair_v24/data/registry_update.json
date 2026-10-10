@@ -1,0 +1,21 @@
+{
+  "run_id": "2026-10-08_0201_main_seat_repair_v24",
+  "title": "P05主炮correction1固定诊断：座体全量精确复核、七图与未通过项",
+  "status": "fixed_diagnostic_visual_and_coplanar_failed",
+  "source_run": "2026-10-08_0056_main_gun_seating_v21",
+  "main_artifacts": [
+    "reports/CORRECTION1_HANDOFF.md",
+    "reports/CORRECTION1_VISUAL_REVIEW.md",
+    "reports/INSET_REPAIR_PROPOSAL.md",
+    "data/fixed_handoff.json",
+    "workfiles/main_seat_correction1.blend"
+  ],
+  "tags": [
+    "mantis_lux",
+    "weapons",
+    "P05",
+    "diagnostic",
+    "candidate_not_accepted"
+  ],
+  "note": "P serial merge only; correction1 consumed; correction2 not authorized; no model checkpoint promotion"
+}

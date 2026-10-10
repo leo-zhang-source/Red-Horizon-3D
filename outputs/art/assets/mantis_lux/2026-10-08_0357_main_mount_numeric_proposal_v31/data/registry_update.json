@@ -1,0 +1,23 @@
+{
+  "run_id": "2026-10-08_0357_main_mount_numeric_proposal_v31",
+  "title": "P12主炮宽环纵向座唯一数值提案：脊线冲突与高台风险已量化",
+  "status": "failed_numeric_proposal_fixed_no_model",
+  "source_run": "2026-10-08_0201_main_seat_repair_v24",
+  "main_artifacts": [
+    "reports/PROPOSAL.md",
+    "reports/FIGURE_REVIEW.md",
+    "reports/CHECK_PLAN.md",
+    "data/fixed_handoff.json",
+    "renders/preview/side_comparison.png",
+    "renders/preview/front_comparison.png",
+    "renders/preview/low_aft_comparison.png"
+  ],
+  "tags": [
+    "mantis_lux",
+    "weapons",
+    "P12",
+    "numeric_proposal",
+    "not_accepted"
+  ],
+  "note": "P serial registration; proposal consumes0 model attempts; P02 used1 remaining2; protected scope unchanged"
+}

@@ -1,0 +1,14 @@
+{
+  "user_quote": "开启任务，但是不完全开启，就是到一个阶段那个停下，然后呢，就是用来测试一下整体性的提升咋样。",
+  "source_thread": "01a11f6a-c8f8-7582-9072-899dd9d1e3e4",
+  "recorded_at": "2026-10-09T00:53:39.673167-07:00",
+  "authorization": "bounded_stage_trial_with_existing_A_P_B_C_coordination",
+  "scope": "仅恢复一个代表模块的当前阶段短循环；P选择就绪任务、A核设计、B制作、C独检、指定B上下文试装；到阶段或失败/预算停止并报告。",
+  "not_authorized": [
+    "全流程恢复",
+    "自动进入下阶段",
+    "重置旧耗尽额度",
+    "创建D聊天",
+    "正式替换current或游戏接入"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "assignment": "P38_CORE06_CONTEXT",
+  "status": "stopped_source_candidate_failed_C",
+  "started_at": "2026-10-09T00:59:05-07:00",
+  "scripts_prepared_at": "2026-10-09T08:03:44.732120+00:00",
+  "program_check": "assembly exact target transfer passed; context reopen not_run",
+  "visual_review": "B57 three early images viewed; B58 render not_run",
+  "user_acceptance": "not_claimed",
+  "blender_executed": true,
+  "new_geometry_attempts": 0,
+  "next_action": "none; global pause, future work needs new P authorization",
+  "hard_stop_at": "2026-10-09T01:53:48-07:00",
+  "spec_path": "reports/SPEC.md",
+  "plan_path": "reports/PLAN.md",
+  "manifest_path": "data/scene_manifest.json",
+  "environment_path": "data/environment.json",
+  "method_stage": "M6_diagnostic_context",
+  "project_stage_ref": "data/dispatch.json",
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/workfiles/carrier06_correction1.blend",
+    "sha256": "5d8cf2eb4ac3872e927a6e2437762a8efe3032258555d078fde61650aeda34a0"
+  },
+  "accepted_checkpoint": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36/models/checkpoints/core05_outer_context_stage_checkpoint.blend",
+    "sha256": "0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f",
+    "scope": "B36 partial core05/outer checkpoint, carrier06 unaccepted"
+  },
+  "maintenance": {
+    "new_pipeline": false,
+    "supervisor": "P fixed shared B57 runner; reused unchanged",
+    "local_tool_development": "none; preparation scripts are modeling-task assembly/render methods"
+  },
+  "known_issues": [
+    "base06 faceting out of scope",
+    "carrier06 final geometry/contact checks pending B_CORE/C",
+    "occluded surfaces cannot be accepted by images"
+  ],
+  "shared_supervisor": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/scripts/trial_supervisor.py",
+    "sha256": "12465ba232f7ccd12574b74eaa9c27921b211db17b39bbc7ad9696ba3352f410",
+    "request": "own request and receipt paths; register worker and outer argv with P",
+    "rss_cap_bytes": 3221225472,
+    "max_seconds": 300,
+    "remaining_deadline_check": true
+  },
+  "context_candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/workfiles/carrier06_context_diagnostic.blend",
+    "sha256": "aa325e1a086d31728cd472a10da5ac92fcf7abc6210e9e5d173ba9e0479898f3"
+  },
+  "stopped_at": "2026-10-09T08:21:06.649347+00:00",
+  "residual_processes": "none: owned assembly command and supervisor returned exit0; no check/render launched",
+  "context_release": "not_accepted_not_published",
+  "budget": {
+    "assembly_supervisor_seconds": 1.694347584,
+    "assembly_internal_seconds": 0.3325274579692632,
+    "sampled_peak_group_rss_bytes": 353189888,
+    "preparation_window": "00:59:05–01:03:54 PDT including reads/minimal scripts",
+    "registration_review_wait_window": "01:03:54 until stop, interleaved with request preparation; separate active/wait seconds not instrumented",
+    "tool_maintenance": "shared supervisor reused unchanged; no new monitoring pipeline; exact read/request maintenance time not separately instrumented"
+  },
+  "C_status": "P reported failed4degenerate triangles and duplicate coverage; original candidate not accepted"
+}

@@ -1,0 +1,86 @@
+{
+ "added": [
+  {
+   "path": "godot_project/战斗/ares07_visual.gd",
+   "sha256": "09f4abe4e3006481a41dfe291f383d92ae640335fef57e02cfda7ebaf921bd9d",
+   "bytes": 1922
+  },
+  {
+   "path": "godot_project/战斗/bullet_field_3d.gd",
+   "sha256": "b51ee8e7ea9346e6b7a90857438a373b315501e608be905cd718bfa6b23949ac",
+   "bytes": 7196
+  },
+  {
+   "path": "godot_project/战斗/combat_camera_3d.gd",
+   "sha256": "f8af6b8c6678b1984240a0cda9a715c96da6f77616f958e303127062151fe8a3",
+   "bytes": 1359
+  },
+  {
+   "path": "godot_project/战斗/combat_dash.gd",
+   "sha256": "f7b1c673efbb25c107ae0285b74858c22ced34c0ee243feb1a435b8f53fe3490",
+   "bytes": 2007
+  },
+  {
+   "path": "godot_project/战斗/combat_gun_3d.gd",
+   "sha256": "97a3fc3bd8bd9a1e172dd370fc10189e7dd28c7890d78654816a8db511703e97",
+   "bytes": 8417
+  },
+  {
+   "path": "godot_project/战斗/combat_input.gd",
+   "sha256": "5aac2573fbddd94bef6f0a10b1dba5bc87b550edf40ae539ee5fff0c8b494ea7",
+   "bytes": 1711
+  },
+  {
+   "path": "godot_project/战斗/combat_player_3d.gd",
+   "sha256": "1bb53083063542801d8b017a59befff9184c04a9fdfc10787b55f3a22827312d",
+   "bytes": 7086
+  },
+  {
+   "path": "godot_project/战斗/combat_round.gdshader",
+   "sha256": "9f9c205707c75a649fd0754a8daf2f73a5102fef7d4b44e93471ab05368a2892",
+   "bytes": 743
+  },
+  {
+   "path": "godot_project/战斗/combat_space.gd",
+   "sha256": "a818adcb867cab49c23351303e63ae99c4737f7ce3932ee5ff8da1121882402c",
+   "bytes": 3857
+  },
+  {
+   "path": "godot_project/战斗/combat_trail.gdshader",
+   "sha256": "ba0395d1aec81c1586981c00cee7812de2fa04fb30748baea718d1f2696a2e66",
+   "bytes": 465
+  },
+  {
+   "path": "godot_project/场景/正面弹幕测试/arena_dressing.gd",
+   "sha256": "84cffa524c518315d449c3f79a08101d8529051310475dfb7ec1fb1b0cfaabb3",
+   "bytes": 7576
+  },
+  {
+   "path": "godot_project/场景/正面弹幕测试/combat_hud.gd",
+   "sha256": "3170f96d024c10c9c84050947e5c6569b0fe47a57aef0327d51710ad9cf63c37",
+   "bytes": 7789
+  },
+  {
+   "path": "godot_project/场景/正面弹幕测试/enemy_gunship_3d.gd",
+   "sha256": "e1166f2556519751e15d552e45d8f118c0de5c7d97e800311f4a70d2dda87050",
+   "bytes": 5904
+  },
+  {
+   "path": "godot_project/场景/正面弹幕测试/frontal_combat_test.gd",
+   "sha256": "fa2ea596ad0debe4dd2aaace9c0bfec025248a82976ac9123edabe1f02dfb35d",
+   "bytes": 15089
+  },
+  {
+   "path": "godot_project/场景/正面弹幕测试/frontal_combat_test.tscn",
+   "sha256": "2a1d8d537c81819239e94c6b90ebd1df5d36f0759f910a1c59a18291bf5cc68f",
+   "bytes": 1364
+  },
+  {
+   "path": "godot_project/场景/正面弹幕测试/gap_wall_pattern.gd",
+   "sha256": "1b016e97793e91d457783ed2e70d42e7b1ecda4a0642201bd8f5b164ba868747",
+   "bytes": 2878
+  }
+ ],
+ "modified_existing_game_files": [],
+ "note": "No existing game file was modified; see data/baseline_compare.json."
+}

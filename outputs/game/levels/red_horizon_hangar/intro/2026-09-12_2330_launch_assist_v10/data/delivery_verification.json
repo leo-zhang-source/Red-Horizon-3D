@@ -1,0 +1,61 @@
+{
+  "protected_unchanged": [
+    "godot_project/project.godot",
+    "godot_project/main.tscn",
+    "godot_project/player/player.gd",
+    "godot_project/player/quality.gd",
+    "godot_project/robot_arm/robot_arm.gd",
+    "godot_project/场景/机库开场3D/preflight_3d.gd",
+    "godot_project/场景/机库开场3D/boarding_camera_3d.gd",
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay.glb",
+    "outputs/art/worlds/red_horizon_hangar/2026-09-09_1539_texture_tiling_fix_v11/models/Red_Horizon_ARES07_v11.blend"
+  ],
+  "concurrent_scene_change": "Only documented MarsTerrain instance from terrain v01; preserved",
+  "runtime_checks": {
+    "launch_validation": 358,
+    "launch_input": 12,
+    "ground_regression": 32,
+    "preflight_validation_final": 66
+  },
+  "total_runtime_checks": 468,
+  "capture_matches_current_files": [
+    "场景/机库开场3D/launch_assist_3d.gd",
+    "场景/机库开场3D/ground_player_3d.gd",
+    "场景/机库开场3D/boarding_camera_3d.gd",
+    "场景/机库开场3D/boarding_interaction_3d.gd",
+    "场景/机库开场3D/hangar_intro_3d.gd",
+    "场景/机库开场3D/hangar_intro_3d.tscn",
+    "场景/机库开场3D/preflight_3d.gd",
+    "场景/机库开场3D/ground_player_3d.tscn",
+    "场景/机库开场3D/data/stage2_layout_v11.json",
+    "场景/机库开场3D/data/v06_reference.json",
+    "场景/机库开场3D/data/stage2_layout.json",
+    "场景/机库开场3D/data/v11_reference.json",
+    "场景/机库开场3D/data/preflight_cable_v11.json",
+    "场景/机库开场3D/data/launch/route.json",
+    "场景/机库开场3D/data/launch/aircraft_body.scn",
+    "场景/火星地表/mars_terrain_generator.gd",
+    "场景/火星地表/mars_terrain.gdshader",
+    "场景/火星地表/default_mars_terrain.tres",
+    "场景/火星地表/mars_terrain_settings.gd",
+    "场景/火星地表/mars_rock_meshes.gd",
+    "场景/火星地表/mars_terrain.tscn",
+    "场景/火星地表/mars_terrain_streamer.gd"
+  ],
+  "route_samples": 170,
+  "video": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "width": 1280,
+        "height": 720,
+        "nb_frames": "602"
+      }
+    ],
+    "format": {
+      "duration": "20.066667"
+    }
+  },
+  "scope": "Stages 1–4, EXIT_READY outside hangar; no free flight or hardware RT/performance claim"
+}

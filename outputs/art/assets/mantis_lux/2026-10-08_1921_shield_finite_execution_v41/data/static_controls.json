@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "checks": [
+    "all_scripts_AST",
+    "signed_area_known_triangle",
+    "exact_segment_crossing",
+    "affine_barycentric",
+    "closed_halfplane_known_area",
+    "ear_known_square",
+    "convex_difference_known_area",
+    "affine_plane_coefficients",
+    "rational_upper_sqrt",
+    "float32_nearest_exact_one",
+    "parallel_triangles_no_intersection",
+    "parallel_triangle_distance",
+    "point_face_distance",
+    "pair_tree_upper_triangle_and_bbox",
+    "pair_tree_exclusion_certificate",
+    "internal_not_exterior_schema",
+    "actual_error_null_schema",
+    "declared_exact_roles_schema",
+    "independent_expected_M_schema",
+    "fixed_capacity_schema",
+    "no_production_execution_marker"
+  ],
+  "count": 21,
+  "production_data_read": false,
+  "production_geometry_executions": 0,
+  "model_executions": 0,
+  "scope": "AST, hand-authored known algebra, metadata schema only; not production feasibility"
+}

@@ -1,0 +1,42 @@
+{
+  "results": [
+    {
+      "script": "check_self_intersections.py",
+      "log": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/logs/numeric_00_check_self_intersections.log",
+      "exit_code": 0,
+      "seconds": 2.3567932919831946,
+      "sampled_peak_RSS_bytes": 203816960,
+      "RSS_samples": 9,
+      "worker_scope": "single Python worker; audited check scripts do not spawn subprocesses; NumPy threads share its RSS",
+      "resource_stop": null
+    },
+    {
+      "script": "check_motion_actual.py",
+      "log": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/logs/numeric_01_check_motion_actual.log",
+      "exit_code": 1,
+      "seconds": 0.7899584579863586,
+      "sampled_peak_RSS_bytes": 207732736,
+      "RSS_samples": 3,
+      "worker_scope": "single Python worker; audited check scripts do not spawn subprocesses; NumPy threads share its RSS",
+      "resource_stop": null
+    }
+  ],
+  "seconds": 3.147423208982218,
+  "all10_completed": false,
+  "all_completed_stages_pass": false,
+  "first_failure": "check_motion_actual.py",
+  "model_writes": false,
+  "resource_limits": {
+    "per_stage_seconds": 300,
+    "total_seconds": 1200,
+    "child_RSS_bytes": 3221225472,
+    "sample_interval_seconds": 0.25,
+    "termination_grace_seconds": 3,
+    "estimate_seconds": [
+      120,
+      360
+    ],
+    "estimate_peak_RSS_bytes": 1610612736
+  },
+  "note": "Sampled RSS is not an instantaneous kernel peak; cap enforced at250ms supervisor checks. No geometry/algorithm retry."
+}

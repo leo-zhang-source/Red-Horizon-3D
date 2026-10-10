@@ -1,0 +1,133 @@
+{
+  "checks": [
+    {
+      "check": "all protected objects exact",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "original materials exact",
+      "passed": false,
+      "detail": null
+    },
+    {
+      "check": "worlds exact",
+      "passed": false,
+      "detail": null
+    },
+    {
+      "check": "removed components absent",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "original hull bounds",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "object budget",
+      "passed": true,
+      "detail": 1938
+    },
+    {
+      "check": "triangle budget",
+      "passed": true,
+      "detail": 93211
+    },
+    {
+      "check": "two propulsion lips",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "eight fins",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "two spines",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "eight broad core braces",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "core center retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "two dual cannon roots",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "single main laser",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "missing dependencies",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "passed": false,
+  "topology_observations": {
+    "nonmanifold": [
+      "B14.drive.cavity.-1",
+      "B14.drive.cavity.1",
+      "B14.drive.edge.-1",
+      "B14.drive.edge.1",
+      "B14.drive.lip.-1",
+      "B14.drive.lip.1",
+      "B14.drive.throat.-1",
+      "B14.drive.throat.1",
+      "B14.laser.focus_bezel",
+      "B14.laser.focus_outer",
+      "B14.laser.focus_red",
+      "B14.laser.inner_optic",
+      "B14.laser.muzzle_armor",
+      "B14.laser.rear_collar",
+      "B14.shield.lower.-1",
+      "B14.shield.lower.1",
+      "B14.shield.outer.-1",
+      "B14.shield.outer.1",
+      "B14.shoulder.inner.-1",
+      "B14.shoulder.inner.1",
+      "B14.spear.flank.-1",
+      "B14.spear.flank.1",
+      "B14.spear.inner.-1",
+      "B14.spear.inner.1",
+      "B14.spear.outer.-1",
+      "B14.spear.outer.1",
+      "B14.spine.inlay.bow",
+      "B14.spine.inlay.stern",
+      "B14.turret0.energy.-1",
+      "B14.turret0.energy.1",
+      "B14.turret0.energy_rim.-1",
+      "B14.turret0.energy_rim.1",
+      "B14.turret0.muzzle_guard.-1",
+      "B14.turret0.muzzle_guard.1",
+      "B14.turret0.sleeve.-1",
+      "B14.turret0.sleeve.1",
+      "B14.turret1.energy.-1",
+      "B14.turret1.energy.1",
+      "B14.turret1.energy_rim.-1",
+      "B14.turret1.energy_rim.1",
+      "B14.turret1.muzzle_guard.-1",
+      "B14.turret1.muzzle_guard.1",
+      "B14.turret1.sleeve.-1",
+      "B14.turret1.sleeve.1"
+    ],
+    "degenerate": [
+      "B14.core.shallow_lens"
+    ]
+  },
+  "objects": 1938,
+  "triangles": 93211
+}

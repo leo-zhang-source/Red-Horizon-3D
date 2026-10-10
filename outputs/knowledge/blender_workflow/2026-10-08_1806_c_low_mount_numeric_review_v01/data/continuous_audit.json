@@ -1,0 +1,60 @@
+{
+  "checks": {
+    "complete_actual_external_context": true,
+    "all_810_exact_yaw_pitch_cells": true,
+    "recorded_surface_certificates_have_no_unresolved": true,
+    "body_and_frame_R_angle_squared_over_8": true,
+    "frame_source_gap_actual_clipped_domain": true,
+    "source_exclusion_flags_not_hidden": true,
+    "open_hull_not_claimed_closed": true
+  },
+  "passed": true,
+  "external": {
+    "mesh_count": 1857,
+    "triangle_count": 96573,
+    "restored_count": 22
+  },
+  "intervals": {
+    "rows": 810,
+    "part_counts": {
+      "B21.laser.support.yaw_bridge": 10,
+      "B14.laser.yoke.-1": 10,
+      "B14.laser.yoke.1": 10,
+      "B14.laser.optical_hull": 80,
+      "B14.laser.rear_collar": 80,
+      "B14.laser.muzzle_armor": 80,
+      "B14.laser.focus_bezel": 80,
+      "B14.laser.focus_outer": 80,
+      "B14.laser.focus_red": 80,
+      "B14.laser.recessed_lens": 80,
+      "B14.laser.inner_optic": 80,
+      "B14.laser.dorsal_cap": 80,
+      "B14.laser.axle_cap.-1": 10,
+      "B14.laser.axle_cap.1": 10,
+      "B14.laser.trunnion.-1": 10,
+      "B14.laser.trunnion.1": 10,
+      "B14.laser.yoke_trim.-1": 10,
+      "B14.laser.yoke_trim.1": 10
+    },
+    "candidate_pairs": 58809,
+    "max_error_m": 0.19037044875522185,
+    "body_error_mismatches": [],
+    "frame_expected_error_m": 0.06092348395734171
+  },
+  "source_envelope": {
+    "area_m2": 9296.802026196252,
+    "missing_original_source_projection_m2": 316.84531158915377,
+    "highest_actual_source_z_m": 80.90130781043149,
+    "highest_source": [
+      "hull.upper",
+      1565,
+      [
+        0.0,
+        -749.3061530115298
+      ]
+    ],
+    "frame_lower_z_m": 84.5,
+    "actual_domain_gap_m": 3.59869218956851
+  },
+  "limit": "This verifies the mathematical sufficiency pattern and frozen coverage/error records but does not independently recompute all 58,809 SAT pair witnesses, future float32 mesh, or internal joints."
+}

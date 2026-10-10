@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "source_candidate_bytes_unchanged": true,
+    "1942_non_targets_exact": true,
+    "target_nonmesh_exact": true,
+    "materials_worlds_presentation_exact": true,
+    "scene_object_count": true,
+    "neighbors_all_extracted": true
+  },
+  "passed": true,
+  "neighbors": [
+    "B14.core.base.06",
+    "B14.core.brace.0",
+    "B14.core.brace.inset.0"
+  ],
+  "seconds": 1.4885304999770597,
+  "peak_rss_raw": 386236416
+}

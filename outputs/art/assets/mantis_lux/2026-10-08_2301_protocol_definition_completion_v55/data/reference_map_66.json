@@ -1,0 +1,2791 @@
+{
+  "version": "EP1.1",
+  "tables": [
+    {
+      "table": "K_pair_coverage",
+      "sites": [
+        {
+          "table": "K_pair_coverage",
+          "site": "check_representation.py:68",
+          "function": "intersections",
+          "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+          "expression": "E.emit('K_pair_coverage',r)"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/left",
+          "namespace": "FACE_INDEX",
+          "shape": "+"
+        },
+        {
+          "pointer": "/right",
+          "namespace": "FACE_INDEX",
+          "shape": "+"
+        },
+        {
+          "pointer": "/children",
+          "namespace": "TREE_PATH",
+          "shape": "two_optional"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "K_source_pair_coverage",
+      "sites": [
+        {
+          "table": "K_source_pair_coverage",
+          "site": "check_representation.py:74",
+          "function": "intersections",
+          "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+          "expression": "E.emit('K_source_pair_coverage',r)"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/left",
+          "namespace": "FACE_INDEX",
+          "shape": "+"
+        },
+        {
+          "pointer": "/right",
+          "namespace": "SOURCE_INDEX",
+          "shape": "+"
+        },
+        {
+          "pointer": "/children",
+          "namespace": "TREE_PATH",
+          "shape": "two_optional"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "Q_boundary_strata",
+      "sites": [
+        {
+          "table": "Q_boundary_strata",
+          "site": "coherent_bridge.py:163",
+          "function": "find_completion",
+          "script_sha256": "3804dbceb2dd105615a14acd4e6cdbea126a5a9e7765cf426a3fa0109fcc067f",
+          "expression": "E.emit('Q_boundary_strata',{'dimension':0,'point':p,'old_closed_owners':owners,'new_target_required':not owners,'boundary_source':sid})"
+        },
+        {
+          "table": "Q_boundary_strata",
+          "site": "coherent_bridge.py:165",
+          "function": "find_completion",
+          "script_sha256": "3804dbceb2dd105615a14acd4e6cdbea126a5a9e7765cf426a3fa0109fcc067f",
+          "expression": "E.emit('Q_boundary_strata',{'dimension':1,'edge':[u,v],'old_closed_owners':owners,'new_target_required':not owners,'boundary_source':sid})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/old_closed_owners",
+          "namespace": "BRIDGE_SURFACE",
+          "shape": "*"
+        },
+        {
+          "pointer": "/boundary_source",
+          "namespace": "Q_BOUNDARY_EDGE",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "arrangement_steps",
+      "sites": [
+        {
+          "table": "arrangement_steps",
+          "site": "atlas.py:22",
+          "function": "split_domains",
+          "script_sha256": "634be2c6c7d73dacdd58a7421c3703b971a9af7d33a362aabab325234f045348",
+          "expression": "E.emit('arrangement_steps',{'constraint_id':cid,'old':poly,'new':pieces,'line':line})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/constraint_id",
+          "namespace": "QUALIFICATION_BOUNDARY",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "atlas_cells",
+      "sites": [
+        {
+          "table": "atlas_cells",
+          "site": "qualify.py:87",
+          "function": "qualify_part",
+          "script_sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2",
+          "expression": "E.emit('atlas_cells',cell)"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/part_id",
+          "namespace": "PART",
+          "shape": "one"
+        },
+        {
+          "pointer": "/references",
+          "namespace": "TARGET",
+          "shape": "+"
+        },
+        {
+          "pointer": "/highest_ids",
+          "namespace": "SOURCE",
+          "shape": "+"
+        },
+        {
+          "pointer": "/foot_id",
+          "namespace": "FOOT",
+          "shape": "nullable"
+        },
+        {
+          "pointer": "/candidate_region",
+          "namespace": "K_REGION",
+          "shape": "nullable"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "atlas_domain_partition",
+      "sites": [
+        {
+          "table": "atlas_domain_partition",
+          "site": "qualify.py:89",
+          "function": "qualify_part",
+          "script_sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2",
+          "expression": "E.emit('atlas_domain_partition',{'id':pid+'.atlas_partition','domain':domain,'cell_ids':[c['id'] for c in qualified],'boundary_constraint_ids':[b[0] for b in boundaries],'proof':'initial exact ear triangulation plus recorded convex halfplane splits; every split preserves both closed halves and positive interiors without overlap'})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/cell_ids",
+          "namespace": "ATLAS_CELL",
+          "shape": "*"
+        },
+        {
+          "pointer": "/boundary_constraint_ids",
+          "namespace": "QUALIFICATION_BOUNDARY",
+          "shape": "*"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "attachment_mappings",
+      "sites": [
+        {
+          "table": "attachment_mappings",
+          "site": "represent.py:162",
+          "function": "internal_mapping",
+          "script_sha256": "b8588191ccf75172530fca0f286b4df649c04a1500d9fb7ed82b50be8acd4777",
+          "expression": "E.emit('attachment_mappings',{'id':mid,'attachment_id':a['id'],'attachment_triangle_id':tid,'domain':q,'lambda_at_vertices':lam,'image_uv':[(l[1],l[2]) for l in lam],'attachment_topology_id':a['attachment_topology_id'],'exterior_face_id':None,'reference_ids':a['reference_ids']})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/attachment_id",
+          "namespace": "ATTACHMENT",
+          "shape": "one"
+        },
+        {
+          "pointer": "/attachment_triangle_id",
+          "namespace": "VIRTUAL_FACE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/attachment_topology_id",
+          "namespace": "FOOT_TOPOLOGY",
+          "shape": "one"
+        },
+        {
+          "pointer": "/exterior_face_id",
+          "namespace": "FACE",
+          "shape": "must_null"
+        },
+        {
+          "pointer": "/reference_ids",
+          "namespace": "TARGET",
+          "shape": "+"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "attachment_topology",
+      "sites": [
+        {
+          "table": "attachment_topology",
+          "site": "check_representation.py:24",
+          "function": "partitions",
+          "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+          "expression": "E.emit('attachment_topology',{'id':foot['id']+'.attachment_topology','foot_id':foot['id'],'domain':ring(foot['polygon_xy']),'attachment_ids':[a['id'] for a in attached],'area':actual,'boundary_edges':list(edges(ring(foot['polygon_xy']))),'foot_wall_faces':[f['id'] for f in R.faces if f['role']=='foot_side' and any(k.startswith(foot['id']+'.') for k in f['references'])],'plate_cutout_boundary':'same lower layer vertex IDs, complete halfedge test','exterior_face_ids_for_internal_area':[]})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/foot_id",
+          "namespace": "FOOT",
+          "shape": "one"
+        },
+        {
+          "pointer": "/attachment_ids",
+          "namespace": "ATTACHMENT",
+          "shape": "*"
+        },
+        {
+          "pointer": "/foot_wall_faces",
+          "namespace": "FACE",
+          "shape": "*"
+        },
+        {
+          "pointer": "/exterior_face_ids_for_internal_area",
+          "namespace": "FACE",
+          "shape": "empty"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "attachment_triangles",
+      "sites": [
+        {
+          "table": "attachment_triangles",
+          "site": "represent.py:154",
+          "function": "internal_mapping",
+          "script_sha256": "b8588191ccf75172530fca0f286b4df649c04a1500d9fb7ed82b50be8acd4777",
+          "expression": "E.emit('attachment_triangles',{'id':virtual[-1][0],'foot_id':fid,'domain':t,'boundary_vertex_ids':ids,'ideal':xyz,'simulated':sim,'exterior_face_id':None})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/foot_id",
+          "namespace": "FOOT",
+          "shape": "one"
+        },
+        {
+          "pointer": "/boundary_vertex_ids",
+          "namespace": "VERTEX_INDEX",
+          "shape": "three"
+        },
+        {
+          "pointer": "/exterior_face_id",
+          "namespace": "FACE",
+          "shape": "must_null"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "boundary_highest",
+      "sites": [
+        {
+          "table": "boundary_highest",
+          "site": "qualify.py:114",
+          "function": "closed_boundary_sources",
+          "script_sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2",
+          "expression": "E.emit('boundary_highest',{'cell_id':cell['id'],'point':p,'highest_z':hi,'highest_ids':ids,'all_covering_heights':heights,'interior_H_at_point':height(cell['highest_field'],p)})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/cell_id",
+          "namespace": "ATLAS_CELL",
+          "shape": "one"
+        },
+        {
+          "pointer": "/highest_ids",
+          "namespace": "SOURCE",
+          "shape": "+"
+        },
+        {
+          "pointer": "/all_covering_heights/*/1",
+          "namespace": "SOURCE",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "bridge_correspondence",
+      "sites": [
+        {
+          "table": "bridge_correspondence",
+          "site": "check_representation.py:177",
+          "function": "reference_completeness",
+          "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+          "expression": "E.emit('bridge_correspondence',{'id':'bridge.%04d'%s['id'],'original_surface_id':s['id'],'reference_ids':[lower,upper],'mapping_ids':[m['id'] for m in R.maps if lower in m['reference_ids'] or upper in m['reference_ids']],'target_nominal_thickness':Q(3),'component_id':'B26.inner.1'})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/original_surface_id",
+          "namespace": "BRIDGE_SURFACE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/reference_ids",
+          "namespace": "TARGET",
+          "shape": "two"
+        },
+        {
+          "pointer": "/mapping_ids",
+          "namespace": "MAPPING",
+          "shape": "*"
+        },
+        {
+          "pointer": "/component_id",
+          "namespace": "PART",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "bridge_plane_audit",
+      "sites": [
+        {
+          "table": "bridge_plane_audit",
+          "site": "qualify.py:42",
+          "function": "load_inventory",
+          "script_sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2",
+          "expression": "E.emit('bridge_plane_audit',{'id':'bridge.audit.%04d'%s['id'],'surface':s['id'],'bottom_vertices':v,'priority_field':pl,'stored_plane':stored,'residuals':residual,'extrema':[min(residual),max(residual)]})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/surface",
+          "namespace": "BRIDGE_SURFACE",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "bridge_plate_original_interface_errors",
+      "sites": [
+        {
+          "table": "bridge_plate_original_interface_errors",
+          "site": "check_coherent.py:211",
+          "function": "side_roles",
+          "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+          "expression": "E.emit('bridge_plate_original_interface_errors',{'id':rid+'.'+ref['id'],'original_reference_id':ref['id'],'reference_S':S,'K_star_mapping':xyz,'domain':[uv[k] for k in inds]})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/original_reference_id",
+          "namespace": "TARGET",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "bridge_side_correspondence",
+      "sites": [
+        {
+          "table": "bridge_side_correspondence",
+          "site": "check_representation.py:218",
+          "function": "edge_correspondence",
+          "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+          "expression": "E.emit('bridge_side_correspondence',{'id':'bridge.'+side+'.%04d'%si,'original_side_segment':s,'ordered_edge_segments':segments,'full_interval':[Q(0),Q(1)]})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/original_side_segment",
+          "namespace": "INPUT_SIDE_RECORD",
+          "shape": "inline"
+        },
+        {
+          "pointer": "/ordered_edge_segments/*/2",
+          "namespace": "VERTEX_INDEX",
+          "shape": "one"
+        },
+        {
+          "pointer": "/ordered_edge_segments/*/3",
+          "namespace": "VERTEX_INDEX",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "completion_target",
+      "sites": [
+        {
+          "table": "completion_target",
+          "site": "coherent_bridge.py:146",
+          "function": "find_completion",
+          "script_sha256": "3804dbceb2dd105615a14acd4e6cdbea126a5a9e7765cf426a3fa0109fcc067f",
+          "expression": "E.emit('completion_target',rec)"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/patch_id",
+          "namespace": "PATCH",
+          "shape": "one"
+        },
+        {
+          "pointer": "/derived_from/P",
+          "namespace": "CHART",
+          "shape": "one"
+        },
+        {
+          "pointer": "/derived_from/h_patch",
+          "namespace": "PATCH",
+          "shape": "one"
+        },
+        {
+          "pointer": "/derived_from/original_owner_ids",
+          "namespace": "BRIDGE_SURFACE",
+          "shape": "+"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "contact_regions",
+      "sites": [
+        {
+          "table": "contact_regions",
+          "site": "check_representation.py:140",
+          "function": "physical",
+          "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+          "expression": "E.emit('contact_regions',{'id':f['id']+'.'+r['id'],'face_id':f['id'],'source_id':r['id'],'domain':domain,'gap_values':gaps,'minimum':min(gaps),'maximum':max(gaps),'within_002_subdomain':near,'target_sole_offset':Q(1,200),'stage':'simulated'})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/face_id",
+          "namespace": "FACE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/source_id",
+          "namespace": "SOURCE",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "containment",
+      "sites": [
+        {
+          "table": "containment",
+          "site": "check_representation.py:91",
+          "function": "containment",
+          "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+          "expression": "E.emit('containment',{'point_component':i,'against_component':j,'point':p,'direction':direction,'crossings':crossings,'classification':'outside' if len(crossings)%2==0 else 'inside'})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/point_component",
+          "namespace": "COMPONENT_INDEX",
+          "shape": "one"
+        },
+        {
+          "pointer": "/against_component",
+          "namespace": "COMPONENT_INDEX",
+          "shape": "one"
+        },
+        {
+          "pointer": "/crossings/*/face",
+          "namespace": "FACE_INDEX",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "declared_sources",
+      "sites": [
+        {
+          "table": "declared_sources",
+          "site": "qualify.py:33",
+          "function": "load_inventory",
+          "script_sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2",
+          "expression": "E.emit('declared_sources',{'id':base,'part_id':p['id'],'source':s['source'],'plane':tuple(Q(x) for x in s['plane']),'domain':s['polygon'],'derived_ids':[base+'.lower',base+'.upper']})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/part_id",
+          "namespace": "PART",
+          "shape": "one"
+        },
+        {
+          "pointer": "/source",
+          "namespace": "INPUT_SOURCE_SELECTOR",
+          "shape": "inline"
+        },
+        {
+          "pointer": "/derived_ids",
+          "namespace": "TARGET",
+          "shape": "two"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "ear_collinear_removal",
+      "sites": [
+        {
+          "table": "ear_collinear_removal",
+          "site": "planar.py:118",
+          "function": "strict_ears",
+          "script_sha256": "c61c96d805583047cffce09c125989d401b810b4132ca30358745ba09e3b08cf",
+          "expression": "E.emit('ear_collinear_removal',{'atom':atom_id,'occurrence':walk[i],'retained_in_edge_ledger':True})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/atom",
+          "namespace": "EAR_ATOM",
+          "shape": "one"
+        },
+        {
+          "pointer": "/occurrence/key",
+          "namespace": "EAR_OCCURRENCE",
+          "shape": "tuple5"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "ear_hole_connections",
+      "sites": [
+        {
+          "table": "ear_hole_connections",
+          "site": "planar.py:109",
+          "function": "strict_ears",
+          "script_sha256": "c61c96d805583047cffce09c125989d401b810b4132ca30358745ba09e3b08cf",
+          "expression": "E.emit('ear_hole_connections',{'atom':atom_id,'hole':ri,'selected_key':key,'candidate_keys':[x[0] for x in sorted(choices)]})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/atom",
+          "namespace": "EAR_ATOM",
+          "shape": "one"
+        },
+        {
+          "pointer": "/hole",
+          "namespace": "EAR_RING",
+          "shape": "one"
+        },
+        {
+          "pointer": "/selected_key/2",
+          "namespace": "EAR_OCCURRENCE",
+          "shape": "tuple5"
+        },
+        {
+          "pointer": "/selected_key/3",
+          "namespace": "EAR_OCCURRENCE",
+          "shape": "tuple5"
+        },
+        {
+          "pointer": "/candidate_keys/*/2",
+          "namespace": "EAR_OCCURRENCE",
+          "shape": "tuple5"
+        },
+        {
+          "pointer": "/candidate_keys/*/3",
+          "namespace": "EAR_OCCURRENCE",
+          "shape": "tuple5"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "edge_classification_v2",
+      "sites": [
+        {
+          "table": "edge_classification_v2",
+          "site": "check_coherent.py:170",
+          "function": "edge_classification",
+          "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+          "expression": "E.emit('edge_classification_v2',rec)"
+        },
+        {
+          "table": "edge_classification_v2",
+          "site": "check_coherent.py:153",
+          "function": "edge_classification",
+          "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+          "expression": "E.emit('edge_classification_v2',rec)"
+        },
+        {
+          "table": "edge_classification_v2",
+          "site": "check_coherent.py:232",
+          "function": "auxiliary_curves",
+          "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+          "expression": "E.emit('edge_classification_v2',rec)"
+        },
+        {
+          "table": "edge_classification_v2",
+          "site": "check_fields.py:55",
+          "function": "check",
+          "script_sha256": "40b5d1e746935e46288e6ef9f8e2b9183c10a41e20a8cb6aa8e5bdf1a4ae1565",
+          "expression": "E.emit('edge_classification_v2',rec)"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/part_id",
+          "namespace": "PART",
+          "shape": "optional"
+        },
+        {
+          "pointer": "/left/cell",
+          "namespace": "ATLAS_CELL",
+          "shape": "optional"
+        },
+        {
+          "pointer": "/right/cell",
+          "namespace": "ATLAS_CELL",
+          "shape": "optional"
+        },
+        {
+          "pointer": "/left/references",
+          "namespace": "TARGET",
+          "shape": "optional_list"
+        },
+        {
+          "pointer": "/right/references",
+          "namespace": "TARGET",
+          "shape": "optional_list"
+        },
+        {
+          "pointer": "/sources",
+          "namespace": "PARAMETER_SEGMENT",
+          "shape": "optional_list"
+        },
+        {
+          "pointer": "/left_reference_ids",
+          "namespace": "BRIDGE_SURFACE",
+          "shape": "optional_list"
+        },
+        {
+          "pointer": "/right_reference_ids",
+          "namespace": "BRIDGE_SURFACE",
+          "shape": "optional_list"
+        },
+        {
+          "pointer": "/original_one_sided/*/left_id",
+          "namespace": "BRIDGE_SURFACE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/original_one_sided/*/right_id",
+          "namespace": "BRIDGE_SURFACE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/role",
+          "namespace": "PHYSICAL_LAYER",
+          "shape": "one"
+        },
+        {
+          "pointer": "/actual_edge_ids",
+          "namespace": "VERTEX_INDEX",
+          "shape": "two_optional"
+        },
+        {
+          "pointer": "/actual_chain/*/2",
+          "namespace": "VERTEX_INDEX",
+          "shape": "one"
+        },
+        {
+          "pointer": "/actual_chain/*/3",
+          "namespace": "VERTEX_INDEX",
+          "shape": "one"
+        },
+        {
+          "pointer": "/K_one_sided/*/face",
+          "namespace": "FACE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/actual_finite_edge_ids",
+          "namespace": "VERTEX_INDEX",
+          "shape": "two_optional"
+        },
+        {
+          "pointer": "/actual_finite_chain/*/2",
+          "namespace": "VERTEX_INDEX",
+          "shape": "one"
+        },
+        {
+          "pointer": "/actual_finite_chain/*/3",
+          "namespace": "VERTEX_INDEX",
+          "shape": "one"
+        },
+        {
+          "pointer": "/K_fields/*/face_id",
+          "namespace": "FACE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/G_fields/*/patch_id",
+          "namespace": "PATCH",
+          "shape": "one"
+        },
+        {
+          "pointer": "/shared_storage_ids",
+          "namespace": "VERTEX_INDEX",
+          "shape": "two_optional"
+        },
+        {
+          "pointer": "/actual_face_ids",
+          "namespace": "FACE",
+          "shape": "optional_list"
+        },
+        {
+          "pointer": "/original_protected_identity",
+          "namespace": "ORIGINAL_EDGE",
+          "shape": "must_null_optional"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "edge_maps",
+      "sites": [
+        {
+          "table": "edge_maps",
+          "site": "check_representation.py:186",
+          "function": "edge_correspondence",
+          "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+          "expression": "E.emit('edge_maps',{'id':'edge.%d.%d'%key,'interval':[Q(0),Q(1)],'sides':sides,'shared_storage_ids':[a,b],'ideal_coefficients':[v['V_star'],sub(w['V_star'],v['V_star'])],'simulated_coefficients':[v['V32_Q'],sub(w['V32_Q'],v['V32_Q'])],'evaluated_coefficients':None,'actual_status':'unverified'})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/sides/*/0",
+          "namespace": "FACE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/sides/*/1",
+          "namespace": "VERTEX_INDEX",
+          "shape": "one"
+        },
+        {
+          "pointer": "/sides/*/2",
+          "namespace": "VERTEX_INDEX",
+          "shape": "one"
+        },
+        {
+          "pointer": "/shared_storage_ids",
+          "namespace": "VERTEX_INDEX",
+          "shape": "two"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "error_bounds",
+      "sites": [
+        {
+          "table": "error_bounds",
+          "site": "represent.py:143",
+          "function": "bound",
+          "script_sha256": "b8588191ccf75172530fca0f286b4df649c04a1500d9fb7ed82b50be8acd4777",
+          "expression": "E.emit('error_bounds',rec)"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/mapping_id",
+          "namespace": "ERROR_DOMAIN",
+          "shape": "one"
+        },
+        {
+          "pointer": "/reference_id",
+          "namespace": "ERROR_REFERENCE",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "expected_M",
+      "sites": [
+        {
+          "table": "expected_M",
+          "site": "worker.py:41",
+          "function": "main",
+          "script_sha256": "dfaf0dedefbce1cae9cbee8017b6270d0ba512f22a0440f6e97e3629d1e61ed8",
+          "expression": "E.emit('expected_M',expected)"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/parts/*/id",
+          "namespace": "PART",
+          "shape": "one"
+        },
+        {
+          "pointer": "/parts/*/feet",
+          "namespace": "FOOT",
+          "shape": "*"
+        },
+        {
+          "pointer": "/bridge/part_id",
+          "namespace": "PART",
+          "shape": "one"
+        },
+        {
+          "pointer": "/bridge/original_surfaces",
+          "namespace": "BRIDGE_SURFACE",
+          "shape": "+"
+        },
+        {
+          "pointer": "/bridge/side_segments/@key",
+          "namespace": "SIDE_ENUM",
+          "shape": "key"
+        },
+        {
+          "pointer": "/derived_from",
+          "namespace": "INPUT_TOPOLOGY_BINDINGS",
+          "shape": "inline"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "expected_plate_interfaces",
+      "sites": [
+        {
+          "table": "expected_plate_interfaces",
+          "site": "check_fields.py:30",
+          "function": "derive",
+          "script_sha256": "40b5d1e746935e46288e6ef9f8e2b9183c10a41e20a8cb6aa8e5bdf1a4ae1565",
+          "expression": "E.emit('expected_plate_interfaces',rec)"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/part_id",
+          "namespace": "PART",
+          "shape": "one"
+        },
+        {
+          "pointer": "/left/cell",
+          "namespace": "ATLAS_CELL",
+          "shape": "one"
+        },
+        {
+          "pointer": "/right/cell",
+          "namespace": "ATLAS_CELL",
+          "shape": "one"
+        },
+        {
+          "pointer": "/left/references",
+          "namespace": "TARGET",
+          "shape": "+"
+        },
+        {
+          "pointer": "/right/references",
+          "namespace": "TARGET",
+          "shape": "+"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "exterior_band_actual_support",
+      "sites": [
+        {
+          "table": "exterior_band_actual_support",
+          "site": "check_coherent.py:338",
+          "function": "exterior_band_support",
+          "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+          "expression": "E.emit('exterior_band_actual_support',{'id':record['id']+'.'+stage,'domain':domain,'actual_face_partition':pieces,'stage':stage,'exterior_not_virtual_internal':True})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/stage",
+          "namespace": "STORAGE_STAGE",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "finite_faces",
+      "sites": [
+        {
+          "table": "finite_faces",
+          "site": "represent.py:111",
+          "function": "finalize_vertices",
+          "script_sha256": "b8588191ccf75172530fca0f286b4df649c04a1500d9fb7ed82b50be8acd4777",
+          "expression": "E.emit('finite_faces',rec)"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/role",
+          "namespace": "FACE_ROLE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/part_id",
+          "namespace": "PART",
+          "shape": "one"
+        },
+        {
+          "pointer": "/references",
+          "namespace": "TARGET",
+          "shape": "+"
+        },
+        {
+          "pointer": "/vertex_ids",
+          "namespace": "VERTEX_INDEX",
+          "shape": "three"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "finite_vertices",
+      "sites": [
+        {
+          "table": "finite_vertices",
+          "site": "represent.py:107",
+          "function": "finalize_vertices",
+          "script_sha256": "b8588191ccf75172530fca0f286b4df649c04a1500d9fb7ed82b50be8acd4777",
+          "expression": "E.emit('finite_vertices',rec)"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/key/0",
+          "namespace": "PART",
+          "shape": "one"
+        },
+        {
+          "pointer": "/key/1",
+          "namespace": "VERTEX_LAYER",
+          "shape": "one"
+        },
+        {
+          "pointer": "/ideal_selected_reference",
+          "namespace": "NOMINATION_TARGET",
+          "shape": "one"
+        },
+        {
+          "pointer": "/all_nomination_references",
+          "namespace": "TARGET",
+          "shape": "+"
+        },
+        {
+          "pointer": "/parent",
+          "namespace": "MODEL_PARENT",
+          "shape": "must_null"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "fixed_K_region_definition",
+      "sites": [
+        {
+          "table": "fixed_K_region_definition",
+          "site": "coherent_bridge.py:132",
+          "function": "make_regions",
+          "script_sha256": "3804dbceb2dd105615a14acd4e6cdbea126a5a9e7765cf426a3fa0109fcc067f",
+          "expression": "E.emit('fixed_K_region_definition',{'method':'maximal_patch_components_across_nonprotected_edges_then_boundary_only_retriangulation_with_W_lift','patch_regions':self.region_of_patch,'no_alternate':True})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/patch_regions/@key",
+          "namespace": "PATCH_DECIMAL_KEY",
+          "shape": "key"
+        },
+        {
+          "pointer": "/patch_regions/*",
+          "namespace": "K_REGION",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "geometry_error",
+      "sites": [
+        {
+          "table": "geometry_error",
+          "site": "check_coherent.py:69",
+          "function": "error",
+          "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+          "expression": "E.emit('geometry_error',{'id':mid+'.'+rid,'role_id':mid,'S_values':S,'G_values':G,'K_star_values':ks,'G_minus_S':[sub(a,b) for a,b in zip(G,S)],'K_star_minus_G':[sub(a,b) for a,b in zip(ks,G)],'bernstein_vectors_Kstar_minus_S':d,'exact_norm_bound':upper_sqrt(max(dot(x,x) for x in d)),'same_cumulative_budget':True,'all_XYZ':True})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/role_id",
+          "namespace": "ROLE_MAPPING",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "h_ear_sequence",
+      "sites": [
+        {
+          "table": "h_ear_sequence",
+          "site": "planar.py:135",
+          "function": "strict_ears",
+          "script_sha256": "c61c96d805583047cffce09c125989d401b810b4132ca30358745ba09e3b08cf",
+          "expression": "E.emit('h_ear_sequence',{'atom':atom_id,'selected_key':key,'valid_keys':[x[0] for x in sorted(choices)],'rejections':rejections,'triangle':t})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/atom",
+          "namespace": "EAR_ATOM",
+          "shape": "one"
+        },
+        {
+          "pointer": "/selected_key/3",
+          "namespace": "EAR_OCCURRENCE",
+          "shape": "tuple5"
+        },
+        {
+          "pointer": "/selected_key/4",
+          "namespace": "EAR_OCCURRENCE",
+          "shape": "tuple5"
+        },
+        {
+          "pointer": "/selected_key/5",
+          "namespace": "EAR_OCCURRENCE",
+          "shape": "tuple5"
+        },
+        {
+          "pointer": "/valid_keys/*/3",
+          "namespace": "EAR_OCCURRENCE",
+          "shape": "tuple5"
+        },
+        {
+          "pointer": "/valid_keys/*/4",
+          "namespace": "EAR_OCCURRENCE",
+          "shape": "tuple5"
+        },
+        {
+          "pointer": "/valid_keys/*/5",
+          "namespace": "EAR_OCCURRENCE",
+          "shape": "tuple5"
+        },
+        {
+          "pointer": "/rejections/*/key/3",
+          "namespace": "EAR_OCCURRENCE",
+          "shape": "tuple5"
+        },
+        {
+          "pointer": "/rejections/*/key/4",
+          "namespace": "EAR_OCCURRENCE",
+          "shape": "tuple5"
+        },
+        {
+          "pointer": "/rejections/*/key/5",
+          "namespace": "EAR_OCCURRENCE",
+          "shape": "tuple5"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "halfedges",
+      "sites": [
+        {
+          "table": "halfedges",
+          "site": "check_representation.py:34",
+          "function": "topology",
+          "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+          "expression": "E.emit('halfedges',{'id':'edge.%d.%d'%e,'edge':e,'incident':v})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/edge",
+          "namespace": "VERTEX_INDEX",
+          "shape": "two"
+        },
+        {
+          "pointer": "/incident/*/0",
+          "namespace": "VERTEX_INDEX",
+          "shape": "one"
+        },
+        {
+          "pointer": "/incident/*/1",
+          "namespace": "VERTEX_INDEX",
+          "shape": "one"
+        },
+        {
+          "pointer": "/incident/*/2",
+          "namespace": "FACE_INDEX",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "highest_splits",
+      "sites": [
+        {
+          "table": "highest_splits",
+          "site": "atlas.py:39",
+          "function": "highest_split",
+          "script_sha256": "634be2c6c7d73dacdd58a7421c3703b971a9af7d33a362aabab325234f045348",
+          "expression": "E.emit('highest_splits',{'left':a['id'],'right':b['id'],'old':p,'new':cc,'difference':diff})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/left",
+          "namespace": "SOURCE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/right",
+          "namespace": "SOURCE",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "independent_Q_certificate",
+      "sites": [
+        {
+          "table": "independent_Q_certificate",
+          "site": "check_coherent.py:50",
+          "function": "preflight",
+          "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+          "expression": "E.emit('independent_Q_certificate',{'id':q['id'],'old_positive_overlap':False,'inside_L':True,'boundary_membership_separate':True})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/id",
+          "namespace": "COMPLETION",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "independent_h_partition_pairs",
+      "sites": [
+        {
+          "table": "independent_h_partition_pairs",
+          "site": "check_coherent.py:33",
+          "function": "preflight",
+          "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+          "expression": "E.emit('independent_h_partition_pairs',r)"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/left",
+          "namespace": "PATCH",
+          "shape": "+"
+        },
+        {
+          "pointer": "/right",
+          "namespace": "PATCH",
+          "shape": "+"
+        },
+        {
+          "pointer": "/children",
+          "namespace": "TREE_PATH",
+          "shape": "two_optional"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "independent_original_edge_semantics",
+      "sites": [
+        {
+          "table": "independent_original_edge_semantics",
+          "site": "check_coherent.py:59",
+          "function": "preflight",
+          "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+          "expression": "E.emit('independent_original_edge_semantics',{'id':er['id'],'left':left,'right':right,'expected_class':expected,'side_probe_rule':'exact open halfedge side with half minimum positive intersection with all original support lines','derived_from_original_inputs_not_K':True})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/id",
+          "namespace": "ORIGINAL_EDGE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/left",
+          "namespace": "BRIDGE_SURFACE",
+          "shape": "*"
+        },
+        {
+          "pointer": "/right",
+          "namespace": "BRIDGE_SURFACE",
+          "shape": "*"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "internal_attachments",
+      "sites": [
+        {
+          "table": "internal_attachments",
+          "site": "represent.py:43",
+          "function": "add_part",
+          "script_sha256": "b8588191ccf75172530fca0f286b4df649c04a1500d9fb7ed82b50be8acd4777",
+          "expression": "E.emit('internal_attachments',self.attachments[-1])"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/foot_id",
+          "namespace": "FOOT",
+          "shape": "one"
+        },
+        {
+          "pointer": "/part_id",
+          "namespace": "PART",
+          "shape": "one"
+        },
+        {
+          "pointer": "/reference_ids",
+          "namespace": "TARGET",
+          "shape": "+"
+        },
+        {
+          "pointer": "/source_id",
+          "namespace": "SOURCE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/attachment_topology_id",
+          "namespace": "FOOT_TOPOLOGY",
+          "shape": "one"
+        },
+        {
+          "pointer": "/exterior_face_id",
+          "namespace": "FACE",
+          "shape": "must_null"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "internal_shell_intersection_subset",
+      "sites": [
+        {
+          "table": "internal_shell_intersection_subset",
+          "site": "check_coherent.py:316",
+          "function": "internal_volume",
+          "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+          "expression": "E.emit('internal_shell_intersection_subset',dict(subset,internal_id=a['id'],face_id=f['id']))"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/internal_id",
+          "namespace": "INTERNAL_FACE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/face_id",
+          "namespace": "FACE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/intervals/*/2",
+          "namespace": "ALLOWED_SEGMENT_INDEX",
+          "shape": "one"
+        },
+        {
+          "pointer": "/union_trace/*/2",
+          "namespace": "ALLOWED_SEGMENT_INDEX",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "mappings",
+      "sites": [
+        {
+          "table": "mappings",
+          "site": "represent.py:130",
+          "function": "mapping",
+          "script_sha256": "b8588191ccf75172530fca0f286b4df649c04a1500d9fb7ed82b50be8acd4777",
+          "expression": "E.emit('mappings',record)"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/atlas_cell_id",
+          "namespace": "ATLAS_CELL",
+          "shape": "one"
+        },
+        {
+          "pointer": "/face_id",
+          "namespace": "FACE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/reference_ids",
+          "namespace": "TARGET",
+          "shape": "+"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "minimum_distance_pairs",
+      "sites": [
+        {
+          "table": "minimum_distance_pairs",
+          "site": "check_representation.py:229",
+          "function": "minimum_distances",
+          "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+          "expression": "E.emit('minimum_distance_pairs',rec)"
+        },
+        {
+          "table": "minimum_distance_pairs",
+          "site": "check_representation.py:228",
+          "function": "minimum_distances",
+          "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+          "expression": "E.emit('minimum_distance_pairs',{'foot_id':fid,'face_id':face['id'],'source_id':r['id'],'excluded_lower_bound_squared':lower,'current_best_squared':best})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/foot_id",
+          "namespace": "FOOT",
+          "shape": "one"
+        },
+        {
+          "pointer": "/face_id",
+          "namespace": "FACE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/source_id",
+          "namespace": "SOURCE",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "original_edge_classification",
+      "sites": [
+        {
+          "table": "original_edge_classification",
+          "site": "coherent_bridge.py:115",
+          "function": "classify_original_edges",
+          "script_sha256": "3804dbceb2dd105615a14acd4e6cdbea126a5a9e7765cf426a3fa0109fcc067f",
+          "expression": "E.emit('original_edge_classification',rec)"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/sources",
+          "namespace": "PARAMETER_SEGMENT",
+          "shape": "+"
+        },
+        {
+          "pointer": "/left_reference_ids",
+          "namespace": "BRIDGE_SURFACE",
+          "shape": "*"
+        },
+        {
+          "pointer": "/right_reference_ids",
+          "namespace": "BRIDGE_SURFACE",
+          "shape": "*"
+        },
+        {
+          "pointer": "/original_one_sided/*/left_id",
+          "namespace": "BRIDGE_SURFACE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/original_one_sided/*/right_id",
+          "namespace": "BRIDGE_SURFACE",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "original_sources",
+      "sites": [
+        {
+          "table": "original_sources",
+          "site": "qualify.py:14",
+          "function": "load_inventory",
+          "script_sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2",
+          "expression": "E.emit('original_sources',dict(rec,vertex_indices=t['vertex_indices'],vertices_binary64_hex=[[bithex(x,64) for x in p] for p in v],vertices_Q=v,z_interval=[min(p[2] for p in v),max(p[2] for p in v)]))"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/object_id",
+          "namespace": "SOURCE_OBJECT",
+          "shape": "one"
+        },
+        {
+          "pointer": "/triangle_index",
+          "namespace": "INPUT_TRIANGLE_INDEX",
+          "shape": "one"
+        },
+        {
+          "pointer": "/polygon_index",
+          "namespace": "INPUT_POLYGON_INDEX",
+          "shape": "one"
+        },
+        {
+          "pointer": "/vertex_indices",
+          "namespace": "INPUT_VERTEX_INDEX",
+          "shape": "three"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "parameter_chart",
+      "sites": [
+        {
+          "table": "parameter_chart",
+          "site": "coherent_bridge.py:29",
+          "function": "construct",
+          "script_sha256": "3804dbceb2dd105615a14acd4e6cdbea126a5a9e7765cf426a3fa0109fcc067f",
+          "expression": "E.emit('parameter_chart',chart)"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/id",
+          "namespace": "CHART",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "parameter_segment_pair_coverage",
+      "sites": [
+        {
+          "table": "parameter_segment_pair_coverage",
+          "site": "planar.py:43",
+          "function": "arrange",
+          "script_sha256": "c61c96d805583047cffce09c125989d401b810b4132ca30358745ba09e3b08cf",
+          "expression": "E.emit('parameter_segment_pair_coverage',r)"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/left",
+          "namespace": "PARAMETER_SEGMENT_INDEX",
+          "shape": "+"
+        },
+        {
+          "pointer": "/right",
+          "namespace": "PARAMETER_SEGMENT_INDEX",
+          "shape": "+"
+        },
+        {
+          "pointer": "/children",
+          "namespace": "TREE_PATH",
+          "shape": "two_optional"
+        },
+        {
+          "pointer": "/evidence/source_ids",
+          "namespace": "PARAMETER_SEGMENT",
+          "shape": "two_optional"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "parameter_support_edges",
+      "sites": [
+        {
+          "table": "parameter_support_edges",
+          "site": "planar.py:57",
+          "function": "arrange",
+          "script_sha256": "c61c96d805583047cffce09c125989d401b810b4132ca30358745ba09e3b08cf",
+          "expression": "E.emit('parameter_support_edges',{'id':sid,'endpoints':[a,b],'ordered_nodes':seq})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/id",
+          "namespace": "PARAMETER_SEGMENT",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "parameter_zero_strata",
+      "sites": [
+        {
+          "table": "parameter_zero_strata",
+          "site": "planar.py:68",
+          "function": "arrange",
+          "script_sha256": "c61c96d805583047cffce09c125989d401b810b4132ca30358745ba09e3b08cf",
+          "expression": "E.emit('parameter_zero_strata',{'cycle':cycle,'dimension':'line_or_point','sources':[sorted(edge_sources.get(tuple(sorted((a,b))),[])) for a,b in edges(cycle)]})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/sources/*",
+          "namespace": "PARAMETER_SEGMENT",
+          "shape": "*"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "partition_pairs",
+      "sites": [
+        {
+          "table": "partition_pairs",
+          "site": "check_representation.py:18",
+          "function": "partitions",
+          "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+          "expression": "E.emit('partition_pairs',dict(r,face_id=f['id']))"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/face_id",
+          "namespace": "FACE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/left",
+          "namespace": "FACE_MAPPING_INDEX",
+          "shape": "+"
+        },
+        {
+          "pointer": "/right",
+          "namespace": "FACE_MAPPING_INDEX",
+          "shape": "+"
+        },
+        {
+          "pointer": "/children",
+          "namespace": "TREE_PATH",
+          "shape": "two_optional"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "partitions",
+      "sites": [
+        {
+          "table": "partitions",
+          "site": "check_representation.py:19",
+          "function": "partitions",
+          "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+          "expression": "E.emit('partitions',{'id':f['id']+'.uv_partition','kind':'face_uv','owner_id':f['id'],'member_ids':[m['id'] for m in maps],'sum_area':total,'expected_area':Q(1,2),'no_overlap':'complete exact pair tree','inside_standard_triangle':'every mapped vertex nonnegative barycentric','inverse_cover':'closed finite union of nonoverlapping triangles inside simplex with same exact area'})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/owner_id",
+          "namespace": "FACE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/member_ids",
+          "namespace": "MAPPING",
+          "shape": "*"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "physical_edges",
+      "sites": [
+        {
+          "table": "physical_edges",
+          "site": "represent.py:38",
+          "function": "add_part",
+          "script_sha256": "b8588191ccf75172530fca0f286b4df649c04a1500d9fb7ed82b50be8acd4777",
+          "expression": "E.emit('physical_edges',{'id':'bridge.'+side+'.%04d'%i,'class':'protected_interface','source':s,'retention_required':True,'reason':'A2048/B46 fixed18 side reference correspondences; actual retention independently checked later'})"
+        },
+        {
+          "table": "physical_edges",
+          "site": "represent.py:61",
+          "function": "add_part",
+          "script_sha256": "b8588191ccf75172530fca0f286b4df649c04a1500d9fb7ed82b50be8acd4777",
+          "expression": "E.emit('physical_edges',{'id':g['id']+'.loop.%04d.edge.%05d'%(li,i),'class':'protected_field_or_support_boundary','endpoints':[a,b],'field':g['field'],'part_id':pid,'reason':'boundary of maximal exact equal-field/support/interface region','retained_parameter_curve':True})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/source",
+          "namespace": "INPUT_SIDE_RECORD",
+          "shape": "inline_optional"
+        },
+        {
+          "pointer": "/part_id",
+          "namespace": "PART",
+          "shape": "optional"
+        },
+        {
+          "pointer": "/field/1",
+          "namespace": "K_REGION",
+          "shape": "common_region_only"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "physical_regions",
+      "sites": [
+        {
+          "table": "physical_regions",
+          "site": "represent.py:67",
+          "function": "add_part",
+          "script_sha256": "b8588191ccf75172530fca0f286b4df649c04a1500d9fb7ed82b50be8acd4777",
+          "expression": "E.emit('physical_regions',{'id':g['id'],'role':role,'field':g['field'],'loops':g['loops'],'triangles':ts,'members':[c['id'] for c,r in g['members']]})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/role",
+          "namespace": "FACE_ROLE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/members",
+          "namespace": "ATLAS_CELL",
+          "shape": "+"
+        },
+        {
+          "pointer": "/field/1",
+          "namespace": "K_REGION",
+          "shape": "common_region_only"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "protected_ring_correspondence",
+      "sites": [
+        {
+          "table": "protected_ring_correspondence",
+          "site": "check_representation.py:205",
+          "function": "edge_correspondence",
+          "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+          "expression": "E.emit('protected_ring_correspondence',{'id':rid,'part_id':pid,'layer':layer,'original_endpoints':[a,b],'ordered_chain':chain,'full_interval':[Q(0),Q(1)]})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/part_id",
+          "namespace": "PART",
+          "shape": "one"
+        },
+        {
+          "pointer": "/layer",
+          "namespace": "VERTEX_LAYER",
+          "shape": "one"
+        },
+        {
+          "pointer": "/ordered_chain/*/2",
+          "namespace": "VERTEX_INDEX",
+          "shape": "one"
+        },
+        {
+          "pointer": "/ordered_chain/*/3",
+          "namespace": "VERTEX_INDEX",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "reference_coverage",
+      "sites": [
+        {
+          "table": "reference_coverage",
+          "site": "check_representation.py:175",
+          "function": "reference_completeness",
+          "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+          "expression": "E.emit('reference_coverage',{'id':rid+'.coverage','reference_id':rid,'derived_from':ref['derived_from'],'surface_role':ref['surface_role'],'expected_active_area':expected,'external_mapping_ids':[m['id'] for m in maps],'internal_attachment_ids':[a['id'] for a in attachments],'actual_active_area':actual,'bridge_priority_applied':ref['kind']=='plate_declared' and ref['part_id']=='B26.inner.1'})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/reference_id",
+          "namespace": "TARGET",
+          "shape": "one"
+        },
+        {
+          "pointer": "/surface_role",
+          "namespace": "TARGET_ROLE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/external_mapping_ids",
+          "namespace": "MAPPING",
+          "shape": "*"
+        },
+        {
+          "pointer": "/internal_attachment_ids",
+          "namespace": "ATTACHMENT",
+          "shape": "*"
+        },
+        {
+          "pointer": "/derived_from",
+          "namespace": "TARGET_ORIGIN",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "references",
+      "sites": [
+        {
+          "table": "references",
+          "site": "coherent_bridge.py:170",
+          "function": "install_references",
+          "script_sha256": "3804dbceb2dd105615a14acd4e6cdbea126a5a9e7765cf426a3fa0109fcc067f",
+          "expression": "self.E.emit('references',rec)"
+        },
+        {
+          "table": "references",
+          "site": "qualify.py:45",
+          "function": "load_inventory",
+          "script_sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2",
+          "expression": "E.emit('references',r)"
+        },
+        {
+          "table": "references",
+          "site": "qualify.py:35",
+          "function": "load_inventory",
+          "script_sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2",
+          "expression": "E.emit('references',r)"
+        },
+        {
+          "table": "references",
+          "site": "qualify.py:39",
+          "function": "load_inventory",
+          "script_sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2",
+          "expression": "E.emit('references',r)"
+        },
+        {
+          "table": "references",
+          "site": "qualify.py:74",
+          "function": "qualify_part",
+          "script_sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2",
+          "expression": "E.emit('references',r)"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/part_id",
+          "namespace": "PART",
+          "shape": "one"
+        },
+        {
+          "pointer": "/surface_role",
+          "namespace": "TARGET_ROLE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/source_id",
+          "namespace": "SOURCE",
+          "shape": "nullable"
+        },
+        {
+          "pointer": "/original_surface_id",
+          "namespace": "BRIDGE_SURFACE",
+          "shape": "optional"
+        },
+        {
+          "pointer": "/patch_id",
+          "namespace": "PATCH",
+          "shape": "optional"
+        },
+        {
+          "pointer": "/candidate_region",
+          "namespace": "K_REGION",
+          "shape": "optional"
+        },
+        {
+          "pointer": "/derived_from",
+          "namespace": "TARGET_ORIGIN",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "role_inventory_result",
+      "sites": [
+        {
+          "table": "role_inventory_result",
+          "site": "check_coherent.py:323",
+          "function": "finish",
+          "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+          "expression": "self.E.emit('role_inventory_result',{'counts':dict(self.role_counts),'completion_roles_not_applicable_only_if_Q_empty':not self.B.completions,'reference_labels_never_replaced':True})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/counts/@key",
+          "namespace": "SURFACE_ROLE",
+          "shape": "key"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "role_mapping",
+      "sites": [
+        {
+          "table": "role_mapping",
+          "site": "check_coherent.py:68",
+          "function": "error",
+          "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+          "expression": "E.emit('role_mapping',{'id':mid,'surface_role':role,'derived_from':rid,'reference_parameter_domain':domain,'reference_S':S,'candidate_G':G,'K_star_mapping':ks,'K_sim_mapping':sim,'actual_storage_basis_ids':ids,'weights':lams,'whole_domain_partition_piece':domain,'whole_boundary':list(edges(domain)) if len(domain)>2 else domain,'geometry_error_id':mid+'.'+rid,'exterior_or_internal':'internal' if face in R.virtual or face.get('internal') else 'exterior','extra':extra})"
+        },
+        {
+          "table": "role_mapping",
+          "site": "check_coherent.py:202",
+          "function": "side_roles",
+          "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+          "expression": "E.emit('role_mapping',{'surface_role':role,'derived_from':seg['id'],'full_interval_piece':[s0,s1],'reference_S':original,'candidate_G':G,'K_star_mapping':star,'K_sim_mapping':stored,'actual_storage_basis_ids':ids,'weights':[w for p,w in values],'closed_endpoints_both_kept':True})"
+        },
+        {
+          "table": "role_mapping",
+          "site": "check_coherent.py:206",
+          "function": "side_roles",
+          "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+          "expression": "E.emit('role_mapping',record)"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/surface_role",
+          "namespace": "SURFACE_ROLE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/derived_from",
+          "namespace": "ROLE_REFERENCE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/actual_storage_basis_ids",
+          "namespace": "VERTEX_INDEX",
+          "shape": "+"
+        },
+        {
+          "pointer": "/geometry_error_id",
+          "namespace": "GEOMETRY_ERROR",
+          "shape": "optional"
+        },
+        {
+          "pointer": "/extra/original_surface_id",
+          "namespace": "BRIDGE_SURFACE",
+          "shape": "optional"
+        },
+        {
+          "pointer": "/extra/P_chart_id",
+          "namespace": "CHART",
+          "shape": "optional"
+        },
+        {
+          "pointer": "/extra/h_patch",
+          "namespace": "PATCH",
+          "shape": "optional"
+        },
+        {
+          "pointer": "/weights/*/@key",
+          "namespace": "VERTEX_DECIMAL_KEY",
+          "shape": "dictionary_only"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "role_partition_pairs",
+      "sites": [
+        {
+          "table": "role_partition_pairs",
+          "site": "check_coherent.py:100",
+          "function": "partition",
+          "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+          "expression": "E.emit('role_partition_pairs',dict(r,role=tag))"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/role",
+          "namespace": "PARTITION_TAG",
+          "shape": "one"
+        },
+        {
+          "pointer": "/left",
+          "namespace": "ROLE_PIECE_INDEX",
+          "shape": "+"
+        },
+        {
+          "pointer": "/right",
+          "namespace": "ROLE_PIECE_INDEX",
+          "shape": "+"
+        },
+        {
+          "pointer": "/children",
+          "namespace": "TREE_PATH",
+          "shape": "two_optional"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "side_chain",
+      "sites": [
+        {
+          "table": "side_chain",
+          "site": "coherent_bridge.py:44",
+          "function": "construct",
+          "script_sha256": "3804dbceb2dd105615a14acd4e6cdbea126a5a9e7765cf426a3fa0109fcc067f",
+          "expression": "E.emit('side_chain',rec)"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/side",
+          "namespace": "SIDE_ENUM",
+          "shape": "one"
+        },
+        {
+          "pointer": "/index",
+          "namespace": "INPUT_SIDE_INDEX",
+          "shape": "one"
+        },
+        {
+          "pointer": "/raw",
+          "namespace": "INPUT_SIDE_RECORD",
+          "shape": "inline"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "source_relations",
+      "sites": [
+        {
+          "table": "source_relations",
+          "site": "qualify.py:78",
+          "function": "qualify_part",
+          "script_sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2",
+          "expression": "E.emit('source_relations',rec)"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/scope_id",
+          "namespace": "ATLAS_CELL",
+          "shape": "one"
+        },
+        {
+          "pointer": "/reference_id",
+          "namespace": "TARGET",
+          "shape": "one"
+        },
+        {
+          "pointer": "/candidate_sources",
+          "namespace": "SOURCE",
+          "shape": "+"
+        },
+        {
+          "pointer": "/highest_ids",
+          "namespace": "SOURCE",
+          "shape": "+"
+        },
+        {
+          "pointer": "/source_differences/*/source",
+          "namespace": "SOURCE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/declared_source",
+          "namespace": "SOURCE",
+          "shape": "nullable"
+        },
+        {
+          "pointer": "/vertical_source_ids",
+          "namespace": "SOURCE",
+          "shape": "*"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "source_sheet_connectivity",
+      "sites": [
+        {
+          "table": "source_sheet_connectivity",
+          "site": "qualify.py:26",
+          "function": "load_inventory",
+          "script_sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2",
+          "expression": "E.emit('source_sheet_connectivity',{'id':'original_sheets','triangles':[{'id':r['id'],'sheet_id':r['sheet_id']} for r in raw],'rule':'same source object plus transitive exact shared 3D edge; no proximity merge'})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/triangles/*/id",
+          "namespace": "SOURCE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/triangles/*/sheet_id",
+          "namespace": "SOURCE_SHEET",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "structural_node",
+      "sites": [
+        {
+          "table": "structural_node",
+          "site": "coherent_bridge.py:64",
+          "function": "construct",
+          "script_sha256": "3804dbceb2dd105615a14acd4e6cdbea126a5a9e7765cf426a3fa0109fcc067f",
+          "expression": "E.emit('structural_node',{'node_key':u,'all_source_keys':provenance,'auxiliary_arrangement_sources':sorted(self.nodes[u]),'closed_U_container_ids':self.node_sources[u],'all_original_Z_values':[(s['id'],height(s['b'],u)) for s in owners],'selected_min_integer_id':owners[0]['id'],'h_exact':self.h[u]})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/all_source_keys/*/0",
+          "namespace": "BRIDGE_SURFACE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/all_source_keys/*/1",
+          "namespace": "SOURCE_CORNER_OR_EDGE_INDEX",
+          "shape": "one"
+        },
+        {
+          "pointer": "/all_source_keys/*/2",
+          "namespace": "SOURCE_TYPE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/auxiliary_arrangement_sources",
+          "namespace": "PARAMETER_OR_SIDE_ENDPOINT",
+          "shape": "+"
+        },
+        {
+          "pointer": "/closed_U_container_ids",
+          "namespace": "BRIDGE_SURFACE",
+          "shape": "+"
+        },
+        {
+          "pointer": "/all_original_Z_values/*/0",
+          "namespace": "BRIDGE_SURFACE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/selected_min_integer_id",
+          "namespace": "BRIDGE_SURFACE",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "thickness_pair",
+      "sites": [
+        {
+          "table": "thickness_pair",
+          "site": "check_coherent.py:214",
+          "function": "side_roles",
+          "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+          "expression": "E.emit('thickness_pair',{'id':seg['id']+'.'+str(s0),'paired_domain':[s0,s1],'nominal_vector':[0,0,3],'ideal_vectors':[sub(u[0],l[0]) for l,u in zip(lows,ups)],'actual_vectors':[sub(self.interpolate_chain(hi,s,True)[0],self.interpolate_chain(lo,s,True)[0]) for s in (s0,s1)],'independent_thickness_budget':None})"
+        },
+        {
+          "table": "thickness_pair",
+          "site": "check_coherent.py:275",
+          "function": "paired_faces",
+          "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+          "expression": "E.emit('thickness_pair',{'id':tag+'.'+a['id']+'.'+b['id'],'domain':q,'upper_id':a['id'],'lower_id':b['id'],'nominal_vector':[0,0,thickness],'ideal_identity':True,'actual_difference_vectors':actual,'actual_residuals':[sub(tuple(x),(0,0,thickness)) for x in actual],'actual_exact_nominal':all(tuple(x)==(0,0,thickness) for x in actual),'separate_tolerance':None})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/upper_id",
+          "namespace": "UPPER_FACE",
+          "shape": "optional"
+        },
+        {
+          "pointer": "/lower_id",
+          "namespace": "LOWER_FACE",
+          "shape": "optional"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "topology",
+      "sites": [
+        {
+          "table": "topology",
+          "site": "check_representation.py:58",
+          "function": "topology",
+          "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+          "expression": "E.emit('topology',{'id':'component.%d'%len(components),'part_ids':sorted(parts),'face_ids':sorted(comp),'V':len(vs),'E':len(es),'F':len(comp),'euler':2,'genus':0,'volume':vol,'expected_M_spec_sha256':R.expected_sha})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/part_ids",
+          "namespace": "PART",
+          "shape": "one_list"
+        },
+        {
+          "pointer": "/face_ids",
+          "namespace": "FACE_INDEX",
+          "shape": "+"
+        },
+        {
+          "pointer": "/expected_M_spec_sha256",
+          "namespace": "FIXED_SPEC_SHA",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "vertex_links",
+      "sites": [
+        {
+          "table": "vertex_links",
+          "site": "check_representation.py:48",
+          "function": "topology",
+          "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+          "expression": "E.emit('vertex_links',{'vertex_id':v,'link_edges':[[a,b] for a,q in link.items() for b in q if a<b],'connected':True})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/vertex_id",
+          "namespace": "VERTEX_INDEX",
+          "shape": "one"
+        },
+        {
+          "pointer": "/link_edges/*",
+          "namespace": "VERTEX_INDEX",
+          "shape": "two"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "volume_side_occupancy",
+      "sites": [
+        {
+          "table": "volume_side_occupancy",
+          "site": "check_coherent.py:318",
+          "function": "internal_volume",
+          "script_sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d",
+          "expression": "E.emit('volume_side_occupancy',{'id':a['id'],'surface_role':a['role'],'actual_storage_basis_ids':a.get('actual_storage_basis_ids',a.get('vertex_ids')),'weights':a.get('weights','identity_boundary_vertices'),'simulated_triangle':xyz,'whole_boundary':boundary,'centroid':m,'inside_crossings':crossings,'proof':'nondegenerate connected triangle interior, no shell contact except approved boundary, interior sample strictly inside a closed component; hence entire open interface inside, with volume on both sides','no_exterior_face_created':True})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/id",
+          "namespace": "INTERNAL_FACE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/surface_role",
+          "namespace": "SURFACE_ROLE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/actual_storage_basis_ids",
+          "namespace": "VERTEX_INDEX",
+          "shape": "+"
+        },
+        {
+          "pointer": "/weights/*/@key",
+          "namespace": "VERTEX_DECIMAL_KEY",
+          "shape": "dictionary_only"
+        },
+        {
+          "pointer": "/inside_crossings/*/face",
+          "namespace": "FACE",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "whole_foot_minimum_distance",
+      "sites": [
+        {
+          "table": "whole_foot_minimum_distance",
+          "site": "check_representation.py:231",
+          "function": "minimum_distances",
+          "script_sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46",
+          "expression": "E.emit('whole_foot_minimum_distance',{'foot_id':fid,'minimum_squared':best,'witness':best_record,'meaning':'global minimum only; full bearing proved separately'})"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/foot_id",
+          "namespace": "FOOT",
+          "shape": "one"
+        },
+        {
+          "pointer": "/witness/foot_id",
+          "namespace": "FOOT",
+          "shape": "one"
+        },
+        {
+          "pointer": "/witness/face_id",
+          "namespace": "FACE",
+          "shape": "one"
+        },
+        {
+          "pointer": "/witness/source_id",
+          "namespace": "SOURCE",
+          "shape": "one"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    },
+    {
+      "table": "world_chart",
+      "sites": [
+        {
+          "table": "world_chart",
+          "site": "coherent_bridge.py:79",
+          "function": "construct",
+          "script_sha256": "3804dbceb2dd105615a14acd4e6cdbea126a5a9e7765cf426a3fa0109fcc067f",
+          "expression": "E.emit('world_chart',patch)"
+        }
+      ],
+      "reference_fields": [
+        {
+          "pointer": "/atom_id",
+          "namespace": "PARAMETER_ATOM",
+          "shape": "one"
+        },
+        {
+          "pointer": "/P_id",
+          "namespace": "CHART",
+          "shape": "one"
+        },
+        {
+          "pointer": "/owner_ids",
+          "namespace": "BRIDGE_SURFACE",
+          "shape": "+"
+        }
+      ],
+      "common_rules": [
+        "id_declaration",
+        "injected_derived_from_precedence",
+        "five_source_binding_fields",
+        "semantic_origin_trace_for_every_leaf"
+      ],
+      "unknown_field": "Reject unless reproduced at exact frozen emit-site and classified by universal origin rule; no name guessing",
+      "optional": "Only absent where independently enumerated site variant omits it; present-null is not absence"
+    }
+  ],
+  "count": 66,
+  "pointer_language": "RFC6901 escaped segments, * one array index or map value; @key matches map keys; no recursive wildcard",
+  "every_reference_target_cardinality": "Exactly one declaration in selected namespace and owner context; list form applies per element",
+  "normative": [
+    "reports/REFERENCES.md",
+    "reports/SCOPES_AND_COMPLETENESS.md"
+  ],
+  "sidecar": "one per logical row, exact leaf-origin total coverage plus listed semantic reference bindings; included in logical record byte cap"
+}

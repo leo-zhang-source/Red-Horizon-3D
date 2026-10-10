@@ -1,0 +1,21 @@
+{
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "0f9c70e889833ea093c020339768a06c9912c88e554d1d13fe65fe790fcb6b0e"
+    },
+    {
+      "path": "outputs/knowledge/game_design/2026-09-13_2222_frontal_combat_v02/reports/design_advice.md",
+      "sha256": "85802b010865364efa18f68a9a3981b6e8b01526fcdd7260c845a119506e5556"
+    },
+    {
+      "path": "godot_project/场景/机库开场3D/flight_chase_3d.gd",
+      "sha256": "2b31bb6758c96fd9e0c47be418b26141041a09045b2ba64c6a5f29629f8f109b"
+    },
+    {
+      "path": "godot_project/场景/机库开场3D/free_flight_3d.gd",
+      "sha256": "154de18f01f7247793274395ac620d8e3d5a1713066959c612fb5c64ebe5085a"
+    }
+  ],
+  "scope": "Design explanation only; proposed controls, not implemented"
+}

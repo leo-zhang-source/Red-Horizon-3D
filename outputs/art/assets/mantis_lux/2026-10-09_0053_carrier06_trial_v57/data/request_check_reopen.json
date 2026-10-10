@@ -1,0 +1,47 @@
+{
+  "task_id": "P38_B57_CHECK",
+  "owner_thread_id": "01a11a48-c47c-7eb3-8021-e089b2447a10",
+  "hard_stop_at": "2026-10-09T01:53:48-07:00",
+  "outer_argv": [
+    "python3",
+    "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/scripts/trial_supervisor.py",
+    "--request",
+    "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/data/request_check_reopen.json"
+  ],
+  "worker_argv": [
+    "/Applications/Blender.app/Contents/MacOS/Blender",
+    "-b",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/scripts/check_reopen.py"
+  ],
+  "inner_log": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/logs/16_check_reopen_worker.log",
+  "started_marker": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/data/check_reopen_started.json",
+  "result_path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/data/check_reopen_supervisor_result.json",
+  "max_seconds": 60,
+  "rss_cap_bytes": 3221225472,
+  "candidate_attempt": "read_only_reopen_check_no_geometry_attempt",
+  "inputs": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/scripts/check_reopen.py",
+      "sha256": "2b052b95924c802a5e8b0ba6c955e965073f1178011555d3b4dc8900de7c9b8a"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/scripts/read_utils.py",
+      "sha256": "61db908dfc488dc6616af221dc49ada6809b1d569d52e06b40fd31dff08d23e1"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/workfiles/carrier06_correction1.blend",
+      "sha256": "5d8cf2eb4ac3872e927a6e2437762a8efe3032258555d078fde61650aeda34a0"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/data/module_mesh.json",
+      "sha256": "de645b19948eff541bff08e39e955f674f816359023d9d567db4fe4de74b218b"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/data/scene_after.json",
+      "sha256": "ee5206cb5af8c619f6156d6e949413677aa3cdee793fd9305af3c380f3f2c546"
+    }
+  ]
+}

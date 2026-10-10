@@ -1,0 +1,22 @@
+# Independent lower-surface identification: compare actual evaluated positions to raw bearing sheet.
+contact={}
+for n in EDIT:
+ g=cg[n];vs=[Vector(p) for p in g['v']];raw=rawbase[n];N=len(raw);matched=set()
+ for i,p in enumerate(raw):
+  eligible=[j for j in [i,i+N] if j<len(vs) and (vs[j]-Vector(p)).length<.00001]
+  assert eligible,('No unchanged actual bearing vertex',n,i)
+  matched.update(eligible)
+ rows=[];bearing_tri=[];area=0;projected_edges={}
+ for fi,f in enumerate(g['f']):
+  if not all(i in matched for i in f):continue
+  a,b,c=[vs[i] for i in f];normal=(b-a).cross(c-a);bearing_tri.append(fi);area+=abs(normal.z)*.5
+  for aa,bb in zip(f,f[1:]+f[:1]):projected_edges.setdefault(tuple(sorted((aa,bb))),0);projected_edges[tuple(sorted((aa,bb)))]+=1
+  for u in range(9):
+   for v in range(9-u):
+    p=a*(1-(u+v)/8)+b*(u/8)+c*(v/8);near,nn,idx,dist=upper.find_nearest(p);h,hn,hidx,rd=upper.ray_cast(Vector((p.x,p.y,2000)),Vector((0,0,-1)),4000)
+    rows.append({'triangle':fi,'point':list(p),'source_nearest':list(near) if near is not None else None,'distance':dist,'highest_ray_z_gap':p.z-h.z if h is not None else None,'boundary_sample':u==0 or v==0 or u+v==8,'vertical_riser':abs(normal.z)<1e-7})
+ valid=[r['distance'] for r in rows if r['distance'] is not None];poly=PAR[n];expected=abs(sum(a[0]*b[1]-b[0]*a[1] for a,b in zip(poly,poly[1:]+poly[:1])))*.5;top=g['topology'];checks[n+'_closed_nondegenerate']=all(v==0 for v in top.values());checks[n+'_full_bearing']=len(valid)==len(rows) and bool(valid) and max(valid)<=.02;checks[n+'_footprint_area']=abs(area-expected)<.1
+ def edge_dist(p,a,b):
+  a=Vector(a);b=Vector(b);p=Vector(p);t=max(0,min(1,(p-a).dot(b-a)/(b-a).length_squared));return (p-(a+(b-a)*t)).length
+ boundary={i for e,num in projected_edges.items() if num==1 for i in e};max_boundary=max(min(edge_dist(vs[i][:2],a,b) for a,b in zip(poly,poly[1:]+poly[:1])) for i in boundary);checks[n+'_boundary_preserved']=max_boundary<.002
+ gaps=[r['highest_ray_z_gap'] for r in rows if r['highest_ray_z_gap'] is not None];contact[n]={'bearing_triangle_indices':bearing_tri,'evaluated_bearing_vertices':len(matched),'sample_count':len(rows),'missing':len(rows)-len(valid),'nearest_distance_max':max(valid) if valid else None,'over_002':sum(x>.02 for x in valid),'highest_ray_z_gap_range':[min(gaps),max(gaps)] if gaps else None,'projected_area':area,'expected_area':expected,'max_boundary_distance':max_boundary,'topology':top,'aabb':g['aabb'],'samples':rows}

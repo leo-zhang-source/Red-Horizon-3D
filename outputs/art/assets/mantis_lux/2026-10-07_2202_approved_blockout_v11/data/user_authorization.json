@@ -1,0 +1,20 @@
+{
+  "id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+  "kind": "confirmed_design",
+  "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+  "user_quote": "可以可以。那么就直接按照这些设计开干吧",
+  "source": "当前聊天01a1149d-1e3e-70b0-958c-31c56f941ff9，用户在v09整体方案与v10核心补充交付后的最新消息",
+  "confirmed_designs": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+      "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+      "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+    }
+  ],
+  "scope": "按外层既定流程启动：A整体粗模→首次粗模审阅→B隔离精建与C检查装配。已有设计确认不重复询问。",
+  "chat_coordination": "沿用户既定包含独立聊天的A/B/C制作计划启动，按阶段创建和协调对应角色。",
+  "excluded": "不改Godot、一号游戏或内部布局，不恢复v08。"
+}

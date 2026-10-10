@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "checks": {
+    "structural": true,
+    "export_roundtrip": true,
+    "checkpoint_reopen": true,
+    "render_01_exterior": true,
+    "render_02_top": true,
+    "render_03_rear": true,
+    "render_04_mission": true,
+    "render_05_entry": true,
+    "render_06_hangar": true,
+    "render_07_walk": true,
+    "render_08_core": true,
+    "render_09_intel": true,
+    "link_../backups/reference/body_full.png": true,
+    "link_../models/checkpoints/mantis_lux_blockout_review.blend": true,
+    "link_../exports/mantis_lux_blockout.glb": true,
+    "link_../reports/delivery.md": true,
+    "visual_record": true,
+    "user_pending": true
+  }
+}

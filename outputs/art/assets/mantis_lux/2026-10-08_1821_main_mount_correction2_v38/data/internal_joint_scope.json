@@ -1,0 +1,2930 @@
+{
+  "status": "complete_numeric_internal_scope",
+  "all_pairs": 231,
+  "pair_proofs": [
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.foundation"
+      ],
+      "kind": "declared_boundary_interface",
+      "region": "Z80.5 actual plateau intersect lower ring, not whole ring",
+      "proof": "Non-overlapping Z interiors or complementary radial-section interiors; contact surfaces only at specified interface. Full actual contact area remains required."
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.bearing_inlay"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 3.5
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.bearing"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 2.5
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B21.laser.support.yaw_bridge"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 4.0
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.yoke.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 7.0
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.yoke.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 7.0
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.optical_hull"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 8.0
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.rear_collar"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 9.023595410252554
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.muzzle_armor"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 9.0
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.focus_bezel"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 15.0
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.focus_outer"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 21.0
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.focus_red"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 26.0
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 31.5
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 36.5
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 81.20291827518383
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 21.49999818721399
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 21.49999818721399
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 25.499986857184467
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 25.49999433997887
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 17.5
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 17.5
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.bearing_inlay"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 1.0
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.bearing"
+      ],
+      "kind": "declared_boundary_interface",
+      "region": "Z83 lower bearing annulus",
+      "proof": "Non-overlapping Z interiors or complementary radial-section interiors; contact surfaces only at specified interface. Full actual contact area remains required."
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B21.laser.support.yaw_bridge"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 1.5
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.yoke.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 4.5
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.yoke.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 4.5
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.optical_hull"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 5.5
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.rear_collar"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 6.523595410252554
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.muzzle_armor"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 6.5
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.focus_bezel"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 12.5
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.focus_outer"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 18.5
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.focus_red"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 23.5
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 29.0
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 34.0
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 78.70291827518383
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 18.99999818721399
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 18.99999818721399
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 22.999986857184467
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 22.99999433997887
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 15.0
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 15.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.bearing"
+      ],
+      "kind": "declared_boundary_interface",
+      "region": "Z84 r33..35 floor and actual64gon r33 wall Z84..84.5; complementary hidden surface only",
+      "proof": "Non-overlapping Z interiors or complementary radial-section interiors; contact surfaces only at specified interface. Full actual contact area remains required."
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B21.laser.support.yaw_bridge"
+      ],
+      "kind": "declared_boundary_interface",
+      "region": "Z84.5 actual bronze top intersect rotated ellipse",
+      "proof": "Non-overlapping Z interiors or complementary radial-section interiors; contact surfaces only at specified interface. Full actual contact area remains required."
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.yoke.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 3.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.yoke.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 3.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.optical_hull"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 4.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.rear_collar"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 5.023595410252554
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.muzzle_armor"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 5.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.focus_bezel"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 11.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.focus_outer"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 17.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.focus_red"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 22.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 27.5
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 32.5
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 77.20291827518383
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 17.49999818721399
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 17.49999818721399
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 21.499986857184467
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 21.49999433997887
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 13.5
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 13.5
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B21.laser.support.yaw_bridge"
+      ],
+      "kind": "declared_boundary_interface",
+      "region": "Z84.5 actual titanium top intersect rotated ellipse",
+      "proof": "Non-overlapping Z interiors or complementary radial-section interiors; contact surfaces only at specified interface. Full actual contact area remains required."
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.yoke.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 3.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.yoke.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 3.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.optical_hull"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 4.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.rear_collar"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 5.023595410252554
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.muzzle_armor"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 5.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.focus_bezel"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 11.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.focus_outer"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 17.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.focus_red"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 22.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 27.5
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 32.5
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 77.20291827518383
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 17.49999818721399
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 17.49999818721399
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 21.499986857184467
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 21.49999433997887
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 13.5
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 13.5
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.yoke.-1"
+      ],
+      "kind": "declared_boundary_interface",
+      "region": "Z87.5 X[-48, -60] Y[-799,-779] full240m2 rectangle",
+      "proof": "Non-overlapping Z interiors or complementary radial-section interiors; contact surfaces only at specified interface. Full actual contact area remains required."
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.yoke.1"
+      ],
+      "kind": "declared_boundary_interface",
+      "region": "Z87.5 X[48, 60] Y[-799,-779] full240m2 rectangle",
+      "proof": "Non-overlapping Z interiors or complementary radial-section interiors; contact surfaces only at specified interface. Full actual contact area remains required."
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.optical_hull"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 1.0
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.rear_collar"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 2.023595410252554
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.muzzle_armor"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 2.0
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.focus_bezel"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 8.0
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.focus_outer"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 14.0
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.focus_red"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 19.0
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 24.5
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 29.5
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 74.20291827518383
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 14.49999818721399
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 14.49999818721399
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 18.499986857184467
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 18.49999433997887
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 10.5
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 10.5
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.yoke.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 96.0
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.optical_hull"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 3.0
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.rear_collar"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 7.0
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.muzzle_armor"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 7.5
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.focus_bezel"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 13.5
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.focus_outer"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 19.5
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.focus_red"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 24.5
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 30.0
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 35.0
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 24.702918275183833
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 2.1999969482421875
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 110.20000076293945
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "finite_internal_joint",
+      "region": {
+        "pair": [
+          "B14.laser.trunnion.-1",
+          "B14.laser.yoke.-1"
+        ],
+        "signed_x_interval": [
+          48,
+          60
+        ],
+        "side": -1,
+        "radial_region": {
+          "center_yz": [
+            -752,
+            116
+          ],
+          "outer_radius": 10
+        },
+        "region_type": "bounded connector cylinder intersected with both actual closed solids",
+        "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+        "volume_rule": "only positive intersection volume inside this region may remain",
+        "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+        "raw_reference": {
+          "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+          "object": "B14.laser.trunnion.-1",
+          "translation": [
+            0,
+            -16,
+            -14
+          ]
+        },
+        "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+        "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+      },
+      "proof": "Any intersecting surface or volume is a subset of the actual shaft/trim solid; X bounds of the other part confine it to the declared slab for all pitch. Shaft/body both share identical pitch, so neutral classification is invariant. Shaft/yoke rotation preserves X and radial distance; mask follows shaft."
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 81.0
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "finite_internal_joint",
+      "region": {
+        "pair": [
+          "B14.laser.yoke.-1",
+          "B14.laser.yoke_trim.-1"
+        ],
+        "signed_x_interval": [
+          59.5,
+          60
+        ],
+        "side": -1,
+        "radial_region": {
+          "center_yz": [
+            -752,
+            116
+          ],
+          "outer_radius": 18
+        },
+        "region_type": "actual trim solid intersected with the yoke and finite X slab",
+        "surface_rule": "contact/embedded surface only in declared slab and actual trim boundary",
+        "volume_rule": "only intersection in declared slab, not the whole yoke or trim",
+        "raw_reference": {
+          "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+          "object": "B14.laser.yoke_trim.-1",
+          "translation": [
+            0,
+            -16,
+            -14
+          ]
+        },
+        "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+        "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+      },
+      "proof": "Any intersecting surface or volume is a subset of the actual shaft/trim solid; X bounds of the other part confine it to the declared slab for all pitch. Shaft/body both share identical pitch, so neutral classification is invariant. Shaft/yoke rotation preserves X and radial distance; mask follows shaft."
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 107.5
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.optical_hull"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 3.0
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.rear_collar"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 7.0
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.muzzle_armor"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 7.5
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.focus_bezel"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 13.5
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.focus_outer"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 19.5
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.focus_red"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 24.5
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 30.0
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 35.0
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 24.702918275183833
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 110.19999694824219
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 2.200000762939453
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 80.99999618530273
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "finite_internal_joint",
+      "region": {
+        "pair": [
+          "B14.laser.trunnion.1",
+          "B14.laser.yoke.1"
+        ],
+        "signed_x_interval": [
+          48,
+          60
+        ],
+        "side": 1,
+        "radial_region": {
+          "center_yz": [
+            -752,
+            116
+          ],
+          "outer_radius": 10
+        },
+        "region_type": "bounded connector cylinder intersected with both actual closed solids",
+        "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+        "volume_rule": "only positive intersection volume inside this region may remain",
+        "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+        "raw_reference": {
+          "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+          "object": "B14.laser.trunnion.1",
+          "translation": [
+            0,
+            -16,
+            -14
+          ]
+        },
+        "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+        "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+      },
+      "proof": "Any intersecting surface or volume is a subset of the actual shaft/trim solid; X bounds of the other part confine it to the declared slab for all pitch. Shaft/body both share identical pitch, so neutral classification is invariant. Shaft/yoke rotation preserves X and radial distance; mask follows shaft."
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 107.5
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "finite_internal_joint",
+      "region": {
+        "pair": [
+          "B14.laser.yoke.1",
+          "B14.laser.yoke_trim.1"
+        ],
+        "signed_x_interval": [
+          59.5,
+          60
+        ],
+        "side": 1,
+        "radial_region": {
+          "center_yz": [
+            -752,
+            116
+          ],
+          "outer_radius": 18
+        },
+        "region_type": "actual trim solid intersected with the yoke and finite X slab",
+        "surface_rule": "contact/embedded surface only in declared slab and actual trim boundary",
+        "volume_rule": "only intersection in declared slab, not the whole yoke or trim",
+        "raw_reference": {
+          "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+          "object": "B14.laser.yoke_trim.1",
+          "translation": [
+            0,
+            -16,
+            -14
+          ]
+        },
+        "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+        "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+      },
+      "proof": "Any intersecting surface or volume is a subset of the actual shaft/trim solid; X bounds of the other part confine it to the declared slab for all pitch. Shaft/body both share identical pitch, so neutral classification is invariant. Shaft/yoke rotation preserves X and radial distance; mask follows shaft."
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.rear_collar"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.muzzle_armor"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.focus_bezel"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.focus_outer"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.focus_red"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 17.199996948242188
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 17.200000762939453
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "finite_internal_joint",
+      "region": {
+        "pair": [
+          "B14.laser.trunnion.-1",
+          "B14.laser.optical_hull"
+        ],
+        "signed_x_interval": [
+          33,
+          45
+        ],
+        "side": -1,
+        "radial_region": {
+          "center_yz": [
+            -752,
+            116
+          ],
+          "outer_radius": 10
+        },
+        "region_type": "bounded connector cylinder intersected with both actual closed solids",
+        "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+        "volume_rule": "only positive intersection volume inside this region may remain",
+        "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+        "raw_reference": {
+          "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+          "object": "B14.laser.trunnion.-1",
+          "translation": [
+            0,
+            -16,
+            -14
+          ]
+        },
+        "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+        "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+      },
+      "proof": "Any intersecting surface or volume is a subset of the actual shaft/trim solid; X bounds of the other part confine it to the declared slab for all pitch. Shaft/body both share identical pitch, so neutral classification is invariant. Shaft/yoke rotation preserves X and radial distance; mask follows shaft."
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "finite_internal_joint",
+      "region": {
+        "pair": [
+          "B14.laser.trunnion.1",
+          "B14.laser.optical_hull"
+        ],
+        "signed_x_interval": [
+          33,
+          45
+        ],
+        "side": 1,
+        "radial_region": {
+          "center_yz": [
+            -752,
+            116
+          ],
+          "outer_radius": 10
+        },
+        "region_type": "bounded connector cylinder intersected with both actual closed solids",
+        "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+        "volume_rule": "only positive intersection volume inside this region may remain",
+        "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+        "raw_reference": {
+          "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+          "object": "B14.laser.trunnion.1",
+          "translation": [
+            0,
+            -16,
+            -14
+          ]
+        },
+        "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+        "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+      },
+      "proof": "Any intersecting surface or volume is a subset of the actual shaft/trim solid; X bounds of the other part confine it to the declared slab for all pitch. Shaft/body both share identical pitch, so neutral classification is invariant. Shaft/yoke rotation preserves X and radial distance; mask follows shaft."
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 14.5
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 14.5
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.muzzle_armor"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.focus_bezel"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.focus_outer"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.focus_red"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 21.199996948242188
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 21.200000762939453
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "finite_internal_joint",
+      "region": {
+        "pair": [
+          "B14.laser.trunnion.-1",
+          "B14.laser.rear_collar"
+        ],
+        "signed_x_interval": [
+          33,
+          41
+        ],
+        "side": -1,
+        "radial_region": {
+          "center_yz": [
+            -752,
+            116
+          ],
+          "outer_radius": 10
+        },
+        "region_type": "bounded connector cylinder intersected with both actual closed solids",
+        "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+        "volume_rule": "only positive intersection volume inside this region may remain",
+        "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+        "raw_reference": {
+          "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+          "object": "B14.laser.trunnion.-1",
+          "translation": [
+            0,
+            -16,
+            -14
+          ]
+        },
+        "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+        "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+      },
+      "proof": "Any intersecting surface or volume is a subset of the actual shaft/trim solid; X bounds of the other part confine it to the declared slab for all pitch. Shaft/body both share identical pitch, so neutral classification is invariant. Shaft/yoke rotation preserves X and radial distance; mask follows shaft."
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "finite_internal_joint",
+      "region": {
+        "pair": [
+          "B14.laser.trunnion.1",
+          "B14.laser.rear_collar"
+        ],
+        "signed_x_interval": [
+          33,
+          41
+        ],
+        "side": 1,
+        "radial_region": {
+          "center_yz": [
+            -752,
+            116
+          ],
+          "outer_radius": 10
+        },
+        "region_type": "bounded connector cylinder intersected with both actual closed solids",
+        "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+        "volume_rule": "only positive intersection volume inside this region may remain",
+        "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+        "raw_reference": {
+          "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+          "object": "B14.laser.trunnion.1",
+          "translation": [
+            0,
+            -16,
+            -14
+          ]
+        },
+        "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+        "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+      },
+      "proof": "Any intersecting surface or volume is a subset of the actual shaft/trim solid; X bounds of the other part confine it to the declared slab for all pitch. Shaft/body both share identical pitch, so neutral classification is invariant. Shaft/yoke rotation preserves X and radial distance; mask follows shaft."
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 18.5
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 18.5
+    },
+    {
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.focus_bezel"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.focus_outer"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.focus_red"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 21.699996948242188
+    },
+    {
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 21.700000762939453
+    },
+    {
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_same_rigid_frame",
+      "axis": 1,
+      "minimum_gap": 86.0,
+      "proof": "Both actual parents pitch; entire neutral AABBs remain disjoint under identical yaw/pitch rigid map."
+    },
+    {
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_same_rigid_frame",
+      "axis": 1,
+      "minimum_gap": 86.0,
+      "proof": "Both actual parents pitch; entire neutral AABBs remain disjoint under identical yaw/pitch rigid map."
+    },
+    {
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 19.0
+    },
+    {
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 19.0
+    },
+    {
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.focus_outer"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.focus_red"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 27.699996948242188
+    },
+    {
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 27.700000762939453
+    },
+    {
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_same_rigid_frame",
+      "axis": 1,
+      "minimum_gap": 99.0,
+      "proof": "Both actual parents pitch; entire neutral AABBs remain disjoint under identical yaw/pitch rigid map."
+    },
+    {
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_same_rigid_frame",
+      "axis": 1,
+      "minimum_gap": 99.0,
+      "proof": "Both actual parents pitch; entire neutral AABBs remain disjoint under identical yaw/pitch rigid map."
+    },
+    {
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 25.0
+    },
+    {
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 25.0
+    },
+    {
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.focus_red"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 33.69999694824219
+    },
+    {
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 33.70000076293945
+    },
+    {
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 4.499996185302734
+    },
+    {
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 4.5
+    },
+    {
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 31.0
+    },
+    {
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 31.0
+    },
+    {
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 38.69999694824219
+    },
+    {
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 38.70000076293945
+    },
+    {
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 9.499996185302734
+    },
+    {
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 9.5
+    },
+    {
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 36.0
+    },
+    {
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 36.0
+    },
+    {
+      "pair": [
+        "B14.laser.recessed_lens",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.recessed_lens",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.recessed_lens",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 44.19999694824219
+    },
+    {
+      "pair": [
+        "B14.laser.recessed_lens",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 44.20000076293945
+    },
+    {
+      "pair": [
+        "B14.laser.recessed_lens",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 14.999996185302734
+    },
+    {
+      "pair": [
+        "B14.laser.recessed_lens",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 15.0
+    },
+    {
+      "pair": [
+        "B14.laser.recessed_lens",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 41.5
+    },
+    {
+      "pair": [
+        "B14.laser.recessed_lens",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 41.5
+    },
+    {
+      "pair": [
+        "B14.laser.inner_optic",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "protected_internal_relation",
+      "proof": "Exact unchanged local meshes and shared rigid transform preserve source body-body relation; no new overlap exemption."
+    },
+    {
+      "pair": [
+        "B14.laser.inner_optic",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 49.19999694824219
+    },
+    {
+      "pair": [
+        "B14.laser.inner_optic",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 49.20000076293945
+    },
+    {
+      "pair": [
+        "B14.laser.inner_optic",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 19.999996185302734
+    },
+    {
+      "pair": [
+        "B14.laser.inner_optic",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 20.0
+    },
+    {
+      "pair": [
+        "B14.laser.inner_optic",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 46.5
+    },
+    {
+      "pair": [
+        "B14.laser.inner_optic",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 46.5
+    },
+    {
+      "pair": [
+        "B14.laser.dorsal_cap",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 31.702916462397837
+    },
+    {
+      "pair": [
+        "B14.laser.dorsal_cap",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 31.702916462397837
+    },
+    {
+      "pair": [
+        "B14.laser.dorsal_cap",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 35.70291827518383
+    },
+    {
+      "pair": [
+        "B14.laser.dorsal_cap",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 35.70291827518383
+    },
+    {
+      "pair": [
+        "B14.laser.dorsal_cap",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 27.702918275183833
+    },
+    {
+      "pair": [
+        "B14.laser.dorsal_cap",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "Z",
+      "minimum_gap": 27.702918275183833
+    },
+    {
+      "pair": [
+        "B14.laser.axle_cap.-1",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 124.39999771118164
+    },
+    {
+      "pair": [
+        "B14.laser.axle_cap.-1",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "finite_internal_joint",
+      "region": {
+        "pair": [
+          "B14.laser.trunnion.-1",
+          "B14.laser.axle_cap.-1"
+        ],
+        "signed_x_interval": [
+          62.2,
+          64
+        ],
+        "side": -1,
+        "radial_region": {
+          "center_yz": [
+            -752,
+            116
+          ],
+          "outer_radius": 10
+        },
+        "region_type": "bounded connector cylinder intersected with both actual closed solids",
+        "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+        "volume_rule": "only positive intersection volume inside this region may remain",
+        "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+        "raw_reference": {
+          "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+          "object": "B14.laser.trunnion.-1",
+          "translation": [
+            0,
+            -16,
+            -14
+          ]
+        },
+        "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+        "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+      },
+      "proof": "Any intersecting surface or volume is a subset of the actual shaft/trim solid; X bounds of the other part confine it to the declared slab for all pitch. Shaft/body both share identical pitch, so neutral classification is invariant. Shaft/yoke rotation preserves X and radial distance; mask follows shaft."
+    },
+    {
+      "pair": [
+        "B14.laser.axle_cap.-1",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 95.19999694824219
+    },
+    {
+      "pair": [
+        "B14.laser.axle_cap.-1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 0.1999969482421875
+    },
+    {
+      "pair": [
+        "B14.laser.axle_cap.-1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 121.69999694824219
+    },
+    {
+      "pair": [
+        "B14.laser.axle_cap.1",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 95.19999694824219
+    },
+    {
+      "pair": [
+        "B14.laser.axle_cap.1",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "finite_internal_joint",
+      "region": {
+        "pair": [
+          "B14.laser.trunnion.1",
+          "B14.laser.axle_cap.1"
+        ],
+        "signed_x_interval": [
+          62.2,
+          64
+        ],
+        "side": 1,
+        "radial_region": {
+          "center_yz": [
+            -752,
+            116
+          ],
+          "outer_radius": 10
+        },
+        "region_type": "bounded connector cylinder intersected with both actual closed solids",
+        "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+        "volume_rule": "only positive intersection volume inside this region may remain",
+        "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+        "raw_reference": {
+          "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+          "object": "B14.laser.trunnion.1",
+          "translation": [
+            0,
+            -16,
+            -14
+          ]
+        },
+        "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+        "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+      },
+      "proof": "Any intersecting surface or volume is a subset of the actual shaft/trim solid; X bounds of the other part confine it to the declared slab for all pitch. Shaft/body both share identical pitch, so neutral classification is invariant. Shaft/yoke rotation preserves X and radial distance; mask follows shaft."
+    },
+    {
+      "pair": [
+        "B14.laser.axle_cap.1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 121.70000076293945
+    },
+    {
+      "pair": [
+        "B14.laser.axle_cap.1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 0.20000076293945312
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 65.99999618530273
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_full_radial_volumes",
+      "minimum_gap": 0.08778978043796748,
+      "proof": "All64-gon inner chord radii >=r_min*cos(pi/64); all shaft points within r_max for continuous pitch."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 92.49999618530273
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 92.5
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_full_radial_volumes",
+      "minimum_gap": 0.08779612404082471,
+      "proof": "All64-gon inner chord radii >=r_min*cos(pi/64); all shaft points within r_max for continuous pitch."
+    },
+    {
+      "pair": [
+        "B14.laser.yoke_trim.-1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "axis": "X in shared yaw frame",
+      "minimum_gap": 119.0
+    }
+  ],
+  "unresolved": [],
+  "licenses": [
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.optical_hull"
+      ],
+      "signed_x_interval": [
+        33,
+        45
+      ],
+      "side": -1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.trunnion.-1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.rear_collar"
+      ],
+      "signed_x_interval": [
+        33,
+        41
+      ],
+      "side": -1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.trunnion.-1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.yoke.-1"
+      ],
+      "signed_x_interval": [
+        48,
+        60
+      ],
+      "side": -1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.trunnion.-1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.axle_cap.-1"
+      ],
+      "signed_x_interval": [
+        62.2,
+        64
+      ],
+      "side": -1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.trunnion.-1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "signed_x_interval": [
+        59.5,
+        60
+      ],
+      "side": -1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 18
+      },
+      "region_type": "actual trim solid intersected with the yoke and finite X slab",
+      "surface_rule": "contact/embedded surface only in declared slab and actual trim boundary",
+      "volume_rule": "only intersection in declared slab, not the whole yoke or trim",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.yoke_trim.-1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.optical_hull"
+      ],
+      "signed_x_interval": [
+        33,
+        45
+      ],
+      "side": 1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.trunnion.1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.rear_collar"
+      ],
+      "signed_x_interval": [
+        33,
+        41
+      ],
+      "side": 1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.trunnion.1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.yoke.1"
+      ],
+      "signed_x_interval": [
+        48,
+        60
+      ],
+      "side": 1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.trunnion.1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.axle_cap.1"
+      ],
+      "signed_x_interval": [
+        62.2,
+        64
+      ],
+      "side": 1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.trunnion.1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "signed_x_interval": [
+        59.5,
+        60
+      ],
+      "side": 1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 18
+      },
+      "region_type": "actual trim solid intersected with the yoke and finite X slab",
+      "surface_rule": "contact/embedded surface only in declared slab and actual trim boundary",
+      "volume_rule": "only intersection in declared slab, not the whole yoke or trim",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.yoke_trim.1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    }
+  ],
+  "full_scalar_bounds": {
+    "B14.laser.fitted_plinth": {
+      "x": [
+        -66.0,
+        66.0
+      ],
+      "z_all_pitch": [
+        46.75725742561559,
+        80.5
+      ]
+    },
+    "B14.laser.foundation": {
+      "x": [
+        -36.0,
+        36.0
+      ],
+      "z_all_pitch": [
+        80.5,
+        83.0
+      ]
+    },
+    "B14.laser.bearing_inlay": {
+      "x": [
+        -35.0,
+        35.0
+      ],
+      "z_all_pitch": [
+        84.0,
+        84.5
+      ]
+    },
+    "B14.laser.bearing": {
+      "x": [
+        -35.0,
+        35.0
+      ],
+      "z_all_pitch": [
+        83.0,
+        84.5
+      ]
+    },
+    "B21.laser.support.yaw_bridge": {
+      "x": [
+        -64.0,
+        64.0
+      ],
+      "z_all_pitch": [
+        84.5,
+        87.5
+      ]
+    },
+    "B14.laser.yoke.-1": {
+      "x": [
+        -60.0,
+        -48.0
+      ],
+      "z_all_pitch": [
+        87.5,
+        137.0
+      ]
+    },
+    "B14.laser.yoke.1": {
+      "x": [
+        48.0,
+        60.0
+      ],
+      "z_all_pitch": [
+        87.5,
+        137.0
+      ]
+    },
+    "B14.laser.optical_hull": {
+      "x": [
+        -45.0,
+        45.0
+      ],
+      "z_all_pitch": [
+        88.5,
+        196.7582574193455
+      ]
+    },
+    "B14.laser.rear_collar": {
+      "x": [
+        -41.0,
+        41.0
+      ],
+      "z_all_pitch": [
+        89.52359541025255,
+        170.33231082882452
+      ]
+    },
+    "B14.laser.muzzle_armor": {
+      "x": [
+        -40.5,
+        40.5
+      ],
+      "z_all_pitch": [
+        89.5,
+        206.20354417195824
+      ]
+    },
+    "B14.laser.focus_bezel": {
+      "x": [
+        -34.5,
+        34.5
+      ],
+      "z_all_pitch": [
+        95.5,
+        202.27548916387116
+      ]
+    },
+    "B14.laser.focus_outer": {
+      "x": [
+        -28.5,
+        28.5
+      ],
+      "z_all_pitch": [
+        101.5,
+        196.63733343915567
+      ]
+    },
+    "B14.laser.focus_red": {
+      "x": [
+        -23.5,
+        23.5
+      ],
+      "z_all_pitch": [
+        106.5,
+        188.1766487586438
+      ]
+    },
+    "B14.laser.recessed_lens": {
+      "x": [
+        -18.0,
+        18.0
+      ],
+      "z_all_pitch": [
+        112.0,
+        179.58813791106462
+      ]
+    },
+    "B14.laser.inner_optic": {
+      "x": [
+        -13.0,
+        13.0
+      ],
+      "z_all_pitch": [
+        117.0,
+        175.23169495046074
+      ]
+    },
+    "B14.laser.dorsal_cap": {
+      "x": [
+        -31.0,
+        31.0
+      ],
+      "z_all_pitch": [
+        161.70291827518383,
+        201.19416600226305
+      ]
+    },
+    "B14.laser.axle_cap.-1": {
+      "x": [
+        -66.0,
+        -62.19999694824219
+      ],
+      "z_all_pitch": [
+        101.99999818721399,
+        130.000001812786
+      ]
+    },
+    "B14.laser.axle_cap.1": {
+      "x": [
+        62.20000076293945,
+        66.0
+      ],
+      "z_all_pitch": [
+        101.99999818721399,
+        130.000001812786
+      ]
+    },
+    "B14.laser.trunnion.-1": {
+      "x": [
+        -64.0,
+        -32.999996185302734
+      ],
+      "z_all_pitch": [
+        105.99998685718447,
+        126.0
+      ]
+    },
+    "B14.laser.trunnion.1": {
+      "x": [
+        33.0,
+        64.0
+      ],
+      "z_all_pitch": [
+        105.99999433997887,
+        126.0
+      ]
+    },
+    "B14.laser.yoke_trim.-1": {
+      "x": [
+        -62.0,
+        -59.5
+      ],
+      "z_all_pitch": [
+        98.0,
+        134.0
+      ]
+    },
+    "B14.laser.yoke_trim.1": {
+      "x": [
+        59.5,
+        62.0
+      ],
+      "z_all_pitch": [
+        98.0,
+        134.0
+      ]
+    }
+  },
+  "limits": [
+    "Frozen numeric surfaces, not realized float32 topology",
+    "Actual model must independently verify each bound, source identity, closedness, self-intersection and finite-joint masks",
+    "Contact existence/area and visible structure require actual checking/rendering; no model or acceptance claimed"
+  ],
+  "motion": "all yaw[-25,25],pitch[0,20];13 actual pitch children,5 other yaw supports,4fixed supports"
+}

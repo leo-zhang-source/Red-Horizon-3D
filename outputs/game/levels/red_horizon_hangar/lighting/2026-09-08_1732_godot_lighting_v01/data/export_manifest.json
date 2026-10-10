@@ -1,0 +1,517 @@
+{
+  "source_blend": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/worlds/red_horizon_hangar/2026-09-08_1612_mechanical_articulation_v08/models/Red_Horizon_ARES07_Aircraft_v08.blend",
+  "output_glb": "/Users/leozhang/Desktop/red horizon 3D/outputs/game/levels/red_horizon_hangar/lighting/2026-09-08_1732_godot_lighting_v01/godot_project/assets/Red_Horizon_ARES07_Godot_v01.glb",
+  "mesh_object_count": 2259,
+  "source_light_count_removed": 14,
+  "source_camera_count_removed": 21,
+  "material_count": 39,
+  "materials": [
+    {
+      "name": "Aircraft | cockpit interior",
+      "base_color": [
+        0.12,
+        0.135,
+        0.13,
+        1.0
+      ],
+      "metallic": 0.05,
+      "roughness": 0.85,
+      "source": "principled_default",
+      "glass_override": false
+    },
+    {
+      "name": "Aircraft | dark engine gunmetal — v08 aircraft",
+      "base_color": [
+        0.042,
+        0.052,
+        0.06,
+        1.0
+      ],
+      "metallic": 0.8,
+      "roughness": 0.5,
+      "source": "linked_color_ramp_midpoint",
+      "glass_override": false
+    },
+    {
+      "name": "Aircraft | dim cockpit display",
+      "base_color": [
+        0.045,
+        0.19,
+        0.2,
+        1.0
+      ],
+      "metallic": 0.1,
+      "roughness": 0.4,
+      "source": "principled_default",
+      "glass_override": false
+    },
+    {
+      "name": "Aircraft | load-bearing gunmetal",
+      "base_color": [
+        0.105,
+        0.132,
+        0.139,
+        1.0
+      ],
+      "metallic": 0.7,
+      "roughness": 0.39,
+      "source": "principled_default",
+      "glass_override": false
+    },
+    {
+      "name": "Aircraft | load-bearing gunmetal — v08 aircraft",
+      "base_color": [
+        0.105,
+        0.132,
+        0.139,
+        1.0
+      ],
+      "metallic": 0.82,
+      "roughness": 0.325,
+      "source": "principled_default",
+      "glass_override": false
+    },
+    {
+      "name": "Aircraft | main oxblood armor — v08 aircraft",
+      "base_color": [
+        0.27,
+        0.065,
+        0.037,
+        1.0
+      ],
+      "metallic": 0.7,
+      "roughness": 0.5,
+      "source": "linked_color_ramp_midpoint",
+      "glass_override": false
+    },
+    {
+      "name": "Aircraft | removable muted copper panels — v08 aircraft",
+      "base_color": [
+        0.29,
+        0.1,
+        0.058,
+        1.0
+      ],
+      "metallic": 0.73,
+      "roughness": 0.375,
+      "source": "principled_default",
+      "glass_override": false
+    },
+    {
+      "name": "Aircraft | rubber seals and recesses",
+      "base_color": [
+        0.014,
+        0.021,
+        0.024,
+        1.0
+      ],
+      "metallic": 0.12,
+      "roughness": 0.77,
+      "source": "principled_default",
+      "glass_override": false
+    },
+    {
+      "name": "Aircraft | secondary burnt umber armor — v08 aircraft",
+      "base_color": [
+        0.145,
+        0.042,
+        0.026,
+        1.0
+      ],
+      "metallic": 0.68,
+      "roughness": 0.435,
+      "source": "principled_default",
+      "glass_override": false
+    },
+    {
+      "name": "Aircraft | worn machined rims",
+      "base_color": [
+        0.24,
+        0.28,
+        0.285,
+        1.0
+      ],
+      "metallic": 0.72,
+      "roughness": 0.34,
+      "source": "principled_default",
+      "glass_override": false
+    },
+    {
+      "name": "Aircraft | worn machined rims — v08 aircraft",
+      "base_color": [
+        0.24,
+        0.28,
+        0.285,
+        1.0
+      ],
+      "metallic": 0.87,
+      "roughness": 0.27,
+      "source": "principled_default",
+      "glass_override": false
+    },
+    {
+      "name": "Armor | oxidised oxblood",
+      "base_color": [
+        0.22275,
+        0.05362,
+        0.03052,
+        1.0
+      ],
+      "metallic": 0.65,
+      "roughness": 0.65,
+      "source": "linked_color_ramp_midpoint",
+      "glass_override": false
+    },
+    {
+      "name": "Damage | light contact oxidation",
+      "base_color": [
+        0.195,
+        0.115,
+        0.0755,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "source": "linked_color_ramp_midpoint",
+      "glass_override": false
+    },
+    {
+      "name": "Damage | localized fracture rust",
+      "base_color": [
+        0.185,
+        0.105,
+        0.068,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "source": "linked_color_ramp_midpoint",
+      "glass_override": false
+    },
+    {
+      "name": "Damage | rusted copper",
+      "base_color": [
+        0.18975,
+        0.0825,
+        0.03878,
+        1.0
+      ],
+      "metallic": 0.5,
+      "roughness": 0.8,
+      "source": "linked_color_ramp_midpoint",
+      "glass_override": false
+    },
+    {
+      "name": "Door | oxidised oxblood",
+      "base_color": [
+        0.27,
+        0.065,
+        0.037,
+        1.0
+      ],
+      "metallic": 0.6,
+      "roughness": 0.5,
+      "source": "linked_color_ramp_midpoint",
+      "glass_override": false
+    },
+    {
+      "name": "Floor | dried hydraulic oil",
+      "base_color": [
+        0.0325,
+        0.023,
+        0.0165,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "source": "linked_color_ramp_midpoint",
+      "glass_override": false
+    },
+    {
+      "name": "Floor | stained concrete",
+      "base_color": [
+        0.103,
+        0.114,
+        0.1055,
+        1.0
+      ],
+      "metallic": 0.12,
+      "roughness": 0.9,
+      "source": "linked_color_ramp_midpoint",
+      "glass_override": false
+    },
+    {
+      "name": "Glass | cockpit blue black",
+      "base_color": [
+        0.035,
+        0.12,
+        0.18,
+        0.32
+      ],
+      "metallic": 0.0,
+      "roughness": 0.18,
+      "source": "principled_default",
+      "glass_override": true
+    },
+    {
+      "name": "Glass | control room",
+      "base_color": [
+        0.035,
+        0.12,
+        0.18,
+        0.32
+      ],
+      "metallic": 0.0,
+      "roughness": 0.18,
+      "source": "principled_default",
+      "glass_override": true
+    },
+    {
+      "name": "Light | emergency cyan",
+      "base_color": [
+        0.15,
+        0.8,
+        0.9,
+        1.0
+      ],
+      "metallic": 0.1,
+      "roughness": 0.4,
+      "source": "principled_default",
+      "glass_override": false
+    },
+    {
+      "name": "Light | service sodium",
+      "base_color": [
+        1.0,
+        0.53,
+        0.19,
+        1.0
+      ],
+      "metallic": 0.1,
+      "roughness": 0.4,
+      "source": "principled_default",
+      "glass_override": false
+    },
+    {
+      "name": "Markings | aged ivory",
+      "base_color": [
+        0.63,
+        0.65,
+        0.56,
+        1.0
+      ],
+      "metallic": 0.15,
+      "roughness": 0.75,
+      "source": "principled_default",
+      "glass_override": false
+    },
+    {
+      "name": "Markings | faded safety ochre",
+      "base_color": [
+        0.5775,
+        0.35475,
+        0.07837,
+        1.0
+      ],
+      "metallic": 0.2,
+      "roughness": 0.7,
+      "source": "linked_color_ramp_midpoint",
+      "glass_override": false
+    },
+    {
+      "name": "Markings | safety ochre floor",
+      "base_color": [
+        0.7,
+        0.43,
+        0.095,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "source": "linked_color_ramp_midpoint",
+      "glass_override": false
+    },
+    {
+      "name": "Mars | basalt outcrop",
+      "base_color": [
+        0.132,
+        0.06105,
+        0.03548,
+        1.0
+      ],
+      "metallic": 0.05,
+      "roughness": 0.9,
+      "source": "linked_color_ramp_midpoint",
+      "glass_override": false
+    },
+    {
+      "name": "Mars | iron oxide dust",
+      "base_color": [
+        0.2475,
+        0.08662,
+        0.04042,
+        1.0
+      ],
+      "metallic": 0.05,
+      "roughness": 0.95,
+      "source": "linked_color_ramp_midpoint",
+      "glass_override": false
+    },
+    {
+      "name": "Mechanisms | carbon black",
+      "base_color": [
+        0.027,
+        0.036,
+        0.042,
+        1.0
+      ],
+      "metallic": 0.55,
+      "roughness": 0.7,
+      "source": "principled_default",
+      "glass_override": false
+    },
+    {
+      "name": "Metal | aged graphite",
+      "base_color": [
+        0.09488,
+        0.11963,
+        0.132,
+        1.0
+      ],
+      "metallic": 0.72,
+      "roughness": 0.65,
+      "source": "linked_color_ramp_midpoint",
+      "glass_override": false
+    },
+    {
+      "name": "Metal | exposed edges",
+      "base_color": [
+        0.26,
+        0.29,
+        0.29,
+        1.0
+      ],
+      "metallic": 0.8,
+      "roughness": 0.48,
+      "source": "principled_default",
+      "glass_override": false
+    },
+    {
+      "name": "Metal | exposed edges — v08 aircraft",
+      "base_color": [
+        0.26,
+        0.29,
+        0.29,
+        1.0
+      ],
+      "metallic": 0.85,
+      "roughness": 0.285,
+      "source": "principled_default",
+      "glass_override": false
+    },
+    {
+      "name": "Paint | safety ochre metal",
+      "base_color": [
+        0.7,
+        0.43,
+        0.095,
+        1.0
+      ],
+      "metallic": 0.06,
+      "roughness": 0.5,
+      "source": "linked_color_ramp_midpoint",
+      "glass_override": false
+    },
+    {
+      "name": "Robot | cast bearing housings",
+      "base_color": [
+        0.105,
+        0.132,
+        0.139,
+        1.0
+      ],
+      "metallic": 0.8,
+      "roughness": 0.325,
+      "source": "principled_default",
+      "glass_override": false
+    },
+    {
+      "name": "Robot | enamel over industrial steel",
+      "base_color": [
+        0.7,
+        0.43,
+        0.095,
+        1.0
+      ],
+      "metallic": 0.36,
+      "roughness": 0.5,
+      "source": "linked_color_ramp_midpoint",
+      "glass_override": false
+    },
+    {
+      "name": "Robot | hydraulic rod steel",
+      "base_color": [
+        0.26,
+        0.29,
+        0.29,
+        1.0
+      ],
+      "metallic": 0.88,
+      "roughness": 0.22,
+      "source": "principled_default",
+      "glass_override": false
+    },
+    {
+      "name": "Robot | machined steel",
+      "base_color": [
+        0.24,
+        0.28,
+        0.285,
+        1.0
+      ],
+      "metallic": 0.86,
+      "roughness": 0.275,
+      "source": "principled_default",
+      "glass_override": false
+    },
+    {
+      "name": "Rubber | cracked tyre",
+      "base_color": [
+        0.018,
+        0.022,
+        0.024,
+        1.0
+      ],
+      "metallic": 0.01,
+      "roughness": 0.5,
+      "source": "linked_color_ramp_midpoint",
+      "glass_override": false
+    },
+    {
+      "name": "Screen | standby phosphor",
+      "base_color": [
+        0.1,
+        0.6,
+        0.57,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "source": "principled_default",
+      "glass_override": false
+    },
+    {
+      "name": "Wall | dusty grey alloy",
+      "base_color": [
+        0.19387,
+        0.20212,
+        0.18975,
+        1.0
+      ],
+      "metallic": 0.45,
+      "roughness": 0.82,
+      "source": "linked_color_ramp_midpoint",
+      "glass_override": false
+    }
+  ]
+}

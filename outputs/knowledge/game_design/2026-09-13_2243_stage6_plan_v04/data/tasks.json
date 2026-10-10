@@ -1,0 +1,84 @@
+{
+  "stage": 6,
+  "status": "planned_not_implemented",
+  "plan": "reports/plan.md",
+  "milestones": [
+    {
+      "id": "M0",
+      "title": "工程基线与资产准备",
+      "status": "pending",
+      "depends_on": [],
+      "acceptance_ids": [
+        "A10"
+      ]
+    },
+    {
+      "id": "M1",
+      "title": "空间、镜头和移动",
+      "status": "pending",
+      "depends_on": [
+        "M0"
+      ],
+      "acceptance_ids": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "id": "M2",
+      "title": "主炮与敌机",
+      "status": "pending",
+      "depends_on": [
+        "M1"
+      ],
+      "acceptance_ids": [
+        "A3",
+        "A4"
+      ]
+    },
+    {
+      "id": "M3",
+      "title": "第一种敌方弹幕",
+      "status": "pending",
+      "depends_on": [
+        "M2"
+      ],
+      "acceptance_ids": [
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "id": "M4",
+      "title": "冲刺与完整单局",
+      "status": "pending",
+      "depends_on": [
+        "M3"
+      ],
+      "acceptance_ids": [
+        "A6",
+        "A7"
+      ]
+    },
+    {
+      "id": "M5",
+      "title": "综合试玩与交付",
+      "status": "pending",
+      "depends_on": [
+        "M4"
+      ],
+      "acceptance_ids": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10"
+      ]
+    }
+  ]
+}

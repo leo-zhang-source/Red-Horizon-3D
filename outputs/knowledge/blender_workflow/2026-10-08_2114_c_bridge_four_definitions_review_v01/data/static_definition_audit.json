@@ -1,0 +1,89 @@
+{
+  "mode": "read_only_definition_audit",
+  "handoff_path": "outputs/art/assets/mantis_lux/2026-10-08_2048_bridge_rule_precision_v46/data/fixed_handoff.json",
+  "handoff_sha256": "30e035cbd3175a176a57d9988683a80f4ca8933e60e922147bf1c1aa6a78c584",
+  "file_count": 17,
+  "input_count": 33,
+  "all_sha256_match": true,
+  "all_bytes_match": true,
+  "mismatches": [],
+  "schema_mode": "definition_only",
+  "schema_role_count": 15,
+  "role_names_unique": true,
+  "all_expected_roles": true,
+  "schema_tables": [
+    "parameter_chart",
+    "structural_node",
+    "h_triangle",
+    "side_chain",
+    "world_chart",
+    "completion_target",
+    "role_mapping",
+    "edge_classification_v2",
+    "geometry_error",
+    "storage_error",
+    "thickness_pair",
+    "volume_side_occupancy",
+    "physical_checks"
+  ],
+  "all_required_tables": true,
+  "all_records_null": true,
+  "frozen_diagonal": [
+    "r00",
+    "r11"
+  ],
+  "frozen_ear_key": [
+    "b.node_key",
+    "a.node_key",
+    "c.node_key",
+    "b.occurrence_key",
+    "a.occurrence_key",
+    "c.occurrence_key"
+  ],
+  "frozen_hole_bridge_key": [
+    "outer.node_key",
+    "hole.node_key",
+    "outer.occurrence_key",
+    "hole.occurrence_key"
+  ],
+  "frozen_fallbacks": [],
+  "side_join_requirements": [
+    "b_j=a_next",
+    "world_b_XY_j=world_a_XY_next"
+  ],
+  "side_z_equality_required": false,
+  "side_z_policy": "preserve_all_left_and_right_original_closed_endpoint_references",
+  "candidate_scope": {
+    "new_targets": "Q_only_W_and_W_plus_3",
+    "candidate_selection_replaced": "whole_L_and_bridge_plate_interface",
+    "supersedes": "B40_section3_original_or_minID_ideal_candidate_selection_in_this_scope_only",
+    "old_references": "unchanged_full_domains_including_T_outside_L",
+    "bridge_fill_from_H": false
+  },
+  "edge_classes": [
+    "protected_fold",
+    "protected_identity_interface",
+    "diagnostic_same_field",
+    "diagnostic_chart_line",
+    "candidate_only_tangent_discontinuity",
+    "storage_only_tangent_change"
+  ],
+  "error_limits_m": {
+    "geometry": "1/50000",
+    "storage64_plus_32": "1/12500",
+    "total": "1/10000",
+    "Eeval": null
+  },
+  "current_budget": {
+    "numeric": 0,
+    "model": 0,
+    "blender": 0,
+    "render": 0
+  },
+  "current_executions": {
+    "numeric_executions": 0,
+    "model_executions": 0,
+    "blender_executions": 0,
+    "render_executions": 0
+  }
+}

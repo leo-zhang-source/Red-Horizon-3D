@@ -1,0 +1,17 @@
+{
+  "task": "P08_SHIELD_LOCAL_BRIDGE_PROPOSAL",
+  "role": "B_SURFACE",
+  "status": "readonly_numeric_proposal_complete_pending_P_C",
+  "authoritative_version": "v3",
+  "authoritative_data": ["data/bridge_proposal_v3.json", "data/updated_proposal_final_v3.json", "data/bridge_check_v3.json", "data/metrics_sections_v3.json", "data/float32_audit.json", "data/final_validation.json"],
+  "superseded": "v1/v2 and nonfinal working aliases retained as history only; v2 float32 collapsed faces are not accepted",
+  "model_authorized": false,
+  "new_model_attempts": 0,
+  "remaining_final_correction": 1,
+  "program_checks": "numeric full-source, perimeter and protected-data checks complete; no actual Blender model verification",
+  "visual_review": "three final numeric 2D diagrams actually viewed; no original-light 3D visual validation",
+  "C": "pending independent fixed-package review",
+  "user_acceptance": "A0256 existing effect boundary inherited; proposed implementation pending P/C",
+  "known_limits": ["Highest-source overlay residual retained and bounded using full raw source family", "float32 arithmetic displacement explicitly retained, not exact double-boundary equality or expanded design authorization", "Actual topology, shared-vertex interfaces, twelve bearing contacts and original-light appearance require separate model task and independent C review"],
+  "next_action": "P registers package; C reviews frozen B26 feet and B27 v3 source bridge. Await separately frozen final-model contract; do not start modeling."
+}

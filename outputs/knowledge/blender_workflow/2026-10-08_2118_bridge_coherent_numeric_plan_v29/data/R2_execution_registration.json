@@ -1,0 +1,42 @@
+{
+  "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/data/registration_request.json",
+  "registration_sha256": "605884723e3f7ad99f191d8acd9b9bfc1f631c9810686f3e187ea39237da533f",
+  "R2_bindings": 380,
+  "R1_bindings_unchanged": 343,
+  "changed_scripts_read": [
+    "check_coherent.py",
+    "check_representation.py",
+    "completion_gates.py",
+    "prepare_r2_metadata.py",
+    "prepare_registration.py",
+    "revision_controls.py",
+    "run_bounded.py",
+    "set_containment.py",
+    "verify_registration.py",
+    "worker.py"
+  ],
+  "synthetic_controls": 58,
+  "limits_unchanged": true,
+  "scope": "one mathematical numeric construction and checks; no Blender/model/render",
+  "production_executions": 0,
+  "ready_for_exact_registration": true,
+  "task": "P29_BRIDGE_COHERENT_NUMERIC",
+  "authorized": true,
+  "authorized_by": "P",
+  "authorized_at": "2026-10-09T05:06:00.254463+00:00",
+  "argv": [
+    "/Library/Developer/CommandLineTools/usr/bin/python3",
+    "-B",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/run_bounded.py"
+  ],
+  "worker_argv": [
+    "/Library/Developer/CommandLineTools/usr/bin/python3",
+    "-B",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/worker.py"
+  ],
+  "requested_log": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/logs/10_single_numeric_execution.log",
+  "journal_timeout_seconds": 1775,
+  "numeric_budget": 1,
+  "model_budget": 0,
+  "automatic_retry": false
+}

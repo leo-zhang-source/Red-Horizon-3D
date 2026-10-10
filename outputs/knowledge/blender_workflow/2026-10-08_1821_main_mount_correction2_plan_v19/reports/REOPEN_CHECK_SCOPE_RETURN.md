@@ -1,0 +1,7 @@
+# P return: correct readonly extraction scope, preserve failed evidence
+
+B38 log08 actual reopening has60 checks:58pass,2fail. Failure is22-restoration inventory and resulting full external inventory: script used every v06 object absent from B24, yielding2674external meshes/186945triangles instead of1857/96573. Frozen B31 full_actual_geometry.json already explicitly identifies the22 restoration references:20ext.rcs items plus ext.repair_skin.lower/upper. This is a checker selection defect; it does not establish collision or full model validity.
+
+P authorizes B to prepare a new isolated readonly extraction script/output/registration ID correcting only restoration selection to that frozen full22-ID evidence and checking identities against actual v06, while retaining all current non-target meshes. Also verify actual evaluated-object world transforms are faithfully extracted. No ROI, threshold weakening, model changes or budget reset. P reviews new script before a single rerun. Old script, registration, logs, outputs remain immutable; use separate names, not overwrite files bound in build registration. Candidate fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a is preserved. Model correction2 remains consumed; correction3 unauthorized.
+
+All actual collision/contact/continuous/visual/C/A acceptance remains pending. 117 discrete poses and13pitch children are observed extraction scope, not full continuous clearance proof.

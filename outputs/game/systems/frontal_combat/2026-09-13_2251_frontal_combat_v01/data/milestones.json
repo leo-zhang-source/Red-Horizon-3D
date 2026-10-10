@@ -1,0 +1,25 @@
+{
+ "plan": "outputs/knowledge/game_design/2026-09-13_2243_stage6_plan_v04/data/tasks.json",
+ "batch": "outputs/game/systems/frontal_combat/2026-09-13_2251_frontal_combat_v01",
+ "milestones": [
+  {"id": "M0", "status": "done", "evidence": ["data/baseline_manifest.json", "data/probe_aircraft_r2.json", "data/baseline_compare.json"]},
+  {"id": "M1", "status": "implemented_auto_verified_feel_pending", "evidence": ["data/logic_r7.json", "data/framing_r3.json"]},
+  {"id": "M2", "status": "implemented_auto_verified_feel_pending", "evidence": ["data/match_r5.json", "data/smoke_r6.json"]},
+  {"id": "M3", "status": "implemented_auto_verified_feel_pending", "evidence": ["data/logic_r7.json", "data/bot_r3.json"]},
+  {"id": "M4", "status": "implemented_auto_verified", "evidence": ["data/logic_r7.json", "data/match_r5.json", "data/bot_r3.json"]},
+  {"id": "M5", "status": "partial_user_playtest_pending", "evidence": ["data/framing_r3.json", "data/regress_r1/", "reports/delivery.md"],
+   "pending": ["A8 user playtest", "A9 fullscreen frame times on the user's settings", "tuning after playtest"]}
+ ],
+ "acceptance": {
+  "A1": "auto_pass; boundary-hint clarity pending playtest",
+  "A2": "windowed captures pass; partial occlusion feel pending playtest",
+  "A3": "auto_pass; feel pending playtest",
+  "A4": "pass",
+  "A5": "auto_pass; human gap-finding pending playtest",
+  "A6": "pass",
+  "A7": "pass",
+  "A8": "pending_playtest",
+  "A9": "partial: windowed 1280x720 Apple M4 avg 8.37 ms p99 9.48 ms; fullscreen user data pending",
+  "A10": "pass: 21 protected hashes unchanged, 873 regression checks with only the known v11 800 m item failing"
+ }
+}

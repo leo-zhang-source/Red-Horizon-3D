@@ -1,0 +1,75 @@
+{
+  "baseline": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+    "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a"
+  },
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+    "sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+    "status": "candidate_not_accepted"
+  },
+  "design_references": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+      "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+      "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+      "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+      "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+    }
+  ],
+  "design_brief": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+    "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+  },
+  "planning_contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/data/plan_release.json",
+    "sha256": "2c03f716255f221db9eb3017105012beaeb1287c03e0f9c3f1e7c504f72e38ab"
+  },
+  "release_files": [
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/C_REVIEW_BASIS.md",
+      "sha256": "310271444167e6af054bb65fe24e01eef0f4371b3eb89f52469f9c25ba12b627"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/INTERFACE_CONTRACT.md",
+      "sha256": "215718fc5fce3866242c9bab599b939c3fb886a8e9c22e4ced6d40b21f60ca8a"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/INVENTORY.md",
+      "sha256": "55ceff51f11cf3025aaf1c971e06aa53f0e04a870094918698346dd3e30f3201"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/PLAN.md",
+      "sha256": "5511b200d55e177b5d849dc6927d9b90026788d294c82915740ffd1e7111290f"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/SPEC.md",
+      "sha256": "bfdb4a5593090f261d85e5959ab12e944cdf6eb1492c5e4cc6febdec014ba861"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/TASKS.md",
+      "sha256": "652eff41b2a7d16b12e85b3aa80d68c484c1ba700f20d838d4a59df044531e13"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/data/inputs.json",
+      "sha256": "445061339020f2f9345a29375ef43275e3c240561775a90a289f36db34e10025"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/data/interfaces.json",
+      "sha256": "909490f6fc08bdd6da77b7a47e684ee5770e617b95f1e63b14355e107ddf7cfc"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/data/module_ownership.json",
+      "sha256": "ab5d48653ac1fccbbc46f3cff69ab4094b63eb830eefbd0949f8a96ff319b188"
+    }
+  ]
+}

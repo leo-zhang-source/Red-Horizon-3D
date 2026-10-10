@@ -1,0 +1,66 @@
+{
+  "suggested_task_id": "P01_B_SURFACE_RENDER_R3",
+  "task": {
+    "operation": "render",
+    "role": "B",
+    "thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+    "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+    "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+    "writes_model": false,
+    "write_scope": "isolated_module",
+    "task_evidence": {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2351_surface_propulsion_v17/reports/SPEC.md",
+      "sha256": "129fcb0fab68d04c56b95042286432b125c0d79b08cb9fe5601262086ba83829"
+    },
+    "inputs": [
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2351_surface_propulsion_v17/scripts/render_surface_readonly.py",
+        "sha256": "a91f1c5f4c7fd5989873c861c6837f7e29a476d239f770bf3cfee88d0bd26865"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2351_surface_propulsion_v17/data/ownership.json",
+        "sha256": "14ed6e96fdcc6b3a7a7bf11a726c727debaf62666d3eda5d0a61321f5851aa19"
+      },
+      {
+        "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/data/inputs.json",
+        "sha256": "445061339020f2f9345a29375ef43275e3c240561775a90a289f36db34e10025"
+      },
+      {
+        "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/data/plan_release.json",
+        "sha256": "2c03f716255f221db9eb3017105012beaeb1287c03e0f9c3f1e7c504f72e38ab"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+        "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+        "sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+        "status": "candidate_not_accepted"
+      }
+    ],
+    "commands_sha256": [
+      "3df437e7ade0ba3b2d7dc6d98feda56d3d0541f38671093b80142d4943ce9473"
+    ],
+    "planning_assignment_id": "P01_B_SURFACE_DIAG",
+    "planning_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/data/plan_release.json",
+      "sha256": "2c03f716255f221db9eb3017105012beaeb1287c03e0f9c3f1e7c504f72e38ab"
+    },
+    "design_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+      "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+    }
+  },
+  "argv": [
+    "/Applications/Blender.app/Contents/MacOS/Blender",
+    "-b",
+    "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "outputs/art/assets/mantis_lux/2026-10-07_2351_surface_propulsion_v17/scripts/render_surface_readonly.py"
+  ],
+  "log": "outputs/art/assets/mantis_lux/2026-10-07_2351_surface_propulsion_v17/logs/04_render_r3.log",
+  "review_note": "Fixed R3 8 diagnostic views; transient cameras/render settings only, original geometry/materials/lights/world preserved; no blend save; source hash before/after."
+}

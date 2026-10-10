@@ -1,0 +1,86 @@
+{
+  "status": "static_source_differential_pass_with_scope_decisions_pending",
+  "fixed_handoff_sha256": "b5f2332260d7d8aa1000f6f8466220052c525f0f50aee4aa22ef550b71de48bb",
+  "binding_count": {
+    "files": 33,
+    "inputs": 26,
+    "total": 59
+  },
+  "binding_mismatches": [],
+  "changed_mesh_ids": [
+    "B14.laser.fitted_plinth",
+    "B14.laser.foundation",
+    "B14.laser.yoke.-1",
+    "B14.laser.yoke.1",
+    "B21.laser.support.yaw_bridge"
+  ],
+  "unchanged_mesh_count": 17,
+  "unchanged_root_count": 3,
+  "protected_non_target_count": 1913,
+  "optical_body_ids_unchanged": 9,
+  "original_license_count_unchanged": 10,
+  "old_actual_frame_contact_m2": "3094.71128",
+  "old_actual_frame_one_percent_band_m2": [
+    "3063.7641672",
+    "3125.6583928"
+  ],
+  "new_proposed_nominal_frame_target_m2": "3227.5083967717715",
+  "target_excess_over_old_upper_band_m2": "101.8500039717715",
+  "nominal_target_increase_percent_of_old_actual": "4.291098740938815461970979100",
+  "old_actual_seat_foundation_contact_m2": 2056.8397539729826,
+  "old_actual_contact_fraction": 0.5961502927703749,
+  "old_pair_proofs_involving_changed_meshes": 95,
+  "old_pair_proofs_total": 231,
+  "affected_old_pair_proofs_ledger": "data/affected_old_pair_proofs.json",
+  "stale_interface_region_examples": [
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.foundation"
+      ],
+      "kind": "declared_boundary_interface",
+      "region": "Z80.5 actual plateau intersect lower ring, not whole ring",
+      "proof": "Non-overlapping Z interiors or complementary radial-section interiors; contact surfaces only at specified interface. Full actual contact area remains required."
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B21.laser.support.yaw_bridge"
+      ],
+      "kind": "declared_boundary_interface",
+      "region": "Z84.5 actual bronze top intersect rotated ellipse",
+      "proof": "Non-overlapping Z interiors or complementary radial-section interiors; contact surfaces only at specified interface. Full actual contact area remains required."
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B21.laser.support.yaw_bridge"
+      ],
+      "kind": "declared_boundary_interface",
+      "region": "Z84.5 actual titanium top intersect rotated ellipse",
+      "proof": "Non-overlapping Z interiors or complementary radial-section interiors; contact surfaces only at specified interface. Full actual contact area remains required."
+    }
+  ],
+  "diagrams": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2157_main_support_revision_proposal_v51/renders/preview/side_plan.png",
+      "sha256": "837774f2be9951c8db96f22a1a522373291505e7bc2e18d48ca78050cf8ea64f",
+      "pixels": [
+        1800,
+        950
+      ],
+      "visually_opened_by_C": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2157_main_support_revision_proposal_v51/renders/preview/low_aft_plan.png",
+      "sha256": "b810fdf563b9f72c0b490d79af16d8b50d4b728700237da8d9f4ff8e9b19ba13",
+      "pixels": [
+        1800,
+        950
+      ],
+      "visually_opened_by_C": true
+    }
+  ],
+  "B43_interfaces_sha256": "7a2599d038b388f41399d74f35c214c8045df02b57ecfb4aa5040f202d3c7f2b",
+  "limit": "Static document, frozen JSON field and image inspection only; no new model or geometry result."
+}

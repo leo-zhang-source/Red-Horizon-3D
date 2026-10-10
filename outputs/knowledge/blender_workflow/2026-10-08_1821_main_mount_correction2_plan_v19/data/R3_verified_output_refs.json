@@ -1,0 +1,27 @@
+{
+  "refs": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/actual_geometry_r3.json",
+      "sha256": "a4d0b8637c25bbeae89926ba633decd1ef5b4c7c05e3c6ec8100bc360181d911"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/actual_pose_matrices_r3.json",
+      "sha256": "c980e911dce33638f63fcf250a614a383737422953fc3231874c83d9e0a8d08f"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/reopened_snapshot_r3.json",
+      "sha256": "1c2b976dfee31fff04a2a4bd0b1ff2ac9874455f9373f45b7c11294bc23093f7"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/support_topology_r3.json",
+      "sha256": "04c70d6b8d3a6d9b26dddfa8720b5eb29f771885f829baa8954f63efef6ffe67"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/reopen_check_r3.json",
+      "sha256": "03dc7295268bf4ac430c3b250f340ec4416d47e083b47d8613ad873e4e57fc80"
+    }
+  ],
+  "candidate_sha256": "fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a",
+  "checks": 86,
+  "scope": "P verifies B reported output and immutable provenance only; not independent model/C acceptance"
+}

@@ -1,0 +1,134 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "non-target exact geometry transforms parents materials properties visibility",
+      "passed": true,
+      "detail": {
+        "count": 2534,
+        "bad": []
+      }
+    },
+    {
+      "name": "all 70 pointed bow gun parts removed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "central laser and broad stern gun pivots restored",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source materials unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "world and original lights unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "hull 1800m length 2610m width",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "new solid meshes manifold with nondegenerate faces",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "new parts confined to aft belly envelope",
+      "passed": true,
+      "detail": {
+        "min": [
+          -395.4999694824219,
+          -767.0,
+          -131.9755859375
+        ],
+        "max": [
+          395.5000305175781,
+          -519.5,
+          -5.4117431640625
+        ]
+      }
+    },
+    {
+      "name": "budget",
+      "passed": true,
+      "detail": {
+        "objects": 2675,
+        "triangles": 154511
+      }
+    },
+    {
+      "name": "unique stable IDs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "16 saddle corners touch actual hull",
+      "passed": true,
+      "detail": {
+        "samples": 16,
+        "bad": []
+      }
+    },
+    {
+      "name": "24 independent nozzle petal pivots",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "added geometry stays outside lower hull",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "flight route has no added obstruction",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual nozzle axes face broad stern minus Y",
+      "passed": true,
+      "detail": {
+        "-1": [
+          8.742277657347586e-08,
+          -1.0,
+          0.0
+        ],
+        "1": [
+          8.742277657347586e-08,
+          -1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "exhaust exit bundle clear for 500m",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "no missing external dependencies",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "readonly source hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "game runtime unchanged",
+      "passed": true,
+      "detail": {
+        "files": 728,
+        "bad": []
+      }
+    }
+  ]
+}

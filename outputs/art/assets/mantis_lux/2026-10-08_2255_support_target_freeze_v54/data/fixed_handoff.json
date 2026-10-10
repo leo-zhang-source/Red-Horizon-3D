@@ -1,0 +1,944 @@
+{
+  "scope": "B54 preparation packet only; production0/model0",
+  "files": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/dispatch.json",
+      "sha256": "a78f5821da7641927ac268d8a9455bbe190e362e72b6f0154203ef12132c9ae5"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/parameters.json",
+      "sha256": "f62cc6a2d6d1393c1d1cf42422d4e66e1695da55f02326f3bec1a0683f2d9df0"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/registration_request.json",
+      "sha256": "4b05eda8691ca067fa802e1ce9574dd47f0f32a3f5ecc6324546d4d8e7b54cc6"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/registration_validation.json",
+      "sha256": "154e6e2a0405097467b23841052bec1a4c6adf0eca63c79fb56ef3d60d555380"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/registry_metadata.json",
+      "sha256": "2cd7beea1922b10f1b4f51ed1be6323c6477e3b5d705d67665ec709075a87141"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/runtime.json",
+      "sha256": "2bb48e6d57f73b020c30790a5fbedd9fa2618b32710a48faf81ce8d47e3e8f31"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/scene_manifest.json",
+      "sha256": "1b9161270f511fb93e95a50d305ed1d0d82e38175073feaa7c5308cb104449c6"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/state_prepared.json",
+      "sha256": "fa47ff7bf372b3ec0ece1b17f41aea49e94c8095d47dd0a6332ba9a30ca5c5da"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/synthetic/attempt1/checks.json",
+      "sha256": "7ff86481e42316a83beb310447edb64282ad8702f9e35a74a7dfb19ca627dbe5"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/synthetic/attempt1/child.log",
+      "sha256": "b6d95090fe70e596746426fb5a4551c9d6d0f2cca9824349f3f37fe2001a94d1"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/synthetic/attempt1/io/proof_000.jsonl",
+      "sha256": "e91bd3062f38c3f1df2165d987872b022fb39a08c642a6fbc3b862dd2a2aaf24"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/synthetic/attempt1/resources.jsonl",
+      "sha256": "93e8a1229dbce0acb2b833d4b9a7ac851ce08413213563baf12e95116b5e84e2"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/synthetic/attempt1/supervision.json",
+      "sha256": "4f5a7359112e56b857ba0f694976883e29bb10755843f0c9cf7773e79fbd4d4f"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/synthetic/attempt2/checks.json",
+      "sha256": "fe778473a5a54428f8c623a574864099d9caed3b04560074395d5af9b0c4bdbc"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/synthetic/attempt2/child.log",
+      "sha256": "bcfc7418951ddb9a977710b396f9329cb6a25a1a6eceeede21e32735ac5a3e7c"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/synthetic/attempt2/io/marker.json",
+      "sha256": "021fb596db81e6d02bf3d2586ee3981fe519f275c0ac9ca76bbcf2ebb4097d96"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/synthetic/attempt2/io/proof_000.jsonl",
+      "sha256": "e91bd3062f38c3f1df2165d987872b022fb39a08c642a6fbc3b862dd2a2aaf24"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/synthetic/attempt2/literal_input.txt",
+      "sha256": "d67e2e944994496c8d8ec76eed0cf9f09679448d584b532bebf941852a37f5ed"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/synthetic/attempt2/resources.jsonl",
+      "sha256": "510e252ced9216ed18dd97b2ce186cb544b5e9e9614badeba040a48160339b2b"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/synthetic/attempt2/runtime.json",
+      "sha256": "2bb48e6d57f73b020c30790a5fbedd9fa2618b32710a48faf81ce8d47e3e8f31"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/synthetic/attempt2/supervision.json",
+      "sha256": "347f1eb1e040b245633ca4964054624c1e3214d06b73d45f3bdaf5549e3ab2be"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/synthetic/attempt3/checks.json",
+      "sha256": "b235d97e48b9591ac107ab96110f17541d1d0714bff4944f8e0c1e7e9752e38e"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/synthetic/attempt3/child.log",
+      "sha256": "bcfc7418951ddb9a977710b396f9329cb6a25a1a6eceeede21e32735ac5a3e7c"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/synthetic/attempt3/io/marker.json",
+      "sha256": "021fb596db81e6d02bf3d2586ee3981fe519f275c0ac9ca76bbcf2ebb4097d96"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/synthetic/attempt3/io/proof_000.jsonl",
+      "sha256": "e91bd3062f38c3f1df2165d987872b022fb39a08c642a6fbc3b862dd2a2aaf24"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/synthetic/attempt3/literal_input.txt",
+      "sha256": "d67e2e944994496c8d8ec76eed0cf9f09679448d584b532bebf941852a37f5ed"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/synthetic/attempt3/resources.jsonl",
+      "sha256": "731ef77e0f450afb366df81f6e48b7f9a19a0db949c9959fbbeb1160b0e8bfad"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/synthetic/attempt3/runtime.json",
+      "sha256": "2bb48e6d57f73b020c30790a5fbedd9fa2618b32710a48faf81ce8d47e3e8f31"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/synthetic/attempt3/supervision.json",
+      "sha256": "80852133443b4e28a8d4aa97820b270648ef83deb9c6710a0cc42725e506f861"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/logs/01_literal_tests.log",
+      "sha256": "23e768e07712fe0beb71889ac3b74b116f8597eebc5b4571084cab5c6649bc8e"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/logs/02_literal_tests_and_runtime.log",
+      "sha256": "038ba2bfd8dc6e3adfa507e83bc249a1cce3d41ed8a4b354f104c4ce0720afa7"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/logs/03_final_literal_regression.log",
+      "sha256": "8d91733a1ad6abc0d4509a0f7df9b0e820e5bbabe5cb5877957268f8c15afb57"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/logs/04_registration_prepare_verify.log",
+      "sha256": "3eda401d8e64aa1d18a4049410d575c0fcdce06b0205e09376a92a30bee17ea3"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/reports/ALGORITHM.md",
+      "sha256": "7501b15954a6cd56433fbbd9d4aa213fde5702763d932eef0ea423db4b765cdd"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/reports/PLAN.md",
+      "sha256": "8da799969146c38bd123f894792571b0a68c0c16b8dcd8f0e9593aeb40d2f308"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/reports/RESOURCE_PROTOCOL.md",
+      "sha256": "bf3e3bba0c5d6dd65ca46124c147ebfc981d49eedb41d97aacba017ad9a5c07c"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/reports/SPEC.md",
+      "sha256": "8d2cebe7ca656f07eb4e8e68f0e658c9960db5d2afbb3313edb0c74c2687fd19"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/reports/VALIDATION.md",
+      "sha256": "a7066c1dc25d4c3ba17b04c9a87a80b9d0d3fff30aea62e62a9658e7bc42c7b1"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/scripts/area_freeze.py",
+      "sha256": "6b016085b6c440e10e41218280122b82ad8c18cac4b6e96d8e899f589f27c6ed"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/scripts/execution_support.py",
+      "sha256": "91d2920016055c0661046296657d5aebfad5cd8a8dd60b183a78a1a323d52aae"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/scripts/math_core.py",
+      "sha256": "971b0b9b6a7206d5f1ef1c8398a821c901c78c1f05a0eccf76fe4c8e99d3f5c6"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/scripts/prepare_registration.py",
+      "sha256": "80535c6461cd9ff59c6f71d094e92c5c77cfb84cb25b0a47f66053d84dcb5e77"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/scripts/runtime_support.py",
+      "sha256": "f8988528aafea8387942fa1fc4182943125acbfa90fed07d8312ca781b148b44"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/scripts/source_proof.py",
+      "sha256": "1da7de8386ea70b60cd3d6f23f4050766213a6f7d19b8743a25fe04ea0b1aefe"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/scripts/supervisor.py",
+      "sha256": "0c7a52395dd7a4d7708e2a5bd6193fad62b44f40cce5a425743ba9601e62c1f2"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/scripts/synthetic_checks.py",
+      "sha256": "645d8e6b26cbc112e1a85b04fd4fc6b32f82dae31342626ff9cee9b9b3176761"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/scripts/synthetic_runner.py",
+      "sha256": "48ed0d956172770fbef3c294c4e942abd5ca8239bdedcae04b69781f7caca2a5"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/scripts/worker.py",
+      "sha256": "c41fe3e099a444b3dead07564a8d5cda93a594ebb036a5efff809cd1274475db"
+    }
+  ],
+  "external_inputs": [
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2223_integrated_support_revision_plan_v33/reports/TASK_CONTRACT.md",
+      "sha256": "c8b5423d51666c254cca3e1ba85b34280eeaa4788ae4268063b703419821c491"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2221_b51_design_return_v26/reports/DECISION.md",
+      "sha256": "5d0fde6520b856f7433f4e3d17ff0b983d356ccb1e77afe6eaf70de0e81649f1"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2124_main_visual_diagnostic_plan_v31/reports/A_PREVIEW_DIRECTION.md",
+      "sha256": "ba88d53e32fb9d4d14c523d1b3443c4bc7f78d449ad7403ef0a9d324d4bce548"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/workfiles/main_mount_correction2.blend",
+      "sha256": "fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_1819_main_frame_overhang_boundary_v20/reports/DECISION.md",
+      "sha256": "799a7e39632605478e5236b7bff64f960ba63015dfd6e2c5aa8ba6e5a39f6c09"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1727_low_main_mount_proposal_v34/reports/PROPOSAL.md",
+      "sha256": "c008a2b23876828fb442e2c089d8735fbf94fcb48d0e4d5351072eb468aee3e1"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1727_low_main_mount_proposal_v34/data/proposed_parameters.json",
+      "sha256": "04f987d78d659b0dcb9188143e5d30e27e51125a786685b7b51246d28521e0af"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+      "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+      "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2117_c_e0_g0_mapping_review_v01/reports/INDEPENDENT_E0_G0_REVIEW.md",
+      "sha256": "9b3e1aeceb21a444482da136539d786512c63080a54f7248b34ba8ecc604102a"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2135_main_mount_visual_return_v25/reports/DESIGN_FEEDBACK.md",
+      "sha256": "dc6c98e8ad70fbb85533bf6d5d21f5267b92a322ab11e0c51daf909c517bc428"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2136_c_main_visual_diagnostic_review_v01/reports/INDEPENDENT_VISUAL_REVIEW.md",
+      "sha256": "2ac19b2c2f752d44f725418d833a0ac3ec492372ff3f28e0ebff2e436519fcc9"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2136_c_main_visual_diagnostic_review_v01/data/static_preview_audit.json",
+      "sha256": "9f74c496748d1181679b432e632da74a4780c144495712351e2962c18583d5da"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/reports/INDEPENDENT_NEUTRAL_REVIEW.md",
+      "sha256": "2a45e1d4bb55e3ada3173eef49db7638296d1a45769b2b3cf2376438a0b3fbc7"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/data/independent_comparison.json",
+      "sha256": "2ce91c0bd07e53723f17e5c0cbe3e8b63d6bd083a9920f24a25b39cc6d06f390"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/data/registry_metadata.json",
+      "sha256": "b07cc147b78847ab76a3951790412928c15ea80d90a0f1191f6c39916a7c75c0"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/actual_geometry_r3.json",
+      "sha256": "a4d0b8637c25bbeae89926ba633decd1ef5b4c7c05e3c6ec8100bc360181d911"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json",
+      "sha256": "da7ddf54c108601b9a30eaf2664846253203ba5b1e1493a6db661e36a36cf750"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/internal_joint_scope.json",
+      "sha256": "d7abba52827d2c738f23d9875be0fa26ecee6d4de53d5d8af5ed13f076c5c2c2"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2122_main_neutral_preflight_v49/data/fixed_handoff.json",
+      "sha256": "6262cd61f724f3b7c9c7052761a5922561b7849573aa957d53e70894e2bcd399"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2124_main_visual_diagnostic_v50/data/fixed_handoff.json",
+      "sha256": "b18fa3be0cd35ae9ba798864e8c3af0d71597a95caf440f8eae80fcdafa2a621"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2124_main_visual_diagnostic_v50/renders/preview/main_side.png",
+      "sha256": "6ef9667d0e29406f1c23ca55ff0f58df69ac9c5d6b0c512febd301b1a47c574d"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2124_main_visual_diagnostic_v50/renders/preview/low_aft.png",
+      "sha256": "3793fb43966c8e2d39df5a6a3260ad55d75c74fe2bf33eceabdb2af3d547cf31"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2124_main_visual_diagnostic_v50/renders/preview/context.png",
+      "sha256": "86c12666a35cef45727a112c9d16200210aadacc5bd63f5a694a4df96750aeb3"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/data/independent_result.json",
+      "sha256": "bb88ec9a8350077f1cc229ba7a24f119691ead2581aee783aa8ef3beb3888e50"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/data/independent_supervisor_result_r2.json",
+      "sha256": "96d91565c97ed9e9dad0c98280aed55cecc4a44026ede516b70f6ddf67323168"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/data/license_frame_check.json",
+      "sha256": "af8f21c682675483e74c9bfb1ae7eecf748abd5583e91f812b22b3a96ec710b3"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2157_main_support_revision_proposal_v51/data/fixed_handoff.json",
+      "sha256": "b5f2332260d7d8aa1000f6f8466220052c525f0f50aee4aa22ef550b71de48bb"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2157_main_support_revision_proposal_v51/reports/PROPOSAL.md",
+      "sha256": "0acf93b03b2c6636631fae2ded7e4498991a3bd59b00981734e4bbda9ab6fcf5"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2157_main_support_revision_proposal_v51/renders/preview/side_plan.png",
+      "sha256": "837774f2be9951c8db96f22a1a522373291505e7bc2e18d48ca78050cf8ea64f"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2157_main_support_revision_proposal_v51/renders/preview/low_aft_plan.png",
+      "sha256": "b810fdf563b9f72c0b490d79af16d8b50d4b728700237da8d9f4ff8e9b19ba13"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2214_c_b51_support_proposal_review_v01/reports/B51_STATIC_REVIEW.md",
+      "sha256": "b99e7d93bd1faa21c4c6b5609cf291e046a296b12d79fb2143ae6a453c6de1f3"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2214_c_b51_support_proposal_review_v01/data/affected_old_pair_proofs.json",
+      "sha256": "a9f86b0d6ec4d62bbc89e2c2f723fe1a79c1dfd1acd056a23c8e4d679faebb5d"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2157_main_support_revision_plan_v32/reports/P_C_TO_A_DECISION_HANDOFF.md",
+      "sha256": "3a7f1a302e40b6f533439a3ae39b08a4b1f6417afbcdb9a19c627fd3b30bd49e"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2214_c_b51_support_proposal_review_v01/data/static_audit.json",
+      "sha256": "67124db68e61f15b0e853e3107fb07a16da18d12c60ab31b65b67c995b093723"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2214_c_b51_support_proposal_review_v01/data/visual_receipt.json",
+      "sha256": "41db9af4f4ece64fda0ba450918e307f2c30b52bc674b40f53058fdc0cc39227"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2214_c_b51_support_proposal_review_v01/data/registry_metadata.json",
+      "sha256": "b2bcd37d337a22c2cc1b0e001ceb73f64a3dc25b3246aaa2f4d12e9e5740e8aa"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2221_b51_design_return_v26/data/inputs.json",
+      "sha256": "7a04bef609a9490bcf88b7a6ac1d751951bd2412cbdd211a019b55b822dc9007"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2221_b51_design_return_v26/data/registry_metadata.json",
+      "sha256": "69d33e25ab5c5179eb65850b6815da7e3d790b4471ff620f5c15070a8ad7f87d"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2011_main_physical_checks_v43/data/interfaces.json",
+      "sha256": "7a2599d038b388f41399d74f35c214c8045df02b57ecfb4aa5040f202d3c7f2b"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2157_main_support_revision_proposal_v51/data/proposed_changes.json",
+      "sha256": "8eff7e9529ada79a596001a7081aa002c6d0ed5d8e3a013ab7c1638764fd01e9"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2223_integrated_support_proposal_v52/data/fixed_handoff.json",
+      "sha256": "64b4cca63bc8dd660cfceae9dff2925411d3a9fa6d9cbe7de614c6ba277e200d"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2223_integrated_support_proposal_v52/reports/PROPOSAL.md",
+      "sha256": "e2142be542062f85834ad63cea91fcf04230e5f5d875427145ecb777fadedabb"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2223_integrated_support_proposal_v52/data/proposed_parameters.json",
+      "sha256": "106c9b377d3e8f3536a5214fa1916737dfb1bf76b20ee2d79f31e6ea56f2f122"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2223_integrated_support_proposal_v52/data/interface_targets.json",
+      "sha256": "388fabf332df7259d5443cb87f1a551eaf979a193a9232a126b2b8103152b4cc"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2223_integrated_support_proposal_v52/renders/preview/side_integrated_plan.png",
+      "sha256": "dce1e085e4bca03bbd85739c3e4f1afa3173f5adf8156b8fb49a7b979b81e56e"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2223_integrated_support_proposal_v52/renders/preview/low_aft_integrated_plan.png",
+      "sha256": "a645ecec85d797f0f58aed45d87ef84aa67c317108692af5a784ee6bf16c3cf6"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2244_c_b52_integrated_support_static_review_v01/reports/B52_STATIC_REVIEW.md",
+      "sha256": "36a8e2b8fd07f33d6602d0dda465c6cb176af12a6c6fa34833745de9327071be"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2244_c_b52_integrated_support_static_review_v01/data/definition_conditions.json",
+      "sha256": "017ab0667c435f9e0f61a6428e836fb1786c689a5d41aa763a28311e584ab244"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2223_integrated_support_revision_plan_v33/reports/P_C_B52_TO_A_DECISION_HANDOFF.md",
+      "sha256": "e92e06078eb9dacb20572ac304cb27d7c2fce1bb77f9158b33c94a87cf3898d2"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2253_b52_direction_numeric_gate_v27/reports/DECISION.md",
+      "sha256": "13fba138d35bd24a7891842687b51c1c4082799f91327063b3c3b93517801422"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2253_b52_direction_numeric_gate_v27/data/inputs.json",
+      "sha256": "0dbf70d1a7b2eef4279dddee6012bbc8788291f329eb8975ce6f3de14ecde54f"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2253_b52_direction_numeric_gate_v27/data/registry_metadata.json",
+      "sha256": "b601a79c66138c39f620b8c313e642d93a6261c1ab67d53b635d9271abe0e0b1"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2244_c_b52_integrated_support_static_review_v01/data/static_audit.json",
+      "sha256": "590cdafaadbc9ff478b839cbc1e8dc7d4e1a02978935756fd47014e0b7ff846f"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2223_integrated_support_proposal_v52/data/evidence_invalidation.json",
+      "sha256": "9a40478d7d9aa7f123759cb0d3bc38a0b29e8bd86cdba56b7ff62b8f927b4412"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2011_main_physical_checks_v43/data/fixed_handoff.json",
+      "sha256": "d2491a38d9019ecd4ea28d266700f2456d6139600d8e79991e0292179885336c"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2011_main_physical_checks_v43/data/exact_source_coverage.json",
+      "sha256": "9dec4026c183ec251e4f93773c835da8d49f6d81aa91e899249b5a2d18d08680"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+      "sha256": "701acfb9aca85d98f97c46b30d1bf1853be7e849df6d4220de02133d6b81cf68"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2255_support_target_freeze_plan_v35/reports/TASK_CONTRACT.md",
+      "sha256": "5db01f7081d790526134a6ca64f89ee946a3f7110c574452b0d17b77e9eb886e"
+    }
+  ],
+  "runtime_inputs": [
+    {
+      "path": "/System/Library/CoreServices/SystemVersion.plist",
+      "sha256": "bd61e19dd67dd97ce9a27c79a2148d42cc9685a71c6f17ff27d62b819f39f983"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3.12",
+      "sha256": "ac60cfe0268614638d0ffa35f3b0284fc7b3a11482723793455e17eeb278509e"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/_weakrefset.cpython-312.pyc",
+      "sha256": "e8b9d3fe9f49f23183f841afb16fb3059f14cb5f98514e30f191e40e1696c1b4"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/ast.cpython-312.pyc",
+      "sha256": "0fbcdc129228e7a29a5937c57041f88839f42bd64f25c633ba1c5dc022396724"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/base64.cpython-312.pyc",
+      "sha256": "a701bc033f8a2eb779ac59a5c238531fce12ff3b832ef924c5468f0e9cd5ef61"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/bisect.cpython-312.pyc",
+      "sha256": "f24658a4049b58c14c51677604b3f1546cc6fb1f615bcfc5fba66ca4712d73db"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/contextlib.cpython-312.pyc",
+      "sha256": "ba21d116bc01463b2cfbafb34177f37f44fc72d20ce9f6eac508d572e54077ba"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/copyreg.cpython-312.pyc",
+      "sha256": "5eea7a05a3057b08edfa60576e6615b342e8e556f861adbef87c968397cf364e"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/decimal.cpython-312.pyc",
+      "sha256": "6db4b5599231a5642cbad1fa902604e6cde0ff24338c394b73a27f44242484b4"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/enum.cpython-312.pyc",
+      "sha256": "3240dc355f933451e074238f2e47f5c8ad4be7af59dfeb2ef52007c7972e884a"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/fnmatch.cpython-312.pyc",
+      "sha256": "2bda92c44e3bd44cf08a12b782b3e77b429b32f2d14439cc4f8df6ab13750ee2"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/fractions.cpython-312.pyc",
+      "sha256": "e7a64af9b51ae869063a04e5a0df8adecebaf33bde559b521763b44cfed50756"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/functools.cpython-312.pyc",
+      "sha256": "bf4a19d293860ef7e893bf5a8bb29c5603bdc01b3048f154a999dd74d33bb19d"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/hashlib.cpython-312.pyc",
+      "sha256": "833b89fddbb0a1d6c273378a0b4b0a3d4d8b6c5111421ce964de009834b0a7c2"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/hmac.cpython-312.pyc",
+      "sha256": "9b50f1f37e5090ef978f74c68f6c134d04715ea2d0b050bf17647c02a2327035"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/ipaddress.cpython-312.pyc",
+      "sha256": "6e5c59c0bd0468041a13577df467dfd9087cf66d58ce5af3bbb051b4f36139b9"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/keyword.cpython-312.pyc",
+      "sha256": "c2dfa6a3a44a2da4fe11466d9d3a6e918d28b61eca844af5e535698a6016dd1d"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/linecache.cpython-312.pyc",
+      "sha256": "8ba15153eeb4f6625cab07adf6a7ad7fcfa7347804cb05c26315d55dbb686a61"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/locale.cpython-312.pyc",
+      "sha256": "14ab701dcb8c346d377babd1cbf2f8de440f45fc033a6ce8b869fd96487fa15b"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/numbers.cpython-312.pyc",
+      "sha256": "ed2704802f919421877c1ce31e97f4ebfd4a5bf9cf201d7374c02bd392876cfe"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/operator.cpython-312.pyc",
+      "sha256": "029ffe8400aeb1a2b49e24d9214878b73f9a520b879529842205faf2513f3a03"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/pathlib.cpython-312.pyc",
+      "sha256": "e013bdef911d29b431fed99da79a75d1f61c98cbfae7bd24a4b1489d390f7299"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/platform.cpython-312.pyc",
+      "sha256": "330b5698045725183b3242a1b7050d4316cd4d5d1ada209370d40070e48faa71"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/random.cpython-312.pyc",
+      "sha256": "e57e61b708df38304cabdabceafb2738307d48209f889cf464f4f303c65e345c"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/reprlib.cpython-312.pyc",
+      "sha256": "fd600ea64df8ba6f42f107fa8c2a744e860f248a68ee31d2c3ff0bd795c84579"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/secrets.cpython-312.pyc",
+      "sha256": "25344bc99c6a02475807b7a405f2c88f9b330f0cac7985b00e9bb84cf2400592"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/selectors.cpython-312.pyc",
+      "sha256": "9f3d40eb9296670deccb85f756dc2938f3488fde6e439de2352db92019d1b083"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/signal.cpython-312.pyc",
+      "sha256": "66183082a2ed65586a7098710d9c8f1c8760cb6bc9c894c382ebd812a2c3405a"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/struct.cpython-312.pyc",
+      "sha256": "e8ea95689ce373635a505b856c81e4eac782ae21e3762ebcc3edef103a372220"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/subprocess.cpython-312.pyc",
+      "sha256": "968fb4c6c4c8d9e1bf8393ed04383ef3d70ae66167e70aabe8dba5d1ff87377a"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/sysconfig.cpython-312.pyc",
+      "sha256": "6e149c4df0ff276ca0b94ff3bb46320402bdd0a5d399d1e49c28276e1b0c3941"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/textwrap.cpython-312.pyc",
+      "sha256": "7352badbf2aebafdd27183962eb860fd93cbb76c33e08b6e40ad83ec3eef5b71"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/threading.cpython-312.pyc",
+      "sha256": "72a065cd3c219b6ccd72707ec84f4c6abd47aab50819baa3db7e1b18c6601792"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/token.cpython-312.pyc",
+      "sha256": "c3d95749346658af98bf02083bb13a8c0c9714ee3b07017b6b2d65e530b419a8"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/tokenize.cpython-312.pyc",
+      "sha256": "14f3ff4fbd721c92fb3a30dc78152fc156065f4cf3d1c2ca3957299579af2862"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/traceback.cpython-312.pyc",
+      "sha256": "863b6ca6e59494a840987a7d513b2b86da2bb032dd3d1f66aa9673fe1201c7a1"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/types.cpython-312.pyc",
+      "sha256": "ba0a1500f241284fa03ec3e753a2d2a5cb7350a75377aa0489ca5984c3607c84"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/warnings.cpython-312.pyc",
+      "sha256": "22b52c039e13078e0ebfb4078a9206d10edc3da154ab054fef9c535c9e12f36b"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/_collections_abc.py",
+      "sha256": "d4945c8410c4bab351741b04bca3de066f7c27ed7e38df89e206a96617102ffb"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/_weakrefset.py",
+      "sha256": "91895a451d06e9f521a1171b31b9b19bc9740f35af00d4fa106338ab7167c9ac"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/abc.py",
+      "sha256": "e558702a95cdce3febd289da021715d2b92bc43995b8a1bc58dfa1c3d8010287"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/ast.py",
+      "sha256": "b515c23dbbc459329d3b802a3aac742cc456d7472e66f7ed6e9dc97e40596d7d"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/base64.py",
+      "sha256": "8d1f608dbf030d11d6ec4df9e4c55b73fb68cdfbd9f53a7c91684a93b55564b5"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/bisect.py",
+      "sha256": "f1cf7b85fc36b5da249813fc5ab97d9464f8cc1bc817f7146206fa2713e35999"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/codecs.py",
+      "sha256": "7b7839e53a77961153240aecfe11edc8054d05b1dedd83894450dae21ec05785"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/collections/__init__.py",
+      "sha256": "7fdb04dd248ab37909f46d2085bfee56b32d7e91e49ad3a2fad99c453295659b"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/collections/__pycache__/__init__.cpython-312.pyc",
+      "sha256": "503515a2f31f0d6b02af9ea564008122030ffb8459baa1aa16143256dfe3b548"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/collections/__pycache__/abc.cpython-312.pyc",
+      "sha256": "197db61f7f964f428efe7b37a7090f690247e28d0390737e1e1470ac92f8ce36"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/collections/abc.py",
+      "sha256": "9cb4208f99128a0489b6c8e6c61637617dd7d4250c59e065491957eda084dd10"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/contextlib.py",
+      "sha256": "8b7a477f978a8532852fd81e241c78182516bc4975d672d580a5848a76e11eb6"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/copyreg.py",
+      "sha256": "c8eda41f05c6bf95a4da4726a530409d2485ae060b8d019b3a8034389a15d3e9"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/decimal.py",
+      "sha256": "c3e37c55ef72b3dd6cb7b466a907b966467b6a9c58d85302193e64cbb5fd53d0"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/encodings/__init__.py",
+      "sha256": "78c4744d407690f321565488710b5aaf6486b5afa8d185637aa1e7633ab59cd8"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/encodings/__pycache__/__init__.cpython-312.pyc",
+      "sha256": "88052494fcb8908e19cfa28061703c66ebe2a89022d91fb6b48141d5d9ce3e60"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/encodings/__pycache__/aliases.cpython-312.pyc",
+      "sha256": "71622d66c658f053eb235a1c54864438a89433246918546d9a06c579fee297d2"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/encodings/__pycache__/utf_8.cpython-312.pyc",
+      "sha256": "b2d971bfc7970cce5c690eabae93629ec6d13fd2b7653bf901ae7f6359a04dc3"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/encodings/aliases.py",
+      "sha256": "6fdcc49ba23a0203ae6cf28e608f8e6297d7c4d77d52e651db3cb49b9564c6d2"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/encodings/utf_8.py",
+      "sha256": "ba0cac060269583523ca9506473a755203037c57d466a11aa89a30a5f6756f3d"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/enum.py",
+      "sha256": "f35e542d8c4c1d2b5e910138d726fa48774925f3c4dc5462793ebcb66aa55501"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/fnmatch.py",
+      "sha256": "6683da36e47af523f3f41e18ad244d837783e19e98911cc0b7415dea81494ebc"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/fractions.py",
+      "sha256": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/functools.py",
+      "sha256": "de4a1d37c795e2a065124b5c49357893433bc6bb111b41277ccc9930ef08d4c9"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/genericpath.py",
+      "sha256": "2b0b35d2206778af4081cf81dd9b513876e72c35a55bec941402e1fa62b1f1aa"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/hashlib.py",
+      "sha256": "6dbdebf270868b391080e21dc9687eddfaf321c965ad979f68d3f5c423c613ab"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/hmac.py",
+      "sha256": "7facd1330e5487ed995eda5c8619df0d3e32f69cb619f97662372fb76325746e"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/__init__.py",
+      "sha256": "d540b5ac137fcb3e26a8d5f2939649e34373c6685f98a30a9f682cf231be5854"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/__pycache__/__init__.cpython-312.pyc",
+      "sha256": "af6e56da00c7366e9f6360345c750592c61f5320d048a2e00e15838ccd4f1ee1"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/__pycache__/_abc.cpython-312.pyc",
+      "sha256": "1984f03c08f90468729e5760bec60f9590c5762b0646bd804052680bac4e661d"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/_abc.py",
+      "sha256": "80aab7931dc999dee581c8b8b56fcd973fe156335a96ceeaf6acfc03cebf10e8"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/_bootstrap.py",
+      "sha256": "d112d54b7831cf4a818d4841d5ff8003b54df220a6dabafa61f67d7c7a5603f7"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/_bootstrap_external.py",
+      "sha256": "e6ad72f3f0f9b65c99ab52598cd02ab748511dcdce1dd51f18dace9be9a680c6"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/util.py",
+      "sha256": "671f2995653f673f6d5056a1089debef473bc28ae7114f7a8db71475733d6876"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/io.py",
+      "sha256": "7cec3cb8ac004058dd0a5af246e6d950fb59c7ddd0058fda48bcb3fcb98d8822"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/ipaddress.py",
+      "sha256": "ba8d3389ff084fcb232b48204ec04f2b3ea4bd0eadf7b18c814947d185de2c64"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py",
+      "sha256": "d5d41e2c29049515d295d81a6d40b4890fbec8d8482cfb401630f8ef2f77e4d5"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__pycache__/__init__.cpython-312.pyc",
+      "sha256": "fc130bcb0369934cd07c5c812ee9173f385f3f50ab6416874f52c9873d4bafb3"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__pycache__/decoder.cpython-312.pyc",
+      "sha256": "6115eda77026635a17b9a7d177eab6466eaf91d5b47e9df5a2c517c0c0afc86e"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__pycache__/encoder.cpython-312.pyc",
+      "sha256": "c796106daf5459dd1179c4a4a30a592832612f856c4fb4363e765fe69a52e5f2"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__pycache__/scanner.cpython-312.pyc",
+      "sha256": "55ac1b9cabf7561c7acf607a2458428b849a3e6380aef22dbb104a40c8d03032"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/decoder.py",
+      "sha256": "382cd02af6f7efede5a6d4abbcda1015e5c7a75794b0016022878f9cf32a24f6"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py",
+      "sha256": "52bfb1b66029cc70fa3bd7fe11df9f2e03922d413407a341b387a22c987f24f8"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/scanner.py",
+      "sha256": "572958017eae8842eeddd0e3d18d3c56cc0a197348224915e1d87ce937841764"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/keyword.py",
+      "sha256": "18c2be738c04ad20ad375f6a71db34b3823c7f40b0340f5294d0e89f3c9b093b"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/linecache.py",
+      "sha256": "9eb9194707991b49f9fea67a5222b0e6a0e49c865cdffc69fbc80a1f829e77fb"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/locale.py",
+      "sha256": "3988c5419552d5b9f0bef3695102376f79357f0f440e9cd1f32c501f966e6ef3"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/ntpath.py",
+      "sha256": "6c0d55ee892f98ef87b1ed3c50c9dfc7e267a98d2db47e08d3dc67529af56725"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/numbers.py",
+      "sha256": "ac381960a3dc1db0498b0bd43d8ef278d6599713121a186b153ff09d9552e0db"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/operator.py",
+      "sha256": "b2af20f67667203c1730e686cc5d0427becc94db4c97f1d3efe3ed2158473f6a"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/os.py",
+      "sha256": "54c43a1fc69c979c70d8f7d097174cee163bfe59937723ee353043dd4a0211e1"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py",
+      "sha256": "10ba48ae8063cfe7589436041d0d4628c05f427c7709cf8e75e486f8930cc32c"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/platform.py",
+      "sha256": "f5ff83f15c841792be42709a6710dc8d7a9f72791c1ae4cad719b1fb0abe0a05"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/posixpath.py",
+      "sha256": "03825681086638649a43480954f7f6a16b4da3bd41ece956864ae96e4f795cd9"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/random.py",
+      "sha256": "de48263a837339c7e01cf9f3c4d756696e0e0775f7778eb9cf81ad5b00134569"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/re/__init__.py",
+      "sha256": "8ff3c37c63b917fcf8dc8d50993a502292a3dc159e41de4f4018c72a53d1c07b"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/re/__pycache__/__init__.cpython-312.pyc",
+      "sha256": "b00779df4684dfb6283cc01f06b0a1485a52361fb2e97e2ef2256b4822e4ca6a"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/re/__pycache__/_casefix.cpython-312.pyc",
+      "sha256": "9027dfaa41107df0cd10346736abefb97fc2c548895ebba39eccbe72bd4c772c"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/re/__pycache__/_compiler.cpython-312.pyc",
+      "sha256": "3ae2af4ef70acba82c2a9f53cd4974136e7f52bf6829d82fc4f1a789b460a75d"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/re/__pycache__/_constants.cpython-312.pyc",
+      "sha256": "0525d4f9040b29c724ad3b46f6b2a5e74b120509521c1280b9bf2621408c878d"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/re/__pycache__/_parser.cpython-312.pyc",
+      "sha256": "af22dcc979d3c60ee4bfce531e0bf60ab0b11baa2d2354ad2c66e039e7b22505"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/re/_casefix.py",
+      "sha256": "1b12d9136f23db6c3f6f26053fefc15ca964b886838c7b9c1fabf8d2efc1e5c8"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/re/_compiler.py",
+      "sha256": "c75620761098a70ed75b9accef63ef2881d8abb6d4e5cbfd10074bd165eefe4d"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/re/_constants.py",
+      "sha256": "fa4fdb200f238f9e7817b63892b0d69833d8165134801e775e10cc113348a375"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/re/_parser.py",
+      "sha256": "a51a85b37cf3f44ba7ff25754da5f31306e4ccfa6eb3c017f9d37bdf4e770840"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/reprlib.py",
+      "sha256": "e177bc70da83a7fbcde6fd261dc15da34e8a20873b1cccd4f9a1f8f27cca3779"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/secrets.py",
+      "sha256": "277000574358a6ecda4bb40e73332ae81a3bc1c8e1fa36f50e5c6a7d4d3f0f17"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/selectors.py",
+      "sha256": "1eeb102373e18c96311203f30c516e785bd8642275aa0bd66e43a284c9692385"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/signal.py",
+      "sha256": "0363c964c90ac0b3e515de5749205e6e6454051a1211058375d84d91eab6071a"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/stat.py",
+      "sha256": "052af0327eae6941b69b05c088b3e748f79995635f80ac4cc7125eb333eb4c77"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/struct.py",
+      "sha256": "9c231f9497caf513a22dee8f790b07f969b0e45854a0bdd6dd84b492e08c2856"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py",
+      "sha256": "85d29b2bf0249f5436838298c9a60ee93508b1102e9ac43b001f8a7e7ae8f375"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/sysconfig.py",
+      "sha256": "ce56212ba89be181fb90fe62496e6d2e436befaf2dffd10e87ce37d1685271a8"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/textwrap.py",
+      "sha256": "62867e40cdea6669b361f72af4d7daf0359f207c92cbeddfc7c7506397c1f31c"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/threading.py",
+      "sha256": "846f450ae794e4aab823a163f8c71d27751148af33e91dd3de886686a4e8ebfb"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/token.py",
+      "sha256": "1a4d994ce9744f4bfe2d964fc24d112a1e76796a08c2e45a2d73c82a8587f922"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/tokenize.py",
+      "sha256": "026f566ac63e60d69c8185a3880831b657accc5eac984fadf271fc99a5e5825d"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/traceback.py",
+      "sha256": "2c44af2848836d9af0c7b3547469695cd22586c64274d362eafcf466af284bd6"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/types.py",
+      "sha256": "345474ef027a1273f353da9bdc1f7c18f65335e72e681bcc0376774cc51f2405"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/urllib/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/urllib/__pycache__/__init__.cpython-312.pyc",
+      "sha256": "5e5fcca82ff167dfc1bfc9d1d283081d2ec260aa5eebcd8eae8315012d8898c2"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/urllib/__pycache__/parse.cpython-312.pyc",
+      "sha256": "a7345d4729e57dacc4415e3240c1941017dc7edeb88bc67137c7e4dee91f714e"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/urllib/parse.py",
+      "sha256": "e6af7f475262f1de335bb2e41e26adb94d6103977cf5fe1ddc430dc6a3b1623f"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/warnings.py",
+      "sha256": "6405e281882932205eae641b2d31fba7776f94517a206d289465a1caffbf310e"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/zipimport.py",
+      "sha256": "a96f1d7a7b6aaf421a3cf382b94b1422f4f0ad452fdd0bb61d635b560d7a4e91"
+    },
+    {
+      "path": "/bin/ps",
+      "sha256": "a06fe087161557f1f8c030672eaedcd90bc6a8e92b8f2d44e07cffedc3349205"
+    }
+  ],
+  "mutable_excluded": [
+    "data/state.json"
+  ],
+  "registration": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/registration_request.json",
+    "sha256": "4b05eda8691ca067fa802e1ce9574dd47f0f32a3f5ecc6324546d4d8e7b54cc6"
+  },
+  "P_gate": "all code read + config exact registration + explicit single-slot execution + auth bound to request SHA",
+  "recovery": "marker existence/corruption consumes unique attempt; never retry",
+  "numeric_used": 0,
+  "model_used": 0
+}

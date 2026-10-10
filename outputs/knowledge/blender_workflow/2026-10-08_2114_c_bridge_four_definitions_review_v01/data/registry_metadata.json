@@ -1,0 +1,9 @@
+{
+  "run_id": "2026-10-08_2114_c_bridge_four_definitions_review_v01",
+  "title": "C independent B46 four-definition bridge-rule review",
+  "status": "complete_definition_review",
+  "version": "v01",
+  "source_runs": ["2026-10-08_2048_bridge_rule_precision_v46", "2026-10-08_2048_bridge_rule_precision_plan_v27", "2026-10-08_2048_bridge_common_representation_decision_v24", "2026-10-08_2041_c_bridge_rule_review_v01"],
+  "primary_outputs": ["reports/INDEPENDENT_FOUR_DEFINITION_REVIEW.md", "data/static_definition_audit.json"],
+  "tags": ["mantis_lux", "C", "shield", "bridge", "rule_review", "readonly"]
+}

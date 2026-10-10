@@ -1,0 +1,26 @@
+{
+  "status": "diagnostic reference inventory; no scene",
+  "logical_part": "B26.root.1",
+  "physical_target": "B14.shield.root.1",
+  "failed_node_xy": [
+    572.4270629882812,
+    -155.94488525390625
+  ],
+  "trace_targets": "full incident cells and original line metadata at frozen failure",
+  "protected": "All original numeric/modeled inputs and B30/B33 immutable files",
+  "model_objects_written": [],
+  "incident_cells": [
+    "root.cell.0020",
+    "root.cell.0021"
+  ],
+  "incident_source_indices": [
+    48,
+    49
+  ],
+  "null_pre_union_line_indices": [
+    6,
+    31,
+    37,
+    46
+  ]
+}

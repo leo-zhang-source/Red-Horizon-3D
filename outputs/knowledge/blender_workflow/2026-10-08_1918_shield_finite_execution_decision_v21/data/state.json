@@ -1,0 +1,14 @@
+{
+  "role": "A",
+  "status": "decision_issued_for_P_registration",
+  "model_operations": false,
+  "numeric_execution_budget_new_task": 1,
+  "model_budget": 0,
+  "numeric_executed_by_A": false,
+  "prior_counters_reset": false,
+  "C_review_scope": "B40 contract testability only",
+  "geometry_feasibility": "unverified",
+  "visual": "unverified",
+  "next_actor": "P",
+  "next_action": "freeze supplemented execution contract; delegate implementation and one numerical run to B; independent C review"
+}

@@ -1,0 +1,46 @@
+{
+  "angles": [
+    40,
+    -20,
+    -30,
+    -70
+  ],
+  "min_z": 0.0,
+  "tool_position": [
+    5.2413649559021,
+    3.549999952316284,
+    2.0305373668670654
+  ],
+  "tool_horizontal_distance_from_base": 1.5658362669816983,
+  "hydraulics": {
+    "Shoulder": {
+      "distance": 1.462793575839834,
+      "ratio": 0.9067501973381437,
+      "overlap": 0.5376074600421261,
+      "closed_end_clearance": 0.3641962586436454
+    },
+    "Elbow": {
+      "distance": 1.001829923251696,
+      "ratio": 0.8196865930086998,
+      "overlap": 0.5137116452303423,
+      "closed_end_clearance": 0.15739281074095018
+    }
+  },
+  "aircraft_intersections": [],
+  "new_self_intersections": [],
+  "pass": true,
+  "enclosed_mating_intersections": [
+    [
+      "Robot_ArmSegment_0",
+      "Robot_Base_SlewRing"
+    ],
+    [
+      "Robot_ArmSegment_0",
+      "Robot_RotaryBase"
+    ],
+    [
+      "Robot_ElbowHydraulic_Rod",
+      "Robot_ElbowHydraulic_RodPin.001"
+    ]
+  ]
+}

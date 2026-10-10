@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-10-08_0017_c_weapons_stage_review_v01",
+  "role": "C read-only independent review",
+  "project_stage": "first overall blockout / fixed weapons diagnostic stage",
+  "status": "weapons_R3_stage_design_visual_failed_return_A_P",
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+    "sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+    "accepted": false
+  },
+  "B_handoff": "outputs/art/assets/mantis_lux/2026-10-07_2351_weapons_module_v15/data/fixed_handoff.json",
+  "handoff_check": "data/handoff_check.json",
+  "report": "reports/WEAPONS_STAGE_REVIEW.md",
+  "visual_evidence": "data/visual_review.json",
+  "validation": {
+    "fixed_package_hashes": "passed_34_of_34",
+    "approved_concept_personally_viewed": 1,
+    "candidate_views_personally_viewed": 5,
+    "design_visual": "failed_due_to_support_and_mount_integration",
+    "C_Blender_geometry_check": "not_run",
+    "whole_ship_assembly": "not_reviewed",
+    "user_acceptance": "not_run"
+  },
+  "issues": ["WEAP-C01", "WEAP-C02", "WEAP-C03"],
+  "next_action": "Send fixed-stage issue list to A/P; P assigns bounded main-gun support prototype and later twin-turret correction. C rechecks newly frozen results with registered geometry checks as needed."
+}

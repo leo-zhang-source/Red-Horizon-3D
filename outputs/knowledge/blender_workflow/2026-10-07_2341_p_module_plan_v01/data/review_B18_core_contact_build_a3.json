@@ -1,0 +1,27 @@
+{
+  "task_id": "B18_core_contact_build_a3",
+  "registration_sha256": "d69312e5e7728a23f96b6edece4dbf20758f0e72dabb7a06de189f56c90f7478",
+  "scope_review": "accepted_for_bounded_execution",
+  "module_ids": [
+    "B14.core.base.05",
+    "B14.core.base.06",
+    "B14.core.pressure.05",
+    "B14.core.pressure.06",
+    "B14.core.basin.05",
+    "B14.core.basin.06",
+    "B14.core.emitter.05",
+    "B14.core.emitter.06",
+    "B14.core.brace.0",
+    "B14.core.brace.inset.0"
+  ],
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18",
+  "findings": [
+    "P reviewed complete a3 build/helper diffs against prior full read. Same10-ID scope and new prefix, no ring/lens/other-brace propagation.",
+    "Millimetre node normalization responds to measured float-scale cracks; check thresholds unchanged, local coordinate and shape errors must remain within existing limits.",
+    "Outer shoes broaden/taper within existing footprint and source radius; actual brace load seat must still meet contact/containment, not material-only concealment of black pillar.",
+    "C a1 visual feedback bound by prior contract, full a3 strict recheck and actual multi-view needed. Second geometry repair, historical v14 failures retained."
+  ],
+  "guard_preflight": "passed",
+  "registered_at": "2026-10-08T08:01:31.379411+00:00",
+  "model_execution": "by B only, not executed by P"
+}

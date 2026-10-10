@@ -1,0 +1,190 @@
+{
+  "status": "proposed numeric inventory only; no Blender objects created or changed",
+  "parts": [
+    {
+      "id": "B26.root.1",
+      "status": "unchanged_proposed_part",
+      "external_boundary": [
+        [
+          243.19781000000003,
+          -141.25867000000002
+        ],
+        [
+          256.65728,
+          -20.87114
+        ],
+        [
+          463.69681,
+          -55.70953000000001
+        ],
+        [
+          588.5220300000001,
+          -148.8331
+        ],
+        [
+          460.8822,
+          -205.2321
+        ],
+        [
+          274.91228,
+          -184.38345
+        ],
+        [
+          240.24737000000002,
+          -167.64866
+        ],
+        [
+          243.19781000000003,
+          -141.25867000000002
+        ]
+      ],
+      "foot_ids": [
+        "B26.root.1.foot.1",
+        "B26.root.1.foot.2",
+        "B26.root.1.foot.3",
+        "B26.root.1.foot.4"
+      ]
+    },
+    {
+      "id": "B26.inner.1",
+      "status": "local_profile_override_and_hole_removal",
+      "external_boundary": [
+        [
+          257.45174000000003,
+          -313.16338
+        ],
+        [
+          246.84635000000003,
+          -215.84346000000002
+        ],
+        [
+          361.73824,
+          -227.96507000000003
+        ],
+        [
+          531.2385800000001,
+          -309.79282
+        ],
+        [
+          559.94484,
+          -339.97879
+        ],
+        [
+          459.80705000000006,
+          -437.14219
+        ],
+        [
+          325.75,
+          -391.54918000000004
+        ],
+        [
+          325.75,
+          -324.25
+        ],
+        [
+          258.65989,
+          -324.25
+        ],
+        [
+          257.45174000000003,
+          -313.16338
+        ]
+      ],
+      "foot_ids": [
+        "B26.inner.1.foot.1",
+        "B26.inner.1.foot.2",
+        "B26.inner.1.foot.3",
+        "B26.inner.1.foot.4"
+      ]
+    },
+    {
+      "id": "B26.inner.2",
+      "status": "unchanged_proposed_part",
+      "external_boundary": [
+        [
+          259.06934,
+          -328.00730000000004
+        ],
+        [
+          258.82335,
+          -325.75
+        ],
+        [
+          324.25,
+          -325.75
+        ],
+        [
+          324.25,
+          -391.03902000000005
+        ],
+        [
+          263.69383000000005,
+          -370.44378
+        ],
+        [
+          259.06934,
+          -328.00730000000004
+        ]
+      ],
+      "foot_ids": [
+        "B26.inner.2.foot.1",
+        "B26.inner.2.foot.2"
+      ]
+    },
+    {
+      "id": "B26.inner.3",
+      "status": "unchanged_proposed_part",
+      "external_boundary": [
+        [
+          366.15343,
+          -228.4309
+        ],
+        [
+          463.64676000000003,
+          -238.71689
+        ],
+        [
+          528.31016,
+          -306.71346
+        ],
+        [
+          366.15343,
+          -228.4309
+        ]
+      ],
+      "foot_ids": [
+        "B26.inner.3.foot.1",
+        "B26.inner.3.foot.2"
+      ]
+    }
+  ],
+  "local_face_group": "B27.inner1.bridge",
+  "owner": "B26.inner.1",
+  "separate_object": false,
+  "local_region": [
+    [
+      292.18344869335164,
+      -284.1924845968253
+    ],
+    [
+      454.09479114777395,
+      -411.3500966314159
+    ],
+    [
+      456.25655224450645,
+      -408.5974997900841
+    ],
+    [
+      294.34520979008414,
+      -281.4398877554935
+    ],
+    [
+      292.18344869335164,
+      -284.1924845968253
+    ]
+  ],
+  "foot_count": 12,
+  "source_geometry": "B23 frozen full source_geometry.json, bound in inputs.json",
+  "authority": "bridge_proposal_v3.json and updated_proposal_final_v3.json",
+  "protected": "All four exterior boundaries, other three entire parts, two approved seams, twelve feet, source geometry and non-target scene. Actual Blender protection remains for a separately authorized model task."
+}

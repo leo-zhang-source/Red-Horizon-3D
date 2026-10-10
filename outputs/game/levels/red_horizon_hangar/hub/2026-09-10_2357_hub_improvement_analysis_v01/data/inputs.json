@@ -1,0 +1,71 @@
+{
+  "purpose": "只读分析：机库作为主场景/枢纽的提升方向。不修改 godot_project；运行时截图在工程临时副本中进行。",
+  "created_local": "2026-09-10T23:57:32",
+  "inputs": [
+    {
+      "path": "godot_project/project.godot",
+      "sha256": "e4fa59170cfc386ebba274a846bc614a2f17c416c847e2b4b47c3933c97262e5",
+      "bytes": 4039
+    },
+    {
+      "path": "godot_project/main.tscn",
+      "sha256": "f8fe2fdab7cf75800fd5c4e34faf379b1adb52a8dc1eeda17e43415c125b4fe0",
+      "bytes": 7686
+    },
+    {
+      "path": "godot_project/场景/机库开场3D/hangar_intro_3d.tscn",
+      "sha256": "77c040596bbee63da790dc36962ae2f8057001dc2cef58d3fcda3ef81bab20d1",
+      "bytes": 664
+    },
+    {
+      "path": "godot_project/场景/机库开场3D/hangar_intro_3d.gd",
+      "sha256": "a1df717420af378ae7a9820eed07128282ffb7ffe19a0fcdfeb6d10be0358eb0",
+      "bytes": 8636
+    },
+    {
+      "path": "godot_project/场景/机库开场3D/ground_player_3d.gd",
+      "sha256": "df2bda37c85b6fd5b95a6fcc1f773d44b91baa1b6fced9dd6178b1262621edb1",
+      "bytes": 634
+    },
+    {
+      "path": "godot_project/场景/机库开场3D/ground_player_3d.tscn",
+      "sha256": "e803db4443e72cab6ef3a69f2d3454707b7a16285bc50cd693271446f5fee7d3",
+      "bytes": 625
+    },
+    {
+      "path": "godot_project/场景/机库开场3D/boarding_interaction_3d.gd",
+      "sha256": "08764a8e903f36c62a31c74ef314baad878a38ebd11a6f4fea9488161ec8c18f",
+      "bytes": 2315
+    },
+    {
+      "path": "godot_project/场景/机库开场3D/data/stage2_layout_v11.json",
+      "sha256": "43f5121c04ec4353349c0d8af04eca1fdbacc784416f062fba49e03b67e88478",
+      "bytes": 3157
+    },
+    {
+      "path": "godot_project/场景/机库开场3D/data/v11_reference.json",
+      "sha256": "8a2d9d871531fc50ee9b6b01444f8f0c1efae3ffd4a899bf837ea4cf6d3aa6ac",
+      "bytes": 756651
+    },
+    {
+      "path": "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay.glb",
+      "sha256": "f87e119bdf6ce2b86a670bab7c1f0f45893245a01c487d3a982ffaf75b9bb7f2",
+      "bytes": 39733660
+    },
+    {
+      "path": "godot_project/player/player.gd",
+      "sha256": "76ca2bacc44c30fe92c491cbfac71eded55af7a74d302b380ffa975b8e0583af",
+      "bytes": 4153
+    },
+    {
+      "path": "godot_project/player/quality.gd",
+      "sha256": "a23ea5c096726ab7d833dfa2af97e7813dce863bbb3f96ce331956bc4af0c89a",
+      "bytes": 3202
+    },
+    {
+      "path": "godot_project/robot_arm/robot_arm.gd",
+      "sha256": "39539cbbd80602c2364a47b1a2a04b3b725d9ae5170d89f823ffaea74a05d3c6",
+      "bytes": 6861
+    }
+  ]
+}

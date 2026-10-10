@@ -1,0 +1,8 @@
+{
+  "role": "A",
+  "status": "bounded_local_blockout_effect_accepted",
+  "model_operations": false,
+  "final_visual_acceptance": false,
+  "whole_core_acceptance": false,
+  "next_action": "P/B exact byte scoped checkpoint; P next bounded v10 task; C independently verifies"
+}

@@ -1,0 +1,485 @@
+{
+  "task": "P36_PROTOCOL_DEFINITION_COMPLETION",
+  "status": "fixed_definitions_pending_P_C",
+  "files": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/data/01_resource.json",
+      "sha256": "cddfe9c4224ac4b810f376fe6a886614ee4f3ccce1e0a48121f0068e39112f01",
+      "bytes": 826
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/data/02_resource.json",
+      "sha256": "3d96f4abb75ed19c2c84171d0c002ead066fc1a9f27cc3976b3e4d92cfc9e090",
+      "bytes": 822
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/data/03_resource.json",
+      "sha256": "a4307ca7d18c53639c630627e150003881c7d0db33c84d939c9ee13494473a3a",
+      "bytes": 830
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/data/budget_impact.json",
+      "sha256": "17fd9c3dca49101a37aeff9d96e9eacb54f43fbef8d79cef2e4ebcf5c4dcbeef",
+      "bytes": 33529
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/data/control_scope_snapshot.json",
+      "sha256": "616ef8936800bf5c87dec048f944b5c3595d0788551b00986f8b4d4808f2bd8a",
+      "bytes": 1245
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/data/dispatch.json",
+      "sha256": "42763bac31f7fe0938da8fdf1461668e89fd748c93b9e143d2306c02f4e7b004",
+      "bytes": 9685
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/data/environment.json",
+      "sha256": "b5fb831961f64aea417ff2ce824286c7b489c2a275f03e90761490489a6f7c17",
+      "bytes": 417
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/data/literal_results.json",
+      "sha256": "0c7fa3046f86ebe629eafb1d0229be2be18cec9a69740c1a8e269189a2f92cfc",
+      "bytes": 13368
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/data/namespace_inventory.json",
+      "sha256": "f8afa7c87d1146905756be141280fb578f09bb9b3ea8287ae5ac87933ef24fd8",
+      "bytes": 1684
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/data/reference_map_66.json",
+      "sha256": "dfe39b6951d0d7998fbe27371e2c6068e025663ca7fd5bdbbc35e2b47fce3395",
+      "bytes": 99637
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/data/registry_metadata.json",
+      "sha256": "2b1ba9e018f895dd1dc031418a2be76ca1dc9082a43180bb92ca346fea964364",
+      "bytes": 773
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/data/scene_manifest.json",
+      "sha256": "c11fbd5e993594048f39e4f998337b5334443b5e0035ef86f8c3795b9a246280",
+      "bytes": 13675
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/data/schema.json",
+      "sha256": "7ff38230988faef31ca22ce948bb80b98c51a3e323d16824da3fad7904932982",
+      "bytes": 2369
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/data/source_registration_check.json",
+      "sha256": "267ca59c643a36a1fbe518e398cc44f18d33566a3f579ea858fecbcbb34df282",
+      "bytes": 98
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/data/state.json",
+      "sha256": "d1449c18e1bc7b12e4bac9b84f56ed91da3ddb9848a635abb08365c65c5c9491",
+      "bytes": 812
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/data/static_audit.json",
+      "sha256": "fb930b30a953b02c828a449da4e132b8f47b1135107101171ef5437643842a5d",
+      "bytes": 46741
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/data/synthetic/C_counterexamples_replayed.json",
+      "sha256": "d1672dff2076d38d8ff6a63137c4e734c892a0de4c5587915bc62f9c2606613a",
+      "bytes": 412
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/data/synthetic/row_five_field_example.json",
+      "sha256": "01fc38edc878af1c06008097acc46480c8b172144ef7847453534d6be7621b6d",
+      "bytes": 686
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/data/synthetic/scope_fixture.json",
+      "sha256": "80139fcd0ff881acaefd43faf4ada6da60e970f869e6b4930be49b5e25c6f860",
+      "bytes": 5293
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/data/validation_matrix.json",
+      "sha256": "310517d99f5e514b611554b0b1072ffc0cc710041942a421ba681ee2d43c9082",
+      "bytes": 18806
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/logs/01_child.log",
+      "sha256": "784d877b9c3646d64ba87dc88c0e3a5f99d499c19f428a73b9c556fe87aa8d0d",
+      "bytes": 113
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/logs/01_static_contract.log",
+      "sha256": "cca537fa13739abe93c385c9b10411042c3fe2d432bcdc4f719160e747ba1f80",
+      "bytes": 839
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/logs/02_child.log",
+      "sha256": "db3d91385a0fbd6ed7915c27e3883eeca41e987f50615c82e85aa4902a3315e9",
+      "bytes": 53
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/logs/02_literal_controls.log",
+      "sha256": "4d92abd1b32c19fe542fa89af88172f2e7e910b26ffd987b73efff4b89d6b960",
+      "bytes": 835
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/logs/03_child.log",
+      "sha256": "5c1dd92fe5611f514ffe3ff46dd3bc3aeb23239365ebbe9c6dac33f57b822f95",
+      "bytes": 129
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/logs/03_prepare_handoff.log",
+      "sha256": "a3cc58043baa1685179c9fcc1043ebb1279ae839e3c60884db75dd020414695d",
+      "bytes": 851
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/reports/EQUIVALENCE_AND_HASH.md",
+      "sha256": "5cf00ff52ab4cf5de865936b88009a7222d94a214b96fb47bdbb29e6c4fff58b",
+      "bytes": 5417
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/reports/IMPLEMENTATION_REMAINS.md",
+      "sha256": "f28564737adf6742b929f91694a547c7d857041b8d57686a06c8991e964162a0",
+      "bytes": 1543
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/reports/PLAN.md",
+      "sha256": "f29715ce64bbe560bb425d1c7891aafd0bf331b01c4b445ecfaf1f86b571292c",
+      "bytes": 1183
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/reports/PROPOSAL.md",
+      "sha256": "7c5113483f0d260b2ce3ce7ab341255515463c2367c6382a1a27b8cec1196822",
+      "bytes": 3446
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/reports/REFERENCES.md",
+      "sha256": "d5eed55d911aeb0c953246c256d01734978869f8b9e4e7ad95099fb0f7f3f690",
+      "bytes": 14036
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/reports/SCOPES_AND_COMPLETENESS.md",
+      "sha256": "bb88dbf0d89b35cb264a1f7cbf4d6569c79ef481c194793d5c1ea6e552898fd1",
+      "bytes": 10324
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/reports/SPEC.md",
+      "sha256": "d17c93c226fda9d6a878389fe5797001d050cf0590a7d56eb6999d9a0d3d0295",
+      "bytes": 1348
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/reports/STREAM_AND_MARKER.md",
+      "sha256": "1e8d65af8301c54b295397a6fa768d4852bfffb458e8c6b1a3a5711b85a4ff92",
+      "bytes": 6914
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/reports/VALIDATION.md",
+      "sha256": "387af7753bed9ce6296c5963f0edbb9195b084fa67a776a09fcadf8fe0ad65f9",
+      "bytes": 2817
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/scripts/bounded_check.py",
+      "sha256": "0a79bb32ed493be0e220c3e170cfbbe0f8ce8008b8e1adaa2a7fb9ae62221ac6",
+      "bytes": 3523
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/scripts/build_contract.py",
+      "sha256": "3405c0398c167a5fb7713026f24e0464fc757dc4bd627c93a33db189ee0ef6ba",
+      "bytes": 14307
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/scripts/build_contract_initial.py",
+      "sha256": "3bcd6befc7e8da25f2c89cbd3b6b5d370198d3e0d2e5ea34732bb194b067cce9",
+      "bytes": 14229
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/scripts/definition_model.py",
+      "sha256": "099c6b4fffa006d728901c5b180315f5005eefe73a9359e741e6bb58325c5fd5",
+      "bytes": 8328
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/scripts/freeze_handoff.py",
+      "sha256": "377bc3210699c18670c21f2efc1b3b36c0432d8874b83a45ae0280e964a06448",
+      "bytes": 1981
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/scripts/literal_controls.py",
+      "sha256": "627182a44631aa6fd04a0bd02bcaadc351cbe26e5e10bb5cf6eadfc68b9b3b82",
+      "bytes": 10938
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/scripts/prepare_handoff.py",
+      "sha256": "1181b27651f8b881315fb7163d70d3ccf53a535de9a6e4a4df72fb0a97164a3b",
+      "bytes": 9245
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/scripts/verify_handoff.py",
+      "sha256": "6e48622772f24fe17c65f111b9a7109d74a388278a2a3500be3efd1725960eaa",
+      "bytes": 2502
+    }
+  ],
+  "external_inputs": [
+    {
+      "path": "/Library/Developer/CommandLineTools/usr/bin/python3",
+      "sha256": "5c5950c62eee5fd227a67e4bdfcde81c9add59799bba0949635f3d5ba9661c26",
+      "absolute": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1852_shield_contract_completion_v40/reports/IMPLEMENTATION_CONTRACT_DRAFT.md",
+      "sha256": "15a50c76f282e0b8dc7963f06c43827e9ccd49da2ec5e05cce9b2d93cbd29d6c"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1921_shield_finite_execution_v41/data/final_handoff.json",
+      "sha256": "882fcc94776735bdaaefe7cf855cf125a92cb1e23af47c612a2d51033defbd88"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2048_bridge_rule_precision_v46/data/evidence_schema.json",
+      "sha256": "9e75ddf918133c4441a51ba1ce35fbea504a2aed848e5a4a368a73bcf79ef1a1"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2048_bridge_rule_precision_v46/data/fixed_handoff.json",
+      "sha256": "30e035cbd3175a176a57d9988683a80f4ca8933e60e922147bf1c1aa6a78c584"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2048_bridge_rule_precision_v46/reports/FULL_RULE_SPEC.md",
+      "sha256": "06aaa9bbdb0254c5a6ec9218d95dc042daa0acc56920cf88cf00d9cf28265609"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/data/final_handoff_r2.json",
+      "sha256": "e0e75555f270bfcde751a9c9f8066b88a0b4442b2d497c5586e7be1b6991103a"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/reports/RESULT_R2.md",
+      "sha256": "e38cb3b4291ce6e1358c9a423c353ddcd543a16ef8ca361a689f967157275410"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/data/registration_request.json",
+      "sha256": "605884723e3f7ad99f191d8acd9b9bfc1f631c9810686f3e187ea39237da533f"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/atlas.py",
+      "sha256": "634be2c6c7d73dacdd58a7421c3703b971a9af7d33a362aabab325234f045348"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/check_coherent.py",
+      "sha256": "dfaa69b0fc01305a10a3be08b9583a95736bee0055fe7a1623c55ebf11adc21d"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/check_fields.py",
+      "sha256": "40b5d1e746935e46288e6ef9f8e2b9183c10a41e20a8cb6aa8e5bdf1a4ae1565"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/check_representation.py",
+      "sha256": "eedfbf73f52e9945388c35b71a1019547fdf5aee88148164aa425d952d336d46"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/coherent_bridge.py",
+      "sha256": "3804dbceb2dd105615a14acd4e6cdbea126a5a9e7765cf426a3fa0109fcc067f"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/completion_gates.py",
+      "sha256": "c24de5c25b0b87c128e2a604f8efdc44d18b2a274021c1f3bed96411d06e3efe"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/evidence.py",
+      "sha256": "61af8c48af6b32adde044cc5d3aa134eb10f73af06bd833986a424f2f12af95e"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/exact_math.py",
+      "sha256": "59f26e18185cb6a5bf1e6495cfa313854558d23d8a6db3cc23e8a43dbdabbaff"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/planar.py",
+      "sha256": "c61c96d805583047cffce09c125989d401b810b4132ca30358745ba09e3b08cf"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/prepare_metadata.py",
+      "sha256": "d729973d83fdeeddf1173b83cec4c70c18fe6e15667d9e91505dfdf65bbd185d"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/prepare_r2_metadata.py",
+      "sha256": "0603a0e2a47fd64f05b75439d132eb89b9f6571bcff0025761718920cc275b7a"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/prepare_registration.py",
+      "sha256": "80650f9b8179f36a10c0639ec4a63558a4fe1571fec0a63502a70740594729ac"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/qualify.py",
+      "sha256": "3213e810d84eeb87e366e26179ce29a66e5984081a44575c6b763f5555442ef2"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/represent.py",
+      "sha256": "b8588191ccf75172530fca0f286b4df649c04a1500d9fb7ed82b50be8acd4777"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/revision_controls.py",
+      "sha256": "644fcabad73336d9c13c9bdab4ac0d08bf21d247075b0991740df365771d6f6e"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/run_bounded.py",
+      "sha256": "29b0b739edf61de744c31588971f6d19114a70cf0386b60ee83c94f5063ddda4"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/set_containment.py",
+      "sha256": "3e18eb9b58e1a0395f61d7506786c0208c6be8c5df18bf435bf67236452dcbaa"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/synthetic_controls.py",
+      "sha256": "8ca91022915df132f85051d6db12379ccaf8e520944b9479f3d548ba142fc40a"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/verify_registration.py",
+      "sha256": "cbad48837c5e45f607607b55ad0737124d58fcbf1a74a5e9bf6cbf22298af75a"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/scripts/worker.py",
+      "sha256": "dfaf0dedefbce1cae9cbee8017b6270d0ba512f22a0440f6e97e3629d1e61ed8"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2233_evidence_protocol_proposal_v53/data/budget_ledger.json",
+      "sha256": "e75437df1dcf3c300e69c469dc0c2ae543b91d22ebde6b3171fb0d6d046427b6"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2233_evidence_protocol_proposal_v53/data/fixed_handoff.json",
+      "sha256": "446efd77e86d0fdc6dec02e11d196f55fcb0a3003a6abdd3faa96d28bbaec79b"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2233_evidence_protocol_proposal_v53/data/schema.json",
+      "sha256": "02955c2567d3ed1b1d83997699b147ca7d257d74d94c460a22c422adff6c86a6"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2233_evidence_protocol_proposal_v53/data/static_audit.json",
+      "sha256": "9fc65c1e0497e0cee7b29d46a944da8dff875ee7bbc6c3146b83966cdf473a11"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2233_evidence_protocol_proposal_v53/data/validation_matrix.json",
+      "sha256": "0ac3ce33c8c2037e2027793af67f9ce6763477eb6737283cd3b114b27f1219ab"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2233_evidence_protocol_proposal_v53/reports/BUDGET.md",
+      "sha256": "285d0845b0054005ce5614f9896bda8826a2f9a684381191cc02152a5392ec59"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2233_evidence_protocol_proposal_v53/reports/PROPOSAL.md",
+      "sha256": "be9d32ee8e92ca400eef989dad34ec97abe8902a2a7e590c3ed02245180b3189"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2233_evidence_protocol_proposal_v53/reports/SCHEMA.md",
+      "sha256": "3e4d6e68bb10d47a757ead5fbb5b3b092cb1ddde47a8c8366d5d3be02f45296e"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2233_evidence_protocol_proposal_v53/reports/STATE_PROTOCOL.md",
+      "sha256": "172419d94f92c40561079e0e0252898af3ea7f312172f161eb4cf9afec92f5a8"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2233_evidence_protocol_proposal_v53/reports/VALIDATION.md",
+      "sha256": "17cfdbe2d421fc2bf8bfbefb8f6be1ac44c1eb29355f4d7c07849848d4ef4ec8"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_1921_shield_finite_execution_plan_v22/reports/TASK_CONTRACT.md",
+      "sha256": "472e6346cb76d84124ab0da44002a39de313ccbc930f977acfc07222644c05e7"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2048_bridge_common_representation_decision_v24/reports/DECISION.md",
+      "sha256": "fb396b4f4172e7571ac475dc16e90fdcd3dcb405f84867e177381d7dc0a7e612"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2114_c_bridge_four_definitions_review_v01/data/static_definition_audit.json",
+      "sha256": "77a9ca79d4f915a7ff72929237755ef44b72263491fc63d268b581ae7ca92e24"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2114_c_bridge_four_definitions_review_v01/reports/INDEPENDENT_FOUR_DEFINITION_REVIEW.md",
+      "sha256": "2f1d0a533392544d9b37e1545a0044f2e373d6825467aaf7f02b816be9072fd0"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2118_bridge_coherent_numeric_plan_v29/reports/P_C_TO_A_RESOURCE_STOP_HANDOFF.md",
+      "sha256": "f78eb7c4d0d3529a5cb51a4521b394e45e1a0a356c9b81234c9d7db61d8515e0"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2118_bridge_coherent_numeric_plan_v29/reports/P_POSTRUN_CLOCK_LIMITATION.md",
+      "sha256": "d2869cbe375b4a360a6db2e2735166a9f4c5a4078f44e9e8e6c17e21a7aaf24d"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2118_bridge_coherent_numeric_plan_v29/reports/TASK_CONTRACT.md",
+      "sha256": "49ca1539a754204249fc0c4e3576acc4b3ab62f002b7ebcd6ae8b4f3e1828c60"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2221_c_b48_r2_resource_stop_review_v01/data/bindings_and_receipts.json",
+      "sha256": "bd2afea7b0c3b5d96eba77563419a6bc771eda7d49545633ba120c0fe5ad6934"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2221_c_b48_r2_resource_stop_review_v01/data/clock_resource_audit.json",
+      "sha256": "ce066fb8c37eb25302c3777e1cce83f13c0346c799f70ba65bec8404d153d640"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2221_c_b48_r2_resource_stop_review_v01/data/jsonl_prefix_audit.json",
+      "sha256": "fe9a299e137626930f8a45d84c9790fbd962e94f958d37195c18e0a8684af105"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2221_c_b48_r2_resource_stop_review_v01/reports/B48_R2_RESOURCE_STOP_REVIEW.md",
+      "sha256": "f7330658a2eb3eb7a0e6ece219fa74dbd590e6345e1bfe504cb493aa0dbeb3a1"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2233_evidence_protocol_revision_plan_v34/data/inherited_limits.json",
+      "sha256": "e95fdcf184cc35b88db7a4b90529288ff8d20192ef1812a3811f34a969b871f0"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2233_evidence_protocol_revision_plan_v34/reports/A_DIRECTION.md",
+      "sha256": "0e25e71548e361d092054698d545bd6cc5d6256fafbe2bb763d788ecbe6a5112"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2233_evidence_protocol_revision_plan_v34/reports/P_C_B53_TO_A_DECISION_HANDOFF.md",
+      "sha256": "f3ba95aa79c4360046f09fd8cd036c144fc91941b6a87f2ba2a798e374382578"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2233_evidence_protocol_revision_plan_v34/reports/TASK_CONTRACT.md",
+      "sha256": "ffb4988c22b5b793db5e23b950f643872af364a0e0019569c29711a46633ec3a"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2251_c_b53_evidence_protocol_review_v01/data/assessment.json",
+      "sha256": "6a6ac9acae9d3ab8a7b6375db30b39d42a1ea6d41b86b03bd981d8c85bd76b15"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2251_c_b53_evidence_protocol_review_v01/data/literal_counterexamples.json",
+      "sha256": "b7b53e5dcc4fbd021ae91b02bd13d2a04f7e1433486b923e47d3059d7892815e"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2251_c_b53_evidence_protocol_review_v01/data/static_audit.json",
+      "sha256": "7f21f2ccf06f71c929dcf4e4864b58e0e5976ae4e25932650eaa3c7321828ce6"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2251_c_b53_evidence_protocol_review_v01/reports/B53_PROTOCOL_REVIEW.md",
+      "sha256": "a6ccbc6f5a39c6d63a799489b4c9bc8ed1440457d361e9e0bb9181ca0b2d1d01"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2301_protocol_definition_completion_plan_v36/reports/A_TECHNICAL_REVISION_DIRECTION.md",
+      "sha256": "83b3cb5c138eb8f6bce0063a840d95fb96ce950dd852d4082c5b22096f0654cc"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2301_protocol_definition_completion_plan_v36/reports/TASK_CONTRACT.md",
+      "sha256": "275a2c67e50eea4f3be16d0c0143124183b3442bf74486e6d1999708f29c0699"
+    }
+  ],
+  "exclusions": [
+    "data/04_resource.json",
+    "data/05_resource.json",
+    "logs/04_child.log",
+    "logs/04_freeze_handoff.log",
+    "logs/05_child.log",
+    "logs/05_verify_handoff.log"
+  ],
+  "tables": 66,
+  "emit_sites": 79,
+  "pair_calls": 6,
+  "literal_passed": 99,
+  "production_numeric": 0,
+  "model": 0,
+  "Blender": 0,
+  "render": 0,
+  "old_B48_used": 1,
+  "old_B41_used": 1,
+  "future_implementation": "explicitly incomplete",
+  "future_capacity": "unknown",
+  "next_action": "P integrity -> C definition review; no production permission"
+}

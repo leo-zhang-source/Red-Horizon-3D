@@ -1,0 +1,7 @@
+# P scope review of fixed B40
+
+Fixed handoff142ca7547f235a4ee52711ceed3a42f95338680251bc91710983dad22f9a8d3d verified20files+106inputs=126refs in log02. P read implementation contract, evidence format and C-response. Scope is one coherent specification only; proposed amendments and20+80micrometre allocation remain inactive. Original total1e-4representation/.02actual bearing, nominal3m, approved four plates/bridge/feet/contours, materials/transforms/protection remain; no numeric/model execution claimed.
+
+The draft now separates frozen referencesS, real highest-sourceH and finite representationK; gap extension and bridge-vertex priority are explicitly proposed for A. Physical atlas coverage counts once while each old reference still imposes its own complete constraints. It specifies a finite certificate schema for domains/maps/full pairing/boundaries/errors, actual identity-matrix storage pipeline,simulated versus actual model evidence, and bounded resource/failure gates. No document-only full feasibility proof required.
+
+Forward to C for one independent testability assessment, focusing on precise remaining specification contradictions if any, not demanding future actual data now. C evaluates schema sufficiency and reference/physical-coverage distinctions; A then makes one amendment/finite-execution decision.126 hashes only prove packet integrity; no geometry,C,visual or model acceptance. P authored no geometry/checking algorithm.

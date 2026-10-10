@@ -1,0 +1,5 @@
+# P17 technical archive and sector06 diagnosis
+
+B_CORE / P17_CORE_CHECKPOINT_SECTOR06_PROBE. Contract03f30e298c3232c0a41fafff2854d992ca9eeb7f09ca4350d2c1f7646f783619; A1739/C32 actual acceptance refs bound in inputs. Copy exact accepted B32 bytes, never Blender resave; scope onlyP13 base05outer/outer.1lower local coarse effect plus protected regressions and inheritedcarrier05 technical scope. Final surface/user/wholecore/other sectors unaccepted.
+
+Independent actual06 extraction: base06/carrier06/backing06 full raw/eval properties/topology, full triangle domains and actual touched source/neighbor references; classify intended carrier top/lower by actual geometry separately from face normals. All full scene objects/frozen bytes protected. Numerical whole-domain overlaps/holes/negative/excessive gaps and source IDs, normal variation separate knee, self/neighbor intersections, and accepted05 adjacency quantified. One next-local-task proposal only. No geometric model attempts/new-shape render/save/edit. Blender commands require P registration. Actual-data diagrams may be drawn and viewed.

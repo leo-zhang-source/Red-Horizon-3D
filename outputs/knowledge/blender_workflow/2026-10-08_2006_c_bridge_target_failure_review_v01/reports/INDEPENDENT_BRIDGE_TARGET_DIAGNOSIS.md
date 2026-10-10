@@ -1,0 +1,31 @@
+# C independent diagnosis of B41 bridge target first failure
+
+## Frozen scope
+
+P22 assigned a read-only diagnosis of B41's first stopped cell `B26.inner.1.atlas.000210`. B41 `data/final_handoff.json` SHA-256 is `882fcc94776735bdaaefe7cf855cf125a92cb1e23af47c612a2d51033defbd88`. I independently rehashed its 52 local files and 204 referenced inputs, including external runtime references: 256/256 match, with no changed path. The single B41 numerical execution is spent (1/1); no model execution was made. B41 reports completion only of fixed inventory/derived references and root1 source qualification. Inner1 stopped at the first failure; inner2/3, finite K, full mapping/errors, topology, 3D collision, complete feet/bridge bearing and actual Blender evaluation were not run.
+
+The P22 C task, P22 contract and A1918 design decision are frozen at SHA-256 `6f9b6ef7d8c4d5740dd2edfe81a7d8233b882bd8a547e5d7a0887abe036c874a`, `472e6346cb76d84124ab0da44002a39de313ccbc930f977acfc07222644c05e7` and `f0791325482e12794912c9068423ddc9b7b9aa2825469efd4b6282281afddd55`. The approved B27 final rule and bridge data are SHA-256 `397d55f18100b73485ac53359d2726e4d9d92be1063cfe05bbeecaa6388fa708` and `648bb96e358963ee8113b612f837513612391e9015e4f7c36686d352980a5c28`.
+
+The C calculation is in `scripts/analyze_witness.py`, `data/independent_witness_geometry_v2.json` and `logs/11_physical_domain_crossings.log`. It interprets the frozen binary64 B27 coordinates as exact rational numbers, matching the approved contract, but uses its own shoelace, point-location and convex half-plane clipping code. It does not rerun B's arrangement or K construction. `scripts/edge_coherence.py` separately compares the frozen bridge end edge with target triangle 1824.
+
+## Exact four-point witness
+
+The four-point witness has positive exact area **4.037453376187537×10⁻¹⁶ m²**. Its displayed vertices collapse into two nearly coincident pairs, spanning about 0.4375 m along the bridge end and only about 10⁻¹⁵ m across it. This positive area is small, but the contract gives no area exception and C has not discarded it.
+
+All four vertices are inside the approved `B26.inner.1` physical outline and none of the witness edges properly crosses that outline. Two witness vertices lie exactly on B27 `local_boundary`, the other two are strictly inside it. Exact clipping with the convex local bridge boundary preserves **the entire witness area**; the center-point bridge classification is therefore correct for this cell and is not hiding a straddling outside portion.
+
+I checked all 1,840 frozen `bottom_vertices` target triangles against the witness bounding box. Only target 1824 has an overlapping box. Exact polygon clipping gives **zero positive intersection area** with that triangle; the covered sum over all 1,840 is exactly zero. The entire positive-area witness is uncovered in the frozen target dictionary. B41's `references.jsonl` independently identifies `B26.inner.1.bridge.1824.lower` as the corresponding lower target, with XY domain equal to the B27 triangle. Its bottom-vertex priority and separate plane residual are preserved; neither H nor a plate declaration is an approved bridge substitute.
+
+The 18 frozen bridge side segments are present (left 8, right 6, start 2, end 2). The witness lies along the first `end` segment; its center is about 1.8×10⁻¹⁵ m from that segment in a floating distance calculation. This locates the seam; the exact coverage conclusion above does not rely on that approximate distance.
+
+## Source of the gap and classification
+
+B27's local end edge begins at `(454.09479114777395, −411.3500966314159)` and ends at `(456.25655224450645, −408.5974997900841)`. Triangle 1824 begins at the same corner and has a grid-boundary vertex `(454.36501128034064, −411.006022032011)`. As exact rationals these three frozen binary64 XY points are **not collinear**: the cross product of the full local end edge with the triangle boundary vertex is `6.459925510140532×10⁻¹⁵ m²`, a signed perpendicular offset of about `1.8456929719909047×10⁻¹⁵ m`. The witness lies between the two edges: its boundary points have zero cross product against the local edge, while its inner points sit on the target edge. `data/edge_coordinate_coherence.json` retains the exact determinant and all four witness signs.
+
+The B27 generator constructs the local polygon corners with `xy(t,w)` and later constructs grid-triangle vertices with separate `xy(t,w)` evaluations (`local_bridge_v3.py`). Independent binary64 operations need not place every intermediate grid point exactly on the rational straight segment between the saved corners. This is a **supported explanation** for the measured wedge; the precise internal floating-operation sequence has not been replayed here. B27's older floating polygon report gave `projected_missing_area: 0.0`, but that report is not an exact coverage certificate and does not negate the frozen rational witness.
+
+For this cell, B41's `bridge_target_uncovered` predicate is correct against the frozen exact domains. Its `DESIGN_CONFLICT` category does **not** establish that the approved silhouette, bridge height or physical design must change. The confirmed issue is incomplete positive-area coverage in the frozen numerical target/domain representation at the end boundary. C has not proved that this is the only uncovered cell, that a later finite representation can pass, or that every possible target-closure rule preserves all approved edges and fields.
+
+## Disposition and bounded next step
+
+**B41 remains stopped and failed at source qualification.** Do not drop the area, relax the exact coverage requirement, use H+0.25 inside the bridge, or silently change B27's 1,840 bottom-vertex targets, local boundary or 18 side segments. P should frame a finite target-coherence decision: specify how the positive seam domain receives an explicit bridge target while preserving the approved physical domain and fixed priority, or show a concrete incompatibility that needs A's design decision. Any new numerical execution needs separately authorized budget and a new frozen batch; the spent B41 run is not retried or overwritten. The full later K/error/physical/visual stages remain unknown.

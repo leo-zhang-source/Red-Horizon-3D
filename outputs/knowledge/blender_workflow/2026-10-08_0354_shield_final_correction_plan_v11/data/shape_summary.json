@@ -1,0 +1,74 @@
+[
+  {
+    "id": "B26.root.1",
+    "area": 42685.928720946264,
+    "bottom_range": [
+      132.10261392947388,
+      213.25000001188585
+    ],
+    "top_range": [
+      135.10261392947388,
+      216.25000001188585
+    ],
+    "minimum_normal_thickness_m": 2.4918407756306524,
+    "foot_ids": [
+      "B26.root.1.foot.1",
+      "B26.root.1.foot.2",
+      "B26.root.1.foot.3",
+      "B26.root.1.foot.4"
+    ]
+  },
+  {
+    "id": "B26.inner.1",
+    "area": 39003.395151812205,
+    "bottom_range": [
+      89.33273605176225,
+      198.19025295991054
+    ],
+    "top_range": [
+      92.33273605176225,
+      201.19025295991054
+    ],
+    "minimum_normal_thickness_m": 2.564064627600778,
+    "foot_ids": [
+      "B26.inner.1.foot.1",
+      "B26.inner.1.foot.2",
+      "B26.inner.1.foot.3",
+      "B26.inner.1.foot.4"
+    ]
+  },
+  {
+    "id": "B26.inner.2",
+    "area": 3438.9086035261,
+    "bottom_range": [
+      141.62074145384594,
+      179.44966758212075
+    ],
+    "top_range": [
+      144.62074145384594,
+      182.44966758212075
+    ],
+    "minimum_normal_thickness_m": 2.7547885063647075,
+    "foot_ids": [
+      "B26.inner.2.foot.1",
+      "B26.inner.2.foot.2"
+    ]
+  },
+  {
+    "id": "B26.inner.3",
+    "area": 2982.0424760560504,
+    "bottom_range": [
+      194.1680367954201,
+      208.50549979791333
+    ],
+    "top_range": [
+      197.1680367954201,
+      211.50549979791333
+    ],
+    "minimum_normal_thickness_m": 2.9687444906324267,
+    "foot_ids": [
+      "B26.inner.3.foot.1",
+      "B26.inner.3.foot.2"
+    ]
+  }
+]

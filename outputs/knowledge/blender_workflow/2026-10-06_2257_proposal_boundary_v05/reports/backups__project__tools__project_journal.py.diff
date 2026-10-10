@@ -1,0 +1,31 @@
+--- backups/project/tools/project_journal.py
++++ /Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py
+@@ -14,6 +14,7 @@
+     sub=parser.add_subparsers(dest='action',required=True)
+     sync=sub.add_parser('sync');sync.add_argument('--runtime-dir',type=Path,default=Path.home()/'Library/Application Support/Godot/app_userdata/Red Horizon 3D/logs')
+     run=sub.add_parser('run');run.add_argument('--log',type=Path,required=True);run.add_argument('--timeout',type=int,default=300);run.add_argument('command',nargs=argparse.REMAINDER)
++    run.add_argument('--blender-task', help='Existing outer Mantis task ID; not a new authorization')
+     note=sub.add_parser('record');note.add_argument('--kind',choices=['error','lesson'],required=True);note.add_argument('--title',required=True);note.add_argument('--detail',required=True);note.add_argument('--evidence',required=True);note.add_argument('--status',default='已核实')
+     args=parser.parse_args();store=args.store.resolve();store.mkdir(parents=True,exist_ok=True)
+     # Serialize concurrent editor/session and scheduled updates.
+@@ -52,11 +53,18 @@
+             command=args.command[1:] if args.command and args.command[0]=='--' else args.command
+             if not command:parser.error('run needs a command after --')
+             args.log.parent.mkdir(parents=True,exist_ok=True)
++            from blender_workflow_guard import preflight
++            rejection = preflight(ROOT, command, args.log, args.blender_task)
+             # Exclusive creation keeps failed and successful attempts separately reviewable.
+             with args.log.open('x') as log:
+                 try:
+-                    result=subprocess.run(command,cwd=ROOT,stdout=log,stderr=subprocess.STDOUT,timeout=args.timeout)
+-                    exit_code=result.returncode
++                    if rejection:
++                        exit_code=3
++                        log.write('WORKFLOW_BLOCKED: '+rejection+'\n')
++                        record('error', '建模命令未获外层流程放行', rejection, str(args.log), status='执行前已拦截')
++                    else:
++                        result=subprocess.run(command,cwd=ROOT,stdout=log,stderr=subprocess.STDOUT,timeout=args.timeout)
++                        exit_code=result.returncode
+                 except subprocess.TimeoutExpired:
+                     exit_code=124;log.write('ERROR: command timed out\n')
+                 except OSError as error:

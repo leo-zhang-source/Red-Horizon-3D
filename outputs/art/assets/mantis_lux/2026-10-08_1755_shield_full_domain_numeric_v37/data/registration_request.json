@@ -1,0 +1,70 @@
+{
+  "task": "P18_SHIELD_FULL_DOMAIN_NUMERIC",
+  "status": "awaiting_P_static_review_not_executable",
+  "scripts": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37/scripts/draw_evidence.py",
+      "sha256": "9f1d74c9fcf2f341ad6d260455fdc9342b05e4b7a6752c8aa9e8f28bf0ee97ca",
+      "bytes": 2632
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37/scripts/exact_graph.py",
+      "sha256": "36487458b82fca31e16f14f635bf50b14b3305f73450766226b6fd4b9a7a4663",
+      "bytes": 7101
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37/scripts/prepare_registration.py",
+      "sha256": "708cadd5ea76d67936733964f8cd1680e2c18e4de3a4468691fae3948c268a44",
+      "bytes": 5162
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37/scripts/run_bounded.py",
+      "sha256": "1700649acf946ac817897a8a98e8702876a80f54d0c47c50b3e0f14fb1714a2a",
+      "bytes": 5709
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37/scripts/validate_domains.py",
+      "sha256": "5e887a0d9228d9c39a5eb330bb3cd19dbe97cefa25516a05d69277e32a74548b",
+      "bytes": 27257
+    }
+  ],
+  "parameters": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37/data/parameters.json",
+    "sha256": "a6fb1fc96b5bd00d5b26d477fde4d7482df3c19b5ded61813041d0caadaa27bc"
+  },
+  "inputs_manifest": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37/data/inputs.json",
+    "sha256": "b5c25251911705f02963ae62f62f1b05abab2bdfb9d1d7abf6ccef7fe9a672c8"
+  },
+  "input_count": 45,
+  "argv": [
+    "/Library/Developer/CommandLineTools/usr/bin/python3",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37/scripts/run_bounded.py"
+  ],
+  "exclusive_start_marker": "outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37/data/execution_started.json",
+  "requested_log": "outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37/logs/10_single_numeric_execution.log",
+  "journal_timeout_seconds": 1775,
+  "numerical_execution_started": false,
+  "scope_records": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37/reports/PLAN.md",
+      "sha256": "77e4527fe0cc5ddf1416bb65e9c3d61f9d9a9bec0c72b7eddf1440f090dd1604"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37/reports/RESOURCE_PLAN.md",
+      "sha256": "7fd01e8bd389a292815465fc57cf95cf68119bed79685db38adcc1b1a0f8e97c"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37/reports/SPEC.md",
+      "sha256": "09ba49105976277601e788a484e22f3ee35ae12bf3c60514b4ca893e61b64162"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37/data/scene_manifest.json",
+      "sha256": "9bfe8a6fc0e9739cd101df0721ad456a31c01a7069f25a35e071f39e6a79be53"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37/data/static_inventory.json",
+      "sha256": "8089d3aa50ac767e22a70cc1d746deda1f616f573be0683d2425f32c35bf2b98"
+    }
+  ]
+}

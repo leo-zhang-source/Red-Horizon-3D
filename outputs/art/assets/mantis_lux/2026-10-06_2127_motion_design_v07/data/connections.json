@@ -1,0 +1,212 @@
+[
+  {
+    "name": "design.laser.buffer.-1",
+    "parent": "laser.mount",
+    "a_local": [
+      -95.0,
+      -72.0,
+      19.0
+    ],
+    "b_local": [
+      -95.0,
+      -167.0,
+      19.0
+    ],
+    "kind": "static telescopic actuator proposal"
+  },
+  {
+    "name": "design.laser.buffer.1",
+    "parent": "laser.mount",
+    "a_local": [
+      95.0,
+      -72.0,
+      19.0
+    ],
+    "b_local": [
+      95.0,
+      -167.0,
+      19.0
+    ],
+    "kind": "static telescopic actuator proposal"
+  },
+  {
+    "name": "design.turret.0.return.-1",
+    "parent": "weapon.0.pitch",
+    "a_local": [
+      -16.0,
+      -18.0,
+      10.0
+    ],
+    "b_local": [
+      -16.0,
+      -63.0,
+      10.0
+    ],
+    "kind": "static telescopic actuator proposal"
+  },
+  {
+    "name": "design.turret.0.return.1",
+    "parent": "weapon.0.pitch",
+    "a_local": [
+      16.0,
+      -18.0,
+      10.0
+    ],
+    "b_local": [
+      16.0,
+      -63.0,
+      10.0
+    ],
+    "kind": "static telescopic actuator proposal"
+  },
+  {
+    "name": "design.turret.1.return.-1",
+    "parent": "weapon.1.pitch",
+    "a_local": [
+      -16.0,
+      -18.0,
+      10.0
+    ],
+    "b_local": [
+      -16.0,
+      -63.0,
+      10.0
+    ],
+    "kind": "static telescopic actuator proposal"
+  },
+  {
+    "name": "design.turret.1.return.1",
+    "parent": "weapon.1.pitch",
+    "a_local": [
+      16.0,
+      -18.0,
+      10.0
+    ],
+    "b_local": [
+      16.0,
+      -63.0,
+      10.0
+    ],
+    "kind": "static telescopic actuator proposal"
+  },
+  {
+    "name": "design.drive.-1.ram.00",
+    "parent": "next.drive.-1.mount",
+    "a_local": [
+      36.0,
+      195.0,
+      0.0
+    ],
+    "b_local": [
+      37.0,
+      232.0,
+      0.0
+    ],
+    "kind": "static telescopic actuator proposal"
+  },
+  {
+    "name": "design.drive.-1.ram.06",
+    "parent": "next.drive.-1.mount",
+    "a_local": [
+      -36.0,
+      195.0,
+      4.408728563427486e-15
+    ],
+    "b_local": [
+      -37.0,
+      232.0,
+      4.531193010457986e-15
+    ],
+    "kind": "static telescopic actuator proposal"
+  },
+  {
+    "name": "design.drive.-1.ram.08",
+    "parent": "next.drive.-1.mount",
+    "a_local": [
+      -18.0,
+      195.0,
+      -31.17691421508789
+    ],
+    "b_local": [
+      -18.5,
+      232.0,
+      -32.042938232421875
+    ],
+    "kind": "static telescopic actuator proposal"
+  },
+  {
+    "name": "design.drive.-1.ram.10",
+    "parent": "next.drive.-1.mount",
+    "a_local": [
+      18.0,
+      195.0,
+      -31.17691421508789
+    ],
+    "b_local": [
+      18.5,
+      232.0,
+      -32.042938232421875
+    ],
+    "kind": "static telescopic actuator proposal"
+  },
+  {
+    "name": "design.drive.1.ram.00",
+    "parent": "next.drive.1.mount",
+    "a_local": [
+      36.0,
+      195.0,
+      0.0
+    ],
+    "b_local": [
+      37.0,
+      232.0,
+      0.0
+    ],
+    "kind": "static telescopic actuator proposal"
+  },
+  {
+    "name": "design.drive.1.ram.06",
+    "parent": "next.drive.1.mount",
+    "a_local": [
+      -36.0,
+      195.0,
+      4.408728563427486e-15
+    ],
+    "b_local": [
+      -37.0,
+      232.0,
+      4.531193010457986e-15
+    ],
+    "kind": "static telescopic actuator proposal"
+  },
+  {
+    "name": "design.drive.1.ram.08",
+    "parent": "next.drive.1.mount",
+    "a_local": [
+      -18.0,
+      195.0,
+      -31.17691421508789
+    ],
+    "b_local": [
+      -18.5,
+      232.0,
+      -32.042938232421875
+    ],
+    "kind": "static telescopic actuator proposal"
+  },
+  {
+    "name": "design.drive.1.ram.10",
+    "parent": "next.drive.1.mount",
+    "a_local": [
+      18.0,
+      195.0,
+      -31.17691421508789
+    ],
+    "b_local": [
+      18.5,
+      232.0,
+      -32.042938232421875
+    ],
+    "kind": "static telescopic actuator proposal"
+  }
+]

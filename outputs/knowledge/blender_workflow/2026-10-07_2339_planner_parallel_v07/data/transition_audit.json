@@ -1,0 +1,100 @@
+{
+  "checks": [
+    {
+      "name": "真实P登记及即时执行",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "旧技术任务保留",
+      "passed": true,
+      "detail": 13
+    },
+    {
+      "name": "原授权与设计引用保留",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "用户切换证据固定",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "P无模型或检查代签角色",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "粗模阶段允许多隔离模块和试装",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "固定v14模型图像脚本保持",
+      "passed": true,
+      "detail": {
+        "count": 34,
+        "changed": []
+      }
+    },
+    {
+      "name": "设计图文原SHA仍有效",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "模型操作仍全归B",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "外层包含P计划：AGENTS.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "外层包含P计划：docs/BLENDER_MODELING_PLAN.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "外层包含P计划：docs/MODELING_TASK_CONTROL.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "技能衔接P计划：SKILL.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "技能衔接P计划：references/multi-chat-production.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "技能衔接P计划：references/project-records.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "技能衔接P计划：agents/openai.yaml",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "单件与整体独检明确",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "不删除及不代写模型明确",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "passed": 18,
+  "failed": 0,
+  "model_operations_by_A": false
+}

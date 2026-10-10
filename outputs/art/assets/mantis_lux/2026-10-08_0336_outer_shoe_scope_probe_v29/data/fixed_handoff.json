@@ -1,0 +1,175 @@
+{
+  "assignment": "P10_OUTER_SHOE_SCOPE_PROBE",
+  "files": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/data/actual_geometry.json",
+      "sha256": "3f1fcdc4aebf1033e88a5e81be63b132532300e920f536b789cc0cec9b26338e",
+      "bytes": 3299649
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/data/dispatch.json",
+      "sha256": "0fb389b3d946e94e748f5919eb284a97f646628f683e8d961a2b111d79f590f5",
+      "bytes": 1708
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/data/full_interface_analysis.json",
+      "sha256": "9342696682d778f308a8cd8c822dda125aa5d931c54fc87109db53943414babc",
+      "bytes": 121824
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/data/inputs.json",
+      "sha256": "4171af308220ed692de92eb56d5bf8f224ed7d8658b6b29de7ab35b7a066237c",
+      "bytes": 1236
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/data/interface_map.json",
+      "sha256": "a144830f2ad2e678a0da449f5a67827c1df57edb13724570510d0789bfbe1297",
+      "bytes": 58593
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/data/interface_metrics.json",
+      "sha256": "307b73fd0e896c1a69654cf073f044f237eb5ea76e1a9201bd675ca8619dd126",
+      "bytes": 443923
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/data/protected_upper_records.json",
+      "sha256": "7c14970b62d2cf07368612fda5650b9a59d9d20c0182b3ca3bc79d6e8cd0f26b",
+      "bytes": 116203
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/data/registration_inspect.json",
+      "sha256": "355ca69447f9ec5ae9bb16ba1be89a54cd9262a228ad8ba87e9a7fa4ed88bf9d",
+      "bytes": 4862
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/data/scene_manifest.json",
+      "sha256": "1804b7f8da9d03c3784bc1fc99a53693232f081b5dfd4432041fb4c5f5615421",
+      "bytes": 5857
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/data/scene_snapshot_after.json",
+      "sha256": "64e4298e814bb97b763923eb29b7af8fb0341a6cfa7768ef842e59763d88dedc",
+      "bytes": 191189
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/data/scene_snapshot_before.json",
+      "sha256": "64e4298e814bb97b763923eb29b7af8fb0341a6cfa7768ef842e59763d88dedc",
+      "bytes": 191189
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/data/state.json",
+      "sha256": "4f8ecc8ebbd64bb931606d573423416b4be5995e2004a0624acb4ef5a0f1fcce",
+      "bytes": 1098
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/data/summary.json",
+      "sha256": "2c93953d726c61294f45b5334a8441e3453dcb576674723c96553d7ba0518add",
+      "bytes": 1138
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/data/visual_review.json",
+      "sha256": "146ae18515ffb36408dcbb4a075584d5941dab483cafcbae61f4b3ab5bfe34d2",
+      "bytes": 446
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/logs/01_static.log",
+      "sha256": "b6ceb5a99da255902200fe84edb5f6d61b349f5fe3c86034d4701d94dfffc28f",
+      "bytes": 43
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/logs/02_actual_inspection.log",
+      "sha256": "15912d96187e84aeadbba91bb101dffea30d6b7b5357b6733ca12d6ad0b627f5",
+      "bytes": 1276
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/logs/03_full_interface.log",
+      "sha256": "898838941f91a7bfdcd7cef494b93ba3eb9f5f4b7105af4dcf934bfb86444380",
+      "bytes": 672
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/logs/04_actual_diagram.log",
+      "sha256": "0ce1a3b52977b79fc04b90ff9e9d26ba200356f6cf740da6242fcbdfce8a8ef4",
+      "bytes": 59
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/logs/05_full_overlay_union.log",
+      "sha256": "a306dacae6b99af3cd5a2d7be30bb206c8a222d89316d77cf560771c31b631b5",
+      "bytes": 845
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/logs/06_diagram_wireframe.log",
+      "sha256": "053d0d35b91019aa988efc256bf14bb9bb84a5b7e3a6dcc80182a6e97c008b25",
+      "bytes": 62
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/logs/07_protected_record.log",
+      "sha256": "c7a563f8635377441b07e6cfc474833ca6b309f84528fcbb527303d405fb5405",
+      "bytes": 266
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/renders/preview/actual_shoe_scope.png",
+      "sha256": "0cbda1e46bbe03851cfd9d420d9aa271931b60708a303e7e09869b4f63d79ca8",
+      "bytes": 71581
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/renders/preview/actual_shoe_scope_v2.png",
+      "sha256": "db3ad8441b30d46fe80f486ac62acb99d3ad503cadca386b711728acdb440c1d",
+      "bytes": 82322
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/reports/DELIVERY.md",
+      "sha256": "1f49f52a8a51286cc438939042d0c6540bd806e1d472683df7327b56012a2063",
+      "bytes": 7951
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/reports/PLAN.md",
+      "sha256": "c573026db114ef35ed323c0298dcf86047e87578c42c7ed6dc5721efc4f63f25",
+      "bytes": 894
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/reports/SPEC.md",
+      "sha256": "42dbaff2b3b25f0c5835882007b1e83a51d115823bf9efa6cac2dbca59575cba",
+      "bytes": 813
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/scripts/analyze_full_interface.py",
+      "sha256": "f66ff48be4cebe029e901ef71fa461b6564efd3d15c7eee0043baf0b4dd6a448",
+      "bytes": 4955
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/scripts/freeze_packet.py",
+      "sha256": "1798dfcbca0ea5117fa57e99aecc7e39d01bf04528e4b3c07bb5ec7b1d812cff",
+      "bytes": 1587
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/scripts/inspect_shoe.py",
+      "sha256": "5564402a6521cadb8da501f1b2eb0593ccb445ccd553e00af9cf57e470f4b415",
+      "bytes": 8626
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/scripts/make_handoff_records.py",
+      "sha256": "a7c83e74742d038a59b30cd87eff375fe9ab015b1ce37e66e052bfaa37e26e5d",
+      "bytes": 3072
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/scripts/plot_actual_scope.py",
+      "sha256": "6e57406b816245c1c6716a8d19c36fd37033cc310c6f45dd82b1db4dda643ca7",
+      "bytes": 2652
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/scripts/read_utils.py",
+      "sha256": "61db908dfc488dc6616af221dc49ada6809b1d569d52e06b40fd31dff08d23e1",
+      "bytes": 5407
+    }
+  ],
+  "model_changes": 0,
+  "model_attempts": 0,
+  "repair_authorized": false,
+  "report": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/reports/DELIVERY.md",
+  "scope": "readonly complete outer.1 topology, upper brace contact full-area map and world-Z thickness; no model appearance or future scope approval",
+  "next": "P routes evidence to C/A before any new model contract",
+  "excluded": [
+    "data/fixed_handoff.json",
+    "logs/08_freeze_packet.log"
+  ]
+}

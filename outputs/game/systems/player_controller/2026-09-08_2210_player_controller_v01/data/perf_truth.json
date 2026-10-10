@@ -1,0 +1,42 @@
+{
+  "presets": [
+    {
+      "fps": 144.9,
+      "frame_ms": 6.9,
+      "preset": "低",
+      "scale": 0.45,
+      "shadows": 1,
+      "vsync": "disabled"
+    },
+    {
+      "fps": 144.9,
+      "frame_ms": 6.9,
+      "preset": "中",
+      "scale": 0.6,
+      "shadows": 3,
+      "vsync": "disabled"
+    },
+    {
+      "fps": 144.9,
+      "frame_ms": 6.9,
+      "preset": "高",
+      "scale": 0.8,
+      "shadows": 6,
+      "vsync": "disabled"
+    },
+    {
+      "fps": 144.9,
+      "frame_ms": 6.9,
+      "preset": "原始",
+      "scale": 1.0,
+      "shadows": 6,
+      "vsync": "disabled"
+    }
+  ],
+  "slow_frames": 19,
+  "warmup_ms": 3465,
+  "window": [
+    3420,
+    1936
+  ]
+}

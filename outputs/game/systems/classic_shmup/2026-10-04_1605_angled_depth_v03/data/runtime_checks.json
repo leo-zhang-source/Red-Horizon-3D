@@ -1,0 +1,251 @@
+{
+	"all_pass": true,
+	"checks": [
+		{
+			"name": "diagonal speed normalized",
+			"pass": true
+		},
+		{
+			"name": "player kept inside visible boundary",
+			"pass": true
+		},
+		{
+			"name": "automatic main plus two side shots",
+			"pass": true
+		},
+		{
+			"name": "first dodge accepted",
+			"pass": true
+		},
+		{
+			"name": "cooldown rejects second dodge",
+			"pass": true
+		},
+		{
+			"name": "roll adds no displacement",
+			"pass": true
+		},
+		{
+			"name": "roll blocks damage",
+			"pass": true
+		},
+		{
+			"name": "damage after roll window",
+			"pass": true
+		},
+		{
+			"name": "one contact cannot drain all shields",
+			"pass": true
+		},
+		{
+			"name": "directional shield set",
+			"pass": true
+		},
+		{
+			"name": "pause freezes time and cooldown",
+			"pass": true
+		},
+		{
+			"name": "swept hit across fast motion",
+			"pass": true
+		},
+		{
+			"name": "swept near miss preserved",
+			"pass": true
+		},
+		{
+			"name": "fast hostile bullet hits core",
+			"pass": true
+		},
+		{
+			"name": "wing-only pass does not hurt core",
+			"pass": true
+		},
+		{
+			"name": "wave two starts one reaper",
+			"pass": true
+		},
+		{
+			"name": "partial spawn cannot advance wave",
+			"pass": true
+		},
+		{
+			"name": "all three reapers spawned",
+			"pass": true
+		},
+		{
+			"name": "saw warning before damage",
+			"pass": true
+		},
+		{
+			"name": "saw cleared at wave end",
+			"pass": true
+		},
+		{
+			"name": "entry shield prevents body damage",
+			"pass": true
+		},
+		{
+			"name": "body shield while turrets alive",
+			"pass": true
+		},
+		{
+			"name": "turret 0 reachable from below",
+			"pass": true
+		},
+		{
+			"name": "turret 1 reachable from below",
+			"pass": true
+		},
+		{
+			"name": "turret 2 reachable from below",
+			"pass": true
+		},
+		{
+			"name": "turret 3 reachable from below",
+			"pass": true
+		},
+		{
+			"name": "four turrets expose core and correct scene score",
+			"pass": true
+		},
+		{
+			"name": "core opens body after 200 hits",
+			"pass": true
+		},
+		{
+			"name": "destroyed core disables laser",
+			"pass": true
+		},
+		{
+			"name": "destroyed core stops new ring and gun rounds",
+			"pass": true
+		},
+		{
+			"name": "body uses effective 50 hp and ends encounter",
+			"pass": true
+		},
+		{
+			"name": "finish is idempotent",
+			"pass": true
+		},
+		{
+			"name": "final clears bullets and beams",
+			"pass": true
+		},
+		{
+			"name": "reset removes old boss enemies and results",
+			"pass": true
+		},
+		{
+			"name": "reset health score timers",
+			"pass": true
+		},
+		{
+			"name": "stationary player eventually defeated",
+			"pass": true
+		},
+		{
+			"name": "automatic-shot diagnostic run visits all waves",
+			"pass": true
+		},
+		{
+			"name": "automatic-shot diagnostic run can finish",
+			"pass": true
+		},
+		{
+			"name": "full flow score matches old overrides",
+			"pass": true
+		},
+		{
+			"name": "normal simulation stays below pool capacity",
+			"pass": true
+		},
+		{
+			"name": "F6 scene instantiates with interface and sound",
+			"pass": true
+		},
+		{
+			"name": "real start key enters fight without roll",
+			"pass": true
+		},
+		{
+			"name": "real combat space triggers roll",
+			"pass": true
+		},
+		{
+			"name": "real escape pauses locally",
+			"pass": true
+		},
+		{
+			"name": "resume consumes space without another roll",
+			"pass": true
+		},
+		{
+			"name": "R works while paused",
+			"pass": true
+		},
+		{
+			"name": "restart emits one aborted result",
+			"pass": true
+		},
+		{
+			"name": "host context copied",
+			"pass": true
+		},
+		{
+			"name": "finished signal emitted exactly once",
+			"pass": true
+		},
+		{
+			"name": "diagnostic victory excluded from best score",
+			"pass": true
+		},
+		{
+			"name": "host cannot mutate stored result",
+			"pass": true
+		},
+		{
+			"name": "host return is idempotent and does not change scene",
+			"pass": true
+		},
+		{
+			"name": "ready frames excluded from performance",
+			"pass": true
+		},
+		{
+			"name": "paused frames excluded",
+			"pass": true
+		},
+		{
+			"name": "new round resets performance",
+			"pass": true
+		},
+		{
+			"name": "headless records marked as non-graphics",
+			"pass": true
+		},
+		{
+			"name": "camera maps movement right and up correctly",
+			"pass": true
+		},
+		{
+			"name": "scene exit releases classic inputs",
+			"pass": true
+		},
+		{
+			"name": "scene exit releases owned audio buses",
+			"pass": true
+		}
+	],
+	"graphics_validated": false,
+	"simulation": {
+		"damage_taken": 13,
+		"diagnostic": true,
+		"health_override": 10000,
+		"peak_bullets": 104,
+		"score": 14300,
+		"seconds": 66.3666666666656,
+		"state": "victory"
+	}
+}

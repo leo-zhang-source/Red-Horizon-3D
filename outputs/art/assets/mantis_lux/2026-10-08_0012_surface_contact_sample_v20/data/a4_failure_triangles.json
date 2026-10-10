@@ -1,0 +1,1138 @@
+{
+  "B14.shield.inner.1": {
+    "orientation_bands": {
+      "upward_bearing_candidate": {
+        "samples": 8775,
+        "source_distance_max": 0.005004254635423422,
+        "over002": 0,
+        "algebraic_range": [
+          -10.495010375976562,
+          0.005034081912043575
+        ]
+      },
+      "near_vertical_connection": {
+        "samples": 1530,
+        "source_distance_max": 17.67999267578125,
+        "over002": 1190,
+        "algebraic_range": null
+      },
+      "oblique_connection": {
+        "samples": 0,
+        "source_distance_max": null,
+        "over002": 0,
+        "algebraic_range": null
+      }
+    },
+    "unsupported_triangles": [
+      {
+        "triangle": 424,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 4.756031036376953,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 424,
+          "point": [
+            314.25,
+            -299.2973327636719,
+            169.0428924560547
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 1131,
+          "source_nearest": [
+            313.5730285644531,
+            -297.39117431640625,
+            164.73846435546875
+          ],
+          "signed_nearest_normal_gap": 4.756030887365341,
+          "distance": 4.756031036376953,
+          "highest_ray_z_gap": -5.2448272705078125,
+          "boundary_sample": false,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 425,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 4.841670513153076,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 425,
+          "point": [
+            297.0,
+            -285.75,
+            177.7550048828125
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 1134,
+          "source_nearest": [
+            298.0494079589844,
+            -287.2879638671875,
+            182.224365234375
+          ],
+          "signed_nearest_normal_gap": 4.84167018532753,
+          "distance": 4.841670513153076,
+          "highest_ray_z_gap": -5.2451171875,
+          "boundary_sample": true,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 426,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 4.756031036376953,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 426,
+          "point": [
+            320.0,
+            -303.8131103515625,
+            166.13885498046875
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 1131,
+          "source_nearest": [
+            319.3230285644531,
+            -301.9069519042969,
+            161.8344268798828
+          ],
+          "signed_nearest_normal_gap": 4.756030887365341,
+          "distance": 4.756031036376953,
+          "highest_ray_z_gap": -5.24493408203125,
+          "boundary_sample": true,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 427,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 4.756031036376953,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 427,
+          "point": [
+            320.0,
+            -303.8131103515625,
+            166.13885498046875
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 1131,
+          "source_nearest": [
+            319.3230285644531,
+            -301.9069519042969,
+            161.8344268798828
+          ],
+          "signed_nearest_normal_gap": 4.756030887365341,
+          "distance": 4.756031036376953,
+          "highest_ray_z_gap": -5.24493408203125,
+          "boundary_sample": true,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 428,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 0.4661806523799896,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 428,
+          "point": [
+            325.0,
+            -327.4958190917969,
+            162.56541442871094
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 1132,
+          "source_nearest": [
+            324.89898681640625,
+            -327.3477478027344,
+            162.13507080078125
+          ],
+          "signed_nearest_normal_gap": -0.46618067286908627,
+          "distance": 0.4661806523799896,
+          "highest_ray_z_gap": 0.5049896240234375,
+          "boundary_sample": false,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 429,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 0.4661872684955597,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 429,
+          "point": [
+            325.0,
+            -326.2479248046875,
+            162.9948272705078
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 1132,
+          "source_nearest": [
+            324.8989562988281,
+            -326.099853515625,
+            162.56448364257812
+          ],
+          "signed_nearest_normal_gap": -0.4661872871220112,
+          "distance": 0.4661872684955597,
+          "highest_ray_z_gap": 0.5049591064453125,
+          "boundary_sample": false,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 430,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 0.4661732017993927,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 430,
+          "point": [
+            325.0,
+            -325.0,
+            163.4242401123047
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 1132,
+          "source_nearest": [
+            324.8989562988281,
+            -324.8519287109375,
+            162.99391174316406
+          ],
+          "signed_nearest_normal_gap": -0.4661731906235218,
+          "distance": 0.4661732017993927,
+          "highest_ray_z_gap": 0.5051727294921875,
+          "boundary_sample": true,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 431,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 0.4569322466850281,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 431,
+          "point": [
+            324.66064453125,
+            -325.0,
+            163.50392150878906
+          ],
+          "source_object": "ext.repair_skin.upper",
+          "source_combined_triangle": 1921,
+          "source_nearest": [
+            324.7596740722656,
+            -325.1451416015625,
+            163.92572021484375
+          ],
+          "signed_nearest_normal_gap": 0.45693223364651203,
+          "distance": 0.4569322466850281,
+          "highest_ray_z_gap": 0.5052642822265625,
+          "boundary_sample": true,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 432,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 0.45694634318351746,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 432,
+          "point": [
+            323.7810974121094,
+            -325.0,
+            163.71043395996094
+          ],
+          "source_object": "ext.repair_skin.upper",
+          "source_combined_triangle": 1921,
+          "source_nearest": [
+            323.880126953125,
+            -325.1451416015625,
+            164.1322479248047
+          ],
+          "signed_nearest_normal_gap": 0.4569463301450014,
+          "distance": 0.45694634318351746,
+          "highest_ray_z_gap": 0.5051116943359375,
+          "boundary_sample": false,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 433,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 0.4569414556026459,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 433,
+          "point": [
+            320.0,
+            -325.0,
+            164.59825134277344
+          ],
+          "source_object": "ext.repair_skin.upper",
+          "source_combined_triangle": 1922,
+          "source_nearest": [
+            320.098876953125,
+            -325.1451416015625,
+            165.0200958251953
+          ],
+          "signed_nearest_normal_gap": 0.45694143883883953,
+          "distance": 0.4569414556026459,
+          "highest_ray_z_gap": 0.5052337646484375,
+          "boundary_sample": true,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 434,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 0.4569489359855652,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 434,
+          "point": [
+            319.0254211425781,
+            -325.0,
+            164.82708740234375
+          ],
+          "source_object": "ext.repair_skin.upper",
+          "source_combined_triangle": 1922,
+          "source_nearest": [
+            319.124267578125,
+            -325.1451416015625,
+            165.2489471435547
+          ],
+          "signed_nearest_normal_gap": 0.45694888941943645,
+          "distance": 0.4569489359855652,
+          "highest_ray_z_gap": 0.50494384765625,
+          "boundary_sample": false,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 435,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 0.45695292949676514,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 435,
+          "point": [
+            317.401123046875,
+            -325.0,
+            165.20846557617188
+          ],
+          "source_object": "ext.repair_skin.upper",
+          "source_combined_triangle": 1922,
+          "source_nearest": [
+            317.50018310546875,
+            -325.1451416015625,
+            165.63027954101562
+          ],
+          "signed_nearest_normal_gap": 0.45695293322205544,
+          "distance": 0.45695292949676514,
+          "highest_ray_z_gap": 0.505096435546875,
+          "boundary_sample": true,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 436,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 4.756031036376953,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 436,
+          "point": [
+            314.25,
+            -299.29736328125,
+            169.04287719726562
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 1131,
+          "source_nearest": [
+            313.5730285644531,
+            -297.3912048339844,
+            164.7384490966797
+          ],
+          "signed_nearest_normal_gap": 4.756030887365341,
+          "distance": 4.756031036376953,
+          "highest_ray_z_gap": -5.244964599609375,
+          "boundary_sample": false,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 437,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 4.841670513153076,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 437,
+          "point": [
+            297.0,
+            -285.75,
+            177.7550048828125
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 1134,
+          "source_nearest": [
+            298.0494079589844,
+            -287.2879638671875,
+            182.224365234375
+          ],
+          "signed_nearest_normal_gap": 4.84167018532753,
+          "distance": 4.841670513153076,
+          "highest_ray_z_gap": -5.2451171875,
+          "boundary_sample": true,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 438,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 0.4569389820098877,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 438,
+          "point": [
+            277.99517822265625,
+            -325.0,
+            174.4611358642578
+          ],
+          "source_object": "ext.repair_skin.upper",
+          "source_combined_triangle": 1922,
+          "source_nearest": [
+            278.0947570800781,
+            -325.1451416015625,
+            174.8828125
+          ],
+          "signed_nearest_normal_gap": 0.45693863183259964,
+          "distance": 0.4569389820098877,
+          "highest_ray_z_gap": 0.5050811767578125,
+          "boundary_sample": false,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 439,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 0.4569512605667114,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 439,
+          "point": [
+            265.9903869628906,
+            -325.0,
+            177.2799072265625
+          ],
+          "source_object": "ext.repair_skin.upper",
+          "source_combined_triangle": 1922,
+          "source_nearest": [
+            266.0895690917969,
+            -325.1451416015625,
+            177.70169067382812
+          ],
+          "signed_nearest_normal_gap": 0.4569512289017439,
+          "distance": 0.4569512605667114,
+          "highest_ray_z_gap": 0.505126953125,
+          "boundary_sample": false,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 440,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 0.45695292949676514,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 440,
+          "point": [
+            316.800537109375,
+            -325.0,
+            165.3494873046875
+          ],
+          "source_object": "ext.repair_skin.upper",
+          "source_combined_triangle": 1922,
+          "source_nearest": [
+            316.89959716796875,
+            -325.1451416015625,
+            165.77130126953125
+          ],
+          "signed_nearest_normal_gap": 0.45695293322205544,
+          "distance": 0.45695292949676514,
+          "highest_ray_z_gap": 0.505126953125,
+          "boundary_sample": true,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 441,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 0.4569736123085022,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 441,
+          "point": [
+            317.2509765625,
+            -325.0,
+            165.24371337890625
+          ],
+          "source_object": "ext.repair_skin.upper",
+          "source_combined_triangle": 1922,
+          "source_nearest": [
+            317.3497619628906,
+            -325.1451721191406,
+            165.6656036376953
+          ],
+          "signed_nearest_normal_gap": 0.4569735173135996,
+          "distance": 0.4569736123085022,
+          "highest_ray_z_gap": 0.50482177734375,
+          "boundary_sample": false,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 442,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 0.4661828875541687,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 442,
+          "point": [
+            325.0,
+            -376.14666748046875,
+            145.82423400878906
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 1133,
+          "source_nearest": [
+            324.8989562988281,
+            -375.9985656738281,
+            145.39390563964844
+          ],
+          "signed_nearest_normal_gap": -0.46618291549384594,
+          "distance": 0.4661828875541687,
+          "highest_ray_z_gap": 0.5051422119140625,
+          "boundary_sample": false,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 443,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 0.4661775827407837,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 443,
+          "point": [
+            325.0,
+            -360.20703125,
+            151.3092041015625
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 1133,
+          "source_nearest": [
+            324.8989562988281,
+            -360.0589904785156,
+            150.8788604736328
+          ],
+          "signed_nearest_normal_gap": -0.46617759577929974,
+          "distance": 0.4661775827407837,
+          "highest_ray_z_gap": 0.505126953125,
+          "boundary_sample": true,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 444,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 0.4569595754146576,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 444,
+          "point": [
+            313.6409912109375,
+            -325.0,
+            166.0913543701172
+          ],
+          "source_object": "ext.repair_skin.upper",
+          "source_combined_triangle": 1922,
+          "source_nearest": [
+            313.7400817871094,
+            -325.1451416015625,
+            166.51316833496094
+          ],
+          "signed_nearest_normal_gap": 0.45695954747498035,
+          "distance": 0.4569595754146576,
+          "highest_ray_z_gap": 0.5050506591796875,
+          "boundary_sample": false,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 445,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 0.4569595754146576,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 445,
+          "point": [
+            300.8460388183594,
+            -325.0,
+            169.0956573486328
+          ],
+          "source_object": "ext.repair_skin.upper",
+          "source_combined_triangle": 1922,
+          "source_nearest": [
+            300.94512939453125,
+            -325.1451416015625,
+            169.51747131347656
+          ],
+          "signed_nearest_normal_gap": 0.45695954747498035,
+          "distance": 0.4569595754146576,
+          "highest_ray_z_gap": 0.5049591064453125,
+          "boundary_sample": false,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 446,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 0.4569471776485443,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 446,
+          "point": [
+            294.2960510253906,
+            -325.0,
+            170.63363647460938
+          ],
+          "source_object": "ext.repair_skin.upper",
+          "source_combined_triangle": 1922,
+          "source_nearest": [
+            294.39501953125,
+            -325.1451416015625,
+            171.0554656982422
+          ],
+          "signed_nearest_normal_gap": 0.4569471850991249,
+          "distance": 0.4569471776485443,
+          "highest_ray_z_gap": 0.505218505859375,
+          "boundary_sample": false,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 447,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 0.45694494247436523,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 447,
+          "point": [
+            291.4320068359375,
+            -325.0,
+            171.3061065673828
+          ],
+          "source_object": "ext.repair_skin.upper",
+          "source_combined_triangle": 1922,
+          "source_nearest": [
+            291.5314636230469,
+            -325.1451110839844,
+            171.7278289794922
+          ],
+          "signed_nearest_normal_gap": 0.45694473944604397,
+          "distance": 0.45694494247436523,
+          "highest_ray_z_gap": 0.5050811767578125,
+          "boundary_sample": false,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 448,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 16.540939331054688,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 448,
+          "point": [
+            516.8310546875,
+            -302.004638671875,
+            164.52926635742188
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 685,
+          "source_nearest": [
+            519.3485717773438,
+            -299.9618835449219,
+            180.74937438964844
+          ],
+          "signed_nearest_normal_gap": -12.522344887256622,
+          "distance": 16.540939331054688,
+          "highest_ray_z_gap": -30.466339111328125,
+          "boundary_sample": false,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 449,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 17.67999267578125,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 449,
+          "point": [
+            526.735595703125,
+            -306.7861328125,
+            161.6064453125
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 1120,
+          "source_nearest": [
+            525.2996826171875,
+            -298.17047119140625,
+            146.2346954345703
+          ],
+          "signed_nearest_normal_gap": -17.67999280244112,
+          "distance": 17.67999267578125,
+          "highest_ray_z_gap": -32.5135498046875,
+          "boundary_sample": false,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 450,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 11.913630485534668,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 450,
+          "point": [
+            483.20855712890625,
+            -285.7731018066406,
+            172.44009399414062
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 685,
+          "source_nearest": [
+            485.28204345703125,
+            -283.72967529296875,
+            183.99256896972656
+          ],
+          "signed_nearest_normal_gap": -9.425352334976196,
+          "distance": 11.913630485534668,
+          "highest_ray_z_gap": 15.324859619140625,
+          "boundary_sample": true,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 451,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 15.900165557861328,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 451,
+          "point": [
+            511.8787841796875,
+            -299.6138916015625,
+            164.96713256835938
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 1120,
+          "source_nearest": [
+            510.58740234375,
+            -291.8655700683594,
+            151.14283752441406
+          ],
+          "signed_nearest_normal_gap": -15.90016634017229,
+          "distance": 15.900165557861328,
+          "highest_ray_z_gap": -30.466339111328125,
+          "boundary_sample": true,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 452,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 4.444272994995117,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 452,
+          "point": [
+            420.9842834472656,
+            -255.73379516601562,
+            184.87603759765625
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 1121,
+          "source_nearest": [
+            420.6233215332031,
+            -253.56805419921875,
+            181.01199340820312
+          ],
+          "signed_nearest_normal_gap": -4.4442735724151134,
+          "distance": 4.444272994995117,
+          "highest_ray_z_gap": 5.11175537109375,
+          "boundary_sample": true,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 453,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 11.913630485534668,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 453,
+          "point": [
+            483.20855712890625,
+            -285.7731018066406,
+            172.44009399414062
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 685,
+          "source_nearest": [
+            485.28204345703125,
+            -283.72967529296875,
+            183.99256896972656
+          ],
+          "signed_nearest_normal_gap": -9.425352334976196,
+          "distance": 11.913630485534668,
+          "highest_ray_z_gap": 15.324859619140625,
+          "boundary_sample": true,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 454,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 3.2611122131347656,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 454,
+          "point": [
+            397.7987060546875,
+            -244.54075622558594,
+            198.29144287109375
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 684,
+          "source_nearest": [
+            397.56561279296875,
+            -244.42822265625,
+            195.04061889648438
+          ],
+          "signed_nearest_normal_gap": 2.0517626255750656,
+          "distance": 3.2611122131347656,
+          "highest_ray_z_gap": 13.28997802734375,
+          "boundary_sample": true,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 455,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 3.446605682373047,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 455,
+          "point": [
+            412.0951232910156,
+            -251.44247436523438,
+            188.31900024414062
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 685,
+          "source_nearest": [
+            413.29510498046875,
+            -249.42898559570312,
+            190.84585571289062
+          ],
+          "signed_nearest_normal_gap": -3.4099268913269043,
+          "distance": 3.446605682373047,
+          "highest_ray_z_gap": 5.318756103515625,
+          "boundary_sample": true,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 456,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 3.492968797683716,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 456,
+          "point": [
+            367.9590148925781,
+            -230.13539123535156,
+            201.16236877441406
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 684,
+          "source_nearest": [
+            367.7093505859375,
+            -230.0148468017578,
+            197.680419921875
+          ],
+          "signed_nearest_normal_gap": 2.1976301595568657,
+          "distance": 3.492968797683716,
+          "highest_ray_z_gap": 11.983291625976562,
+          "boundary_sample": false,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 457,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 3.4929683208465576,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 457,
+          "point": [
+            369.46209716796875,
+            -230.8610076904297,
+            201.02947998046875
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 693,
+          "source_nearest": [
+            369.2124328613281,
+            -230.740478515625,
+            197.5475311279297
+          ],
+          "signed_nearest_normal_gap": -3.4675165796652436,
+          "distance": 3.4929683208465576,
+          "highest_ray_z_gap": -6.99603271484375,
+          "boundary_sample": true,
+          "vertical_riser": true
+        }
+      }
+    ],
+    "note": "Orientation partition is diagnostic only; does not reclassify prescribed bearing surfaces or turn failed connections into approved free webs."
+  },
+  "B14.shield.root.1": {
+    "orientation_bands": {
+      "upward_bearing_candidate": {
+        "samples": 22455,
+        "source_distance_max": 0.018957030028104782,
+        "over002": 0,
+        "algebraic_range": [
+          0.00496752218276697,
+          0.005044890519428691
+        ]
+      },
+      "near_vertical_connection": {
+        "samples": 540,
+        "source_distance_max": 5.2449951171875,
+        "over002": 210,
+        "algebraic_range": null
+      },
+      "oblique_connection": {
+        "samples": 90,
+        "source_distance_max": 0.004948578309267759,
+        "over002": 0,
+        "algebraic_range": null
+      }
+    },
+    "unsupported_triangles": [
+      {
+        "triangle": 1020,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 5.2449951171875,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 1020,
+          "point": [
+            273.75421142578125,
+            -184.65719604492188,
+            207.7550048828125
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 159,
+          "source_nearest": [
+            273.75421142578125,
+            -184.65719604492188,
+            213.0
+          ],
+          "signed_nearest_normal_gap": 5.2449951171875,
+          "distance": 5.2449951171875,
+          "highest_ray_z_gap": -5.244873046875,
+          "boundary_sample": true,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 1021,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 5.2449951171875,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 1021,
+          "point": [
+            273.75421142578125,
+            -184.65719604492188,
+            207.7550048828125
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 159,
+          "source_nearest": [
+            273.75421142578125,
+            -184.65719604492188,
+            213.0
+          ],
+          "signed_nearest_normal_gap": 5.2449951171875,
+          "distance": 5.2449951171875,
+          "highest_ray_z_gap": -5.244873046875,
+          "boundary_sample": true,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 1022,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 5.133820056915283,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 1022,
+          "point": [
+            272.806884765625,
+            -184.1998748779297,
+            207.7550048828125
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 725,
+          "source_nearest": [
+            272.6266784667969,
+            -183.11868286132812,
+            202.73956298828125
+          ],
+          "signed_nearest_normal_gap": -5.133820181712508,
+          "distance": 5.133820056915283,
+          "highest_ray_z_gap": -5.2449951171875,
+          "boundary_sample": true,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 1023,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 3.8515961170196533,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 1023,
+          "point": [
+            259.5935974121094,
+            -177.821044921875,
+            208.29234313964844
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 725,
+          "source_nearest": [
+            259.4584045410156,
+            -177.00990295410156,
+            204.52955627441406
+          ],
+          "signed_nearest_normal_gap": -3.8515966036356986,
+          "distance": 3.8515961170196533,
+          "highest_ray_z_gap": -4.7076568603515625,
+          "boundary_sample": true,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 1024,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 3.688084363937378,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 1024,
+          "point": [
+            251.66561889648438,
+            -173.99375915527344,
+            209.23486328125
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 725,
+          "source_nearest": [
+            251.53616333007812,
+            -173.217041015625,
+            205.63182067871094
+          ],
+          "signed_nearest_normal_gap": -3.688084605615586,
+          "distance": 3.688084363937378,
+          "highest_ray_z_gap": 3.775146484375,
+          "boundary_sample": true,
+          "vertical_riser": true
+        }
+      },
+      {
+        "triangle": 1025,
+        "unit_normal_z_abs": 0.0,
+        "classification_for_diagnosis_only": "near_vertical_connection",
+        "max_source_distance": 2.9095611572265625,
+        "worst_sample": {
+          "algebraic_top_gap": null,
+          "triangle": 1025,
+          "point": [
+            245.55430603027344,
+            -171.04345703125,
+            210.09043884277344
+          ],
+          "source_object": "hull.upper",
+          "source_combined_triangle": 159,
+          "source_nearest": [
+            245.5543212890625,
+            -171.04347229003906,
+            213.0
+          ],
+          "signed_nearest_normal_gap": 2.9095611572265625,
+          "distance": 2.9095611572265625,
+          "highest_ray_z_gap": -2.9095611572265625,
+          "boundary_sample": true,
+          "vertical_riser": true
+        }
+      }
+    ],
+    "note": "Orientation partition is diagnostic only; does not reclassify prescribed bearing surfaces or turn failed connections into approved free webs."
+  }
+}

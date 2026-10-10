@@ -1,0 +1,15 @@
+{
+  "tests": [
+    "valid table including blanks",
+    "reject malformed row 0",
+    "reject malformed row 1",
+    "reject malformed row 2",
+    "reject malformed row 3",
+    "reject malformed row 4",
+    "reject malformed row 5",
+    "own group cleanup False",
+    "own group cleanup True",
+    "no process cleanup"
+  ],
+  "real_processes_launched": 0
+}

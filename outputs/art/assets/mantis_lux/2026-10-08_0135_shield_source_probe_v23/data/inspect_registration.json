@@ -1,0 +1,93 @@
+{
+  "task_id": "B23_INSPECT_SOURCE",
+  "task": {
+    "operation": "inspect",
+    "role": "B",
+    "thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+    "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+    "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+    "writes_model": false,
+    "write_scope": "isolated_module",
+    "task_evidence": {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0135_shield_source_probe_v23/reports/SPEC.md",
+      "sha256": "56c654db8777184837f6544e6ec93d8b03276be4acc74fefffb7c4babf5299a5"
+    },
+    "inputs": [
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0135_shield_source_probe_v23/scripts/inspect_source.py",
+        "sha256": "b23a2d0f3f87bb5ddd0c8cfb4a4bf0c052a03bdba8cd82924c9797fb011e71ee"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0135_shield_source_probe_v23/data/inputs.json",
+        "sha256": "1d833e820f93caa4e5c46aef2ecdb46fefbdabd86e949d85edbe82660f098126"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+        "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+        "sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_surface_contact_sample_v20/workfiles/candidate_a4.blend",
+        "sha256": "2f7f39dfab9de26d6f7d0e58e000984502f9eca17b523c33c6ec8fe081cf88cc"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_surface_contact_sample_v20/data/fixed_handoff.json",
+        "sha256": "e5fcb83e66f69d5d61ad866043c64bf2d0849169ac5612da8c598eb822324a9a"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_surface_contact_sample_v20/reports/ALTERNATIVE_SUPPORT_METHOD.md",
+        "sha256": "f9075e053e712609c89618f264da7a46df47a03eb5dde2280ce28becdb911bb3"
+      },
+      {
+        "path": "outputs/knowledge/blender_workflow/2026-10-08_0133_shield_support_boundary_v09/reports/DECISION.md",
+        "sha256": "cf6d959e5baae3bf38c3aa028374e2ce32eff689b3f4bb00469de214bd520fd5"
+      },
+      {
+        "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+        "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+        "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+      },
+      {
+        "path": "outputs/knowledge/blender_workflow/2026-10-08_0135_shield_method_plan_v04/reports/TASK_CONTRACT.md",
+        "sha256": "f6b9c70e55a8d6878c401f55b769a05be10f58bb896cd9738e443811b3076728"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/build.py",
+        "sha256": "81f3aabae427c119414847f570913e98da22e4a202ff964a665b3f8cc57e822b"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_surface_contact_sample_v20/data/parameters.json",
+        "sha256": "4ff3ab55b221af56ccae7bce36df3905d10dafad08fb99b0a21f8067b1947f62"
+      }
+    ],
+    "commands_sha256": [
+      "93619c5903d274df4716b0d07608b13d0a3ac14de591d9dfbd21c3a33b231dc3"
+    ],
+    "planning_assignment_id": "P04_SHIELD_SOURCE_PROBE",
+    "planning_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_0135_shield_method_plan_v04/reports/TASK_CONTRACT.md",
+      "sha256": "f6b9c70e55a8d6878c401f55b769a05be10f58bb896cd9738e443811b3076728"
+    },
+    "design_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+      "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+    }
+  },
+  "argv": [
+    "/Applications/Blender.app/Contents/MacOS/Blender",
+    "-b",
+    "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "outputs/art/assets/mantis_lux/2026-10-08_0135_shield_source_probe_v23/scripts/inspect_source.py"
+  ],
+  "log": "outputs/art/assets/mantis_lux/2026-10-08_0135_shield_source_probe_v23/logs/02_inspect_source.log",
+  "scope": "Only actual evaluated reads/open_mainfile; no create/remove/save/render APIs; arrays/JSON only"
+}

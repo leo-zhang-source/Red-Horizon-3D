@@ -1,0 +1,32 @@
+{
+  "scope": "Static formula implications only. No Aplan number, source-field evaluation, new candidate or model test.",
+  "h_and_bottom": {
+    "b_range_m": [76.5, 80.5],
+    "b_derivative": "3t(1-t) for -781<y<-773, t=(y+781)/8; zero elsewhere",
+    "transition_continuity": "h and b are C1 across their explicit segment endpoints"
+  },
+  "ring_domain": {
+    "fact": "Every point of actual A38 has |x|<=36, hence Gx=0 there; Q and Wx are in [0,1], and Wx=1 throughout A38.",
+    "T_le_b_sufficient_condition": "On F intersect A38, S(x,y)+0.5<=b(y) is sufficient for T<=b; the 83 cap and S+22.150 cap can only lower T.",
+    "exception": "If S+0.5>b at any A38 point, T=min(S+22.150,83,S+0.5) there and can exceed b. The formula alone does not guarantee whole-domain nonpenetration.",
+    "target_D_contact_condition": "On D=A38 intersect {y>=yc}, Q=Wx=1 and Gx=0. To force T=b, require b-22.150<=S<=b-0.5, plus F coverage and the original source/solid validity conditions. D is a predeclared target, not an established actual contact set.",
+    "minimum_top_offset_condition": "Because of the 83 cap, T>=S+0.5 over F requires S<=82.5 over F. If violated, the stated +0.5 minimum top offset fails; if S>82.992, the proposed lower S+0.008 can also exceed T.",
+    "foundation_source_condition": "The lowered foundation must separately avoid the complete original shell/source over A38, including unsupported rear sectors. The old Z80.5 source check cannot prove this after b drops to 76.5."
+  },
+  "area_target": {
+    "independent_definition": "D uses frozen original A38 and fixed yc before any candidate; Aplan integrates sqrt(1+b'(y)^2) over D and is independent of a later measured candidate.",
+    "qualification": "Its use as an acceptance centre requires a separate source feasibility proof, a numerical freeze before modeling, and an actual contact-set/location comparison to D in addition to 1% scalar area comparison.",
+    "XY_rule": "Actual contact XY area must be within 1% of area(D) and at least 55% of entire original A38 XY area; true curved area and XY projection must not be interchanged.",
+    "old_lower_area": "The old B43 complete lower 3D area of 3450.203378102233 m2 is historical after b becomes curved; that value remains the XY A38 denominator only."
+  },
+  "frame": {
+    "static_reason_to_keep_old_expected": "Frame domain E38 intersect (P36 union R). If unchanged bearing/copper support is contained in rotated P36 for every yaw, clipping E38 to P36 union R removes no old bearing contact. For the ideal concentric regular source bounds, 36*cos(pi/64)>35 is sufficient for the radius-35 bearing footprint; R contains the unchanged foot rectangle.",
+    "qualification": "Actual B38 E38/P36, root matrices, rotation centre, material regions, all 13 poses and Ti/Cu partitions must still be checked against each original B43 expected_m2 row. Historical measured area_m2 is not the target.",
+    "A1819": "Only the frame has the original limited rear-overhang allowance; new seat/foundation cannot borrow it."
+  },
+  "representation": {
+    "original_bound_m": 0.0001,
+    "B52_new_curve_approximation_proposal_m": 0.001,
+    "status": "Conflict requiring correction before any model construction: the new proposal is ten times wider than the original representation boundary. Neither value permits physical penetration or fake contact; exact shared contact is separately required."
+  }
+}

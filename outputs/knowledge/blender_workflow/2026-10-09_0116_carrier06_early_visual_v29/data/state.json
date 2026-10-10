@@ -1,0 +1,60 @@
+{
+  "status": "early_visual_no_visible_design_regression_occluded_interfaces_pending",
+  "candidate_sha256": "5d8cf2eb4ac3872e927a6e2437762a8efe3032258555d078fde61650aeda34a0",
+  "images": {
+    "carrier06_top": {
+      "image": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/renders/preview/carrier06_top.png",
+      "sha256": "120139e2e41ab863610a38d9361f30c415be7e0f2b11451a437e4d38460c5e7b",
+      "seconds": 2.568294374970719,
+      "camera": [
+        -25,
+        87,
+        345
+      ],
+      "target": [
+        -25,
+        87,
+        238.5
+      ],
+      "ortho_scale": 58
+    },
+    "carrier06_low": {
+      "image": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/renders/preview/carrier06_low.png",
+      "sha256": "93765982a398be55e452920f6e1556ca13e5a0ee3fa287eb7c718ceec0d59ea7",
+      "seconds": 2.606931624992285,
+      "camera": [
+        -70,
+        220,
+        234
+      ],
+      "target": [
+        -25,
+        87,
+        238.4
+      ],
+      "ortho_scale": 58
+    },
+    "full_core": {
+      "image": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/renders/preview/full_core.png",
+      "sha256": "0277f873206cba705f14c64f1cfded47ad703ad55d91b44718abd1a0abd884d5",
+      "seconds": 2.100019000004977,
+      "camera": [
+        280,
+        570,
+        375
+      ],
+      "target": [
+        0,
+        -30,
+        247
+      ],
+      "ortho_scale": 530
+    }
+  },
+  "report_sha256": "444023dbdbadf9a18bd0fb1df79a94a5b4bbd1a55efd4b8fe07a20a5693af29d",
+  "C_independent": "pending",
+  "B58_context": "pending",
+  "A_model_operations": 0,
+  "geometry_corrections_authorized": 0,
+  "final_acceptance": false
+}

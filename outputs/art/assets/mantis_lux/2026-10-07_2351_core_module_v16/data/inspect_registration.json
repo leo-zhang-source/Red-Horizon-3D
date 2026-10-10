@@ -1,0 +1,72 @@
+{
+  "task_id": "B16_core_inspect_r3",
+  "task": {
+    "operation": "inspect",
+    "role": "B",
+    "thread_id": "01a11a48-c47c-7eb3-8021-e089b2447a10",
+    "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+    "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+    "writes_model": false,
+    "write_scope": null,
+    "planning_assignment_id": "P01_B_CORE_DIAG",
+    "planning_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/data/plan_release.json",
+      "sha256": "2c03f716255f221db9eb3017105012beaeb1287c03e0f9c3f1e7c504f72e38ab"
+    },
+    "design_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+      "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+    },
+    "design_references": [
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+        "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+        "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+        "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+        "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+      }
+    ],
+    "task_evidence": {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2351_core_module_v16/reports/SPEC.md",
+      "sha256": "a6a13375082c1be5d96bbe45968a97d6e6ff2cb917d88bd7bbe583bbe014e3e2"
+    },
+    "inputs": [
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+        "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+        "sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+        "status": "candidate_not_accepted"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2351_core_module_v16/scripts/inspect_core.py",
+        "sha256": "0585681b4bc4bbdfcfeb748296fd67910f01b6e4ff2977ac6f30747766463b97"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2351_core_module_v16/data/inputs.json",
+        "sha256": "d2624432275bd7a4ad2076f35dfc68e6b4f1f6d5c32c6cc34df94cc1cf27cd21"
+      }
+    ],
+    "commands_sha256": [
+      "046aaba0a1d9a0ccd2e47ba27d407ecb140e4f994a848b0841b52b288e6dcd63"
+    ]
+  },
+  "argv": [
+    "/Applications/Blender.app/Contents/MacOS/Blender",
+    "-b",
+    "--python",
+    "outputs/art/assets/mantis_lux/2026-10-07_2351_core_module_v16/scripts/inspect_core.py"
+  ],
+  "review_note": "Opens frozen v06/R3; evaluated meshes converted temporarily then cleared; JSON only; no mesh construction, save, render or config mutation."
+}

@@ -1,0 +1,22 @@
+{
+  "AST_parsed": {
+    "actual_adapter.py": 477,
+    "check_exact_source_coverage.py": 2091,
+    "check_external_samples.py": 772,
+    "check_interfaces.py": 629,
+    "exact_interfaces.py": 198,
+    "exact_source_math.py": 1455,
+    "exact_triangles.py": 615,
+    "prepare_front_registration.py": 945,
+    "run_stage_sequence.py": 832,
+    "strict_json_schema.py": 216,
+    "test_exact_geometry.py": 548,
+    "test_exact_source_primitives.py": 817
+  },
+  "production_runs": 0,
+  "Blender_runs": 0,
+  "source_fixture_count": 14,
+  "geometry_fixture_count": 11,
+  "dependency_hash_checks": 352,
+  "scope": "Static code and synthetic toy algorithms only; never evaluated candidate/pose geometry"
+}

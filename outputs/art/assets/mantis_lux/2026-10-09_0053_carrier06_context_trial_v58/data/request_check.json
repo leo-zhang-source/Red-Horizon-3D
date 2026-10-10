@@ -1,0 +1,59 @@
+{
+  "task_id": "P38_B58_CONTEXT_CHECK",
+  "owner_thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+  "hard_stop_at": "2026-10-09T01:53:48-07:00",
+  "outer_argv": [
+    "python3",
+    "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/scripts/trial_supervisor.py",
+    "--request",
+    "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/data/request_check.json"
+  ],
+  "worker_argv": [
+    "/Applications/Blender.app/Contents/MacOS/Blender",
+    "-b",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/scripts/check_context.py"
+  ],
+  "inner_log": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/logs/06_check_blender.log",
+  "started_marker": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/data/check_started.json",
+  "result_path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/data/check_supervisor_result.json",
+  "max_seconds": 300,
+  "rss_cap_bytes": 3221225472,
+  "candidate_attempt": null,
+  "inputs": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/workfiles/carrier06_context_diagnostic.blend",
+      "sha256": "aa325e1a086d31728cd472a10da5ac92fcf7abc6210e9e5d173ba9e0479898f3"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36/models/checkpoints/core05_outer_context_stage_checkpoint.blend",
+      "sha256": "0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/workfiles/carrier06_correction1.blend",
+      "sha256": "5d8cf2eb4ac3872e927a6e2437762a8efe3032258555d078fde61650aeda34a0"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/data/assembly_result.json",
+      "sha256": "b09b5f97f806173b689e109287946ec374b0e7d324e8d1edc389378c63b7bf16"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/scripts/check_context.py",
+      "sha256": "fa91b6ec53fa5b41093e6f60155acdb4b3881816ba244be3c03cd0ba6d2601a8"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/scripts/read_utils.py",
+      "sha256": "61db908dfc488dc6616af221dc49ada6809b1d569d52e06b40fd31dff08d23e1"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/scripts/trial_supervisor.py",
+      "sha256": "12465ba232f7ccd12574b74eaa9c27921b211db17b39bbc7ad9696ba3352f410"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2011_main_physical_checks_v43/scripts/supervisor_support.py",
+      "sha256": "b9e70114213f3eb21471c0c6322cce8d19fcbdd55ae62402927becc16b508b7e"
+    }
+  ]
+}

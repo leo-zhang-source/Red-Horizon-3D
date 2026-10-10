@@ -1,0 +1,376 @@
+{
+  "Mantis-Lux母舰/barrel_explosion.tscn": {
+    "sha256": "e7cc1a6bbf97892eb98dde20cb8feb25b3ad4626b79928b6fc679a6229fc61f9",
+    "exports": [],
+    "root_properties": " name=\"BarrelExplosion\" type=\"AnimatedSprite2D\"]\nscale = Vector2(0.9, 0.9)\nsprite_frames = SubResource(\"frames\")\nanimation = &\"default\"\nscript = ExtResource(\"s_exp\")\n\n"
+  },
+  "Mantis-Lux母舰/mantis_lux.gd": {
+    "sha256": "33a9b07e37f4a5993670d08d3f3e23f4cd67660d7055c6ccf2edc58ead9540d3",
+    "exports": [
+      "@export var max_hp := 300.0           # Boss 总血量（玩家子弹每发约扣 1）",
+      "@export var enter_speed := 230.0      # 从屏幕上方压入的速度（像素/秒）",
+      "@export var hover_y := 550.0          # 就位后机身中心悬停的高度",
+      "@export var drift_x := 650.0          # 左右游移幅度（离屏幕中线最多偏多少像素）",
+      "@export var drift_speed := 0.3        # 左右游移快慢（越大来回越快）",
+      "@export var center_speed := 350.0     # 核心爆后飞回屏幕中央的速度（像素/秒）",
+      "@export var score_value := 10000       # 击毁得分",
+      "@export var blink_persist := 0.06     # 每次中弹后白光持续多久",
+      "@export var blink_brightness := 1.6   # 白光亮度倍数",
+      "@export var shield_turret_skip := 130.0   # \"通向炮台的弹道\"横向半宽(像素)：子弹横向离活炮台小于它→放行不挡，让它去打炮台",
+      "@export var turrets_aim := true        # 四个炮台是否实时瞄准玩家",
+      "@export var turret_aim_smooth := 6.0   # 炮台转向平滑度（越大锁得越快，越小越“迟钝”）",
+      "@export var turret_hp := 50.0          # 每个炮台的血量",
+      "@export var turret_score := 800        # 打爆一个炮台的得分",
+      "@export var core_hp := 200.0           # 核心血量（玩家子弹每发约扣 1）",
+      "@export var core_score := 1500         # 打爆核心的得分",
+      "@export var core_hit_skip := 150.0     # \"通向核心的弹道\"横向半宽(像素)：子弹横向离暴露的核心小于它→放行不挡，让它去打核心",
+      "@export var ring_attack := true        # 是否开启环形弹幕",
+      "@export var ring_count := 10           # 每圈几颗子弹（越少→缝隙越大越好躲；越多→越密越难）",
+      "@export var ring_bullet_speed := 1000.0 # 子弹飞行速度（像素/秒，越慢越好躲）",
+      "@export var ring_interval := 1.0       # 每隔几秒发一圈（越大越宽松）",
+      "@export var ring_spin_deg := 20.0      # 每圈整体多转多少度（让缝隙错开、不固定一条死缝）",
+      "@export var mg_attack := true          # 是否开启炮台机枪",
+      "@export var mg_bullet_speed := 650.0   # 子弹速度（像素/秒）",
+      "@export var mg_burst := 6              # 每轮每个炮台连发几颗",
+      "@export var mg_rate := 0.09            # 连发时每颗的间隔（秒，越小越密）",
+      "@export var mg_interval := 2.2         # 两轮之间的停顿（秒，越大越宽松）",
+      "@export var mg_spread_deg := 7.0       # 随机散布角度（越大越散、越好躲）",
+      "@export var laser_attack := true        # 是否开启横扫激光",
+      "@export var laser_warn_time := 1.6      # 预警时长（船身摆到起始角 + 红线闪烁，秒）",
+      "@export var laser_sweep_time := 5.5     # 横扫一趟时长（越大扫得越慢越好躲）；和 warn 之和≈音效长度",
+      "@export var laser_cooldown := 2.0       # 两趟横扫之间的间隔（秒，越大越宽松）",
+      "@export var laser_arc_deg := 45.0       # 横扫半张角（从正下方往两边各摆多少度）",
+      "@export var laser_bank_speed := 6.0     # 预警时船身摆到位的平滑速度",
+      "@export var laser_hit_width := 140.0    # 激光命中判定半宽（像素，越小越好躲）",
+      "@export var shield_reveal_decay := 1.8   # 命中点亮后多快淡掉(越大灭得越快)"
+    ],
+    "root_properties": ""
+  },
+  "Mantis-Lux母舰/mantis_lux.tscn": {
+    "sha256": "ee8cf3098426145a03c555a91ea96ede0bcb1585a2087f52e617c34c411431da",
+    "exports": [],
+    "root_properties": " name=\"Boss\" type=\"Area2D\" unique_id=509877766]\nscale = Vector2(1.5, 1.5)\nscript = ExtResource(\"1\")\nmax_hp = 50.0\nturret_score = 200\ncore_score = 1000\n\n"
+  },
+  "Mantis-Lux母舰/mantis_lux_bullet.gd": {
+    "sha256": "25c4a325d15a3b80f9afcfdaf3bf73ecace3eae855e8298e9327c2d0b61a8453",
+    "exports": [
+      "@export var speed := 300.0          # 飞行速度（像素/秒），由 Boss 发射时设定",
+      "@export var face_velocity := false  # 是否把子弹转向飞行方向（条状/火焰子弹要开）"
+    ],
+    "root_properties": ""
+  },
+  "Mantis-Lux母舰/mantis_lux_bullet.tscn": {
+    "sha256": "149dfeb57b912630aed5b5c1840e8bdcdfe6e4ffe7c5d2f68c5904908ffe3bb4",
+    "exports": [],
+    "root_properties": " name=\"BossBullet\" type=\"Area2D\" unique_id=1783792806]\nscript = ExtResource(\"1\")\n\n"
+  },
+  "Mantis-Lux母舰/mantis_lux_core.gd": {
+    "sha256": "46eace494a6f496dc52424e75c9b4ca75bcfb07ab8589a6e9ab1c853985720f2",
+    "exports": [
+      "@export var flash_brightness := 1.4   # 受击闪白的亮度(1=不提亮,越大越白)。调小=更柔"
+    ],
+    "root_properties": ""
+  },
+  "Mantis-Lux母舰/mantis_lux_death_anim.gd": {
+    "sha256": "d8a40ae20f47b9e543a89368b4f7e4b56e12987d360819efb28ad9e6bc49745d",
+    "exports": [
+      "@export var shake_interval := 0.45    # 每隔几秒小震一下屏（越小震得越频繁）",
+      "@export var shake_strength := 220.0   # 每次小震的强度（像素，越大越猛）",
+      "@export var burst_frame := 9          # 第几帧算“解体瞬间”（此刻来一记大震）",
+      "@export var burst_shake := 800.0      # 解体瞬间的大震强度",
+      "@export var quiet_frame := 45         # 从第几帧开始收尾（碎片飞远，停止震动和音效）",
+      "@export var sound_interval := 0.65    # 爆炸音效每隔几秒补一声",
+      "@export var sound_pitch := 0.7        # 音效音调（<1 更低沉，听着像大爆炸）"
+    ],
+    "root_properties": ""
+  },
+  "Mantis-Lux母舰/mantis_lux_death_anim.tscn": {
+    "sha256": "50c9b481b957b026fc27b211a82f9815a88efa2b239d17b27a85de170f9d2361",
+    "exports": [],
+    "root_properties": " name=\"BossDeathAnim\" type=\"AnimatedSprite2D\"]\nscript = ExtResource(\"1\")\nsprite_frames = SubResource(\"sf\")\noffset = Vector2(0, 57)\n\n"
+  },
+  "Mantis-Lux母舰/mantis_lux_turret_bullet.tscn": {
+    "sha256": "b5146be05831401d8f00af38940e9ad41707d7d9bc1b5a3ae442917aa70ae328",
+    "exports": [],
+    "root_properties": " name=\"BossTurretBullet\" type=\"Area2D\"]\nscript = ExtResource(\"1\")\nface_velocity = true\n\n"
+  },
+  "main.tscn": {
+    "sha256": "ff3360e92a00d005b094972e34aa1fa28134d388891ed4bdc85864b442ed90be",
+    "exports": [],
+    "root_properties": " name=\"Node2D\" type=\"Node2D\" unique_id=787609847]\n\n"
+  },
+  "场景/background.gd": {
+    "sha256": "32a5f1e60de1ba2869a0d3d984c363d1ba1fa3218c50c4a75dea123f0bee538f",
+    "exports": [
+      "@export var scroll_speed := 60.0"
+    ],
+    "root_properties": ""
+  },
+  "敌人/dust skimmer/dust skimmer amo.tscn": {
+    "sha256": "0f6c161dca1780f0f2ca3a1ee401cd962f5c223ea29b67c23a47b4a9b4b56f34",
+    "exports": [],
+    "root_properties": " name=\"EnemyBullet\" type=\"Area2D\" unique_id=1298879140]\nscript = ExtResource(\"1_eb\")\n\n"
+  },
+  "敌人/dust skimmer/dust skimmer.gd": {
+    "sha256": "08d5a92a37d7659218b78840fb2e3b68d024cb17ac0277541ddcc18380df160f",
+    "exports": [
+      "@export var max_hp := 50.0",
+      "@export var entry_speed := 350.0",
+      "@export var bob_amplitude := 50.0",
+      "@export var bob_speed := 1.0",
+      "@export var sway_amplitude := 180.0",
+      "@export var sway_speed := 1.7",
+      "@export var sway_ramp_time := 2.0",
+      "@export var dive_speed := 2000.0     # 冲刺速度（像素/秒）",
+      "@export var return_speed := 1200.0    # 冲完飞回队伍的速度（要比冲刺慢）",
+      "@export var aim_time := 0.5          # 冲刺前机头转向玩家用几秒（也是给玩家的预警时间）",
+      "@export var dive_overshoot := 180.0  # 冲过玩家身位多少像素才掉头返航",
+      "@export var turn_back_speed := 4.0   # 返航途中机头转回原朝向的快慢",
+      "@export var blink_hz := 8.0",
+      "@export var blink_persist := 0.15",
+      "@export var blink_brightness := 1.5",
+      "@export var can_shoot := true            # 是否会开火",
+      "@export var fire_rate := 1.5           # 每隔几秒打一轮（越小越快）",
+      "@export var bullet_speed := 1500.0        # 子弹向下飞的速度（像素/秒）",
+      "@export var shoot_volume_db := -30.0     # 开火音效音量（dB，负数变小、正数变大）",
+      "@export var muzzle_left := Vector2(-50, 36)",
+      "@export var muzzle_center := Vector2(0, 124)",
+      "@export var muzzle_right := Vector2(50, 36)"
+    ],
+    "root_properties": ""
+  },
+  "敌人/dust skimmer/enemy.tscn": {
+    "sha256": "ffb7511eeea96def07dd86693059176ca45fecf9e9f83b66ab5f195eb30d962e",
+    "exports": [],
+    "root_properties": " name=\"Enemy\" type=\"Area2D\" unique_id=1078567409]\nscript = ExtResource(\"1_enemy\")\nshoot_volume_db = -20.0\n\n"
+  },
+  "敌人/dust skimmer/enemy_bullet.gd": {
+    "sha256": "3bba0d4e1cbfa21891e378b55f014006bdc75693daaec0cde50973559a6f2268",
+    "exports": [
+      "@export var speed := 1000.0"
+    ],
+    "root_properties": ""
+  },
+  "敌人/mech arm/mech_arm.gd": {
+    "sha256": "4b3a31e0ea341ec01a5124bbd2c178c9a15e67730dc372b7327b50fe6472385a",
+    "exports": [
+      "@export var arm_scale := 2.0           # 机械臂整体大小",
+      "@export var saw_spin_speed := 100.0    # 锯片旋转速度（弧度/秒）",
+      "@export var thrust_speed := 5000.0     # 突刺速度（像素/秒，越快越“砸”）",
+      "@export var retract_speed := 3500.0    # 缩回速度",
+      "@export var hold_time := 0.2           # 突刺到位后停留",
+      "@export var reach_fraction := 0.62     # 突刺深入到屏幕宽度的比例",
+      "@export var saw_offset := Vector2(500.0, 20.0)   # 锯片中心相对机械臂图中心的偏移（对准末端红点）",
+      "@export var saw_scale := 1.0           # 锯片大小（越大锯齿露出越多）",
+      "@export var saw_hit_radius := 130.0    # 锯片伤害判定半径（图像像素，随 arm_scale 缩放）",
+      "@export var warn_time := 2.5           # 攻击前警告箱闪烁预警时长（秒）",
+      "@export var attack_interval := 5.0     # 两次攻击的间隔（含预警，秒）",
+      "@export var warn_blink_hz := 6.0       # 警告箱闪烁频率（每秒亮灭次数）"
+    ],
+    "root_properties": ""
+  },
+  "敌人/mech arm/mech_arm.tscn": {
+    "sha256": "ef508fe5cfde3cc6a9fb00172ee19b1523a58ee28cdfde5d87b38a9fbcedd41b",
+    "exports": [],
+    "root_properties": " name=\"MechArm\" type=\"Area2D\" unique_id=1645778805]\nscript = ExtResource(\"s_arm\")\n\n"
+  },
+  "敌人/side reaper/side_reaper.gd": {
+    "sha256": "89f6686eb824357910a9e2fd4a79bd4abe8c60fd8105316fdc31fbb5dc255ddc",
+    "exports": [
+      "@export var max_hp := 25.0",
+      "@export var move_speed := 1600.0       # 斜线穿梭速度（要够慢以容纳约1秒的攻击，否则激光来不及发射）",
+      "@export var respawn_delay := 3      # 飞出屏幕后，过几秒再飞回来",
+      "@export var top_fraction := 0.45      # 活动区域 = 屏幕上 2/3",
+      "@export var top_margin := 60.0        # 离屏幕顶部至少留多少",
+      "@export var off_margin := 1000.0       # 出生/飞出在屏幕外多少像素",
+      "@export var aim_smooth := 8.0         # 炮管转向平滑度（越大锁得越快）",
+      "@export var score_value := 500.0        # 击毁得分",
+      "@export var lock_time := 0.1         # 红线追踪锁定玩家多久（秒）",
+      "@export var windup_time := 0.5        # 锁定后预警时长（=音效蓄力到爆发的时间，对准发射）",
+      "@export var beam_time := 0.42         # 激光持续时间（=音效爆发后的余响长度）",
+      "@export var hit_width := 90.0         # 激光命中判定的半宽（像素）",
+      "@export var attack_volume_db := 0.0   # 攻击(激光)音效音量（dB）",
+      "@export var blink_persist := 0.15",
+      "@export var blink_brightness := 1.5",
+      "@export var blink_hz := 8.0"
+    ],
+    "root_properties": ""
+  },
+  "敌人/side reaper/side_reaper.tscn": {
+    "sha256": "ef1e49d23fb435c8e11fbe98005aba3f7b6d80c73bb406662f8d5b3c4f13518d",
+    "exports": [],
+    "root_properties": " name=\"SideReaper\" type=\"Area2D\" unique_id=1613112896]\nscript = ExtResource(\"s_reaper\")\nattack_volume_db = -5.0\n\n"
+  },
+  "敌人/side reaper/side_reaper_explosion.tscn": {
+    "sha256": "98bcec3bc69d59e36a280d3fd7ab142b554706e6a4660b44787cc367e9f00260",
+    "exports": [],
+    "root_properties": " name=\"SideReaperExplosion\" type=\"AnimatedSprite2D\"]\nscale = Vector2(1.4, 1.4)\nsprite_frames = SubResource(\"SpriteFrames_reaper\")\nanimation = &\"default\"\nscript = ExtResource(\"s_exp\")\n\n"
+  },
+  "特效/explosion.gd": {
+    "sha256": "d5832a84acb74a8d697cb1a4014ed097877da5d02ea5c29d407fd7127c35acaa",
+    "exports": [
+      "@export var sound_volume_db := 0.0   # 爆炸音效音量（dB，负数变小、正数变大）"
+    ],
+    "root_properties": ""
+  },
+  "特效/explosion.tscn": {
+    "sha256": "12d7f256ad55ee96c9d118172bea6f89a387f74ae1d1b0c601ceb3a88911ca9f",
+    "exports": [],
+    "root_properties": " name=\"Explosion\" type=\"AnimatedSprite2D\"]\nscale = Vector2(0.3, 0.3)\nsprite_frames = SubResource(\"SpriteFrames_boom\")\nanimation = &\"default\"\nscript = ExtResource(\"s_exp\")\n\n"
+  },
+  "玩家/bullet.tscn": {
+    "sha256": "50112ec1ffa3f83252acc7f746b42af48b931ee2c9e58b31cfa6d6650b1669cf",
+    "exports": [],
+    "root_properties": " name=\"Bullet\" type=\"Area2D\" unique_id=152986861]\nscript = ExtResource(\"1_bullet\")\n\n"
+  },
+  "玩家/player bullet.gd": {
+    "sha256": "b29d19cbb0b2d9f898b7bad408dc8b1cfa5e30de9c325cc2ade60cb18ac37808",
+    "exports": [
+      "@export var speed := 3000.0",
+      "@export var damage := 1.0"
+    ],
+    "root_properties": ""
+  },
+  "玩家/player.gd": {
+    "sha256": "89434d275e9a6d66192fe1bab3e148390cc3f808e52e8c883a134275435eca85",
+    "exports": [
+      "@export var speed := 1500.0",
+      "@export var edge_margin := 20.0       # 空气墙：飞机中心离屏幕边至少这么多像素（约半架飞机宽，保证整机在屏幕内）",
+      "@export var max_tilt_deg := 15.0       # 左右移动时机身最大倾斜角度（度）",
+      "@export var tilt_speed := 3.0          # 倾斜/回正的平滑速度（越大越快）",
+      "@export var main_fire_rate := 0.17    # 主炮：每隔多少秒发一颗（越小越快）",
+      "@export var side_fire_rate := 0.11     # 副炮：每隔多少秒发一颗（越小越快）",
+      "@export var muzzle_offset := 260.0     # 主炮子弹从飞机中心往前(上)多少像素冒出来",
+      "@export var side_offset_x := 55.0      # 两门副炮离飞机中心左右各多远",
+      "@export var side_offset_y := 150.0      # 副炮口往前(上)多少像素",
+      "@export var max_hearts := 5           # 护盾格数（左下角显示几格血）",
+      "@export var last_stand := true        # 护盾打光后是否还有 1 滴“核心血”保命：true=能再扛最后一下（总血量=护盾格+1）",
+      "@export var invincible_time := 1.0     # 受伤后短暂无敌的秒数（避免一下被扣光）",
+      "@export var hit_shake_strength := 500.0 # 受伤时屏幕震动强度（越大越剧烈）",
+      "@export var god_damage_mult := 3.0   # 开挂模式的攻击力倍数（主副炮都乘这个数）",
+      "@export var main_volume_db := -30.0   # 主炮音效音量（dB，负数变小、正数变大）",
+      "@export var side_volume_db := -25.0   # 副炮音效音量（dB）",
+      "@export var dodge_invincible := 0.55   # 闪避无敌持续秒数",
+      "@export var dodge_cooldown := 2.0      # 闪避冷却秒数（两次闪避的最短间隔）",
+      "@export var dodge_bar_width := 120.0      # 横条的长度（像素）",
+      "@export var dodge_bar_height := 14.0      # 横条的粗细（像素）",
+      "@export var dodge_bar_bg_color := Color(0, 0, 0, 0.45)     # 底槽颜色（半透明黑）",
+      "@export var dodge_bar_fill_color := Color(1, 1, 1, 0.95)   # 填充色（白）",
+      "@export var dodge_bar_fade_speed := 6.0   # 渐显/渐隐速度（越大=出现和消失越快）",
+      "@export var start_height_ratio := 0.78",
+      "@export var finale_ramp_time := 1.0    # 蓄力阶段时长(秒)：缓缓抬升、憋足推力。调大=憋得更久",
+      "@export var finale_slow_accel := 350.0   # 蓄力阶段加速度(像素/秒²)：小，慢慢飘起来",
+      "@export var finale_burst_accel := 9000.0 # 爆发阶段加速度(像素/秒²)：大，一瞬间窜出屏幕",
+      "@export var finale_burst_shake := 300.0  # 爆发瞬间的震屏强度（点火的冲击感）",
+      "@export var whoosh_climax := 0.85        # whoosh 音效的高潮在第几秒(分析波形得出)，用来对齐爆发瞬间",
+      "@export var shield_radius := 200.0      # 护盾贴图多大/离飞机中心多远（像素）。调大=护盾更大、挡得更远",
+      "@export var shield_arc_deg := 120.0     # 挡弹的扇形范围有多宽（度）。只管挡弹判定，贴图形状不随它变",
+      "@export var shield_color := Color(1, 1, 1, 1)   # 给护盾贴图染色（白=原图淡蓝霓虹；想偏红就调成淡红）",
+      "@export var shield_blink_hz := 9.0      # 护盾每秒闪几次。调大=闪得更急促",
+      "@export var shield_dim_alpha := 0.2     # 闪烁\"暗\"那一下的亮度（0=完全灭、1=几乎不闪）",
+      "@export var shield_block_margin := 24.0 # 挡子弹的距离容差（把子弹算多厚）。调大=更早把弹挡下"
+    ],
+    "root_properties": ""
+  },
+  "玩家/player.tscn": {
+    "sha256": "19fa5d322d7e987712a4b305112fb21d4586744c680020db4cc6417c64227ae6",
+    "exports": [],
+    "root_properties": " name=\"Player\" type=\"CharacterBody2D\" unique_id=274741921]\nscript = ExtResource(\"1_script\")\nfinale_burst_accel = 25000.0\nfinale_burst_shake = 700.0\n\n"
+  },
+  "玩家/player_death.tscn": {
+    "sha256": "886aa39ab3f5330fb4e97f66ba00c0b8131114880dfae74a480bc7f8e5689daa",
+    "exports": [],
+    "root_properties": " name=\"PlayerDeath\" type=\"AnimatedSprite2D\"]\nsprite_frames = SubResource(\"SpriteFrames_death\")\nanimation = &\"default\"\nscript = ExtResource(\"s_exp\")\n\n"
+  },
+  "玩家/副炮子弹.tscn": {
+    "sha256": "76fb3b8a5be9d3780251395a11de7e402b35934caea423dc044e8c8b99597417",
+    "exports": [],
+    "root_properties": " name=\"SideBullet\" type=\"Area2D\"]\nscript = ExtResource(\"1_bullet\")\n\n"
+  },
+  "界面/game_over.gd": {
+    "sha256": "d24fdc86cbc65daa44c56a94362c85e78c90ad9859bf096d6e12075417e68962",
+    "exports": [
+      "@export var slowmo_duration := 1.2    # 演出总时长(真实秒)。调大=慢动作更久",
+      "@export var min_time_scale := 0.05    # 世界最慢能慢到几倍速(0.05=5%速度)。调小=更接近静止",
+      "@export var title_start_scale := 0.2  # 字幕起始大小(相对最终大小)。调小=从更小开始推"
+    ],
+    "root_properties": ""
+  },
+  "界面/hud.gd": {
+    "sha256": "0224465eb0bbd0334f4ca840872787c3f002467c47b9d49cb07f80e4b57ec158",
+    "exports": [
+      "@export var score_roll_duration := 1.5",
+      "@export var hearts_fade_in_duration := 1.2",
+      "@export var score_lose_color := Color.RED"
+    ],
+    "root_properties": ""
+  },
+  "界面/pause.gd": {
+    "sha256": "45f68a0badd7c46532a736bb6ab0d4f6cad3263f8cfa5474380c35f7aaa85059",
+    "exports": [],
+    "root_properties": ""
+  },
+  "界面/shield_pip.gd": {
+    "sha256": "0998e4bc140f08588b376cc28de63f6153a6cbf78521461fa1255456c12ebac2",
+    "exports": [
+      "@export var warn_speed := 8.0   # 残血闪红的快慢，调大=闪得更急"
+    ],
+    "root_properties": ""
+  },
+  "界面/start_screen.gd": {
+    "sha256": "7cb720d2b55d6c48dd7b761ef259eeb4f4eec607bdcd8a1aaa19c21ba3f83802",
+    "exports": [],
+    "root_properties": ""
+  },
+  "界面/victory.gd": {
+    "sha256": "f48a76f43e11b287a2449fae11198d9f5f9b141cb612bc54f17c81d3fa3f547f",
+    "exports": [
+      "@export var time_par_seconds := 145.0   # 时间基准线(秒)。145=2:25；比它快每秒加分、慢每秒减分",
+      "@export var time_points_per_sec := 20   # 每快/慢 1 秒，加/减多少分",
+      "@export var rank_s := 16700             # S 评级线（最终得分 ≥ 这个数拿 S）＝无伤+1:35 的精确得分",
+      "@export var rank_a := 15900             # A 评级线 ＝掉1心+2:10",
+      "@export var rank_b := 14700             # B 评级线 ＝掉2心+3:00 附近（再低就是 C）",
+      "@export var show_delay := 7.0           # Boss 爆炸后等几秒再亮结算页（留给死亡演出+谢幕回位）",
+      "@export var finale_delay := 3.5         # Boss 爆炸后等几秒让玩家飞机开始谢幕冲刺",
+      "@export var push_duration := 0.6        # 结算页\"从小推到大\"的动画时长(秒)。调大=推得更慢",
+      "@export var row_interval := 0.45        # 结算清单每行之间的弹出间隔(秒)。调小=节奏更快",
+      "@export var pop_duration := 0.15        # 每个元素淡入的时长(秒)",
+      "@export var final_roll_duration := 1.0  # 最终得分从 0 滚到位要几秒",
+      "@export var stamp_start_scale := 3.0    # 评级章开砸时是原大的几倍。调大=从更高处砸下",
+      "@export var stamp_duration := 0.25      # 砸下来用几秒。调小=更干脆",
+      "@export var stamp_shake := 40.0         # 砸落瞬间结算页抖动的幅度(像素)。调大=震得更狠",
+      "@export var stamp_sound_lead := 0.08    # 盖章音效比画面落地提前几秒响。调大=声音更早"
+    ],
+    "root_properties": ""
+  },
+  "系统/camera_shake.gd": {
+    "sha256": "b3c335eba48c2257c2d3195bebbf68cfad1ac0cb2f191ccb627890ad213c7fce",
+    "exports": [
+      "@export var decay := 12.0     # 平息速度，越大停得越快"
+    ],
+    "root_properties": ""
+  },
+  "系统/wave_spawner.gd": {
+    "sha256": "40364e32be12eb999a2712af219bedde88f3a7973f6da77dd5d1e52ef368cc33",
+    "exports": [
+      "@export var enemy_scene: PackedScene         # 小兵场景(enemy.tscn)",
+      "@export var side_reaper_scene: PackedScene   # 清场后登场的精英敌机(side_reaper.tscn)",
+      "@export var count := 5                 # 一波几架(单数才有正中的尖)",
+      "@export var spacing_x := 500.0         # 左右每架的水平间距",
+      "@export var spacing_y := 230.0          # V 形每往外一层，向上抬多少",
+      "@export var apex_y := 700.0            # 最前(正中)那架悬浮的高度",
+      "@export var enemy_scale := 1.0       # 敌机大小(在原 0.33 基础上放大 2.5 倍)",
+      "@export var spawn_delay := 5.0       # 游戏开始后等几秒再放出这波敌人",
+      "@export var sway_phase_step := 1.2   # 相邻两架小兵摆动节拍错开多少(0=全队齐晃, 越大波浪越明显)",
+      "@export var dive_interval := 5.0     # 第一波每隔几秒抽一架小兵俯冲玩家(0=关闭俯冲)",
+      "@export var reaper_delay := 5.0      # 小兵全灭后，等几秒再放出 Side Reaper",
+      "@export var reaper_count := 3        # 一共放出几架 Side Reaper",
+      "@export var reaper_interval := 0.5  # 每架之间的出现间隔（秒）",
+      "@export var mech_arm_scene: PackedScene   # 机械臂电锯（第二波同场出现）",
+      "@export var mech_arm_count := 1           # 第二波放几条机械臂",
+      "@export var boss_scene: PackedScene       # 第三波 Boss（MANTIS-LUX 母舰）",
+      "@export var boss_delay := 2.5             # 第二波清光后，等几秒再放出 Boss"
+    ],
+    "root_properties": ""
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "role": "C_independent_terminal_local_visual_review",
+  "candidate_sha256": "44cdea121e1513a8f996003796221b91357bc4a8217681fe622a25edf7307dfb",
+  "handoff_sha256": "17a694e0437da928adebc8020855784dec6ff29bafb683a4bf89a11afdbde364",
+  "views_seen": ["core_low_sample_front", "core_top", "inner_landing", "outer_foot", "sample_side", "section_x6"],
+  "comparisons_seen": ["a1 outer_foot/sample_side/core_low_sample_front", "a3 outer_foot/sample_side/core_low_sample_front", "v10 energy_core_proposal"],
+  "result": "failed_visual_and_author_hard_checks",
+  "change": "outer strap and toe lower, broad shoe more legible than a3",
+  "persistent_visual_failure": "purple base shows long striped triangular facets and broken shading; load path still not visually continuous",
+  "author_hard_failures_not_remeasured_by_C": ["carriers 14 and 6 nonmanifold edges", "28 of 8498 full downward-face contacts exceed 0.02 m; max 0.97162 m", "36 of 150 local emission rays blocked"],
+  "method_attempt_status": "three local corrections used; P method review required",
+  "blender_run_by_C": false,
+  "checkpoint": false,
+  "whole_core_accepted": false,
+  "user_acceptance": "pending"
+}

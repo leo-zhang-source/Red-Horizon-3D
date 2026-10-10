@@ -1,0 +1,13 @@
+{
+  "task_id": "P38_B58_ASSEMBLY",
+  "worker_exit_code": 0,
+  "stop_reason": null,
+  "seconds": 1.694347584,
+  "sampled_peak_group_rss_bytes": 353189888,
+  "rss_samples": 6,
+  "rss_limit_bytes": 3221225472,
+  "measurement_limit": "sampled process-group RSS; unobserved peaks cannot be certified",
+  "inner_log": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/logs/03_assembly_blender.log",
+  "candidate_attempt": null,
+  "success": true
+}

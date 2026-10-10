@@ -1,0 +1,2713 @@
+{
+  "original_scope": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/internal_joint_scope.json",
+    "sha256": "d7abba52827d2c738f23d9875be0fa26ecee6d4de53d5d8af5ed13f076c5c2c2"
+  },
+  "original_licenses": [
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.optical_hull"
+      ],
+      "signed_x_interval": [
+        33,
+        45
+      ],
+      "side": -1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.trunnion.-1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.rear_collar"
+      ],
+      "signed_x_interval": [
+        33,
+        41
+      ],
+      "side": -1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.trunnion.-1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.yoke.-1"
+      ],
+      "signed_x_interval": [
+        48,
+        60
+      ],
+      "side": -1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.trunnion.-1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.axle_cap.-1"
+      ],
+      "signed_x_interval": [
+        62.2,
+        64
+      ],
+      "side": -1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.trunnion.-1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "signed_x_interval": [
+        59.5,
+        60
+      ],
+      "side": -1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 18
+      },
+      "region_type": "actual trim solid intersected with the yoke and finite X slab",
+      "surface_rule": "contact/embedded surface only in declared slab and actual trim boundary",
+      "volume_rule": "only intersection in declared slab, not the whole yoke or trim",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.yoke_trim.-1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.optical_hull"
+      ],
+      "signed_x_interval": [
+        33,
+        45
+      ],
+      "side": 1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.trunnion.1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.rear_collar"
+      ],
+      "signed_x_interval": [
+        33,
+        41
+      ],
+      "side": 1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.trunnion.1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.yoke.1"
+      ],
+      "signed_x_interval": [
+        48,
+        60
+      ],
+      "side": 1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.trunnion.1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.axle_cap.1"
+      ],
+      "signed_x_interval": [
+        62.2,
+        64
+      ],
+      "side": 1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.trunnion.1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "signed_x_interval": [
+        59.5,
+        60
+      ],
+      "side": 1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 18
+      },
+      "region_type": "actual trim solid intersected with the yoke and finite X slab",
+      "surface_rule": "contact/embedded surface only in declared slab and actual trim boundary",
+      "volume_rule": "only intersection in declared slab, not the whole yoke or trim",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.yoke_trim.1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    }
+  ],
+  "licenses_policy": "all ten licenses and original four reference solids unchanged; not old pair proofs",
+  "invalidated_old_rows": [
+    {
+      "source_index_0based": 0,
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.foundation"
+      ],
+      "changed_members": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.foundation"
+      ],
+      "old_kind": "declared_boundary_interface",
+      "old_region": "Z80.5 actual plateau intersect lower ring, not whole ring"
+    },
+    {
+      "source_index_0based": 1,
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.bearing_inlay"
+      ],
+      "changed_members": [
+        "B14.laser.fitted_plinth"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 2,
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.bearing"
+      ],
+      "changed_members": [
+        "B14.laser.fitted_plinth"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 3,
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B21.laser.support.yaw_bridge"
+      ],
+      "changed_members": [
+        "B14.laser.fitted_plinth",
+        "B21.laser.support.yaw_bridge"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 4,
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.yoke.-1"
+      ],
+      "changed_members": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.yoke.-1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 5,
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.yoke.1"
+      ],
+      "changed_members": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.yoke.1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 6,
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.optical_hull"
+      ],
+      "changed_members": [
+        "B14.laser.fitted_plinth"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 7,
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.rear_collar"
+      ],
+      "changed_members": [
+        "B14.laser.fitted_plinth"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 8,
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.muzzle_armor"
+      ],
+      "changed_members": [
+        "B14.laser.fitted_plinth"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 9,
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.focus_bezel"
+      ],
+      "changed_members": [
+        "B14.laser.fitted_plinth"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 10,
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.focus_outer"
+      ],
+      "changed_members": [
+        "B14.laser.fitted_plinth"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 11,
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.focus_red"
+      ],
+      "changed_members": [
+        "B14.laser.fitted_plinth"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 12,
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.recessed_lens"
+      ],
+      "changed_members": [
+        "B14.laser.fitted_plinth"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 13,
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.inner_optic"
+      ],
+      "changed_members": [
+        "B14.laser.fitted_plinth"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 14,
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.dorsal_cap"
+      ],
+      "changed_members": [
+        "B14.laser.fitted_plinth"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 15,
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.axle_cap.-1"
+      ],
+      "changed_members": [
+        "B14.laser.fitted_plinth"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 16,
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.axle_cap.1"
+      ],
+      "changed_members": [
+        "B14.laser.fitted_plinth"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 17,
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.trunnion.-1"
+      ],
+      "changed_members": [
+        "B14.laser.fitted_plinth"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 18,
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.trunnion.1"
+      ],
+      "changed_members": [
+        "B14.laser.fitted_plinth"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 19,
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "changed_members": [
+        "B14.laser.fitted_plinth"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 20,
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.yoke_trim.1"
+      ],
+      "changed_members": [
+        "B14.laser.fitted_plinth"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 21,
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.bearing_inlay"
+      ],
+      "changed_members": [
+        "B14.laser.foundation"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 22,
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.bearing"
+      ],
+      "changed_members": [
+        "B14.laser.foundation"
+      ],
+      "old_kind": "declared_boundary_interface",
+      "old_region": "Z83 lower bearing annulus"
+    },
+    {
+      "source_index_0based": 23,
+      "pair": [
+        "B14.laser.foundation",
+        "B21.laser.support.yaw_bridge"
+      ],
+      "changed_members": [
+        "B14.laser.foundation",
+        "B21.laser.support.yaw_bridge"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 24,
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.yoke.-1"
+      ],
+      "changed_members": [
+        "B14.laser.foundation",
+        "B14.laser.yoke.-1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 25,
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.yoke.1"
+      ],
+      "changed_members": [
+        "B14.laser.foundation",
+        "B14.laser.yoke.1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 26,
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.optical_hull"
+      ],
+      "changed_members": [
+        "B14.laser.foundation"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 27,
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.rear_collar"
+      ],
+      "changed_members": [
+        "B14.laser.foundation"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 28,
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.muzzle_armor"
+      ],
+      "changed_members": [
+        "B14.laser.foundation"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 29,
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.focus_bezel"
+      ],
+      "changed_members": [
+        "B14.laser.foundation"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 30,
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.focus_outer"
+      ],
+      "changed_members": [
+        "B14.laser.foundation"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 31,
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.focus_red"
+      ],
+      "changed_members": [
+        "B14.laser.foundation"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 32,
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.recessed_lens"
+      ],
+      "changed_members": [
+        "B14.laser.foundation"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 33,
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.inner_optic"
+      ],
+      "changed_members": [
+        "B14.laser.foundation"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 34,
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.dorsal_cap"
+      ],
+      "changed_members": [
+        "B14.laser.foundation"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 35,
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.axle_cap.-1"
+      ],
+      "changed_members": [
+        "B14.laser.foundation"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 36,
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.axle_cap.1"
+      ],
+      "changed_members": [
+        "B14.laser.foundation"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 37,
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.trunnion.-1"
+      ],
+      "changed_members": [
+        "B14.laser.foundation"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 38,
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.trunnion.1"
+      ],
+      "changed_members": [
+        "B14.laser.foundation"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 39,
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "changed_members": [
+        "B14.laser.foundation"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 40,
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.yoke_trim.1"
+      ],
+      "changed_members": [
+        "B14.laser.foundation"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 42,
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B21.laser.support.yaw_bridge"
+      ],
+      "changed_members": [
+        "B21.laser.support.yaw_bridge"
+      ],
+      "old_kind": "declared_boundary_interface",
+      "old_region": "Z84.5 actual bronze top intersect rotated ellipse"
+    },
+    {
+      "source_index_0based": 43,
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.yoke.-1"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.-1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 44,
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.yoke.1"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 60,
+      "pair": [
+        "B14.laser.bearing",
+        "B21.laser.support.yaw_bridge"
+      ],
+      "changed_members": [
+        "B21.laser.support.yaw_bridge"
+      ],
+      "old_kind": "declared_boundary_interface",
+      "old_region": "Z84.5 actual titanium top intersect rotated ellipse"
+    },
+    {
+      "source_index_0based": 61,
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.yoke.-1"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.-1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 62,
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.yoke.1"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 78,
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.yoke.-1"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.-1",
+        "B21.laser.support.yaw_bridge"
+      ],
+      "old_kind": "declared_boundary_interface",
+      "old_region": "Z87.5 X[-48, -60] Y[-799,-779] full240m2 rectangle"
+    },
+    {
+      "source_index_0based": 79,
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.yoke.1"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.1",
+        "B21.laser.support.yaw_bridge"
+      ],
+      "old_kind": "declared_boundary_interface",
+      "old_region": "Z87.5 X[48, 60] Y[-799,-779] full240m2 rectangle"
+    },
+    {
+      "source_index_0based": 80,
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.optical_hull"
+      ],
+      "changed_members": [
+        "B21.laser.support.yaw_bridge"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 81,
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.rear_collar"
+      ],
+      "changed_members": [
+        "B21.laser.support.yaw_bridge"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 82,
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.muzzle_armor"
+      ],
+      "changed_members": [
+        "B21.laser.support.yaw_bridge"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 83,
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.focus_bezel"
+      ],
+      "changed_members": [
+        "B21.laser.support.yaw_bridge"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 84,
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.focus_outer"
+      ],
+      "changed_members": [
+        "B21.laser.support.yaw_bridge"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 85,
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.focus_red"
+      ],
+      "changed_members": [
+        "B21.laser.support.yaw_bridge"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 86,
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.recessed_lens"
+      ],
+      "changed_members": [
+        "B21.laser.support.yaw_bridge"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 87,
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.inner_optic"
+      ],
+      "changed_members": [
+        "B21.laser.support.yaw_bridge"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 88,
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.dorsal_cap"
+      ],
+      "changed_members": [
+        "B21.laser.support.yaw_bridge"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 89,
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.axle_cap.-1"
+      ],
+      "changed_members": [
+        "B21.laser.support.yaw_bridge"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 90,
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.axle_cap.1"
+      ],
+      "changed_members": [
+        "B21.laser.support.yaw_bridge"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 91,
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.trunnion.-1"
+      ],
+      "changed_members": [
+        "B21.laser.support.yaw_bridge"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 92,
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.trunnion.1"
+      ],
+      "changed_members": [
+        "B21.laser.support.yaw_bridge"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 93,
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "changed_members": [
+        "B21.laser.support.yaw_bridge"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 94,
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.yoke_trim.1"
+      ],
+      "changed_members": [
+        "B21.laser.support.yaw_bridge"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 95,
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.yoke.1"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.-1",
+        "B14.laser.yoke.1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 96,
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.optical_hull"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.-1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 97,
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.rear_collar"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.-1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 98,
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.muzzle_armor"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.-1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 99,
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.focus_bezel"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.-1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 100,
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.focus_outer"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.-1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 101,
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.focus_red"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.-1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 102,
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.recessed_lens"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.-1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 103,
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.inner_optic"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.-1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 104,
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.dorsal_cap"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.-1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 105,
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.axle_cap.-1"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.-1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 106,
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.axle_cap.1"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.-1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 107,
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.trunnion.-1"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.-1"
+      ],
+      "old_kind": "finite_internal_joint",
+      "old_region": {
+        "pair": [
+          "B14.laser.trunnion.-1",
+          "B14.laser.yoke.-1"
+        ],
+        "signed_x_interval": [
+          48,
+          60
+        ],
+        "side": -1,
+        "radial_region": {
+          "center_yz": [
+            -752,
+            116
+          ],
+          "outer_radius": 10
+        },
+        "region_type": "bounded connector cylinder intersected with both actual closed solids",
+        "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+        "volume_rule": "only positive intersection volume inside this region may remain",
+        "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+        "raw_reference": {
+          "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+          "object": "B14.laser.trunnion.-1",
+          "translation": [
+            0,
+            -16,
+            -14
+          ]
+        },
+        "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+        "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+      }
+    },
+    {
+      "source_index_0based": 108,
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.trunnion.1"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.-1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 109,
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.-1"
+      ],
+      "old_kind": "finite_internal_joint",
+      "old_region": {
+        "pair": [
+          "B14.laser.yoke.-1",
+          "B14.laser.yoke_trim.-1"
+        ],
+        "signed_x_interval": [
+          59.5,
+          60
+        ],
+        "side": -1,
+        "radial_region": {
+          "center_yz": [
+            -752,
+            116
+          ],
+          "outer_radius": 18
+        },
+        "region_type": "actual trim solid intersected with the yoke and finite X slab",
+        "surface_rule": "contact/embedded surface only in declared slab and actual trim boundary",
+        "volume_rule": "only intersection in declared slab, not the whole yoke or trim",
+        "raw_reference": {
+          "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+          "object": "B14.laser.yoke_trim.-1",
+          "translation": [
+            0,
+            -16,
+            -14
+          ]
+        },
+        "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+        "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+      }
+    },
+    {
+      "source_index_0based": 110,
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.-1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 111,
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.optical_hull"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 112,
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.rear_collar"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 113,
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.muzzle_armor"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 114,
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.focus_bezel"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 115,
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.focus_outer"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 116,
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.focus_red"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 117,
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.recessed_lens"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 118,
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.inner_optic"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 119,
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.dorsal_cap"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 120,
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.axle_cap.-1"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 121,
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.axle_cap.1"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 122,
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.trunnion.-1"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 123,
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.trunnion.1"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.1"
+      ],
+      "old_kind": "finite_internal_joint",
+      "old_region": {
+        "pair": [
+          "B14.laser.trunnion.1",
+          "B14.laser.yoke.1"
+        ],
+        "signed_x_interval": [
+          48,
+          60
+        ],
+        "side": 1,
+        "radial_region": {
+          "center_yz": [
+            -752,
+            116
+          ],
+          "outer_radius": 10
+        },
+        "region_type": "bounded connector cylinder intersected with both actual closed solids",
+        "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+        "volume_rule": "only positive intersection volume inside this region may remain",
+        "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+        "raw_reference": {
+          "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+          "object": "B14.laser.trunnion.1",
+          "translation": [
+            0,
+            -16,
+            -14
+          ]
+        },
+        "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+        "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+      }
+    },
+    {
+      "source_index_0based": 124,
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.1"
+      ],
+      "old_kind": "disjoint_solid_bounds",
+      "old_region": null
+    },
+    {
+      "source_index_0based": 125,
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "changed_members": [
+        "B14.laser.yoke.1"
+      ],
+      "old_kind": "finite_internal_joint",
+      "old_region": {
+        "pair": [
+          "B14.laser.yoke.1",
+          "B14.laser.yoke_trim.1"
+        ],
+        "signed_x_interval": [
+          59.5,
+          60
+        ],
+        "side": 1,
+        "radial_region": {
+          "center_yz": [
+            -752,
+            116
+          ],
+          "outer_radius": 18
+        },
+        "region_type": "actual trim solid intersected with the yoke and finite X slab",
+        "surface_rule": "contact/embedded surface only in declared slab and actual trim boundary",
+        "volume_rule": "only intersection in declared slab, not the whole yoke or trim",
+        "raw_reference": {
+          "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+          "object": "B14.laser.yoke_trim.1",
+          "translation": [
+            0,
+            -16,
+            -14
+          ]
+        },
+        "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+        "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+      }
+    }
+  ],
+  "invalidated_count": 95,
+  "conditional_rows": [
+    {
+      "source_index_0based": 41,
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.bearing"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 45,
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.optical_hull"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 46,
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.rear_collar"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 47,
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.muzzle_armor"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 48,
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.focus_bezel"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 49,
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.focus_outer"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 50,
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.focus_red"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 51,
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.recessed_lens"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 52,
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.inner_optic"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 53,
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.dorsal_cap"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 54,
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.axle_cap.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 55,
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.axle_cap.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 56,
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.trunnion.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 57,
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.trunnion.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 58,
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 59,
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.yoke_trim.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 63,
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.optical_hull"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 64,
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.rear_collar"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 65,
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.muzzle_armor"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 66,
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.focus_bezel"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 67,
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.focus_outer"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 68,
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.focus_red"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 69,
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.recessed_lens"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 70,
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.inner_optic"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 71,
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.dorsal_cap"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 72,
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.axle_cap.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 73,
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.axle_cap.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 74,
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.trunnion.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 75,
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.trunnion.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 76,
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 77,
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.yoke_trim.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 126,
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.rear_collar"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 127,
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.muzzle_armor"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 128,
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.focus_bezel"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 129,
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.focus_outer"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 130,
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.focus_red"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 131,
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.recessed_lens"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 132,
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.inner_optic"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 133,
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.dorsal_cap"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 134,
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.axle_cap.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 135,
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.axle_cap.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 136,
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.trunnion.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 137,
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.trunnion.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 138,
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 139,
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.yoke_trim.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 140,
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.muzzle_armor"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 141,
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.focus_bezel"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 142,
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.focus_outer"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 143,
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.focus_red"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 144,
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.recessed_lens"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 145,
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.inner_optic"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 146,
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.dorsal_cap"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 147,
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.axle_cap.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 148,
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.axle_cap.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 149,
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.trunnion.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 150,
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.trunnion.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 151,
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 152,
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.yoke_trim.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 153,
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.focus_bezel"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 154,
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.focus_outer"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 155,
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.focus_red"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 156,
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.recessed_lens"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 157,
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.inner_optic"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 158,
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.dorsal_cap"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 159,
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.axle_cap.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 160,
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.axle_cap.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 161,
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.trunnion.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 162,
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.trunnion.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 163,
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 164,
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.yoke_trim.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 165,
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.focus_outer"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 166,
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.focus_red"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 167,
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.recessed_lens"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 168,
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.inner_optic"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 169,
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.dorsal_cap"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 170,
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.axle_cap.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 171,
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.axle_cap.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 172,
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.trunnion.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 173,
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.trunnion.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 174,
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 175,
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.yoke_trim.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 176,
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.focus_red"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 177,
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.recessed_lens"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 178,
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.inner_optic"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 179,
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.dorsal_cap"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 180,
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.axle_cap.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 181,
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.axle_cap.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 182,
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.trunnion.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 183,
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.trunnion.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 184,
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 185,
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.yoke_trim.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 186,
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.recessed_lens"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 187,
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.inner_optic"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 188,
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.dorsal_cap"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 189,
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.axle_cap.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 190,
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.axle_cap.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 191,
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.trunnion.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 192,
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.trunnion.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 193,
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 194,
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.yoke_trim.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 195,
+      "pair": [
+        "B14.laser.recessed_lens",
+        "B14.laser.inner_optic"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 196,
+      "pair": [
+        "B14.laser.recessed_lens",
+        "B14.laser.dorsal_cap"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 197,
+      "pair": [
+        "B14.laser.recessed_lens",
+        "B14.laser.axle_cap.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 198,
+      "pair": [
+        "B14.laser.recessed_lens",
+        "B14.laser.axle_cap.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 199,
+      "pair": [
+        "B14.laser.recessed_lens",
+        "B14.laser.trunnion.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 200,
+      "pair": [
+        "B14.laser.recessed_lens",
+        "B14.laser.trunnion.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 201,
+      "pair": [
+        "B14.laser.recessed_lens",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 202,
+      "pair": [
+        "B14.laser.recessed_lens",
+        "B14.laser.yoke_trim.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 203,
+      "pair": [
+        "B14.laser.inner_optic",
+        "B14.laser.dorsal_cap"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 204,
+      "pair": [
+        "B14.laser.inner_optic",
+        "B14.laser.axle_cap.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 205,
+      "pair": [
+        "B14.laser.inner_optic",
+        "B14.laser.axle_cap.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 206,
+      "pair": [
+        "B14.laser.inner_optic",
+        "B14.laser.trunnion.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 207,
+      "pair": [
+        "B14.laser.inner_optic",
+        "B14.laser.trunnion.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 208,
+      "pair": [
+        "B14.laser.inner_optic",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 209,
+      "pair": [
+        "B14.laser.inner_optic",
+        "B14.laser.yoke_trim.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 210,
+      "pair": [
+        "B14.laser.dorsal_cap",
+        "B14.laser.axle_cap.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 211,
+      "pair": [
+        "B14.laser.dorsal_cap",
+        "B14.laser.axle_cap.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 212,
+      "pair": [
+        "B14.laser.dorsal_cap",
+        "B14.laser.trunnion.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 213,
+      "pair": [
+        "B14.laser.dorsal_cap",
+        "B14.laser.trunnion.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 214,
+      "pair": [
+        "B14.laser.dorsal_cap",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 215,
+      "pair": [
+        "B14.laser.dorsal_cap",
+        "B14.laser.yoke_trim.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 216,
+      "pair": [
+        "B14.laser.axle_cap.-1",
+        "B14.laser.axle_cap.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 217,
+      "pair": [
+        "B14.laser.axle_cap.-1",
+        "B14.laser.trunnion.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 218,
+      "pair": [
+        "B14.laser.axle_cap.-1",
+        "B14.laser.trunnion.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 219,
+      "pair": [
+        "B14.laser.axle_cap.-1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 220,
+      "pair": [
+        "B14.laser.axle_cap.-1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 221,
+      "pair": [
+        "B14.laser.axle_cap.1",
+        "B14.laser.trunnion.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 222,
+      "pair": [
+        "B14.laser.axle_cap.1",
+        "B14.laser.trunnion.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 223,
+      "pair": [
+        "B14.laser.axle_cap.1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 224,
+      "pair": [
+        "B14.laser.axle_cap.1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 225,
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.trunnion.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 226,
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 227,
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 228,
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 229,
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    },
+    {
+      "source_index_0based": 230,
+      "pair": [
+        "B14.laser.yoke_trim.-1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "reuse_condition": "both object actual mesh/material/parent/matrix and motion/context identity must be established; otherwise rebuild"
+    }
+  ],
+  "conditional_count": 136,
+  "invalidated_descriptions": [
+    "Z80.5 actual plateau interface",
+    "rotated ellipse as full new frame object footprint; actual new domain is clipped core plus bar"
+  ],
+  "future_pair_ledger": "rebuild all 95 touched mesh pairs from actual new candidate; preserve original index mapping, outcomes and unknowns; external protected-object pairs additional",
+  "source_limits": "old G0 results for changed 5 meshes invalid; other17 and four references conditional identity only"
+}

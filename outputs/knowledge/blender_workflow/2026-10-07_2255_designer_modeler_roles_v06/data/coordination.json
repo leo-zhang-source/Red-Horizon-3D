@@ -1,0 +1,37 @@
+{
+  "A": {
+    "thread_id": "01a1149d-1e3e-70b0-958c-31c56f941ff9",
+    "scope": "设计效果、派工、收C结论并退B"
+  },
+  "B": [
+    {
+      "thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+      "title": "母舰 B 粗模与建模制作",
+      "scope": "B_MANTIS_DESIGN_BLOCKOUT：从v06按v09/v10制作整体粗模",
+      "status": "technical_preparation_in_B_batch",
+      "acknowledgment": "data/B_ACKNOWLEDGMENT.md",
+      "production_batch": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14"
+    }
+  ],
+  "C": {
+    "thread_id": "01a119ef-aef0-74e0-8cdd-26096f530faa",
+    "title": "母舰 C 独立检查与核对",
+    "scope": "只读独检与最终核对，结果交A",
+    "status": "v11已退回，等待B新固定成果"
+  },
+  "mother_scene_writer": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+  "task_id": "B_MANTIS_DESIGN_BLOCKOUT",
+  "dispatch_status": "B_accepted_design_and_preparing_blockout",
+  "design_brief": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+    "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+  },
+  "authorization_ref": "outputs/art/assets/mantis_lux/2026-10-07_2202_approved_blockout_v11/data/user_authorization.json",
+  "dispatch_evidence": {
+    "tool": "mcp__codex_app__create_thread",
+    "thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+    "host_id": "local",
+    "prompt_scope": "B_MANTIS_DESIGN_BLOCKOUT",
+    "registered_before_model_start": true
+  }
+}

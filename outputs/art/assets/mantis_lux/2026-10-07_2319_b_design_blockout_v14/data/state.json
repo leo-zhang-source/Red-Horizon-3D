@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-10-07_2319_b_design_blockout_v14",
+  "source_runs": [
+    "2026-10-06_2021_orientation_fix_v06"
+  ],
+  "current_task": "B_MANTIS_DESIGN_BLOCKOUT",
+  "method_stage": "M3/M5 partial; R3 saved only",
+  "project_stage_ref": "config/blender_workflow_control.json#B_MANTIS_DESIGN_BLOCKOUT",
+  "status": "frozen_for_P_handoff_unaccepted",
+  "attempt_count": 5,
+  "repair_limit": 3,
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+    "sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+    "validation": "not_run_after_save"
+  },
+  "accepted_checkpoint": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+    "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a"
+  },
+  "spec_path": "reports/SPEC.md",
+  "plan_path": "reports/PLAN.md",
+  "manifest_path": "data/scene_manifest.json",
+  "environment_path": "data/probe.json",
+  "validation": {
+    "structural": "R2 subset passed; R3 not run",
+    "visual": "R2 failed; R3 not rendered",
+    "C": "not_submitted_for_independent_review",
+    "user_acceptance": "pending"
+  },
+  "known_issues": [
+    "R2 region armor absent from render",
+    "R2 fin root creases",
+    "R2 two exhaust rays blocked",
+    "R2 high weapon plinth and pillow-like spine",
+    "R2 topology observations unresolved",
+    "R3 fixes unverified"
+  ],
+  "next_action": "P reviews frozen evidence and dispatches separate module/assembly tasks",
+  "repair_count": 3,
+  "api_repair_count": 1,
+  "updated_at": "2026-10-08T06:44:06.180951+00:00",
+  "blocked_reason": "User directed immediate transition to P/multi-B; no further solo model cycles",
+  "handoff_path": "reports/P_HANDOFF.md",
+  "index_status": {
+    "own_run_registered": true,
+    "rebuild": "blocked_by_concurrent_missing_registry_run",
+    "missing_run": "2026-10-07_2339_planner_parallel_v07",
+    "log": "logs/16_index.log",
+    "A_notified": true
+  },
+  "handoff_sent": {
+    "P": "01a11a3c-0039-74d2-bbd6-3ea560c215ce",
+    "A": "01a1149d-1e3e-70b0-958c-31c56f941ff9",
+    "status": "tool_confirmed"
+  }
+}

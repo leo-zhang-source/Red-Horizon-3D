@@ -1,0 +1,183 @@
+{
+  "diffuse_color": [
+    0.699999988079071,
+    0.4300000071525574,
+    0.0949999988079071,
+    1.0
+  ],
+  "nodes": [
+    {
+      "name": "Surface",
+      "type": "BSDF_PRINCIPLED",
+      "inputs": {
+        "Base Color": {
+          "value": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "from": [
+            "Restrained color limits"
+          ]
+        },
+        "Metallic": {
+          "value": 0.36000001430511475,
+          "from": []
+        },
+        "Roughness": {
+          "value": 0.5,
+          "from": [
+            "v08 restrained metal roughness"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Output",
+      "type": "OUTPUT_MATERIAL"
+    },
+    {
+      "name": "Object coordinates / metres",
+      "type": "TEX_COORD"
+    },
+    {
+      "name": "Metre-sized color variation",
+      "type": "TEX_NOISE"
+    },
+    {
+      "name": "Restrained color limits",
+      "type": "VALTORGB",
+      "ramp": [
+        {
+          "position": 0.0,
+          "color": [
+            0.6510000228881836,
+            0.39989998936653137,
+            0.08834999799728394,
+            1.0
+          ]
+        },
+        {
+          "position": 1.0,
+          "color": [
+            0.7490000128746033,
+            0.460099995136261,
+            0.10164999961853027,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Independent small-scale surface",
+      "type": "TEX_NOISE"
+    },
+    {
+      "name": "Roughness limits",
+      "type": "VALTORGB",
+      "ramp": [
+        {
+          "position": 0.0,
+          "color": [
+            0.5799999833106995,
+            0.5799999833106995,
+            0.5799999833106995,
+            1.0
+          ]
+        },
+        {
+          "position": 1.0,
+          "color": [
+            0.7200000286102295,
+            0.7200000286102295,
+            0.7200000286102295,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fine relief only",
+      "type": "BUMP"
+    },
+    {
+      "name": "v08 restrained metal roughness",
+      "type": "MAP_RANGE",
+      "inputs": [
+        {
+          "name": "Value",
+          "value": 1.0
+        },
+        {
+          "name": "From Min",
+          "value": 0.0
+        },
+        {
+          "name": "From Max",
+          "value": 1.0
+        },
+        {
+          "name": "To Min",
+          "value": 0.18000000715255737
+        },
+        {
+          "name": "To Max",
+          "value": 0.3799999952316284
+        },
+        {
+          "name": "Steps",
+          "value": 4.0
+        },
+        {
+          "name": "Vector",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "From Min",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "From Max",
+          "value": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "To Min",
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "To Max",
+          "value": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "Steps",
+          "value": [
+            4.0,
+            4.0,
+            4.0
+          ]
+        }
+      ]
+    }
+  ]
+}

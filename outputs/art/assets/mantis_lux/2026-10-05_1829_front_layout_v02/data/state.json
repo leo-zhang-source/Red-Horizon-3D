@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-10-05_1829_front_layout_v02",
+  "source_runs": [
+    "2026-10-05_1758_mantis_blockout_v01"
+  ],
+  "spec_path": "reports/SPEC.md",
+  "plan_path": "reports/PLAN.md",
+  "manifest_path": "data/scene_manifest.json",
+  "environment_path": "data/environment.json",
+  "stage": 3,
+  "current_task": "V02_front_portal_mission_maps_laser",
+  "status": "validated_blockout_user_review_pending",
+  "attempt_count": 3,
+  "repair_limit": 3,
+  "candidate": "workfiles/mantis_v02_candidate.blend",
+  "accepted_checkpoint": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-05_1829_front_layout_v02/models/checkpoints/mantis_lux_v02_review.blend",
+    "sha256": "0d9316127250baae3bf3b2fa9b77243e159d341ff85cf83e471399e93f35041a",
+    "scope": "stage 3 assistant structural and visual checks; user acceptance pending"
+  },
+  "validation": {
+    "structural": "passed: 21 checks including delivered checkpoint reopen",
+    "visual": "passed: 10 actual R2 views for stage 3 scope",
+    "export": "passed: 8 GLB roundtrip checks, 525 mesh objects",
+    "user_acceptance": "pending",
+    "gameplay": "not implemented / not tested"
+  },
+  "known_issues": [
+    "Blockout art, room props and armor seams require later detail work",
+    "No complete mechanical animation or Godot integration"
+  ],
+  "blocked_reason": null,
+  "next_action": "User reviews v02 scale, small front entry, main laser and nine-zone layout; further refinements in a new batch",
+  "repair_count": 2,
+  "evidence": [
+    "data/check_reopen.json",
+    "data/export_check.json",
+    "data/visual_review.json",
+    "renders/preview/r2",
+    "reports/delivery.md"
+  ]
+}

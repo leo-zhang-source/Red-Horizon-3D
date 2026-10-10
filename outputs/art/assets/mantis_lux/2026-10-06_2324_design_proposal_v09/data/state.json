@@ -1,0 +1,37 @@
+{
+  "run_id": "2026-10-06_2324_design_proposal_v09",
+  "project_stage": "proposal",
+  "project_stage_ref": "config/blender_workflow_control.json",
+  "deliverable_kind": "design document and labeled concept images only",
+  "method_stage": "not_entered",
+  "role": "A",
+  "model_execution": false,
+  "B": [],
+  "C": null,
+  "status": "design_proposal_ready_user_review_pending",
+  "user_design_acceptance": "pending",
+  "next_action": "用户审阅v09方案；A将意见并入方案，确认后外层按认可范围安排粗模与后续B/C，当前不执行模型任务。",
+  "model_candidate": null,
+  "proposal": "reports/DESIGN_PROPOSAL.md",
+  "proposal_sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798",
+  "preview": "previews/index.html",
+  "concept_image": "renders/concept/exterior_proposal.png",
+  "concept_image_sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a",
+  "withdrawal": "data/withdrawal.json",
+  "program_check": {
+    "status": "passed",
+    "count": 24,
+    "scope": "source integrity, quarantine, design package only",
+    "evidence": "data/package_check.json"
+  },
+  "visual_review": {
+    "status": "reviewed_for_concept_discussion",
+    "scope": "2D concept image only, silhouette simplification disclosed",
+    "evidence": "reports/VISUAL_REVIEW.md"
+  },
+  "browser_interaction": {
+    "status": "not_tested_browser_url_policy",
+    "evidence": "data/browser_review.json"
+  },
+  "independent_C_check": "not_started"
+}

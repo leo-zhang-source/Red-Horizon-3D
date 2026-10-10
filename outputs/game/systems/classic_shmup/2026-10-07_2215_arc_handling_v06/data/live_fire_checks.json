@@ -1,0 +1,34 @@
+[
+  {
+    "label": "real held-trigger rounds travel from muzzles and hit",
+    "pass": true
+  },
+  {
+    "label": "each natural hit retains one damage",
+    "pass": true
+  },
+  {
+    "label": "enemy and player are in front of live camera",
+    "pass": true
+  },
+  {
+    "label": "central enemy visible in actual window",
+    "pass": true
+  },
+  {
+    "label": "player core visible in actual window",
+    "pass": true
+  },
+  {
+    "label": "release stops new fire after travelling rounds clear",
+    "pass": true
+  },
+  {
+    "label": "enemy centre visible at arc end-1",
+    "pass": true
+  },
+  {
+    "label": "enemy centre visible at arc end1",
+    "pass": true
+  }
+]

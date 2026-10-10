@@ -1,0 +1,1826 @@
+{
+  "status": "static_schema_identity_replay_pass_only",
+  "reference_rows": [
+    {
+      "id": "ext.rcs.-1.0.body",
+      "type": "MESH",
+      "actual_fields": [
+        "local_vertices",
+        "material_indices",
+        "materials",
+        "matrix",
+        "parent",
+        "raw_polygons",
+        "raw_vertices",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "reference_fields": [
+        "bounds",
+        "materials",
+        "matrix",
+        "name",
+        "parent",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "issues": []
+    },
+    {
+      "id": "ext.rcs.-1.0.flange",
+      "type": "MESH",
+      "actual_fields": [
+        "local_vertices",
+        "material_indices",
+        "materials",
+        "matrix",
+        "parent",
+        "raw_polygons",
+        "raw_vertices",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "reference_fields": [
+        "bounds",
+        "materials",
+        "matrix",
+        "name",
+        "parent",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "issues": []
+    },
+    {
+      "id": "ext.rcs.-1.0.mount",
+      "type": "EMPTY",
+      "actual_fields": [
+        "matrix",
+        "parent",
+        "type"
+      ],
+      "reference_fields": [
+        "materials",
+        "matrix",
+        "name",
+        "parent",
+        "type"
+      ],
+      "issues": []
+    },
+    {
+      "id": "ext.rcs.-1.0.nozzle",
+      "type": "MESH",
+      "actual_fields": [
+        "local_vertices",
+        "material_indices",
+        "materials",
+        "matrix",
+        "parent",
+        "raw_polygons",
+        "raw_vertices",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "reference_fields": [
+        "bounds",
+        "materials",
+        "matrix",
+        "name",
+        "parent",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "issues": []
+    },
+    {
+      "id": "ext.rcs.-1.0.throat",
+      "type": "MESH",
+      "actual_fields": [
+        "local_vertices",
+        "material_indices",
+        "materials",
+        "matrix",
+        "parent",
+        "raw_polygons",
+        "raw_vertices",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "reference_fields": [
+        "bounds",
+        "materials",
+        "matrix",
+        "name",
+        "parent",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "issues": []
+    },
+    {
+      "id": "ext.rcs.-1.1.body",
+      "type": "MESH",
+      "actual_fields": [
+        "local_vertices",
+        "material_indices",
+        "materials",
+        "matrix",
+        "parent",
+        "raw_polygons",
+        "raw_vertices",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "reference_fields": [
+        "bounds",
+        "materials",
+        "matrix",
+        "name",
+        "parent",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "issues": []
+    },
+    {
+      "id": "ext.rcs.-1.1.flange",
+      "type": "MESH",
+      "actual_fields": [
+        "local_vertices",
+        "material_indices",
+        "materials",
+        "matrix",
+        "parent",
+        "raw_polygons",
+        "raw_vertices",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "reference_fields": [
+        "bounds",
+        "materials",
+        "matrix",
+        "name",
+        "parent",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "issues": []
+    },
+    {
+      "id": "ext.rcs.-1.1.mount",
+      "type": "EMPTY",
+      "actual_fields": [
+        "matrix",
+        "parent",
+        "type"
+      ],
+      "reference_fields": [
+        "materials",
+        "matrix",
+        "name",
+        "parent",
+        "type"
+      ],
+      "issues": []
+    },
+    {
+      "id": "ext.rcs.-1.1.nozzle",
+      "type": "MESH",
+      "actual_fields": [
+        "local_vertices",
+        "material_indices",
+        "materials",
+        "matrix",
+        "parent",
+        "raw_polygons",
+        "raw_vertices",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "reference_fields": [
+        "bounds",
+        "materials",
+        "matrix",
+        "name",
+        "parent",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "issues": []
+    },
+    {
+      "id": "ext.rcs.-1.1.throat",
+      "type": "MESH",
+      "actual_fields": [
+        "local_vertices",
+        "material_indices",
+        "materials",
+        "matrix",
+        "parent",
+        "raw_polygons",
+        "raw_vertices",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "reference_fields": [
+        "bounds",
+        "materials",
+        "matrix",
+        "name",
+        "parent",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "issues": []
+    },
+    {
+      "id": "ext.rcs.1.0.body",
+      "type": "MESH",
+      "actual_fields": [
+        "local_vertices",
+        "material_indices",
+        "materials",
+        "matrix",
+        "parent",
+        "raw_polygons",
+        "raw_vertices",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "reference_fields": [
+        "bounds",
+        "materials",
+        "matrix",
+        "name",
+        "parent",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "issues": []
+    },
+    {
+      "id": "ext.rcs.1.0.flange",
+      "type": "MESH",
+      "actual_fields": [
+        "local_vertices",
+        "material_indices",
+        "materials",
+        "matrix",
+        "parent",
+        "raw_polygons",
+        "raw_vertices",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "reference_fields": [
+        "bounds",
+        "materials",
+        "matrix",
+        "name",
+        "parent",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "issues": []
+    },
+    {
+      "id": "ext.rcs.1.0.mount",
+      "type": "EMPTY",
+      "actual_fields": [
+        "matrix",
+        "parent",
+        "type"
+      ],
+      "reference_fields": [
+        "materials",
+        "matrix",
+        "name",
+        "parent",
+        "type"
+      ],
+      "issues": []
+    },
+    {
+      "id": "ext.rcs.1.0.nozzle",
+      "type": "MESH",
+      "actual_fields": [
+        "local_vertices",
+        "material_indices",
+        "materials",
+        "matrix",
+        "parent",
+        "raw_polygons",
+        "raw_vertices",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "reference_fields": [
+        "bounds",
+        "materials",
+        "matrix",
+        "name",
+        "parent",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "issues": []
+    },
+    {
+      "id": "ext.rcs.1.0.throat",
+      "type": "MESH",
+      "actual_fields": [
+        "local_vertices",
+        "material_indices",
+        "materials",
+        "matrix",
+        "parent",
+        "raw_polygons",
+        "raw_vertices",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "reference_fields": [
+        "bounds",
+        "materials",
+        "matrix",
+        "name",
+        "parent",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "issues": []
+    },
+    {
+      "id": "ext.rcs.1.1.body",
+      "type": "MESH",
+      "actual_fields": [
+        "local_vertices",
+        "material_indices",
+        "materials",
+        "matrix",
+        "parent",
+        "raw_polygons",
+        "raw_vertices",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "reference_fields": [
+        "bounds",
+        "materials",
+        "matrix",
+        "name",
+        "parent",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "issues": []
+    },
+    {
+      "id": "ext.rcs.1.1.flange",
+      "type": "MESH",
+      "actual_fields": [
+        "local_vertices",
+        "material_indices",
+        "materials",
+        "matrix",
+        "parent",
+        "raw_polygons",
+        "raw_vertices",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "reference_fields": [
+        "bounds",
+        "materials",
+        "matrix",
+        "name",
+        "parent",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "issues": []
+    },
+    {
+      "id": "ext.rcs.1.1.mount",
+      "type": "EMPTY",
+      "actual_fields": [
+        "matrix",
+        "parent",
+        "type"
+      ],
+      "reference_fields": [
+        "materials",
+        "matrix",
+        "name",
+        "parent",
+        "type"
+      ],
+      "issues": []
+    },
+    {
+      "id": "ext.rcs.1.1.nozzle",
+      "type": "MESH",
+      "actual_fields": [
+        "local_vertices",
+        "material_indices",
+        "materials",
+        "matrix",
+        "parent",
+        "raw_polygons",
+        "raw_vertices",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "reference_fields": [
+        "bounds",
+        "materials",
+        "matrix",
+        "name",
+        "parent",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "issues": []
+    },
+    {
+      "id": "ext.rcs.1.1.throat",
+      "type": "MESH",
+      "actual_fields": [
+        "local_vertices",
+        "material_indices",
+        "materials",
+        "matrix",
+        "parent",
+        "raw_polygons",
+        "raw_vertices",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "reference_fields": [
+        "bounds",
+        "materials",
+        "matrix",
+        "name",
+        "parent",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "issues": []
+    },
+    {
+      "id": "ext.repair_skin.lower",
+      "type": "MESH",
+      "actual_fields": [
+        "local_vertices",
+        "material_indices",
+        "materials",
+        "matrix",
+        "parent",
+        "raw_polygons",
+        "raw_vertices",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "reference_fields": [
+        "bounds",
+        "materials",
+        "matrix",
+        "name",
+        "parent",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "issues": []
+    },
+    {
+      "id": "ext.repair_skin.upper",
+      "type": "MESH",
+      "actual_fields": [
+        "local_vertices",
+        "material_indices",
+        "materials",
+        "matrix",
+        "parent",
+        "raw_polygons",
+        "raw_vertices",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "reference_fields": [
+        "bounds",
+        "materials",
+        "matrix",
+        "name",
+        "parent",
+        "triangles",
+        "type",
+        "vertices"
+      ],
+      "issues": []
+    }
+  ],
+  "type_counts": {
+    "MESH": 18,
+    "EMPTY": 4
+  },
+  "missing_and_invalid_controls": [
+    {
+      "id": "ext.rcs.-1.0.body",
+      "missing_field": "type",
+      "detected": [
+        "actual missing type"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.body",
+      "missing_field": "parent",
+      "detected": [
+        "actual missing parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.body",
+      "missing_field": "matrix",
+      "detected": [
+        "actual missing matrix",
+        "actual invalid4x4 matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.body",
+      "missing_field": "materials",
+      "detected": [
+        "actual missing/invalid mesh materials"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.body",
+      "missing_field": "vertices",
+      "detected": [
+        "actual missing/invalid mesh vertices"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.body",
+      "missing_field": "triangles",
+      "detected": [
+        "actual missing/invalid mesh triangles"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.body",
+      "changed_field": "parent",
+      "detected": [
+        "different parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.body",
+      "changed_field": "matrix",
+      "detected": [
+        "different matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.flange",
+      "missing_field": "type",
+      "detected": [
+        "actual missing type"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.flange",
+      "missing_field": "parent",
+      "detected": [
+        "actual missing parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.flange",
+      "missing_field": "matrix",
+      "detected": [
+        "actual missing matrix",
+        "actual invalid4x4 matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.flange",
+      "missing_field": "materials",
+      "detected": [
+        "actual missing/invalid mesh materials"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.flange",
+      "missing_field": "vertices",
+      "detected": [
+        "actual missing/invalid mesh vertices"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.flange",
+      "missing_field": "triangles",
+      "detected": [
+        "actual missing/invalid mesh triangles"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.flange",
+      "changed_field": "parent",
+      "detected": [
+        "different parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.flange",
+      "changed_field": "matrix",
+      "detected": [
+        "different matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.mount",
+      "missing_field": "type",
+      "detected": [
+        "actual missing type"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.mount",
+      "missing_field": "parent",
+      "detected": [
+        "actual missing parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.mount",
+      "missing_field": "matrix",
+      "detected": [
+        "actual missing matrix",
+        "actual invalid4x4 matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.mount",
+      "invalid_EMPTY_vertices_detected": [
+        "actual EMPTY has vertices"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.mount",
+      "changed_field": "parent",
+      "detected": [
+        "different parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.mount",
+      "changed_field": "matrix",
+      "detected": [
+        "different matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.nozzle",
+      "missing_field": "type",
+      "detected": [
+        "actual missing type"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.nozzle",
+      "missing_field": "parent",
+      "detected": [
+        "actual missing parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.nozzle",
+      "missing_field": "matrix",
+      "detected": [
+        "actual missing matrix",
+        "actual invalid4x4 matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.nozzle",
+      "missing_field": "materials",
+      "detected": [
+        "actual missing/invalid mesh materials"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.nozzle",
+      "missing_field": "vertices",
+      "detected": [
+        "actual missing/invalid mesh vertices"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.nozzle",
+      "missing_field": "triangles",
+      "detected": [
+        "actual missing/invalid mesh triangles"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.nozzle",
+      "changed_field": "parent",
+      "detected": [
+        "different parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.nozzle",
+      "changed_field": "matrix",
+      "detected": [
+        "different matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.throat",
+      "missing_field": "type",
+      "detected": [
+        "actual missing type"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.throat",
+      "missing_field": "parent",
+      "detected": [
+        "actual missing parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.throat",
+      "missing_field": "matrix",
+      "detected": [
+        "actual missing matrix",
+        "actual invalid4x4 matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.throat",
+      "missing_field": "materials",
+      "detected": [
+        "actual missing/invalid mesh materials"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.throat",
+      "missing_field": "vertices",
+      "detected": [
+        "actual missing/invalid mesh vertices"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.throat",
+      "missing_field": "triangles",
+      "detected": [
+        "actual missing/invalid mesh triangles"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.throat",
+      "changed_field": "parent",
+      "detected": [
+        "different parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.0.throat",
+      "changed_field": "matrix",
+      "detected": [
+        "different matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.body",
+      "missing_field": "type",
+      "detected": [
+        "actual missing type"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.body",
+      "missing_field": "parent",
+      "detected": [
+        "actual missing parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.body",
+      "missing_field": "matrix",
+      "detected": [
+        "actual missing matrix",
+        "actual invalid4x4 matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.body",
+      "missing_field": "materials",
+      "detected": [
+        "actual missing/invalid mesh materials"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.body",
+      "missing_field": "vertices",
+      "detected": [
+        "actual missing/invalid mesh vertices"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.body",
+      "missing_field": "triangles",
+      "detected": [
+        "actual missing/invalid mesh triangles"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.body",
+      "changed_field": "parent",
+      "detected": [
+        "different parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.body",
+      "changed_field": "matrix",
+      "detected": [
+        "different matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.flange",
+      "missing_field": "type",
+      "detected": [
+        "actual missing type"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.flange",
+      "missing_field": "parent",
+      "detected": [
+        "actual missing parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.flange",
+      "missing_field": "matrix",
+      "detected": [
+        "actual missing matrix",
+        "actual invalid4x4 matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.flange",
+      "missing_field": "materials",
+      "detected": [
+        "actual missing/invalid mesh materials"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.flange",
+      "missing_field": "vertices",
+      "detected": [
+        "actual missing/invalid mesh vertices"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.flange",
+      "missing_field": "triangles",
+      "detected": [
+        "actual missing/invalid mesh triangles"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.flange",
+      "changed_field": "parent",
+      "detected": [
+        "different parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.flange",
+      "changed_field": "matrix",
+      "detected": [
+        "different matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.mount",
+      "missing_field": "type",
+      "detected": [
+        "actual missing type"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.mount",
+      "missing_field": "parent",
+      "detected": [
+        "actual missing parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.mount",
+      "missing_field": "matrix",
+      "detected": [
+        "actual missing matrix",
+        "actual invalid4x4 matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.mount",
+      "invalid_EMPTY_vertices_detected": [
+        "actual EMPTY has vertices"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.mount",
+      "changed_field": "parent",
+      "detected": [
+        "different parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.mount",
+      "changed_field": "matrix",
+      "detected": [
+        "different matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.nozzle",
+      "missing_field": "type",
+      "detected": [
+        "actual missing type"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.nozzle",
+      "missing_field": "parent",
+      "detected": [
+        "actual missing parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.nozzle",
+      "missing_field": "matrix",
+      "detected": [
+        "actual missing matrix",
+        "actual invalid4x4 matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.nozzle",
+      "missing_field": "materials",
+      "detected": [
+        "actual missing/invalid mesh materials"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.nozzle",
+      "missing_field": "vertices",
+      "detected": [
+        "actual missing/invalid mesh vertices"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.nozzle",
+      "missing_field": "triangles",
+      "detected": [
+        "actual missing/invalid mesh triangles"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.nozzle",
+      "changed_field": "parent",
+      "detected": [
+        "different parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.nozzle",
+      "changed_field": "matrix",
+      "detected": [
+        "different matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.throat",
+      "missing_field": "type",
+      "detected": [
+        "actual missing type"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.throat",
+      "missing_field": "parent",
+      "detected": [
+        "actual missing parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.throat",
+      "missing_field": "matrix",
+      "detected": [
+        "actual missing matrix",
+        "actual invalid4x4 matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.throat",
+      "missing_field": "materials",
+      "detected": [
+        "actual missing/invalid mesh materials"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.throat",
+      "missing_field": "vertices",
+      "detected": [
+        "actual missing/invalid mesh vertices"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.throat",
+      "missing_field": "triangles",
+      "detected": [
+        "actual missing/invalid mesh triangles"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.throat",
+      "changed_field": "parent",
+      "detected": [
+        "different parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.-1.1.throat",
+      "changed_field": "matrix",
+      "detected": [
+        "different matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.body",
+      "missing_field": "type",
+      "detected": [
+        "actual missing type"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.body",
+      "missing_field": "parent",
+      "detected": [
+        "actual missing parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.body",
+      "missing_field": "matrix",
+      "detected": [
+        "actual missing matrix",
+        "actual invalid4x4 matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.body",
+      "missing_field": "materials",
+      "detected": [
+        "actual missing/invalid mesh materials"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.body",
+      "missing_field": "vertices",
+      "detected": [
+        "actual missing/invalid mesh vertices"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.body",
+      "missing_field": "triangles",
+      "detected": [
+        "actual missing/invalid mesh triangles"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.body",
+      "changed_field": "parent",
+      "detected": [
+        "different parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.body",
+      "changed_field": "matrix",
+      "detected": [
+        "different matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.flange",
+      "missing_field": "type",
+      "detected": [
+        "actual missing type"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.flange",
+      "missing_field": "parent",
+      "detected": [
+        "actual missing parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.flange",
+      "missing_field": "matrix",
+      "detected": [
+        "actual missing matrix",
+        "actual invalid4x4 matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.flange",
+      "missing_field": "materials",
+      "detected": [
+        "actual missing/invalid mesh materials"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.flange",
+      "missing_field": "vertices",
+      "detected": [
+        "actual missing/invalid mesh vertices"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.flange",
+      "missing_field": "triangles",
+      "detected": [
+        "actual missing/invalid mesh triangles"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.flange",
+      "changed_field": "parent",
+      "detected": [
+        "different parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.flange",
+      "changed_field": "matrix",
+      "detected": [
+        "different matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.mount",
+      "missing_field": "type",
+      "detected": [
+        "actual missing type"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.mount",
+      "missing_field": "parent",
+      "detected": [
+        "actual missing parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.mount",
+      "missing_field": "matrix",
+      "detected": [
+        "actual missing matrix",
+        "actual invalid4x4 matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.mount",
+      "invalid_EMPTY_vertices_detected": [
+        "actual EMPTY has vertices"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.mount",
+      "changed_field": "parent",
+      "detected": [
+        "different parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.mount",
+      "changed_field": "matrix",
+      "detected": [
+        "different matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.nozzle",
+      "missing_field": "type",
+      "detected": [
+        "actual missing type"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.nozzle",
+      "missing_field": "parent",
+      "detected": [
+        "actual missing parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.nozzle",
+      "missing_field": "matrix",
+      "detected": [
+        "actual missing matrix",
+        "actual invalid4x4 matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.nozzle",
+      "missing_field": "materials",
+      "detected": [
+        "actual missing/invalid mesh materials"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.nozzle",
+      "missing_field": "vertices",
+      "detected": [
+        "actual missing/invalid mesh vertices"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.nozzle",
+      "missing_field": "triangles",
+      "detected": [
+        "actual missing/invalid mesh triangles"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.nozzle",
+      "changed_field": "parent",
+      "detected": [
+        "different parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.nozzle",
+      "changed_field": "matrix",
+      "detected": [
+        "different matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.throat",
+      "missing_field": "type",
+      "detected": [
+        "actual missing type"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.throat",
+      "missing_field": "parent",
+      "detected": [
+        "actual missing parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.throat",
+      "missing_field": "matrix",
+      "detected": [
+        "actual missing matrix",
+        "actual invalid4x4 matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.throat",
+      "missing_field": "materials",
+      "detected": [
+        "actual missing/invalid mesh materials"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.throat",
+      "missing_field": "vertices",
+      "detected": [
+        "actual missing/invalid mesh vertices"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.throat",
+      "missing_field": "triangles",
+      "detected": [
+        "actual missing/invalid mesh triangles"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.throat",
+      "changed_field": "parent",
+      "detected": [
+        "different parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.0.throat",
+      "changed_field": "matrix",
+      "detected": [
+        "different matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.body",
+      "missing_field": "type",
+      "detected": [
+        "actual missing type"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.body",
+      "missing_field": "parent",
+      "detected": [
+        "actual missing parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.body",
+      "missing_field": "matrix",
+      "detected": [
+        "actual missing matrix",
+        "actual invalid4x4 matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.body",
+      "missing_field": "materials",
+      "detected": [
+        "actual missing/invalid mesh materials"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.body",
+      "missing_field": "vertices",
+      "detected": [
+        "actual missing/invalid mesh vertices"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.body",
+      "missing_field": "triangles",
+      "detected": [
+        "actual missing/invalid mesh triangles"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.body",
+      "changed_field": "parent",
+      "detected": [
+        "different parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.body",
+      "changed_field": "matrix",
+      "detected": [
+        "different matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.flange",
+      "missing_field": "type",
+      "detected": [
+        "actual missing type"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.flange",
+      "missing_field": "parent",
+      "detected": [
+        "actual missing parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.flange",
+      "missing_field": "matrix",
+      "detected": [
+        "actual missing matrix",
+        "actual invalid4x4 matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.flange",
+      "missing_field": "materials",
+      "detected": [
+        "actual missing/invalid mesh materials"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.flange",
+      "missing_field": "vertices",
+      "detected": [
+        "actual missing/invalid mesh vertices"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.flange",
+      "missing_field": "triangles",
+      "detected": [
+        "actual missing/invalid mesh triangles"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.flange",
+      "changed_field": "parent",
+      "detected": [
+        "different parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.flange",
+      "changed_field": "matrix",
+      "detected": [
+        "different matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.mount",
+      "missing_field": "type",
+      "detected": [
+        "actual missing type"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.mount",
+      "missing_field": "parent",
+      "detected": [
+        "actual missing parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.mount",
+      "missing_field": "matrix",
+      "detected": [
+        "actual missing matrix",
+        "actual invalid4x4 matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.mount",
+      "invalid_EMPTY_vertices_detected": [
+        "actual EMPTY has vertices"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.mount",
+      "changed_field": "parent",
+      "detected": [
+        "different parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.mount",
+      "changed_field": "matrix",
+      "detected": [
+        "different matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.nozzle",
+      "missing_field": "type",
+      "detected": [
+        "actual missing type"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.nozzle",
+      "missing_field": "parent",
+      "detected": [
+        "actual missing parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.nozzle",
+      "missing_field": "matrix",
+      "detected": [
+        "actual missing matrix",
+        "actual invalid4x4 matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.nozzle",
+      "missing_field": "materials",
+      "detected": [
+        "actual missing/invalid mesh materials"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.nozzle",
+      "missing_field": "vertices",
+      "detected": [
+        "actual missing/invalid mesh vertices"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.nozzle",
+      "missing_field": "triangles",
+      "detected": [
+        "actual missing/invalid mesh triangles"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.nozzle",
+      "changed_field": "parent",
+      "detected": [
+        "different parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.nozzle",
+      "changed_field": "matrix",
+      "detected": [
+        "different matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.throat",
+      "missing_field": "type",
+      "detected": [
+        "actual missing type"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.throat",
+      "missing_field": "parent",
+      "detected": [
+        "actual missing parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.throat",
+      "missing_field": "matrix",
+      "detected": [
+        "actual missing matrix",
+        "actual invalid4x4 matrix"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.throat",
+      "missing_field": "materials",
+      "detected": [
+        "actual missing/invalid mesh materials"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.throat",
+      "missing_field": "vertices",
+      "detected": [
+        "actual missing/invalid mesh vertices"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.throat",
+      "missing_field": "triangles",
+      "detected": [
+        "actual missing/invalid mesh triangles"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.throat",
+      "changed_field": "parent",
+      "detected": [
+        "different parent"
+      ]
+    },
+    {
+      "id": "ext.rcs.1.1.throat",
+      "changed_field": "matrix",
+      "detected": [
+        "different matrix"
+      ]
+    },
+    {
+      "id": "ext.repair_skin.lower",
+      "missing_field": "type",
+      "detected": [
+        "actual missing type"
+      ]
+    },
+    {
+      "id": "ext.repair_skin.lower",
+      "missing_field": "parent",
+      "detected": [
+        "actual missing parent"
+      ]
+    },
+    {
+      "id": "ext.repair_skin.lower",
+      "missing_field": "matrix",
+      "detected": [
+        "actual missing matrix",
+        "actual invalid4x4 matrix"
+      ]
+    },
+    {
+      "id": "ext.repair_skin.lower",
+      "missing_field": "materials",
+      "detected": [
+        "actual missing/invalid mesh materials"
+      ]
+    },
+    {
+      "id": "ext.repair_skin.lower",
+      "missing_field": "vertices",
+      "detected": [
+        "actual missing/invalid mesh vertices"
+      ]
+    },
+    {
+      "id": "ext.repair_skin.lower",
+      "missing_field": "triangles",
+      "detected": [
+        "actual missing/invalid mesh triangles"
+      ]
+    },
+    {
+      "id": "ext.repair_skin.lower",
+      "changed_field": "parent",
+      "detected": [
+        "different parent"
+      ]
+    },
+    {
+      "id": "ext.repair_skin.lower",
+      "changed_field": "matrix",
+      "detected": [
+        "different matrix"
+      ]
+    },
+    {
+      "id": "ext.repair_skin.upper",
+      "missing_field": "type",
+      "detected": [
+        "actual missing type"
+      ]
+    },
+    {
+      "id": "ext.repair_skin.upper",
+      "missing_field": "parent",
+      "detected": [
+        "actual missing parent"
+      ]
+    },
+    {
+      "id": "ext.repair_skin.upper",
+      "missing_field": "matrix",
+      "detected": [
+        "actual missing matrix",
+        "actual invalid4x4 matrix"
+      ]
+    },
+    {
+      "id": "ext.repair_skin.upper",
+      "missing_field": "materials",
+      "detected": [
+        "actual missing/invalid mesh materials"
+      ]
+    },
+    {
+      "id": "ext.repair_skin.upper",
+      "missing_field": "vertices",
+      "detected": [
+        "actual missing/invalid mesh vertices"
+      ]
+    },
+    {
+      "id": "ext.repair_skin.upper",
+      "missing_field": "triangles",
+      "detected": [
+        "actual missing/invalid mesh triangles"
+      ]
+    },
+    {
+      "id": "ext.repair_skin.upper",
+      "changed_field": "parent",
+      "detected": [
+        "different parent"
+      ]
+    },
+    {
+      "id": "ext.repair_skin.upper",
+      "changed_field": "matrix",
+      "detected": [
+        "different matrix"
+      ]
+    }
+  ],
+  "protected_non_target_count": 1913,
+  "all_current_types": {
+    "MESH": 1861,
+    "EMPTY": 36,
+    "LIGHT": 7,
+    "FONT": 11,
+    "CAMERA": 23
+  },
+  "current_schemas": {
+    "MESH": [
+      [
+        "local_vertices",
+        "material_indices",
+        "materials",
+        "matrix",
+        "parent",
+        "raw_polygons",
+        "raw_vertices",
+        "triangles",
+        "type",
+        "vertices"
+      ]
+    ],
+    "EMPTY": [
+      [
+        "matrix",
+        "parent",
+        "type"
+      ]
+    ],
+    "LIGHT": [
+      [
+        "matrix",
+        "parent",
+        "type"
+      ]
+    ],
+    "FONT": [
+      [
+        "matrix",
+        "parent",
+        "type"
+      ]
+    ],
+    "CAMERA": [
+      [
+        "matrix",
+        "parent",
+        "type"
+      ]
+    ]
+  },
+  "external_actual_meshes": 1857,
+  "external_actual_triangles": 96573,
+  "independent_new_output_paths": [
+    "data/actual_geometry_r3.json",
+    "data/actual_pose_matrices_r3.json",
+    "data/reopen_check_r3.json",
+    "data/reopened_snapshot_r3.json",
+    "data/support_topology_r3.json"
+  ],
+  "old_R2_outputs_exist": false,
+  "limits": [
+    "Uses first extraction data already on disk; does not rerun Blender or approve corrected actual extraction",
+    "No collision/sweep/interface calculation or model modification",
+    "Current candidate full1938 objects and exact22 references retained, no ROI"
+  ]
+}

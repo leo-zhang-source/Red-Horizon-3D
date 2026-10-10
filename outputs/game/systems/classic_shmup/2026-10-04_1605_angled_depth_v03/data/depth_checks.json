@@ -1,0 +1,132 @@
+{
+	"all_pass": true,
+	"camera": [
+		{
+			"fov": 50.0,
+			"position": "(0.0, 57.42311, 43.49514)",
+			"size": "(1280, 720)"
+		},
+		{
+			"fov": 50.0,
+			"position": "(0.0, 57.42311, 43.49514)",
+			"size": "(1920, 1080)"
+		},
+		{
+			"fov": 50.0,
+			"position": "(0.0, 62.01937, 47.35186)",
+			"size": "(1440, 900)"
+		},
+		{
+			"fov": 50.0,
+			"position": "(0.0, 70.44587, 54.42252)",
+			"size": "(800, 600)"
+		}
+	],
+	"checks": [
+		{
+			"name": "standalone defaults to invincible",
+			"pass": true
+		},
+		{
+			"name": "invincible run marked diagnostic",
+			"pass": true
+		},
+		{
+			"name": "ready screen says invincible",
+			"pass": true
+		},
+		{
+			"name": "500 contacts cannot damage or defeat",
+			"pass": true
+		},
+		{
+			"name": "HUD labels infinite test",
+			"pass": true
+		},
+		{
+			"name": "restart preserves test invincibility",
+			"pass": true
+		},
+		{
+			"name": "standalone begin preserves default",
+			"pass": true
+		},
+		{
+			"name": "invincible result explicitly tagged",
+			"pass": true
+		},
+		{
+			"name": "invincible victory cannot write best",
+			"pass": true
+		},
+		{
+			"name": "explicit normal mode restores damage",
+			"pass": true
+		},
+		{
+			"name": "formal embedding defaults to normal",
+			"pass": true
+		},
+		{
+			"name": "host can explicitly request invincible",
+			"pass": true
+		},
+		{
+			"name": "perspective camera",
+			"pass": true
+		},
+		{
+			"name": "moderate camera inclination",
+			"pass": true
+		},
+		{
+			"name": "camera pulled away from chase",
+			"pass": true
+		},
+		{
+			"name": "perspective corners and hull tops fit (1280, 720)",
+			"pass": true
+		},
+		{
+			"name": "perspective corners and hull tops fit (1920, 1080)",
+			"pass": true
+		},
+		{
+			"name": "perspective corners and hull tops fit (1440, 900)",
+			"pass": true
+		},
+		{
+			"name": "perspective corners and hull tops fit (800, 600)",
+			"pass": true
+		},
+		{
+			"name": "perspective shows measurable near/far size",
+			"pass": true
+		},
+		{
+			"name": "raised details have screen separation",
+			"pass": true
+		},
+		{
+			"name": "enemy has four volumetric engine/nozzle parts",
+			"pass": true
+		},
+		{
+			"name": "bullet shells receive directional lighting",
+			"pass": true
+		},
+		{
+			"name": "separate bright bullet tips share live count",
+			"pass": true
+		},
+		{
+			"name": "CPU bullet and core share gameplay plane",
+			"pass": true
+		},
+		{
+			"name": "production aircraft loaded",
+			"pass": true
+		}
+	],
+	"visual_acceptance": false
+}

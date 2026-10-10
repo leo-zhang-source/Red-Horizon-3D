@@ -1,0 +1,20 @@
+{
+  "AST_parsed": {
+    "ideal_reference.py": 512,
+    "prepare_registration.py": 1231,
+    "run_supervised.py": 810,
+    "validate_local_pose.py": 2995
+  },
+  "simple_algebra_controls": [
+    "fixed identity",
+    "zero yaw identity",
+    "yaw pivot invariant",
+    "pitch pivot invariant at zero yaw",
+    "positive yaw right hand",
+    "negative pitch lifts forward -Y",
+    "component vs distance distinction"
+  ],
+  "fixed_input_count": 189,
+  "candidate_pose_or_Blender_run": false,
+  "model_attempts": 0
+}

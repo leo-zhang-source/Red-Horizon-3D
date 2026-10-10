@@ -1,0 +1,5 @@
+# P审C2146独立中立检查R1
+
+全文读geom_core、worker_independent、run_supervised与12合成控制。独立整数化binary64及线段三角裁剪不导入B49几何kernel；限定26单体和四参考坐标，未扩展Mask或连续证明。请求SHA fbbba8205ca08a7ddd17c85a396565f3e9f6f8fecb2ba20e287e62aac2b75172。
+
+R1未登记/执行：监督completed未包含前后哈希一致；worker最终save后无270秒门；300秒才启动最长8秒终止且最终绑定/写出未纳入完成门；RSS只计worker进程组未计监督本身。C保留R1另作R2，补合成时钟/完整性失败路径，几何判据和300秒/3GiB/100k单元/2m窄相不变。实际次数0，重槽未占用。

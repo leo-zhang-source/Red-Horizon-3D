@@ -1,0 +1,110 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+      "passed": true
+    },
+    {
+      "check": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+      "passed": true
+    },
+    {
+      "check": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+      "passed": true
+    },
+    {
+      "check": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+      "passed": true
+    },
+    {
+      "check": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+      "passed": true
+    },
+    {
+      "check": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+      "passed": true
+    },
+    {
+      "check": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r0.blend",
+      "passed": true
+    },
+    {
+      "check": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r1.blend",
+      "passed": true
+    },
+    {
+      "check": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r2.blend",
+      "passed": true
+    },
+    {
+      "check": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+      "passed": true
+    },
+    {
+      "check": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/reports/P_HANDOFF.md",
+      "passed": true
+    },
+    {
+      "check": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/data/frozen_handoff.json",
+      "passed": true
+    },
+    {
+      "check": "module ownership disjoint",
+      "passed": true
+    },
+    {
+      "check": "three real module scopes",
+      "passed": true
+    },
+    {
+      "check": "20 RCS protected",
+      "passed": true
+    },
+    {
+      "check": "mounts protected",
+      "passed": true
+    },
+    {
+      "check": "R3 manifest matches freeze",
+      "passed": true
+    },
+    {
+      "check": "release outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/C_REVIEW_BASIS.md",
+      "passed": true
+    },
+    {
+      "check": "release outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/INTERFACE_CONTRACT.md",
+      "passed": true
+    },
+    {
+      "check": "release outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/INVENTORY.md",
+      "passed": true
+    },
+    {
+      "check": "release outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/PLAN.md",
+      "passed": true
+    },
+    {
+      "check": "release outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/SPEC.md",
+      "passed": true
+    },
+    {
+      "check": "release outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/TASKS.md",
+      "passed": true
+    },
+    {
+      "check": "release outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/data/inputs.json",
+      "passed": true
+    },
+    {
+      "check": "release outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/data/interfaces.json",
+      "passed": true
+    },
+    {
+      "check": "release outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/data/module_ownership.json",
+      "passed": true
+    }
+  ],
+  "scope": "planning and source integrity only; no model quality approval"
+}

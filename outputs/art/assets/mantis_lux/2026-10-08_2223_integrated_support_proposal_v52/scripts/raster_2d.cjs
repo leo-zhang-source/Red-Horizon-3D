@@ -1,0 +1,2 @@
+const fs=require('fs'),path=require('path');let root=__dirname;while(!fs.existsSync(path.join(root,'AGENTS.md'))){const p=path.dirname(root);if(p===root)throw new Error('No AGENTS root');root=p;}
+const sharp=require(path.join(process.argv[2],'sharp'));const out=path.resolve(__dirname,'../renders/preview');(async()=>{for(const n of ['side_integrated_plan','low_aft_integrated_plan']){await sharp(path.join(out,n+'.svg')).png().toFile(path.join(out,n+'.png'));console.log(n,await sharp(path.join(out,n+'.png')).metadata());}})();

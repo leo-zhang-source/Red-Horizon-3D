@@ -1,0 +1,55 @@
+{
+  "assignment": "P31_MAIN_VISUAL_DIAGNOSTIC",
+  "status": "preview_preparation_registration_required",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_2124_main_visual_diagnostic_plan_v31/reports/TASK_CONTRACT.md",
+    "sha256": "168be26af3c41dcd39daa6c7aa806c9c24becf4c4582d0e878a5b9f9b7d059cc"
+  },
+  "inputs": [
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2124_main_visual_diagnostic_plan_v31/reports/A_PREVIEW_DIRECTION.md",
+      "sha256": "ba88d53e32fb9d4d14c523d1b3443c4bc7f78d449ad7403ef0a9d324d4bce548"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/workfiles/main_mount_correction2.blend",
+      "sha256": "fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_1819_main_frame_overhang_boundary_v20/reports/DECISION.md",
+      "sha256": "799a7e39632605478e5236b7bff64f960ba63015dfd6e2c5aa8ba6e5a39f6c09"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1727_low_main_mount_proposal_v34/reports/PROPOSAL.md",
+      "sha256": "c008a2b23876828fb442e2c089d8735fbf94fcb48d0e4d5351072eb468aee3e1"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1727_low_main_mount_proposal_v34/data/proposed_parameters.json",
+      "sha256": "04f987d78d659b0dcb9188143e5d30e27e51125a786685b7b51246d28521e0af"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+      "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+      "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2117_c_e0_g0_mapping_review_v01/reports/INDEPENDENT_E0_G0_REVIEW.md",
+      "sha256": "9b3e1aeceb21a444482da136539d786512c63080a54f7248b34ba8ecc604102a"
+    }
+  ],
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_2124_main_visual_diagnostic_v50",
+  "render_execution_budget": 1,
+  "render_execution_used": 0,
+  "registered": false,
+  "model_budget": 0,
+  "views": [
+    "main_side",
+    "low_aft",
+    "context"
+  ],
+  "resource_budget": "B proposes finite preview wall/RSS/resolution/samples for P registration",
+  "candidate_status": "diagnostic_unaccepted",
+  "next_action": "B prepares readonly render code/settings/resource request; P registers and schedules sole heavy slot"
+}

@@ -1,0 +1,120 @@
+{
+  "assignment": "P32_MAIN_SUPPORT_REVISION_PROPOSAL",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_2157_main_support_revision_plan_v32/reports/TASK_CONTRACT.md",
+    "sha256": "544e0e04e79c10a67c2013f033e5c7b532350a79bc49fcdff17f507987540b75"
+  },
+  "inputs": [
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2124_main_visual_diagnostic_plan_v31/reports/A_PREVIEW_DIRECTION.md",
+      "sha256": "ba88d53e32fb9d4d14c523d1b3443c4bc7f78d449ad7403ef0a9d324d4bce548"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/workfiles/main_mount_correction2.blend",
+      "sha256": "fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_1819_main_frame_overhang_boundary_v20/reports/DECISION.md",
+      "sha256": "799a7e39632605478e5236b7bff64f960ba63015dfd6e2c5aa8ba6e5a39f6c09"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1727_low_main_mount_proposal_v34/reports/PROPOSAL.md",
+      "sha256": "c008a2b23876828fb442e2c089d8735fbf94fcb48d0e4d5351072eb468aee3e1"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1727_low_main_mount_proposal_v34/data/proposed_parameters.json",
+      "sha256": "04f987d78d659b0dcb9188143e5d30e27e51125a786685b7b51246d28521e0af"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+      "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+      "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2117_c_e0_g0_mapping_review_v01/reports/INDEPENDENT_E0_G0_REVIEW.md",
+      "sha256": "9b3e1aeceb21a444482da136539d786512c63080a54f7248b34ba8ecc604102a"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2135_main_mount_visual_return_v25/reports/DESIGN_FEEDBACK.md",
+      "sha256": "dc6c98e8ad70fbb85533bf6d5d21f5267b92a322ab11e0c51daf909c517bc428"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2136_c_main_visual_diagnostic_review_v01/reports/INDEPENDENT_VISUAL_REVIEW.md",
+      "sha256": "2ac19b2c2f752d44f725418d833a0ac3ec492372ff3f28e0ebff2e436519fcc9"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2136_c_main_visual_diagnostic_review_v01/data/static_preview_audit.json",
+      "sha256": "9f74c496748d1181679b432e632da74a4780c144495712351e2962c18583d5da"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/reports/INDEPENDENT_NEUTRAL_REVIEW.md",
+      "sha256": "2a45e1d4bb55e3ada3173eef49db7638296d1a45769b2b3cf2376438a0b3fbc7"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/data/independent_comparison.json",
+      "sha256": "2ce91c0bd07e53723f17e5c0cbe3e8b63d6bd083a9920f24a25b39cc6d06f390"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/data/registry_metadata.json",
+      "sha256": "b07cc147b78847ab76a3951790412928c15ea80d90a0f1191f6c39916a7c75c0"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/actual_geometry_r3.json",
+      "sha256": "a4d0b8637c25bbeae89926ba633decd1ef5b4c7c05e3c6ec8100bc360181d911"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json",
+      "sha256": "da7ddf54c108601b9a30eaf2664846253203ba5b1e1493a6db661e36a36cf750"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/internal_joint_scope.json",
+      "sha256": "d7abba52827d2c738f23d9875be0fa26ecee6d4de53d5d8af5ed13f076c5c2c2"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2122_main_neutral_preflight_v49/data/fixed_handoff.json",
+      "sha256": "6262cd61f724f3b7c9c7052761a5922561b7849573aa957d53e70894e2bcd399"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2124_main_visual_diagnostic_v50/data/fixed_handoff.json",
+      "sha256": "b18fa3be0cd35ae9ba798864e8c3af0d71597a95caf440f8eae80fcdafa2a621"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2124_main_visual_diagnostic_v50/renders/preview/main_side.png",
+      "sha256": "6ef9667d0e29406f1c23ca55ff0f58df69ac9c5d6b0c512febd301b1a47c574d"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2124_main_visual_diagnostic_v50/renders/preview/low_aft.png",
+      "sha256": "3793fb43966c8e2d39df5a6a3260ad55d75c74fe2bf33eceabdb2af3d547cf31"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2124_main_visual_diagnostic_v50/renders/preview/context.png",
+      "sha256": "86c12666a35cef45727a112c9d16200210aadacc5bd63f5a694a4df96750aeb3"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/data/independent_result.json",
+      "sha256": "bb88ec9a8350077f1cc229ba7a24f119691ead2581aee783aa8ef3beb3888e50"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/data/independent_supervisor_result_r2.json",
+      "sha256": "96d91565c97ed9e9dad0c98280aed55cecc4a44026ede516b70f6ddf67323168"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/data/license_frame_check.json",
+      "sha256": "af8f21c682675483e74c9bfb1ae7eecf748abd5583e91f812b22b3a96ec710b3"
+    }
+  ],
+  "B_thread_id": "01a11a48-c1a8-7c22-a651-aa3e545ca499",
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_2157_main_support_revision_proposal_v51",
+  "budgets": {
+    "model": 0,
+    "Blender": 0,
+    "production_numeric": 0,
+    "render": 0,
+    "correction_used": 2,
+    "remaining_reserved_not_authorized": 1
+  },
+  "stage": "one_combined_support_proposal"
+}

@@ -1,0 +1,35 @@
+{
+  "task": "Audit and repair proposal/modeling stage conflicts",
+  "status": "completed_workflow_repair",
+  "scope": "Outer project process separated from modeling method; command entry guarded; no model work",
+  "protected_files": 1436,
+  "next_action": "Return to A design proposal only. No model continuation until outer task is authorized.",
+  "validation": {
+    "guard_behavior_tests": {
+      "passed": true,
+      "count": 23,
+      "log": "logs/01_guard_tests.log"
+    },
+    "skill_format": {
+      "passed": true,
+      "log": "logs/02_skill_format.log"
+    },
+    "package": {
+      "passed": true,
+      "count": 12,
+      "evidence": "data/package_check.json"
+    },
+    "independent_agent": "not_run",
+    "real_Blender": "not_run_not_needed",
+    "B_C_production": "not_run"
+  },
+  "current_outer_phase": "proposal",
+  "project_stage_ref": "config/blender_workflow_control.json",
+  "index": {
+    "status": "rebuilt",
+    "failure_log": "logs/04_rebuild_index.log",
+    "passed_log": "logs/05_rebuild_index_retry.log",
+    "note": "Concurrent classic_shmup run discovered; only minimal in-progress registry metadata added from its PLAN."
+  },
+  "journal_lesson": "6bfa7d4fb2d5"
+}

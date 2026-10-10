@@ -1,0 +1,118 @@
+{
+  "part": "B26.root.1",
+  "physical_target": "B14.shield.root.1",
+  "failed_xy": [
+    572.4270629882812,
+    -155.94488525390625
+  ],
+  "original_approved_outer_contains_point": false,
+  "distance_to_original_outer_m": 5.027996149786354e-05,
+  "nearest_original_outer_xy": [
+    572.4270426669369,
+    -155.94483926349972
+  ],
+  "distance_to_B27_bridge_region_m": 270.4524753112185,
+  "original_source_planes": [
+    {
+      "source_piece_index": 49,
+      "source_object": "hull.upper",
+      "source_triangle_index": 1096,
+      "source_polygon_index": 552,
+      "source_plane": [
+        -0.3994673401788725,
+        -0.3550821329672224,
+        314.35817009773973
+      ],
+      "point_distance_to_approved_piece_m": 5.027996148835903e-05,
+      "point_distance_to_raw_triangle_m": 0.0,
+      "point_inside_approved_piece": false,
+      "point_inside_raw_triangle": true,
+      "nearest_approved_piece_xy": [
+        572.4270426669369,
+        -155.94483926349974
+      ],
+      "height_change_from_nearest_point_to_failed_point_m": 8.212658286765873e-06,
+      "extrapolated_source_height_at_failed_point_m": 141.0654962806929,
+      "raw_triangle_vertices": [
+        [
+          445.5,
+          -131.25,
+          183.0
+        ],
+        [
+          677.1600341796875,
+          -172.20001220703125,
+          105.0
+        ],
+        [
+          813.9600219726562,
+          -326.0999755859375,
+          105.0
+        ]
+      ]
+    },
+    {
+      "source_piece_index": 48,
+      "source_object": "hull.upper",
+      "source_triangle_index": 1093,
+      "source_polygon_index": 550,
+      "source_plane": [
+        -0.4053959126589382,
+        -0.3886209093764994,
+        312.59738473389143
+      ],
+      "point_distance_to_approved_piece_m": 2.2238036829686716,
+      "point_distance_to_raw_triangle_m": 2.223803680830201,
+      "point_inside_approved_piece": false,
+      "point_inside_raw_triangle": false,
+      "nearest_approved_piece_xy": [
+        572.8141584263817,
+        -153.75503139070284
+      ],
+      "height_change_from_nearest_point_to_failed_point_m": 1.0079499081346057,
+      "extrapolated_source_height_at_failed_point_m": 141.14123622306855,
+      "raw_triangle_vertices": [
+        [
+          341.25,
+          -22.5,
+          183.0
+        ],
+        [
+          677.1600341796875,
+          -172.20001220703125,
+          105.0
+        ],
+        [
+          445.5,
+          -131.25,
+          183.0
+        ]
+      ]
+    }
+  ],
+  "exact_common_raw_vertices": [
+    {
+      "vertex": [
+        445.5,
+        -131.25,
+        183.0
+      ],
+      "plane_difference": -2.842170943040401e-14
+    },
+    {
+      "vertex": [
+        677.1600341796875,
+        -172.20001220703125,
+        105.0
+      ],
+      "plane_difference": -2.842170943040401e-14
+    }
+  ],
+  "continuity_interpretation": "When two common raw vertices exist, the two planar triangles meet continuously along their common straight edge. This does not establish compiler cell attribution.",
+  "classification": {
+    "float_representation": "Failed XY lies near the frozen external contour; reported displacement to that contour is below0.0001m. Field-height discrepancy0.07574m is much greater and must not be accepted as coordinate rounding.",
+    "field_attribution": "Two original plane extrapolations reproduce the failed spread. Piece48 is over2m away, so using its field at this point is not a valid local frozen-field match. Exact incident cell provenance remains unavailable.",
+    "source_discontinuity": "Inspect exact_common_raw_vertices; no blanket claim that the entire hull is continuous.",
+    "protected_scope": "Root shape/fields are frozen B26 requirements inside edited B14.root target. The original hull.upper source object is protected and untouched. Failure is outside B27 local bridge; no permission to change root design or source."
+  }
+}

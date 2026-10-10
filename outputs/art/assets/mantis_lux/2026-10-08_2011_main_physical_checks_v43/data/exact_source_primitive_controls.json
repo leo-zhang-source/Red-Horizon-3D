@@ -1,0 +1,61 @@
+{
+  "scope": "static algebra fixtures only; no actual model validation",
+  "tests": [
+    {
+      "test": "nonzero2^-80 strip preserved exactly",
+      "passed": true
+    },
+    {
+      "test": "exact convex difference area",
+      "passed": true
+    },
+    {
+      "test": "closed exact full coverage",
+      "passed": true
+    },
+    {
+      "test": "partial boundary intervals do not pass",
+      "passed": true
+    },
+    {
+      "test": "exact touching intervals cover",
+      "passed": true
+    },
+    {
+      "test": "boundary endpoint missing rejected",
+      "passed": true
+    },
+    {
+      "test": "collinear boundary edge full interval",
+      "passed": true
+    },
+    {
+      "test": "point outside has no interval",
+      "passed": true
+    },
+    {
+      "test": "point on boundary retains closed interval",
+      "passed": true
+    },
+    {
+      "test": "exact sloping plane",
+      "passed": true
+    },
+    {
+      "test": "zero projection detected exactly",
+      "passed": true
+    },
+    {
+      "test": "tiny nonzero projection never dropped",
+      "passed": true
+    },
+    {
+      "test": "gap halfplane leaves exact half square",
+      "passed": true
+    },
+    {
+      "test": "two domains exactly exhaust union",
+      "passed": true
+    }
+  ]
+}

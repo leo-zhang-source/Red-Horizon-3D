@@ -1,0 +1,24 @@
+{
+  "baseline_top_triangles": 2026,
+  "baseline_bottom_triangles": 2026,
+  "full_common_projected_area": 6210.366370659788,
+  "facet_pairs": 2026,
+  "full_piecewise_linear_vertical_thickness_range": [
+    1.779167175292912,
+    22.141567230224837
+  ],
+  "comparison_upper_bound": 22.142,
+  "new_proposal_max": 21.12379276045118,
+  "baseline_all_nine_actual_vertex_max": 182.5,
+  "hull_upper_exact_coordinate_topology": {
+    "original_vertices": 3827,
+    "unique_exact_world_coordinates": 1118,
+    "non_two_incidence_edges_after_exact_identity": 533,
+    "closure": false,
+    "note": "classification only, no geometry change or approximate coordinate welding"
+  },
+  "limits": [
+    "source hull not declared closed volume if edges remain; source height-field exclusion and surface certificates separate",
+    "baseline overlay covers actual top/bottom triangles, not just matching nominal parameters"
+  ]
+}

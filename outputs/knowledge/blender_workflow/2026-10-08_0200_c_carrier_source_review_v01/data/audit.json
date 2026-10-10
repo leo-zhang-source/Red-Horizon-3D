@@ -1,0 +1,116 @@
+{
+  "fixed_handoff_sha256": "926181d3fb6ae2c8b3ec3d76e5a24f49154e7c4b9ab018fc9575305cacc5bf7e",
+  "fixed_files_checked": 28,
+  "fixed_files_matching": 28,
+  "input_candidate_sha256": "44cdea121e1513a8f996003796221b91357bc4a8217681fe622a25edf7307dfb",
+  "input_candidate_matches_handoff": true,
+  "scene_before_after_equal": true,
+  "original_failed_flag_preserved": true,
+  "nominal_area": 359.0248763206312,
+  "cells": [
+    {
+      "cell": 0,
+      "domain_area": 44.878109540078974,
+      "source_symmetric_difference_area": 8.24515423384492e-14,
+      "source_positive_overlap_area": 2.1316282072803006e-14,
+      "backing_symmetric_difference_area": 2.391428204686361e-14,
+      "backing_positive_overlap_area": 44.8781095400788
+    },
+    {
+      "cell": 1,
+      "domain_area": 44.87810954007888,
+      "source_symmetric_difference_area": 0.0,
+      "source_positive_overlap_area": 0.0,
+      "backing_symmetric_difference_area": 1.817296313433303e-14,
+      "backing_positive_overlap_area": 44.878109540078924
+    },
+    {
+      "cell": 2,
+      "domain_area": 44.87810954007891,
+      "source_symmetric_difference_area": 0.0,
+      "source_positive_overlap_area": 0.0,
+      "backing_symmetric_difference_area": 1.7931836571172255e-14,
+      "backing_positive_overlap_area": 44.878109540078874
+    },
+    {
+      "cell": 3,
+      "domain_area": 44.87810954007897,
+      "source_symmetric_difference_area": 0.0,
+      "source_positive_overlap_area": 1.4210854715202004e-14,
+      "backing_symmetric_difference_area": 2.9531936508800396e-14,
+      "backing_positive_overlap_area": 44.87810954007895
+    },
+    {
+      "cell": 4,
+      "domain_area": 44.87810954007855,
+      "source_symmetric_difference_area": 2.2675769953146158e-14,
+      "source_positive_overlap_area": 0.0,
+      "backing_symmetric_difference_area": 5.497859112413295e-14,
+      "backing_positive_overlap_area": 44.87810954007856
+    },
+    {
+      "cell": 5,
+      "domain_area": 44.87810954007896,
+      "source_symmetric_difference_area": 0.0,
+      "source_positive_overlap_area": 0.0,
+      "backing_symmetric_difference_area": 0.0,
+      "backing_positive_overlap_area": 44.87810954007898
+    },
+    {
+      "cell": 6,
+      "domain_area": 44.878109540078995,
+      "source_symmetric_difference_area": 2.018350764299015e-14,
+      "source_positive_overlap_area": 7.105427357601002e-15,
+      "backing_symmetric_difference_area": 0.0,
+      "backing_positive_overlap_area": 44.87810954007903
+    },
+    {
+      "cell": 7,
+      "domain_area": 44.87810954007897,
+      "source_symmetric_difference_area": 0.0,
+      "source_positive_overlap_area": 0.0,
+      "backing_symmetric_difference_area": 1.001889543550405e-14,
+      "backing_positive_overlap_area": 44.87810954007894
+    }
+  ],
+  "minimum_proposed_thickness_from_clips": 0.1773684898982424,
+  "actual_carrier_projected_area": 359.0266692124551,
+  "actual_outside_nominal_area": 0.00939571850147102,
+  "nominal_missing_from_actual_area": 0.007602826677586098,
+  "precision_sample_count": 648,
+  "original_long_ray_exact_reproduction_count": 648,
+  "all_query_hit_ids_in_original_sources": true,
+  "precision_modes": {
+    "world_long_down": {
+      "hits": 648,
+      "missing": 0,
+      "failed_0_0001": 25,
+      "max_abs_error": 0.00015695900282253206
+    },
+    "world_short_down": {
+      "hits": 648,
+      "missing": 0,
+      "failed_0_0001": 0,
+      "max_abs_error": 1.065535786892724e-05
+    },
+    "local_short_down": {
+      "hits": 648,
+      "missing": 0,
+      "failed_0_0001": 0,
+      "max_abs_error": 5.755038102961407e-06
+    },
+    "world_near_up": {
+      "hits": 648,
+      "missing": 0,
+      "failed_0_0001": 0,
+      "max_abs_error": 8.098344778773026e-06
+    },
+    "local_near_up": {
+      "hits": 648,
+      "missing": 0,
+      "failed_0_0001": 0,
+      "max_abs_error": 4.4437359179028135e-06
+    }
+  },
+  "scope": "Read-only JSON polygon and precision audit; no independent Blender reopen or model acceptance"
+}

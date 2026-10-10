@@ -1,0 +1,38 @@
+[
+  {
+    "fps": 145.9,
+    "frame_ms": 6.86,
+    "msaa": false,
+    "preset": "低",
+    "scale": 0.45,
+    "shadows": 1,
+    "ssao": false
+  },
+  {
+    "fps": 145.8,
+    "frame_ms": 6.86,
+    "msaa": false,
+    "preset": "中",
+    "scale": 0.6,
+    "shadows": 3,
+    "ssao": false
+  },
+  {
+    "fps": 145.7,
+    "frame_ms": 6.86,
+    "msaa": true,
+    "preset": "高",
+    "scale": 0.8,
+    "shadows": 6,
+    "ssao": false
+  },
+  {
+    "fps": 145.8,
+    "frame_ms": 6.86,
+    "msaa": true,
+    "preset": "原始",
+    "scale": 1.0,
+    "shadows": 6,
+    "ssao": true
+  }
+]

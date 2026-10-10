@@ -1,0 +1,9 @@
+{
+  "run_id": "2026-10-08_2326_c_b55_definition_review_v01",
+  "title": "C independent EP1.1 definition closure review of B55",
+  "status": "complete",
+  "version": "v01",
+  "source_runs": ["2026-10-08_2301_protocol_definition_completion_v55", "2026-10-08_2301_protocol_definition_completion_plan_v36", "2026-10-08_2251_c_b53_evidence_protocol_review_v01"],
+  "primary_outputs": ["reports/B55_DEFINITION_REVIEW.md", "data/static_audit.json", "data/literal_audit.json", "data/assessment.json"],
+  "tags": ["mantis_lux", "C", "B55", "P36", "evidence_protocol", "definition_review", "readonly"]
+}

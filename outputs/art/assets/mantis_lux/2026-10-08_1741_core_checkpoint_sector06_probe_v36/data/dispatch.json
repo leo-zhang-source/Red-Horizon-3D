@@ -1,0 +1,68 @@
+{
+  "assignment": "P17_CORE_CHECKPOINT_SECTOR06_PROBE",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_1741_core_checkpoint_sector06_plan_v17/reports/TASK_CONTRACT.md",
+    "sha256": "03f30e298c3232c0a41fafff2854d992ca9eeb7f09ca4350d2c1f7646f783619"
+  },
+  "inputs": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/workfiles/outer_local_initial.blend",
+      "sha256": "0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/data/fixed_handoff.json",
+      "sha256": "19485bca3f661f91708d46653ad6bce4cbc255e9e71d63be1a6e3e005ac517b0"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/reports/DELIVERY.md",
+      "sha256": "6e6cd012fdd92d6e7d1357a204ca1b29977865144971e3a6314e84ebab733e7a"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/data/parameters.json",
+      "sha256": "ce3608c63f05ad9d7748485feacc97bbe3dcb545901ce10171a3049ba3b1ba05"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_1739_core_outer_stage_acceptance_v18/reports/DECISION.md",
+      "sha256": "0e458952d84370e05ad3607468c258ee52218889dd5ea3e8cf52be2a834619a7"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1722_c_core_outer_initial_review_v01/reports/INDEPENDENT_REVIEW.md",
+      "sha256": "6edc7ba0bb61b20321db4a7bca8c61f8db01e7aaa982907cd3d3665d4e10b253"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1722_c_core_outer_initial_review_v01/reports/VISUAL_REVIEW.md",
+      "sha256": "ca16bd63fa8bfedcc05061b2087ca0aee3e7a145ddcee9c2ec9963fdadba598e"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1722_c_core_outer_initial_review_v01/data/structure_audit.json",
+      "sha256": "4d4fecb911ce324929d6f3b37deaa5ba588b9cfc0fa33eabec6d86e57f5713f1"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1722_c_core_outer_initial_review_v01/data/contact_audit.json",
+      "sha256": "b8c106ba55906ac22b295719ee98aa51564c66dc425f208d38d07aa8244908ef"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1722_c_core_outer_initial_review_v01/data/actual_scene.json",
+      "sha256": "11449dbc1ffc9572b3cda6d6316092b565b8a8ced08be6daa798bbbbc304056a"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_0400_core_outer_repair_plan_v13/reports/TASK_CONTRACT.md",
+      "sha256": "04f48580fad6c2755bb141ce61b59a180d42450bf03e87326271cdcb6914c256"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+      "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+      "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+    }
+  ],
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36",
+  "source": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/workfiles/outer_local_initial.blend",
+    "sha256": "0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f"
+  },
+  "geometry_attempt_budget": 0,
+  "checkpoint_relative_path": "models/checkpoints/core05_outer_context_stage_checkpoint.blend"
+}

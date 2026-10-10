@@ -1,0 +1,9 @@
+{
+  "evidence": "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36/data/extraction_summary.json",
+  "blender": "5.2.1 LTS",
+  "executable": "/Applications/Blender.app/Contents/MacOS/Blender",
+  "verification": "existing environment reused, no new probe",
+  "renderer": "Cycles CPU24 samples,1200x900 diagnostic views; original model materials/world/lights",
+  "hardware": "same local Mac; no hardware change asserted; runtime RSS recorded by supervisor",
+  "dependencies": "built-in bpy/mathutils/Python, no new add-ons"
+}

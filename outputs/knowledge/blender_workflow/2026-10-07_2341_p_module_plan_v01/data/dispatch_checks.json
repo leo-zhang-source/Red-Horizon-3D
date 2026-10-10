@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "checks": {
+    "old_tasks_preserved": true,
+    "authorization_preserved": true,
+    "design_preserved": true,
+    "three_distinct_B": true,
+    "single_assembly_B": true,
+    "published_contract": true,
+    "three_diagnosis_assignments": true,
+    "R3_still_frozen": true
+  },
+  "scope": "dispatch/authorization/frozen-file integrity; no model acceptance"
+}

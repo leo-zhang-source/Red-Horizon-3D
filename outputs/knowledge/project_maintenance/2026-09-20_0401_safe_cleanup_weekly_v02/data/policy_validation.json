@@ -1,0 +1,11 @@
+{
+  "valid": true,
+  "project": "/Users/leozhang/Desktop/red horizon 3D",
+  "policy": "/Users/leozhang/Desktop/red horizon 3D/config/cleanup_policy.json",
+  "scan_roots": [
+    "/Users/leozhang/Desktop/red horizon 3D/outputs"
+  ],
+  "quarantine": "/Users/leozhang/Desktop/red horizon 3D/.cleanup_quarantine",
+  "protected_current_targets": 11,
+  "protected_primary_outputs": 188
+}

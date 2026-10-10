@@ -1,0 +1,19 @@
+from deck_math import *
+cy=-788.;seat_z=height(0,cy)[0];angle_step=math.tau/64
+ellipse=lambda rx,ry:[[rx*math.cos(i*angle_step),cy+ry*math.sin(i*angle_step)] for i in range(64)]
+seat_domain=[[66*math.cos(i*angle_step),cy+(24 if math.sin(i*angle_step)>=0 else 36)*math.sin(i*angle_step)] for i in range(64)]
+seat=analyze('proposed_fixed_seat_66x36aft_24fore',seat_domain);ring=analyze('proposed_fixed_ring_r22',ellipse(22,22));rotors=[]
+for a in sorted(set(range(-25,26,5))|{-12.5,12.5}):
+ c,s=math.cos(math.radians(a)),math.sin(math.radians(a));domain=[[x*c-(y-cy)*s,cy+x*s+(y-cy)*c] for x,y in ellipse(60,20)];v=analyze('frame_yaw_'+str(a),domain);v['yaw']=a;v['flat_bottom_79_5_to_highest_deck']=79.5-v['source_z_range'][1];rotors.append(v)
+# Protected optical vertices transformed numerically, without any model operation.
+optics=[d for n,d in D['owned'].items() if n in ['B14.laser.optical_hull','B14.laser.rear_collar','B14.laser.muzzle_armor','B14.laser.focus_bezel','B14.laser.focus_outer','B14.laser.focus_red','B14.laser.recessed_lens','B14.laser.inner_optic','B14.laser.dorsal_cap']]
+poses=[]
+for yaw in [-25,-12.5,0,12.5,25]:
+ for pitch in [0,5,10,15,20]:
+  a=math.radians(-pitch);b=math.radians(yaw);points=[]
+  for d in optics:
+   for x,y,z in d['vertices']:
+    z-=6;u,v=y+736,z-130;y=-736+u*math.cos(a)-v*math.sin(a);z=130+u*math.sin(a)+v*math.cos(a);u,v=x,y-cy;x=u*math.cos(b)-v*math.sin(b);y=cy+u*math.sin(b)+v*math.cos(b);points.append([x,y,z])
+  poses.append({'yaw':yaw,'pitch':pitch,'bounds':[[min(v[i] for v in points) for i in range(3)],[max(v[i] for v in points) for i in range(3)]],'minimum_z_to_frame_top87':min(v[2] for v in points)-87})
+max_seat_height=max(75.3,seat['source_z_range'][1]+2);out={'status':'numeric proposal only; not built or approved','axis':'world +Z, preserving world yaw/elevation/zero-roll semantics','root_proposal':{'platform':[0,cy,seat_z+.008],'yaw':[0,cy,79.5],'pitch':[0,-736,130]},'optical_rigid_delta':[0,0,-6],'fixed_seat':seat,'fixed_ring':ring,'seat_shape_proposal':{'bottom':'exact topmost source triangles +0.008m','top':'flat central disk r22 atZ75.3; radial transition to exact-source+2m at asymmetric ellipse66x36aft/24fore perimeter','upper_bound':max_seat_height,'radial_interpolation':'continuous interpolation, no cosmetic separate enclosure','bearing_region':'entire actual source-covered asymmetric ellipse66x36aft/24fore bottom'},'ring_proposal':{'foundation_rin_rout':[9,22],'foundation_z':[75.3,77.3],'bearing_rin_rout':[9,20],'bearing_z':[77.3,79.5]},'yaw_frame_proposal':{'ellipse_rx_ry':[60,20],'z':[79.5,87],'bottom_to_fixed_seat_global_vertical_clearance':79.5-max_seat_height,'mechanical_contact':'ring bearing topZ79.5 to frame bottom; explicit annular contact'},'rotating_frame_domains':rotors,'optical_25pose_bounds':poses,'summary':{'source_at_proposed_center':seat_z,'seat_missing_m2':seat['missing_area_m2'],'ring_missing_m2':ring['missing_area_m2'],'rotating_frame_min_vertical_deck_clearance':min(r['flat_bottom_79_5_to_highest_deck'] for r in rotors),'optical_min_to_frame_top':min(p['minimum_z_to_frame_top87'] for p in poses),'fixed_seat_height_bound':max_seat_height},'limits':['full source arrangement only proves declared64-sided query domains','frame projection can overhang hull where no bearing is claimed; unsupported portion not a seat contact','numeric vertex/bounding separation not full triangle collision versus U-arms/neighbor meshes','new U-arm geometry/actual sections still require explicit parameters and checks; no modeled geometry produced']}
+(RUN/'data/vertical_axis_candidate_v2.json').write_text(json.dumps(out,indent=2));print(json.dumps(out['summary'],indent=2));print('seat source range',seat['source_z_range'],'ring',ring['source_z_range']);assert seat['missing_area_m2']<1e-6 and ring['missing_area_m2']<1e-6

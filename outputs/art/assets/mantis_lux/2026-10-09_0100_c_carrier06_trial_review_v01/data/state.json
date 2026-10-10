@@ -1,0 +1,22 @@
+{
+  "task": "P38 carrier06 bounded trial independent C review",
+  "status": "stopped_stage_failed",
+  "hard_stop_at": "2026-10-09T01:53:48-07:00",
+  "P_contract_sha256": "880705f78961c82d203efc31adb3c33d624bbe06015a332dc8fec8c821d96b76",
+  "A_brief_sha256": "521977a80a41d8f9d25c76b2ad2f04192a2ae7851585e28bf565c51dc2a5effa",
+  "B36_checkpoint_sha256": "0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f",
+  "candidate": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/workfiles/carrier06_correction1.blend",
+  "candidate_sha256": "5d8cf2eb4ac3872e927a6e2437762a8efe3032258555d078fde61650aeda34a0",
+  "early_visual": "B57_three_actual_original_light_images_viewed; overall no new protrusion; local red seam attribution unknown",
+  "actual_reopen": "passed_readonly_source_candidate_files_unchanged",
+  "geometry_interface": "failed_4_degenerate_triangles_and_6.821729e-6_m2_projected_overlap; bottom_and_top_full_domain_contact_passed; pair_new_intersection_unverified",
+  "non_target_protection": "passed_1942_objects_exact_plus_materials_world_presentation",
+  "context_assembly": "not_reviewed_by_C_before_stop",
+  "production_commands_run": 2,
+  "executed_checker_script_sha256": {"extract_actual.py": "b01d96535182102ae6b5522d7d97ca5da6d9131ecdab215665b7f349667d6d2c", "audit_structure.py": "b25caaa9ece64da14c13bee7f9ab8113278401cc24e19d23df0aea3df21de54e", "audit_contact.py": "e61b1d6c4a359db95d1f70b15f66de028460e9dd3154bf127d76c251455c1a0c", "audit_pairs.py": "fd6dcdb5c06638c861462d8f8ffc08bf34cc755376e81609de7e831b65470fc4"},
+  "unrun_diagnostic_patch": "After the failed first audit, a diagnostic draft was saved as scripts/audit_pairs_unrun_diagnostic.py and never executed. scripts/audit_pairs.py has been restored byte-for-byte to the actually executed SHA above. The original failed log is preserved.",
+  "C_checker_false_positive": "The extra 1e-5 m2 source-footprint symmetric-difference threshold was not in P38 and is withdrawn; measured boundary Hausdorff 4.442934e-6 m satisfies the actual 1e-4 m XY requirement. No post-stop rerun.",
+  "report": "reports/INDEPENDENT_REVIEW.md",
+  "stop": "P restored user_paused and removed trial whitelist after exhausted 1+1 model attempts and C structural failure; no C-owned running process",
+  "next": "No further work in this trial. Preserve evidence and wait for explicit user authorization and new P task."
+}

@@ -1,0 +1,36 @@
+{
+ "status_vs_before": {
+  "godot_project/main.tscn": "unchanged",
+  "godot_project/场景/机库开场3D/hangar_intro_3d.tscn": "unchanged",
+  "godot_project/场景/机库开场3D/hangar_intro_3d.gd": "unchanged",
+  "godot_project/场景/机库开场3D/free_flight_3d.gd": "unchanged",
+  "godot_project/project.godot": "unchanged",
+  "godot_project/场景/火星地表/README.md": "changed",
+  "godot_project/场景/火星地表/default_mars_terrain.tres": "unchanged",
+  "godot_project/场景/火星地表/mars_rock_meshes.gd": "unchanged",
+  "godot_project/场景/火星地表/mars_rock_meshes.gd.uid": "unchanged",
+  "godot_project/场景/火星地表/mars_terrain.gdshader": "changed",
+  "godot_project/场景/火星地表/mars_terrain.gdshader.uid": "unchanged",
+  "godot_project/场景/火星地表/mars_terrain.tscn": "unchanged",
+  "godot_project/场景/火星地表/mars_terrain_generator.gd": "changed",
+  "godot_project/场景/火星地表/mars_terrain_generator.gd.uid": "unchanged",
+  "godot_project/场景/火星地表/mars_terrain_settings.gd": "changed",
+  "godot_project/场景/火星地表/mars_terrain_settings.gd.uid": "unchanged",
+  "godot_project/场景/火星地表/mars_terrain_streamer.gd": "changed",
+  "godot_project/场景/火星地表/mars_terrain_streamer.gd.uid": "unchanged",
+  "godot_project/场景/机库外观/README.md": "unchanged",
+  "godot_project/场景/机库外观/exterior_metal.gdshader": "unchanged",
+  "godot_project/场景/机库外观/exterior_metal.gdshader.uid": "unchanged",
+  "godot_project/场景/机库外观/hangar_exterior.gd": "unchanged",
+  "godot_project/场景/机库外观/hangar_exterior.gd.uid": "unchanged",
+  "godot_project/场景/机库外观/hangar_exterior.tscn": "unchanged",
+  "outputs/game/systems/mars_terrain/2026-09-13_1804_zion_restyle_v02/backups/plan_prototype/palette_Rp.json": "unchanged",
+  "outputs/game/systems/mars_terrain/2026-09-13_1804_zion_restyle_v02/backups/plan_prototype/zion_generator.gd": "unchanged",
+  "outputs/game/systems/mars_terrain/2026-09-13_1804_zion_restyle_v02/backups/plan_prototype/zion_rock.gdshader": "unchanged",
+  "outputs/game/systems/mars_terrain/2026-09-13_1804_zion_restyle_v02/backups/plan_prototype/zion_terrain.gdshader": "unchanged"
+ },
+ "new_files": {
+  "godot_project/场景/火星地表/mars_rock.gdshader.uid": "b5d4527906e6ce2ddf9e7e6c5bbd9032f48a6b7c26c65b2613b2e97f9e27cd24",
+  "godot_project/场景/火星地表/mars_rock.gdshader": "35eea23029aba9b3662f2098edee4ae6f4c2a8332d08775ec74873647c78ffbd"
+ }
+}

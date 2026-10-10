@@ -1,0 +1,56 @@
+{
+  "assignment": "P29_BRIDGE_COHERENT_NUMERIC",
+  "status": "implementation_preparation_dispatched_registration_required",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_2118_bridge_coherent_numeric_plan_v29/reports/TASK_CONTRACT.md",
+    "sha256": "49ca1539a754204249fc0c4e3576acc4b3ab62f002b7ebcd6ae8b4f3e1828c60"
+  },
+  "inputs": [
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2048_bridge_common_representation_decision_v24/reports/DECISION.md",
+      "sha256": "fb396b4f4172e7571ac475dc16e90fdcd3dcb405f84867e177381d7dc0a7e612"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2114_c_bridge_four_definitions_review_v01/reports/INDEPENDENT_FOUR_DEFINITION_REVIEW.md",
+      "sha256": "2f1d0a533392544d9b37e1545a0044f2e373d6825467aaf7f02b816be9072fd0"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2114_c_bridge_four_definitions_review_v01/data/static_definition_audit.json",
+      "sha256": "77a9ca79d4f915a7ff72929237755ef44b72263491fc63d268b581ae7ca92e24"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2048_bridge_rule_precision_v46/data/fixed_handoff.json",
+      "sha256": "30e035cbd3175a176a57d9988683a80f4ca8933e60e922147bf1c1aa6a78c584"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2048_bridge_rule_precision_v46/reports/FULL_RULE_SPEC.md",
+      "sha256": "06aaa9bbdb0254c5a6ec9218d95dc042daa0acc56920cf88cf00d9cf28265609"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2048_bridge_rule_precision_v46/data/evidence_schema.json",
+      "sha256": "9e75ddf918133c4441a51ba1ce35fbea504a2aed848e5a4a368a73bcf79ef1a1"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1852_shield_contract_completion_v40/reports/IMPLEMENTATION_CONTRACT_DRAFT.md",
+      "sha256": "15a50c76f282e0b8dc7963f06c43827e9ccd49da2ec5e05cce9b2d93cbd29d6c"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_1921_shield_finite_execution_plan_v22/reports/TASK_CONTRACT.md",
+      "sha256": "472e6346cb76d84124ab0da44002a39de313ccbc930f977acfc07222644c05e7"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1921_shield_finite_execution_v41/data/final_handoff.json",
+      "sha256": "882fcc94776735bdaaefe7cf855cf125a92cb1e23af47c612a2d51033defbd88"
+    }
+  ],
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48",
+  "numeric_budget": 1,
+  "numeric_used": 0,
+  "numeric_registered": false,
+  "model_budget": 0,
+  "Blender_budget": 0,
+  "render_budget": 0,
+  "prior_B41_used": 1,
+  "prior_budget_reset": false,
+  "next_action": "B freezes K* implementation and code/argv/input/checker/resource request; P reviews before sole numeric execution"
+}

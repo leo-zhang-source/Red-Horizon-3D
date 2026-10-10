@@ -1,0 +1,16 @@
+{
+  "task_id": "C_P04_SHIELD_SOURCE_REVIEW",
+  "status": "read_only_local_feet_supported_continuous_method_conflict",
+  "source_batch": "outputs/art/assets/mantis_lux/2026-10-08_0135_shield_source_probe_v23",
+  "source_handoff_sha256": "b1e4dd1f4033a3d333c0e6fde39540d73a3f3a822ec3e761fdd8521d6f26daa2",
+  "later_design_boundary": "outputs/knowledge/blender_workflow/2026-10-08_0214_shield_partition_boundary_v11/reports/DECISION.md",
+  "audit": "data/audit.json",
+  "report": "reports/SHIELD_SOURCE_REVIEW.md",
+  "programmatic_status": "fixed_raw_geometry_JSON_independently_recomputed",
+  "independent_blender_status": "not_run_read_only_method_review",
+  "visual_status": "not_applicable_no_new_model_or_render",
+  "modeling_attempts_this_batch": 0,
+  "remaining_v20_local_corrections": 1,
+  "accepted_checkpoint": null,
+  "next_step": "B drafts finite local edge and major-face partition read-only; A reviews concrete effect; P freezes new model contract before last correction"
+}

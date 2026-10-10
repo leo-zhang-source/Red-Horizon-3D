@@ -1,0 +1,99 @@
+{
+  "status": "frozen_for_P_workflow_transition",
+  "latest_candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+    "sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+    "validation": "not_run_after_save"
+  },
+  "last_checked_candidate": {
+    "path": "workfiles/candidate_r2.blend",
+    "sha256": "e7eb608ced688434a28653d8b31ced2c21af662bb9e928816a5c64d45d95b1d2",
+    "visual": "failed",
+    "structural_subset": "15 checks passed",
+    "exhaust": "failed 2/18 blocked"
+  },
+  "source_checks": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+      "unchanged": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+      "unchanged": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+      "unchanged": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+      "unchanged": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+      "unchanged": true
+    }
+  ],
+  "files": {
+    "workfiles/candidate_r0.blend": "24dd404a0543ae377d7a36528c1bafefaac82f3c12698e965133057e9b68024e",
+    "workfiles/candidate_r1.blend": "09198cde5fe1ac37e1f94491ed4030da4305681cfa748f1a65af2ad24e21506c",
+    "workfiles/candidate_r2.blend": "e7eb608ced688434a28653d8b31ced2c21af662bb9e928816a5c64d45d95b1d2",
+    "workfiles/candidate_r3.blend": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+    "scripts/build.py": "81f3aabae427c119414847f570913e98da22e4a202ff964a665b3f8cc57e822b",
+    "scripts/build_attempt0.txt": "99748f7fb661be643955525c2122143c0ebd8b580a5aad6110f3f84871ef8d1d",
+    "scripts/build_r0.txt": "a9909da15f0a7a5b0f736c5df9ef1e4f7be829f32ba671383f4992f51f318c42",
+    "scripts/build_r1.txt": "95aab000c4d850499dfc6ab8b10fbc1648cffa4456fd26245d660d346759241a",
+    "scripts/build_r2.txt": "07ddd9d703a355b25fb5d80cfb8cb539c518b31589728e9f8e59e1b6cf55c2e3",
+    "scripts/check.py": "22058886dd24185285239ba66ca5be8c976c5531a380e5d2afc4fe6db508c3b5",
+    "scripts/freeze_handoff.py": "5d1860236dae14eee4967347dd9b8cbceee0a028f79e4887c28ded4ebd0f92aa",
+    "scripts/probe.py": "364d414285a6cf26e2e4210897d6fb0349682bd31c3d04f0d9d51331e841ccb4",
+    "scripts/register_command.py": "f2f61f9c91ff5ca36d15e01cb73fedb48c4f38eddc4a875fa9a7eccda6983e33",
+    "scripts/render.py": "396d4b58d8726a7d19f9957136585eea808670b418f0b377a13c6465689efce5",
+    "scripts/scene_records.py": "8472fd5ac734cbc801cfcb308bb2b9b76b041f69f5dc30dc95d08699b3c6ce44",
+    "scripts/spatial_check.py": "e13679d4bade075f9a1063c8a25fd5c310b53b196e4709e915fb2262ca1f8206",
+    "logs/01_probe.log": "722125ea73137d85ca67fd004a665c0829e4866dae9517f3cc61c046d7fb3c2e",
+    "logs/02_build_r0.log": "3ed841abf4f082df425dc75674d033e72346ccc324ed475cab865728b50ffaa7",
+    "logs/03_render_r0.log": "4950d92da14415d4cc1e909f41db92b1892aa1f5b219ef5b88feae5ac40c1d74",
+    "logs/04_build_r0_fix1.log": "ec0eabeb7b7f2f16600615ec10d0acc141b63c4da272140106c72c8e74dd47d8",
+    "logs/05_render_r0.log": "eb91bd8ac7c342982780e140de99a9fd74dbaedd71e7283b461b0c21fb106726",
+    "logs/06_check_r0.log": "9d9bb29853063a203d5a6705d68c52803abd0b3dade51801e605e8aaac1a99bc",
+    "logs/07_build_r1.log": "5ad8e110c1e4ce984e12b63d83540a687fa6471e46739d15bc2743a6ed0d1a1f",
+    "logs/08_render_r1.log": "1133d2eb6e3670b02e6236fee71c598898d3b7a60f2a07c6849c774ce5bd265e",
+    "logs/09_check_r1.log": "93e3d83ed72bf106044825a548b8b45ee487be1325b4fdf31cbd4a5725ce4ba1",
+    "logs/10_build_r2.log": "b8b32c82072642cbb2fab743d90ea87f8c171d9ac50f012d828613a66ea04838",
+    "logs/11_render_r2.log": "50a272345e98e8e4868c536ff36dfd2741285830a72e783e3128c7e2bdd35743",
+    "logs/12_check_r2.log": "bd47b561684333dd0ffc725236118a3c88a78104b9dd3dbedd42c0535cb0f86d",
+    "logs/13_spatial_r2.log": "37d782990436ab56b3f74b9adeee48ff734d7fd6048faf51b8ce921e952f285f",
+    "logs/14_build_r3.log": "5bb04bd7176d8fdac0401c4dc55026dedf67ef7ef372515499956d623211e12a",
+    "logs/15_freeze_files.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "renders/preview/candidate_r0/core.png": "d90d04bfa9d8de6f2a221838294e9c99b5c29a789663ede6aa6799bb17bf5dd9",
+    "renders/preview/candidate_r0/hero.png": "943e59970f179e03e940a1c897b81d8546bb3b8d5abb7ce7597b0ed2c4ba100c",
+    "renders/preview/candidate_r0/laser.png": "4d9a515f88e69f3da1e2d7cdff84242703696303fc98832f312604a1b80a84aa",
+    "renders/preview/candidate_r0/propulsion.png": "c3b06f36e17b80fded2391e706dffc5f5127bd768c9c69994e93a88ff4f9cc01",
+    "renders/preview/candidate_r0/times_hero.json": "c42af82bad0b3678d4360821567735083aedc1064189d017c2dd10038050bdce",
+    "renders/preview/candidate_r1/core_low.png": "615b9388a83ec32b98a2ecbb81ee5932eed9d7e5b9ced2b098117b4fda15a518",
+    "renders/preview/candidate_r1/fin.png": "0a3aeac5eb02f69f190bfcaa8f8ac512af1c7877fe44b6f7086e3eeb300e27dc",
+    "renders/preview/candidate_r1/hero.png": "4efd14677e0715abbbd8803872274624a0ffb2a7bebfa54894dd9427b3a5a057",
+    "renders/preview/candidate_r1/propulsion.png": "9457dd0f5b141907a6185b98dc07e09561e17d88e582ddd3e74f6a3ca2018d0b",
+    "renders/preview/candidate_r1/times_hero.json": "434af892eb779475089d0f1036c1963e49f136d832c01e5662a00b193086e560",
+    "renders/preview/candidate_r1/top.png": "c6ef5e28764a3878e7983f8daaec101bc4a006483246f002613d4c514d3a5a45",
+    "renders/preview/candidate_r1/turret.png": "f5c0e60d3405b150f1bf221fa9986a386e7c2c05d1c03614e2605b0b519a0a39",
+    "renders/preview/candidate_r2/belly.png": "d7c5547ae72ab8bc1d832056be33db7d9a274763e4c0a989c2adb2f711b4479a",
+    "renders/preview/candidate_r2/core.png": "d6ec7f744238a965669eb0973f1375ad19dc7384d5670a845f4410479b6a764b",
+    "renders/preview/candidate_r2/core_low.png": "43cd4310eb7c4f21fc9c821b47d823efdc484cef949c419b5058f4d69bc9e53e",
+    "renders/preview/candidate_r2/fin.png": "3d8442f282dc02dc94b3cee1c33e085e9766e6cbdc6be12b779bcff95aabeb3b",
+    "renders/preview/candidate_r2/hero.png": "069d6f2bccd2471dae7ac58046ae6bdd0fbdf20b8f05d35bdc21c78039d566d8",
+    "renders/preview/candidate_r2/laser.png": "9471c2c81a5bef1f652e6779d6c461a5e8116a43e611482413e3fda7d2b6d218",
+    "renders/preview/candidate_r2/propulsion.png": "09cc99e2e61e25166e7bad01dd751e3432b7cc63591e4c4ec9437d89bddaca07",
+    "renders/preview/candidate_r2/side.png": "f2f670ec790dba1c8e799a0344fb4b6a181ef0ae138bcc5f93a2b13ef5ba19fd",
+    "renders/preview/candidate_r2/spine.png": "c5359910db60313a30c2f4722690a0cc184bf550cda5fef349e6e1cef3242a3c",
+    "renders/preview/candidate_r2/stern.png": "a600d65ecc79c767d36ba27b6833e811e1780f3a107f80f94547bb04031d253f",
+    "renders/preview/candidate_r2/times_hero.json": "add98160b69fc56312216d3b6e96eb926f410c65717327115eb72804231375b0",
+    "renders/preview/candidate_r2/top.png": "e17a7bb1e45dcd178dd3b9e4582d6bf35ea520830271aa8e734f4103583c52ca",
+    "renders/preview/candidate_r2/turret.png": "50dca72895fd7a65991c027169d1acf80999ec3068f34ca798b219285dbe8d39"
+  },
+  "active_blender_processes": [],
+  "freeze_instruction_source": "A message in B thread: immediate switch to A/P/multi-B; freeze after current command",
+  "P_thread": "01a11a3c-0039-74d2-bbd6-3ea560c215ce",
+  "B_thread": "01a11a29-9f49-7192-bd0a-cb0fe370a73c"
+}

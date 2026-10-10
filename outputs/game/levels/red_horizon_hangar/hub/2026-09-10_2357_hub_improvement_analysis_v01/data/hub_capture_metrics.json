@@ -1,0 +1,276 @@
+{
+  "adapter": "Apple M4 (Apple9) / 4.0",
+  "completed": true,
+  "load_ms": {
+    "instantiate": 13.063,
+    "load_packed_scene": 809.985,
+    "ready_incl_main_tscn_lights_collision_robot": 1597.606
+  },
+  "main_tscn_load_instantiate_ms": 869.586,
+  "main_tscn_mesh_instances_discarded": 2453,
+  "memory_mb": {
+    "buffer": 38.0555725097656,
+    "static": 251.130792617798,
+    "texture": 78.93603515625,
+    "video": 301.09375
+  },
+  "scene": {
+    "convex_shapes": 1,
+    "directional": 1,
+    "label3d": 1,
+    "lights": 18,
+    "lights_with_shadow_now": 3,
+    "mesh_instances": 2546,
+    "mesh_instances_casting_shadow": 2546,
+    "omni": 2,
+    "particles": 1,
+    "spot": 15,
+    "surfaces": 2625,
+    "trimesh_faces": 309332,
+    "trimesh_shapes": 5
+  },
+  "topdown_hidden_meshes": 302,
+  "undrawn_waits": 0,
+  "views": [
+    {
+      "at": [
+        -6.80000019073486,
+        1.70000004768372,
+        0.0
+      ],
+      "id": "01_spawn_forward",
+      "pos": [
+        -6.80000019073486,
+        1.70000004768372,
+        6.59999990463257
+      ],
+      "preset_1": {
+        "cpu_ms": 4.26,
+        "draw_shadow": 7226.0,
+        "draw_visible": 1246.0,
+        "gpu_ms": 0.0,
+        "objects_shadow": 7226.0,
+        "objects_visible": 1246.0,
+        "primitives_shadow": 890178.0,
+        "primitives_visible": 155932.0,
+        "samples": 10
+      },
+      "preset_3": {
+        "cpu_ms": 5.26,
+        "draw_shadow": 10564.5,
+        "draw_visible": 1246.0,
+        "gpu_ms": 0.0,
+        "objects_shadow": 10564.5,
+        "objects_visible": 1246.0,
+        "primitives_shadow": 1312294.0,
+        "primitives_visible": 155932.0,
+        "samples": 10
+      }
+    },
+    {
+      "at": [
+        10.0,
+        1.70000004768372,
+        6.59999990463257
+      ],
+      "id": "02_spawn_right",
+      "pos": [
+        -6.80000019073486,
+        1.70000004768372,
+        6.59999990463257
+      ],
+      "preset_1": {
+        "cpu_ms": 3.44,
+        "draw_shadow": 8137.0,
+        "draw_visible": 1161.0,
+        "gpu_ms": 0.0,
+        "objects_shadow": 8137.0,
+        "objects_visible": 1161.0,
+        "primitives_shadow": 1075792.0,
+        "primitives_visible": 154722.0,
+        "samples": 10
+      },
+      "preset_3": {
+        "cpu_ms": 4.84,
+        "draw_shadow": 10714.7,
+        "draw_visible": 1161.0,
+        "gpu_ms": 0.0,
+        "objects_shadow": 10714.7,
+        "objects_visible": 1161.0,
+        "primitives_shadow": 1445625.6,
+        "primitives_visible": 154722.0,
+        "samples": 10
+      }
+    },
+    {
+      "at": [
+        6.0,
+        3.29999995231628,
+        -3.0
+      ],
+      "id": "05_boarding_spot",
+      "pos": [
+        -5.98999977111816,
+        3.26999998092651,
+        -1.9099999666214
+      ],
+      "preset_1": {
+        "cpu_ms": 3.71,
+        "draw_shadow": 8500.0,
+        "draw_visible": 1106.0,
+        "gpu_ms": 0.0,
+        "objects_shadow": 8500.0,
+        "objects_visible": 1106.0,
+        "primitives_shadow": 1157078.0,
+        "primitives_visible": 153236.0,
+        "samples": 10
+      },
+      "preset_3": {
+        "cpu_ms": 4.69,
+        "draw_shadow": 11102.1,
+        "draw_visible": 1106.0,
+        "gpu_ms": 0.0,
+        "objects_shadow": 11102.1,
+        "objects_visible": 1106.0,
+        "primitives_shadow": 1536866.8,
+        "primitives_visible": 153236.0,
+        "samples": 10
+      }
+    },
+    {
+      "at": [
+        9.0,
+        6.19999980926514,
+        -6.0
+      ],
+      "id": "07_controlroom_console",
+      "pos": [
+        9.0,
+        6.82000017166138,
+        -10.8999996185303
+      ],
+      "preset_1": {
+        "cpu_ms": 3.42,
+        "draw_shadow": 6826.0,
+        "draw_visible": 1574.0,
+        "gpu_ms": 0.0,
+        "objects_shadow": 6826.0,
+        "objects_visible": 1574.0,
+        "primitives_shadow": 875398.0,
+        "primitives_visible": 202322.0,
+        "samples": 10
+      },
+      "preset_3": {
+        "cpu_ms": 5.28,
+        "draw_shadow": 9999.3,
+        "draw_visible": 1574.0,
+        "gpu_ms": 0.0,
+        "objects_shadow": 9999.3,
+        "objects_visible": 1574.0,
+        "primitives_shadow": 1308213.4,
+        "primitives_visible": 202322.0,
+        "samples": 10
+      }
+    },
+    {
+      "at": [
+        0.0,
+        3.0,
+        60.0
+      ],
+      "id": "10_door_vista",
+      "pos": [
+        0.0,
+        1.70000004768372,
+        16.0
+      ],
+      "preset_1": {
+        "cpu_ms": 1.09,
+        "draw_shadow": 1388.0,
+        "draw_visible": 428.0,
+        "gpu_ms": 0.0,
+        "objects_shadow": 1388.0,
+        "objects_visible": 428.0,
+        "primitives_shadow": 144138.0,
+        "primitives_visible": 44444.0,
+        "samples": 10
+      },
+      "preset_3": {
+        "cpu_ms": 2.11,
+        "draw_shadow": 2466.3,
+        "draw_visible": 428.0,
+        "gpu_ms": 0.0,
+        "objects_shadow": 2466.3,
+        "objects_visible": 428.0,
+        "primitives_shadow": 274455.4,
+        "primitives_visible": 44444.0,
+        "samples": 10
+      }
+    },
+    {
+      "at": [
+        0.0,
+        3.0,
+        -10.0
+      ],
+      "id": "11_return_from_door",
+      "pos": [
+        0.0,
+        1.70000004768372,
+        27.0
+      ]
+    },
+    {
+      "at": [
+        -13.0,
+        1.5,
+        -24.0
+      ],
+      "id": "12_stores_corner",
+      "pos": [
+        -7.0,
+        1.70000004768372,
+        -14.0
+      ]
+    },
+    {
+      "at": [
+        -2.0,
+        1.0,
+        -8.0
+      ],
+      "id": "13_overview_high",
+      "pos": [
+        15.0,
+        11.0,
+        24.0
+      ],
+      "preset_1": {
+        "cpu_ms": 5.58,
+        "draw_shadow": 13024.0,
+        "draw_visible": 2036.0,
+        "gpu_ms": 0.0,
+        "objects_shadow": 13024.0,
+        "objects_visible": 2036.0,
+        "primitives_shadow": 1566431.0,
+        "primitives_visible": 246463.0,
+        "samples": 10
+      },
+      "preset_3": {
+        "cpu_ms": 8.06,
+        "draw_shadow": 17757.0,
+        "draw_visible": 2036.0,
+        "gpu_ms": 0.0,
+        "objects_shadow": 17757.0,
+        "objects_visible": 2036.0,
+        "primitives_shadow": 2135171.0,
+        "primitives_visible": 246463.0,
+        "samples": 10
+      }
+    }
+  ],
+  "window_px": [
+    1280,
+    720
+  ]
+}

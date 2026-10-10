@@ -1,0 +1,668 @@
+{
+  "source": "outputs/art/assets/mantis_lux/2026-10-05_2004_alien_decks_v03/models/checkpoints/mantis_lux_v03_review.blend",
+  "sha256": "525919bea994529babbf0fc84db4b0798f993985eb7ab19f33b1019dc6ff8b2d",
+  "views": [
+    {
+      "screen": "Animation",
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0,
+      "distance": 14.988801002502441,
+      "overlay": false,
+      "extras": false
+    },
+    {
+      "screen": "Animation",
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0,
+      "distance": 14.988801002502441,
+      "overlay": true,
+      "extras": true
+    },
+    {
+      "screen": "Geometry Nodes",
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0,
+      "distance": 18.11529541015625,
+      "overlay": true,
+      "extras": true
+    },
+    {
+      "screen": "Layout",
+      "clip_start": 0.009999999776482582,
+      "clip_end": 15000.0,
+      "distance": 1800.0,
+      "overlay": true,
+      "extras": true
+    },
+    {
+      "screen": "Modeling",
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0,
+      "distance": 17.986562728881836,
+      "overlay": true,
+      "extras": true
+    },
+    {
+      "screen": "Scripting",
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0,
+      "distance": 17.986562728881836,
+      "overlay": true,
+      "extras": true
+    },
+    {
+      "screen": "Sculpting",
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0,
+      "distance": 7.239797592163086,
+      "overlay": true,
+      "extras": true
+    },
+    {
+      "screen": "Shading",
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0,
+      "distance": 17.986562728881836,
+      "overlay": true,
+      "extras": true
+    },
+    {
+      "screen": "Texture Paint",
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0,
+      "distance": 12.490668296813965,
+      "overlay": true,
+      "extras": true
+    },
+    {
+      "screen": "UV Editing",
+      "clip_start": 0.009999999776482582,
+      "clip_end": 1000.0,
+      "distance": 14.988801002502441,
+      "overlay": true,
+      "extras": true
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Key",
+      "type": "LIGHT"
+    },
+    {
+      "name": "Rim",
+      "type": "LIGHT"
+    },
+    {
+      "name": "V03 light archive",
+      "type": "LIGHT"
+    },
+    {
+      "name": "V03 light atrium",
+      "type": "LIGHT"
+    },
+    {
+      "name": "V03 light cargo",
+      "type": "LIGHT"
+    },
+    {
+      "name": "V03 light coolant",
+      "type": "LIGHT"
+    },
+    {
+      "name": "V03 light core",
+      "type": "LIGHT"
+    },
+    {
+      "name": "V03_architecture",
+      "type": "CAMERA"
+    },
+    {
+      "name": "V03_atrium",
+      "type": "CAMERA"
+    },
+    {
+      "name": "V03_core_access",
+      "type": "CAMERA"
+    },
+    {
+      "name": "V03_engineering",
+      "type": "CAMERA"
+    },
+    {
+      "name": "V03_exterior",
+      "type": "CAMERA"
+    },
+    {
+      "name": "V03_lower",
+      "type": "CAMERA"
+    },
+    {
+      "name": "V03_main",
+      "type": "CAMERA"
+    },
+    {
+      "name": "V03_section",
+      "type": "CAMERA"
+    },
+    {
+      "name": "V03_stairs_eye",
+      "type": "CAMERA"
+    },
+    {
+      "name": "V03_upper",
+      "type": "CAMERA"
+    }
+  ],
+  "hull": [
+    {
+      "name": "armor.0.00",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        37.828311920166016,
+        233.5718994140625,
+        26.189369201660156
+      ],
+      "verts": 4,
+      "modifiers": [
+        [
+          "SOLIDIFY",
+          3.0
+        ]
+      ]
+    },
+    {
+      "name": "armor.0.02",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        62.61125183105469,
+        224.80197143554688,
+        26.128520965576172
+      ],
+      "verts": 4,
+      "modifiers": [
+        [
+          "SOLIDIFY",
+          3.0
+        ]
+      ]
+    },
+    {
+      "name": "armor.0.04",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        119.5997085571289,
+        146.2638397216797,
+        26.2305908203125
+      ],
+      "verts": 4,
+      "modifiers": [
+        [
+          "SOLIDIFY",
+          3.0
+        ]
+      ]
+    },
+    {
+      "name": "armor.0.06",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        214.66575622558594,
+        128.49240112304688,
+        26.22821044921875
+      ],
+      "verts": 4,
+      "modifiers": [
+        [
+          "SOLIDIFY",
+          3.0
+        ]
+      ]
+    },
+    {
+      "name": "armor.0.08",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        310.520751953125,
+        187.88119506835938,
+        26.251453399658203
+      ],
+      "verts": 4,
+      "modifiers": [
+        [
+          "SOLIDIFY",
+          3.0
+        ]
+      ]
+    },
+    {
+      "name": "armor.0.10",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        319.39019775390625,
+        193.01565551757812,
+        26.260746002197266
+      ],
+      "verts": 4,
+      "modifiers": [
+        [
+          "SOLIDIFY",
+          3.0
+        ]
+      ]
+    },
+    {
+      "name": "armor.0.12",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        317.9978332519531,
+        182.13528442382812,
+        26.222625732421875
+      ],
+      "verts": 4,
+      "modifiers": [
+        [
+          "SOLIDIFY",
+          3.0
+        ]
+      ]
+    },
+    {
+      "name": "armor.0.14",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        294.8694763183594,
+        84.21878051757812,
+        26.19546890258789
+      ],
+      "verts": 4,
+      "modifiers": [
+        [
+          "SOLIDIFY",
+          3.0
+        ]
+      ]
+    },
+    {
+      "name": "armor.0.16",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        222.1208038330078,
+        146.80812072753906,
+        26.28687286376953
+      ],
+      "verts": 4,
+      "modifiers": [
+        [
+          "SOLIDIFY",
+          3.0
+        ]
+      ]
+    },
+    {
+      "name": "armor.0.18",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        137.7351531982422,
+        193.54791259765625,
+        26.289230346679688
+      ],
+      "verts": 4,
+      "modifiers": [
+        [
+          "SOLIDIFY",
+          3.0
+        ]
+      ]
+    },
+    {
+      "name": "armor.0.20",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        91.88822937011719,
+        185.7355499267578,
+        26.296634674072266
+      ],
+      "verts": 4,
+      "modifiers": [
+        [
+          "SOLIDIFY",
+          3.0
+        ]
+      ]
+    },
+    {
+      "name": "armor.0.22",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        66.98265075683594,
+        176.50924682617188,
+        26.30211639404297
+      ],
+      "verts": 4,
+      "modifiers": [
+        [
+          "SOLIDIFY",
+          3.0
+        ]
+      ]
+    },
+    {
+      "name": "armor.0.24",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        66.98265075683594,
+        176.50924682617188,
+        26.30211639404297
+      ],
+      "verts": 4,
+      "modifiers": [
+        [
+          "SOLIDIFY",
+          3.0
+        ]
+      ]
+    },
+    {
+      "name": "armor.0.26",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        91.88822937011719,
+        185.7355499267578,
+        26.296634674072266
+      ],
+      "verts": 4,
+      "modifiers": [
+        [
+          "SOLIDIFY",
+          3.0
+        ]
+      ]
+    },
+    {
+      "name": "armor.0.28",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        137.7351531982422,
+        193.54791259765625,
+        26.289230346679688
+      ],
+      "verts": 4,
+      "modifiers": [
+        [
+          "SOLIDIFY",
+          3.0
+        ]
+      ]
+    },
+    {
+      "name": "armor.0.30",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        222.1208038330078,
+        146.80812072753906,
+        26.28687286376953
+      ],
+      "verts": 4,
+      "modifiers": [
+        [
+          "SOLIDIFY",
+          3.0
+        ]
+      ]
+    },
+    {
+      "name": "armor.0.32",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        294.8694763183594,
+        84.21878051757812,
+        26.19546890258789
+      ],
+      "verts": 4,
+      "modifiers": [
+        [
+          "SOLIDIFY",
+          3.0
+        ]
+      ]
+    },
+    {
+      "name": "armor.0.34",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        317.9978332519531,
+        182.13528442382812,
+        26.222625732421875
+      ],
+      "verts": 4,
+      "modifiers": [
+        [
+          "SOLIDIFY",
+          3.0
+        ]
+      ]
+    },
+    {
+      "name": "armor.0.36",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        319.39019775390625,
+        193.01565551757812,
+        26.260746002197266
+      ],
+      "verts": 4,
+      "modifiers": [
+        [
+          "SOLIDIFY",
+          3.0
+        ]
+      ]
+    },
+    {
+      "name": "armor.0.38",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        310.520751953125,
+        187.88119506835938,
+        26.251453399658203
+      ],
+      "verts": 4,
+      "modifiers": [
+        [
+          "SOLIDIFY",
+          3.0
+        ]
+      ]
+    },
+    {
+      "name": "armor.0.40",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        214.66575622558594,
+        128.49240112304688,
+        26.22821044921875
+      ],
+      "verts": 4,
+      "modifiers": [
+        [
+          "SOLIDIFY",
+          3.0
+        ]
+      ]
+    },
+    {
+      "name": "armor.0.42",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        119.5997085571289,
+        146.2638397216797,
+        26.2305908203125
+      ],
+      "verts": 4,
+      "modifiers": [
+        [
+          "SOLIDIFY",
+          3.0
+        ]
+      ]
+    },
+    {
+      "name": "armor.0.44",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        62.61125183105469,
+        224.80197143554688,
+        26.128520965576172
+      ],
+      "verts": 4,
+      "modifiers": [
+        [
+          "SOLIDIFY",
+          3.0
+        ]
+      ]
+    },
+    {
+      "name": "armor.0.46",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        37.828311920166016,
+        233.5718994140625,
+        26.189369201660156
+      ],
+      "verts": 4,
+      "modifiers": [
+        [
+          "SOLIDIFY",
+          3.0
+        ]
+      ]
+    },
+    {
+      "name": "hull.lower",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        2610.0,
+        1800.0,
+        132.0
+      ],
+      "verts": 3830,
+      "modifiers": []
+    },
+    {
+      "name": "hull.upper",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dims": [
+        2610.0,
+        1800.0,
+        211.5
+      ],
+      "verts": 3827,
+      "modifiers": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "task_id": "P38_C_AUDIT_CARRIER06",
+  "owner_thread_id": "01a119ef-aef0-74e0-8cdd-26096f530faa",
+  "hard_stop_at": "2026-10-09T01:53:48-07:00",
+  "outer_argv": [
+    "python3",
+    "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/scripts/trial_supervisor.py",
+    "--request",
+    "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/data/request_all_checks.json"
+  ],
+  "worker_argv": [
+    "python3",
+    "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/scripts/run_all_checks.py"
+  ],
+  "inner_log": "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/logs/10_audit_worker.log",
+  "started_marker": "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/data/audit_started.json",
+  "result_path": "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/data/audit_supervisor_result.json",
+  "max_seconds": 120,
+  "rss_cap_bytes": 3221225472,
+  "candidate_attempt": null,
+  "inputs": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/data/actual_scene.json",
+      "sha256": "68968cad2fd11b23f9dc5d2246558ddd5586ce82cb8686ab2fe289e2b3055929"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/scripts/run_all_checks.py",
+      "sha256": "a7472032766a570c08eb317979a9b91519f1034ab2455066573b0bd22e7f174f"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/scripts/audit_structure.py",
+      "sha256": "b25caaa9ece64da14c13bee7f9ab8113278401cc24e19d23df0aea3df21de54e"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/scripts/audit_contact.py",
+      "sha256": "e61b1d6c4a359db95d1f70b15f66de028460e9dd3154bf127d76c251455c1a0c"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/scripts/audit_pairs.py",
+      "sha256": "fd6dcdb5c06638c861462d8f8ffc08bf34cc755376e81609de7e831b65470fc4"
+    }
+  ]
+}

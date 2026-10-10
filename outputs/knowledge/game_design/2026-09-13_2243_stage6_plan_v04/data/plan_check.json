@@ -1,0 +1,20 @@
+{
+  "unchanged_inputs": [
+    "docs/HANGAR_INTRO_PROGRESS.md",
+    "outputs/knowledge/game_design/2026-09-13_2222_frontal_combat_v02/reports/design_advice.md",
+    "outputs/knowledge/game_design/2026-09-13_2225_read_dodge_aim_v03/reports/design_advice.md",
+    "godot_project/project.godot",
+    "godot_project/main.tscn",
+    "godot_project/player/player.gd",
+    "godot_project/场景/机库开场3D/hangar_intro_3d.tscn",
+    "godot_project/场景/机库开场3D/hangar_intro_3d.gd",
+    "godot_project/场景/机库开场3D/free_flight_3d.gd",
+    "godot_project/场景/机库开场3D/flight_chase_3d.gd"
+  ],
+  "intentional_instruction_edit": "Added pointer to plan only",
+  "milestones": 6,
+  "milestones_status": "all pending",
+  "acceptance_items": 10,
+  "game_runtime_tested": false,
+  "scope": "Planning document verification only"
+}

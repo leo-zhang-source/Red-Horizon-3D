@@ -1,0 +1,36 @@
+{
+  "status": "static_metadata_checks_passed",
+  "fixed_input_hashes_checked": 106,
+  "input_mismatches": 0,
+  "required_reports": [
+    "SPEC.md",
+    "PLAN.md",
+    "IMPLEMENTATION_CONTRACT_DRAFT.md",
+    "C_RESPONSE.md",
+    "EVIDENCE_SCHEMA_DRAFT.md"
+  ],
+  "schema_tables": 22,
+  "json_parsed": [
+    "dispatch.json",
+    "evidence_schema_draft.json",
+    "inputs.json",
+    "reference_manifest.json",
+    "saved_contract_facts.json",
+    "state.json"
+  ],
+  "script_imports": [
+    "ast",
+    "collections",
+    "hashlib",
+    "json",
+    "pathlib",
+    "sys"
+  ],
+  "new_geometry_execution": false,
+  "numeric_executions": 0,
+  "model_executions": 0,
+  "rules_activated": false,
+  "C_review": "pending",
+  "A_decision": "pending",
+  "limits": "Only static metadata and syntactic consistency checked; technical correctness and feasibility are not proven."
+}

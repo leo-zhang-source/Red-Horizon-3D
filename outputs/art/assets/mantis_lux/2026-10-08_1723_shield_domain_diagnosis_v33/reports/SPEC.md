@@ -1,0 +1,8 @@
+# B33有限冻结事件追踪
+B_SURFACE按P14_SHIELD_DOMAIN_DIAGNOSIS，P14合同cbb38324e9e6088187ecde6788078dc6ad656d894354456ac5509d30452be032及A_DIRECTION_RECEIVED执行。A0256/B26/B27v3设计/源/12脚/外缘/桥域保持，B30所有原件只读。只追踪root唯一失败节点(572.4270629882812,-155.94488525390625)及原0.07573994237563397m高度差，不推进其他局部。
+
+脚本从冻结compile_mesh.py复制到共享节点一致性检查为止，保留分区、量化、polygonize、代表点、covers/max或nearest、densify、earclip、node收集与前置float32误差断言。补cell序号+完整多边形WKB哈希、代表点/源分支、raw/批准域覆盖和距离、incident边及输入linework前后状态。保留原0.0001m断言：实际触发后写证据并捕获停止，退出0仅表示预期失败事件取证完成。事件或先前步骤不同则失败停止交P，无第二次执行。
+
+唯一运行标记exclusive-create execution_started.json防止静默重跑。文件哈希执行前后核对。图边来源分别给精确重叠长度与1.5grid邻近候选，后者不宣称唯一来源证明。只输出诊断JSON/日志，不构造最终网格数据、不执行Blender、不写compiled mesh/candidate、不调用替代算法。原脚本中定义但未调用的mesh写入辅助函数不执行，脚本在首个root失败断言处终止。
+
+随后只根据实际轨迹提出一种替代方法、完整全域验证计划和2D证据图；C独立复核，P携具体证据/有限预算交A。该合同不执行替代生产算法，模型预算始终0。

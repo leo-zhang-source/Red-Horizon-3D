@@ -1,0 +1,9 @@
+{
+  "run_id": "2026-10-08_2251_c_b53_evidence_protocol_review_v01",
+  "title": "C independent review of B53 evidence representation and supervisor protocol",
+  "status": "complete",
+  "version": "v01",
+  "source_runs": ["2026-10-08_2233_evidence_protocol_proposal_v53", "2026-10-08_2233_evidence_protocol_revision_plan_v34", "2026-10-08_2221_c_b48_r2_resource_stop_review_v01"],
+  "primary_outputs": ["reports/B53_PROTOCOL_REVIEW.md", "data/static_audit.json", "data/literal_counterexamples.json", "data/assessment.json"],
+  "tags": ["mantis_lux", "C", "B53", "P34", "evidence_protocol", "static_review", "readonly"]
+}

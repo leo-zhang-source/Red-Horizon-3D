@@ -1,0 +1,20 @@
+{
+  "title": "A认可B52低肩方向及一次源资格/面积数值核验",
+  "status": "completed",
+  "version": "v27",
+  "source_runs": [
+    "2026-10-08_2223_integrated_support_proposal_v52",
+    "2026-10-08_2244_c_b52_integrated_support_static_review_v01"
+  ],
+  "primary_outputs": [
+    "reports/DECISION.md",
+    "data/inputs.json",
+    "data/state.json"
+  ],
+  "tags": [
+    "blender_workflow",
+    "mantis_lux",
+    "A_design_direction",
+    "numeric_gate_only"
+  ]
+}

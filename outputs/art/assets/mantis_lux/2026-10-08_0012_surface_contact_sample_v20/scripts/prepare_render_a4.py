@@ -1,0 +1,5 @@
+from pathlib import Path
+import sys,json,hashlib,ast
+ROOT=next(p for p in Path(__file__).resolve().parents if (p/'AGENTS.md').exists());RUN=Path(__file__).resolve().parent.parent
+sys.dont_write_bytecode=True;sys.path.insert(0,str(ROOT));from tools.blender_workflow_guard import command_hash
+ref=lambda p:{'path':str(p.relative_to(ROOT)),'sha256':hashlib.sha256(p.read_bytes()).hexdigest()};r=json.loads((RUN/'data/build_registration_a4.json').read_text());script=RUN/'scripts/render_sample.py';ast.parse(script.read_text());cand=RUN/'workfiles/candidate_a4.blend';cmd=['/Applications/Blender.app/Contents/MacOS/Blender','-b',str(cand.relative_to(ROOT)),'--python-exit-code','1','--python',str(script.relative_to(ROOT))];t=r['task'];t.update(operation='render',writes_model=False);t['inputs']=[ref(script),ref(cand)];t['commands_sha256']=[command_hash(cmd)];out={'task_id':'B20_RENDER_SAMPLE_A4','task':t,'argv':cmd,'log':str((RUN/'logs/19_render_a4.log').relative_to(ROOT))};(RUN/'data/render_registration_a4.json').write_text(json.dumps(out,indent=2));print(ref(RUN/'data/render_registration_a4.json'))

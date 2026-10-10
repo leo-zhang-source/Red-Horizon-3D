@@ -1,0 +1,22 @@
+{
+  "exit_code": 0,
+  "resource_stop": null,
+  "exception": null,
+  "cleanup": [],
+  "seconds": 12.742854040989187,
+  "sampled_peak_process_group_RSS_bytes": 269910016,
+  "RSS_samples": 46,
+  "interval_seconds": 0.25,
+  "qualification_passed": true,
+  "worker_status": "neutral_surface_preflight_pass",
+  "worker_finished": {
+    "seconds_including_audit_and_result_write": 12.223228042013943,
+    "worker_limit_seconds": 270,
+    "within_deadline": true,
+    "qualification_passed": true,
+    "authoritative_final_worker_status": true
+  },
+  "inputs_unchanged": true,
+  "retry": false,
+  "Blender_runs": 0
+}

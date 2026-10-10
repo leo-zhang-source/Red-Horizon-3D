@@ -1,0 +1,1581 @@
+--- main.tscn
++++ ported/main.tscn
+@@ -1,29 +1,29 @@
+-[gd_scene format=3 uid="uid://bixtlsp4dls3q"]
+-
+-[ext_resource type="PackedScene" uid="uid://c3plvlettxra3" path="res://玩家/player.tscn" id="1_player"]
+-[ext_resource type="Script" uid="uid://c7vxveq2ko702" path="res://场景/background.gd" id="3_bg"]
+-[ext_resource type="Texture2D" uid="uid://bqfm7e1s0taq0" path="res://场景/art/场景背景下.png" id="4_bgtop"]
+-[ext_resource type="Texture2D" uid="uid://835gn8oogief" path="res://场景/art/场景背景上.png" id="6_bgbot"]
+-[ext_resource type="PackedScene" uid="uid://xo1klreqsu2e" path="res://敌人/dust skimmer/enemy.tscn" id="7_enemy"]
+-[ext_resource type="Script" uid="uid://drd2fadv0us1e" path="res://系统/wave_spawner.gd" id="8_wave"]
+-[ext_resource type="Script" uid="uid://bmfleu25w8sbt" path="res://界面/shield_pip.gd" id="9_shield"]
+-[ext_resource type="Script" uid="uid://dylcvr7bxmhqs" path="res://界面/hud.gd" id="10_hud"]
+-[ext_resource type="Script" uid="uid://bwbvm3cejhk3" path="res://界面/game_over.gd" id="11_go"]
+-[ext_resource type="Script" uid="uid://xxa80trugu1c" path="res://系统/camera_shake.gd" id="12_cam"]
+-[ext_resource type="Script" uid="uid://cplwmmavcglm6" path="res://界面/pause.gd" id="15_pause"]
+-[ext_resource type="PackedScene" uid="uid://bbhtfuir2acuw" path="res://敌人/side reaper/side_reaper.tscn" id="16_reaper"]
+-[ext_resource type="PackedScene" uid="uid://blb0300o5yikw" path="res://敌人/mech arm/mech_arm.tscn" id="17_arm"]
+-[ext_resource type="PackedScene" uid="uid://bae10jky4ubsl" path="res://Mantis-Lux母舰/mantis_lux.tscn" id="18_boss"]
+-[ext_resource type="Script" uid="uid://csgc1g0ch0gj" path="res://界面/start_screen.gd" id="19_start"]
+-[ext_resource type="Texture2D" uid="uid://duab62qhdsj6h" path="res://界面/art/标题.png" id="20_title"]
+-[ext_resource type="FontFile" uid="uid://dltbhso1dq4sl" path="res://界面/fonts/分数字体.fnt" id="21_scorefont"]
+-[ext_resource type="FontFile" uid="uid://dr5arval66lmd" path="res://界面/fonts/fusion-pixel-12px-proportional-zh_hans.ttf" id="22_pixfont"]
+-[ext_resource type="Script" uid="uid://cb31vpm8lrejk" path="res://界面/victory.gd" id="23_vic"]
+-[ext_resource type="AudioStream" uid="uid://cgdobwi1rieaj" path="res://界面/sound/界面铃声.mp3" id="24_ding"]
+-[ext_resource type="AudioStream" uid="uid://bq3ou0u3hgn4c" path="res://界面/sound/界面印章声.mp3" id="25_stamp"]
+-[ext_resource type="AudioStream" uid="uid://cvuylodyju8ac" path="res://音乐/Skylark - Dancing Colours [ctI87ykv9UI].mp3" id="27_bgm"]
+-[ext_resource type="Texture2D" uid="uid://beyg20oehqnv7" path="res://界面/art/界面开关关.png" id="sw_off"]
+-[ext_resource type="Texture2D" uid="uid://cncq8jmwh3kbl" path="res://界面/art/界面开关开.png" id="sw_on"]
++[gd_scene format=3]
++
++[ext_resource type="PackedScene" path="res://战斗/传统弹幕/legacy/玩家/player.tscn" id="1_player"]
++[ext_resource type="Script" path="res://战斗/传统弹幕/legacy/场景/background.gd" id="3_bg"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/场景/art/场景背景下.png" id="4_bgtop"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/场景/art/场景背景上.png" id="6_bgbot"]
++[ext_resource type="PackedScene" path="res://战斗/传统弹幕/legacy/敌人/dust skimmer/enemy.tscn" id="7_enemy"]
++[ext_resource type="Script" path="res://战斗/传统弹幕/legacy/系统/wave_spawner.gd" id="8_wave"]
++[ext_resource type="Script" path="res://战斗/传统弹幕/legacy/界面/shield_pip.gd" id="9_shield"]
++[ext_resource type="Script" path="res://战斗/传统弹幕/legacy/界面/hud.gd" id="10_hud"]
++[ext_resource type="Script" path="res://战斗/传统弹幕/legacy/界面/game_over.gd" id="11_go"]
++[ext_resource type="Script" path="res://战斗/传统弹幕/legacy/系统/camera_shake.gd" id="12_cam"]
++[ext_resource type="Script" path="res://战斗/传统弹幕/legacy/界面/pause.gd" id="15_pause"]
++[ext_resource type="PackedScene" path="res://战斗/传统弹幕/legacy/敌人/side reaper/side_reaper.tscn" id="16_reaper"]
++[ext_resource type="PackedScene" path="res://战斗/传统弹幕/legacy/敌人/mech arm/mech_arm.tscn" id="17_arm"]
++[ext_resource type="PackedScene" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/mantis_lux.tscn" id="18_boss"]
++[ext_resource type="Script" path="res://战斗/传统弹幕/legacy/界面/start_screen.gd" id="19_start"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/界面/art/标题.png" id="20_title"]
++[ext_resource type="FontFile" path="res://战斗/传统弹幕/legacy/界面/fonts/分数字体.fnt" id="21_scorefont"]
++[ext_resource type="FontFile" path="res://战斗/传统弹幕/legacy/界面/fonts/fusion-pixel-12px-proportional-zh_hans.ttf" id="22_pixfont"]
++[ext_resource type="Script" path="res://战斗/传统弹幕/legacy/界面/victory.gd" id="23_vic"]
++[ext_resource type="AudioStream" path="res://战斗/传统弹幕/legacy/界面/sound/界面铃声.mp3" id="24_ding"]
++[ext_resource type="AudioStream" path="res://战斗/传统弹幕/legacy/界面/sound/界面印章声.mp3" id="25_stamp"]
++[ext_resource type="AudioStream" path="res://战斗/传统弹幕/legacy/音乐/Skylark - Dancing Colours [ctI87ykv9UI].mp3" id="27_bgm"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/界面/art/界面开关关.png" id="sw_off"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/界面/art/界面开关开.png" id="sw_on"]
+ 
+ [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rank"]
+ bg_color = Color(0, 0, 0, 0)
+--- 界面/victory.gd
++++ ported/界面/victory.gd
+@@ -24,7 +24,7 @@
+ var _hint_blink := false                # 演出收尾后，提示语开始呼吸闪烁
+ var _blink_t := 0.0
+ 
+-const RECORD_PATH := "user://records.cfg"   # 历史最高分存档文件（和音量设置同款机制）
++const RECORD_PATH := "user://classic_shmup/records.cfg"   # 历史最高分存档文件（和音量设置同款机制）
+ var _best_score := 0                        # 读出来的历史最高分
+ 
+ func _ready():
+@@ -35,29 +35,29 @@
+ # Boss 死亡瞬间由 boss.gd 调用：立刻停表（用时只算到击杀那一刻），
+ # 然后按时间线推进：爆炸演出 → 飞机谢幕冲出屏幕 → 结算页推近登场
+ func boss_defeated():
+-	var hud = get_tree().get_first_node_in_group("hud")
++	var hud = get_session().get_first_node_in_group("hud")
+ 	if hud:
+ 		hud.stop_timer()
+ 	# 等爆炸转入"碎片飞散"阶段，让玩家飞机开始谢幕冲刺
+ 	# （第二个参数 false = 游戏暂停时计时器也暂停，免得 ESC 暂停期间结算页硬闯进来）
+-	await get_tree().create_timer(finale_delay, false).timeout
+-	var player = get_tree().get_first_node_in_group("player")
++	await get_session().create_timer(finale_delay, false).timeout
++	var player = get_session().get_first_node_in_group("player")
+ 	if player and player.has_method("start_finale"):
+ 		player.start_finale()
+ 	# 再等到爆炸演出彻底放完，亮结算页
+-	await get_tree().create_timer(max(show_delay - finale_delay, 0.1), false).timeout
++	await get_session().create_timer(max(show_delay - finale_delay, 0.1), false).timeout
+ 	_show_victory()
+ 
+ func _show_victory():
+ 	if visible:
+ 		return
+ 	# 保险：如果玩家在爆炸演出那几秒被流弹打死了，按"任务失败"算，结算页不再出来
+-	var go = get_tree().get_first_node_in_group("game_over")
++	var go = get_session().get_first_node_in_group("game_over")
+ 	if go and go.visible:
+ 		return
+ 	var kill_score := 0
+ 	var seconds := 0.0
+-	var hud = get_tree().get_first_node_in_group("hud")
++	var hud = get_session().get_first_node_in_group("hud")
+ 	if hud:
+ 		hud.snap_score()              # 分数立刻定格（含 Boss 的击杀分），保证显示和结算一致
+ 		kill_score = hud.get_score()
+@@ -66,9 +66,10 @@
+ 	var time_points := int(round((time_par_seconds - seconds) * time_points_per_sec))
+ 	var final_score := kill_score + time_points
+ 	# —— 无伤判定 + 历史最高分判定 ——
+-	var player = get_tree().get_first_node_in_group("player")
+-	var perfect: bool = player != null and player.has_method("took_no_damage") and player.took_no_damage()
++	var player = get_session().get_first_node_in_group("player")
++	var perfect: bool = not get_session().diagnostic and player != null and player.has_method("took_no_damage") and player.took_no_damage()
+ 	var record_broken := _update_record(final_score)
++	get_session().complete("victory", {"kill_score": kill_score, "time_points": time_points, "score": final_score, "elapsed_seconds": seconds, "rank": _rank_of(final_score), "perfect": perfect})
+ 
+ 	# —— 把数字填进各行 ——
+ 	var stats := $Center/VBox/Body/Stats
+@@ -80,7 +81,9 @@
+ 	rank_col.get_node("RankCircle/Rank").text = _rank_of(final_score)
+ 	rank_col.get_node("Perfect").visible = perfect              # 没无伤就整行不占位
+ 	var high := $Center/VBox/HighScore
+-	if record_broken:
++	if get_session().diagnostic:
++		high.text = "测试局 · 不记最高分"
++	elif record_broken:
+ 		high.text = "新纪录！"
+ 		high.add_theme_color_override("font_color", Color(1, 0.85, 0.3))   # 破纪录用金色
+ 	else:
+@@ -96,36 +99,41 @@
+ 		c.modulate.a = 0.0
+ 
+ 	visible = true
+-	get_tree().paused = true          # 冻住全场（我是 PROCESS_MODE_ALWAYS，动画照常播）
++	get_session().paused = true          # 冻住全场（我是 PROCESS_MODE_ALWAYS，动画照常播）
+ 	# —— 标题推近：整页从 0.2 倍放大到原大 + 黑幕渐深（和"任务失败"同款动作，但不带慢动作）——
+ 	$Center.pivot_offset = $Center.size / 2.0   # 以屏幕中心为缩放支点
+ 	$Center.scale = Vector2(0.2, 0.2)
+ 	$Bg.modulate.a = 0.0
+-	var tw := create_tween()
++	var tw: Tween = get_session().scoped_tween(self)
+ 	tw.set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_QUAD)   # 缓出：开头快、收尾柔
+ 	tw.tween_property($Center, "scale", Vector2.ONE, push_duration)
+ 	tw.parallel().tween_property($Bg, "modulate:a", 1.0, push_duration)
+-	await tw.finished
++	var wait_tw = get_session().wait_tween(tw)
++	tw = null
++	await wait_tw.timeout
+ 
+ 	# —— 结算清单逐行弹出（街机式：一行一拍）——
+ 	for row in [stats.get_node("KillRow"), stats.get_node("TimeRow"), stats.get_node("BonusRow")]:
+ 		_pop(row)
+-		await get_tree().create_timer(row_interval).timeout
++		await get_session().create_timer(row_interval).timeout
+ 	# 分隔线和"最终得分"行一起亮出（同一瞬间，只响一声），然后数字从 0 滚到位
+ 	_pop(stats.get_node("Divider"), false)
+ 	_pop(stats.get_node("FinalRow"))
+-	var roll := create_tween()
++	var roll: Tween = get_session().scoped_tween(self)
+ 	roll.tween_method(_set_final_text, 0.0, float(final_score), final_roll_duration)
+-	await roll.finished
++	var wait_roll = get_session().wait_tween(roll)
++	roll = null
++	await wait_roll.timeout
+ 	# 评级章"砸"下来（带 PERFECT）→ 新纪录/历史最高 → 操作提示，依次亮出
+ 	await _stamp(rank_col)
+-	await get_tree().create_timer(row_interval).timeout
++	await get_session().create_timer(row_interval).timeout
+ 	_pop(high, false)                # 历史最高/新纪录：安静出现，不响
+ 	_pop($Center/VBox/Hint, false)   # 提示语同样安静
+-	await get_tree().create_timer(pop_duration).timeout
++	await get_session().create_timer(pop_duration).timeout
+ 	_hint_blink = true   # 提示语开始呼吸闪烁，告诉玩家"可以按空格了"
+ 
+ func _process(delta):
++	delta *= get_session().time_scale
+ 	# 演出收尾后让"按 空格 再来一局"呼吸闪烁（和标题页的提示同款）
+ 	if _hint_blink:
+ 		_blink_t += delta
+@@ -136,32 +144,36 @@
+ func _pop(c: CanvasItem, ding := true) -> void:
+ 	if ding:
+ 		$Ding.play()
+-	var tw := create_tween()
++	var tw: Tween = get_session().scoped_tween(self)
+ 	tw.tween_property(c, "modulate:a", 1.0, pop_duration)
+ 
+ # 评级章盖章动画：从 stamp_start_scale 倍大小越砸越快地缩到原大，落地瞬间抖一下结算页
+ func _stamp(c: Control) -> void:
+ 	c.pivot_offset = c.size / 2.0          # 以自己的中心为缩放支点
+ 	c.scale = Vector2(stamp_start_scale, stamp_start_scale)
+-	var tw := create_tween()
++	var tw: Tween = get_session().scoped_tween(self)
+ 	tw.set_ease(Tween.EASE_IN).set_trans(Tween.TRANS_QUAD)   # 缓入：越砸越快
+ 	tw.tween_property(c, "scale", Vector2.ONE, stamp_duration)
+ 	tw.parallel().tween_property(c, "modulate:a", 1.0, stamp_duration * 0.6)
+ 	# 音效比落地画面提前 stamp_sound_lead 秒响：先等到"快落地"，响一声，再等动画收尾
+-	await get_tree().create_timer(max(stamp_duration - stamp_sound_lead, 0.0)).timeout
++	await get_session().create_timer(max(stamp_duration - stamp_sound_lead, 0.0)).timeout
+ 	$StampSound.play()
+-	await tw.finished
++	var wait_tw = get_session().wait_tween(tw)
++	tw = null
++	await wait_tw.timeout
+ 	await _shake_page()
+ 
+ # 抖动结算页本身（结算时全场冻结，世界相机的震屏对屏幕层无效，所以直接抖这一层）
+ func _shake_page() -> void:
+-	var tw := create_tween()
++	var tw: Tween = get_session().scoped_tween(self)
+ 	for i in range(5):
+ 		var strength: float = stamp_shake * (1.0 - i / 5.0)   # 越抖越轻，自然收住
+ 		var off := Vector2(randf_range(-1.0, 1.0), randf_range(-1.0, 1.0)) * strength
+ 		tw.tween_property(self, "offset", off, 0.04)
+ 	tw.tween_property(self, "offset", Vector2.ZERO, 0.05)
+-	await tw.finished
++	var wait_tw = get_session().wait_tween(tw)
++	tw = null
++	await wait_tw.timeout
+ 
+ # 最终得分滚动期间，每帧把当前数字刷上去
+ func _set_final_text(v: float) -> void:
+@@ -169,6 +181,7 @@
+ 
+ # 读取并更新历史最高分存档；返回"这局是否破了纪录"（第一次通关也算新纪录）
+ func _update_record(score: int) -> bool:
++	if get_session().diagnostic or not get_session().save_records: return false
+ 	var cf := ConfigFile.new()
+ 	var has_record := false
+ 	if cf.load(RECORD_PATH) == OK and cf.has_section_key("record", "best_score"):
+@@ -199,5 +212,13 @@
+ 	if not visible:
+ 		return
+ 	if event.is_action_pressed("ui_accept"):   # 空格（或回车）：再来一局
+-		get_tree().paused = false                        # 先解冻，否则新一局也是僵的
+-		get_tree().call_deferred("reload_current_scene") # 重新加载场景＝从头开始
++		get_session().paused = false                        # 先解冻，否则新一局也是僵的
++		get_session().call_deferred("reload_current_scene") # 重新加载场景＝从头开始
++
++# Port boundary: groups, pause, timers, audio and restart belong to this encounter.
++func get_session():
++	var n: Node = self
++	while n != null:
++		if n.has_meta("classic_session"): return n.get_meta("classic_session")
++		n = n.get_parent()
++	return null
+--- 界面/start_screen.gd
++++ ported/界面/start_screen.gd
+@@ -9,9 +9,10 @@
+ 	add_to_group("start_screen")            # 让暂停菜单知道"标题页正开着"，别来抢 ESC
+ 	process_mode = Node.PROCESS_MODE_ALWAYS  # 暂停时我也要能闪烁、能收按键
+ 	visible = true
+-	get_tree().paused = true                 # 冻住全场，等玩家开始
++	get_session().paused = true                 # 冻住全场，等玩家开始
+ 
+ func _process(delta):
++	delta *= get_session().time_scale
+ 	# "按 空格 开始"呼吸闪烁
+ 	_t += delta
+ 	_prompt.modulate.a = 0.35 + 0.65 * (0.5 + 0.5 * sin(_t * 4.0))
+@@ -25,8 +26,16 @@
+ 
+ func _start_game():
+ 	visible = false
+-	get_tree().paused = false                # 解冻 → 第一波开始倒计时
++	get_session().paused = false                # 解冻 → 第一波开始倒计时
+ 	# 喊一声 HUD：游戏开始了，把血条慢慢显示出来
+-	var hud = get_tree().get_first_node_in_group("hud")
++	var hud = get_session().get_first_node_in_group("hud")
+ 	if hud:
+ 		hud.reveal_hearts()
++
++# Port boundary: groups, pause, timers, audio and restart belong to this encounter.
++func get_session():
++	var n: Node = self
++	while n != null:
++		if n.has_meta("classic_session"): return n.get_meta("classic_session")
++		n = n.get_parent()
++	return null
+--- Mantis-Lux母舰/mantis_lux.tscn
++++ ported/Mantis-Lux母舰/mantis_lux.tscn
+@@ -1,27 +1,27 @@
+-[gd_scene format=3 uid="uid://bae10jky4ubsl"]
+-
+-[ext_resource type="Script" uid="uid://bejfuk0p2cmlg" path="res://Mantis-Lux母舰/mantis_lux.gd" id="1"]
+-[ext_resource type="Texture2D" uid="uid://bb0saso5lv4eg" path="res://Mantis-Lux母舰/art/母舰拆件/body_full.png" id="2"]
+-[ext_resource type="Texture2D" uid="uid://dbooact0vhu8" path="res://Mantis-Lux母舰/art/母舰拆件/barrel_left.png" id="3"]
+-[ext_resource type="Texture2D" uid="uid://ds47fhxwia4xh" path="res://Mantis-Lux母舰/art/母舰拆件/barrel_right.png" id="4"]
+-[ext_resource type="Texture2D" uid="uid://cyagsdtki3wdo" path="res://Mantis-Lux母舰/art/母舰拆件/drone_left.png" id="5"]
+-[ext_resource type="Texture2D" uid="uid://ceo3u1r73c3v0" path="res://Mantis-Lux母舰/art/母舰拆件/drone_right.png" id="6"]
+-[ext_resource type="Texture2D" uid="uid://c7soj73nm3j3n" path="res://Mantis-Lux母舰/art/母舰拆件/laser.png" id="7"]
+-[ext_resource type="AudioStream" uid="uid://f1jytm6jufeq" path="res://Mantis-Lux母舰/sound/Mantis-Lux母舰激光音效.wav" id="8"]
+-[ext_resource type="AudioStream" uid="uid://helrbt1xl77d" path="res://Mantis-Lux母舰/sound/Mantis-Lux母舰圆环音效.wav" id="9"]
+-[ext_resource type="AudioStream" uid="uid://rkdvesp3b6f1" path="res://Mantis-Lux母舰/sound/Mantis-Lux母舰机关枪音效.wav" id="10"]
+-[ext_resource type="Script" uid="uid://ddutkqcb11wfo" path="res://Mantis-Lux母舰/mantis_lux_core.gd" id="11_core"]
+-[ext_resource type="Texture2D" uid="uid://doyg2c4ikdtha" path="res://Mantis-Lux母舰/art/母舰拆件/boss核心.png" id="12_corepng"]
+-[ext_resource type="Texture2D" uid="uid://xqeiincbbbtp" path="res://Mantis-Lux母舰/art/核心爆炸帧/boom_1.png" id="13_b1"]
+-[ext_resource type="Texture2D" uid="uid://pgdltpvwb3ie" path="res://Mantis-Lux母舰/art/核心爆炸帧/boom_2.png" id="14_b2"]
+-[ext_resource type="Texture2D" uid="uid://cigpvx5ofqtav" path="res://Mantis-Lux母舰/art/核心爆炸帧/boom_3.png" id="15_b3"]
+-[ext_resource type="Texture2D" uid="uid://1qca6gv1pmml" path="res://Mantis-Lux母舰/art/核心爆炸帧/boom_4.png" id="16_b4"]
+-[ext_resource type="Texture2D" uid="uid://b520fhex5qqbc" path="res://Mantis-Lux母舰/art/核心爆炸帧/boom_5.png" id="17_b5"]
+-[ext_resource type="Texture2D" uid="uid://dh8v87gvphwc4" path="res://Mantis-Lux母舰/art/核心爆炸帧/boom_6.png" id="18_b6"]
+-[ext_resource type="Texture2D" uid="uid://dkroj6bqqgg63" path="res://Mantis-Lux母舰/art/核心爆炸帧/boom_7.png" id="19_b7"]
+-[ext_resource type="Texture2D" uid="uid://bu2bqi4wtd5v8" path="res://Mantis-Lux母舰/art/核心爆炸帧/boom_8.png" id="20_b8"]
+-[ext_resource type="Shader" uid="uid://dratb4dlpoo8h" path="res://Mantis-Lux母舰/shield.gdshader" id="31_shield"]
+-[ext_resource type="Texture2D" uid="uid://brmrk2gb8qqoo" path="res://Mantis-Lux母舰/art/Mantis-Lux母舰护盾.png" id="32_shieldtex"]
++[gd_scene format=3]
++
++[ext_resource type="Script" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/mantis_lux.gd" id="1"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰拆件/body_full.png" id="2"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰拆件/barrel_left.png" id="3"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰拆件/barrel_right.png" id="4"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰拆件/drone_left.png" id="5"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰拆件/drone_right.png" id="6"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰拆件/laser.png" id="7"]
++[ext_resource type="AudioStream" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/sound/Mantis-Lux母舰激光音效.wav" id="8"]
++[ext_resource type="AudioStream" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/sound/Mantis-Lux母舰圆环音效.wav" id="9"]
++[ext_resource type="AudioStream" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/sound/Mantis-Lux母舰机关枪音效.wav" id="10"]
++[ext_resource type="Script" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/mantis_lux_core.gd" id="11_core"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰拆件/boss核心.png" id="12_corepng"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/核心爆炸帧/boom_1.png" id="13_b1"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/核心爆炸帧/boom_2.png" id="14_b2"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/核心爆炸帧/boom_3.png" id="15_b3"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/核心爆炸帧/boom_4.png" id="16_b4"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/核心爆炸帧/boom_5.png" id="17_b5"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/核心爆炸帧/boom_6.png" id="18_b6"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/核心爆炸帧/boom_7.png" id="19_b7"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/核心爆炸帧/boom_8.png" id="20_b8"]
++[ext_resource type="Shader" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/shield.gdshader" id="31_shield"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/Mantis-Lux母舰护盾.png" id="32_shieldtex"]
+ 
+ [sub_resource type="ShaderMaterial" id="ShaderMaterial_shield"]
+ shader = ExtResource("31_shield")
+--- Mantis-Lux母舰/mantis_lux_core.gd
++++ ported/Mantis-Lux母舰/mantis_lux_core.gd
+@@ -14,6 +14,7 @@
+ 	z_index = 10
+ 
+ func _process(delta):
++	delta *= get_session().time_scale
+ 	if _exploded:
+ 		return                 # 已爆：停在废墟最后一帧，不再做受击染色
+ 	if _flash > 0.0:
+@@ -41,3 +42,11 @@
+ 	if _boom:
+ 		_boom.visible = true
+ 		_boom.play("default")
++
++# Port boundary: groups, pause, timers, audio and restart belong to this encounter.
++func get_session():
++	var n: Node = self
++	while n != null:
++		if n.has_meta("classic_session"): return n.get_meta("classic_session")
++		n = n.get_parent()
++	return null
+--- Mantis-Lux母舰/mantis_lux.gd
++++ ported/Mantis-Lux母舰/mantis_lux.gd
+@@ -60,10 +60,10 @@
+ @export var laser_bank_speed := 6.0     # 预警时船身摆到位的平滑速度
+ @export var laser_hit_width := 140.0    # 激光命中判定半宽（像素，越小越好躲）
+ 
+-var _bullet_scene := preload("res://Mantis-Lux母舰/mantis_lux_bullet.tscn")   # Boss 核心子弹（环形弹幕）
+-var _turret_bullet_scene := preload("res://Mantis-Lux母舰/mantis_lux_turret_bullet.tscn")   # 炮台机枪子弹
+-var _barrel_explosion_scene := preload("res://Mantis-Lux母舰/barrel_explosion.tscn")   # 炮台专用爆炸
+-var _death_anim_scene := preload("res://Mantis-Lux母舰/mantis_lux_death_anim.tscn")   # 死亡演出(5秒爆炸解体动画)
++var _bullet_scene := preload("res://战斗/传统弹幕/legacy/Mantis-Lux母舰/mantis_lux_bullet.tscn")   # Boss 核心子弹（环形弹幕）
++var _turret_bullet_scene := preload("res://战斗/传统弹幕/legacy/Mantis-Lux母舰/mantis_lux_turret_bullet.tscn")   # 炮台机枪子弹
++var _barrel_explosion_scene := preload("res://战斗/传统弹幕/legacy/Mantis-Lux母舰/barrel_explosion.tscn")   # 炮台专用爆炸
++var _death_anim_scene := preload("res://战斗/传统弹幕/legacy/Mantis-Lux母舰/mantis_lux_death_anim.tscn")   # 死亡演出(5秒爆炸解体动画)
+ # —— 隐形护盾（shader 局部点亮：平时全透明，命中处就近点亮一块再淡掉）——
+ const SHIELD_MAX_HITS := 8
+ @export var shield_reveal_decay := 1.8   # 命中点亮后多快淡掉(越大灭得越快)
+@@ -140,6 +140,7 @@
+ 	position = Vector2(_center_x, -400.0)   # 先藏在屏幕上方外面
+ 
+ func _physics_process(delta):
++	delta *= get_session().time_scale
+ 	if _dead:
+ 		return
+ 	if not _entered:
+@@ -209,7 +210,7 @@
+ 
+ # 每个还活着的炮台，从它的每个炮口都朝玩家方向发一颗（带随机散布）
+ func _mg_fire_once():
+-	var p = get_tree().get_first_node_in_group("player")
++	var p = get_session().get_first_node_in_group("player")
+ 	for t in _turrets:
+ 		if t["dead"]:
+ 			continue
+@@ -285,7 +286,7 @@
+ 
+ func _check_laser_hit(angle):
+ 	# 几何判定：玩家到光束中轴的垂直距离 < hit_width 且在炮口前方 → 命中
+-	var p = get_tree().get_first_node_in_group("player")
++	var p = get_session().get_first_node_in_group("player")
+ 	if p == null:
+ 		return
+ 	var origin: Vector2 = _core_muzzle.global_position
+@@ -322,7 +323,7 @@
+ func _aim_turrets(delta):
+ 	if not turrets_aim:
+ 		return
+-	var p = get_tree().get_first_node_in_group("player")
++	var p = get_session().get_first_node_in_group("player")
+ 	if p == null:
+ 		return
+ 	for t in _turrets:
+@@ -367,10 +368,10 @@
+ 	# 爆炸序列图“正前方=右”，对齐到这门炮的真实炮口方向(sprite朝向 + 该炮forward)
+ 	fx.global_rotation = entry["sprite"].global_rotation + entry["forward"]
+ 	get_parent().add_child(fx)
+-	var hud = get_tree().get_first_node_in_group("hud")
++	var hud = get_session().get_first_node_in_group("hud")
+ 	if hud:
+ 		hud.add_score(turret_score)
+-	var cam = get_tree().get_first_node_in_group("camera")
++	var cam = get_session().get_first_node_in_group("camera")
+ 	if cam:
+ 		cam.shake(250.0)
+ 	entry["pivot"].queue_free()       # 移除整个炮台(支点/图片/炮口/碰撞)
+@@ -420,10 +421,10 @@
+ 	# 核心爆掉的表现：播爆炸序列动画，放完停在最后一帧(废墟)永久留在原地
+ 	if _core and _core.has_method("explode"):
+ 		_core.explode()
+-	var hud = get_tree().get_first_node_in_group("hud")
++	var hud = get_session().get_first_node_in_group("hud")
+ 	if hud:
+ 		hud.add_score(core_score)
+-	var cam = get_tree().get_first_node_in_group("camera")
++	var cam = get_session().get_first_node_in_group("camera")
+ 	if cam:
+ 		cam.shake(300.0)
+ 
+@@ -500,11 +501,19 @@
+ 	anim.rotation = global_rotation                # 继承当下的侧倾角(激光横扫中被打死也不跳变)
+ 	get_parent().add_child(anim)
+ 	anim.global_position = $Body.global_position   # 对准机身中心(动画自带偏移校正)
+-	var hud = get_tree().get_first_node_in_group("hud")
++	var hud = get_session().get_first_node_in_group("hud")
+ 	if hud:
+ 		hud.add_score(score_value)
+ 	# 通知通关结算画面：Boss 已被击毁（它会先停表，等死亡演出放完再亮"任务完成"）
+-	var victory = get_tree().get_first_node_in_group("victory")
++	var victory = get_session().get_first_node_in_group("victory")
+ 	if victory:
+ 		victory.boss_defeated()
+ 	queue_free()
++
++# Port boundary: groups, pause, timers, audio and restart belong to this encounter.
++func get_session():
++	var n: Node = self
++	while n != null:
++		if n.has_meta("classic_session"): return n.get_meta("classic_session")
++		n = n.get_parent()
++	return null
+--- Mantis-Lux母舰/mantis_lux_death_anim.tscn
++++ ported/Mantis-Lux母舰/mantis_lux_death_anim.tscn
+@@ -1,83 +1,83 @@
+ [gd_scene load_steps=80 format=3]
+ 
+-[ext_resource type="Script" path="res://Mantis-Lux母舰/mantis_lux_death_anim.gd" id="1"]
+-[ext_resource type="AudioStream" path="res://特效/sound/通用爆炸音效.wav" id="2"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_000.png" id="f0"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_001.png" id="f1"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_002.png" id="f2"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_003.png" id="f3"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_004.png" id="f4"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_005.png" id="f5"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_006.png" id="f6"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_007.png" id="f7"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_008.png" id="f8"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_009.png" id="f9"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_010.png" id="f10"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_011.png" id="f11"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_012.png" id="f12"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_013.png" id="f13"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_014.png" id="f14"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_015.png" id="f15"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_016.png" id="f16"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_017.png" id="f17"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_018.png" id="f18"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_019.png" id="f19"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_020.png" id="f20"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_021.png" id="f21"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_022.png" id="f22"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_023.png" id="f23"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_024.png" id="f24"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_025.png" id="f25"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_026.png" id="f26"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_027.png" id="f27"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_028.png" id="f28"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_029.png" id="f29"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_030.png" id="f30"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_031.png" id="f31"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_032.png" id="f32"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_033.png" id="f33"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_034.png" id="f34"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_035.png" id="f35"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_036.png" id="f36"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_037.png" id="f37"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_038.png" id="f38"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_039.png" id="f39"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_040.png" id="f40"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_041.png" id="f41"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_042.png" id="f42"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_043.png" id="f43"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_044.png" id="f44"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_045.png" id="f45"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_046.png" id="f46"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_047.png" id="f47"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_048.png" id="f48"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_049.png" id="f49"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_050.png" id="f50"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_051.png" id="f51"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_052.png" id="f52"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_053.png" id="f53"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_054.png" id="f54"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_055.png" id="f55"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_056.png" id="f56"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_057.png" id="f57"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_058.png" id="f58"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_059.png" id="f59"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_060.png" id="f60"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_061.png" id="f61"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_062.png" id="f62"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_063.png" id="f63"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_064.png" id="f64"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_065.png" id="f65"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_066.png" id="f66"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_067.png" id="f67"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_068.png" id="f68"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_069.png" id="f69"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_070.png" id="f70"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_071.png" id="f71"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_072.png" id="f72"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_073.png" id="f73"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_074.png" id="f74"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰死亡帧/frame_075.png" id="f75"]
++[ext_resource type="Script" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/mantis_lux_death_anim.gd" id="1"]
++[ext_resource type="AudioStream" path="res://战斗/传统弹幕/legacy/特效/sound/通用爆炸音效.wav" id="2"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_000.png" id="f0"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_001.png" id="f1"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_002.png" id="f2"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_003.png" id="f3"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_004.png" id="f4"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_005.png" id="f5"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_006.png" id="f6"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_007.png" id="f7"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_008.png" id="f8"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_009.png" id="f9"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_010.png" id="f10"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_011.png" id="f11"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_012.png" id="f12"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_013.png" id="f13"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_014.png" id="f14"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_015.png" id="f15"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_016.png" id="f16"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_017.png" id="f17"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_018.png" id="f18"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_019.png" id="f19"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_020.png" id="f20"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_021.png" id="f21"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_022.png" id="f22"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_023.png" id="f23"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_024.png" id="f24"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_025.png" id="f25"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_026.png" id="f26"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_027.png" id="f27"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_028.png" id="f28"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_029.png" id="f29"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_030.png" id="f30"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_031.png" id="f31"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_032.png" id="f32"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_033.png" id="f33"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_034.png" id="f34"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_035.png" id="f35"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_036.png" id="f36"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_037.png" id="f37"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_038.png" id="f38"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_039.png" id="f39"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_040.png" id="f40"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_041.png" id="f41"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_042.png" id="f42"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_043.png" id="f43"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_044.png" id="f44"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_045.png" id="f45"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_046.png" id="f46"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_047.png" id="f47"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_048.png" id="f48"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_049.png" id="f49"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_050.png" id="f50"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_051.png" id="f51"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_052.png" id="f52"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_053.png" id="f53"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_054.png" id="f54"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_055.png" id="f55"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_056.png" id="f56"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_057.png" id="f57"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_058.png" id="f58"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_059.png" id="f59"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_060.png" id="f60"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_061.png" id="f61"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_062.png" id="f62"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_063.png" id="f63"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_064.png" id="f64"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_065.png" id="f65"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_066.png" id="f66"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_067.png" id="f67"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_068.png" id="f68"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_069.png" id="f69"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_070.png" id="f70"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_071.png" id="f71"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_072.png" id="f72"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_073.png" id="f73"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_074.png" id="f74"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰死亡帧/frame_075.png" id="f75"]
+ 
+ [sub_resource type="SpriteFrames" id="sf"]
+ animations = [{
+--- Mantis-Lux母舰/mantis_lux_death_anim.gd
++++ ported/Mantis-Lux母舰/mantis_lux_death_anim.gd
+@@ -21,6 +21,7 @@
+ 	play("default")
+ 
+ func _process(delta):
++	delta *= get_session().time_scale
+ 	if frame >= quiet_frame:
+ 		return                               # 收尾阶段：碎片安静地飞出画面
+ 	# 解体瞬间的大震（只触发一次）
+@@ -40,6 +41,14 @@
+ 		$Sound.play()
+ 
+ func _shake(strength: float):
+-	var cam = get_tree().get_first_node_in_group("camera")
++	var cam = get_session().get_first_node_in_group("camera")
+ 	if cam:
+ 		cam.shake(strength)
++
++# Port boundary: groups, pause, timers, audio and restart belong to this encounter.
++func get_session():
++	var n: Node = self
++	while n != null:
++		if n.has_meta("classic_session"): return n.get_meta("classic_session")
++		n = n.get_parent()
++	return null
+--- Mantis-Lux母舰/barrel_explosion.tscn
++++ ported/Mantis-Lux母舰/barrel_explosion.tscn
+@@ -1,8 +1,8 @@
+ [gd_scene load_steps=17 format=3]
+ 
+-[ext_resource type="Script" path="res://特效/explosion.gd" id="s_exp"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/Mantis-Lux母舰炮台爆炸.png" id="sheet"]
+-[ext_resource type="AudioStream" path="res://特效/sound/通用爆炸音效.wav" id="snd"]
++[ext_resource type="Script" path="res://战斗/传统弹幕/legacy/特效/explosion.gd" id="s_exp"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/Mantis-Lux母舰炮台爆炸.png" id="sheet"]
++[ext_resource type="AudioStream" path="res://战斗/传统弹幕/legacy/特效/sound/通用爆炸音效.wav" id="snd"]
+ 
+ [sub_resource type="AtlasTexture" id="f0"]
+ atlas = ExtResource("sheet")
+--- 特效/explosion.gd
++++ ported/特效/explosion.gd
+@@ -8,7 +8,7 @@
+ 	animation_finished.connect(_on_anim_done)   # 动画(非循环)播完后处理收尾
+ 	play("default")                             # 开始播放
+ 	# 触发屏幕震动：找到震动摄像机，让它抖一下
+-	var cam = get_tree().get_first_node_in_group("camera")
++	var cam = get_session().get_first_node_in_group("camera")
+ 	if cam:
+ 		cam.shake(100.0)                        # 震动幅度（像素），越大越猛
+ 
+@@ -20,3 +20,11 @@
+ 		snd.finished.connect(queue_free)
+ 	else:
+ 		queue_free()
++
++# Port boundary: groups, pause, timers, audio and restart belong to this encounter.
++func get_session():
++	var n: Node = self
++	while n != null:
++		if n.has_meta("classic_session"): return n.get_meta("classic_session")
++		n = n.get_parent()
++	return null
+--- Mantis-Lux母舰/mantis_lux_turret_bullet.tscn
++++ ported/Mantis-Lux母舰/mantis_lux_turret_bullet.tscn
+@@ -1,7 +1,7 @@
+-[gd_scene format=3 uid="uid://b3uint6kacfyl"]
++[gd_scene format=3]
+ 
+-[ext_resource type="Script" path="res://Mantis-Lux母舰/mantis_lux_bullet.gd" id="1"]
+-[ext_resource type="Texture2D" path="res://Mantis-Lux母舰/art/母舰拆件/turret_bullet.png" id="2"]
++[ext_resource type="Script" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/mantis_lux_bullet.gd" id="1"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰拆件/turret_bullet.png" id="2"]
+ 
+ [sub_resource type="CapsuleShape2D" id="cap"]
+ radius = 8.0
+--- Mantis-Lux母舰/mantis_lux_bullet.gd
++++ ported/Mantis-Lux母舰/mantis_lux_bullet.gd
+@@ -12,8 +12,17 @@
+ 		rotation = direction.angle() + PI / 2.0   # 让贴图“长轴(向上)”对准飞行方向
+ 
+ func _physics_process(delta):
++	delta *= get_session().time_scale
+ 	position += direction * speed * delta
+ 	# 飞到屏幕外（留 150 像素余量）就删掉，避免越积越多
+ 	var vp: Vector2 = get_viewport_rect().size
+ 	if position.x < -150.0 or position.x > vp.x + 150.0 or position.y < -150.0 or position.y > vp.y + 150.0:
+ 		queue_free()
++
++# Port boundary: groups, pause, timers, audio and restart belong to this encounter.
++func get_session():
++	var n: Node = self
++	while n != null:
++		if n.has_meta("classic_session"): return n.get_meta("classic_session")
++		n = n.get_parent()
++	return null
+--- Mantis-Lux母舰/mantis_lux_bullet.tscn
++++ ported/Mantis-Lux母舰/mantis_lux_bullet.tscn
+@@ -1,7 +1,7 @@
+-[gd_scene format=3 uid="uid://0yqfac2bafqd"]
++[gd_scene format=3]
+ 
+-[ext_resource type="Script" uid="uid://b13lcud0t6ck5" path="res://Mantis-Lux母舰/mantis_lux_bullet.gd" id="1"]
+-[ext_resource type="Texture2D" uid="uid://cldgy87i5mus6" path="res://Mantis-Lux母舰/art/母舰拆件/core_bullet.png" id="2"]
++[ext_resource type="Script" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/mantis_lux_bullet.gd" id="1"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/Mantis-Lux母舰/art/母舰拆件/core_bullet.png" id="2"]
+ 
+ [sub_resource type="CircleShape2D" id="circ"]
+ radius = 35.014282
+--- 敌人/mech arm/mech_arm.tscn
++++ ported/敌人/mech arm/mech_arm.tscn
+@@ -1,9 +1,9 @@
+-[gd_scene format=3 uid="uid://blb0300o5yikw"]
++[gd_scene format=3]
+ 
+-[ext_resource type="Texture2D" uid="uid://d0g0nbanpg1v4" path="res://敌人/mech arm/art/机械臂.png" id="arm"]
+-[ext_resource type="Texture2D" uid="uid://cf0cyyfvyhbbj" path="res://敌人/mech arm/art/机械臂电锯.png" id="saw"]
+-[ext_resource type="Texture2D" path="res://敌人/mech arm/art/机械臂警告.png" id="warn"]
+-[ext_resource type="Script" uid="uid://tk80tfj5xhfu" path="res://敌人/mech arm/mech_arm.gd" id="s_arm"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/敌人/mech arm/art/机械臂.png" id="arm"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/敌人/mech arm/art/机械臂电锯.png" id="saw"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/敌人/mech arm/art/机械臂警告.png" id="warn"]
++[ext_resource type="Script" path="res://战斗/传统弹幕/legacy/敌人/mech arm/mech_arm.gd" id="s_arm"]
+ 
+ [sub_resource type="CircleShape2D" id="cap"]
+ radius = 190.0
+--- 敌人/mech arm/mech_arm.gd
++++ ported/敌人/mech arm/mech_arm.gd
+@@ -69,9 +69,10 @@
+ 	_cycle_t = 0.0
+ 
+ func _reapers_left() -> bool:
+-	return not get_tree().get_nodes_in_group("side_reaper").is_empty()
++	return not get_session().get_nodes_in_group("side_reaper").is_empty()
+ 
+ func _physics_process(delta):
++	delta *= get_session().time_scale
+ 	_cycle_t += delta
+ 	_saw.rotation += saw_spin_speed * delta
+ 	# Side Reaper 全部被击败后 → 停止攻击，缩回离场
+@@ -108,3 +109,11 @@
+ 		"wait":
+ 			if _cycle_t >= attack_interval:
+ 				_begin_cycle()
++
++# Port boundary: groups, pause, timers, audio and restart belong to this encounter.
++func get_session():
++	var n: Node = self
++	while n != null:
++		if n.has_meta("classic_session"): return n.get_meta("classic_session")
++		n = n.get_parent()
++	return null
+--- 敌人/side reaper/side_reaper.tscn
++++ ported/敌人/side reaper/side_reaper.tscn
+@@ -1,10 +1,10 @@
+-[gd_scene format=3 uid="uid://bbhtfuir2acuw"]
++[gd_scene format=3]
+ 
+-[ext_resource type="AudioStream" uid="uid://ci3muuqwoy0li" path="res://敌人/side reaper/sound/side reaper攻击音效.wav" id="atk"]
+-[ext_resource type="Texture2D" uid="uid://bhtiqum18nbwf" path="res://敌人/side reaper/art/side reaper炮管.png" id="barrel"]
+-[ext_resource type="Texture2D" uid="uid://b5hs4jg06v0pp" path="res://敌人/side reaper/art/side reaper机身.png" id="body"]
+-[ext_resource type="Texture2D" uid="uid://c02jf123mh27" path="res://敌人/side reaper/art/side reaper激光.png" id="laser"]
+-[ext_resource type="Script" uid="uid://by02mekk7h5ko" path="res://敌人/side reaper/side_reaper.gd" id="s_reaper"]
++[ext_resource type="AudioStream" path="res://战斗/传统弹幕/legacy/敌人/side reaper/sound/side reaper攻击音效.wav" id="atk"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/敌人/side reaper/art/side reaper炮管.png" id="barrel"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/敌人/side reaper/art/side reaper机身.png" id="body"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/敌人/side reaper/art/side reaper激光.png" id="laser"]
++[ext_resource type="Script" path="res://战斗/传统弹幕/legacy/敌人/side reaper/side_reaper.gd" id="s_reaper"]
+ 
+ [sub_resource type="CapsuleShape2D" id="cap"]
+ radius = 84.0
+--- 敌人/side reaper/side_reaper.gd
++++ ported/敌人/side reaper/side_reaper.gd
+@@ -25,7 +25,7 @@
+ @export var blink_brightness := 1.5
+ @export var blink_hz := 8.0
+ 
+-var _explosion_scene := preload("res://敌人/side reaper/side_reaper_explosion.tscn")   # Side Reaper 专属死亡爆炸
++var _explosion_scene := preload("res://战斗/传统弹幕/legacy/敌人/side reaper/side_reaper_explosion.tscn")   # Side Reaper 专属死亡爆炸
+ var _hp := 0.0
+ var _dead := false
+ var _blink_timer := 0.0
+@@ -86,6 +86,7 @@
+ 	_laser.visible = false
+ 
+ func _physics_process(delta):
++	delta *= get_session().time_scale
+ 	if _waiting:
+ 		_wait_t -= delta
+ 		if _wait_t <= 0.0:
+@@ -110,7 +111,7 @@
+ 		_aim_line.visible = false
+ 		_laser.visible = false
+ 		return
+-	var p = get_tree().get_first_node_in_group("player")
++	var p = get_session().get_first_node_in_group("player")
+ 	if p == null:
+ 		return
+ 	match _phase:
+@@ -225,7 +226,15 @@
+ 	fx.global_position = global_position
+ 	get_parent().add_child(fx)
+ 	fx.global_rotation = global_rotation   # 让爆炸朝向与机身飞行方向一致
+-	var hud = get_tree().get_first_node_in_group("hud")
++	var hud = get_session().get_first_node_in_group("hud")
+ 	if hud:
+ 		hud.add_score(score_value)
+ 	queue_free()
++
++# Port boundary: groups, pause, timers, audio and restart belong to this encounter.
++func get_session():
++	var n: Node = self
++	while n != null:
++		if n.has_meta("classic_session"): return n.get_meta("classic_session")
++		n = n.get_parent()
++	return null
+--- 敌人/side reaper/side_reaper_explosion.tscn
++++ ported/敌人/side reaper/side_reaper_explosion.tscn
+@@ -1,17 +1,17 @@
+ [gd_scene load_steps=14 format=3]
+ 
+-[ext_resource type="Script" path="res://特效/explosion.gd" id="s_exp"]
+-[ext_resource type="Texture2D" path="res://敌人/side reaper/art/side reaper爆炸帧/boom_1.png" id="b1"]
+-[ext_resource type="Texture2D" path="res://敌人/side reaper/art/side reaper爆炸帧/boom_2.png" id="b2"]
+-[ext_resource type="Texture2D" path="res://敌人/side reaper/art/side reaper爆炸帧/boom_3.png" id="b3"]
+-[ext_resource type="Texture2D" path="res://敌人/side reaper/art/side reaper爆炸帧/boom_4.png" id="b4"]
+-[ext_resource type="Texture2D" path="res://敌人/side reaper/art/side reaper爆炸帧/boom_5.png" id="b5"]
+-[ext_resource type="Texture2D" path="res://敌人/side reaper/art/side reaper爆炸帧/boom_6.png" id="b6"]
+-[ext_resource type="Texture2D" path="res://敌人/side reaper/art/side reaper爆炸帧/boom_7.png" id="b7"]
+-[ext_resource type="Texture2D" path="res://敌人/side reaper/art/side reaper爆炸帧/boom_8.png" id="b8"]
+-[ext_resource type="Texture2D" path="res://敌人/side reaper/art/side reaper爆炸帧/boom_9.png" id="b9"]
+-[ext_resource type="Texture2D" path="res://敌人/side reaper/art/side reaper爆炸帧/boom_10.png" id="b10"]
+-[ext_resource type="AudioStream" path="res://特效/sound/通用爆炸音效.wav" id="snd"]
++[ext_resource type="Script" path="res://战斗/传统弹幕/legacy/特效/explosion.gd" id="s_exp"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/敌人/side reaper/art/side reaper爆炸帧/boom_1.png" id="b1"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/敌人/side reaper/art/side reaper爆炸帧/boom_2.png" id="b2"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/敌人/side reaper/art/side reaper爆炸帧/boom_3.png" id="b3"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/敌人/side reaper/art/side reaper爆炸帧/boom_4.png" id="b4"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/敌人/side reaper/art/side reaper爆炸帧/boom_5.png" id="b5"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/敌人/side reaper/art/side reaper爆炸帧/boom_6.png" id="b6"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/敌人/side reaper/art/side reaper爆炸帧/boom_7.png" id="b7"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/敌人/side reaper/art/side reaper爆炸帧/boom_8.png" id="b8"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/敌人/side reaper/art/side reaper爆炸帧/boom_9.png" id="b9"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/敌人/side reaper/art/side reaper爆炸帧/boom_10.png" id="b10"]
++[ext_resource type="AudioStream" path="res://战斗/传统弹幕/legacy/特效/sound/通用爆炸音效.wav" id="snd"]
+ 
+ [sub_resource type="SpriteFrames" id="SpriteFrames_reaper"]
+ animations = [{
+--- 界面/pause.gd
++++ ported/界面/pause.gd
+@@ -3,7 +3,7 @@
+ # 开发者作弊：在密码框输入正确密码后，出现“波数跳跃”，输入波数即可跳转。
+ 
+ const DEV_PASSWORD := "123456"
+-const SETTINGS_PATH := "user://settings.cfg"   # 存设置(音量等)的文件
++const SETTINGS_PATH := "user://classic_shmup/audio.cfg"   # 存设置(音量等)的文件
+ const DEFAULT_MUSIC_VOLUME := 1.0              # 音乐默认音量(0~1)。响度上限已烤进 BGM 节点的 Volume dB，满格=合适音量
+ 
+ @onready var _pass_edit: LineEdit = $Center/VBox/PassEdit
+@@ -42,7 +42,7 @@
+ 	_save_volume("sfx", v)
+ 
+ func _apply_volume(bus: String, v: float) -> void:
+-	var idx := AudioServer.get_bus_index(bus)
++	var idx := AudioServer.get_bus_index(get_session().audio_bus(bus))
+ 	if v <= 0.001:
+ 		AudioServer.set_bus_mute(idx, true)                   # 拉到 0 = 静音
+ 	else:
+@@ -56,6 +56,7 @@
+ 	return def   # 没存过 → 用默认值
+ 
+ func _save_volume(key: String, v: float) -> void:
++	if not get_session().save_records: return
+ 	var cfg := ConfigFile.new()
+ 	cfg.load(SETTINGS_PATH)                              # 先读旧的(没有也没关系)
+ 	cfg.set_value("audio", key, v)
+@@ -66,16 +67,16 @@
+ 
+ # 开挂模式开关：转告玩家开/关（免伤+攻击力翻倍，血条显示成 ♾️）
+ func _on_god_toggled(on: bool):
+-	var player = get_tree().get_first_node_in_group("player")
++	var player = get_session().get_first_node_in_group("player")
+ 	if player and player.has_method("set_god_mode"):
+ 		player.set_god_mode(on)
+ 
+ func _on_jump():
+ 	var n := int(_wave_edit.text)
+-	var spawner = get_tree().get_first_node_in_group("spawner")
++	var spawner = get_session().get_first_node_in_group("spawner")
+ 	if spawner and spawner.jump_to_wave(n):
+ 		# 跳转成功 → 关闭暂停继续游戏
+-		get_tree().paused = false
++		get_session().paused = false
+ 		visible = false
+ 
+ # 空格“继续”、R“重开”：都用 _input 优先拦截，确保即使焦点在密码框里也照样触发
+@@ -86,24 +87,24 @@
+ 		return
+ 	if event.keycode == KEY_SPACE:
+ 		get_viewport().set_input_as_handled()            # 吃掉空格，别让它输进密码框/当“闪避”
+-		get_tree().paused = false                        # 继续游戏
++		get_session().paused = false                        # 继续游戏
+ 		visible = false
+ 	elif event.keycode == KEY_R:
+ 		get_viewport().set_input_as_handled()            # 吃掉 R，别让它输进密码框
+-		get_tree().paused = false                        # 先解除暂停，否则新一局也是冻住的
+-		get_tree().call_deferred("reload_current_scene") # 重新开始本局
++		get_session().paused = false                        # 先解除暂停，否则新一局也是冻住的
++		get_session().call_deferred("reload_current_scene") # 重新开始本局
+ 
+ func _unhandled_input(event):
+ 	# 如果“游戏结束”画面正显示，暂停就别来插手（避免两个菜单打架）
+-	var go = get_tree().get_first_node_in_group("game_over")
++	var go = get_session().get_first_node_in_group("game_over")
+ 	if go and go.visible:
+ 		return
+ 	# 标题页还开着时，ESC 也别来插手
+-	var ss = get_tree().get_first_node_in_group("start_screen")
++	var ss = get_session().get_first_node_in_group("start_screen")
+ 	if ss and ss.visible:
+ 		return
+ 	# 通关结算页正显示时，ESC 同样不插手（避免暂停菜单叠在结算页上）
+-	var vic = get_tree().get_first_node_in_group("victory")
++	var vic = get_session().get_first_node_in_group("victory")
+ 	if vic and vic.visible:
+ 		return
+ 
+@@ -112,12 +113,20 @@
+ 		_toggle_pause()
+ 
+ func _toggle_pause():
+-	if get_tree().paused:
+-		get_tree().paused = false   # 当前已暂停 → 继续游戏
++	if get_session().paused:
++		get_session().paused = false   # 当前已暂停 → 继续游戏
+ 		visible = false             # 收起菜单
+ 	else:
+-		get_tree().paused = true    # 冻住全场
++		get_session().paused = true    # 冻住全场
+ 		visible = true              # 弹出菜单
+ 		_pass_edit.text = ""        # 清空密码框
+ 		_dev_panel.visible = false  # 收起作弊面板（每次都要重新输密码）
+ 		_pass_edit.grab_focus()     # 自动聚焦密码框，方便直接输入
++
++# Port boundary: groups, pause, timers, audio and restart belong to this encounter.
++func get_session():
++	var n: Node = self
++	while n != null:
++		if n.has_meta("classic_session"): return n.get_meta("classic_session")
++		n = n.get_parent()
++	return null
+--- 系统/camera_shake.gd
++++ ported/系统/camera_shake.gd
+@@ -14,6 +14,7 @@
+ 	_strength = max(_strength, strength)
+ 
+ func _process(delta):
++	delta *= get_session().time_scale
+ 	if _strength <= 0.1:
+ 		_strength = 0.0
+ 		offset = Vector2.ZERO     # 完全停下，归位
+@@ -22,3 +23,11 @@
+ 	_strength = lerp(_strength, 0.0, clamp(decay * delta, 0.0, 1.0))
+ 	# 每帧把镜头随机偏移一点点，制造抖动（只上下抖，左右固定为 0）
+ 	offset = Vector2(0, randf_range(-_strength, _strength))
++
++# Port boundary: groups, pause, timers, audio and restart belong to this encounter.
++func get_session():
++	var n: Node = self
++	while n != null:
++		if n.has_meta("classic_session"): return n.get_meta("classic_session")
++		n = n.get_parent()
++	return null
+--- 界面/game_over.gd
++++ ported/界面/game_over.gd
+@@ -19,30 +19,32 @@
+ 	if visible:
+ 		return   # 已经在演了，别重复触发
+ 	# 死亡瞬间 HUD 还在，去把当前分数读出来，写到结束画面上
+-	var hud = get_tree().get_first_node_in_group("hud")
++	var hud = get_session().get_first_node_in_group("hud")
+ 	if hud:
+ 		hud.snap_score()   # 顶部分数立刻定格成最终值（保证和结算分数一致）
+ 		$Center/VBox/Final.text = "本局得分：%d" % hud.get_score()
+ 	visible = true
++	get_session().complete("defeat", {"score": hud.get_score() if hud else 0, "elapsed_seconds": hud.get_time() if hud else 0.0})
+ 	_anim_t = 0.0
+ 	_animating = true
+ 	_apply_anim(0.0)   # 先摆好第一帧（字幕最小、世界还是全速），避免闪一下大字
+ 
+ func _process(delta):
++	delta *= get_session().time_scale
+ 	if not _animating:
+ 		return
+-	# Engine.time_scale 变慢时 delta 也会跟着缩水，除回去才是真实流逝的时间
+-	var real_delta = delta / max(Engine.time_scale, 0.0001)
++	# get_session().time_scale 变慢时 delta 也会跟着缩水，除回去才是真实流逝的时间
++	var real_delta = delta / max(get_session().time_scale, 0.0001)
+ 	_anim_t = min(_anim_t + real_delta / slowmo_duration, 1.0)
+ 	_apply_anim(_anim_t)
+ 	if _anim_t >= 1.0:
+ 		_animating = false
+-		Engine.time_scale = 1.0      # 恢复正常倍速（冻结交给 paused，别让慢动作漏到下一局）
+-		get_tree().paused = true     # 字幕推到最大 → 全场彻底冻结
++		get_session().time_scale = 1.0      # 恢复正常倍速（冻结交给 paused，别让慢动作漏到下一局）
++		get_session().paused = true     # 字幕推到最大 → 全场彻底冻结
+ 
+ # 按进度 t(0→1) 摆出当前这一帧：世界变慢 + 字幕推近 + 黑幕渐深
+ func _apply_anim(t: float) -> void:
+-	Engine.time_scale = max(lerp(1.0, 0.0, t), min_time_scale)   # 世界越来越慢
++	get_session().time_scale = max(lerp(1.0, 0.0, t), min_time_scale)   # 世界越来越慢
+ 	var ease_t = 1.0 - (1.0 - t) * (1.0 - t)                     # 缓出：开头推得快，快到最大时变柔
+ 	var s = lerp(title_start_scale, 1.0, ease_t)
+ 	$Center.pivot_offset = $Center.size / 2.0   # 以屏幕中心为缩放支点
+@@ -55,6 +57,14 @@
+ 		return
+ 	# ui_accept 默认就绑定了空格键（也包括回车）
+ 	if event.is_action_pressed("ui_accept"):
+-		Engine.time_scale = 1.0                          # 保险：把倍速恢复正常
+-		get_tree().paused = false                        # ★先解除暂停，否则新的一局也是冻住的
+-		get_tree().call_deferred("reload_current_scene") # 重新加载场景＝从头开始一局
++		get_session().time_scale = 1.0                          # 保险：把倍速恢复正常
++		get_session().paused = false                        # ★先解除暂停，否则新的一局也是冻住的
++		get_session().call_deferred("reload_current_scene") # 重新加载场景＝从头开始一局
++
++# Port boundary: groups, pause, timers, audio and restart belong to this encounter.
++func get_session():
++	var n: Node = self
++	while n != null:
++		if n.has_meta("classic_session"): return n.get_meta("classic_session")
++		n = n.get_parent()
++	return null
+--- 界面/hud.gd
++++ ported/界面/hud.gd
+@@ -2,8 +2,8 @@
+ 
+ # 屏幕左下角的爱心血条。玩家扣血时调用 set_hearts() 更新显示。
+ 
+-const SHIELD_PIP := preload("res://界面/shield_pip.gd")   # 一格护盾（盾牌）的脚本
+-const INFINITY_TEX := preload("res://界面/art/界面无限图标.png")   # ♾️ 图标(无限血量作弊时显示)
++const SHIELD_PIP := preload("res://战斗/传统弹幕/legacy/界面/shield_pip.gd")   # 一格护盾（盾牌）的脚本
++const INFINITY_TEX := preload("res://战斗/传统弹幕/legacy/界面/art/界面无限图标.png")   # ♾️ 图标(无限血量作弊时显示)
+ 
+ @onready var _score_label: Label = $Score   # 左上角的分数文字
+ @onready var _time_label: Label = $TimeLabel  # 左上角的计时器文字
+@@ -54,9 +54,10 @@
+ 	set_hearts(n)
+ 
+ func _process(delta):
++	delta *= get_session().time_scale
+ 	# 计时器走表：游戏开始后才走；HUD 是 PROCESS_MODE_ALWAYS（暂停时也在跑），
+ 	# 所以要自己判断"全场暂停时不计时"，否则开着暂停菜单时间也在涨
+-	if _timer_running and not get_tree().paused:
++	if _timer_running and not get_session().paused:
+ 		_time += delta
+ 		_update_time_label()
+ 
+@@ -94,7 +95,7 @@
+ 		return
+ 	_hearts_revealed = true
+ 	_timer_running = true   # 玩家按空格正式开局 → 计时器开始走
+-	var tw := create_tween()   # tween = 引擎自带的"补间动画"，让数值在一段时间内平滑变化
++	var tw: Tween = get_session().scoped_tween(self)   # tween = 引擎自带的"补间动画"，让数值在一段时间内平滑变化
+ 	tw.tween_property(_hearts_box, "modulate:a", 1.0, hearts_fade_in_duration)
+ 
+ # 显示剩 n 格护盾：前 n 格亮起，其余变暗壳（直接熄灭、不隐藏）；剩最后 1 格时让它闪红
+@@ -166,3 +167,11 @@
+ # 把当前分数报出去（游戏结束画面会来问）
+ func get_score() -> int:
+ 	return _score
++
++# Port boundary: groups, pause, timers, audio and restart belong to this encounter.
++func get_session():
++	var n: Node = self
++	while n != null:
++		if n.has_meta("classic_session"): return n.get_meta("classic_session")
++		n = n.get_parent()
++	return null
+--- 界面/shield_pip.gd
++++ ported/界面/shield_pip.gd
+@@ -5,9 +5,9 @@
+ # lit=false → 掉了：暗壳盾牌（直接熄灭，格子还在原位）
+ # warning=true 且 lit → 在亮青盾上叠加红盾、淡入淡出脉动（剩最后一格的警告）
+ 
+-const TEX_FULL := preload("res://界面/art/界面护盾格满.png")    # 有血（亮青）
+-const TEX_EMPTY := preload("res://界面/art/界面护盾格空.png")  # 掉了（暗壳）
+-const TEX_WARN := preload("res://界面/art/界面护盾格警.png")    # 警告（红，叠在亮青上闪）
++const TEX_FULL := preload("res://战斗/传统弹幕/legacy/界面/art/界面护盾格满.png")    # 有血（亮青）
++const TEX_EMPTY := preload("res://战斗/传统弹幕/legacy/界面/art/界面护盾格空.png")  # 掉了（暗壳）
++const TEX_WARN := preload("res://战斗/传统弹幕/legacy/界面/art/界面护盾格警.png")    # 警告（红，叠在亮青上闪）
+ 
+ @export var warn_speed := 8.0   # 残血闪红的快慢，调大=闪得更急
+ 
+@@ -32,6 +32,7 @@
+ 	queue_redraw()
+ 
+ func _process(delta: float) -> void:
++	delta *= get_session().time_scale
+ 	_t += delta
+ 	queue_redraw()
+ 
+@@ -52,3 +53,11 @@
+ 	var scale := minf(s.x / tex_size.x, s.y / tex_size.y)
+ 	var draw_size := tex_size * scale
+ 	return Rect2((s - draw_size) * 0.5, draw_size)
++
++# Port boundary: groups, pause, timers, audio and restart belong to this encounter.
++func get_session():
++	var n: Node = self
++	while n != null:
++		if n.has_meta("classic_session"): return n.get_meta("classic_session")
++		n = n.get_parent()
++	return null
+--- 系统/wave_spawner.gd
++++ ported/系统/wave_spawner.gd
+@@ -33,7 +33,7 @@
+ 	add_to_group("spawner")     # 让暂停菜单的作弊功能能找到我
+ 	# 先等 spawn_delay 秒，再生成这波敌机
+ 	var g := _gen
+-	await get_tree().create_timer(spawn_delay, false).timeout
++	await get_session().create_timer(spawn_delay, false).timeout
+ 	if g != _gen:
+ 		return                  # 期间发生了跳波 → 这次作废
+ 	if not _wave_done:
+@@ -60,6 +60,7 @@
+ 	_dive_cd = dive_interval                     # 第一次俯冲也等满一个间隔再开始
+ 
+ func _process(_delta):
++	_delta *= get_session().time_scale
+ 	# —— 第一波期间：每隔 dive_interval 秒抽一架活着的小兵去俯冲 ——
+ 	if _wave_done and not _reaper_spawned and dive_interval > 0.0:
+ 		_dive_cd -= _delta
+@@ -94,7 +95,7 @@
+ 
+ func _spawn_reaper_after_delay():
+ 	var g := _gen
+-	await get_tree().create_timer(reaper_delay, false).timeout
++	await get_session().create_timer(reaper_delay, false).timeout
+ 	if g != _gen:
+ 		return                          # 期间发生了跳波 → 作废
+ 	_spawn_reapers()
+@@ -110,7 +111,7 @@
+ 	var g := _gen
+ 	for i in range(reaper_count):
+ 		if i > 0:
+-			await get_tree().create_timer(reaper_interval, false).timeout
++			await get_session().create_timer(reaper_interval, false).timeout
+ 			if g != _gen:
+ 				return            # 期间跳波/重置 → 停止继续生成
+ 		var r = side_reaper_scene.instantiate()
+@@ -121,7 +122,7 @@
+ # —— 第三波：Boss 登场 ——
+ func _spawn_boss_after_delay():
+ 	var g := _gen
+-	await get_tree().create_timer(boss_delay, false).timeout
++	await get_session().create_timer(boss_delay, false).timeout
+ 	if g != _gen:
+ 		return                    # 期间跳波/重置 → 作废
+ 	_spawn_boss()
+@@ -135,11 +136,12 @@
+ func jump_to_wave(n: int) -> bool:
+ 	if n < 1 or n > 3:
+ 		return false                    # 只有 1、2、3 波，其它无效
++	get_session().diagnostic = true
+ 	_gen += 1                           # 作废所有进行中的延时定时器
+ 	# 清掉当前所有敌人与敌弹
+-	for e in get_tree().get_nodes_in_group("enemy"):
++	for e in get_session().get_nodes_in_group("enemy"):
+ 		e.queue_free()
+-	for b in get_tree().get_nodes_in_group("enemy_bullet"):
++	for b in get_session().get_nodes_in_group("enemy_bullet"):
+ 		b.queue_free()
+ 	_enemies.clear()
+ 	_reapers.clear()
+@@ -162,3 +164,11 @@
+ 		_boss_spawned = true            # 锁住，避免 _process 再次自动放 Boss
+ 		_spawn_boss()
+ 	return true
++
++# Port boundary: groups, pause, timers, audio and restart belong to this encounter.
++func get_session():
++	var n: Node = self
++	while n != null:
++		if n.has_meta("classic_session"): return n.get_meta("classic_session")
++		n = n.get_parent()
++	return null
+--- 敌人/dust skimmer/enemy.tscn
++++ ported/敌人/dust skimmer/enemy.tscn
+@@ -1,8 +1,8 @@
+-[gd_scene format=3 uid="uid://xo1klreqsu2e"]
++[gd_scene format=3]
+ 
+-[ext_resource type="Script" uid="uid://ccxeagcckc50h" path="res://敌人/dust skimmer/dust skimmer.gd" id="1_enemy"]
+-[ext_resource type="Texture2D" uid="uid://f10annofkb60" path="res://敌人/dust skimmer/art/dust skimmer.png" id="2_tex"]
+-[ext_resource type="AudioStream" uid="uid://cywti5ch3ta2k" path="res://敌人/dust skimmer/sound/dust skimmer子弹音效.wav" id="3_shoot"]
++[ext_resource type="Script" path="res://战斗/传统弹幕/legacy/敌人/dust skimmer/dust skimmer.gd" id="1_enemy"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/敌人/dust skimmer/art/dust skimmer.png" id="2_tex"]
++[ext_resource type="AudioStream" path="res://战斗/传统弹幕/legacy/敌人/dust skimmer/sound/dust skimmer子弹音效.wav" id="3_shoot"]
+ 
+ [node name="Enemy" type="Area2D" unique_id=1078567409]
+ script = ExtResource("1_enemy")
+--- 敌人/dust skimmer/dust skimmer.gd
++++ ported/敌人/dust skimmer/dust skimmer.gd
+@@ -37,8 +37,8 @@
+ @export var muzzle_left := Vector2(-50, 36)
+ @export var muzzle_center := Vector2(0, 124)
+ @export var muzzle_right := Vector2(50, 36)
+-var _bullet_scene := preload("res://敌人/dust skimmer/dust skimmer amo.tscn")
+-var _explosion_scene := preload("res://特效/explosion.tscn")   # 死亡爆炸动画
++var _bullet_scene := preload("res://战斗/传统弹幕/legacy/敌人/dust skimmer/dust skimmer amo.tscn")
++var _explosion_scene := preload("res://战斗/传统弹幕/legacy/特效/explosion.tscn")   # 死亡爆炸动画
+ var _fire_cd := 0.0
+ 
+ # 悬浮停留的高度（由编队管理器在生成时设置）
+@@ -71,6 +71,7 @@
+ 	area_entered.connect(_on_area_entered)
+ 
+ func _physics_process(delta):
++	delta *= get_session().time_scale
+ 	match _state:
+ 		State.ENTRY:
+ 			# —— 进场：从上方匀速飞下来，到达目标高度就停 ——
+@@ -91,7 +92,7 @@
+ 		State.AIM:
+ 			# —— 瞄准：原地停摆，机头在 aim_time 秒内转向玩家 ——
+ 			_aim_t += delta
+-			var p = get_tree().get_first_node_in_group("player")
++			var p = get_session().get_first_node_in_group("player")
+ 			if p == null:
+ 				_state = State.RETURN   # 玩家没了(死亡等) → 直接返航
+ 			else:
+@@ -187,8 +188,16 @@
+ 	fx.global_position = global_position
+ 	get_parent().add_child(fx)
+ 	# 加分：找到 HUD，告诉它加 100 分
+-	var hud = get_tree().get_first_node_in_group("hud")
++	var hud = get_session().get_first_node_in_group("hud")
+ 	if hud:
+ 		hud.add_score(200)
+ 	# 然后消失（以后这里还能加掉落等）
+ 	queue_free()
++
++# Port boundary: groups, pause, timers, audio and restart belong to this encounter.
++func get_session():
++	var n: Node = self
++	while n != null:
++		if n.has_meta("classic_session"): return n.get_meta("classic_session")
++		n = n.get_parent()
++	return null
+--- 特效/explosion.tscn
++++ ported/特效/explosion.tscn
+@@ -1,15 +1,15 @@
+ [gd_scene load_steps=11 format=3]
+ 
+-[ext_resource type="Script" path="res://特效/explosion.gd" id="s_exp"]
+-[ext_resource type="Texture2D" path="res://特效/art/通用爆炸帧/boom_1.png" id="t1"]
+-[ext_resource type="Texture2D" path="res://特效/art/通用爆炸帧/boom_2.png" id="t2"]
+-[ext_resource type="Texture2D" path="res://特效/art/通用爆炸帧/boom_3.png" id="t3"]
+-[ext_resource type="Texture2D" path="res://特效/art/通用爆炸帧/boom_4.png" id="t4"]
+-[ext_resource type="Texture2D" path="res://特效/art/通用爆炸帧/boom_5.png" id="t5"]
+-[ext_resource type="Texture2D" path="res://特效/art/通用爆炸帧/boom_6.png" id="t6"]
+-[ext_resource type="Texture2D" path="res://特效/art/通用爆炸帧/boom_7.png" id="t7"]
+-[ext_resource type="Texture2D" path="res://特效/art/通用爆炸帧/boom_8.png" id="t8"]
+-[ext_resource type="AudioStream" path="res://特效/sound/通用爆炸音效.wav" id="snd"]
++[ext_resource type="Script" path="res://战斗/传统弹幕/legacy/特效/explosion.gd" id="s_exp"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/特效/art/通用爆炸帧/boom_1.png" id="t1"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/特效/art/通用爆炸帧/boom_2.png" id="t2"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/特效/art/通用爆炸帧/boom_3.png" id="t3"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/特效/art/通用爆炸帧/boom_4.png" id="t4"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/特效/art/通用爆炸帧/boom_5.png" id="t5"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/特效/art/通用爆炸帧/boom_6.png" id="t6"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/特效/art/通用爆炸帧/boom_7.png" id="t7"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/特效/art/通用爆炸帧/boom_8.png" id="t8"]
++[ext_resource type="AudioStream" path="res://战斗/传统弹幕/legacy/特效/sound/通用爆炸音效.wav" id="snd"]
+ 
+ [sub_resource type="SpriteFrames" id="SpriteFrames_boom"]
+ animations = [{
+--- 敌人/dust skimmer/dust skimmer amo.tscn
++++ ported/敌人/dust skimmer/dust skimmer amo.tscn
+@@ -1,7 +1,7 @@
+-[gd_scene format=3 uid="uid://dyonoshqrnp6q"]
++[gd_scene format=3]
+ 
+-[ext_resource type="Script" uid="uid://dnp68o8bo66t2" path="res://敌人/dust skimmer/enemy_bullet.gd" id="1_eb"]
+-[ext_resource type="Texture2D" uid="uid://c5fmweaskwelg" path="res://敌人/dust skimmer/art/dust skimmer子弹.png" id="2_tex"]
++[ext_resource type="Script" path="res://战斗/传统弹幕/legacy/敌人/dust skimmer/enemy_bullet.gd" id="1_eb"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/敌人/dust skimmer/art/dust skimmer子弹.png" id="2_tex"]
+ 
+ [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_amo"]
+ radius = 11.0
+--- 敌人/dust skimmer/enemy_bullet.gd
++++ ported/敌人/dust skimmer/enemy_bullet.gd
+@@ -8,8 +8,17 @@
+ 	add_to_group("enemy_bullet")
+ 
+ func _physics_process(delta):
++	delta *= get_session().time_scale
+ 	# 向下移动（朝屏幕下方的玩家）
+ 	position.y += speed * delta
+ 	# 飞出屏幕底部就消失，避免越积越多
+ 	if position.y > get_viewport_rect().size.y + 100.0:
+ 		queue_free()
++
++# Port boundary: groups, pause, timers, audio and restart belong to this encounter.
++func get_session():
++	var n: Node = self
++	while n != null:
++		if n.has_meta("classic_session"): return n.get_meta("classic_session")
++		n = n.get_parent()
++	return null
+--- 场景/background.gd
++++ ported/场景/background.gd
+@@ -29,3 +29,11 @@
+ 
+ 	# 3) 告诉 Parallax2D：每隔“两段合起来的总高度”就无缝重复一次 → 无限
+ 	repeat_size = Vector2(0, seg_h * 2.0)
++
++# Port boundary: groups, pause, timers, audio and restart belong to this encounter.
++func get_session():
++	var n: Node = self
++	while n != null:
++		if n.has_meta("classic_session"): return n.get_meta("classic_session")
++		n = n.get_parent()
++	return null
+--- 玩家/player.tscn
++++ ported/玩家/player.tscn
+@@ -1,21 +1,21 @@
+-[gd_scene format=3 uid="uid://c3plvlettxra3"]
++[gd_scene format=3]
+ 
+-[ext_resource type="Script" uid="uid://cuuq28bi64kv1" path="res://玩家/player.gd" id="1_script"]
+-[ext_resource type="Texture2D" uid="uid://bcg3ca4ovxaqs" path="res://玩家/art/玩家飞机.png" id="2_ship"]
+-[ext_resource type="AudioStream" uid="uid://b2nijfrnstgup" path="res://玩家/sound/玩家主炮音效.wav" id="13_mainsfx"]
+-[ext_resource type="AudioStream" uid="uid://ch35wo630314i" path="res://玩家/sound/玩家副炮音效.wav" id="14_sidesfx"]
+-[ext_resource type="AudioStream" uid="uid://df5ixxeboin5y" path="res://界面/sound/界面嗖声.mp3" id="26_whoosh"]
+-[ext_resource type="Texture2D" uid="uid://dhgm8d0eyfwfx" path="res://玩家/art/玩家翻滚帧/roll_1.png" id="roll1"]
+-[ext_resource type="Texture2D" uid="uid://ksc1mjknv5kq" path="res://玩家/art/玩家翻滚帧/roll_2.png" id="roll2"]
+-[ext_resource type="Texture2D" uid="uid://bvc4k2usg462p" path="res://玩家/art/玩家翻滚帧/roll_3.png" id="roll3"]
+-[ext_resource type="Texture2D" uid="uid://dvteok4m6v11m" path="res://玩家/art/玩家翻滚帧/roll_4.png" id="roll4"]
+-[ext_resource type="Texture2D" uid="uid://lu62pgxx710i" path="res://玩家/art/玩家翻滚帧/roll_5.png" id="roll5"]
+-[ext_resource type="Texture2D" uid="uid://b7gjv1ys5c5i7" path="res://玩家/art/玩家翻滚帧/roll_6.png" id="roll6"]
+-[ext_resource type="Texture2D" uid="uid://pwnmurwtusb0" path="res://玩家/art/玩家翻滚帧/roll_7.png" id="roll7"]
+-[ext_resource type="Texture2D" uid="uid://oidjb8xl5ix0" path="res://玩家/art/玩家翻滚帧/roll_8.png" id="roll8"]
+-[ext_resource type="Texture2D" uid="uid://yjm4hbb18m1w" path="res://玩家/art/玩家翻滚帧/roll_9.png" id="roll9"]
+-[ext_resource type="Texture2D" uid="uid://bomf50ph3ueht" path="res://玩家/art/玩家翻滚帧/roll_10.png" id="roll10"]
+-[ext_resource type="Texture2D" uid="uid://df56nyxnsf4f2" path="res://玩家/art/玩家翻滚帧/roll_11.png" id="roll11"]
++[ext_resource type="Script" path="res://战斗/传统弹幕/legacy/玩家/player.gd" id="1_script"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/玩家/art/玩家飞机.png" id="2_ship"]
++[ext_resource type="AudioStream" path="res://战斗/传统弹幕/legacy/玩家/sound/玩家主炮音效.wav" id="13_mainsfx"]
++[ext_resource type="AudioStream" path="res://战斗/传统弹幕/legacy/玩家/sound/玩家副炮音效.wav" id="14_sidesfx"]
++[ext_resource type="AudioStream" path="res://战斗/传统弹幕/legacy/界面/sound/界面嗖声.mp3" id="26_whoosh"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/玩家/art/玩家翻滚帧/roll_1.png" id="roll1"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/玩家/art/玩家翻滚帧/roll_2.png" id="roll2"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/玩家/art/玩家翻滚帧/roll_3.png" id="roll3"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/玩家/art/玩家翻滚帧/roll_4.png" id="roll4"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/玩家/art/玩家翻滚帧/roll_5.png" id="roll5"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/玩家/art/玩家翻滚帧/roll_6.png" id="roll6"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/玩家/art/玩家翻滚帧/roll_7.png" id="roll7"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/玩家/art/玩家翻滚帧/roll_8.png" id="roll8"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/玩家/art/玩家翻滚帧/roll_9.png" id="roll9"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/玩家/art/玩家翻滚帧/roll_10.png" id="roll10"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/玩家/art/玩家翻滚帧/roll_11.png" id="roll11"]
+ 
+ [sub_resource type="SpriteFrames" id="SpriteFrames_roll"]
+ animations = [{
+--- 玩家/player.gd
++++ ported/玩家/player.gd
+@@ -14,9 +14,9 @@
+ @export var muzzle_offset := 260.0     # 主炮子弹从飞机中心往前(上)多少像素冒出来
+ @export var side_offset_x := 55.0      # 两门副炮离飞机中心左右各多远
+ @export var side_offset_y := 150.0      # 副炮口往前(上)多少像素
+-var _bullet_scene := preload("res://玩家/bullet.tscn")
+-var _side_scene := preload("res://玩家/副炮子弹.tscn")
+-var _death_scene := preload("res://玩家/player_death.tscn")   # 死亡爆炸特效
++var _bullet_scene := preload("res://战斗/传统弹幕/legacy/玩家/bullet.tscn")
++var _side_scene := preload("res://战斗/传统弹幕/legacy/玩家/副炮子弹.tscn")
++var _death_scene := preload("res://战斗/传统弹幕/legacy/玩家/player_death.tscn")   # 死亡爆炸特效
+ var _dying := false                                            # 已经在播死亡演出了？（防重复触发）
+ var _main_cooldown := 0.0
+ var _side_cooldown := 0.0
+@@ -78,7 +78,7 @@
+ @export var shield_blink_hz := 9.0      # 护盾每秒闪几次。调大=闪得更急促
+ @export var shield_dim_alpha := 0.2     # 闪烁"暗"那一下的亮度（0=完全灭、1=几乎不闪）
+ @export var shield_block_margin := 24.0 # 挡子弹的距离容差（把子弹算多厚）。调大=更早把弹挡下
+-const SHIELD_TEX_PATH := "res://玩家/art/玩家护盾.png"
++const SHIELD_TEX_PATH := "res://战斗/传统弹幕/legacy/玩家/art/玩家护盾.png"
+ const SHIELD_TEX_CENTER := Vector2(620, 720)   # 贴图里弧的"圆心"像素坐标（让它对齐飞机中心）
+ const SHIELD_TEX_RADIUS := 460.0               # 贴图里弧的半径（像素），用来换算缩放
+ var _shield_sprite: Sprite2D                   # 护盾贴图节点（代码里创建，平时隐藏）
+@@ -113,6 +113,7 @@
+ 	add_child(_shield_sprite)
+ 
+ func _physics_process(delta):
++	delta *= get_session().time_scale
+ 	# —— 通关谢幕：接管一切操控——先飞回开局位置，再蓄力、爆发冲出屏幕顶 ——
+ 	if _finale:
+ 		# 阶段 0：用正常飞行速度回到开局出生点（途中机身按移动方向自然侧倾）
+@@ -140,7 +141,7 @@
+ 			# 爆发阶段：加速度猛增，一瞬间窜出去
+ 			if not _finale_burst_done:
+ 				_finale_burst_done = true
+-				var cam = get_tree().get_first_node_in_group("camera")
++				var cam = get_session().get_first_node_in_group("camera")
+ 				if cam:
+ 					cam.shake(finale_burst_shake)   # 点火瞬间震一下，强化冲击感
+ 			_finale_speed += finale_burst_accel * delta
+@@ -155,7 +156,7 @@
+ 		int(Input.is_key_pressed(KEY_S)) - int(Input.is_key_pressed(KEY_W))
+ 	)
+ 	direction = (direction + wasd).limit_length(1.0)   # 两种输入叠加，并限制最大不超过 1（斜向不会更快）
+-	velocity = direction * speed
++	velocity = direction * speed * get_session().time_scale
+ 	move_and_slide()
+ 
+ 	# —— 撞到 Boss 实体就扣血（无敌期间 hit_by_enemy 会自动忽略，不会一下扣光）——
+@@ -258,7 +259,7 @@
+ # 护盾亮着时：把飞进护盾扇形（同一朝向、同一角度范围）的敌弹消掉，表现为被挡。
+ func _block_bullets_with_shield():
+ 	var half := deg_to_rad(shield_arc_deg) / 2.0
+-	for b in get_tree().get_nodes_in_group("enemy_bullet"):
++	for b in get_session().get_nodes_in_group("enemy_bullet"):
+ 		if not is_instance_valid(b):
+ 			continue
+ 		var to_b: Vector2 = b.global_position - global_position
+@@ -353,20 +354,23 @@
+ 
+ func _init_hud_hearts():
+ 	# 把血条上的爱心数量补齐到 max_hearts（多退少补）
+-	var hud = get_tree().get_first_node_in_group("hud")
++	var hud = get_session().get_first_node_in_group("hud")
+ 	if hud and hud.has_method("set_max_hearts"):
+ 		hud.set_max_hearts(max_hearts)
+ 
+ func set_god_mode(on: bool) -> void:
+ 	# 开发者作弊：开挂模式。开着时完全免伤 + 攻击力×god_damage_mult；血条显示成 ♾️
+ 	_god_mode = on
+-	var hud = get_tree().get_first_node_in_group("hud")
++	if on: get_session().diagnostic = true
++	var hud = get_session().get_first_node_in_group("hud")
+ 	if hud and hud.has_method("set_infinite_hearts"):
+-		hud.set_infinite_hearts(on)
++		hud.set_infinite_hearts(on or get_session().practice_invincible)
+ 		if not on:
+ 			hud.set_hearts(_hearts)   # 关掉作弊 → 恢复显示真实血量
+ 
+ func _take_damage(from_dir := Vector2.UP):
++	if get_session().practice_invincible:
++		return
+ 	if _god_mode:
+ 		return   # 开挂模式中：不扣血、不罚分、不震屏
+ 	# 在受击方向亮起弧形护盾（持续整个无敌时间，期间闪烁并抵挡这一侧的敌弹）
+@@ -379,7 +383,7 @@
+ 	elif _core_intact:
+ 		_core_intact = false   # 护盾打光后被打中：核心血顶掉这一下，不死，也不亮护盾
+ 	# 扣血时再去找 HUD（此时一切都已就绪）并刷新护盾显示 + 闪烁提醒
+-	var hud = get_tree().get_first_node_in_group("hud")
++	var hud = get_session().get_first_node_in_group("hud")
+ 	if hud:
+ 		hud.set_hearts(_hearts)
+ 		hud.flash_hearts(invincible_time)   # 护盾闪烁，持续整个无敌时间
+@@ -387,7 +391,7 @@
+ 		var n = max_hearts - _hearts
+ 		hud.add_score(-(50 + 50 * n))
+ 	# 屏幕剧烈震动
+-	var cam = get_tree().get_first_node_in_group("camera")
++	var cam = get_session().get_first_node_in_group("camera")
+ 	if cam:
+ 		cam.shake(hit_shake_strength)
+ 	_invincible = invincible_time   # 进入短暂无敌
+@@ -410,7 +414,15 @@
+ 	set_physics_process(false)
+ 	_hurtbox.set_deferred("monitoring", false)
+ 	# 等爆炸放完再弹结束画面（9帧 ÷ 7fps ≈ 1.3 秒）
+-	await get_tree().create_timer(1.3).timeout
+-	var go = get_tree().get_first_node_in_group("game_over")
++	await get_session().create_timer(1.3).timeout
++	var go = get_session().get_first_node_in_group("game_over")
+ 	if go:
+ 		go.show_game_over()
++
++# Port boundary: groups, pause, timers, audio and restart belong to this encounter.
++func get_session():
++	var n: Node = self
++	while n != null:
++		if n.has_meta("classic_session"): return n.get_meta("classic_session")
++		n = n.get_parent()
++	return null
+--- 玩家/player_death.tscn
++++ ported/玩家/player_death.tscn
+@@ -1,16 +1,16 @@
+ [gd_scene load_steps=12 format=3]
+ 
+-[ext_resource type="Script" path="res://特效/explosion.gd" id="s_exp"]
+-[ext_resource type="Texture2D" path="res://玩家/art/玩家爆炸帧/boom_1.png" id="t1"]
+-[ext_resource type="Texture2D" path="res://玩家/art/玩家爆炸帧/boom_2.png" id="t2"]
+-[ext_resource type="Texture2D" path="res://玩家/art/玩家爆炸帧/boom_3.png" id="t3"]
+-[ext_resource type="Texture2D" path="res://玩家/art/玩家爆炸帧/boom_4.png" id="t4"]
+-[ext_resource type="Texture2D" path="res://玩家/art/玩家爆炸帧/boom_5.png" id="t5"]
+-[ext_resource type="Texture2D" path="res://玩家/art/玩家爆炸帧/boom_6.png" id="t6"]
+-[ext_resource type="Texture2D" path="res://玩家/art/玩家爆炸帧/boom_7.png" id="t7"]
+-[ext_resource type="Texture2D" path="res://玩家/art/玩家爆炸帧/boom_8.png" id="t8"]
+-[ext_resource type="Texture2D" path="res://玩家/art/玩家爆炸帧/boom_9.png" id="t9"]
+-[ext_resource type="AudioStream" path="res://特效/sound/通用爆炸音效.wav" id="snd"]
++[ext_resource type="Script" path="res://战斗/传统弹幕/legacy/特效/explosion.gd" id="s_exp"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/玩家/art/玩家爆炸帧/boom_1.png" id="t1"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/玩家/art/玩家爆炸帧/boom_2.png" id="t2"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/玩家/art/玩家爆炸帧/boom_3.png" id="t3"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/玩家/art/玩家爆炸帧/boom_4.png" id="t4"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/玩家/art/玩家爆炸帧/boom_5.png" id="t5"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/玩家/art/玩家爆炸帧/boom_6.png" id="t6"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/玩家/art/玩家爆炸帧/boom_7.png" id="t7"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/玩家/art/玩家爆炸帧/boom_8.png" id="t8"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/玩家/art/玩家爆炸帧/boom_9.png" id="t9"]
++[ext_resource type="AudioStream" path="res://战斗/传统弹幕/legacy/特效/sound/通用爆炸音效.wav" id="snd"]
+ 
+ [sub_resource type="SpriteFrames" id="SpriteFrames_death"]
+ animations = [{
+--- 玩家/副炮子弹.tscn
++++ ported/玩家/副炮子弹.tscn
+@@ -1,7 +1,7 @@
+ [gd_scene format=3]
+ 
+-[ext_resource type="Script" uid="uid://d3nv4qisy8m1r" path="res://玩家/player bullet.gd" id="1_bullet"]
+-[ext_resource type="Texture2D" path="res://玩家/art/玩家副炮子弹.png" id="2_tex"]
++[ext_resource type="Script" path="res://战斗/传统弹幕/legacy/玩家/player bullet.gd" id="1_bullet"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/玩家/art/玩家副炮子弹.png" id="2_tex"]
+ 
+ [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_side"]
+ radius = 10.0
+--- 玩家/player bullet.gd
++++ ported/玩家/player bullet.gd
+@@ -10,8 +10,17 @@
+ 	add_to_group("bullet")
+ 
+ func _physics_process(delta):
++	delta *= get_session().time_scale
+ 	# 向上移动（屏幕里 y 减小 = 往上）
+ 	position.y -= speed * delta
+ 	# 飞出屏幕顶部（留 100 像素余量）就把自己释放掉，避免越积越多
+ 	if position.y < -100.0:
+ 		queue_free()
++
++# Port boundary: groups, pause, timers, audio and restart belong to this encounter.
++func get_session():
++	var n: Node = self
++	while n != null:
++		if n.has_meta("classic_session"): return n.get_meta("classic_session")
++		n = n.get_parent()
++	return null
+--- 玩家/bullet.tscn
++++ ported/玩家/bullet.tscn
+@@ -1,7 +1,7 @@
+-[gd_scene format=3 uid="uid://c0nijfcgp1m11"]
++[gd_scene format=3]
+ 
+-[ext_resource type="Script" uid="uid://d3nv4qisy8m1r" path="res://玩家/player bullet.gd" id="1_bullet"]
+-[ext_resource type="Texture2D" uid="uid://m3kxoywaw6ie" path="res://玩家/art/玩家主炮子弹.png" id="2_tex"]
++[ext_resource type="Script" path="res://战斗/传统弹幕/legacy/玩家/player bullet.gd" id="1_bullet"]
++[ext_resource type="Texture2D" path="res://战斗/传统弹幕/legacy/玩家/art/玩家主炮子弹.png" id="2_tex"]
+ 
+ [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_bullet"]
+ radius = 12.0

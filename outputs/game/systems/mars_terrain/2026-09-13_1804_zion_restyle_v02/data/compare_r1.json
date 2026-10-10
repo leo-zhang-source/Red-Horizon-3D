@@ -1,0 +1,662 @@
+{
+ "tag": "r1",
+ "heightmap_vs_prototype_r4": {
+  "badland": {
+   "identical": true,
+   "max_abs_m": 0.0
+  },
+  "dune_site": {
+   "identical": true,
+   "max_abs_m": 0.0
+  },
+  "slickrock": {
+   "identical": true,
+   "max_abs_m": 0.0
+  }
+ },
+ "interior_v02_vs_v01": {
+  "i2_platform": {
+   "changed_share": 0.012123,
+   "max_diff": 162,
+   "changed_bbox_xyxy": [
+    0,
+    933,
+    2016,
+    1144
+   ]
+  },
+  "i4_ceiling": {
+   "changed_share": 0.0,
+   "max_diff": 0
+  },
+  "i5_overview": {
+   "changed_share": 0.011189,
+   "max_diff": 92,
+   "changed_bbox_xyxy": [
+    0,
+    750,
+    3419,
+    2024
+   ]
+  },
+  "i7_breach_from_floor": {
+   "changed_share": 0.0,
+   "max_diff": 0
+  },
+  "i8_breach_looking_up": {
+   "changed_share": 0.0,
+   "max_diff": 0
+  }
+ },
+ "outdoor_v02_vs_prototype_r4Rp": {
+  "01_door_eye": {
+   "resized_from": [
+    [
+     2146,
+     3420,
+     3
+    ],
+    [
+     720,
+     1280,
+     3
+    ]
+   ],
+   "changed_share_gt8": 0.2097,
+   "mean_ground_v02": [
+    0.3925,
+    0.1994,
+    0.1137
+   ],
+   "mean_ground_r4Rp": [
+    0.3824,
+    0.1956,
+    0.1132
+   ]
+  },
+  "03_apron_out": {
+   "resized_from": [
+    [
+     2146,
+     3420,
+     3
+    ],
+    [
+     720,
+     1280,
+     3
+    ]
+   ],
+   "changed_share_gt8": 0.03295,
+   "mean_ground_v02": [
+    0.445,
+    0.2565,
+    0.1383
+   ],
+   "mean_ground_r4Rp": [
+    0.4486,
+    0.259,
+    0.1407
+   ]
+  },
+  "05_back_at_hangar": {
+   "resized_from": [
+    [
+     2146,
+     3420,
+     3
+    ],
+    [
+     720,
+     1280,
+     3
+    ]
+   ],
+   "changed_share_gt8": 0.04475,
+   "mean_ground_v02": [
+    0.6462,
+    0.3702,
+    0.2209
+   ],
+   "mean_ground_r4Rp": [
+    0.6486,
+    0.3717,
+    0.2223
+   ]
+  },
+  "06_overview_300m": {
+   "resized_from": [
+    [
+     2146,
+     3420,
+     3
+    ],
+    [
+     720,
+     1280,
+     3
+    ]
+   ],
+   "changed_share_gt8": 0.02964,
+   "mean_ground_v02": [
+    0.6149,
+    0.4409,
+    0.3627
+   ],
+   "mean_ground_r4Rp": [
+    0.6158,
+    0.4444,
+    0.3675
+   ]
+  },
+  "13_flight_low": {
+   "resized_from": [
+    [
+     2146,
+     3420,
+     3
+    ],
+    [
+     720,
+     1280,
+     3
+    ]
+   ],
+   "changed_share_gt8": 0.12461,
+   "mean_ground_v02": [
+    0.6335,
+    0.3503,
+    0.2095
+   ],
+   "mean_ground_r4Rp": [
+    0.6349,
+    0.352,
+    0.2114
+   ]
+  },
+  "14_flight_high": {
+   "resized_from": [
+    [
+     2146,
+     3420,
+     3
+    ],
+    [
+     720,
+     1280,
+     3
+    ]
+   ],
+   "changed_share_gt8": 0.06943,
+   "mean_ground_v02": [
+    0.6174,
+    0.4103,
+    0.3166
+   ],
+   "mean_ground_r4Rp": [
+    0.6184,
+    0.4136,
+    0.3208
+   ]
+  },
+  "16_side_700m": {
+   "resized_from": [
+    [
+     2146,
+     3420,
+     3
+    ],
+    [
+     720,
+     1280,
+     3
+    ]
+   ],
+   "changed_share_gt8": 0.03846,
+   "mean_ground_v02": [
+    0.6342,
+    0.337,
+    0.1784
+   ],
+   "mean_ground_r4Rp": [
+    0.6353,
+    0.3391,
+    0.1807
+   ]
+  },
+  "20_badlands_close": {
+   "resized_from": [
+    [
+     2146,
+     3420,
+     3
+    ],
+    [
+     720,
+     1280,
+     3
+    ]
+   ],
+   "changed_share_gt8": 0.04877,
+   "mean_ground_v02": [
+    0.6477,
+    0.3304,
+    0.1703
+   ],
+   "mean_ground_r4Rp": [
+    0.6489,
+    0.3327,
+    0.1729
+   ]
+  },
+  "20_canyon_close": {
+   "resized_from": [
+    [
+     2146,
+     3420,
+     3
+    ],
+    [
+     720,
+     1280,
+     3
+    ]
+   ],
+   "changed_share_gt8": 0.03907,
+   "mean_ground_v02": [
+    0.6368,
+    0.3399,
+    0.1852
+   ],
+   "mean_ground_r4Rp": [
+    0.6386,
+    0.3413,
+    0.1866
+   ]
+  },
+  "20_crater_close": {
+   "resized_from": [
+    [
+     2146,
+     3420,
+     3
+    ],
+    [
+     720,
+     1280,
+     3
+    ]
+   ],
+   "changed_share_gt8": 0.02443,
+   "mean_ground_v02": [
+    0.654,
+    0.3565,
+    0.201
+   ],
+   "mean_ground_r4Rp": [
+    0.6522,
+    0.3556,
+    0.2013
+   ]
+  },
+  "20_mesa_close": {
+   "resized_from": [
+    [
+     2146,
+     3420,
+     3
+    ],
+    [
+     720,
+     1280,
+     3
+    ]
+   ],
+   "changed_share_gt8": 0.02671,
+   "mean_ground_v02": [
+    0.6015,
+    0.2775,
+    0.1232
+   ],
+   "mean_ground_r4Rp": [
+    0.5995,
+    0.2765,
+    0.1231
+   ]
+  },
+  "20_old_dune_site_close": {
+   "resized_from": [
+    [
+     2146,
+     3420,
+     3
+    ],
+    [
+     720,
+     1280,
+     3
+    ]
+   ],
+   "changed_share_gt8": 0.11492,
+   "mean_ground_v02": [
+    0.6815,
+    0.3478,
+    0.1716
+   ],
+   "mean_ground_r4Rp": [
+    0.6809,
+    0.3475,
+    0.1722
+   ]
+  },
+  "20_slickrock_close": {
+   "resized_from": [
+    [
+     2146,
+     3420,
+     3
+    ],
+    [
+     720,
+     1280,
+     3
+    ]
+   ],
+   "changed_share_gt8": 0.01553,
+   "mean_ground_v02": [
+    0.6431,
+    0.3527,
+    0.2005
+   ],
+   "mean_ground_r4Rp": [
+    0.6411,
+    0.3512,
+    0.2
+   ]
+  },
+  "21_badlands_mid": {
+   "resized_from": [
+    [
+     2146,
+     3420,
+     3
+    ],
+    [
+     720,
+     1280,
+     3
+    ]
+   ],
+   "changed_share_gt8": 0.10156,
+   "mean_ground_v02": [
+    0.6212,
+    0.3693,
+    0.2597
+   ],
+   "mean_ground_r4Rp": [
+    0.6227,
+    0.3727,
+    0.2639
+   ]
+  },
+  "21_canyon_mid": {
+   "resized_from": [
+    [
+     2146,
+     3420,
+     3
+    ],
+    [
+     720,
+     1280,
+     3
+    ]
+   ],
+   "changed_share_gt8": 0.07169,
+   "mean_ground_v02": [
+    0.6224,
+    0.3842,
+    0.2734
+   ],
+   "mean_ground_r4Rp": [
+    0.6227,
+    0.3857,
+    0.2757
+   ]
+  },
+  "21_crater_mid": {
+   "resized_from": [
+    [
+     2146,
+     3420,
+     3
+    ],
+    [
+     720,
+     1280,
+     3
+    ]
+   ],
+   "changed_share_gt8": 0.05514,
+   "mean_ground_v02": [
+    0.6077,
+    0.3711,
+    0.2682
+   ],
+   "mean_ground_r4Rp": [
+    0.6072,
+    0.3731,
+    0.2714
+   ]
+  },
+  "21_mesa_mid": {
+   "resized_from": [
+    [
+     2146,
+     3420,
+     3
+    ],
+    [
+     720,
+     1280,
+     3
+    ]
+   ],
+   "changed_share_gt8": 0.06223,
+   "mean_ground_v02": [
+    0.5934,
+    0.3495,
+    0.2482
+   ],
+   "mean_ground_r4Rp": [
+    0.592,
+    0.3513,
+    0.2512
+   ]
+  },
+  "21_old_dune_site_mid": {
+   "resized_from": [
+    [
+     2146,
+     3420,
+     3
+    ],
+    [
+     720,
+     1280,
+     3
+    ]
+   ],
+   "changed_share_gt8": 0.11787,
+   "mean_ground_v02": [
+    0.6451,
+    0.3899,
+    0.268
+   ],
+   "mean_ground_r4Rp": [
+    0.6448,
+    0.3917,
+    0.2712
+   ]
+  },
+  "21_slickrock_mid": {
+   "resized_from": [
+    [
+     2146,
+     3420,
+     3
+    ],
+    [
+     720,
+     1280,
+     3
+    ]
+   ],
+   "changed_share_gt8": 0.06551,
+   "mean_ground_v02": [
+    0.5943,
+    0.3712,
+    0.2729
+   ],
+   "mean_ground_r4Rp": [
+    0.5965,
+    0.3754,
+    0.2776
+   ]
+  }
+ },
+ "metrics": {
+  "v02_r1": {
+   "window": [
+    3420,
+    2146
+   ],
+   "undrawn_waits": 0,
+   "stale": [],
+   "views": {
+    "01_door_eye": {
+     "draw_shadow": 962.0,
+     "draw_visible": 438.0,
+     "frame_ms": 8.23,
+     "primitives_shadow": 183570.0,
+     "primitives_visible": 199716.0,
+     "samples": 24
+    },
+    "03_apron_out": {
+     "draw_shadow": 62.0,
+     "draw_visible": 107.0,
+     "frame_ms": 7.16,
+     "primitives_shadow": 77712.0,
+     "primitives_visible": 164172.0,
+     "samples": 24
+    },
+    "05_back_at_hangar": {
+     "draw_shadow": 5130.0,
+     "draw_visible": 2665.0,
+     "frame_ms": 7.64,
+     "primitives_shadow": 677338.0,
+     "primitives_visible": 481723.0,
+     "samples": 24
+    },
+    "06_overview_300m": {
+     "draw_shadow": 2547.0,
+     "draw_visible": 2658.0,
+     "frame_ms": 7.87,
+     "primitives_shadow": 301217.0,
+     "primitives_visible": 419685.0,
+     "samples": 24
+    },
+    "13_flight_low": {
+     "draw_shadow": 38.0,
+     "draw_visible": 110.0,
+     "frame_ms": 7.62,
+     "primitives_shadow": 64240.0,
+     "primitives_visible": 189680.0,
+     "samples": 24
+    },
+    "14_flight_high": {
+     "draw_shadow": 14.0,
+     "draw_visible": 107.0,
+     "frame_ms": 6.72,
+     "primitives_shadow": 22800.0,
+     "primitives_visible": 159200.0,
+     "samples": 24
+    },
+    "16_side_700m": {
+     "draw_shadow": 39.0,
+     "draw_visible": 100.0,
+     "frame_ms": 6.68,
+     "primitives_shadow": 49600.0,
+     "primitives_visible": 160384.0,
+     "samples": 24
+    }
+   }
+  },
+  "v01_r1": {
+   "window": [
+    3420,
+    2146
+   ],
+   "undrawn_waits": 0,
+   "stale": [],
+   "views": {
+    "01_door_eye": {
+     "draw_shadow": 964.0,
+     "draw_visible": 438.0,
+     "frame_ms": 8.4,
+     "primitives_shadow": 170530.0,
+     "primitives_visible": 167476.0,
+     "samples": 24
+    },
+    "03_apron_out": {
+     "draw_shadow": 64.0,
+     "draw_visible": 108.0,
+     "frame_ms": 7.2,
+     "primitives_shadow": 63312.0,
+     "primitives_visible": 129452.0,
+     "samples": 24
+    },
+    "05_back_at_hangar": {
+     "draw_shadow": 5129.0,
+     "draw_visible": 2665.0,
+     "frame_ms": 8.03,
+     "primitives_shadow": 672298.0,
+     "primitives_visible": 485323.0,
+     "samples": 24
+    },
+    "06_overview_300m": {
+     "draw_shadow": 2544.0,
+     "draw_visible": 2657.0,
+     "frame_ms": 7.41,
+     "primitives_shadow": 297697.0,
+     "primitives_visible": 408965.0,
+     "samples": 24
+    },
+    "13_flight_low": {
+     "draw_shadow": 22.0,
+     "draw_visible": 105.0,
+     "frame_ms": 6.29,
+     "primitives_shadow": 7760.0,
+     "primitives_visible": 130560.0,
+     "samples": 24
+    },
+    "14_flight_high": {
+     "draw_shadow": 10.0,
+     "draw_visible": 105.0,
+     "frame_ms": 6.75,
+     "primitives_shadow": 3920.0,
+     "primitives_visible": 106640.0,
+     "samples": 24
+    },
+    "16_side_700m": {
+     "draw_shadow": 22.0,
+     "draw_visible": 98.0,
+     "frame_ms": 5.53,
+     "primitives_shadow": 5760.0,
+     "primitives_visible": 115824.0,
+     "samples": 24
+    }
+   }
+  }
+ }
+}

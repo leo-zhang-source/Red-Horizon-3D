@@ -1,0 +1,127 @@
+{
+  "source_json": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+  "actual_json": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/actual_geometry_r3.json",
+  "parameter_source": "outputs/art/assets/mantis_lux/2026-10-08_2223_integrated_support_proposal_v52/data/proposed_parameters.json",
+  "source_ids": [
+    "ext.repair_skin.upper",
+    "hull.upper"
+  ],
+  "additional_shell_sources": {
+    "hull.lower": "current",
+    "ext.repair_skin.lower": "restored"
+  },
+  "foundation_id": "B14.laser.foundation",
+  "root_ids": [
+    "B14.laser.platform",
+    "B14.laser.yaw",
+    "B14.laser.pitch"
+  ],
+  "shell_policy": "all complete original hull upper/lower and repair upper/lower triangle fibres; b at or above every fibre over A38, including rear; no invented closed-solid classification",
+  "definition_number_policy": "world floats preserved as exact binary64 rationals; textual design decimal constants including yc expression interpreted as exact decimal rationals; no rounded yc or matrix reapplication",
+  "F": [
+    [
+      -54,
+      -824
+    ],
+    [
+      54,
+      -824
+    ],
+    [
+      66,
+      -812
+    ],
+    [
+      66,
+      -764
+    ],
+    [
+      54,
+      -752
+    ],
+    [
+      -54,
+      -752
+    ],
+    [
+      -66,
+      -764
+    ],
+    [
+      -66,
+      -812
+    ]
+  ],
+  "stages": [
+    "input_consumption",
+    "annulus_and_declared_domains",
+    "full_source_upper_envelope",
+    "positive_area_qualifications",
+    "closed_edges_vertices_vertical_fibres",
+    "complete_original_shell_exclusion",
+    "independent_area_targets"
+  ],
+  "area_abs_width": "0.000001",
+  "area_relative_width": "0.000000001",
+  "representation_total_bound_m": "0.0001",
+  "physical_tolerance_spent_this_exact_proof": "0",
+  "limits": {
+    "overall_seconds": 300,
+    "supervisor_seconds": 270,
+    "worker_seconds": 210,
+    "hard_rss_bytes": 3221225472,
+    "early_rss_bytes": 2684354560,
+    "sample_interval_seconds": 0.025,
+    "max_observation_gap_seconds": 0.1,
+    "evidence_total_bytes": 268435456,
+    "metadata_reserve_bytes": 4194304,
+    "file_bytes": 67108864,
+    "record_bytes": 1048576,
+    "shard_bytes": 33554432,
+    "max_shards": 8,
+    "evidence_files": 4096,
+    "input_json_bytes": 33554432,
+    "records": 200000,
+    "stdout_bytes": 1048576,
+    "observer_log_bytes": 2097152
+  },
+  "math_limits": {
+    "fraction_bits": 2048,
+    "polygon_vertices": 128,
+    "poly_coefficients": 200,
+    "input_vertices": 100000,
+    "input_triangles": 10000,
+    "domain_triangles": 10000,
+    "domain_pairs": 20000,
+    "active_cells": 1024,
+    "fragments": 50000,
+    "overlay_pairs": 250000,
+    "cell_pairs": 2000000,
+    "dominance_pairs": 1000000,
+    "qualification_pairs": 1000000,
+    "closed_segments": 8192,
+    "closed_events": 500000,
+    "events_per_segment": 4096,
+    "fibre_pieces_per_segment": 4096,
+    "fibre_pair_events": 2000000,
+    "fibre_source_pairs": 4000000,
+    "shell_pairs": 1000000,
+    "sign_proofs": 500000,
+    "poly_ops": 5000000,
+    "poly_evaluations": 2000000,
+    "poly_divisions": 1000000,
+    "witness_nodes": 100000,
+    "witness_nodes_per_proof": 512,
+    "witness_depth": 64,
+    "area_bands": 1024,
+    "integral_cache_points": 1024,
+    "area_slabs": 1024,
+    "clips": 5000000,
+    "source_visits": 10000,
+    "worker_checks": 2000000,
+    "area_fraction_bits": 16384,
+    "failure_source_checks": 1100000,
+    "failure_witness_attempts": 260,
+    "isolated_points": 8192
+  }
+}

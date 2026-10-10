@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-10-07_2348_c_plan_coverage_v01",
+  "role": "C read-only plan coverage",
+  "input_release": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/data/plan_release.json",
+  "input_release_sha256": "b102c25166e8e61b845c22cb909c530cb192072cf0fd3955925385865c5e70d0",
+  "status": "released_plan_rechecked_model_review_pending",
+  "report": "reports/C_PLAN_COVERAGE.md",
+  "release_recheck": "reports/RELEASE_RECHECK.md",
+  "released_input_sha256": "2c03f716255f221db9eb3017105012beaeb1287c03e0f9c3f1e7c504f72e38ab",
+  "model_opened": false,
+  "blender_run": false,
+  "R3_quality_status": "unverified_saved_only",
+  "findings": ["initial_inventory_stale_handoff_wording_resolved_in_release", "initial_hold_restore_field_ambiguity_resolved_in_release"],
+  "next_action": "Wait for registered fixed B module or stage handoff; C independently checks the actual frozen output against the released design plan and reports to A and P."
+}

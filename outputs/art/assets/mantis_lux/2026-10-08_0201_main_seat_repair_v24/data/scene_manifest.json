@@ -1,0 +1,498 @@
+{
+  "source": "frozen v21 l0",
+  "source_candidate_sha256": "40f4ce91f48f5b07a39a784b07d960b57772ec3f443fe56a5d37567bd4b87de6",
+  "objects": [
+    {
+      "stable_id": "B14.laser.platform",
+      "scope": "interface_roots",
+      "source_parent": "laser.mount",
+      "source_bounds": null,
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B14.laser.yaw",
+      "scope": "interface_roots",
+      "source_parent": "B14.laser.platform",
+      "source_bounds": null,
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B14.laser.pitch",
+      "scope": "interface_roots",
+      "source_parent": "B14.laser.yaw",
+      "source_bounds": null,
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B14.laser.fitted_plinth",
+      "scope": "editable_support",
+      "source_parent": "B14.laser.platform",
+      "source_bounds": [
+        [
+          -82.0,
+          -814.0,
+          51.139556884765625
+        ],
+        [
+          82.0,
+          -758.0,
+          79.93426513671875
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B14.laser.foundation",
+      "scope": "editable_support",
+      "source_parent": "B14.laser.platform",
+      "source_bounds": [
+        [
+          -32.0,
+          -818.0,
+          81.0
+        ],
+        [
+          32.0,
+          -754.0,
+          83.0
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B14.laser.bearing",
+      "scope": "editable_support",
+      "source_parent": "B14.laser.platform",
+      "source_bounds": [
+        [
+          -28.0,
+          -814.0,
+          83.0
+        ],
+        [
+          28.0,
+          -758.0,
+          86.0
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B14.laser.bearing_inlay",
+      "scope": "editable_support",
+      "source_parent": "B14.laser.platform",
+      "source_bounds": [
+        [
+          -28.0,
+          -814.0,
+          86.0
+        ],
+        [
+          28.0,
+          -758.0,
+          87.0
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B14.laser.yoke.-1",
+      "scope": "editable_support",
+      "source_parent": "B14.laser.yaw",
+      "source_bounds": [
+        [
+          -60.0,
+          -804.0,
+          93.0
+        ],
+        [
+          -50.0,
+          -720.0390625,
+          157.0
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B14.laser.yoke.1",
+      "scope": "editable_support",
+      "source_parent": "B14.laser.yaw",
+      "source_bounds": [
+        [
+          50.0,
+          -804.0,
+          93.0
+        ],
+        [
+          60.0,
+          -720.0390625,
+          157.0
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B14.laser.yoke_trim.-1",
+      "scope": "editable_support",
+      "source_parent": "B14.laser.yaw",
+      "source_bounds": [
+        [
+          -62.0,
+          -754.0,
+          118.0
+        ],
+        [
+          -59.5,
+          -718.0,
+          154.0
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B14.laser.yoke_trim.1",
+      "scope": "editable_support",
+      "source_parent": "B14.laser.yaw",
+      "source_bounds": [
+        [
+          59.5,
+          -754.0,
+          118.0
+        ],
+        [
+          62.0,
+          -718.0,
+          154.0
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B14.laser.trunnion.-1",
+      "scope": "editable_support",
+      "source_parent": "B14.laser.pitch",
+      "source_bounds": [
+        [
+          -64.0,
+          -746.0,
+          126.0
+        ],
+        [
+          -32.999996185302734,
+          -726.0,
+          146.0
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B14.laser.trunnion.1",
+      "scope": "editable_support",
+      "source_parent": "B14.laser.pitch",
+      "source_bounds": [
+        [
+          33.0,
+          -746.0,
+          126.0
+        ],
+        [
+          64.0,
+          -726.0,
+          146.0
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B14.laser.axle_cap.-1",
+      "scope": "editable_support",
+      "source_parent": "B14.laser.pitch",
+      "source_bounds": [
+        [
+          -66.0,
+          -750.0,
+          122.0
+        ],
+        [
+          -62.19999694824219,
+          -722.0,
+          150.0
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B14.laser.axle_cap.1",
+      "scope": "editable_support",
+      "source_parent": "B14.laser.pitch",
+      "source_bounds": [
+        [
+          62.20000076293945,
+          -750.0,
+          122.0
+        ],
+        [
+          66.0,
+          -722.0,
+          150.0
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B15.laser.support.fore_web.-1",
+      "scope": "editable_support",
+      "source_parent": "B14.laser.platform",
+      "source_bounds": [
+        [
+          -33.0,
+          -804.0,
+          56.8935546875
+        ],
+        [
+          -7.0,
+          -778.0,
+          82.0
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B15.laser.support.aft_web.-1",
+      "scope": "editable_support",
+      "source_parent": "B14.laser.platform",
+      "source_bounds": [
+        [
+          -33.0,
+          -778.0,
+          68.781494140625
+        ],
+        [
+          -7.0,
+          -760.0,
+          82.0
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B15.laser.support.fore_web.1",
+      "scope": "editable_support",
+      "source_parent": "B14.laser.platform",
+      "source_bounds": [
+        [
+          7.0,
+          -804.0,
+          56.8935546875
+        ],
+        [
+          33.0,
+          -778.0,
+          82.0
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B15.laser.support.aft_web.1",
+      "scope": "editable_support",
+      "source_parent": "B14.laser.platform",
+      "source_bounds": [
+        [
+          7.0,
+          -778.0,
+          68.78173828125
+        ],
+        [
+          33.0,
+          -760.0,
+          82.0
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B21.laser.support.yaw_bridge",
+      "scope": "editable_support",
+      "source_parent": "B14.laser.yaw",
+      "source_bounds": [
+        [
+          -61.0,
+          -801.0,
+          86.80000305175781
+        ],
+        [
+          61.0,
+          -771.0,
+          93.0
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B14.laser.optical_hull",
+      "scope": "rigid_body_only",
+      "source_parent": "B14.laser.pitch",
+      "source_bounds": [
+        [
+          -45.0,
+          -840.0,
+          94.5
+        ],
+        [
+          45.0,
+          -726.0,
+          177.5
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B14.laser.rear_collar",
+      "scope": "rigid_body_only",
+      "source_parent": "B14.laser.pitch",
+      "source_bounds": [
+        [
+          -41.0,
+          -750.0,
+          96.0
+        ],
+        [
+          41.0,
+          -739.0,
+          176.0
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B14.laser.muzzle_armor",
+      "scope": "rigid_body_only",
+      "source_parent": "B14.laser.pitch",
+      "source_bounds": [
+        [
+          -40.5,
+          -858.0,
+          95.5
+        ],
+        [
+          40.5,
+          -840.0,
+          176.5
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B14.laser.focus_bezel",
+      "scope": "rigid_body_only",
+      "source_parent": "B14.laser.pitch",
+      "source_bounds": [
+        [
+          -34.5,
+          -863.0,
+          101.5
+        ],
+        [
+          34.5,
+          -853.0,
+          170.5
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B14.laser.focus_outer",
+      "scope": "rigid_body_only",
+      "source_parent": "B14.laser.pitch",
+      "source_bounds": [
+        [
+          -28.5,
+          -863.0,
+          107.5
+        ],
+        [
+          28.5,
+          -844.0,
+          164.5
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B14.laser.focus_red",
+      "scope": "rigid_body_only",
+      "source_parent": "B14.laser.pitch",
+      "source_bounds": [
+        [
+          -23.5,
+          -852.0,
+          112.5
+        ],
+        [
+          23.5,
+          -846.0,
+          159.5
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B14.laser.recessed_lens",
+      "scope": "rigid_body_only",
+      "source_parent": "B14.laser.pitch",
+      "source_bounds": [
+        [
+          -18.0,
+          -842.0,
+          118.0
+        ],
+        [
+          18.0,
+          -839.0,
+          154.0
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B14.laser.inner_optic",
+      "scope": "rigid_body_only",
+      "source_parent": "B14.laser.pitch",
+      "source_bounds": [
+        [
+          -13.0,
+          -843.0,
+          123.0
+        ],
+        [
+          13.0,
+          -840.0,
+          149.0
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    },
+    {
+      "stable_id": "B14.laser.dorsal_cap",
+      "scope": "rigid_body_only",
+      "source_parent": "B14.laser.pitch",
+      "source_bounds": [
+        [
+          -31.0,
+          -820.0,
+          171.0
+        ],
+        [
+          31.0,
+          -743.0,
+          188.5
+        ]
+      ],
+      "status": "source_only_not_new_candidate"
+    }
+  ],
+  "non_targets_protected": 1913,
+  "assembly_writer": "separate assigned B only; this batch no assembly",
+  "new_candidate": null
+}

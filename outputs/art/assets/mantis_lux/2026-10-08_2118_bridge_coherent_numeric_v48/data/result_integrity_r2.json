@@ -1,0 +1,159 @@
+{
+  "status": "read_only_integrity_passed_geometry_not_rechecked",
+  "registration_references_verified": 380,
+  "receipt_hash_chain_valid": true,
+  "execution_marker_matches": true,
+  "numeric_executions": 1,
+  "model_executions": 0,
+  "registered_source_and_code_changed": false,
+  "first_failure": {
+    "category": "RESOURCE_STOP",
+    "code": "evidence_size_limit",
+    "phase": "bridge_parameter_arrangement",
+    "witness": {
+      "table": "parameter_segment_pair_coverage",
+      "file_bytes": 268434340,
+      "total_bytes": 287446998
+    }
+  },
+  "completed": [
+    "fixed_inventory_and_derived_references"
+  ],
+  "unperformed": [
+    "original_plate_field_support_edges",
+    "original_protected_edge_derivation",
+    "full_R_P_h_W_Q_construction",
+    "independent_R_P_h_W_partition",
+    "B26.root.1.source_qualification",
+    "B26.inner.1.source_qualification",
+    "B26.inner.2.source_qualification",
+    "B26.inner.3.source_qualification",
+    "finite_storage",
+    "full_point_mappings_and_error",
+    "internal_attachment_mappings_and_error",
+    "bidirectional_partitions_and_attachment_domains",
+    "all_declared_and_bridge_reference_coverage",
+    "shared_and_protected_edge_correspondence",
+    "all_actual_protected_and_new_edge_classification",
+    "all_G_auxiliary_curves_no_new_ridge",
+    "full_original_bridge_XYZ_mapping",
+    "all_Q_lower_upper_mapping",
+    "full_18_side_and_bridge_plate_roles",
+    "all_plate_and_foot_role_ledger",
+    "full_3m_and_foot_thickness_pairs",
+    "topology",
+    "all_3D_pair_checks",
+    "component_containment",
+    "all_internal_full_domain_volume_occupancy",
+    "complete_post_storage_source_and_whole_sole_bearing",
+    "whole_foot_minimum_3D_distance",
+    "complete_15_role_inventory"
+  ],
+  "blocks": {
+    "original_sources": {
+      "bytes": 8191259,
+      "records": 3863,
+      "sha256": "76d88d63befd1135aa111781d6a3adec920f92732abfa610fffaf8c3e3329fe0",
+      "complete_JSONL_rows": true
+    },
+    "source_sheet_connectivity": {
+      "bytes": 299547,
+      "records": 1,
+      "sha256": "1cbd23ed25a40ca094d65c51bbc1efaa83f8add3cda11896bbe31430c63a2bc9",
+      "complete_JSONL_rows": true
+    },
+    "declared_sources": {
+      "bytes": 140472,
+      "records": 87,
+      "sha256": "76ee0e20a3b99d8b73f96e18d93f73ece7d9779016db1c5f66956845b43307fb",
+      "complete_JSONL_rows": true
+    },
+    "references": {
+      "bytes": 6482103,
+      "records": 3878,
+      "sha256": "4fcd0e01ed9312e8ec40342bfa35388d798e7931acc311f2ece96af7dce2f6be",
+      "complete_JSONL_rows": true
+    },
+    "bridge_plane_audit": {
+      "bytes": 3845677,
+      "records": 1840,
+      "sha256": "cfebfcbeb8ccbaac7bda169a345e356109c21cbe66f9a5ee3914e2fce355b450",
+      "complete_JSONL_rows": true
+    },
+    "expected_M": {
+      "bytes": 11800,
+      "records": 1,
+      "sha256": "b8bfb02968a321747c5a603e96fcf489fd44c0663460459ed3b2067d1adcbd0f",
+      "complete_JSONL_rows": true
+    },
+    "parameter_chart": {
+      "bytes": 4410,
+      "records": 2,
+      "sha256": "e41005e6288ce2c4d7aa1e6762f14d793e4e9f7bf032f2a4a4237396de799269",
+      "complete_JSONL_rows": true
+    },
+    "side_chain": {
+      "bytes": 37390,
+      "records": 18,
+      "sha256": "8280e1adf3e6e9c4a214fda586c61cd9d99a5b4febe9a8394549c066df0681d7",
+      "complete_JSONL_rows": true
+    },
+    "parameter_segment_pair_coverage": {
+      "bytes": 268434340,
+      "records": 220140,
+      "sha256": "233386ce8e32e7376d5f49562417aef8b81f6e8f00831d595de18fb17548aa05",
+      "complete_JSONL_rows": true
+    }
+  },
+  "resource": {
+    "worker_lifetime_upper_bound_same_supervisor_clock_seconds": 18.593763125,
+    "supervisor_post_result_save_seconds": 18.85891675,
+    "sampled_peak_tree_rss_bytes": 92946432,
+    "sample_count": 151,
+    "sample_interval_seconds": 0.1,
+    "worker_cross_process_receipt_elapsed_not_accepted_as_independent_bound": true
+  },
+  "capacity_analysis": {
+    "table": "parameter_segment_pair_coverage",
+    "persisted_records": 220140,
+    "reserved_attempt_count": 220141,
+    "file_bytes": 268434340,
+    "file_limit_bytes": 268435456,
+    "unused_bytes_at_stop": 1116,
+    "all_evidence_bytes": 287446998,
+    "maximum_complete_line_bytes": 54105,
+    "record_kinds": {
+      "split_left": 45666,
+      "split_right": 64410,
+      "self_diagonal_or_reversed": 43168,
+      "tested": 30905,
+      "excluded": 35991
+    },
+    "reencoded_key_value_bytes_excluding_commas": {
+      "authoritative_inputs": 154978560,
+      "input_path": 26857080,
+      "input_sha256": 17831340,
+      "json_pointer": 3742380,
+      "status": 11887560,
+      "left": 4284453,
+      "right": 5097053
+    },
+    "distinct_value_counts_for_repeated_fields": {
+      "authoritative_inputs": 1,
+      "input_path": 1,
+      "input_sha256": 1,
+      "json_pointer": 1,
+      "status": 1
+    },
+    "five_repeated_envelope_fields_bytes_excluding_commas": 215296920,
+    "envelope_fraction_of_actual_file": 0.8020468618135816,
+    "interpretation": "Read-only serialized-size accounting; repeated field payload dominates according to these measured counts. No evidence removed, compacted or rewritten. Pair coverage is a prefix, not a completed proof."
+  },
+  "clock_documentation": {
+    "url": "https://docs.python.org/3/library/time.html#time.monotonic",
+    "registered_runtime": "macOS CPython 3.9.6",
+    "finding": "Cross-process common monotonic clock on macOS is documented from 3.10; worker subtraction using a supervisor-origin value is not accepted here. Supervisor own-process lifetime observation remains valid.",
+    "new_clock_probe_executed": false
+  },
+  "automatic_retry": false
+}

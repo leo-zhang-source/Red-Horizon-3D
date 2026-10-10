@@ -1,0 +1,9 @@
+# P对B53固定协议方案的范围复核
+
+固定包SHA446efd77e86d0fdc6dec02e11d196f55fcb0a3003a6abdd3faa96d28bbaec79b。log03因P误用旧inputs字段失败保留；按实际external_inputs的log04核46本批+36外部=82唯一引用全部一致。P完整读PROPOSAL、SCHEMA、BUDGET、STATE_PROTOCOL、VALIDATION及SPEC/PLAN/state；这是范围与交接审读，不代C的协议独检。
+
+方案将五恒同字段提到表级SHA、行显式引用且保留payload；新增seq/scope处理多pair_tree调用重复p，保留roots/children/frontier和叶谓词职责。66表和6调用点为B静态AST结论，C需独核覆盖/预算分类。预算最坏独立需求合计107545641353216字节，非可同时达到的几何场景。仅三个64字符hash在2000000行已需384000000字节，因此不保证原256MiB表/2GiB总能完成。每表内切4MiB目录预留及全局4MiB不混同，不能分scope/文件绕表量；C核算其一致性与预分配义务。
+
+监督协议分开注册快照、P授权、永久消费marker、prepared、真实退出和外层观察；同进程计时含收尾，旧not_issued不解锁额度。外层最后写盘后的实际退出是必要证据，不能仅依prepared自签成功。实际三进程、OS故障、有界生产writer/producer、66表adapter、scope目录和数学谓词独检未实现或未测。69小literal合成只证有限软件语义，0.07456秒和抽样RSS不可外推生产预算。原夹具算术错误及修复回归保留。
+
+B53是可交C审查的具体方案，并未证明实现就绪或几何可行。当前P34新生产/model/Blender/render均0，B48/B41各1/1耗尽不重置，原物理和误差界不变。先C独核后A一次决定未来范围，不据压缩收益自动开跑。

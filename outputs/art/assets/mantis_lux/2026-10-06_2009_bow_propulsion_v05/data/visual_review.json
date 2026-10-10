@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "reviewer": "assistant actual image inspection",
+  "views": [
+    {
+      "path": "renders/preview/r1/hero.png",
+      "passed": true,
+      "observation": "Forward pair completely absent, clean original skin/armor beneath. Central laser and two aft weapons retained. Original silhouette intact."
+    },
+    {
+      "path": "renders/preview/r1/bow.png",
+      "passed": true,
+      "observation": "Symmetric gun removal at front, narrow entrance remains subordinate to hull."
+    },
+    {
+      "path": "renders/preview/r1/top.png",
+      "passed": true,
+      "observation": "Original armor and dorsal layout preserved, no new dorsal clutter; tail near frame edge, full outline checked in hero/rear."
+    },
+    {
+      "path": "renders/preview/r1/rear.png",
+      "passed": true,
+      "observation": "Two aft guns present; paired underside drives visible and mounted to shell."
+    },
+    {
+      "path": "renders/preview/r1/rear_belly.png",
+      "passed": true,
+      "observation": "Both propulsion modules sit outside lower hull; saddles connect into surface, no floating components."
+    },
+    {
+      "path": "renders/preview/r1/stern.png",
+      "passed": true,
+      "observation": "Recessed throats, concentric liners, dark articulated petals, heat rings and cover panels clear; saddle tops meet sloping shell."
+    },
+    {
+      "path": "renders/preview/r1/portal.png",
+      "passed": true,
+      "observation": "Three reference aircraft and narrow portal unchanged, no added obstruction."
+    },
+    {
+      "path": "renders/preview/r1/laser.png",
+      "passed": true,
+      "observation": "Central large laser and support detail unchanged."
+    }
+  ],
+  "user_acceptance": "pending",
+  "limits": "Static exterior pass; motion, Godot and interactive FPS not tested."
+}

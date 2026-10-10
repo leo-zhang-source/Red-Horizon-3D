@@ -1,0 +1,142 @@
+{
+  "updated_at": "2026-10-08T07:33:10.755351+00:00",
+  "status": "all_open_until_fixed_candidate_C_recheck",
+  "issues": [
+    {
+      "id": "CORE-C01",
+      "requirement": "浅透镜/内亮核/凹盆",
+      "coverage": "not_covered",
+      "task_or_future_scope": "core_optics",
+      "C_geometry_independent": "pending",
+      "C_visual": "failed_R3",
+      "closed": false
+    },
+    {
+      "id": "CORE-C02",
+      "requirement": "压环/暗背衬/红环带连接",
+      "coverage": "one_sector_only",
+      "task_or_future_scope": "P01_CORE_CONTACT_SAMPLE",
+      "C_geometry_independent": "pending",
+      "C_visual": "failed_R3",
+      "closed": false
+    },
+    {
+      "id": "CORE-C03",
+      "requirement": "宽支撑三处真实落点",
+      "coverage": "one_of_eight_only",
+      "task_or_future_scope": "P01_CORE_CONTACT_SAMPLE",
+      "C_geometry_independent": "pending",
+      "C_visual": "failed_R3",
+      "closed": false,
+      "C_first_piece_visual": "a1 failed: narrow black foot columns; improve broad transition in same scope"
+    },
+    {
+      "id": "CORE-C04",
+      "requirement": "基座贴壳",
+      "coverage": "two_of_24_only",
+      "task_or_future_scope": "P01_CORE_CONTACT_SAMPLE",
+      "C_geometry_independent": "pending",
+      "C_visual": "failed_R3",
+      "closed": false
+    },
+    {
+      "id": "CORE-C05",
+      "requirement": "环带自遮挡",
+      "coverage": "diagnostic_only",
+      "task_or_future_scope": "core_full_emission",
+      "C_geometry_independent": "pending",
+      "C_visual": "failed_R3",
+      "closed": false
+    },
+    {
+      "id": "WEAP-C01",
+      "requirement": "主炮低稳贴壳支持",
+      "coverage": "technical_cleanup_only; visual high-platform fail; P02 layout draft",
+      "task_or_future_scope": "P01_WEAPONS_MAIN_SUPPORT_SAMPLE",
+      "C_geometry_independent": "pending",
+      "C_visual": "failed_R3",
+      "closed": false,
+      "A_boundary_decision": "outputs/knowledge/blender_workflow/2026-10-08_0051_main_gun_boundary_v08/reports/DECISION.md"
+    },
+    {
+      "id": "WEAP-C02",
+      "requirement": "双炮低转台与嵌入顶光",
+      "coverage": "not_covered",
+      "task_or_future_scope": "turret_pair",
+      "C_geometry_independent": "pending",
+      "C_visual": "failed_R3",
+      "closed": false
+    },
+    {
+      "id": "WEAP-C03",
+      "requirement": "U架自身机构干涉",
+      "coverage": "main_only",
+      "task_or_future_scope": "P01_WEAPONS_MAIN_SUPPORT_SAMPLE",
+      "C_geometry_independent": "pending",
+      "C_visual": "failed_R3",
+      "closed": false
+    },
+    {
+      "id": "SURF-C01",
+      "requirement": "22原保护对象恢复",
+      "coverage": "sample_in_progress",
+      "task_or_future_scope": "P01_SURFACE_RESTORE_SHIELD_SAMPLE",
+      "C_geometry_independent": "pending",
+      "C_visual": "failed_R3",
+      "closed": false
+    },
+    {
+      "id": "SURF-C02",
+      "requirement": "右翼盾板拓扑/面流/黑洞",
+      "coverage": "sample_in_progress",
+      "task_or_future_scope": "P01_SURFACE_RESTORE_SHIELD_SAMPLE",
+      "C_geometry_independent": "pending",
+      "C_visual": "failed_R3",
+      "closed": false
+    },
+    {
+      "id": "SURF-C03",
+      "requirement": "左根板退化与三分区全景",
+      "coverage": "not_covered",
+      "task_or_future_scope": "left_root_and_armor_regions",
+      "C_geometry_independent": "pending",
+      "C_visual": "failed_R3",
+      "closed": false
+    },
+    {
+      "id": "SURF-C04",
+      "requirement": "推进肩连续半嵌承托",
+      "coverage": "not_covered",
+      "task_or_future_scope": "propulsion_shoulders",
+      "C_geometry_independent": "pending",
+      "C_visual": "failed_R3",
+      "closed": false
+    },
+    {
+      "id": "SURF-C05",
+      "requirement": "八鳍宽根连续薄刃",
+      "coverage": "not_covered",
+      "task_or_future_scope": "fin_root_sample_and_all_eight",
+      "C_geometry_independent": "pending",
+      "C_visual": "failed_R3",
+      "closed": false
+    },
+    {
+      "id": "SURF-C06",
+      "requirement": "两段中央脊低宽渐缩",
+      "coverage": "not_covered",
+      "task_or_future_scope": "spine_contact_sample_and_pair",
+      "C_geometry_independent": "pending",
+      "C_visual": "failed_R3",
+      "closed": false
+    }
+  ],
+  "acceptance_layers": [
+    "bounded_first_piece",
+    "complete_module",
+    "low_detail_assembly",
+    "full_assembly",
+    "user_first_blockout_review"
+  ],
+  "rule": "One sample cannot close unmodified instances or replace complete-module/assembly/user review."
+}

@@ -1,0 +1,405 @@
+{
+  "mode": "synthetic_only",
+  "checks": [
+    {
+      "name": "complete_tree",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "explicit_incomplete_frontier",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "missing_last_child",
+      "passed": true,
+      "kind": "negative",
+      "observed": "incomplete_tree"
+    },
+    {
+      "name": "duplicate_tree_id",
+      "passed": true,
+      "kind": "negative",
+      "observed": "duplicate_tree_id"
+    },
+    {
+      "name": "orphan_tree_path",
+      "passed": true,
+      "kind": "negative",
+      "observed": "orphan_or_order"
+    },
+    {
+      "name": "changed_left",
+      "passed": true,
+      "kind": "negative",
+      "observed": "wrong_left_right"
+    },
+    {
+      "name": "changed_right",
+      "passed": true,
+      "kind": "negative",
+      "observed": "wrong_left_right"
+    },
+    {
+      "name": "missing_declared_child",
+      "passed": true,
+      "kind": "negative",
+      "observed": "missing_or_wrong_children"
+    },
+    {
+      "name": "wrong_split_class",
+      "passed": true,
+      "kind": "negative",
+      "observed": "wrong_split_kind"
+    },
+    {
+      "name": "wrong_leaf_class",
+      "passed": true,
+      "kind": "negative",
+      "observed": "wrong_self_class"
+    },
+    {
+      "name": "wrong_exclusion_witness",
+      "passed": true,
+      "kind": "negative",
+      "observed": "bad_exclusion_witness"
+    },
+    {
+      "name": "tested_toy_witness",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "wrong_tested_witness",
+      "passed": true,
+      "kind": "negative",
+      "observed": "bad_tested_witness"
+    },
+    {
+      "name": "all_legacy_fields_round_trip",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "missing_meta_reference",
+      "passed": true,
+      "kind": "negative",
+      "observed": "row_keys"
+    },
+    {
+      "name": "changed_descriptor",
+      "passed": true,
+      "kind": "negative",
+      "observed": "descriptor_digest"
+    },
+    {
+      "name": "wrong_row_sequence",
+      "passed": true,
+      "kind": "negative",
+      "observed": "sequence_chain"
+    },
+    {
+      "name": "wrong_previous_digest",
+      "passed": true,
+      "kind": "negative",
+      "observed": "sequence_chain"
+    },
+    {
+      "name": "truncated_row",
+      "passed": true,
+      "kind": "negative",
+      "observed": "truncated_row"
+    },
+    {
+      "name": "nonconstant_binding",
+      "passed": true,
+      "kind": "negative",
+      "observed": "nonconstant_binding"
+    },
+    {
+      "name": "duplicate_json_key",
+      "passed": true,
+      "kind": "negative",
+      "observed": "duplicate_json_key"
+    },
+    {
+      "name": "tampered_row_payload",
+      "passed": true,
+      "kind": "negative",
+      "observed": "row_digest"
+    },
+    {
+      "name": "2048_bit_rational",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "2049_bit_rational",
+      "passed": true,
+      "kind": "negative",
+      "observed": "fraction_bits"
+    },
+    {
+      "name": "2049_bit_integer",
+      "passed": true,
+      "kind": "negative",
+      "observed": "integer_bits"
+    },
+    {
+      "name": "escaped_string_limit",
+      "passed": true,
+      "kind": "negative",
+      "observed": "typed_value_capacity"
+    },
+    {
+      "name": "long_array_scaled_limit",
+      "passed": true,
+      "kind": "negative",
+      "observed": "array_length_capacity"
+    },
+    {
+      "name": "reserved_rational_tag_collision",
+      "passed": true,
+      "kind": "negative",
+      "observed": "reserved_or_invalid_key"
+    },
+    {
+      "name": "fraction_and_negative_zero_roundtrip",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "nonfinite_float",
+      "passed": true,
+      "kind": "negative",
+      "observed": "nonfinite"
+    },
+    {
+      "name": "exact_table_budget",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "one_byte_table_overflow",
+      "passed": true,
+      "kind": "negative",
+      "observed": "logical_table_capacity"
+    },
+    {
+      "name": "rejected_reservation_not_committed",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "cannot_continue_after_capacity_stop",
+      "passed": true,
+      "kind": "negative",
+      "observed": "ledger_stopped"
+    },
+    {
+      "name": "single_record_capacity_scaled",
+      "passed": true,
+      "kind": "negative",
+      "observed": "single_record_capacity"
+    },
+    {
+      "name": "global_budget_across_logical_tables",
+      "passed": true,
+      "kind": "negative",
+      "observed": "total_capacity"
+    },
+    {
+      "name": "duplicate_logical_table_cannot_shard",
+      "passed": true,
+      "kind": "negative",
+      "observed": "duplicate_logical_table"
+    },
+    {
+      "name": "partial_write_not_commit",
+      "passed": true,
+      "kind": "negative",
+      "observed": "partial_or_over_budget_write"
+    },
+    {
+      "name": "partial_write_preserves_reserved_not_complete",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "count_limit_before_fifth_row",
+      "passed": true,
+      "kind": "negative",
+      "observed": "row_count_capacity"
+    },
+    {
+      "name": "actual_incomplete_tail_retained",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "exact_deadlines_with_stale_cache",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "reject_terminal_worker_lifetime_1680.0001",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "reject_terminal_supervisor_lifetime_1740.0001",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "reject_terminal_overall_lifetime_1800.0001",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "reject_terminal_worker_lifetime_nan",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "reject_terminal_overall_lifetime_-1",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "reject_terminal_same_process_clock_False",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "reject_terminal_exit_code_1",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "reject_terminal_hashes_valid_False",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "reject_terminal_all_stages_False",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "reject_terminal_first_failure_capacity",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "reject_terminal_monitor_error_True",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "reject_terminal_descendants_alive_True",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "reject_terminal_inputs_unchanged_False",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "reject_terminal_registration_other",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "reject_terminal_runtime_sha_other",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "reject_terminal_invocation_second",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "missing_terminal_first_failure",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "missing_terminal_overall_lifetime",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "missing_terminal_marker_sha",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "missing_receipt_spent",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "missing_marker_denies_restart",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "marker_conflict_denies_restart",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "actual_exclusive_marker_second_open",
+      "passed": true,
+      "kind": "negative",
+      "observed": "[Errno 17] File exists: '/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-08_2233_evidence_protocol_proposal_v53/data/synthetic/attempt2/execution_marker.json'"
+    },
+    {
+      "name": "same_process_clock_delta",
+      "passed": true,
+      "kind": "positive"
+    },
+    {
+      "name": "cross_process_clock_epoch",
+      "passed": true,
+      "kind": "negative",
+      "observed": "cross_process_clock"
+    },
+    {
+      "name": "reused_pid_different_domain",
+      "passed": true,
+      "kind": "negative",
+      "observed": "cross_process_clock"
+    },
+    {
+      "name": "backwards_clock",
+      "passed": true,
+      "kind": "negative",
+      "observed": "invalid_clock_delta"
+    }
+  ],
+  "passed": 69,
+  "failed": 0,
+  "production_files_opened": [],
+  "opened_batch_paths": [
+    "data/synthetic/attempt2/descriptor.json",
+    "data/synthetic/attempt2/execution_marker.json",
+    "data/synthetic/attempt2/legacy_fixture.json",
+    "data/synthetic/attempt2/partial_tail.bin",
+    "data/synthetic/attempt2/toy_pairs.jsonl"
+  ],
+  "production_imports": [],
+  "production_numeric": 0,
+  "model": 0,
+  "Blender": 0,
+  "render": 0,
+  "limitations": [
+    "Toy tree witnesses are not production mathematics",
+    "Clock labels are injected fixtures, not platform monotonic probes",
+    "Production streaming writer, crash recovery and OS cleanup implementation remain future work"
+  ]
+}

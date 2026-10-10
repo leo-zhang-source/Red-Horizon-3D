@@ -1,0 +1,152 @@
+{
+  "task_id": "B32_BUILD_CORE_OUTER_INITIAL",
+  "task": {
+    "operation": "module",
+    "role": "B",
+    "thread_id": "01a11a48-c47c-7eb3-8021-e089b2447a10",
+    "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+    "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+    "writes_model": true,
+    "write_scope": "isolated_module",
+    "planning_assignment_id": "P13_CORE_OUTER_LOCAL_REPAIR",
+    "planning_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_0400_core_outer_repair_plan_v13/reports/TASK_CONTRACT.md",
+      "sha256": "04f48580fad6c2755bb141ce61b59a180d42450bf03e87326271cdcb6914c256"
+    },
+    "design_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+      "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+    },
+    "design_references": [
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+        "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+        "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+        "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+        "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+      }
+    ],
+    "task_evidence": {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/reports/SPEC.md",
+      "sha256": "d3a08edabf1a03509bcd746d44744245199095e1d3f863045a1423f128be6179"
+    },
+    "inputs": [
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/models/checkpoints/carrier05_context_technical_checkpoint.blend",
+        "sha256": "ddfff263629ee9fe39ca54d20e36f2cba6ef2679ed7bd4404ea68233d5ba3df4"
+      },
+      {
+        "path": "outputs/knowledge/blender_workflow/2026-10-08_0345_core_outer_scope_v14/reports/DECISION.md",
+        "sha256": "379d68dfe32bb740429ffdeece9d1951c800b297e5def616573f35cc79513fc0"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/data/fixed_handoff.json",
+        "sha256": "3a13b35b68bb5f7308b267007609256a5524e9760d647b57396bd037f55751ae"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/data/diagnostic_analysis.json",
+        "sha256": "53d2c8925a7d7ed2d2f4097ddb9b0c8bd2482c0130c7ca3b8e44f4559a78781b"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/data/base_summary.json",
+        "sha256": "36d2b0ab14e0d99c9ae0a8642b82e77cd6d4e5c86f30a1d6ada3c7c6d93ee0f5"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/data/actual_base_geometry.json",
+        "sha256": "44063d52fe4c26619f3109ba297f6e3cb767dcb2130fffadb9aae5e2b19de68f"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/reports/DIAGNOSIS.md",
+        "sha256": "eefec4f44028751d0103b10d7c2da56a7d91db8f7a7af8bb1a3765b75b93f8a6"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/data/fixed_handoff.json",
+        "sha256": "249bc720f66b3f03caa4df197cc21c0d5d35eb70a1417f2b05643e9e0e16107f"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/data/actual_geometry.json",
+        "sha256": "3f1fcdc4aebf1033e88a5e81be63b132532300e920f536b789cc0cec9b26338e"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/data/interface_map.json",
+        "sha256": "a144830f2ad2e678a0da449f5a67827c1df57edb13724570510d0789bfbe1297"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/data/protected_upper_records.json",
+        "sha256": "7c14970b62d2cf07368612fda5650b9a59d9d20c0182b3ca3bc79d6e8cd0f26b"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/data/full_interface_analysis.json",
+        "sha256": "9342696682d778f308a8cd8c822dda125aa5d931c54fc87109db53943414babc"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/reports/DELIVERY.md",
+        "sha256": "1f49f52a8a51286cc438939042d0c6540bd806e1d472683df7327b56012a2063"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_c_carrier_outer_probe_review_v01/reports/DIAGNOSTIC_REVIEW.md",
+        "sha256": "a76230bec685f51125daaf099ef7a418d0f37aef263f97b6d78b67952c6a7c87"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_c_carrier_outer_probe_review_v01/reports/B29_SCOPE_REVIEW.md",
+        "sha256": "88ad5e5d159b481e040e6249a23ac70044849bcd575fcb124d785bdb3fd7e2bc"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0336_c_carrier_outer_probe_review_v01/data/b29_audit.json",
+        "sha256": "8ca2ac43f5838734e53e015ae145af9895653598ce0b191d7e3fdca262868147"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+        "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+        "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/data/provenance_t0.json",
+        "sha256": "31f5ef6bc2798eed205cb379f990a9fb07d89a66a369441df9c114b92eb11b6a"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/data/inputs.json",
+        "sha256": "79f94764f7b4fc2c2874922e0b95337102a701bd42a3def641ef61392e98cef4"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/data/parameters.json",
+        "sha256": "ce3608c63f05ad9d7748485feacc97bbe3dcb545901ce10171a3049ba3b1ba05"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/scripts/build_initial.py",
+        "sha256": "504f7cbddcadf523f49cdfec1ef30553dcda03e26a158bbe08f2c363657ac243"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/scripts/read_utils.py",
+        "sha256": "61db908dfc488dc6616af221dc49ada6809b1d569d52e06b40fd31dff08d23e1"
+      }
+    ],
+    "commands_sha256": [
+      "c156ec6850517aa87d34e8aa1351f8f1704302e35c3f27615d48f3ffd064c975"
+    ],
+    "visual_acceptance": [
+      "Original lights/material matched views required; numeric expectation outer max<=15deg/0over20 is necessary not visual acceptance"
+    ]
+  },
+  "argv": [
+    "/Applications/Blender.app/Contents/MacOS/Blender",
+    "-b",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/scripts/build_initial.py"
+  ],
+  "review_note": "P13 sole initial model candidate,0automatic corrections. Exact boundary-only32cap triangles replacing72,34original boundaryvertices unchanged,20unused outerinteriorvertices removed explicitmapping; no protected splits. Shoe100existing lowerZ only, no newvertices/faces/XY.1941non-target + all originalpresentationprotected. Save one new workfiles/outer_local_initial.blend only."
+}

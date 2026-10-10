@@ -1,0 +1,457 @@
+{
+  "assignment": "P19_MAIN_MOUNT_CORRECTION2",
+  "scope": "numeric static preparation only, no Blender invocation",
+  "input_refs_verified": 38,
+  "profiles": {
+    "B14.laser.axle_cap.-1": {
+      "bounds": [
+        [
+          -66.0,
+          -766.0,
+          102.0
+        ],
+        [
+          -62.19999694824219,
+          -738.0,
+          130.0
+        ]
+      ],
+      "vertices": 256,
+      "triangles": 512,
+      "x_levels": [
+        -66.0,
+        -62.20000076293945,
+        -62.19999694824219
+      ],
+      "radius_range": [
+        2.499975935440174,
+        14.000023227964018
+      ]
+    },
+    "B14.laser.axle_cap.1": {
+      "bounds": [
+        [
+          62.20000076293945,
+          -766.0,
+          102.0
+        ],
+        [
+          66.0,
+          -738.0,
+          130.0
+        ]
+      ],
+      "vertices": 256,
+      "triangles": 512,
+      "x_levels": [
+        62.20000076293945,
+        62.20000457763672,
+        66.0
+      ],
+      "radius_range": [
+        2.499975935440174,
+        14.000023227964018
+      ]
+    },
+    "B14.laser.trunnion.-1": {
+      "bounds": [
+        [
+          -64.0,
+          -762.0,
+          105.99999237060547
+        ],
+        [
+          -32.999996185302734,
+          -742.0,
+          126.0
+        ]
+      ],
+      "vertices": 256,
+      "triangles": 512,
+      "x_levels": [
+        -64.0,
+        -63.999996185302734,
+        -33.0,
+        -32.999996185302734
+      ],
+      "radius_range": [
+        2.499975935440174,
+        10.00001994257958
+      ]
+    },
+    "B14.laser.trunnion.1": {
+      "bounds": [
+        [
+          33.0,
+          -762.0,
+          106.0
+        ],
+        [
+          64.0,
+          -742.0,
+          126.0
+        ]
+      ],
+      "vertices": 256,
+      "triangles": 512,
+      "x_levels": [
+        33.0,
+        33.000003814697266,
+        64.0
+      ],
+      "radius_range": [
+        2.499975935440174,
+        10.000013598976723
+      ]
+    },
+    "B14.laser.yoke_trim.-1": {
+      "bounds": [
+        [
+          -62.0,
+          -770.0,
+          98.0
+        ],
+        [
+          -59.5,
+          -734.0,
+          134.0
+        ]
+      ],
+      "vertices": 256,
+      "triangles": 512,
+      "x_levels": [
+        -62.0,
+        -59.5
+      ],
+      "radius_range": [
+        10.0999755859375,
+        18.000017453241757
+      ]
+    },
+    "B14.laser.yoke_trim.1": {
+      "bounds": [
+        [
+          59.5,
+          -770.0,
+          98.0
+        ],
+        [
+          62.0,
+          -734.0,
+          134.0
+        ]
+      ],
+      "vertices": 256,
+      "triangles": 512,
+      "x_levels": [
+        59.5,
+        62.0
+      ],
+      "radius_range": [
+        10.0999755859375,
+        18.000017453241757
+      ]
+    }
+  },
+  "actual_pitch_parent_ids": [
+    "B14.laser.axle_cap.-1",
+    "B14.laser.axle_cap.1",
+    "B14.laser.dorsal_cap",
+    "B14.laser.focus_bezel",
+    "B14.laser.focus_outer",
+    "B14.laser.focus_red",
+    "B14.laser.inner_optic",
+    "B14.laser.muzzle_armor",
+    "B14.laser.optical_hull",
+    "B14.laser.rear_collar",
+    "B14.laser.recessed_lens",
+    "B14.laser.trunnion.-1",
+    "B14.laser.trunnion.1"
+  ],
+  "B34_numeric_parent_correction": {
+    "previous_pitch_set": [
+      "B14.laser.dorsal_cap",
+      "B14.laser.focus_bezel",
+      "B14.laser.focus_outer",
+      "B14.laser.focus_red",
+      "B14.laser.inner_optic",
+      "B14.laser.muzzle_armor",
+      "B14.laser.optical_hull",
+      "B14.laser.rear_collar",
+      "B14.laser.recessed_lens"
+    ],
+    "actual_additions": [
+      "B14.laser.axle_cap.-1",
+      "B14.laser.axle_cap.1",
+      "B14.laser.trunnion.-1",
+      "B14.laser.trunnion.1"
+    ],
+    "action": "preserve actual parent chain and include caps/trunnions in all pitch checks"
+  },
+  "proposed_joint_licenses": [
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.optical_hull"
+      ],
+      "signed_x_interval": [
+        33,
+        45
+      ],
+      "side": -1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20"
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.rear_collar"
+      ],
+      "signed_x_interval": [
+        33,
+        41
+      ],
+      "side": -1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20"
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.yoke.-1"
+      ],
+      "signed_x_interval": [
+        48,
+        60
+      ],
+      "side": -1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20"
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.axle_cap.-1"
+      ],
+      "signed_x_interval": [
+        62.2,
+        64
+      ],
+      "side": -1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20"
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "signed_x_interval": [
+        59.5,
+        62
+      ],
+      "side": -1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20"
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "signed_x_interval": [
+        59.5,
+        60
+      ],
+      "side": -1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 18
+      },
+      "region_type": "actual trim solid intersected with the yoke and finite X slab",
+      "surface_rule": "contact/embedded surface only in declared slab and actual trim boundary",
+      "volume_rule": "only intersection in declared slab, not the whole yoke or trim"
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.optical_hull"
+      ],
+      "signed_x_interval": [
+        33,
+        45
+      ],
+      "side": 1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20"
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.rear_collar"
+      ],
+      "signed_x_interval": [
+        33,
+        41
+      ],
+      "side": 1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20"
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.yoke.1"
+      ],
+      "signed_x_interval": [
+        48,
+        60
+      ],
+      "side": 1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20"
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.axle_cap.1"
+      ],
+      "signed_x_interval": [
+        62.2,
+        64
+      ],
+      "side": 1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20"
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "signed_x_interval": [
+        59.5,
+        62
+      ],
+      "side": 1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20"
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "signed_x_interval": [
+        59.5,
+        60
+      ],
+      "side": 1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 18
+      },
+      "region_type": "actual trim solid intersected with the yoke and finite X slab",
+      "surface_rule": "contact/embedded surface only in declared slab and actual trim boundary",
+      "volume_rule": "only intersection in declared slab, not the whole yoke or trim"
+    }
+  ],
+  "seconds": 0.07909666700288653,
+  "status": "inspection; licenses not yet frozen or accepted; full proof follows"
+}

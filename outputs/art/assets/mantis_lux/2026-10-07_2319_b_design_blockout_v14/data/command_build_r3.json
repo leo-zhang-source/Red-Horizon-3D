@@ -1,0 +1,10 @@
+{
+  "task": "B14_build_r3",
+  "argv": [
+    "/Applications/Blender.app/Contents/MacOS/Blender",
+    "-b",
+    "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+    "--python",
+    "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/build.py"
+  ]
+}

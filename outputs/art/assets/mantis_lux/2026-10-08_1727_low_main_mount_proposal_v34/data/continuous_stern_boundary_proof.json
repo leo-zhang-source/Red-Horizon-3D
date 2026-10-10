@@ -1,0 +1,66 @@
+{
+  "continuous_maximum_Y_overhang_m": 3.63292350451286,
+  "critical_cases": [
+    {
+      "yaw": 25,
+      "ellipse_vertex": 40,
+      "xy": [
+        -31.45204881220664,
+        -828.6329235045129
+      ],
+      "actual_source_boundary": [
+        -31.45204881220664,
+        -825,
+        46.292030334472656
+      ],
+      "source_triangle": [
+        "hull.upper",
+        1580
+      ],
+      "frame_vertical_edge_z": [
+        84.5,
+        87.5
+      ],
+      "horizontal_XY_overhang_m": 3.63292350451286,
+      "frame_lower_above_boundary_z": 38.207969665527344
+    },
+    {
+      "yaw": -25,
+      "ellipse_vertex": 56,
+      "xy": [
+        31.452048812206623,
+        -828.6329235045129
+      ],
+      "actual_source_boundary": [
+        31.452048812206623,
+        -825,
+        46.292030334472656
+      ],
+      "source_triangle": [
+        "hull.upper",
+        1566
+      ],
+      "frame_vertical_edge_z": [
+        84.5,
+        87.5
+      ],
+      "horizontal_XY_overhang_m": 3.63292350451286,
+      "frame_lower_above_boundary_z": 38.207969665527344
+    }
+  ],
+  "proof": [
+    "Any rotated64x32 ellipse polygon remains |X|<=64 for all yaw.",
+    "Every actual proposed vertexY extremum is obtained at yaw endpoints or analytic trigonometric critical angles; triangle interiors are convex combinations.",
+    "Full rectangle |X|<=64,Y[-825,maxY] is covered by actual original source triangles (not extrapolated plane).",
+    "No actual source triangle has positive projection area in |X|<=64,Y[minY,-825]; therefore tail boundary in this moving-frame range is exactlyY=-825.",
+    "Maximum actual XY overhang is therefore3.6329235045m at\u00b125deg; nearest actual boundary is horizontal Y=-825 there."
+  ],
+  "covered_rectangle_area": 9681.014208577642,
+  "covered_rectangle_missing": 0.0,
+  "source_overlap_below_boundary": [],
+  "frame_source_gap_where_source_exists": 3.59869218956851,
+  "fixed_source_footprint_missing": 0,
+  "foundation_source_footprint_missing": 0,
+  "minimum_parameter_change_under_unchanged_frame": "At least+3.6329235045m translation of rotating frame/yaw reference inY is necessary to remove this projection overhang, holding this ellipse and\u00b125deg sweep. It is not a sufficient all-constraint design and has not been applied; motion/contact/root/height must be recalculated under any future change.",
+  "classification": "real design-boundary issue, not collision or numeric false positive; no automatic upper-frame exemption"
+}

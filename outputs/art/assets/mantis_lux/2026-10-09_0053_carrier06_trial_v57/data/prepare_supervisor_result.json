@@ -1,0 +1,13 @@
+{
+  "task_id": "P38_B57_INITIAL",
+  "worker_exit_code": 1,
+  "stop_reason": null,
+  "seconds": 0.275750709,
+  "sampled_peak_group_rss_bytes": 3293184,
+  "rss_samples": 1,
+  "rss_limit_bytes": 3221225472,
+  "measurement_limit": "sampled process-group RSS; unobserved peaks cannot be certified",
+  "inner_log": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/logs/03_prepare_worker.log",
+  "candidate_attempt": 1,
+  "success": false
+}

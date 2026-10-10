@@ -1,0 +1,53 @@
+{
+  "assignment": "P19_MAIN_MOUNT_CORRECTION2",
+  "candidate": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/workfiles/main_mount_correction2.blend",
+  "sha256": "fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a",
+  "source": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/workfiles/main_seat_correction1.blend",
+    "sha256": "fded2c7295acfe6b67723269365182b27255028e0e3f0d3a0785e71d24c3d2f6"
+  },
+  "P02_used": 2,
+  "remaining_reserved_not_authorized": 1,
+  "objects": 1938,
+  "protected_unchanged": 1913,
+  "rebuilt_mesh_counts": {
+    "B14.laser.fitted_plinth": {
+      "vertices": 238,
+      "triangles": 472
+    },
+    "B14.laser.foundation": {
+      "vertices": 256,
+      "triangles": 512
+    },
+    "B14.laser.bearing_inlay": {
+      "vertices": 256,
+      "triangles": 512
+    },
+    "B14.laser.bearing": {
+      "vertices": 384,
+      "triangles": 768
+    },
+    "B21.laser.support.yaw_bridge": {
+      "vertices": 128,
+      "triangles": 252
+    },
+    "B14.laser.yoke.-1": {
+      "vertices": 18,
+      "triangles": 32
+    },
+    "B14.laser.yoke.1": {
+      "vertices": 18,
+      "triangles": 32
+    }
+  },
+  "shared_source_plane_max_representation_difference": 3.4688944765548513e-06,
+  "save_seconds": 0.045555374992545694,
+  "script_seconds": 1.0462755839689635,
+  "rss_bytes": 385007616,
+  "blender": "5.2.1 LTS",
+  "binary": "/Applications/Blender.app/Contents/MacOS/Blender",
+  "system": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm",
+  "render_engine": "CYCLES",
+  "status": "saved candidate; actual independent checks and visual review not yet run"
+}

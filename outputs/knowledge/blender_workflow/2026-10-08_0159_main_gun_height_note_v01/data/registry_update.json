@@ -1,0 +1,17 @@
+{
+  "run_id": "2026-10-08_0159_main_gun_height_note_v01",
+  "title": "B主炮l0已有高度测量与低稳修正约束",
+  "status": "read_only_note_complete",
+  "source_run": "2026-10-08_0056_main_gun_seating_v21",
+  "main_artifacts": [
+    "reports/HEIGHT_NOTE.md",
+    "data/existing_measurements.json"
+  ],
+  "tags": [
+    "mantis_lux",
+    "weapons",
+    "P02",
+    "read_only"
+  ],
+  "note": "P serial registry merge"
+}

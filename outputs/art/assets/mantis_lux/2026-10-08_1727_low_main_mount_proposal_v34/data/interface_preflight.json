@@ -1,0 +1,167 @@
+{
+  "seat_foundation_contact_area": 2056.8401343515634,
+  "foundation_whole_annulus_area": 3450.203339600533,
+  "actual_frame_contact_by_yaw": [
+    {
+      "yaw": -25,
+      "titanium_frame_area": 2776.0142938730864,
+      "bronze_frame_area": 318.68191172083334,
+      "total_frame_area": 3094.69620559392,
+      "exposed_bearing_top_area": 132.81219117785167
+    },
+    {
+      "yaw": -20,
+      "titanium_frame_area": 2776.014293873079,
+      "bronze_frame_area": 318.68191172084425,
+      "total_frame_area": 3094.6962055939234,
+      "exposed_bearing_top_area": 132.81219117784804
+    },
+    {
+      "yaw": -15,
+      "titanium_frame_area": 2776.0183163093866,
+      "bronze_frame_area": 318.68028551388943,
+      "total_frame_area": 3094.698601823276,
+      "exposed_bearing_top_area": 132.80979494849544
+    },
+    {
+      "yaw": -12.5,
+      "titanium_frame_area": 2776.0256431343555,
+      "bronze_frame_area": 318.6772315047183,
+      "total_frame_area": 3094.702874639074,
+      "exposed_bearing_top_area": 132.80552213269766
+    },
+    {
+      "yaw": -10,
+      "titanium_frame_area": 2776.025643134359,
+      "bronze_frame_area": 318.6772315047192,
+      "total_frame_area": 3094.7028746390783,
+      "exposed_bearing_top_area": 132.8055221326931
+    },
+    {
+      "yaw": -5,
+      "titanium_frame_area": 2776.034783383466,
+      "bronze_frame_area": 318.67318704937134,
+      "total_frame_area": 3094.7079704328376,
+      "exposed_bearing_top_area": 132.8004263389339
+    },
+    {
+      "yaw": 0,
+      "titanium_frame_area": 2776.042348873151,
+      "bronze_frame_area": 318.6697446132903,
+      "total_frame_area": 3094.712093486441,
+      "exposed_bearing_top_area": 132.7963032853304
+    },
+    {
+      "yaw": 5,
+      "titanium_frame_area": 2776.0347833834644,
+      "bronze_frame_area": 318.67318704936406,
+      "total_frame_area": 3094.7079704328285,
+      "exposed_bearing_top_area": 132.800426338943
+    },
+    {
+      "yaw": 10,
+      "titanium_frame_area": 2776.0256431343582,
+      "bronze_frame_area": 318.6772315047201,
+      "total_frame_area": 3094.7028746390783,
+      "exposed_bearing_top_area": 132.8055221326931
+    },
+    {
+      "yaw": 12.5,
+      "titanium_frame_area": 2776.025643134353,
+      "bronze_frame_area": 318.67723150472375,
+      "total_frame_area": 3094.7028746390765,
+      "exposed_bearing_top_area": 132.80552213269493
+    },
+    {
+      "yaw": 15,
+      "titanium_frame_area": 2776.018316309382,
+      "bronze_frame_area": 318.68028551389307,
+      "total_frame_area": 3094.698601823275,
+      "exposed_bearing_top_area": 132.80979494849635
+    },
+    {
+      "yaw": 20,
+      "titanium_frame_area": 2776.014293873083,
+      "bronze_frame_area": 318.681911720837,
+      "total_frame_area": 3094.69620559392,
+      "exposed_bearing_top_area": 132.81219117785167
+    },
+    {
+      "yaw": 25,
+      "titanium_frame_area": 2776.014293873092,
+      "bronze_frame_area": 318.68191172082334,
+      "total_frame_area": 3094.6962055939152,
+      "exposed_bearing_top_area": 132.81219117785622
+    }
+  ],
+  "correction_to_initial_nominal_labels": "Initial interface formulas are GROSS annulus areas, not all direct frame-contact areas: frame minor radius32 is less than bearing35. Actual intersections above govern any future1% checks; do not silently test gross full contact or lower threshold. No geometry changed.",
+  "area_tolerance_fraction": 0.01,
+  "yoke_frame_actual_contacts": [
+    {
+      "foot": {
+        "x": [
+          -60,
+          -48
+        ],
+        "y": [
+          -799,
+          -779
+        ],
+        "z": 87.5,
+        "area": 240
+      },
+      "actual_polygon_overlap_area": 240.0
+    },
+    {
+      "foot": {
+        "x": [
+          48,
+          60
+        ],
+        "y": [
+          -799,
+          -779
+        ],
+        "z": 87.5,
+        "area": 240
+      },
+      "actual_polygon_overlap_area": 240.0
+    }
+  ],
+  "joint_axis_contacts": [
+    {
+      "part": "B14.laser.optical_hull",
+      "actual_axis_intersections_x": [
+        -38.92307692,
+        38.92307692
+      ]
+    },
+    {
+      "part": "B14.laser.rear_collar",
+      "actual_axis_intersections_x": [
+        -41.0,
+        -35.0,
+        35.0,
+        41.0
+      ]
+    }
+  ],
+  "explicit_allowed_joint_regions": {
+    "trunnion_to_optical_hull_or_rear_collar": "same side33<=absX<=45 and (Y+752)^2+(Z-116)^2<=10^2, finite true shaft region; full point/contact check still required at pitches",
+    "trunnion_to_yoke": "same side48<=absX<=60, same radius10 cylinder",
+    "trunnion_to_cap": "same side62.2<=absX<=64, radius10",
+    "trunnion_to_trim": "same side59.5<=absX<=62, radius10",
+    "yoke_to_trim": "same side59.5<=absX<=60, radius18 actual64-sided/octagonal trim boundary, no root-region exemption",
+    "fixed_layer_interfaces": "only declared horizontal planes and actual intersection polygons",
+    "inlay_socket": "only actual64-gon radius33 inner wall Z84..84.5 and floorZ84/r33..35, exposed titanium/bronze outer faces complementary"
+  },
+  "seat_volume_m3": 82817.93721295422,
+  "thickness_basis": "A22.142 compares fitted_plinth only, verified actual B24 facets. Foundation is a distinct existing fixed ring and is separately disclosed; no hiding a solid extension in another ID.",
+  "new_connected_seat_plus_foundation_vertical_max": 23.62379276045118,
+  "new_fitted_plinth_max": 21.12379276045118,
+  "limits": [
+    "joint full-surface/containment classifications pending; centerline is not sufficient alone",
+    "combined fixed stack disclosed separately;22.142 comparison uses the same fitted_plinth-only basis as the actual B24 baseline, not a hidden object split",
+    "geometric continuous connected annulus does not certify stress under rear cantilever"
+  ]
+}

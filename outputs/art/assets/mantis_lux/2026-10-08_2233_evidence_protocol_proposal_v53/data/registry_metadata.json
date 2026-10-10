@@ -1,0 +1,26 @@
+{
+  "run_id": "2026-10-08_2233_evidence_protocol_proposal_v53",
+  "title": "B53 evidence and supervision protocol proposal with isolated synthetic controls",
+  "status": "pending_review",
+  "version": "v53",
+  "source_runs": [
+    "2026-10-08_2118_bridge_coherent_numeric_v48",
+    "2026-10-08_2233_evidence_protocol_revision_plan_v34"
+  ],
+  "primary_outputs": [
+    "reports/PROPOSAL.md",
+    "reports/SCHEMA.md",
+    "reports/BUDGET.md",
+    "reports/STATE_PROTOCOL.md",
+    "reports/VALIDATION.md",
+    "data/fixed_handoff.json"
+  ],
+  "tags": [
+    "mantis_lux",
+    "protocol_proposal",
+    "static",
+    "synthetic_only",
+    "no_production",
+    "pending_C"
+  ]
+}

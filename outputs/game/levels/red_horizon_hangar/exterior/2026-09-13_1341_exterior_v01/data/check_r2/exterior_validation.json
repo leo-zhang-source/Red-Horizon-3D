@@ -1,0 +1,105 @@
+{
+  "checks": 29,
+  "corridor_contacts": 0,
+  "failures": [],
+  "plane_stop_z": 37.6171875,
+  "player_stop_x": -19.140625,
+  "probes": {
+    "door header": {
+      "exterior": true,
+      "hit": true,
+      "point": [
+        0.0,
+        11.5,
+        31.7499980926514
+      ]
+    },
+    "east annex": {
+      "exterior": true,
+      "hit": true,
+      "point": [
+        26.5,
+        3.0,
+        -9.0
+      ]
+    },
+    "flood mast": {
+      "exterior": true,
+      "hit": true,
+      "point": [
+        27.0,
+        5.0,
+        27.2033805847168
+      ]
+    },
+    "front gable": {
+      "exterior": true,
+      "hit": true,
+      "point": [
+        0.0,
+        18.0,
+        30.6099987030029
+      ]
+    },
+    "roof crown from above": {
+      "exterior": true,
+      "hit": true,
+      "point": [
+        0.0,
+        22.2199993133545,
+        0.0
+      ]
+    },
+    "tarp over the roof breach": {
+      "exterior": true,
+      "hit": true,
+      "point": [
+        -16.0,
+        17.2398910522461,
+        -21.0
+      ]
+    },
+    "west airlock": {
+      "exterior": true,
+      "hit": true,
+      "point": [
+        -22.4000015258789,
+        2.0,
+        15.25
+      ]
+    },
+    "west scaffold": {
+      "exterior": true,
+      "hit": true,
+      "point": [
+        -21.0499992370605,
+        8.0,
+        -21.0
+      ]
+    },
+    "west wall base (plinth)": {
+      "exterior": true,
+      "hit": true,
+      "point": [
+        -18.7999992370605,
+        0.600000023841858,
+        2.0
+      ]
+    }
+  },
+  "spot_lights": 4,
+  "stats": {
+    "build_ms": 50.643,
+    "collision_triangles": 8454,
+    "crown_top_y": 21.67,
+    "half_span": 19.3,
+    "lights": 4,
+    "radius": 34.0408333333333,
+    "surfaces": 30,
+    "triangles_by_zone": {
+      "door": 12668,
+      "out": 13574,
+      "repair": 5664
+    }
+  }
+}

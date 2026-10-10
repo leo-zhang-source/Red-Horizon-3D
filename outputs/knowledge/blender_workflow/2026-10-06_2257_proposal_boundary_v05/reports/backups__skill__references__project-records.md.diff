@@ -1,0 +1,33 @@
+--- backups/skill/references/project-records.md
++++ /Users/leozhang/.codex/skills/blender-modular-workflow/references/project-records.md
+@@ -25,7 +25,9 @@
+ 
+ - `schema_version`、`run_id`、`source_runs`、`updated_at`。
+ - `spec_path`、`plan_path`、`manifest_path`、`environment_path`。
+-- `current_task`、`stage`、`status`、`attempt_count`、`repair_limit`。
++- `current_task`、`method_stage`（仅技术阶段M0–M7）、`status`、`attempt_count`、`repair_limit`。旧`stage`可保留作兼容，但不作为外层授权。
++- `project_stage_ref`：外层现行计划/控制记录路径与任务ID；只引用，不在子任务中另建一份可自行推进的大流程。
++- `deliverable_kind`：方案文档/已授权粗模/部件/装配；`authorization_ref`：现行阶段、用户依据、对应方案版本/哈希与范围。进度、质量检查、写入资格分开；`candidate`存在或`next_action`写着修模均不产生授权。
+ - `candidate`：路径及当前 SHA-256。
+ - `accepted_checkpoint`：路径、SHA-256、验收阶段／范围和证据；没有已验收文件时为 `null`。
+ - `validation`：分别记录 `structural`、`visual`、`user_acceptance` 的状态、执行者及证据路径；可用 `not_run`、`passed`、`failed`、`pending`、`not_required`，最后一项须说明依据。
+@@ -51,8 +53,8 @@
+ 
+ 1. 从项目索引和状态找到当前规格、候选及最后已验收检查点，核对路径与哈希。
+ 2. 读取相关失败、决策和验收证据，识别上次中断处；已完成、有证据的步骤不重复。
+-3. 在 Blender 中读取真实场景，核对 ID、对象归属、依赖与受保护内容。状态与场景矛盾时先查证。
+-4. 选择依赖已满足的任务，建立候选。项目要求新批次时记录来源；不覆盖旧批次。
++3. 先读现行项目的阶段/授权入口，再看历史批次状态；最新用户范围优先，历史“下一步构建”不能越过方案确认。方案阶段可利用已有截图和清单；确需读取场景时仅检查，不创建对象、保存候选或渲染新造型。
++4. 只有建模资格和技术依赖均已满足，才建立候选。未满足则交方案/只读分析，不把等待审阅当作系统故障。项目要求新批次时记录来源，不覆盖旧批次。
+ 5. 完成本轮闭环后更新状态和报告，明确下一步，使下一次仅凭工程记录即可继续。
+ 
+ ## 完成报告
+@@ -64,7 +66,7 @@
+ 仅在启用多聊天流程时补充以下记录，详见[协作流程](multi-chat-production.md)：
+ 
+ - `data/coordination.json`：总设计/部件/独立检查聊天的实际ID、角色和模块；用户启动/协调授权来源；规格与接口版本；依赖、唯一母场景写入者；各模块状态与输入/输出路径及哈希。未创建聊天的ID为null，状态明确为未派工，不编造ID。
+-- 开工/交接/交付核对沿用上述记录：补充本轮角色/阶段、沿用确认的来源和范围、真实派发结果、完成声明对应的证据、下一接手者。执行授权与设计认可分开；记录尚未发生的B/C步骤。历史批次只读，在新批次引用原记录，不能为纠正汇报而倒填过去的独立验收。
++- 开工/交接/交付核对沿用上述记录：补充本轮角色/阶段、方案与建模的产物类型、沿用确认的来源和范围、真实派发结果、完成声明对应的证据、下一接手者。执行授权与设计认可分开；方案阶段唯一母场景写入者为null，B/C未发生则明确记录。历史批次只读，在新批次引用原记录，不能倒填过去的认可或独立验收。
+ - `reports/USER_REVIEW.md`：设计包/粗模/重大变更/最终版本的用户意见来源、原话、路径与哈希、明确认可的范围和待改项；超时不是确认。
+ - `reports/INDEPENDENT_REVIEW.md`：独立逐件和整体检查结果，分别记录个体细节、整体搭配、合理性、实际图像和运行证据；问题ID、所属模块/版本、责任人、复验要求与结果。
+ - `data/assembly_manifest.json`：装入的每个固定版本和哈希、合同兼容版本、装配变换及材质覆盖、C的变更清单、不同作者的复核证据；未齐套时列出占位与缺失项。

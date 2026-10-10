@@ -1,0 +1,306 @@
+{
+  "actual_source_sha256": "562112d7655c380d80e155398c1bbd0b2887de493fa9e6b3b7ce2b41730300f0",
+  "actual_top_z": 239.0,
+  "carrier_local_support_source_face_ids": [
+    157,
+    159,
+    160,
+    161,
+    163,
+    164,
+    165,
+    167,
+    168,
+    169,
+    171,
+    172,
+    173,
+    175,
+    176,
+    177,
+    179,
+    180,
+    181,
+    183,
+    184,
+    185,
+    187,
+    188,
+    189,
+    192,
+    193,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    206,
+    207,
+    222,
+    223,
+    224,
+    225,
+    228,
+    229,
+    234,
+    235,
+    236,
+    237,
+    239,
+    240,
+    241
+  ],
+  "carrier_local_support_source_polygon_ids": [
+    157,
+    159,
+    160,
+    161,
+    163,
+    164,
+    165,
+    167,
+    168,
+    169,
+    171,
+    172,
+    173,
+    175,
+    176,
+    177,
+    179,
+    180,
+    181,
+    183,
+    184,
+    185,
+    187,
+    188,
+    189,
+    192,
+    193,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    206,
+    207,
+    222,
+    223,
+    224,
+    225,
+    228,
+    229,
+    234,
+    235,
+    236,
+    237,
+    239,
+    240,
+    241
+  ],
+  "source_face_count": 50,
+  "actual_top_triangle_count": 250,
+  "actual_lower_triangle_count": 250,
+  "top_footprint_union_m2": 359.0259094749436,
+  "per_top_triangle_lower_coverage_residue_m2": 1.1672954269847935e-14,
+  "top_global_duplicate_area_m2": 0.00836738046194796,
+  "lower_global_duplicate_area_m2": 0.00836738046194796,
+  "top_overlap_cells": 5,
+  "carrier_bottom_Z_range": [
+    236.96600341796875,
+    238.822998046875
+  ],
+  "top_minus_bottom_vertex_Z_range": [
+    0.177001953125,
+    2.03399658203125
+  ],
+  "physical_closed_solid_thickness_claim": false,
+  "carrier_self_intersection_count": 10,
+  "affected_self_intersection_triangle_ids": [
+    156,
+    161,
+    163,
+    406,
+    407,
+    411,
+    413,
+    414
+  ],
+  "actual_accepted_adjacency": [
+    {
+      "primary": "B14.core.base.06",
+      "accepted": "B14.core.base.05",
+      "bbox_axis_gap": [
+        1.9759999513626099,
+        0.0,
+        0.0
+      ],
+      "bbox_distance_lower_bound_m": 1.9759999513626099,
+      "exact_common_world_vertices": [],
+      "actual_pair_hit_count": 0
+    },
+    {
+      "primary": "B14.core.base.06",
+      "accepted": "B16.core.contact.outer.1",
+      "bbox_axis_gap": [
+        2.387999951839447,
+        0.0,
+        0.0
+      ],
+      "bbox_distance_lower_bound_m": 2.387999951839447,
+      "exact_common_world_vertices": [],
+      "actual_pair_hit_count": 0
+    },
+    {
+      "primary": "B14.core.base.06",
+      "accepted": "B16.core.contact.carrier.05",
+      "bbox_axis_gap": [
+        3.5027227997779846,
+        0.0,
+        0.0
+      ],
+      "bbox_distance_lower_bound_m": 3.5027227997779846,
+      "exact_common_world_vertices": [],
+      "actual_pair_hit_count": 0
+    },
+    {
+      "primary": "B16.core.contact.carrier.06",
+      "accepted": "B14.core.base.05",
+      "bbox_axis_gap": [
+        3.5030000805854797,
+        0.0,
+        0.0
+      ],
+      "bbox_distance_lower_bound_m": 3.5030000805854797,
+      "exact_common_world_vertices": [],
+      "actual_pair_hit_count": 0
+    },
+    {
+      "primary": "B16.core.contact.carrier.06",
+      "accepted": "B16.core.contact.outer.1",
+      "bbox_axis_gap": [
+        3.915000081062317,
+        19.522003173828125,
+        4.96600341796875
+      ],
+      "bbox_distance_lower_bound_m": 20.52064871052937,
+      "exact_common_world_vertices": [],
+      "actual_pair_hit_count": 0
+    },
+    {
+      "primary": "B16.core.contact.carrier.06",
+      "accepted": "B16.core.contact.carrier.05",
+      "bbox_axis_gap": [
+        5.0297229290008545,
+        0.0,
+        0.0
+      ],
+      "bbox_distance_lower_bound_m": 5.0297229290008545,
+      "exact_common_world_vertices": [],
+      "actual_pair_hit_count": 0
+    },
+    {
+      "primary": "B16.core.band_backing.06",
+      "accepted": "B14.core.base.05",
+      "bbox_axis_gap": [
+        2.7915144562721252,
+        0.0,
+        0.0016021728515625
+      ],
+      "bbox_distance_lower_bound_m": 2.7915149160508,
+      "exact_common_world_vertices": [],
+      "actual_pair_hit_count": 0
+    },
+    {
+      "primary": "B16.core.band_backing.06",
+      "accepted": "B16.core.contact.outer.1",
+      "bbox_axis_gap": [
+        3.2035144567489624,
+        17.517349243164062,
+        7.0050048828125
+      ],
+      "bbox_distance_lower_bound_m": 19.13609476329502,
+      "exact_common_world_vertices": [],
+      "actual_pair_hit_count": 0
+    },
+    {
+      "primary": "B16.core.band_backing.06",
+      "accepted": "B16.core.contact.carrier.05",
+      "bbox_axis_gap": [
+        4.3182373046875,
+        0.0,
+        0.0050048828125
+      ],
+      "bbox_distance_lower_bound_m": 4.318240205042644,
+      "exact_common_world_vertices": [],
+      "actual_pair_hit_count": 0
+    }
+  ],
+  "near_layer_source": {
+    "base06_to_actual_hull_below": {
+      "certified": true,
+      "close_gap_range": [
+        0.0044163261032394985,
+        0.005713205337713134
+      ],
+      "close_source_triangle_ids": [
+        528,
+        529,
+        532,
+        533,
+        536,
+        537,
+        540,
+        985,
+        987,
+        992,
+        993
+      ],
+      "close_source_normal_z_range": [
+        -1.0,
+        -0.9359312057495117
+      ],
+      "excluded_far_gap_min": 10.504415145326533
+    },
+    "carrier06_to_actual_backing_above": {
+      "certified": true,
+      "close_gap_range": [
+        0.005004882812414735,
+        0.005004882812556843
+      ],
+      "close_source_triangle_ids": [
+        0,
+        1,
+        16,
+        17,
+        32,
+        33,
+        48,
+        49,
+        64,
+        65,
+        80,
+        81,
+        96,
+        97,
+        112,
+        113
+      ],
+      "close_source_normal_z_range": [
+        -1.0,
+        -0.9999999403953552
+      ],
+      "excluded_far_gap_min": 3.9949951171874147
+    }
+  },
+  "all_known_neighbor_cross_hit_count": 0,
+  "source_plane_ambiguity": "Initial normal-facing-only hull/backing gaps10.5/10m were farther stacked faces; actual all-layer first contact is near. Initial files retained.",
+  "model_changes": 0
+}

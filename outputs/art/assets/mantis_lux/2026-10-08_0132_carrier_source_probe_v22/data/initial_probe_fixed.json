@@ -1,0 +1,14 @@
+{
+  "status": "failed_1_of_13_numeric_crosschecks",
+  "files": {
+    "scripts/probe_source.py": "0543849cd243b4a11b1815fe46d664bdc88807be14702490f96b5833047c1678",
+    "data/probe_result.json": "1dfcb99f18da079800302530cefdc2f7140dc5900116f4d2e1c80c6c41c08556",
+    "data/source_geometry.json": "1aa15277b2ed0fba6d478190d93ae75f5a1d4178b68d6bd589fdc7f00cf12e74",
+    "data/source_pieces.json": "ab20168b61cff71cfbc1a29d1b62d2566dfbbafffce4af5c340931ab14acec6d",
+    "data/samples.json": "220deec213be493b38efbdd9e002d61ab93895055a0d0a01c13df890b69b74eb",
+    "data/backing_interface.json": "c7c445964a36e61043ee5ad65e08769f2971c2b18e698f567ed848e9201a2ce4",
+    "data/scene_before.json": "15a9e0bec9406888ee5e528b885755b1f132a83a76ebd978d1aaf50a0ba317d0",
+    "data/scene_after.json": "15a9e0bec9406888ee5e528b885755b1f132a83a76ebd978d1aaf50a0ba317d0",
+    "logs/03_probe_source.log": "bff15bf252c5e050798e88e1de2eb4a07c6c512939a804cdf2909a0ea6bb03fe"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "role": "A",
+  "status": "rule_and_conditional_single_numeric_execution_approved",
+  "model_operations": false,
+  "numeric_budget_new_task": 1,
+  "model_budget": 0,
+  "pre_execution_conditions": "four definitions frozen and C testability review, then P registration",
+  "B41_previous_used": 1,
+  "B41_previous_budget": 1,
+  "prior_failure_reset": false,
+  "geometry_feasibility": "unverified",
+  "visual": "unverified",
+  "next_actor": "P"
+}

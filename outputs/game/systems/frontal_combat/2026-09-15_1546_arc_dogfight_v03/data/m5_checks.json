@@ -1,0 +1,116 @@
+{
+  "checks": 27,
+  "failures": [],
+  "real_fps_tested": false,
+  "results": {
+    "READY clock intervals excluded": {
+      "detail": null,
+      "ok": true
+    },
+    "accepted dash recorded exactly once": {
+      "detail": null,
+      "ok": true
+    },
+    "actual viewport R input works while paused": {
+      "detail": null,
+      "ok": true
+    },
+    "event recording is bounded and overflow disclosed": {
+      "detail": null,
+      "ok": true
+    },
+    "fight statistics exclude result and pause": {
+      "detail": null,
+      "ok": true
+    },
+    "final tick peak survives result cleanup": {
+      "detail": null,
+      "ok": true
+    },
+    "first fight interval measured in milliseconds": {
+      "detail": null,
+      "ok": true
+    },
+    "fresh standard attempt not contaminated by prior diagnostics": {
+      "detail": null,
+      "ok": true
+    },
+    "held R echo does not repeatedly restart": {
+      "detail": null,
+      "ok": true
+    },
+    "last fight frame retained after result": {
+      "detail": null,
+      "ok": true
+    },
+    "later save never overwrites earlier record": {
+      "detail": null,
+      "ok": true
+    },
+    "long attempts retain new frames with explicit truncation count": {
+      "detail": null,
+      "ok": true
+    },
+    "manual record reflects live attempt rather than previous result": {
+      "detail": null,
+      "ok": true
+    },
+    "nearest-rank percentiles verified": {
+      "detail": null,
+      "ok": true
+    },
+    "new attempt has fresh samples and counters": {
+      "detail": null,
+      "ok": true
+    },
+    "pause intervals excluded": {
+      "detail": null,
+      "ok": true
+    },
+    "pause still blocks combat actions": {
+      "detail": null,
+      "ok": true
+    },
+    "rapid saves use distinct files": {
+      "detail": null,
+      "ok": true
+    },
+    "record carries rendering context, result samples and parameters": {
+      "detail": null,
+      "ok": true
+    },
+    "reset removes prior result, peak and event history": {
+      "detail": null,
+      "ok": true
+    },
+    "restoring AUTO cannot erase diagnostic history": {
+      "detail": null,
+      "ok": true
+    },
+    "result effect samples kept separately": {
+      "detail": null,
+      "ok": true
+    },
+    "result panel idle time excluded after capture window": {
+      "detail": null,
+      "ok": true
+    },
+    "resume discards pause gap": {
+      "detail": null,
+      "ok": true
+    },
+    "resume retains release-before-fire rule": {
+      "detail": null,
+      "ok": true
+    },
+    "script-driven synthetic record cannot masquerade as human GPU run": {
+      "detail": null,
+      "ok": true
+    },
+    "turning invincibility off cannot erase diagnostic history": {
+      "detail": null,
+      "ok": true
+    }
+  },
+  "synthetic_clock_only": true
+}

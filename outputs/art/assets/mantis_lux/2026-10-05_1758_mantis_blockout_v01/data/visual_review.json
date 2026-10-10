@@ -1,0 +1,67 @@
+{
+  "status": "passed_for_blockout",
+  "reviewer": "Codex actual image inspection",
+  "scope": "Stage 3 scale, silhouette and mission connections only",
+  "user_acceptance": "pending",
+  "views": [
+    {
+      "path": "renders/preview/p2/01_exterior.png",
+      "view": "外观",
+      "finding": "紫铜红蝠鲼轮廓与局部甲板可读。",
+      "observed": true
+    },
+    {
+      "path": "renders/preview/p2/02_top.png",
+      "view": "正顶",
+      "finding": "尖长中轴、四炮位与红色圆核保留。",
+      "observed": true
+    },
+    {
+      "path": "renders/preview/p2/03_rear.png",
+      "view": "后侧",
+      "finding": "真实厚度，中轴块已贴合；首轮明显悬空已消除。",
+      "observed": true
+    },
+    {
+      "path": "renders/preview/p2/04_mission.png",
+      "view": "剖面",
+      "finding": "飞入、空战、降落与人物任务区域连接清晰。",
+      "observed": true
+    },
+    {
+      "path": "renders/preview/p2/05_entry.png",
+      "view": "入口",
+      "finding": "开口切通，比例飞机可见；舰内此角度较暗。",
+      "observed": true
+    },
+    {
+      "path": "renders/preview/p2/06_hangar.png",
+      "view": "内部停机",
+      "finding": "宽大带顶空间、飞机降落点与人物门可辨。",
+      "observed": true
+    },
+    {
+      "path": "renders/preview/p2/07_walk.png",
+      "view": "人物路线",
+      "finding": "落地平台、情报室、守卫区、核心连续。",
+      "observed": true
+    },
+    {
+      "path": "renders/preview/p2/08_core.png",
+      "view": "核心",
+      "finding": "已移入舱内取景，能源柱、环体可见。",
+      "observed": true
+    },
+    {
+      "path": "renders/preview/p2/09_intel.png",
+      "view": "人物眼高",
+      "finding": "顶部、终端与后续门洞可见，尺度适合人物。",
+      "observed": true
+    }
+  ],
+  "known_limits": [
+    "Fine armor detail and texture work deferred.",
+    "Full moving-part sweeps and final animation not validated.",
+    "Godot appearance, gameplay and real-time performance not tested."
+  ]
+}

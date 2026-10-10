@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="MarsTerrainSettings" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://场景/火星地表/mars_terrain_settings.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+world_seed = 20260912
+replace_hangar_patch = true

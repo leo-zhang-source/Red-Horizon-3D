@@ -1,0 +1,168 @@
+{
+  "scope": "only synthetic output types and static AST, no actual geometry computation",
+  "runtime_numpy_version": "2.3.5",
+  "tests": [
+    {
+      "test": "nested NumPy bool native types",
+      "passed": true
+    },
+    {
+      "test": "nested signed and unsigned64 integers exactly preserved",
+      "passed": true
+    },
+    {
+      "test": "float64 all bits preserved",
+      "passed": true
+    },
+    {
+      "test": "float32 exact represented value retained",
+      "passed": true
+    },
+    {
+      "test": "negative zero sign preserved",
+      "passed": true
+    },
+    {
+      "test": "predicate values not changed",
+      "passed": true
+    },
+    {
+      "test": "ndarray rejected",
+      "passed": true
+    },
+    {
+      "test": "set rejected",
+      "passed": true
+    },
+    {
+      "test": "complex rejected",
+      "passed": true
+    },
+    {
+      "test": "numpy_complex rejected",
+      "passed": true
+    },
+    {
+      "test": "arbitrary rejected",
+      "passed": true
+    },
+    {
+      "test": "unsupported_dict_key rejected",
+      "passed": true
+    },
+    {
+      "test": "check_motion_actual full normalized AST unchanged",
+      "passed": true
+    },
+    {
+      "test": "check_exact_source_coverage full normalized AST unchanged",
+      "passed": true
+    },
+    {
+      "test": "check_interfaces full normalized AST unchanged",
+      "passed": true
+    },
+    {
+      "test": "check_external_samples full normalized AST unchanged",
+      "passed": true
+    },
+    {
+      "test": "continuous_envelope full normalized AST unchanged",
+      "passed": true
+    },
+    {
+      "test": "containment_check full normalized AST unchanged",
+      "passed": true
+    },
+    {
+      "test": "frame_source_exact full normalized AST unchanged",
+      "passed": true
+    },
+    {
+      "test": "source_motion_conservative full normalized AST unchanged",
+      "passed": true
+    },
+    {
+      "test": "check_entry_clearance full normalized AST unchanged",
+      "passed": true
+    },
+    {
+      "test": "all9 remaining stages audited",
+      "passed": true
+    },
+    {
+      "test": "supervisor does not rerun passed self stage",
+      "passed": true
+    },
+    {
+      "test": "exclusive new supervisor marker and results",
+      "passed": true
+    }
+  ],
+  "stage_audits": [
+    {
+      "original": "check_motion_actual.py",
+      "repaired": "check_motion_actual_schema2.py",
+      "normalized_full_AST_equal": true,
+      "original_sha256": "67e1951cc7ec1946d4e4ef330feebe4a5c2bd3ef4401397beabff351c577c50b",
+      "repaired_sha256": "48cde535759afa053f6c55c1838fb7efe691c47589d1c8c424c6454942c5e5f8"
+    },
+    {
+      "original": "check_exact_source_coverage.py",
+      "repaired": "check_exact_source_coverage_schema2.py",
+      "normalized_full_AST_equal": true,
+      "original_sha256": "20bd8a48379b0ee9f4af6d6fb9e1ef706de55fa2f0f5286d5dc7b582a18cd548",
+      "repaired_sha256": "78a4b4193bae965b91b9a274f18069c3de1d644d5cefbf947917e27fa8a1bf6b"
+    },
+    {
+      "original": "check_interfaces.py",
+      "repaired": "check_interfaces_schema2.py",
+      "normalized_full_AST_equal": true,
+      "original_sha256": "ec0208ccb90e4987a3ed48585598e5a4794354420f4c47db707942544d6661ff",
+      "repaired_sha256": "18d5f2a4f3cc2e69a2454e9fdcb8258ff8f42c581cac3b821573a557343baaed"
+    },
+    {
+      "original": "check_external_samples.py",
+      "repaired": "check_external_samples_schema2.py",
+      "normalized_full_AST_equal": true,
+      "original_sha256": "5e43c59b9fb89c97dae914c3113d54c1c5e7a5806fdf15600a01573ea4ba0675",
+      "repaired_sha256": "460884b1a08a6766570187f7ddc5ae1a047fc87992c3d196cbe3793cef002dd9"
+    },
+    {
+      "original": "continuous_envelope.py",
+      "repaired": "continuous_envelope_schema2.py",
+      "normalized_full_AST_equal": true,
+      "original_sha256": "c67c6d880b2a9cb37f74544cafa27aada6b8ab612f7e690ea0c2ac487bdcbde5",
+      "repaired_sha256": "d88046b9f8cc90accb8bba9b3925c4b676fa1bd9239a512a6ef847510e45e072"
+    },
+    {
+      "original": "containment_check.py",
+      "repaired": "containment_check_schema2.py",
+      "normalized_full_AST_equal": true,
+      "original_sha256": "2ce10bbceccd3207b3535d1c1ba435e2f3af13c1d7ba93f21c6410a5d821bf59",
+      "repaired_sha256": "1bd827493e070395e5b071b34bd826bf76b99da7f3cc3ac097bc0bc5e7338725"
+    },
+    {
+      "original": "frame_source_exact.py",
+      "repaired": "frame_source_exact_schema2.py",
+      "normalized_full_AST_equal": true,
+      "original_sha256": "d7638863ff4cccea86bbffa72f695b2c7d69d72509251ddc5f05a40ee4c8d7a3",
+      "repaired_sha256": "1d38be18dee8bf723f791b89c72f0cf404f6df05226604e2554d99ebb613a244"
+    },
+    {
+      "original": "source_motion_conservative.py",
+      "repaired": "source_motion_conservative_schema2.py",
+      "normalized_full_AST_equal": true,
+      "original_sha256": "f89b25f6f61db1897a674d528613edc21fe60382cc5765b5a802ecc1e6f2f7a3",
+      "repaired_sha256": "2406e058b675e439206c66a460ac62b31c350b735d9549838cd5c1b7d2bcfcfe"
+    },
+    {
+      "original": "check_entry_clearance.py",
+      "repaired": "check_entry_clearance_schema2.py",
+      "normalized_full_AST_equal": true,
+      "original_sha256": "813e0edc4fb18f60c33e5d6433c886894da0f1817dd56aa4de401f0510611708",
+      "repaired_sha256": "9510543f6ec968285dde7f88afca2c1e628613f058f39c58a2a56561a3878a30"
+    }
+  ],
+  "all_passed": true
+}

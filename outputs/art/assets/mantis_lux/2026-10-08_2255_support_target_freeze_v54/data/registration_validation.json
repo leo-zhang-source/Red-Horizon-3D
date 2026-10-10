@@ -1,0 +1,16 @@
+{
+  "request": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/data/registration_request.json",
+    "sha256": "4b05eda8691ca067fa802e1ce9574dd47f0f32a3f5ecc6324546d4d8e7b54cc6"
+  },
+  "project_refs_verified": 59,
+  "implementation_refs": 24,
+  "runtime_refs_verified": 124,
+  "synthetic_checks": 80,
+  "runtime_flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=1, no_user_site=1, no_site=1, ignore_environment=1, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=1, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=True, int_max_str_digits=4300)",
+  "actual_geometry_parsed_or_solved": false,
+  "production_attempt_marker_absent": true,
+  "outer_command_sha256": "5d9138163737edc0fd0d724ed97ed01bdbd4f34ecd20f76641e03be4bac7901b",
+  "inner_command_sha256": "a736b0c903051dc36855e18ca3beeb734dd26e50ddf00eda652190be6e318060",
+  "elapsed": 0.06882254098309204
+}

@@ -1,0 +1,47 @@
+extends Resource
+## Distances use 50 legacy pixels per metre. Reference framing is 3840x2160;
+## this is a documented starting calibration, not a measured user viewport.
+@export var field_size := Vector2(76.8, 43.2)
+@export_range(30.0, 75.0) var camera_pitch_degrees := 50.0
+@export_range(35.0, 60.0) var camera_fov := 50.0
+@export var camera_distance := 66.0
+@export var player_speed := 30.0
+@export var player_margin := Vector2(3.4, 3.6)
+@export var hurt_half := Vector2(0.7, 1.2)
+@export var main_interval := 0.17
+@export var side_interval := 0.11
+@export var shot_speed := 60.0
+@export var dodge_invincible := 0.55
+@export var dodge_cooldown := 2.0
+@export var hit_invincible := 1.0
+@export var shields := 5
+@export var skimmer_hp := 50.0
+@export var skimmer_interval := 1.5
+@export var skimmer_bullet_speed := 30.0
+@export var dive_interval := 5.0
+@export var reaper_hp := 25.0
+@export var reaper_speed := 32.0
+@export var reaper_lock := 0.1
+@export var reaper_warn := 0.5
+@export var reaper_beam := 0.42
+@export var reaper_half_width := 1.8
+@export var saw_warn := 2.5
+@export var saw_interval := 5.0
+@export var saw_radius := 5.2
+@export var turret_hp := 50.0
+@export var core_hp := 200.0
+@export var body_hp := 50.0 # Actual old .tscn override; NOT script default 300.
+@export var ring_count := 10
+@export var ring_interval := 1.0
+@export var ring_speed := 20.0
+@export var gun_speed := 13.0
+@export var laser_warn := 1.6
+@export var laser_sweep := 5.5
+@export var laser_cooldown := 2.0
+@export var laser_half_width := 2.8
+@export var bullet_capacity := 2048
+@export var time_par := 145.0
+@export var time_points_per_second := 20
+@export var rank_s := 16700
+@export var rank_a := 15900
+@export var rank_b := 14700

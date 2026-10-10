@@ -1,0 +1,217 @@
+{
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "5020c42a3eea6e02cb3f002147d51e5619f71089311fedbc28a1c2641ea899ce"
+    },
+    {
+      "path": "docs/STAGE6_COMBAT_PLAN.md",
+      "sha256": "a3d6b9e7487e03afcd005a035c96daff8815302f0307abf0669b500e48fabdaa"
+    },
+    {
+      "path": "godot_project/main.tscn",
+      "sha256": "f8fe2fdab7cf75800fd5c4e34faf379b1adb52a8dc1eeda17e43415c125b4fe0"
+    },
+    {
+      "path": "godot_project/player/player.gd",
+      "sha256": "76ca2bacc44c30fe92c491cbfac71eded55af7a74d302b380ffa975b8e0583af"
+    },
+    {
+      "path": "godot_project/player/quality.gd",
+      "sha256": "a23ea5c096726ab7d833dfa2af97e7813dce863bbb3f96ce331956bc4af0c89a"
+    },
+    {
+      "path": "godot_project/project.godot",
+      "sha256": "e4fa59170cfc386ebba274a846bc614a2f17c416c847e2b4b47c3933c97262e5"
+    },
+    {
+      "path": "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay.glb",
+      "sha256": "f87e119bdf6ce2b86a670bab7c1f0f45893245a01c487d3a982ffaf75b9bb7f2"
+    },
+    {
+      "path": "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay.glb.import",
+      "sha256": "63d218984f98d213d3cb8a07b46ba4857fe8c6b393d39ce678f77ccf44ce4f7e"
+    },
+    {
+      "path": "godot_project/场景/机库开场3D/boarding_camera_3d.gd",
+      "sha256": "f7b8b91b1d52992a6ae8d36f1aad398c144ba2301a64bf34442a5210dac1e1c7"
+    },
+    {
+      "path": "godot_project/场景/机库开场3D/boarding_interaction_3d.gd",
+      "sha256": "08764a8e903f36c62a31c74ef314baad878a38ebd11a6f4fea9488161ec8c18f"
+    },
+    {
+      "path": "godot_project/场景/机库开场3D/data/launch/aircraft_body.scn",
+      "sha256": "382f3876d3e711c4687e5e0345142c69bf929aa09e3abf6a44c9ef96d131e6b7"
+    },
+    {
+      "path": "godot_project/场景/机库开场3D/data/launch/route.json",
+      "sha256": "8e61936782831465fa2fdd1e1d262fc436e7eb64e3c5e7b8726055b5435c8a92"
+    },
+    {
+      "path": "godot_project/场景/机库开场3D/flight_chase_3d.gd",
+      "sha256": "2b31bb6758c96fd9e0c47be418b26141041a09045b2ba64c6a5f29629f8f109b"
+    },
+    {
+      "path": "godot_project/场景/机库开场3D/free_flight_3d.gd",
+      "sha256": "154de18f01f7247793274395ac620d8e3d5a1713066959c612fb5c64ebe5085a"
+    },
+    {
+      "path": "godot_project/场景/机库开场3D/ground_player_3d.gd",
+      "sha256": "df2bda37c85b6fd5b95a6fcc1f773d44b91baa1b6fced9dd6178b1262621edb1"
+    },
+    {
+      "path": "godot_project/场景/机库开场3D/ground_player_3d.tscn",
+      "sha256": "e803db4443e72cab6ef3a69f2d3454707b7a16285bc50cd693271446f5fee7d3"
+    },
+    {
+      "path": "godot_project/场景/机库开场3D/hangar_intro_3d.gd",
+      "sha256": "e18fbdb76f9a30f8eebebd0aa040fc035a613d1770e768386f935cc7114b9344"
+    },
+    {
+      "path": "godot_project/场景/机库开场3D/hangar_intro_3d.tscn",
+      "sha256": "0a034f8350411e9cf9b7a9d34807bbde45bcd40ae4c6704f4b773dbdb3b7807e"
+    },
+    {
+      "path": "godot_project/场景/机库开场3D/launch_assist_3d.gd",
+      "sha256": "d93d69cc51c7c516b5e344cb5c819c90a630f71818ac672448ca4c0999480b03"
+    },
+    {
+      "path": "godot_project/场景/机库开场3D/preflight_3d.gd",
+      "sha256": "dab6dfdaef4874c32330ad9380b5f272bae89e0482fe6a472613cd70b4160336"
+    },
+    {
+      "path": "godot_project/场景/正面弹幕测试/arena_dressing.gd",
+      "sha256": "84cffa524c518315d449c3f79a08101d8529051310475dfb7ec1fb1b0cfaabb3"
+    },
+    {
+      "path": "godot_project/场景/正面弹幕测试/arena_dressing.gd.uid",
+      "sha256": "17e77ae666536031199deba42be922bf9917b6b214b6362d9d93e8dae65caeac"
+    },
+    {
+      "path": "godot_project/场景/正面弹幕测试/combat_hud.gd",
+      "sha256": "3170f96d024c10c9c84050947e5c6569b0fe47a57aef0327d51710ad9cf63c37"
+    },
+    {
+      "path": "godot_project/场景/正面弹幕测试/combat_hud.gd.uid",
+      "sha256": "476cc021d46ba6130371b63ccd8970812500db7886edff7fb17966d9caa0301f"
+    },
+    {
+      "path": "godot_project/场景/正面弹幕测试/enemy_gunship_3d.gd",
+      "sha256": "e1166f2556519751e15d552e45d8f118c0de5c7d97e800311f4a70d2dda87050"
+    },
+    {
+      "path": "godot_project/场景/正面弹幕测试/enemy_gunship_3d.gd.uid",
+      "sha256": "62154edb0b46cf0fa8cd356cab7fc82b94d31c0659fbc5d7649da47f32dff4f1"
+    },
+    {
+      "path": "godot_project/场景/正面弹幕测试/frontal_combat_test.gd",
+      "sha256": "fa2ea596ad0debe4dd2aaace9c0bfec025248a82976ac9123edabe1f02dfb35d"
+    },
+    {
+      "path": "godot_project/场景/正面弹幕测试/frontal_combat_test.gd.uid",
+      "sha256": "9888b9c567c4c2c484c05e5b956bc4d1cc0f5ad8417d5aace70a9a5a866b2cda"
+    },
+    {
+      "path": "godot_project/场景/正面弹幕测试/frontal_combat_test.tscn",
+      "sha256": "2a1d8d537c81819239e94c6b90ebd1df5d36f0759f910a1c59a18291bf5cc68f"
+    },
+    {
+      "path": "godot_project/场景/正面弹幕测试/gap_wall_pattern.gd",
+      "sha256": "1b016e97793e91d457783ed2e70d42e7b1ecda4a0642201bd8f5b164ba868747"
+    },
+    {
+      "path": "godot_project/场景/正面弹幕测试/gap_wall_pattern.gd.uid",
+      "sha256": "35df53a99661036b1999082d826f20868d8ed6f5a31591844ca6aa5aef90d20c"
+    },
+    {
+      "path": "godot_project/战斗/ares07_visual.gd",
+      "sha256": "09f4abe4e3006481a41dfe291f383d92ae640335fef57e02cfda7ebaf921bd9d"
+    },
+    {
+      "path": "godot_project/战斗/ares07_visual.gd.uid",
+      "sha256": "44bb57ce94b52a5baaf7835b1818c9d2e38cca002078ed5d38bd8b8d045c17be"
+    },
+    {
+      "path": "godot_project/战斗/bullet_field_3d.gd",
+      "sha256": "b51ee8e7ea9346e6b7a90857438a373b315501e608be905cd718bfa6b23949ac"
+    },
+    {
+      "path": "godot_project/战斗/bullet_field_3d.gd.uid",
+      "sha256": "2cbb20f00187b27cc9cc5618f9427d9a69696ba9451be626c1ecd16983224a1d"
+    },
+    {
+      "path": "godot_project/战斗/combat_camera_3d.gd",
+      "sha256": "f8af6b8c6678b1984240a0cda9a715c96da6f77616f958e303127062151fe8a3"
+    },
+    {
+      "path": "godot_project/战斗/combat_camera_3d.gd.uid",
+      "sha256": "d17f8602d201f4e47d82bc4f317c5835d7c02915e53d5382eba6cbc79baaf03a"
+    },
+    {
+      "path": "godot_project/战斗/combat_dash.gd",
+      "sha256": "f7b1c673efbb25c107ae0285b74858c22ced34c0ee243feb1a435b8f53fe3490"
+    },
+    {
+      "path": "godot_project/战斗/combat_dash.gd.uid",
+      "sha256": "72cffe24d01799c966c5b498bbe348e12ede9b1a858eb0496980717e224cc410"
+    },
+    {
+      "path": "godot_project/战斗/combat_gun_3d.gd",
+      "sha256": "97a3fc3bd8bd9a1e172dd370fc10189e7dd28c7890d78654816a8db511703e97"
+    },
+    {
+      "path": "godot_project/战斗/combat_gun_3d.gd.uid",
+      "sha256": "4b2dda7429d9dcadade086f34f054f8f903e4ed271a24ed2d4dfcf3a227512ad"
+    },
+    {
+      "path": "godot_project/战斗/combat_input.gd",
+      "sha256": "5aac2573fbddd94bef6f0a10b1dba5bc87b550edf40ae539ee5fff0c8b494ea7"
+    },
+    {
+      "path": "godot_project/战斗/combat_input.gd.uid",
+      "sha256": "16d9d9d326cd84de1c5db0036ce4f569b5e33c3802bf21b17254ce23c4f99d93"
+    },
+    {
+      "path": "godot_project/战斗/combat_player_3d.gd",
+      "sha256": "1bb53083063542801d8b017a59befff9184c04a9fdfc10787b55f3a22827312d"
+    },
+    {
+      "path": "godot_project/战斗/combat_player_3d.gd.uid",
+      "sha256": "200a93d8dd46f7e26298b8ca1e07171cdd275ab3a34ecbe7b6c111ac7c2fd262"
+    },
+    {
+      "path": "godot_project/战斗/combat_round.gdshader",
+      "sha256": "9f9c205707c75a649fd0754a8daf2f73a5102fef7d4b44e93471ab05368a2892"
+    },
+    {
+      "path": "godot_project/战斗/combat_round.gdshader.uid",
+      "sha256": "453b16b4519c9449f9a8ae272bc23a81ae875ef00d8fbd22eb7989fb6eafa2ef"
+    },
+    {
+      "path": "godot_project/战斗/combat_space.gd",
+      "sha256": "a818adcb867cab49c23351303e63ae99c4737f7ce3932ee5ff8da1121882402c"
+    },
+    {
+      "path": "godot_project/战斗/combat_space.gd.uid",
+      "sha256": "e4f98a5fa1b29c4a79fb0e6ae2a2539809537c41e69c8efb04a9af2c58e65ca5"
+    },
+    {
+      "path": "godot_project/战斗/combat_trail.gdshader",
+      "sha256": "ba0395d1aec81c1586981c00cee7812de2fa04fb30748baea718d1f2696a2e66"
+    },
+    {
+      "path": "godot_project/战斗/combat_trail.gdshader.uid",
+      "sha256": "c7bfda3b1df7c56390705d9617cc0b4a4583eb269237dcca02c84f1afa0cccbe"
+    },
+    {
+      "path": "outputs/game/systems/frontal_combat/2026-09-13_2251_frontal_combat_v01/reports/delivery.md",
+      "sha256": "f6241bc0b22a1ba4c9fe0d13f3b325a1ffb93cc91b47729f6d003e2a414241bc"
+    },
+    {
+      "path": "outputs/knowledge/game_design/2026-09-13_2243_stage6_plan_v04/reports/plan.md",
+      "sha256": "455ccfa098239b1f09a835412cae11de2e7311ca685276ab4b0ed92cf360c244"
+    }
+  ],
+  "source_run": "2026-09-13_2251_frontal_combat_v01"
+}

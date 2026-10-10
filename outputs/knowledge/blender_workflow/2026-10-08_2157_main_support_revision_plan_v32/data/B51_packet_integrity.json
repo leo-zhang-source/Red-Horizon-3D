@@ -1,0 +1,51 @@
+{
+  "packet": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_2157_main_support_revision_proposal_v51/data/fixed_handoff.json",
+    "sha256": "b5f2332260d7d8aa1000f6f8466220052c525f0f50aee4aa22ef550b71de48bb"
+  },
+  "verified_references": 59,
+  "scope_decisions_pending": [
+    "6.5m upper air-volume redistribution",
+    "frame coverage target changes outside old actual 1% band",
+    "nonhorizontal foundation/seat true-area versus footprint-fraction definition; original acceptance band not relaxed"
+  ],
+  "key_artifacts": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2157_main_support_revision_proposal_v51/backups/diagram_draft1_low_aft_plan.png",
+      "sha256": "a469115f5b428b747e44666a9eca97ffcd4ea87d185d937d03d784ac01feaaf0"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2157_main_support_revision_proposal_v51/backups/diagram_draft1_side_plan.png",
+      "sha256": "b8dd3ed8e8694c8124b2b2b74608b4742f76045c2efd99eb8fee09a2bc2bc5e3"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2157_main_support_revision_proposal_v51/data/proposed_changes.json",
+      "sha256": "8eff7e9529ada79a596001a7081aa002c6d0ed5d8e3a013ab7c1638764fd01e9"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2157_main_support_revision_proposal_v51/renders/preview/low_aft_plan.png",
+      "sha256": "b810fdf563b9f72c0b490d79af16d8b50d4b728700237da8d9f4ff8e9b19ba13"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2157_main_support_revision_proposal_v51/renders/preview/side_plan.png",
+      "sha256": "837774f2be9951c8db96f22a1a522373291505e7bc2e18d48ca78050cf8ea64f"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2157_main_support_revision_proposal_v51/reports/DIAGRAM_REVIEW.md",
+      "sha256": "adb01b075ec41a7413ce54f289b28f84930ea7b520409bdd7d25c0219a60923b"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2157_main_support_revision_proposal_v51/reports/PLAN.md",
+      "sha256": "745c245a723b09201216b4c43b1f835a9727894782b490b2026a285fed2f1d90"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2157_main_support_revision_proposal_v51/reports/PROPOSAL.md",
+      "sha256": "0acf93b03b2c6636631fae2ded7e4498991a3bd59b00981734e4bbda9ab6fcf5"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2157_main_support_revision_proposal_v51/reports/SPEC.md",
+      "sha256": "c19c95c7267bd16749d39821203b4a2968cafb17393e2bd5f99903209b09993d"
+    }
+  ],
+  "scope": "proposal completeness only; no geometry or design approval"
+}

@@ -1,0 +1,20 @@
+{
+  "title": "A批准全桥共同表示规则及一次有条件数值执行",
+  "status": "completed",
+  "version": "v24",
+  "source_runs": [
+    "2026-10-08_2015_bridge_target_coherence_proposal_v44",
+    "2026-10-08_2041_c_bridge_rule_review_v01"
+  ],
+  "primary_outputs": [
+    "reports/DECISION.md",
+    "data/inputs.json",
+    "data/state.json"
+  ],
+  "tags": [
+    "blender_workflow",
+    "mantis_lux",
+    "bridge_representation",
+    "A_rule_decision"
+  ]
+}

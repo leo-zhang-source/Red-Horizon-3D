@@ -1,0 +1,18 @@
+{
+  "peak_tree_rss_bytes_sampled": 18628608,
+  "samples": 1,
+  "recent_samples": [
+    {
+      "elapsed_seconds": 0.018797042,
+      "tree_rss_bytes": 18628608,
+      "pids": [
+        23555,
+        23556,
+        23557
+      ],
+      "child_observed": true,
+      "alive_before_sample": true
+    }
+  ],
+  "elapsed_seconds": 0.018797042
+}

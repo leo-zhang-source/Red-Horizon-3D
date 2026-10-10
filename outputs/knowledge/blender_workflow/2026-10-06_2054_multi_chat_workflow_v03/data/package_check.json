@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "model assets and runtime unchanged",
+      "passed": true,
+      "detail": {
+        "count": 768,
+        "changed": []
+      }
+    },
+    {
+      "name": "other AGENTS sections unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all maintained Markdown links resolve",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "archived skill equals installed skill",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "backup AGENTS.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "backup PLAN.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "backup MANTIS_ORIENTATION.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "backup SKILL.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "backup project-records.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "backup run_registry.json",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "document_sha256": {
+    "/Users/leozhang/Desktop/red horizon 3D/AGENTS.md": "9607657196b532c83bd21c657eeb1542554646dec0267e14d4a2785cc96f597f",
+    "/Users/leozhang/Desktop/red horizon 3D/docs/BLENDER_MODELING_PLAN.md": "b543ea9d998b84df7c3d38dd1a4d5b7f86ef843758efa3b4ab3df7d35d3ae5dd",
+    "/Users/leozhang/Desktop/red horizon 3D/docs/MANTIS_ORIENTATION.md": "8b13e2b7bf7e26ef88733d54639b81a43959165a27b061ef7dbdd788c6a98e56",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/reports/PLAN.md": "3458a8bc627e850c3f8470031e1c4c85f79beb13e5b000e9a735d350baf6002e",
+    "/Users/leozhang/.codex/skills/blender-modular-workflow/SKILL.md": "60f189a3545c8d180e06d72afcaa0cf04cb02a75083b24f42e63c86a08d86e5f",
+    "/Users/leozhang/.codex/skills/blender-modular-workflow/references/project-records.md": "c98a1fac882e17539a4a201f03b31a62828a54deb699c02d62a8731db5ce3e31",
+    "/Users/leozhang/.codex/skills/blender-modular-workflow/references/multi-chat-production.md": "101b4d61e414cb6451e328130550125fa07c8d4f76a13953e715eeec4996df06"
+  },
+  "scope": "Document/package integrity only; not actual modelling or live multi-chat production."
+}

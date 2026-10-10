@@ -1,0 +1,25 @@
+{
+  "blender_version": "5.2.1 LTS",
+  "executable": "/Applications/Blender.app/Contents/MacOS/Blender",
+  "hardware": "Apple M4 10 CPU / 10 GPU cores, 16GB unified memory",
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "renderer": "CYCLES",
+  "render_device": "CPU",
+  "enabled_addons": [
+    "io_anim_bvh",
+    "io_curve_svg",
+    "io_mesh_uv_layout",
+    "io_scene_fbx",
+    "io_scene_gltf2",
+    "cycles",
+    "pose_library",
+    "bl_pkg"
+  ],
+  "external_dependencies": [],
+  "sample_seconds": 2.9809544580057263,
+  "resolution": [
+    960,
+    720
+  ],
+  "samples": 12
+}

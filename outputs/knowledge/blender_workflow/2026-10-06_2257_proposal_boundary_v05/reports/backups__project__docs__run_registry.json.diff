@@ -1,0 +1,66 @@
+--- backups/project/docs/run_registry.json
++++ docs/run_registry.json
+@@ -1575,6 +1575,63 @@
+         "skill",
+         "documentation_only"
+       ]
++    },
++    "2026-10-06_2216_propulsion_rework_v08": {
++      "title": "MANTIS v08：越过方案阶段的外观候选，已冻结留证",
++      "status": "frozen_unapproved_workflow_violation",
++      "version": "v08",
++      "source_runs": [
++        "2026-10-06_2127_motion_design_v07"
++      ],
++      "primary_outputs": [
++        "reports/STATUS.md",
++        "reports/USER_REVIEW.md",
++        "data/state.json",
++        "workfiles/exterior_candidate_m2r2.blend"
++      ],
++      "tags": [
++        "mantis_lux",
++        "unapproved",
++        "frozen",
++        "workflow_correction"
++      ]
++    },
++    "2026-10-06_2257_proposal_boundary_v05": {
++      "title": "Blender流程分层修正：项目派工与建模方法分离，方案阶段执行检查",
++      "status": "validated_workflow_repair",
++      "version": "v05",
++      "source_runs": [
++        "2026-10-06_2207_workflow_guard_v04",
++        "2026-10-06_2216_propulsion_rework_v08"
++      ],
++      "primary_outputs": [
++        "reports/diagnosis.md",
++        "reports/scenario_review.md",
++        "data/package_check.json",
++        "data/state.json",
++        "exports/blender-modular-workflow/SKILL.md"
++      ],
++      "tags": [
++        "workflow",
++        "skill",
++        "outer_project",
++        "modeling_method",
++        "stage_guard"
++      ]
++    },
++    "2026-10-06_2315_frontal_bridge_v05": {
++      "title": "第二测试场正面战斗接续 v05",
++      "status": "in_progress_discovered_for_index",
++      "version": "v05",
++      "source_runs": [],
++      "primary_outputs": [
++        "reports/PLAN.md"
++      ],
++      "tags": [
++        "classic_shmup",
++        "in_progress"
++      ],
++      "note": "Index rebuild discovered this concurrent run. Minimal metadata from its PLAN only; its author owns implementation, source lineage and completion updates."
+     }
+   }
+ }

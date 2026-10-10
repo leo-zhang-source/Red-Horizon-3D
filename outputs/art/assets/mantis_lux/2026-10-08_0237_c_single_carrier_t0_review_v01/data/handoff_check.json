@@ -1,0 +1,298 @@
+{
+  "fixed_handoff_sha256": "b789ecee149c75f3f5bf94f988fe517b9fd9854c6f63ce2597b478d412fc07b3",
+  "candidate_sha256": "ddfff263629ee9fe39ca54d20e36f2cba6ef2679ed7bd4404ea68233d5ba3df4",
+  "listed_count": 48,
+  "listed_matching": 48,
+  "input_count": 9,
+  "input_matching": 9,
+  "listed_files": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/reports/DELIVERY.md",
+      "match": true,
+      "actual_sha256": "f020d71d5d26fefecacdf4f9ef15b678d41b3f94fb6680816f320893fb567cba"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/reports/PLAN.md",
+      "match": true,
+      "actual_sha256": "614a711ee6e755c23b555bb7685a75bff976b349884122d868ff7861b5764ee9"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/reports/SPEC.md",
+      "match": true,
+      "actual_sha256": "bc3f49259692fa3dfe387af275083ca940734844a8823a499b51d0abb65939c0"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/reports/VISUAL_REVIEW_T0.md",
+      "match": true,
+      "actual_sha256": "f83d3db8af7029b6b8dd3646068b62bfe16127867ad420f310e595de177caaa0"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/scripts/build_t0.py",
+      "match": true,
+      "actual_sha256": "222e4b6bd3bf7f929b425c49c38af3670d90fccad1ce8990245d68df0bafd70a"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/scripts/check_all_triangle_pairs.py",
+      "match": true,
+      "actual_sha256": "bde006ca019ac677362ca5876140d1f618fe6c80b1da68b707c4a03767718452"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/scripts/check_t0.py",
+      "match": true,
+      "actual_sha256": "6b05b215e4795c6e06bba2f10eaad60ba102d38716f58a8af9c16ac138b704ae"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/scripts/draw_actual_diagnostics.py",
+      "match": true,
+      "actual_sha256": "2fb654aade8027a55afafeaff69a722dadf4f482a1a35f5815f20f5c87599c64"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/scripts/draw_actual_diagnostics_v2.py",
+      "match": true,
+      "actual_sha256": "bed293d9b48f9395ef6888fde1ccf546c0b21e880f649ce987e087e89965f638"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/scripts/numeric_utils.py",
+      "match": true,
+      "actual_sha256": "61db908dfc488dc6616af221dc49ada6809b1d569d52e06b40fd31dff08d23e1"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/scripts/plot_actual_diagnostics.py",
+      "match": true,
+      "actual_sha256": "bc1118d066b0020054507a2498d281b23d62fbcd8238c7c1390c42dc8b4a0165"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/scripts/render_t0.py",
+      "match": true,
+      "actual_sha256": "aa3b217be34bf04f1e361e6d80e007e18f6dea3247f044699ac0069c88370675"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/logs/01_static_build.log",
+      "match": true,
+      "actual_sha256": "943eac530a73d9bdcc9d3e1298172e48a31dc59d65f1ff061669421b4be10eaf"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/logs/02_static_checker.log",
+      "match": true,
+      "actual_sha256": "5e5e0deb68fd5c561a055a5aa0beb03dda5785fa4996b502b7a896b7926006d0"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/logs/03_build_t0.log",
+      "match": true,
+      "actual_sha256": "ceaccf77d35c635cc104c867dea456f6fb496a6b1fd6beac8ca7096ce92d9aad"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/logs/04_plot_dependency_check.log",
+      "match": true,
+      "actual_sha256": "b85a83753d0922ded3338178a104472d80d21934dbe66464b5c53d26b966a04a"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/logs/05_check_t0.log",
+      "match": true,
+      "actual_sha256": "caa7c098477ce56af18ce45e1c93d3d04957fe238361cb8b1826d11896902326"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/logs/06_drawing_dependency_check.log",
+      "match": true,
+      "actual_sha256": "26bc1a8903fd7e70ae3b4c2351847daf2098cc2554ceaaf24e89fdf8a382d674"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/logs/07_draw_diagnostics.log",
+      "match": true,
+      "actual_sha256": "8be7dd3b3cee2d5693229892e9d9af7f843851860dc5a924529a399b95b0d6b7"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/logs/08_render_t0.log",
+      "match": true,
+      "actual_sha256": "c5fb34bd9858479e05a36c740cb0377a3a60b3c6eb05acf50642f8ab655827f1"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/logs/09_exhaustive_self_intersection.log",
+      "match": true,
+      "actual_sha256": "883434a4e10039a6130e6e2c14b2ea18a8ec7366b5a98881b851578370fa01c4"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/logs/10_draw_diagnostics_v2.log",
+      "match": true,
+      "actual_sha256": "8be7dd3b3cee2d5693229892e9d9af7f843851860dc5a924529a399b95b0d6b7"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/renders/preview/diagnostic_lower_wire.png",
+      "match": true,
+      "actual_sha256": "da0bb498c020c6cc34bc01fd1716a8d01ac5da67801e758e506a67f07111c70e"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/renders/preview/diagnostic_lower_wire_v2.png",
+      "match": true,
+      "actual_sha256": "be30e96837cdf577246944ef6aa37f4e63ec5f0b91c1e9ac332133155e00165c"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/renders/preview/diagnostic_wire_normals.png",
+      "match": true,
+      "actual_sha256": "c0f22365e0cb298db31a4549b64c44e96f436c241c8d7583240c28af56c52a67"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/renders/preview/diagnostic_wire_normals_v2.png",
+      "match": true,
+      "actual_sha256": "539155354535c8b65629e24175da36104d88949c78b8712d2f33dd0d2e90e283"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/renders/preview/full_core_context.png",
+      "match": true,
+      "actual_sha256": "ec798c006d42a1949b60503cef29bbfc43d9ae8594307893f09ad6adbc39c016"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/renders/preview/local_low_oblique.png",
+      "match": true,
+      "actual_sha256": "0479f324dcdbe96848dc375b176c03865f897f435feab101693214744092ee80"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/renders/preview/local_top.png",
+      "match": true,
+      "actual_sha256": "11bc2a01d2a07a006e16f6e1e459343cd786fa55c54f029b781f35d8823f037f"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/renders/preview/side_back_interface.png",
+      "match": true,
+      "actual_sha256": "8fdf263e50be970c64c02f5876e5441c84022bc7b02d6e95da5f0dee8c6d886b"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/workfiles/carrier05_t0.blend",
+      "match": true,
+      "actual_sha256": "ddfff263629ee9fe39ca54d20e36f2cba6ef2679ed7bd4404ea68233d5ba3df4"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/data/all_triangle_pairs_t0.json",
+      "match": true,
+      "actual_sha256": "e2db3f9db0d2b52bbb05c9609e9a2332b01ca66a1c981281bd5d1b058eb179f1"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/data/build_metrics_t0.json",
+      "match": true,
+      "actual_sha256": "39d905f94b43951533271a4ca28ea8ec487c7b02ae36ba510676bb2ca8ff4068"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/data/check_t0.json",
+      "match": true,
+      "actual_sha256": "3cec5c9f935803078ca80c3649733b868b43fab9b8624950dc9498519622c92d"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/data/diagnostic_plot_metadata.json",
+      "match": true,
+      "actual_sha256": "3ba78c4777839a954b12cbebdf93fe0bae7b5d35a44c3c465dfd2cc9f666ca49"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/data/diagnostic_plot_metadata_v2.json",
+      "match": true,
+      "actual_sha256": "8b75b6f36476adf69348602e539c99c09b2243bc42dac7f15dffecc408fcee24"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/data/inputs.json",
+      "match": true,
+      "actual_sha256": "fc99628c94d18bd0e8d32c5629db91a81f69aae7d9e2b4c2cb3654552052542d"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/data/lower_samples_t0.json",
+      "match": true,
+      "actual_sha256": "710c887005f6aad4db59252864bbdf3531fc9a2b8e9b76ccde70eccc2e9c1fe6"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/data/parameters.json",
+      "match": true,
+      "actual_sha256": "de86fe3a57d5485798e55b1435a8f7a8639622021e6cdebd700dd3ebbd44ec80"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/data/provenance_t0.json",
+      "match": true,
+      "actual_sha256": "31f5ef6bc2798eed205cb379f990a9fb07d89a66a369441df9c114b92eb11b6a"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/data/registration_build_t0.json",
+      "match": true,
+      "actual_sha256": "0151d68e0c54621261f6cc8f0bdc653971c92c5dfe3864e74dddb1af44cb80e7"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/data/registration_check_t0.json",
+      "match": true,
+      "actual_sha256": "850d770460482576b3e657147889ee5387dbe7642676f7754b8e06fe3d137569"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/data/registration_render_t0.json",
+      "match": true,
+      "actual_sha256": "a1422f998d0186f8fcbe1b7a8c5affd755a2eb5e07fc8719bb2dd87146e95e79"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/data/render_metrics_t0.json",
+      "match": true,
+      "actual_sha256": "d1a797109c2f8512990ee9bee0707bd9602465f40d8ff9ccad474f4887c151e7"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/data/scene_manifest.json",
+      "match": true,
+      "actual_sha256": "3958e94ba559f99a3aaf5269039ecdd6673eb76b8fe7c97fae007f73a6068984"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/data/source_prerequisite_t0.json",
+      "match": true,
+      "actual_sha256": "0ba08de6e1b72bc6ca0d733906f15ff8fff68e5cb0fb040f6717cfd6e5f11702"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/data/source_snapshot_t0.json",
+      "match": true,
+      "actual_sha256": "15a9e0bec9406888ee5e528b885755b1f132a83a76ebd978d1aaf50a0ba317d0"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/data/top_samples_t0.json",
+      "match": true,
+      "actual_sha256": "53f8eb3ff6281e75a6e31db7cd482356d169743d4a5bed96d053c4df91fccbd6"
+    }
+  ],
+  "input_files": [
+    {
+      "name": "candidate",
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/workfiles/core_contact_a4.blend",
+      "match": true
+    },
+    {
+      "name": "failed_packet",
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/data/a4_fixed_failure.json",
+      "match": true
+    },
+    {
+      "name": "B_proposal",
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/reports/NEXT_METHOD_PROPOSAL.md",
+      "match": true
+    },
+    {
+      "name": "source_probe_packet",
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0132_carrier_source_probe_v22/data/fixed_handoff.json",
+      "match": true
+    },
+    {
+      "name": "C_source_review",
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_0200_c_carrier_source_review_v01/reports/CARRIER_SOURCE_REVIEW.md",
+      "match": true
+    },
+    {
+      "name": "C_a4_review",
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0128_c_core_a4_review_v03/reports/CORE_A4_REVIEW.md",
+      "match": true
+    },
+    {
+      "name": "reviewed_draft",
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_0132_carrier_method_plan_v03/reports/DRAFT_SINGLE_CARRIER_TASK.md",
+      "match": true
+    },
+    {
+      "name": "A_brief",
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+      "match": true
+    },
+    {
+      "name": "v10_concept",
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+      "match": true
+    }
+  ],
+  "scope": "Byte integrity only; no Blender or visual acceptance"
+}

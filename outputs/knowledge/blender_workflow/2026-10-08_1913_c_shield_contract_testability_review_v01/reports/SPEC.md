@@ -1,0 +1,3 @@
+# C scope — P21/B40 technical contract testability
+
+Independent read-only review of the fixed B40 proposed implementation contract and evidence dictionary. Bind its 20 local files and 106 inputs; inspect whether a later bounded numeric run could create evidence that C can validate independently for frozen S/H authority, one-count physical atlas plus repeated references, positive-area mapping, complete topological and 3D pair coverage, bridge/feet/vertical sources, and the binary64→binary32→actual-evaluation error pipeline. Distinguish missing contract definitions from measurements intentionally deferred to one future run. No new geometry solve, implementation, Blender or model.

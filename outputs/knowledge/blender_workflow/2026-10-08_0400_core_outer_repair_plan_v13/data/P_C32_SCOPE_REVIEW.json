@@ -1,0 +1,16 @@
+{
+  "task_id": "C32_INSPECT_CORE_OUTER_INITIAL",
+  "registration_sha256": "53917b2b1fdf62ee676f351016fe590956b129885038055119f121d2b388fece",
+  "scope_review": "accepted_C_readonly_inspection",
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_1722_c_core_outer_initial_review_v01",
+  "findings": [
+    "Read complete first C extractor and subsequent dynamic evaluated-AABB scope changes; no modeling/save/render.",
+    "Frozen source/candidate opened independently; all1941 non-target raw properties and mesh plus target nonmesh/material/world/scene settings read.",
+    "Source and candidate full evaluated mesh bounds independently enumerate all overlaps of both old/new targets; additional required carrier/backing retained. No reliance on B fixed neighbor whitelist.",
+    "Separate later C analysis must validate complete contact, attributes and intersection geometry; BVH here is carrier ray extraction only.",
+    "P metadata adds command digest to exact C argv, which already contains python-exit-code1; C state remains frozen until execution."
+  ],
+  "guard_preflight": "passed",
+  "registered_at": "2026-10-09T00:28:59.711135+00:00",
+  "execution": "C only; P did not run Blender"
+}

@@ -1,0 +1,15 @@
+# Exterior refinement v04
+
+Authorized: begin exterior refinement of the existing mothership. Retain the established violet/bronze manta silhouette, 1800m hull length, 2610m span, -Y front, +Z up, 12m reference craft and 40x24m front portal. No gameplay/interior design work. Existing rooms, circulation, flight route and original core remain exact source geometry/transforms/parents/materials. Preserve original hull skin topology and dimensional envelope. Existing material datablocks are protected; new exterior materials may be introduced for new parts.
+
+Scope: replace broad armor.* plates with fitted, separated armor panels; add restrained seam lips, service cassettes/radiator banks, mechanical trim on spine/dorsal ring, laser cooling/focus/mount detail, four original turret detail, entry frame trim, and underside service/nozzle assemblies. Add detail hierarchies to existing weapon pivots without changing original pivots. Do not increase overall wing/length silhouette by more than 2m; local surface relief allowed within 30m above/below skin, existing taller features retained. No new third-party assets or textures; procedural materials and explicit editable geometry.
+
+Hard acceptance: source fingerprint of all non-target objects, materials/world/lights exact; original hull exact; portal remains 40x24 with no added obstructing geometry, three 11m-span craft corridor clear; new hull attachments sampled on actual skin; no projected panels bridging portal cutouts; stable unique asset IDs; moving details inherit relevant pivots; actual evaluated meshes <=400000 triangles, total <=3600 objects; no missing external files. Intended detail scale is large readable plating/service equipment, not hundreds of tiny decorative bolts across the entire 1.8km ship.
+
+Viewport: exterior workspace clip_start=2m, clip_end=15000m, extras and relationship lines hidden. Interior close inspection uses a separately saved workspace with near=0.05 and far=1500m. Assess actual workbench/offscreen depth comparison and inspect live saved UI if available; never equate offline shading with measured interactive FPS.
+
+Visual acceptance: full front three-quarter, rear/underside, top, laser/portal closeup, dorsal/turret detail and solid display. Check plates follow curved skin without flicker/holes, retain broad quiet areas and primary silhouette, obvious small inlet, large cannon mechanically anchored, no accidental overlap with protected interior. Stage is exterior detail pass, not complete animation/game-ready LOD or final gameplay.
+
+Delivery: full editable blend, standalone external weapon detail module, GLB with readback validation, multiple previews and HTML, scripts/manifest/checks, timings and environment. User review remains pending. New batch only; no source or runtime writes.
+
+R1 visual repair: add conformal external service-bay skin over legacy cut defects at X35..325/Y-445..-325; original hull remains exact. New skin at +/-1m offset, outside interior envelope. Service banks follow surface tangent with closed skirts. Render-only underside fill does not alter saved source lights/world.

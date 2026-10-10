@@ -1,0 +1,120 @@
+{
+  "status": "nine_complete_JSONL_prefixes_match_and_capacity_stop_confirmed",
+  "tables": {
+    "original_sources": {
+      "path": "data/evidence/original_sources.jsonl",
+      "bytes": 8191259,
+      "complete_jsonl_rows": 3863,
+      "sha256": "76d88d63befd1135aa111781d6a3adec920f92732abfa610fffaf8c3e3329fe0",
+      "first_id": "ext.repair_skin.lower.triangle.000000",
+      "last_id": "hull.upper.triangle.001908"
+    },
+    "source_sheet_connectivity": {
+      "path": "data/evidence/source_sheet_connectivity.jsonl",
+      "bytes": 299547,
+      "complete_jsonl_rows": 1,
+      "sha256": "1cbd23ed25a40ca094d65c51bbc1efaa83f8add3cda11896bbe31430c63a2bc9",
+      "first_id": "original_sheets",
+      "last_id": "original_sheets"
+    },
+    "declared_sources": {
+      "path": "data/evidence/declared_sources.jsonl",
+      "bytes": 140472,
+      "complete_jsonl_rows": 87,
+      "sha256": "76ee0e20a3b99d8b73f96e18d93f73ece7d9779016db1c5f66956845b43307fb",
+      "first_id": "B26.root.1.declared.0000",
+      "last_id": "B26.inner.3.declared.0001"
+    },
+    "references": {
+      "path": "data/evidence/references.jsonl",
+      "bytes": 6482103,
+      "complete_jsonl_rows": 3878,
+      "sha256": "4fcd0e01ed9312e8ec40342bfa35388d798e7931acc311f2ece96af7dce2f6be",
+      "first_id": "B26.root.1.declared.0000.lower",
+      "last_id": "B26.inner.1.bridge.1839.upper"
+    },
+    "bridge_plane_audit": {
+      "path": "data/evidence/bridge_plane_audit.jsonl",
+      "bytes": 3845677,
+      "complete_jsonl_rows": 1840,
+      "sha256": "cfebfcbeb8ccbaac7bda169a345e356109c21cbe66f9a5ee3914e2fce355b450",
+      "first_id": "bridge.audit.0000",
+      "last_id": "bridge.audit.1839"
+    },
+    "expected_M": {
+      "path": "data/evidence/expected_M.jsonl",
+      "bytes": 11800,
+      "complete_jsonl_rows": 1,
+      "sha256": "b8bfb02968a321747c5a603e96fcf489fd44c0663460459ed3b2067d1adcbd0f",
+      "first_id": "expected_M",
+      "last_id": "expected_M"
+    },
+    "parameter_chart": {
+      "path": "data/evidence/parameter_chart.jsonl",
+      "bytes": 4410,
+      "complete_jsonl_rows": 2,
+      "sha256": "e41005e6288ce2c4d7aa1e6762f14d793e4e9f7bf032f2a4a4237396de799269",
+      "first_id": 0,
+      "last_id": 1
+    },
+    "side_chain": {
+      "path": "data/evidence/side_chain.jsonl",
+      "bytes": 37390,
+      "complete_jsonl_rows": 18,
+      "sha256": "8280e1adf3e6e9c4a214fda586c61cd9d99a5b4febe9a8394549c066df0681d7",
+      "first_id": "bridge.left.0000",
+      "last_id": "bridge.end.0001"
+    },
+    "parameter_segment_pair_coverage": {
+      "path": "data/evidence/parameter_segment_pair_coverage.jsonl",
+      "bytes": 268434340,
+      "complete_jsonl_rows": 220140,
+      "sha256": "233386ce8e32e7376d5f49562417aef8b81f6e8f00831d595de18fb17548aa05",
+      "first_id": "p",
+      "last_id": "p001111000011110011110001"
+    }
+  },
+  "total_evidence_bytes": 287446998,
+  "target_table": "parameter_segment_pair_coverage",
+  "target_persisted_rows": 220140,
+  "target_pre_write_reserved_counter": 220141,
+  "pre_write_counter_minus_persisted_rows": 1,
+  "target_file_bytes": 268434340,
+  "target_file_limit_bytes": 268435456,
+  "target_remaining_capacity_bytes": 1116,
+  "total_evidence_cap_after_metadata_reserve_bytes": 2143289344,
+  "total_evidence_headroom_at_stop_bytes": 1855842346,
+  "single_record_precheck_limit_bytes": 4194304,
+  "capacity_side_proven": "single_table_file_limit; total headroom exceeds the maximum admitted record size",
+  "maximum_complete_line_bytes": 54105,
+  "target_record_kinds": {
+    "split_left": 45666,
+    "split_right": 64410,
+    "self_diagonal_or_reversed": 43168,
+    "tested": 30905,
+    "excluded": 35991
+  },
+  "repeated_fields_distinct_value_count": {
+    "authoritative_inputs": 1,
+    "input_path": 1,
+    "input_sha256": 1,
+    "json_pointer": 1,
+    "status": 1
+  },
+  "key_value_bytes_excluding_field_separators": {
+    "authoritative_inputs": 154978560,
+    "input_path": 26857080,
+    "input_sha256": 17831340,
+    "json_pointer": 3742380,
+    "status": 11887560,
+    "left": 4284453,
+    "right": 5097053
+  },
+  "five_repeated_field_bytes": 215296920,
+  "five_repeated_field_fraction_of_target_bytes": 0.8020468618135816,
+  "resource_sample_count": 151,
+  "sampled_peak_supervisor_tree_rss_bytes": 92946432,
+  "elapsed_seconds": 4.8309616669999995,
+  "peak_C_audit_rss_bytes": 13975552,
+  "limit": "Valid JSONL persisted prefix only. Attempted row bytes and uncomputed geometry cannot be recovered from this persisted prefix."
+}

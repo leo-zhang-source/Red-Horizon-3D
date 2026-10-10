@@ -1,0 +1,20 @@
+{
+  "role": "P",
+  "status": "failed_numeric_proposal_fixed_A_effect_review",
+  "assignment": "P12_MAIN_MOUNT_NUMERIC_PROPOSAL",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_0357_main_mount_proposal_plan_v12/reports/TASK_CONTRACT.md",
+    "sha256": "613e6fb2b86a8f49b1f9b2278e87c8c219b7ab2d40f5524487a786a25b31e4ab"
+  },
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31",
+  "model_write_authorized": false,
+  "new_model_attempt_budget": 0,
+  "P02_corrections_used": 1,
+  "P02_corrections_remaining": 2,
+  "next_action": "A specific low-seat effect boundary after full fixed B31 proposal; no correction2 release",
+  "candidate": null,
+  "fixed_packet": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/fixed_handoff.json",
+    "sha256": "fbfffa48e89afd2aaa3344f0269dd0a59fbab76b49d443a00553cb0f353bf8bd"
+  }
+}

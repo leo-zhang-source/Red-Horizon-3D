@@ -1,0 +1,14 @@
+# P 对 B43 前置三项登记的范围审读
+
+已完整读actual_adapter、check_exact_source_coverage、exact_source_math、check_interfaces、exact_interfaces、check_external_samples、exact_triangles、strict_json_schema和run_stage_sequence，以及B SPEC/PLAN和登记请求。P只核职责/输入/保护/覆盖边界与监督，不替C签数学正确性或实际结果。
+
+实际采样来自B42 world_vertices，未以理想旋转冒充。完整1857外部网格/96573三角AABB筛选后用dyadic整数SAT，无接触放宽；三角退化明确unknown。源域保留精确Fraction正面积残域和完整边界，source+.008目标以[.0079,.0081]表示界核对且独立禁止负gap，未将1e-4作为穿透许可。接口面积采用真实坐标与完全相同Z平面；其通过仅面积子项，不代表接触体积/外露重复面/连续已通过。
+
+原登记SHA 3d7c431e6254b17e5b90b0287ff1e90a0ca2d2b3437bdf4ff2723f56b9310d91 尚未注册或生产执行。P发现监督ps行只转整数、不检查3项长度，整数短行可IndexError退出而留worker，要求B修严格解析及异常清理，并补成功/失败后所有绑定输入SHA证据。预算保持300秒/阶段、1200秒/组、3GiB、单worker、首失败停止。
+
+P自己的入口尺寸措辞另以ENTRY_DIMENSION_ERRATUM.md纠正：2610×1800为船壳整体尺寸，不是入口开口；入口后项未登记。B新请求须绑定该勘误。
+
+后续以B最终冻结修订请求和P新日志核验/登记为准；本报告不授权生产运行。连续局部Euler全域误差仍unknown，后五项和七视角未登记，model0/correction3未授权。
+
+## R3登记补充
+已全文审读run_stage_sequence_r3及supervisor_support；ps严格三字段、异常finally清理、成功/失败后的365输入SHA证据已具备，原脚本/请求保留。P日志05核R3登记SHA fc52a0ec81ee56d3873ab1ae7796ce2f9166ae99aad3fc1005c9b86b7c9a3ced及365引用一致，日志06登记原守卫preflight通过。只释放前三子项有限执行，候选不改，后五项/渲染未释放。

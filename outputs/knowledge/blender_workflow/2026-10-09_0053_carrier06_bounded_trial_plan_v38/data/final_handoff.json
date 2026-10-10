@@ -1,0 +1,34 @@
+{
+  "status": "trial_complete_model_stage_failed_user_paused",
+  "files": [
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38/reports/TRIAL_RESULT.md",
+      "sha256": "793d7827813e6d49987e193d559a1067030d7c6e74f94ea860bf787ad2b5375d"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38/reports/A_STAGE_CONCLUSION.md",
+      "sha256": "518b1be739de32647bd167ae04f190af0c7cc390682aaa2466c70741bf330595"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38/data/state.json",
+      "sha256": "8c05fa7138ac5a8774f676297153befbeabdb139fae5cb5f470965860b948bec"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38/data/timing.json",
+      "sha256": "881a6d1cc1fbb51935e337cdc41b8e30ace532d8c7dc3171df3784302a6c6a78"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38/data/fixed_evidence.json",
+      "sha256": "28e62c5239c08b7347ec32b97b0287388a3ad8666a4ee507de1e61e3b56f51f4"
+    },
+    {
+      "path": "config/blender_workflow_control.json",
+      "sha256": "3c80320f284917265d011c501cd15a31f7782b81669c2a2cb1548ecb508c256b"
+    }
+  ],
+  "model_acceptance": false,
+  "production_resumed": false,
+  "no_running_processes": true,
+  "initial_used": 1,
+  "correction_used": 1
+}

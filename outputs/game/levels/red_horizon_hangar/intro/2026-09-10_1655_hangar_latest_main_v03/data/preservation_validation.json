@@ -1,0 +1,33 @@
+{
+  "protected_inputs_unchanged": [
+    {
+      "path": "/Users/leozhang/Desktop/red horizon 3D/godot_project/assets/Red_Horizon_ARES07_Godot_v11.glb",
+      "sha256": "585d50c835c01a24425e25c08218dd36cd3376159ff2e5716f30f04bf9f98de4"
+    },
+    {
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/worlds/red_horizon_hangar/2026-09-09_1539_texture_tiling_fix_v11/models/Red_Horizon_ARES07_v11.blend",
+      "sha256": "4668b4486fda3f993a268ace92eeef587249bd4c3a3a1c3bb2735fbb18bd0fbf"
+    },
+    {
+      "path": "/Users/leozhang/一号游戏/main.tscn",
+      "sha256": "ff3360e92a00d005b094972e34aa1fa28134d388891ed4bdc85864b442ed90be"
+    },
+    {
+      "path": "/Users/leozhang/一号游戏/玩家/player.gd",
+      "sha256": "89434d275e9a6d66192fe1bab3e148390cc3f808e52e8c883a134275435eca85"
+    },
+    {
+      "path": "/Users/leozhang/一号游戏/场景/机库开场3D/ground_player_3d.gd",
+      "sha256": "bf47c283d6a9c0dfb450649eeca51e5ca737158d3d7ceef218bb7127344ced49"
+    },
+    {
+      "path": "/Users/leozhang/一号游戏/场景/机库开场3D/boarding_interaction_3d.gd",
+      "sha256": "144e7048eaf83fec34a4177981f0263cee292ea094293317799b1435ec942dba"
+    },
+    {
+      "path": "/Users/leozhang/一号游戏/场景/机库开场3D/ground_player_3d.tscn",
+      "sha256": "ebb104d981ff70e88846adc1b88ff94976b6c053b5a1e3c2e842648eb055dcb1"
+    }
+  ],
+  "only_project_setting_changed": "application/run/main_scene"
+}

@@ -1,0 +1,37 @@
+{
+  "kind": "saved fields and C-reported results only; no new geometric measurement",
+  "bridge_reference": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0259_shield_local_bridge_proposal_v27/data/bridge_proposal_v3.json",
+    "sha256": "648bb96e358963ee8113b612f837513612391e9015e4f7c36686d352980a5c28"
+  },
+  "bridge_saved_definition": "Coons interpolation of exact frozen B26 perimeter bottom curves, piecewise affine numeric approximation with <=2m along and <=0.5m across grid plus boundary breakpoints; top=bottom+3m. Same plate body, no source fill/cover strip.",
+  "bridge_surface_count": 1840,
+  "side_segment_counts": {
+    "left": 8,
+    "right": 6,
+    "start": 2,
+    "end": 2
+  },
+  "shared_start_endpoint": {
+    "segment0_world_b": [
+      293.264331319909,
+      -282.8161835299733
+    ],
+    "segment1_world_a": [
+      293.264331319909,
+      -282.8161835299733
+    ],
+    "segment0_zb": 183.97565709086075,
+    "segment1_za": 183.9756570900212,
+    "XY_fields_equal": true,
+    "Z_fields_equal": false,
+    "residual_not_calculated": true
+  },
+  "C_reported_witness": {
+    "cell": "B26.inner.1.atlas.000210",
+    "positive_area_m2_as_reported": "4.037453376187537e-16",
+    "target_positive_coverage_as_reported": "0",
+    "new_validation": false
+  },
+  "proposed_R_P_h_W_Q_not_computed": true
+}

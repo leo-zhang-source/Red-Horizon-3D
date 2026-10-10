@@ -1,0 +1,230 @@
+{
+  "status": "PROPOSED_NOT_FROZEN_NOT_MODEL_AUTHORIZATION",
+  "method": "world_vertical_yaw_with_broad_continuous_real_fixed_seat",
+  "roots": {
+    "platform": [
+      0,
+      -800.0,
+      57.73070761304674
+    ],
+    "yaw": [
+      0,
+      -800.0,
+      74
+    ],
+    "pitch": [
+      0,
+      -736,
+      130
+    ]
+  },
+  "rigid_delta_xyz": [
+    0,
+    0,
+    -6
+  ],
+  "seat": {
+    "bottom": "exact topmost source triangles +0.008m",
+    "top": "flat central disk r22 atZ69.8; radial transition to exact-source+2m at ellipse66x24 perimeter",
+    "upper_bound": 70.69615780047792,
+    "radial_interpolation": "continuous interpolation, no cosmetic separate enclosure",
+    "bearing_region": "entire actual source-covered ellipse66x24 bottom"
+  },
+  "footprint": {
+    "ellipse_center": [
+      0,
+      -800
+    ],
+    "radii": [
+      66,
+      24
+    ],
+    "vertices": 64,
+    "complete_bearing_lower_surface": true,
+    "source_query": {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/vertical_axis_candidate.json",
+      "sha256": "ed05088310df3fc3dfdf2eb4519f7c0e9bfed52f9948de3b0ef5245827949410"
+    }
+  },
+  "ring": {
+    "foundation_rin_rout": [
+      9,
+      22
+    ],
+    "foundation_z": [
+      69.8,
+      71.8
+    ],
+    "bearing_rin_rout": [
+      9,
+      20
+    ],
+    "bearing_z": [
+      71.8,
+      74
+    ]
+  },
+  "frame": {
+    "ellipse_rx_ry": [
+      60,
+      20
+    ],
+    "z": [
+      74,
+      82
+    ],
+    "bottom_to_fixed_seat_global_vertical_clearance": 3.30384219952208,
+    "mechanical_contact": "ring bearing topZ74 to frame bottom; explicit annular contact"
+  },
+  "yoke": {
+    "inside_abs_x": 50,
+    "outside_abs_x": 60,
+    "outline_relative_y_to_minus800_and_world_z": [
+      [
+        -14,
+        82
+      ],
+      [
+        14,
+        82
+      ],
+      [
+        78,
+        115
+      ],
+      [
+        80,
+        139
+      ],
+      [
+        64,
+        151
+      ],
+      [
+        45,
+        145
+      ],
+      [
+        -14,
+        104
+      ]
+    ],
+    "bore_r": 10.2,
+    "pitch_center": [
+      0,
+      -736,
+      130
+    ],
+    "angular_segments": 64,
+    "trim_rin_rout": [
+      10.1,
+      18
+    ],
+    "trim_abs_x": [
+      59.5,
+      62
+    ],
+    "shaft_rin_rout": [
+      2.5,
+      10
+    ],
+    "shaft_abs_x": [
+      33,
+      64
+    ],
+    "cap_rin_rout": [
+      2.5,
+      14
+    ],
+    "cap_abs_x": [
+      62.2,
+      66
+    ]
+  },
+  "predicted_sections_not_actual": {
+    "frame_x0_area_m2": 320,
+    "each_yoke_base_contact_analytic_ellipse_strip_area_m2": 150.05185375601445,
+    "bearing_annulus_area_m2": 1002.168056495144
+  },
+  "sampled_body_bounds": [
+    [
+      -66.48384923686848,
+      -873.1868149605559,
+      88.5
+    ],
+    [
+      66.48384923686848,
+      -712.7241086545215,
+      209.7840086275609
+    ]
+  ],
+  "id_mapping": {
+    "B14.laser.fitted_plinth": "entire continuous fixed seat",
+    "B14.laser.foundation": "thin load transfer ring",
+    "B14.laser.bearing": "yaw bearing annulus",
+    "B14.laser.bearing_inlay": "sparse bronze annulus retained within bearing z extent",
+    "B21.laser.support.yaw_bridge": "replace rectangular beam with thick ellipse cradle",
+    "B15.laser.support.*": "remove four obsolete independent cheeks from new candidate; function assumed by real continuous seat; source retained"
+  },
+  "editable_ids": {
+    "interface_roots": [
+      "B14.laser.platform",
+      "B14.laser.yaw",
+      "B14.laser.pitch"
+    ],
+    "editable_support": [
+      "B14.laser.fitted_plinth",
+      "B14.laser.foundation",
+      "B14.laser.bearing",
+      "B14.laser.bearing_inlay",
+      "B14.laser.yoke.-1",
+      "B14.laser.yoke.1",
+      "B14.laser.yoke_trim.-1",
+      "B14.laser.yoke_trim.1",
+      "B14.laser.trunnion.-1",
+      "B14.laser.trunnion.1",
+      "B14.laser.axle_cap.-1",
+      "B14.laser.axle_cap.1",
+      "B15.laser.support.fore_web.-1",
+      "B15.laser.support.aft_web.-1",
+      "B15.laser.support.fore_web.1",
+      "B15.laser.support.aft_web.1",
+      "B21.laser.support.yaw_bridge"
+    ],
+    "rigid_body_only": [
+      "B14.laser.optical_hull",
+      "B14.laser.rear_collar",
+      "B14.laser.muzzle_armor",
+      "B14.laser.focus_bezel",
+      "B14.laser.focus_outer",
+      "B14.laser.focus_red",
+      "B14.laser.recessed_lens",
+      "B14.laser.inner_optic",
+      "B14.laser.dorsal_cap"
+    ]
+  },
+  "sources": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/actual_geometry.json",
+      "sha256": "b526f16971ed6a7f3d118ad5c431f3e9f644355e744c68211be3b4eeca3f236d"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/deck_domains.json",
+      "sha256": "ede509735aeb8f54a5e1ee2107eb079ef311f41531be0430f0d99145b53d23e3"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/vertical_axis_candidate.json",
+      "sha256": "ed05088310df3fc3dfdf2eb4519f7c0e9bfed52f9948de3b0ef5245827949410"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/axis_semantics.json",
+      "sha256": "b2d01a261a6a8422adca1473005ecc177368fca79d1e97338149af1a4174fde6"
+    }
+  ],
+  "risks": [
+    "tail-side seat top transitions up about21m over only2m radial band at y-axis: visibly steep tail edge, must be assessed against no-high-wedge criterion",
+    "25 optical bounds do not test new yoke/axle or neighboring geometry",
+    "actual sections/contact patches depend on triangulated saved geometry; predictions are not validation",
+    "fixed input top source coverage validated only for current footprint; any numeric change needs new analysis"
+  ]
+}

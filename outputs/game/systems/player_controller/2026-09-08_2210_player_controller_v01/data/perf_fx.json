@@ -1,0 +1,32 @@
+[
+  {
+    "config": "基线",
+    "fps": 8.6,
+    "frame_ms": 115.7
+  },
+  {
+    "config": "关 SSAO",
+    "fps": 11.0,
+    "frame_ms": 90.6
+  },
+  {
+    "config": "关 SSAO+MSAA",
+    "fps": 13.0,
+    "frame_ms": 76.8
+  },
+  {
+    "config": "关 SSAO+MSAA+辉光",
+    "fps": 13.9,
+    "frame_ms": 72.1
+  },
+  {
+    "config": "关 SSAO+MSAA+辉光+雾",
+    "fps": 16.5,
+    "frame_ms": 60.6
+  },
+  {
+    "config": "上面全关 + 渲染比例 0.75",
+    "fps": 21.2,
+    "frame_ms": 47.3
+  }
+]

@@ -1,0 +1,103 @@
+{
+  "candidate_sha256": "b4b473cdc57e095215036993e393cd2d931fd327f5364a2f587c30ccee2115b0",
+  "views": {
+    "core_top": {
+      "seconds": 9.322191665996797,
+      "location": [
+        0,
+        -67.5,
+        1000
+      ],
+      "target": [
+        0,
+        -67.5,
+        240
+      ],
+      "scale": 590,
+      "near_clip": 0.1,
+      "section_disclosure": "All geometry visible, original lights/world"
+    },
+    "core_low_sample_front": {
+      "seconds": 6.931557833013358,
+      "location": [
+        280,
+        570,
+        375
+      ],
+      "target": [
+        0,
+        -30,
+        247
+      ],
+      "scale": 530,
+      "near_clip": 0.1,
+      "section_disclosure": "All geometry visible, original lights/world"
+    },
+    "sample_side": {
+      "seconds": 7.7167687919863965,
+      "location": [
+        370,
+        78,
+        260
+      ],
+      "target": [
+        0,
+        78,
+        249
+      ],
+      "scale": 155,
+      "near_clip": 0.1,
+      "section_disclosure": "All geometry visible, original lights/world"
+    },
+    "outer_foot": {
+      "seconds": 12.000338457990438,
+      "location": [
+        85,
+        210,
+        278
+      ],
+      "target": [
+        0,
+        117,
+        238
+      ],
+      "scale": 105,
+      "near_clip": 0.1,
+      "section_disclosure": "All geometry visible, original lights/world"
+    },
+    "inner_landing": {
+      "seconds": 11.83370724998531,
+      "location": [
+        82,
+        5,
+        325
+      ],
+      "target": [
+        0,
+        63,
+        254
+      ],
+      "scale": 150,
+      "near_clip": 0.1,
+      "section_disclosure": "All geometry visible, original lights/world"
+    },
+    "section_x6": {
+      "seconds": 12.948191167000914,
+      "location": [
+        350,
+        85,
+        248
+      ],
+      "target": [
+        0,
+        85,
+        248
+      ],
+      "scale": 145,
+      "near_clip": 344,
+      "section_disclosure": "Camera near-plane cuts at world X=6; no geometry saved or hidden"
+    }
+  },
+  "settings": "Cycles CPU24 samples1200x900 original lighting/world/materials",
+  "peak_rss_bytes_macos": 2162049024
+}

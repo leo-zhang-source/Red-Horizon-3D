@@ -1,0 +1,91 @@
+{
+  "checks": {
+    "source_candidate_bytes_unchanged": true,
+    "non_targets_exact": true,
+    "target_nonmesh_exact": true,
+    "materials_world_lights_cameras_exact": true,
+    "surface_roles_complete": true,
+    "all_lower_three_way": true,
+    "all_top_backing": true,
+    "positive_thickness": true,
+    "closed_orientable_single_solid": true,
+    "no_self_intersection": true,
+    "nominal_projection": true,
+    "scene_budget": true
+  },
+  "passed": true,
+  "lower": {
+    "samples": 3640,
+    "missing_source": 0,
+    "missing_rays": 0,
+    "source_layer_failures": 0,
+    "source_id_failures": 0,
+    "analytic_gap_failures": 0,
+    "ray_gap_failures": 0,
+    "sample_coordinate_failures": 0,
+    "maximum_sample_reconstruction_error": 3.145720107178122e-05,
+    "minimum_gap": 0.004975304404183589,
+    "maximum_gap": 0.005034544354799664,
+    "worst_examples": []
+  },
+  "top": {
+    "samples": 3640,
+    "missing_rays": 0,
+    "gap_failures": 0,
+    "normal_failures": 0,
+    "sample_coordinate_failures": 0,
+    "maximum_sample_reconstruction_error": 1.2967477192137816e-05,
+    "minimum_gap": 0.0050048828125,
+    "maximum_gap": 0.0050048828125
+  },
+  "topology": {
+    "vertices": 246,
+    "triangles": 488,
+    "roles": {
+      "lower": 130,
+      "top": 130,
+      "wall": 228,
+      "unknown": 0
+    },
+    "nonmanifold_edges": 0,
+    "inconsistent_edge_orientation": 0,
+    "degenerate_triangles": 0,
+    "duplicate_faces": 0,
+    "components": [
+      246
+    ],
+    "signed_volume": 400.2790162379751,
+    "minimum_real_thickness": 0.1773681640625,
+    "maximum_real_thickness": 2.0343170166015625
+  },
+  "projection": {
+    "actual_area": 359.02487680948053,
+    "nominal_area": 359.02487632063117,
+    "relative_area_error": 1.3616030491537234e-09,
+    "missing_area": 6.0714872951214924e-05,
+    "outside_area": 6.031742508505371e-05,
+    "positive_overlap_area": 0.0,
+    "actual_boundary_within_0_0001": true,
+    "nominal_boundary_within_0_0001": true,
+    "discrete_boundary_hausdorff": 3.748672444861747e-06,
+    "connected_projected_components": 1,
+    "interior_holes": 0
+  },
+  "self_pairs": {
+    "all_pairs": 118828,
+    "aabb_candidates": 4340,
+    "coplanar_tested": 970,
+    "noncoplanar_tested": 3370,
+    "unexpected_count": 0,
+    "examples": []
+  },
+  "scene_counts": {
+    "objects": 1943,
+    "materials": 24,
+    "worlds": 1,
+    "cameras": 23,
+    "lights": 7
+  },
+  "evaluated_scene_triangles": 99335,
+  "scope": "C independent analysis of actual Blender extraction; one carrier only"
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "id": "P01_CORE_CONTACT_SAMPLE",
+    "B": "01a11a48-c47c-7eb3-8021-e089b2447a10",
+    "output_root": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18",
+    "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/LOCAL_CORE_CONTACT_SAMPLE.md",
+    "sha256": "2adfc9f9c8705bc17e54344c4a91e10c7e65a5cedda4d47fa1834c8eff92e385",
+    "status": "released",
+    "module_ids": [
+      "B14.core.base.05",
+      "B14.core.base.06",
+      "B14.core.pressure.05",
+      "B14.core.pressure.06",
+      "B14.core.basin.05",
+      "B14.core.basin.06",
+      "B14.core.emitter.05",
+      "B14.core.emitter.06",
+      "B14.core.brace.0",
+      "B14.core.brace.inset.0"
+    ]
+  },
+  {
+    "id": "P01_WEAPONS_MAIN_SUPPORT_SAMPLE",
+    "B": "01a11a48-c1a8-7c22-a651-aa3e545ca499",
+    "output_root": "outputs/art/assets/mantis_lux/2026-10-08_0012_weapon_support_sample_v19",
+    "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/LOCAL_WEAPONS_MAIN_SUPPORT_SAMPLE.md",
+    "sha256": "032faa87f0153158fbef8fe88969aa6625ff4f21066ddf23688b4343b6624bda",
+    "status": "released",
+    "module_ids": [
+      "B14.laser.fitted_plinth",
+      "B14.laser.foundation",
+      "B14.laser.bearing",
+      "B14.laser.bearing_inlay",
+      "B14.laser.yoke.-1",
+      "B14.laser.yoke.1",
+      "B14.laser.yoke_trim.-1",
+      "B14.laser.yoke_trim.1",
+      "B14.laser.trunnion.-1",
+      "B14.laser.trunnion.1",
+      "B14.laser.axle_cap.-1",
+      "B14.laser.axle_cap.1"
+    ]
+  },
+  {
+    "id": "P01_SURFACE_RESTORE_SHIELD_SAMPLE",
+    "B": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+    "output_root": "outputs/art/assets/mantis_lux/2026-10-08_0012_surface_contact_sample_v20",
+    "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/LOCAL_SURFACE_RESTORE_SHIELD_SAMPLE.md",
+    "sha256": "eeedb04154666839e403a0960c4e2a2c236d1bec2d86c1dc2b05ac7014621771",
+    "status": "released",
+    "module_ids": [
+      "B14.shield.inner.1",
+      "B14.shield.root.1",
+      "ext.rcs.-1.0.body",
+      "ext.rcs.-1.0.flange",
+      "ext.rcs.-1.0.mount",
+      "ext.rcs.-1.0.nozzle",
+      "ext.rcs.-1.0.throat",
+      "ext.rcs.-1.1.body",
+      "ext.rcs.-1.1.flange",
+      "ext.rcs.-1.1.mount",
+      "ext.rcs.-1.1.nozzle",
+      "ext.rcs.-1.1.throat",
+      "ext.rcs.1.0.body",
+      "ext.rcs.1.0.flange",
+      "ext.rcs.1.0.mount",
+      "ext.rcs.1.0.nozzle",
+      "ext.rcs.1.0.throat",
+      "ext.rcs.1.1.body",
+      "ext.rcs.1.1.flange",
+      "ext.rcs.1.1.mount",
+      "ext.rcs.1.1.nozzle",
+      "ext.rcs.1.1.throat",
+      "ext.repair_skin.lower",
+      "ext.repair_skin.upper"
+    ]
+  }
+]

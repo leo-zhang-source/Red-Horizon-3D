@@ -1,0 +1,28 @@
+{
+  "conclusion": "The fail-closed representation and supervisor direction is coherent at the high level, but EP1 is not yet an independently complete production acceptance contract. Fixed static evidence passes; five normative definition clarifications and multiple unimplemented components remain before any numeric registration.",
+  "verified_static": [
+    "46 B53 files plus 36 external inputs have matching SHA-256; frozen runtime is included.",
+    "Independent AST parsing of all 20 registration Python scripts finds 66 distinct literal direct emit tables, 79 direct emit sites, six pair_tree calls, and no dynamic direct emit table names; B53 ledger locations match.",
+    "Original 2048-bit, count, 4MiB record, 256MiB logical table, 2GiB package, 1680/1740/1800-second and 6/8GiB limits remain in the proposal; geometry error fractions retain 20+80=100 micrometres.",
+    "66 independent maximum requests sum to 107545641353216 bytes. 66 table metadata reserves plus global reserve total 281018368 bytes, leaving 1866465280 of the 2GiB package for rows and scratch. These are demand bounds and allowance accounting, not completion evidence.",
+    "B53 recorded 69 passing toy checks with no failed flags; C did not rerun B53 code and treats them as toy results only."
+  ],
+  "normative_definition_gaps": [
+    {"id":"scope_expectation", "problem":"A catalog hashes scopes that it contains, but no independently bound rule enumerates every required dynamic call/scope/root, especially per-face partition and per-role partition invocations. A fully omitted scope can leave a self-consistent catalog and row chain.", "needed":"Specify an independent expected-scope generator and source/phase completeness mappings for all six call sites, including zero-root scopes, before a seal may say complete."},
+    {"id":"typed_cross_reference_grammar", "problem":"The schema says derived_from/source/role references must resolve uniquely, but old payload forms are polymorphic and no per-table field-to-target namespace/cardinality map for 66 tables is supplied.", "needed":"Define typed sidecar/reference rules per table or a closed generic grammar that preserves original payload yet lets an independent checker resolve every reference."},
+    {"id":"fraction_equivalence_domain", "problem":"Original Evidence.encode serializes Fraction(1,2) as JSON [\"1\",\"2\"], while EP1 untyped decodes the $q tag to Fraction(1,2). Direct equality to the old decoded JSON record, as the normative wording says, is false. An explicit legacy projection makes it true.", "needed":"State whether the equality domain is pre-emit Python values or original decoded JSON values, and specify an explicit legacy JSON projection for rational and other typed values in acceptance checks."},
+    {"id":"row_hash_wording", "problem":"SCHEMA.md says the hash covers the first six row fields, but only six fields exist and sha256 is one of them. Machine schema and prototype exclude sha256 and hash the other five.", "needed":"Correct the normative text to exactly the five unsigned fields and canonical bytes."},
+    {"id":"stream_order_and_pre_marker_read", "problem":"Budget assumes bounded per-scope streaming checks without requiring contiguous scope blocks or a budgeted index. STATE_PROTOCOL says marker precedes any geometry read but its event order hashes fixed inputs before marker; the old registration includes geometry files.", "needed":"Require contiguous blocks or budgeted indexing; explicitly permit read-only pre-marker input hashing while prohibiting production geometry processing until marker is durable, or change the order."}
+  ],
+  "future_implementation_not_present": [
+    "Real scope catalog and all 66 table adapters with constant-field preflight and exact legacy recovery.",
+    "Independent complete-tree checker with original AABB and tested-leaf mathematical predicates, plus cross-table reference resolution and actual expected-scope oracle.",
+    "Producer-specific preallocation before creating arrays, iterative bounded codec/writer, logical-table and package accounting including temporary copies and final logs.",
+    "Registered J/S/W supervisor, O_EXCL marker durability, real exit and outer observation, cleanup/failure injection and runtime/RSS measurements."
+  ],
+  "unknown": [
+    "Whether the real tree or any 256MiB logical table fits the unchanged limits; 69 toy checks do not answer this.",
+    "Full geometric mathematics, source/role/leaf predicates, actual Eeval, contact/topology and model results remain unexecuted."
+  ],
+  "production_numeric_or_model_run_by_C": false
+}

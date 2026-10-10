@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-10-07_2351_surface_propulsion_v17",
+  "current_task": "P01_B_SURFACE_DIAG",
+  "status": "readonly_diagnosis_complete_handed_to_P",
+  "method_stage": "readonly_diagnosis_method_review",
+  "source_runs": [
+    "2026-10-07_2319_b_design_blockout_v14",
+    "2026-10-06_2021_orientation_fix_v06"
+  ],
+  "historical_visual_repairs": 3,
+  "new_model_attempts": 0,
+  "model_writes_authorized": false,
+  "validation": {
+    "structural": "diagnosis_complete_defects_found_not_model_pass",
+    "visual": "8 R3 views actually reviewed: failed design conformity, local problems documented",
+    "C": "pending_not_claimed",
+    "user_acceptance": "pending_not_claimed"
+  },
+  "spec_path": "reports/SPEC.md",
+  "plan_path": "reports/PLAN.md",
+  "manifest_path": "data/ownership.json",
+  "next_action": "P reviews method evidence and assigns bounded local repair; C independent review pending",
+  "last_evidence": "reports/VISUAL_REVIEW.md",
+  "blocking_reason": null,
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+    "sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+    "status": "frozen_failed_candidate_not_checkpoint"
+  },
+  "resource_slots": "all released"
+}

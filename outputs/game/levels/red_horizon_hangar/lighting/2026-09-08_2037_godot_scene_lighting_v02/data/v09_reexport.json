@@ -1,0 +1,62 @@
+{
+  "source_blend": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/robot_arm/2026-09-08_1735_robot_arm_animation_v09/models/Red_Horizon_ARES07_Aircraft_v09.blend",
+  "options": {
+    "export_format": "GLB",
+    "use_selection": true,
+    "export_animations": true,
+    "export_animation_mode": "ACTIONS",
+    "export_anim_single_armature": true,
+    "export_force_sampling": true,
+    "export_frame_step": 1,
+    "export_frame_range": false,
+    "export_anim_slide_to_zero": true,
+    "export_optimize_animation_size": false,
+    "export_rest_position_armature": true,
+    "export_current_frame": true,
+    "export_reset_pose_bones": true,
+    "export_skins": true,
+    "export_def_bones": false,
+    "export_apply": true,
+    "export_yup": true,
+    "export_extras": true,
+    "export_cameras": false,
+    "export_lights": false,
+    "export_merge_animation": "ACTION"
+  },
+  "outputs": [
+    {
+      "file": "RobotArm_ARES_Service_v09.glb",
+      "size": 1998384,
+      "nodes": 128,
+      "meshes": 95,
+      "materials": 5,
+      "white_materials": 0,
+      "animations": [
+        "Robot_Deploy_OneShot",
+        "Robot_Maintenance_Full_OneShot",
+        "Robot_Retract_OneShot",
+        "Robot_Work_Loop"
+      ],
+      "skins": 1,
+      "cameras": 0,
+      "lights": 0
+    },
+    {
+      "file": "Red_Horizon_ARES07_Aircraft_v09.glb",
+      "size": 21033508,
+      "nodes": 2380,
+      "meshes": 2291,
+      "materials": 39,
+      "white_materials": 0,
+      "animations": [
+        "Robot_Deploy_OneShot",
+        "Robot_Maintenance_Full_OneShot",
+        "Robot_Retract_OneShot",
+        "Robot_Work_Loop"
+      ],
+      "skins": 1,
+      "cameras": 0,
+      "lights": 0
+    }
+  ]
+}

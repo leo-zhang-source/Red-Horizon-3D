@@ -1,0 +1,71 @@
+{
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-07_2202_approved_blockout_v11/workfiles/blockout_surface_v2.blend",
+    "sha256": "b78aa4893dd1366578872d039215e04407ee097d768e521c1444a4610cbb37e6"
+  },
+  "source": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+    "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a"
+  },
+  "C_thread": "01a119ef-aef0-74e0-8cdd-26096f530faa",
+  "task_id": "C_BLOCKOUT_CHECK",
+  "command": [
+    "/Applications/Blender.app/Contents/MacOS/Blender",
+    "--background",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-07_2202_approved_blockout_v11/workfiles/blockout_surface_v2.blend",
+    "--disable-autoexec",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-07_2217_c_review_prep_v12/scripts/check_scene_readonly.py",
+    "--",
+    "--candidate",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-07_2202_approved_blockout_v11/workfiles/blockout_surface_v2.blend",
+    "--candidate-sha256",
+    "b78aa4893dd1366578872d039215e04407ee097d768e521c1444a4610cbb37e6"
+  ],
+  "author_check": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-07_2202_approved_blockout_v11/data/check_surface_v2.json",
+    "sha256": "31a60f26ff5cf3c04bc7a2dde791da7719ae6e5269490a93185bfd154b5c43f8"
+  },
+  "preview_directory": "outputs/art/assets/mantis_lux/2026-10-07_2202_approved_blockout_v11/renders/preview/surface_v2_r3",
+  "status": "fixed_ready_for_C",
+  "previews": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2202_approved_blockout_v11/renders/preview/surface_v2_r3/bow.png",
+      "sha256": "47dc80e90957db33eece1e8d264c9d3453474ce89253869af363a95a1642c735"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2202_approved_blockout_v11/renders/preview/surface_v2_r3/core.png",
+      "sha256": "af1abc76bbc75320f66a901bf48a1d27d1873b74ad4fa501681af4b79b823252"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2202_approved_blockout_v11/renders/preview/surface_v2_r3/portal.png",
+      "sha256": "51556d34b9c260436923413d7d589ded2c1926186a55e77ceae98190b1ba4887"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2202_approved_blockout_v11/renders/preview/surface_v2_r3/propulsion.png",
+      "sha256": "fda400ce6f794d9de77eea28c3c07a7b09c068f5f7e53891f99cfd4a4208dbe8"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2202_approved_blockout_v11/renders/preview/surface_v2_r3/side.png",
+      "sha256": "2b4e88ffe353bd7626d74274d4b6cbcd476a04a7d3fb61842d10f03487099c5c"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2202_approved_blockout_v11/renders/preview/surface_v2_r3/stern.png",
+      "sha256": "351d36ad11c8210ae9877140eaf48cc98998437bc816c6be0a2687396fdbdc03"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2202_approved_blockout_v11/renders/preview/surface_v2_r3/top.png",
+      "sha256": "ab2be86b9a9114bf901816e5207bcfc0c4ff1c2ca5a08122ef3ff37282f34f4d"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2202_approved_blockout_v11/renders/preview/surface_v2_r3/turret_detail.png",
+      "sha256": "e50de2b646e7e86aef4894ec4e28d3b7f855f9a91cb0a0cd4d9f61988f5f88c0"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2202_approved_blockout_v11/renders/preview/surface_v2_r3/weapons.png",
+      "sha256": "1f983ab8a9cc2cfa8e3a1773a099922f19e7133a3b09b549178eef028df81501"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "protected_count": 1913,
+  "pose_count": 117,
+  "all_pose_digests_equal_neutral": true,
+  "baseline_protected_sha256": "b97426750161bab08417c88356e15640dbc21ebf1f0456b627c2f82e2dd80f97",
+  "full_scene_objects": 1938,
+  "pre_equals_B38_R3": true,
+  "post_equals_pre": true,
+  "neutral_snapshot_sha256": "07a389e2fbe4dbb73653d7d834cb9798983644965fb45ad3cdb6e26bcd2250a1",
+  "restored_snapshot_sha256": "07a389e2fbe4dbb73653d7d834cb9798983644965fb45ad3cdb6e26bcd2250a1",
+  "candidate_sha256": "fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a",
+  "blender_exit_code": 0,
+  "supervisor_seconds": 13.727486041025259,
+  "sampled_peak_rss_bytes": 391299072,
+  "limits": "Same 117 discrete temporary poses only; no continuous geometry, collision or visual proof"
+}

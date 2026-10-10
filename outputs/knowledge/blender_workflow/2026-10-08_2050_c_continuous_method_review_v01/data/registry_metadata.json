@@ -1,0 +1,9 @@
+{
+  "run_id": "2026-10-08_2050_c_continuous_method_review_v01",
+  "title": "C independent B45 continuous and solid-method review",
+  "status": "complete_method_review_actual_continuous_and_volume_unknown",
+  "version": "v01",
+  "source_runs": ["2026-10-08_2030_continuous_method_v45", "2026-10-08_2031_continuous_method_plan_v26", "2026-10-08_2029_c_main_front3_independent_review_v01"],
+  "primary_outputs": ["reports/INDEPENDENT_METHOD_REVIEW.md", "data/static_method_audit.json"],
+  "tags": ["mantis_lux", "C", "main_mount", "continuous_motion", "method_review", "readonly"]
+}

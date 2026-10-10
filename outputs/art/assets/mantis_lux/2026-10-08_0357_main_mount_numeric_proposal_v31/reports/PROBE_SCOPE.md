@@ -1,0 +1,2 @@
+# P12 full contextual geometry extraction
+Read frozen B24 correction1 and v06 only. Extract all evaluated mesh vertices/triangles and all object world matrices, parent/material names. Includes all current non-target objects plus all22 v06 restored objects; no region crop. Source files remain unchanged, no save/create/transform or rendering. Output data/full_actual_geometry.json; no proposed geometry.

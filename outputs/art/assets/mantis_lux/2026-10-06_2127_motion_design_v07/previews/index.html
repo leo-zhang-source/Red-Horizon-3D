@@ -1,0 +1,527 @@
+<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MANTIS-LUX · 外部机械设计 v07</title><style>*{box-sizing:border-box}body{margin:0;background:#10121a;color:#e8e9ef;font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}main{max-width:1220px;margin:auto;padding:36px 26px 80px}h1{font-size:42px;line-height:1.2;margin:12px 0}h2{font-size:27px;margin:0 0 16px}h3{margin:0 0 10px;font-size:23px}p{color:#b9bed0}small,.eyebrow{font-size:12px;letter-spacing:2px;color:#9d8cbf}.pill{border:1px solid #544c64;border-radius:20px;padding:5px 13px;font-size:12px;color:#ddc8fa;display:inline-block}header{display:flex;justify-content:space-between;gap:25px;align-items:center;margin-bottom:24px}.facts{display:flex;gap:14px;flex-wrap:wrap;margin:25px 0}.facts span{background:#1b1d2a;padding:8px 14px;border-radius:6px;color:#bdc4d9}section{margin-top:44px}button{background:#242736;border:1px solid #42475b;color:#dfe3f0;border-radius:7px;padding:10px 16px;cursor:pointer;font:inherit}button:hover,button.active{border-color:#c1a8f6;background:#383047}.tabs{display:flex;gap:9px;flex-wrap:wrap;margin:16px 0}.hero{position:relative;border-radius:12px;overflow:hidden;background:#343c49;aspect-ratio:10/7}.hero img,.picture img{display:block;width:100%;height:100%;object-fit:contain}.caption{padding:12px 16px;background:#202431;font-size:14px;color:#c6cde0}.picture{border:1px solid #3b4051;border-radius:10px;overflow:hidden;cursor:zoom-in}.detail{display:grid;grid-template-columns:1.55fr 1fr;gap:22px}.panel{background:#1a1d28;border:1px solid #33394b;padding:22px;border-radius:12px}.panel p{margin:10px 0}label{font-size:14px;color:#aab3ca}input{width:100%;accent-color:#bd9bf3}#mechanism{width:100%;background:#121724;border-radius:8px;margin:12px 0}#motionLabel{font-size:20px;color:#f0dfb7}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.grid .caption{font-size:13px}a{color:#c7b2f1;text-decoration:none}.compare{position:relative;aspect-ratio:10/7;overflow:hidden;border-radius:10px}.compare img{position:absolute;width:100%;height:100%;object-fit:contain}.compare .after{clip-path:inset(0 0 0 50%)}.bar{position:absolute;top:0;bottom:0;left:50%;width:2px;background:white}.compare b{position:absolute;top:14px;background:#151722cc;padding:4px 10px;font-size:12px}.checks{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.checks div{border-top:2px solid #79698e;padding:12px;color:#b4bdce}.checks strong{display:block;color:white;font-size:26px}dialog{width:min(96vw,1600px);border:1px solid #555;background:#10121a;color:white;padding:12px}dialog::backdrop{background:#000c}dialog img{width:100%}footer{margin-top:40px;border-top:1px solid #35394b;padding-top:20px;color:#a1a9be;font-size:13px}@media(max-width:780px){h1{font-size:31px}.detail{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.checks{grid-template-columns:1fr}header{display:block}main{padding:24px 15px}}</style><main><header><div><div class="eyebrow">RED HORIZON 3D / MANTIS–LUX / 07</div><h1>让外部结构有明确的机械连接</h1><p>在既有母舰上补齐活动接口，先审阅结构与装船效果，再分件精建。</p></div><span class="pill">设计粗模 · 待审阅</span></header><div class="facts"><span>+Y 尖端舰首</span><span>−Y 宽端舰尾 / 排气</span><span>入口保持原位</span><span>292 件新增粗模</span></div><div class="hero"><img id="hero" src="../renders/preview/r2/stern.png" alt="母舰外部整体"><svg id="callouts" viewBox="0 0 1500 1050" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none"></svg></div><div class="tabs" id="heroTabs"></div><div class="caption" id="heroCaption">宽端舰尾 · 主视角</div><section><h2>四类活动结构</h2><p>模型保存为静止粗模；下方滑块仅解释拟议动作，不代表模型动画或全行程碰撞已经完成。</p><div class="tabs" id="moduleTabs"></div><div class="detail"><div><div class="picture" onclick="zoom(this.querySelector('img').src)"><img id="detailImage" src="../renders/preview/r2/laser_mechanism.png" alt="机械粗模近景"></div><div class="tabs" id="detailViews"></div><div class="caption" id="detailCaption"></div></div><article class="panel"><h3 id="moduleTitle"></h3><p id="moduleText"></p><p id="rangeText"></p><svg id="mechanism" viewBox="0 0 400 170"></svg><label for="motion">动作示意 · 拖动查看提议范围</label><input id="motion" type="range" min="0" max="100" value="0"><div id="motionLabel"></div><p id="moduleLimits"></p></article></div></section><section><h2>整体与接口检查图</h2><div class="grid"><div class="picture" onclick="zoom(this.querySelector('img').src)"><img loading="lazy" src="../renders/preview/r2/bow.png" alt="尖端舰首 · +Y"><div class="caption">尖端舰首 · +Y</div></div><div class="picture" onclick="zoom(this.querySelector('img').src)"><img loading="lazy" src="../renders/preview/r2/side.png" alt="侧面 · 舰尾排气"><div class="caption">侧面 · 舰尾排气</div></div><div class="picture" onclick="zoom(this.querySelector('img').src)"><img loading="lazy" src="../renders/preview/r2/top.png" alt="俯视 · 1800 × 2610 m"><div class="caption">俯视 · 1800 × 2610 m</div></div><div class="picture" onclick="zoom(this.querySelector('img').src)"><img loading="lazy" src="../renders/preview/r2/portal.png" alt="保留原位 · 40 × 24 m入口"><div class="caption">保留原位 · 40 × 24 m入口</div></div><div class="picture" onclick="zoom(this.querySelector('img').src)"><img loading="lazy" src="../renders/preview/r2/laser_inside.png" alt="大激光炮 · 下方接口"><div class="caption">大激光炮 · 下方接口</div></div><div class="picture" onclick="zoom(this.querySelector('img').src)"><img loading="lazy" src="../renders/preview/r2/service.png" alt="腹部 · 检修组件"><div class="caption">腹部 · 检修组件</div></div></div></section><section><h2>同机位前后对照</h2><p>左侧v06，右侧v07。保持原船形与细节密度，把新增结构集中在活动接口。</p><div class="compare"><img src="../renders/comparison/v06_stern.png" alt="v06基线"><img class="after" src="../renders/preview/r2/stern.png" alt="v07候选"><div class="bar"></div><b style="left:15px">v06 基线</b><b style="right:15px">v07 机械粗模</b></div><input id="compare" type="range" min="0" max="100" value="50" aria-label="前后对照位置"></section><section><h2>本阶段检查</h2><div class="checks"><div><strong>17 项</strong>静态场景检查通过；另通过重开一致性检查。</div><div><strong>2675 个</strong>原有对象的几何、变换、层级及材质保持。</div><div><strong>728 个</strong>Godot运行文件哈希保持。</div></div><p>本轮完成结构设计与粗模。独立聊天检查、活动全行程验证、游戏内表现和用户最终验收尚未进行。</p></section><footer><a href="../models/checkpoints/mantis_lux_mechanical_design_v07.blend">打开可编辑设计粗模 .blend</a>　/　<a href="../reports/CONTRACTS.md">具体模块与接口</a>　/　<a href="../reports/SPEC.md">本轮规格</a>　/　<a href="../data/check_r2.json">静态检查证据</a><p>下一步：确认这套机械方向 → 冻结接口 → 独立部件制作与试装检查。所有动作数值仍为提议。</p></footer></main><dialog id="zoomDialog"><button onclick="this.closest('dialog').close()">关闭</button><img alt="放大预览"></dialog><script>const modules=[{"id": "L", "title": "大激光炮", "prefixes": ["laser.", "ext.laser.", "design.laser."], "roots": ["laser.mount", "laser.recoil", "laser.focus_pivot"], "color": "#ff955c", "view": "laser_mechanism", "views": ["laser_mechanism", "laser", "laser_inside"], "text": "双侧导轨、滑块和缓冲筒隐藏在原装甲下；去壳图显示真实安装位置。保留红色聚焦环及大炮所在位置。", "motion": "后坐 +Y 0–12 m；聚焦环绕Y；护罩向外15°。", "limits": "必须检查后坐末端与船壳、护罩的间隙；不挪动旁边入口。", "budget": {"objects": 100, "triangles": 25000}, "source_objects": ["ext.laser.cradle.-1.0", "ext.laser.cradle.-1.1", "ext.laser.cradle.1.0", "ext.laser.cradle.1.1", "ext.laser.cradle_foot.-1.0", "ext.laser.cradle_foot.-1.1", "ext.laser.cradle_foot.1.0", "ext.laser.cradle_foot.1.1", "ext.laser.focus_shoe.00", "ext.laser.focus_shoe.01", "ext.laser.focus_shoe.02", "ext.laser.focus_shoe.03", "ext.laser.focus_shoe.04", "ext.laser.focus_shoe.05", "ext.laser.focus_shoe.06", "ext.laser.focus_shoe.07", "ext.laser.heat_sink.0", "ext.laser.heat_sink.1", "ext.laser.heat_sink.2", "ext.laser.heat_sink.3", "ext.laser.heat_sink.4", "ext.laser.heat_sink.5", "ext.laser.muzzle_fastener.00", "ext.laser.muzzle_fastener.01", "ext.laser.muzzle_fastener.02", "ext.laser.muzzle_fastener.03", "ext.laser.muzzle_fastener.04", "ext.laser.muzzle_fastener.05", "ext.laser.muzzle_fastener.06", "ext.laser.muzzle_fastener.07", "ext.laser.muzzle_fastener.08", "ext.laser.muzzle_fastener.09", "ext.laser.muzzle_fastener.10", "ext.laser.muzzle_fastener.11", "ext.laser.muzzle_segment.00", "ext.laser.muzzle_segment.01", "ext.laser.muzzle_segment.02", "ext.laser.muzzle_segment.03", "ext.laser.muzzle_segment.04", "ext.laser.muzzle_segment.05", "ext.laser.muzzle_segment.06", "ext.laser.muzzle_segment.07", "ext.laser.muzzle_segment.08", "ext.laser.muzzle_segment.09", "ext.laser.muzzle_segment.10", "ext.laser.muzzle_segment.11", "laser.barrel", "laser.breech", "laser.cooling_collar.0", "laser.cooling_collar.1", "laser.cooling_collar.2", "laser.cooling_rail.0", "laser.cooling_rail.1", "laser.cooling_rail.2", "laser.cooling_rail.3", "laser.cooling_rail.4", "laser.cooling_rail.5", "laser.cooling_rail.6", "laser.cooling_rail.7", "laser.emitter", "laser.focus_pivot", "laser.inner_focus", "laser.mount", "laser.muzzle_armor", "laser.muzzle_socket", "laser.outer_focus", "laser.recoil", "laser.red_core", "laser.shroud.-1", "laser.shroud.1", "laser.shroud.hinge.-1", "laser.shroud.hinge.1"], "draft_objects": ["design.laser.bracket.-1.0", "design.laser.bracket.-1.1", "design.laser.bracket.1.0", "design.laser.bracket.1.1", "design.laser.buffer.-1.body", "design.laser.buffer.-1.clevis.0", "design.laser.buffer.-1.clevis.1", "design.laser.buffer.-1.piston", "design.laser.buffer.1.body", "design.laser.buffer.1.clevis.0", "design.laser.buffer.1.clevis.1", "design.laser.buffer.1.piston", "design.laser.guide.-1", "design.laser.guide.1", "design.laser.slide.-1.0", "design.laser.slide.-1.1", "design.laser.slide.1.0", "design.laser.slide.1.1", "design.laser.tie.-1.-143", "design.laser.tie.-1.-87", "design.laser.tie.1.-143", "design.laser.tie.1.-87"], "anchors": {"laser.mount": {"location": [0.0, -650.0, 30.0], "dimensions": [0.0, 0.0, 0.0], "parent": null, "local": [0.0, -650.0, 30.0], "rotation": [0.0, 0.0, 0.0], "bounds": [[0.0, -650.0, 30.0], [0.0, -650.0, 30.0]], "properties": {"asset_id": "laser.mount", "module": "laser", "interface": "central front, local -Y emission"}, "matrix": [[1.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, -650.0], [0.0, 0.0, 1.0, 30.0], [0.0, 0.0, 0.0, 1.0]]}, "laser.recoil": {"location": [0.0, -650.0, 30.0], "dimensions": [0.0, 0.0, 0.0], "parent": "laser.mount", "local": [0.0, 0.0, 0.0], "rotation": [0.0, 0.0, 0.0], "bounds": [[0.0, -650.0, 30.0], [0.0, -650.0, 30.0]], "properties": {"asset_id": "laser.recoil", "module": "laser", "axis": "Y", "range_m": "0,12"}, "matrix": [[1.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, -650.0], [0.0, 0.0, 1.0, 30.0], [0.0, 0.0, 0.0, 1.0]]}, "laser.focus_pivot": {"location": [0.0, -865.0, 30.0], "dimensions": [0.0, 0.0, 0.0], "parent": "laser.recoil", "local": [0.0, -215.0, 0.0], "rotation": [0.0, 0.0, 0.0], "bounds": [[0.0, -865.0, 30.0], [0.0, -865.0, 30.0]], "properties": {"asset_id": "laser.focus_pivot", "module": "laser", "axis": "Y", "range_deg": "0,360"}, "matrix": [[1.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, -865.0], [0.0, 0.0, 1.0, 30.0], [0.0, 0.0, 0.0, 1.0]]}}, "owner_thread": null, "status": "awaiting_user_design_review_not_dispatched", "mount_tolerance_m": 0.02, "assembly_transform": "identity; retain source world matrices and local inherited scale"}, {"id": "T", "title": "两座炮塔", "prefixes": ["weapon.0.", "weapon.1.", "ext.weapon.0.", "ext.weapon.1.", "design.turret."], "roots": ["weapon.0.mount", "weapon.1.mount", "weapon.0.pitch", "weapon.1.pitch"], "color": "#71b1ff", "view": "turret", "views": ["turret", "stern"], "text": "两侧增设轴承盖与支座，双炮管上方补回位筒。两座沿用同一套结构和原有挂点。", "motion": "偏航 ±55°；上抬0–25°；后坐世界4 m。", "limits": "炮塔继承1.5倍缩放，4 m后坐对应局部2.6667 m；上抬对应局部X负角。需复验炮壳槽与射界。", "budget": {"objects": 160, "triangles": 45000}, "source_objects": ["ext.weapon.0.bearing", "ext.weapon.0.cheek.-1", "ext.weapon.0.cheek.1", "ext.weapon.0.sensor", "ext.weapon.0.sensor_glass", "ext.weapon.0.sleeve.-1.0", "ext.weapon.0.sleeve.-1.1", "ext.weapon.0.sleeve.-1.2", "ext.weapon.0.sleeve.1.0", "ext.weapon.0.sleeve.1.1", "ext.weapon.0.sleeve.1.2", "ext.weapon.0.vent.-1.0", "ext.weapon.0.vent.-1.1", "ext.weapon.0.vent.-1.2", "ext.weapon.0.vent.-1.3", "ext.weapon.0.vent.-1.4", "ext.weapon.0.vent.1.0", "ext.weapon.0.vent.1.1", "ext.weapon.0.vent.1.2", "ext.weapon.0.vent.1.3", "ext.weapon.0.vent.1.4", "ext.weapon.1.bearing", "ext.weapon.1.cheek.-1", "ext.weapon.1.cheek.1", "ext.weapon.1.sensor", "ext.weapon.1.sensor_glass", "ext.weapon.1.sleeve.-1.0", "ext.weapon.1.sleeve.-1.1", "ext.weapon.1.sleeve.-1.2", "ext.weapon.1.sleeve.1.0", "ext.weapon.1.sleeve.1.1", "ext.weapon.1.sleeve.1.2", "ext.weapon.1.vent.-1.0", "ext.weapon.1.vent.-1.1", "ext.weapon.1.vent.-1.2", "ext.weapon.1.vent.-1.3", "ext.weapon.1.vent.-1.4", "ext.weapon.1.vent.1.0", "ext.weapon.1.vent.1.1", "ext.weapon.1.vent.1.2", "ext.weapon.1.vent.1.3", "ext.weapon.1.vent.1.4", "weapon.0.barrel.-1", "weapon.0.barrel.1", "weapon.0.collar", "weapon.0.mount", "weapon.0.muzzle.-1", "weapon.0.muzzle.1", "weapon.0.pitch", "weapon.0.pod", "weapon.0.recoil", "weapon.0.red_eye", "weapon.0.seat", "weapon.0.socket.-1", "weapon.0.socket.1", "weapon.0.yaw", "weapon.1.barrel.-1", "weapon.1.barrel.1", "weapon.1.collar", "weapon.1.mount", "weapon.1.muzzle.-1", "weapon.1.muzzle.1", "weapon.1.pitch", "weapon.1.pod", "weapon.1.recoil", "weapon.1.red_eye", "weapon.1.seat", "weapon.1.socket.-1", "weapon.1.socket.1", "weapon.1.yaw"], "draft_objects": ["design.turret.0.axle.-1", "design.turret.0.axle.1", "design.turret.0.bridge.-1.0", "design.turret.0.bridge.-1.1", "design.turret.0.bridge.1.0", "design.turret.0.bridge.1.1", "design.turret.0.pedestal.-1", "design.turret.0.pedestal.1", "design.turret.0.return.-1.body", "design.turret.0.return.-1.clevis.0", "design.turret.0.return.-1.clevis.1", "design.turret.0.return.-1.piston", "design.turret.0.return.1.body", "design.turret.0.return.1.clevis.0", "design.turret.0.return.1.clevis.1", "design.turret.0.return.1.piston", "design.turret.0.trunnion.-1", "design.turret.0.trunnion.1", "design.turret.1.axle.-1", "design.turret.1.axle.1", "design.turret.1.bridge.-1.0", "design.turret.1.bridge.-1.1", "design.turret.1.bridge.1.0", "design.turret.1.bridge.1.1", "design.turret.1.pedestal.-1", "design.turret.1.pedestal.1", "design.turret.1.return.-1.body", "design.turret.1.return.-1.clevis.0", "design.turret.1.return.-1.clevis.1", "design.turret.1.return.-1.piston", "design.turret.1.return.1.body", "design.turret.1.return.1.clevis.0", "design.turret.1.return.1.clevis.1", "design.turret.1.return.1.piston", "design.turret.1.trunnion.-1", "design.turret.1.trunnion.1"], "anchors": {"weapon.0.mount": {"location": [-633.0, -285.0, 173.76942443847656], "dimensions": [0.0, 0.0, 0.0], "parent": null, "local": [-633.0, -285.0, 173.76942443847656], "rotation": [0.0, 0.0, 0.0], "bounds": [[-633.0, -285.0, 173.76942443847656], [-633.0, -285.0, 173.76942443847656]], "properties": {"asset_id": "weapon.0.mount", "module": "weapons", "interface": "hull hardpoint; +Z yaw"}, "matrix": [[1.5, 0.0, 0.0, -633.0], [0.0, 1.5, 0.0, -285.0], [0.0, 0.0, 1.5, 173.76942443847656], [0.0, 0.0, 0.0, 1.0]]}, "weapon.1.mount": {"location": [633.0, -285.0, 173.7693328857422], "dimensions": [0.0, 0.0, 0.0], "parent": null, "local": [633.0, -285.0, 173.7693328857422], "rotation": [0.0, 0.0, 0.0], "bounds": [[633.0, -285.0, 173.7693328857422], [633.0, -285.0, 173.7693328857422]], "properties": {"asset_id": "weapon.1.mount", "module": "weapons", "interface": "hull hardpoint; +Z yaw"}, "matrix": [[1.5, 0.0, 0.0, 633.0], [0.0, 1.5, 0.0, -285.0], [0.0, 0.0, 1.5, 173.7693328857422], [0.0, 0.0, 0.0, 1.0]]}, "weapon.0.pitch": {"location": [-633.0, -315.0, 211.26942443847656], "dimensions": [0.0, 0.0, 0.0], "parent": "weapon.0.yaw", "local": [0.0, -20.0, 15.0], "rotation": [0.0, 0.0, 0.0], "bounds": [[-633.0, -315.0, 211.26942443847656], [-633.0, -315.0, 211.26942443847656]], "properties": {"asset_id": "weapon.0.pitch", "module": "weapons", "axis": "X", "range_deg": "-10,25"}, "matrix": [[1.5, 0.0, 0.0, -633.0], [0.0, 1.5, 0.0, -315.0], [0.0, 0.0, 1.5, 211.26942443847656], [0.0, 0.0, 0.0, 1.0]]}, "weapon.1.pitch": {"location": [633.0, -315.0, 211.2693328857422], "dimensions": [0.0, 0.0, 0.0], "parent": "weapon.1.yaw", "local": [0.0, -20.0, 15.0], "rotation": [0.0, 0.0, 0.0], "bounds": [[633.0, -315.0, 211.2693328857422], [633.0, -315.0, 211.2693328857422]], "properties": {"asset_id": "weapon.1.pitch", "module": "weapons", "axis": "X", "range_deg": "-10,25"}, "matrix": [[1.5, 0.0, 0.0, 633.0], [0.0, 1.5, 0.0, -315.0], [0.0, 0.0, 1.5, 211.2693328857422], [0.0, 0.0, 0.0, 1.0]]}}, "owner_thread": null, "status": "awaiting_user_design_review_not_dispatched", "mount_tolerance_m": 0.02, "assembly_transform": "identity; retain source world matrices and local inherited scale"}, {"id": "P", "title": "双推进器", "prefixes": ["next.drive.", "design.drive."], "roots": ["next.drive.-1.mount", "next.drive.1.mount"], "color": "#66d3b1", "view": "drive", "views": ["drive", "side"], "text": "每台增加四支执行器、环形联动件及侧盖铰链；12片喷口由同一联动环协调。原承重鞍座保持不动。", "motion": "喷口片向外0–8°；两侧检修盖向外0–45°。", "limits": "固定朝-Y排气；静态排气束和船壳外部检查已做，活动连杆与整圈喷口间隙待精建验证。", "budget": {"objects": 220, "triangles": 55000}, "source_objects": ["next.drive.-1.clamp.-1.0", "next.drive.-1.clamp.-1.1", "next.drive.-1.clamp.-1.2", "next.drive.-1.clamp.1.0", "next.drive.-1.clamp.1.1", "next.drive.-1.clamp.1.2", "next.drive.-1.cover.-1", "next.drive.-1.cover.-1.pivot", "next.drive.-1.cover.1", "next.drive.-1.cover.1.pivot", "next.drive.-1.feed.-1", "next.drive.-1.feed.1", "next.drive.-1.forward_bulkhead", "next.drive.-1.heat_ring.0", "next.drive.-1.heat_ring.1", "next.drive.-1.heat_ring.2", "next.drive.-1.heat_ring.3", "next.drive.-1.heat_ring.4", "next.drive.-1.heat_ring.5", "next.drive.-1.inner_liner", "next.drive.-1.mount", "next.drive.-1.nozzle_lip", "next.drive.-1.petal.00.blade", "next.drive.-1.petal.00.pin", "next.drive.-1.petal.00.pivot", "next.drive.-1.petal.01.blade", "next.drive.-1.petal.01.pin", "next.drive.-1.petal.01.pivot", "next.drive.-1.petal.02.blade", "next.drive.-1.petal.02.pin", "next.drive.-1.petal.02.pivot", "next.drive.-1.petal.03.blade", "next.drive.-1.petal.03.pin", "next.drive.-1.petal.03.pivot", "next.drive.-1.petal.04.blade", "next.drive.-1.petal.04.pin", "next.drive.-1.petal.04.pivot", "next.drive.-1.petal.05.blade", "next.drive.-1.petal.05.pin", "next.drive.-1.petal.05.pivot", "next.drive.-1.petal.06.blade", "next.drive.-1.petal.06.pin", "next.drive.-1.petal.06.pivot", "next.drive.-1.petal.07.blade", "next.drive.-1.petal.07.pin", "next.drive.-1.petal.07.pivot", "next.drive.-1.petal.08.blade", "next.drive.-1.petal.08.pin", "next.drive.-1.petal.08.pivot", "next.drive.-1.petal.09.blade", "next.drive.-1.petal.09.pin", "next.drive.-1.petal.09.pivot", "next.drive.-1.petal.10.blade", "next.drive.-1.petal.10.pin", "next.drive.-1.petal.10.pivot", "next.drive.-1.petal.11.blade", "next.drive.-1.petal.11.pin", "next.drive.-1.petal.11.pivot", "next.drive.-1.saddle.0", "next.drive.-1.saddle.0.strut.-1", "next.drive.-1.saddle.0.strut.1", "next.drive.-1.saddle.1", "next.drive.-1.saddle.1.strut.-1", "next.drive.-1.saddle.1.strut.1", "next.drive.-1.shell", "next.drive.-1.status.-1", "next.drive.-1.status.1", "next.drive.-1.throat", "next.drive.1.clamp.-1.0", "next.drive.1.clamp.-1.1", "next.drive.1.clamp.-1.2", "next.drive.1.clamp.1.0", "next.drive.1.clamp.1.1", "next.drive.1.clamp.1.2", "next.drive.1.cover.-1", "next.drive.1.cover.-1.pivot", "next.drive.1.cover.1", "next.drive.1.cover.1.pivot", "next.drive.1.feed.-1", "next.drive.1.feed.1", "next.drive.1.forward_bulkhead", "next.drive.1.heat_ring.0", "next.drive.1.heat_ring.1", "next.drive.1.heat_ring.2", "next.drive.1.heat_ring.3", "next.drive.1.heat_ring.4", "next.drive.1.heat_ring.5", "next.drive.1.inner_liner", "next.drive.1.mount", "next.drive.1.nozzle_lip", "next.drive.1.petal.00.blade", "next.drive.1.petal.00.pin", "next.drive.1.petal.00.pivot", "next.drive.1.petal.01.blade", "next.drive.1.petal.01.pin", "next.drive.1.petal.01.pivot", "next.drive.1.petal.02.blade", "next.drive.1.petal.02.pin", "next.drive.1.petal.02.pivot", "next.drive.1.petal.03.blade", "next.drive.1.petal.03.pin", "next.drive.1.petal.03.pivot", "next.drive.1.petal.04.blade", "next.drive.1.petal.04.pin", "next.drive.1.petal.04.pivot", "next.drive.1.petal.05.blade", "next.drive.1.petal.05.pin", "next.drive.1.petal.05.pivot", "next.drive.1.petal.06.blade", "next.drive.1.petal.06.pin", "next.drive.1.petal.06.pivot", "next.drive.1.petal.07.blade", "next.drive.1.petal.07.pin", "next.drive.1.petal.07.pivot", "next.drive.1.petal.08.blade", "next.drive.1.petal.08.pin", "next.drive.1.petal.08.pivot", "next.drive.1.petal.09.blade", "next.drive.1.petal.09.pin", "next.drive.1.petal.09.pivot", "next.drive.1.petal.10.blade", "next.drive.1.petal.10.pin", "next.drive.1.petal.10.pivot", "next.drive.1.petal.11.blade", "next.drive.1.petal.11.pin", "next.drive.1.petal.11.pivot", "next.drive.1.saddle.0", "next.drive.1.saddle.0.strut.-1", "next.drive.1.saddle.0.strut.1", "next.drive.1.saddle.1", "next.drive.1.saddle.1.strut.-1", "next.drive.1.saddle.1.strut.1", "next.drive.1.shell", "next.drive.1.status.-1", "next.drive.1.status.1", "next.drive.1.throat"], "draft_objects": ["design.drive.-1.hinge.-1.0", "design.drive.-1.hinge.-1.1", "design.drive.-1.hinge.1.0", "design.drive.-1.hinge.1.1", "design.drive.-1.hinge_seat.-1.0", "design.drive.-1.hinge_seat.-1.1", "design.drive.-1.hinge_seat.1.0", "design.drive.-1.hinge_seat.1.1", "design.drive.-1.lug.00.0", "design.drive.-1.lug.00.1", "design.drive.-1.lug.06.0", "design.drive.-1.lug.06.1", "design.drive.-1.lug.08.0", "design.drive.-1.lug.08.1", "design.drive.-1.lug.10.0", "design.drive.-1.lug.10.1", "design.drive.-1.ram.00.body", "design.drive.-1.ram.00.clevis.0", "design.drive.-1.ram.00.clevis.1", "design.drive.-1.ram.00.piston", "design.drive.-1.ram.06.body", "design.drive.-1.ram.06.clevis.0", "design.drive.-1.ram.06.clevis.1", "design.drive.-1.ram.06.piston", "design.drive.-1.ram.08.body", "design.drive.-1.ram.08.clevis.0", "design.drive.-1.ram.08.clevis.1", "design.drive.-1.ram.08.piston", "design.drive.-1.ram.10.body", "design.drive.-1.ram.10.clevis.0", "design.drive.-1.ram.10.clevis.1", "design.drive.-1.ram.10.piston", "design.drive.-1.sync_collar", "design.drive.1.hinge.-1.0", "design.drive.1.hinge.-1.1", "design.drive.1.hinge.1.0", "design.drive.1.hinge.1.1", "design.drive.1.hinge_seat.-1.0", "design.drive.1.hinge_seat.-1.1", "design.drive.1.hinge_seat.1.0", "design.drive.1.hinge_seat.1.1", "design.drive.1.lug.00.0", "design.drive.1.lug.00.1", "design.drive.1.lug.06.0", "design.drive.1.lug.06.1", "design.drive.1.lug.08.0", "design.drive.1.lug.08.1", "design.drive.1.lug.10.0", "design.drive.1.lug.10.1", "design.drive.1.ram.00.body", "design.drive.1.ram.00.clevis.0", "design.drive.1.ram.00.clevis.1", "design.drive.1.ram.00.piston", "design.drive.1.ram.06.body", "design.drive.1.ram.06.clevis.0", "design.drive.1.ram.06.clevis.1", "design.drive.1.ram.06.piston", "design.drive.1.ram.08.body", "design.drive.1.ram.08.clevis.0", "design.drive.1.ram.08.clevis.1", "design.drive.1.ram.08.piston", "design.drive.1.ram.10.body", "design.drive.1.ram.10.clevis.0", "design.drive.1.ram.10.clevis.1", "design.drive.1.ram.10.piston", "design.drive.1.sync_collar"], "anchors": {"next.drive.-1.mount": {"location": [-360.0, -520.0, -96.4754638671875], "dimensions": [0.0, 0.0, 0.0], "parent": null, "local": [-360.0, -520.0, -96.4754638671875], "rotation": [0.0, 0.0, 3.1415927410125732], "bounds": [[-360.0, -520.0, -96.4754638671875], [-360.0, -520.0, -96.4754638671875]], "properties": {"asset_id": "next.drive.-1.mount", "module": "next_propulsion", "interface": "broad stern -Y exhaust; pointed bow +Y", "exhaust_axis_world": "0,-1,0", "assembly": "independent propulsion nacelle"}, "matrix": [[-1.0, 8.742277657347586e-08, 0.0, -360.0], [-8.742277657347586e-08, -1.0, 0.0, -520.0], [0.0, 0.0, 1.0, -96.4754638671875], [0.0, 0.0, 0.0, 1.0]]}, "next.drive.1.mount": {"location": [360.0, -520.0, -96.4755859375], "dimensions": [0.0, 0.0, 0.0], "parent": null, "local": [360.0, -520.0, -96.4755859375], "rotation": [0.0, 0.0, 3.1415927410125732], "bounds": [[360.0, -520.0, -96.4755859375], [360.0, -520.0, -96.4755859375]], "properties": {"asset_id": "next.drive.1.mount", "module": "next_propulsion", "interface": "broad stern -Y exhaust; pointed bow +Y", "exhaust_axis_world": "0,-1,0", "assembly": "independent propulsion nacelle"}, "matrix": [[-1.0, 8.742277657347586e-08, 0.0, 360.0], [-8.742277657347586e-08, -1.0, 0.0, -520.0], [0.0, 0.0, 1.0, -96.4755859375], [0.0, 0.0, 0.0, 1.0]]}}, "owner_thread": null, "status": "awaiting_user_design_review_not_dispatched", "mount_tolerance_m": 0.02, "assembly_transform": "identity; retain source world matrices and local inherited scale"}, {"id": "S", "title": "散热与检修", "prefixes": ["ext.radiator.", "ext.belly_service.", "design.radiator.", "design.belly_service."], "roots": ["ext.belly_service.-1.0.mount", "ext.belly_service.-1.1.mount", "ext.belly_service.-1.2.mount", "ext.belly_service.1.0.mount", "ext.belly_service.1.1.mount", "ext.belly_service.1.2.mount", "ext.radiator.-1.0.mount", "ext.radiator.-1.1.mount", "ext.radiator.-1.2.mount", "ext.radiator.-1.3.mount", "ext.radiator.1.0.mount", "ext.radiator.1.1.mount", "ext.radiator.1.2.mount", "ext.radiator.1.3.mount"], "color": "#f0ce72", "view": "radiator", "views": ["radiator", "service"], "text": "8个背部百叶、6个腹部检修组件补轴端、联动杆与驱动盒。统一小尺度机械语言，保留大片紫色装甲。", "motion": "百叶向外增加0–25°；腹部沿外法线镜像。", "limits": "整排同步，不能朝内切入底板；当前是静止连接粗模，需逐叶检查全行程。", "budget": {"objects": 400, "triangles": 35000}, "source_objects": ["ext.belly_service.-1.0.bed", "ext.belly_service.-1.0.foot.0", "ext.belly_service.-1.0.foot.1", "ext.belly_service.-1.0.foot.2", "ext.belly_service.-1.0.foot.3", "ext.belly_service.-1.0.louver.0", "ext.belly_service.-1.0.louver.1", "ext.belly_service.-1.0.louver.2", "ext.belly_service.-1.0.louver.3", "ext.belly_service.-1.0.louver.4", "ext.belly_service.-1.0.louver.5", "ext.belly_service.-1.0.louver.6", "ext.belly_service.-1.0.louver.7", "ext.belly_service.-1.0.louver.8", "ext.belly_service.-1.0.louver.pivot.0", "ext.belly_service.-1.0.louver.pivot.1", "ext.belly_service.-1.0.louver.pivot.2", "ext.belly_service.-1.0.louver.pivot.3", "ext.belly_service.-1.0.louver.pivot.4", "ext.belly_service.-1.0.louver.pivot.5", "ext.belly_service.-1.0.louver.pivot.6", "ext.belly_service.-1.0.louver.pivot.7", "ext.belly_service.-1.0.louver.pivot.8", "ext.belly_service.-1.0.mount", "ext.belly_service.-1.0.rail.-1", "ext.belly_service.-1.0.rail.1", "ext.belly_service.-1.0.skirt", "ext.belly_service.-1.0.status", "ext.belly_service.-1.1.bed", "ext.belly_service.-1.1.foot.0", "ext.belly_service.-1.1.foot.1", "ext.belly_service.-1.1.foot.2", "ext.belly_service.-1.1.foot.3", "ext.belly_service.-1.1.louver.0", "ext.belly_service.-1.1.louver.1", "ext.belly_service.-1.1.louver.2", "ext.belly_service.-1.1.louver.3", "ext.belly_service.-1.1.louver.4", "ext.belly_service.-1.1.louver.5", "ext.belly_service.-1.1.louver.6", "ext.belly_service.-1.1.louver.7", "ext.belly_service.-1.1.louver.8", "ext.belly_service.-1.1.louver.pivot.0", "ext.belly_service.-1.1.louver.pivot.1", "ext.belly_service.-1.1.louver.pivot.2", "ext.belly_service.-1.1.louver.pivot.3", "ext.belly_service.-1.1.louver.pivot.4", "ext.belly_service.-1.1.louver.pivot.5", "ext.belly_service.-1.1.louver.pivot.6", "ext.belly_service.-1.1.louver.pivot.7", "ext.belly_service.-1.1.louver.pivot.8", "ext.belly_service.-1.1.mount", "ext.belly_service.-1.1.rail.-1", "ext.belly_service.-1.1.rail.1", "ext.belly_service.-1.1.skirt", "ext.belly_service.-1.1.status", "ext.belly_service.-1.2.bed", "ext.belly_service.-1.2.foot.0", "ext.belly_service.-1.2.foot.1", "ext.belly_service.-1.2.foot.2", "ext.belly_service.-1.2.foot.3", "ext.belly_service.-1.2.louver.0", "ext.belly_service.-1.2.louver.1", "ext.belly_service.-1.2.louver.2", "ext.belly_service.-1.2.louver.3", "ext.belly_service.-1.2.louver.4", "ext.belly_service.-1.2.louver.5", "ext.belly_service.-1.2.louver.6", "ext.belly_service.-1.2.louver.7", "ext.belly_service.-1.2.louver.8", "ext.belly_service.-1.2.louver.pivot.0", "ext.belly_service.-1.2.louver.pivot.1", "ext.belly_service.-1.2.louver.pivot.2", "ext.belly_service.-1.2.louver.pivot.3", "ext.belly_service.-1.2.louver.pivot.4", "ext.belly_service.-1.2.louver.pivot.5", "ext.belly_service.-1.2.louver.pivot.6", "ext.belly_service.-1.2.louver.pivot.7", "ext.belly_service.-1.2.louver.pivot.8", "ext.belly_service.-1.2.mount", "ext.belly_service.-1.2.rail.-1", "ext.belly_service.-1.2.rail.1", "ext.belly_service.-1.2.skirt", "ext.belly_service.-1.2.status", "ext.belly_service.1.0.bed", "ext.belly_service.1.0.foot.0", "ext.belly_service.1.0.foot.1", "ext.belly_service.1.0.foot.2", "ext.belly_service.1.0.foot.3", "ext.belly_service.1.0.louver.0", "ext.belly_service.1.0.louver.1", "ext.belly_service.1.0.louver.2", "ext.belly_service.1.0.louver.3", "ext.belly_service.1.0.louver.4", "ext.belly_service.1.0.louver.5", "ext.belly_service.1.0.louver.6", "ext.belly_service.1.0.louver.7", "ext.belly_service.1.0.louver.8", "ext.belly_service.1.0.louver.pivot.0", "ext.belly_service.1.0.louver.pivot.1", "ext.belly_service.1.0.louver.pivot.2", "ext.belly_service.1.0.louver.pivot.3", "ext.belly_service.1.0.louver.pivot.4", "ext.belly_service.1.0.louver.pivot.5", "ext.belly_service.1.0.louver.pivot.6", "ext.belly_service.1.0.louver.pivot.7", "ext.belly_service.1.0.louver.pivot.8", "ext.belly_service.1.0.mount", "ext.belly_service.1.0.rail.-1", "ext.belly_service.1.0.rail.1", "ext.belly_service.1.0.skirt", "ext.belly_service.1.0.status", "ext.belly_service.1.1.bed", "ext.belly_service.1.1.foot.0", "ext.belly_service.1.1.foot.1", "ext.belly_service.1.1.foot.2", "ext.belly_service.1.1.foot.3", "ext.belly_service.1.1.louver.0", "ext.belly_service.1.1.louver.1", "ext.belly_service.1.1.louver.2", "ext.belly_service.1.1.louver.3", "ext.belly_service.1.1.louver.4", "ext.belly_service.1.1.louver.5", "ext.belly_service.1.1.louver.6", "ext.belly_service.1.1.louver.7", "ext.belly_service.1.1.louver.8", "ext.belly_service.1.1.louver.pivot.0", "ext.belly_service.1.1.louver.pivot.1", "ext.belly_service.1.1.louver.pivot.2", "ext.belly_service.1.1.louver.pivot.3", "ext.belly_service.1.1.louver.pivot.4", "ext.belly_service.1.1.louver.pivot.5", "ext.belly_service.1.1.louver.pivot.6", "ext.belly_service.1.1.louver.pivot.7", "ext.belly_service.1.1.louver.pivot.8", "ext.belly_service.1.1.mount", "ext.belly_service.1.1.rail.-1", "ext.belly_service.1.1.rail.1", "ext.belly_service.1.1.skirt", "ext.belly_service.1.1.status", "ext.belly_service.1.2.bed", "ext.belly_service.1.2.foot.0", "ext.belly_service.1.2.foot.1", "ext.belly_service.1.2.foot.2", "ext.belly_service.1.2.foot.3", "ext.belly_service.1.2.louver.0", "ext.belly_service.1.2.louver.1", "ext.belly_service.1.2.louver.2", "ext.belly_service.1.2.louver.3", "ext.belly_service.1.2.louver.4", "ext.belly_service.1.2.louver.5", "ext.belly_service.1.2.louver.6", "ext.belly_service.1.2.louver.7", "ext.belly_service.1.2.louver.8", "ext.belly_service.1.2.louver.pivot.0", "ext.belly_service.1.2.louver.pivot.1", "ext.belly_service.1.2.louver.pivot.2", "ext.belly_service.1.2.louver.pivot.3", "ext.belly_service.1.2.louver.pivot.4", "ext.belly_service.1.2.louver.pivot.5", "ext.belly_service.1.2.louver.pivot.6", "ext.belly_service.1.2.louver.pivot.7", "ext.belly_service.1.2.louver.pivot.8", "ext.belly_service.1.2.mount", "ext.belly_service.1.2.rail.-1", "ext.belly_service.1.2.rail.1", "ext.belly_service.1.2.skirt", "ext.belly_service.1.2.status", "ext.radiator.-1.0.bed", "ext.radiator.-1.0.foot.0", "ext.radiator.-1.0.foot.1", "ext.radiator.-1.0.foot.2", "ext.radiator.-1.0.foot.3", "ext.radiator.-1.0.louver.0", "ext.radiator.-1.0.louver.1", "ext.radiator.-1.0.louver.2", "ext.radiator.-1.0.louver.3", "ext.radiator.-1.0.louver.4", "ext.radiator.-1.0.louver.5", "ext.radiator.-1.0.louver.6", "ext.radiator.-1.0.louver.7", "ext.radiator.-1.0.louver.8", "ext.radiator.-1.0.louver.pivot.0", "ext.radiator.-1.0.louver.pivot.1", "ext.radiator.-1.0.louver.pivot.2", "ext.radiator.-1.0.louver.pivot.3", "ext.radiator.-1.0.louver.pivot.4", "ext.radiator.-1.0.louver.pivot.5", "ext.radiator.-1.0.louver.pivot.6", "ext.radiator.-1.0.louver.pivot.7", "ext.radiator.-1.0.louver.pivot.8", "ext.radiator.-1.0.mount", "ext.radiator.-1.0.rail.-1", "ext.radiator.-1.0.rail.1", "ext.radiator.-1.0.skirt", "ext.radiator.-1.0.status", "ext.radiator.-1.1.bed", "ext.radiator.-1.1.foot.0", "ext.radiator.-1.1.foot.1", "ext.radiator.-1.1.foot.2", "ext.radiator.-1.1.foot.3", "ext.radiator.-1.1.louver.0", "ext.radiator.-1.1.louver.1", "ext.radiator.-1.1.louver.2", "ext.radiator.-1.1.louver.3", "ext.radiator.-1.1.louver.4", "ext.radiator.-1.1.louver.5", "ext.radiator.-1.1.louver.6", "ext.radiator.-1.1.louver.7", "ext.radiator.-1.1.louver.8", "ext.radiator.-1.1.louver.pivot.0", "ext.radiator.-1.1.louver.pivot.1", "ext.radiator.-1.1.louver.pivot.2", "ext.radiator.-1.1.louver.pivot.3", "ext.radiator.-1.1.louver.pivot.4", "ext.radiator.-1.1.louver.pivot.5", "ext.radiator.-1.1.louver.pivot.6", "ext.radiator.-1.1.louver.pivot.7", "ext.radiator.-1.1.louver.pivot.8", "ext.radiator.-1.1.mount", "ext.radiator.-1.1.rail.-1", "ext.radiator.-1.1.rail.1", "ext.radiator.-1.1.skirt", "ext.radiator.-1.1.status", "ext.radiator.-1.2.bed", "ext.radiator.-1.2.foot.0", "ext.radiator.-1.2.foot.1", "ext.radiator.-1.2.foot.2", "ext.radiator.-1.2.foot.3", "ext.radiator.-1.2.louver.0", "ext.radiator.-1.2.louver.1", "ext.radiator.-1.2.louver.2", "ext.radiator.-1.2.louver.3", "ext.radiator.-1.2.louver.4", "ext.radiator.-1.2.louver.5", "ext.radiator.-1.2.louver.6", "ext.radiator.-1.2.louver.7", "ext.radiator.-1.2.louver.8", "ext.radiator.-1.2.louver.pivot.0", "ext.radiator.-1.2.louver.pivot.1", "ext.radiator.-1.2.louver.pivot.2", "ext.radiator.-1.2.louver.pivot.3", "ext.radiator.-1.2.louver.pivot.4", "ext.radiator.-1.2.louver.pivot.5", "ext.radiator.-1.2.louver.pivot.6", "ext.radiator.-1.2.louver.pivot.7", "ext.radiator.-1.2.louver.pivot.8", "ext.radiator.-1.2.mount", "ext.radiator.-1.2.rail.-1", "ext.radiator.-1.2.rail.1", "ext.radiator.-1.2.skirt", "ext.radiator.-1.2.status", "ext.radiator.-1.3.bed", "ext.radiator.-1.3.foot.0", "ext.radiator.-1.3.foot.1", "ext.radiator.-1.3.foot.2", "ext.radiator.-1.3.foot.3", "ext.radiator.-1.3.louver.0", "ext.radiator.-1.3.louver.1", "ext.radiator.-1.3.louver.2", "ext.radiator.-1.3.louver.3", "ext.radiator.-1.3.louver.4", "ext.radiator.-1.3.louver.5", "ext.radiator.-1.3.louver.6", "ext.radiator.-1.3.louver.7", "ext.radiator.-1.3.louver.8", "ext.radiator.-1.3.louver.pivot.0", "ext.radiator.-1.3.louver.pivot.1", "ext.radiator.-1.3.louver.pivot.2", "ext.radiator.-1.3.louver.pivot.3", "ext.radiator.-1.3.louver.pivot.4", "ext.radiator.-1.3.louver.pivot.5", "ext.radiator.-1.3.louver.pivot.6", "ext.radiator.-1.3.louver.pivot.7", "ext.radiator.-1.3.louver.pivot.8", "ext.radiator.-1.3.mount", "ext.radiator.-1.3.rail.-1", "ext.radiator.-1.3.rail.1", "ext.radiator.-1.3.skirt", "ext.radiator.-1.3.status", "ext.radiator.1.0.bed", "ext.radiator.1.0.foot.0", "ext.radiator.1.0.foot.1", "ext.radiator.1.0.foot.2", "ext.radiator.1.0.foot.3", "ext.radiator.1.0.louver.0", "ext.radiator.1.0.louver.1", "ext.radiator.1.0.louver.2", "ext.radiator.1.0.louver.3", "ext.radiator.1.0.louver.4", "ext.radiator.1.0.louver.5", "ext.radiator.1.0.louver.6", "ext.radiator.1.0.louver.7", "ext.radiator.1.0.louver.8", "ext.radiator.1.0.louver.pivot.0", "ext.radiator.1.0.louver.pivot.1", "ext.radiator.1.0.louver.pivot.2", "ext.radiator.1.0.louver.pivot.3", "ext.radiator.1.0.louver.pivot.4", "ext.radiator.1.0.louver.pivot.5", "ext.radiator.1.0.louver.pivot.6", "ext.radiator.1.0.louver.pivot.7", "ext.radiator.1.0.louver.pivot.8", "ext.radiator.1.0.mount", "ext.radiator.1.0.rail.-1", "ext.radiator.1.0.rail.1", "ext.radiator.1.0.skirt", "ext.radiator.1.0.status", "ext.radiator.1.1.bed", "ext.radiator.1.1.foot.0", "ext.radiator.1.1.foot.1", "ext.radiator.1.1.foot.2", "ext.radiator.1.1.foot.3", "ext.radiator.1.1.louver.0", "ext.radiator.1.1.louver.1", "ext.radiator.1.1.louver.2", "ext.radiator.1.1.louver.3", "ext.radiator.1.1.louver.4", "ext.radiator.1.1.louver.5", "ext.radiator.1.1.louver.6", "ext.radiator.1.1.louver.7", "ext.radiator.1.1.louver.8", "ext.radiator.1.1.louver.pivot.0", "ext.radiator.1.1.louver.pivot.1", "ext.radiator.1.1.louver.pivot.2", "ext.radiator.1.1.louver.pivot.3", "ext.radiator.1.1.louver.pivot.4", "ext.radiator.1.1.louver.pivot.5", "ext.radiator.1.1.louver.pivot.6", "ext.radiator.1.1.louver.pivot.7", "ext.radiator.1.1.louver.pivot.8", "ext.radiator.1.1.mount", "ext.radiator.1.1.rail.-1", "ext.radiator.1.1.rail.1", "ext.radiator.1.1.skirt", "ext.radiator.1.1.status", "ext.radiator.1.2.bed", "ext.radiator.1.2.foot.0", "ext.radiator.1.2.foot.1", "ext.radiator.1.2.foot.2", "ext.radiator.1.2.foot.3", "ext.radiator.1.2.louver.0", "ext.radiator.1.2.louver.1", "ext.radiator.1.2.louver.2", "ext.radiator.1.2.louver.3", "ext.radiator.1.2.louver.4", "ext.radiator.1.2.louver.5", "ext.radiator.1.2.louver.6", "ext.radiator.1.2.louver.7", "ext.radiator.1.2.louver.8", "ext.radiator.1.2.louver.pivot.0", "ext.radiator.1.2.louver.pivot.1", "ext.radiator.1.2.louver.pivot.2", "ext.radiator.1.2.louver.pivot.3", "ext.radiator.1.2.louver.pivot.4", "ext.radiator.1.2.louver.pivot.5", "ext.radiator.1.2.louver.pivot.6", "ext.radiator.1.2.louver.pivot.7", "ext.radiator.1.2.louver.pivot.8", "ext.radiator.1.2.mount", "ext.radiator.1.2.rail.-1", "ext.radiator.1.2.rail.1", "ext.radiator.1.2.skirt", "ext.radiator.1.2.status", "ext.radiator.1.3.bed", "ext.radiator.1.3.foot.0", "ext.radiator.1.3.foot.1", "ext.radiator.1.3.foot.2", "ext.radiator.1.3.foot.3", "ext.radiator.1.3.louver.0", "ext.radiator.1.3.louver.1", "ext.radiator.1.3.louver.2", "ext.radiator.1.3.louver.3", "ext.radiator.1.3.louver.4", "ext.radiator.1.3.louver.5", "ext.radiator.1.3.louver.6", "ext.radiator.1.3.louver.7", "ext.radiator.1.3.louver.8", "ext.radiator.1.3.louver.pivot.0", "ext.radiator.1.3.louver.pivot.1", "ext.radiator.1.3.louver.pivot.2", "ext.radiator.1.3.louver.pivot.3", "ext.radiator.1.3.louver.pivot.4", "ext.radiator.1.3.louver.pivot.5", "ext.radiator.1.3.louver.pivot.6", "ext.radiator.1.3.louver.pivot.7", "ext.radiator.1.3.louver.pivot.8", "ext.radiator.1.3.mount", "ext.radiator.1.3.rail.-1", "ext.radiator.1.3.rail.1", "ext.radiator.1.3.skirt", "ext.radiator.1.3.status"], "draft_objects": ["design.belly_service.-1.0.gearbox", "design.belly_service.-1.0.linkage", "design.belly_service.-1.0.shaft.0", "design.belly_service.-1.0.shaft.1", "design.belly_service.-1.0.shaft.2", "design.belly_service.-1.0.shaft.3", "design.belly_service.-1.0.shaft.4", "design.belly_service.-1.0.shaft.5", "design.belly_service.-1.0.shaft.6", "design.belly_service.-1.0.shaft.7", "design.belly_service.-1.0.shaft.8", "design.belly_service.-1.0.support", "design.belly_service.-1.1.gearbox", "design.belly_service.-1.1.linkage", "design.belly_service.-1.1.shaft.0", "design.belly_service.-1.1.shaft.1", "design.belly_service.-1.1.shaft.2", "design.belly_service.-1.1.shaft.3", "design.belly_service.-1.1.shaft.4", "design.belly_service.-1.1.shaft.5", "design.belly_service.-1.1.shaft.6", "design.belly_service.-1.1.shaft.7", "design.belly_service.-1.1.shaft.8", "design.belly_service.-1.1.support", "design.belly_service.-1.2.gearbox", "design.belly_service.-1.2.linkage", "design.belly_service.-1.2.shaft.0", "design.belly_service.-1.2.shaft.1", "design.belly_service.-1.2.shaft.2", "design.belly_service.-1.2.shaft.3", "design.belly_service.-1.2.shaft.4", "design.belly_service.-1.2.shaft.5", "design.belly_service.-1.2.shaft.6", "design.belly_service.-1.2.shaft.7", "design.belly_service.-1.2.shaft.8", "design.belly_service.-1.2.support", "design.belly_service.1.0.gearbox", "design.belly_service.1.0.linkage", "design.belly_service.1.0.shaft.0", "design.belly_service.1.0.shaft.1", "design.belly_service.1.0.shaft.2", "design.belly_service.1.0.shaft.3", "design.belly_service.1.0.shaft.4", "design.belly_service.1.0.shaft.5", "design.belly_service.1.0.shaft.6", "design.belly_service.1.0.shaft.7", "design.belly_service.1.0.shaft.8", "design.belly_service.1.0.support", "design.belly_service.1.1.gearbox", "design.belly_service.1.1.linkage", "design.belly_service.1.1.shaft.0", "design.belly_service.1.1.shaft.1", "design.belly_service.1.1.shaft.2", "design.belly_service.1.1.shaft.3", "design.belly_service.1.1.shaft.4", "design.belly_service.1.1.shaft.5", "design.belly_service.1.1.shaft.6", "design.belly_service.1.1.shaft.7", "design.belly_service.1.1.shaft.8", "design.belly_service.1.1.support", "design.belly_service.1.2.gearbox", "design.belly_service.1.2.linkage", "design.belly_service.1.2.shaft.0", "design.belly_service.1.2.shaft.1", "design.belly_service.1.2.shaft.2", "design.belly_service.1.2.shaft.3", "design.belly_service.1.2.shaft.4", "design.belly_service.1.2.shaft.5", "design.belly_service.1.2.shaft.6", "design.belly_service.1.2.shaft.7", "design.belly_service.1.2.shaft.8", "design.belly_service.1.2.support", "design.radiator.-1.0.gearbox", "design.radiator.-1.0.linkage", "design.radiator.-1.0.shaft.0", "design.radiator.-1.0.shaft.1", "design.radiator.-1.0.shaft.2", "design.radiator.-1.0.shaft.3", "design.radiator.-1.0.shaft.4", "design.radiator.-1.0.shaft.5", "design.radiator.-1.0.shaft.6", "design.radiator.-1.0.shaft.7", "design.radiator.-1.0.shaft.8", "design.radiator.-1.0.support", "design.radiator.-1.1.gearbox", "design.radiator.-1.1.linkage", "design.radiator.-1.1.shaft.0", "design.radiator.-1.1.shaft.1", "design.radiator.-1.1.shaft.2", "design.radiator.-1.1.shaft.3", "design.radiator.-1.1.shaft.4", "design.radiator.-1.1.shaft.5", "design.radiator.-1.1.shaft.6", "design.radiator.-1.1.shaft.7", "design.radiator.-1.1.shaft.8", "design.radiator.-1.1.support", "design.radiator.-1.2.gearbox", "design.radiator.-1.2.linkage", "design.radiator.-1.2.shaft.0", "design.radiator.-1.2.shaft.1", "design.radiator.-1.2.shaft.2", "design.radiator.-1.2.shaft.3", "design.radiator.-1.2.shaft.4", "design.radiator.-1.2.shaft.5", "design.radiator.-1.2.shaft.6", "design.radiator.-1.2.shaft.7", "design.radiator.-1.2.shaft.8", "design.radiator.-1.2.support", "design.radiator.-1.3.gearbox", "design.radiator.-1.3.linkage", "design.radiator.-1.3.shaft.0", "design.radiator.-1.3.shaft.1", "design.radiator.-1.3.shaft.2", "design.radiator.-1.3.shaft.3", "design.radiator.-1.3.shaft.4", "design.radiator.-1.3.shaft.5", "design.radiator.-1.3.shaft.6", "design.radiator.-1.3.shaft.7", "design.radiator.-1.3.shaft.8", "design.radiator.-1.3.support", "design.radiator.1.0.gearbox", "design.radiator.1.0.linkage", "design.radiator.1.0.shaft.0", "design.radiator.1.0.shaft.1", "design.radiator.1.0.shaft.2", "design.radiator.1.0.shaft.3", "design.radiator.1.0.shaft.4", "design.radiator.1.0.shaft.5", "design.radiator.1.0.shaft.6", "design.radiator.1.0.shaft.7", "design.radiator.1.0.shaft.8", "design.radiator.1.0.support", "design.radiator.1.1.gearbox", "design.radiator.1.1.linkage", "design.radiator.1.1.shaft.0", "design.radiator.1.1.shaft.1", "design.radiator.1.1.shaft.2", "design.radiator.1.1.shaft.3", "design.radiator.1.1.shaft.4", "design.radiator.1.1.shaft.5", "design.radiator.1.1.shaft.6", "design.radiator.1.1.shaft.7", "design.radiator.1.1.shaft.8", "design.radiator.1.1.support", "design.radiator.1.2.gearbox", "design.radiator.1.2.linkage", "design.radiator.1.2.shaft.0", "design.radiator.1.2.shaft.1", "design.radiator.1.2.shaft.2", "design.radiator.1.2.shaft.3", "design.radiator.1.2.shaft.4", "design.radiator.1.2.shaft.5", "design.radiator.1.2.shaft.6", "design.radiator.1.2.shaft.7", "design.radiator.1.2.shaft.8", "design.radiator.1.2.support", "design.radiator.1.3.gearbox", "design.radiator.1.3.linkage", "design.radiator.1.3.shaft.0", "design.radiator.1.3.shaft.1", "design.radiator.1.3.shaft.2", "design.radiator.1.3.shaft.3", "design.radiator.1.3.shaft.4", "design.radiator.1.3.shaft.5", "design.radiator.1.3.shaft.6", "design.radiator.1.3.shaft.7", "design.radiator.1.3.shaft.8", "design.radiator.1.3.support"], "anchors": {"ext.belly_service.-1.0.mount": {"location": [-210.71958923339844, -330.57196044921875, -111.35291290283203], "dimensions": [0.0, 0.0, 0.0], "parent": null, "local": [-210.71958923339844, -330.57196044921875, -111.35291290283203], "rotation": [-0.08180112391710281, 0.10332680493593216, 0.0], "bounds": [[-210.71958923339844, -330.57196044921875, -111.35291290283203], [-210.71958923339844, -330.57196044921875, -111.35291290283203]], "properties": {"asset_id": "ext.belly_service.-1.0.mount", "module": "ext_ventral"}, "matrix": [[0.9946665167808533, -0.008427810855209827, 0.10279814898967743, -210.71958923339844], [0.0, 0.9966561794281006, 0.08170992881059647, -330.57196044921875], [-0.10314304381608963, -0.0812741294503212, 0.9913405179977417, -111.35291290283203], [0.0, 0.0, 0.0, 1.0]]}, "ext.belly_service.-1.1.mount": {"location": [-390.631591796875, -246.46495056152344, -110.78144836425781], "dimensions": [0.0, 0.0, 0.0], "parent": null, "local": [-390.631591796875, -246.46495056152344, -110.78144836425781], "rotation": [-0.2108374536037445, 0.09240017831325531, 0.0], "bounds": [[-390.631591796875, -246.46495056152344, -110.78144836425781], [-390.631591796875, -246.46495056152344, -110.78144836425781]], "properties": {"asset_id": "ext.belly_service.-1.1.mount", "module": "ext_ventral"}, "matrix": [[0.9957341551780701, -0.01930990070104599, 0.09022555500268936, -390.631591796875], [0.0, 0.9778559803962708, 0.2092788815498352, -246.46495056152344], [-0.09226875007152557, -0.2083861231803894, 0.9736846089363098, -110.78144836425781], [0.0, 0.0, 0.0, 1.0]]}, "ext.belly_service.-1.2.mount": {"location": [-112.1280746459961, 231.35348510742188, -98.42191314697266], "dimensions": [0.0, 0.0, 0.0], "parent": null, "local": [-112.1280746459961, 231.35348510742188, -98.42191314697266], "rotation": [0.19458045065402985, 0.315043181180954, 0.0], "bounds": [[-112.1280746459961, 231.35348510742188, -98.42191314697266], [-112.1280746459961, 231.35348510742188, -98.42191314697266]], "properties": {"asset_id": "ext.belly_service.-1.2.mount", "module": "ext_ventral"}, "matrix": [[0.9507830142974854, 0.05991247668862343, 0.30401018261909485, -112.1280746459961], [0.0, 0.9811288714408875, -0.19335491955280304, 231.35348510742188], [-0.3098575174808502, 0.18383857607841492, 0.9328406453132629, -98.42191314697266], [0.0, 0.0, 0.0, 1.0]]}, "ext.belly_service.1.0.mount": {"location": [210.72021484375, -330.4907531738281, -111.85906219482422], "dimensions": [0.0, 0.0, 0.0], "parent": null, "local": [210.72021484375, -330.4907531738281, -111.85906219482422], "rotation": [-0.07016672939062119, -0.10332576930522919, 0.0], "bounds": [[210.72021484375, -330.4907531738281, -111.85906219482422], [210.72021484375, -330.4907531738281, -111.85906219482422]], "properties": {"asset_id": "ext.belly_service.1.0.mount", "module": "ext_ventral"}, "matrix": [[0.9946666359901428, 0.0072312005795538425, -0.10288821160793304, 210.72021484375], [0.0, 0.9975393414497375, 0.07010916620492935, -330.4907531738281], [0.10314201563596725, -0.06973525136709213, 0.992219090461731, -111.85906219482422], [0.0, 0.0, 0.0, 1.0]]}, "ext.belly_service.1.1.mount": {"location": [390.6315612792969, -246.46495056152344, -110.78143310546875], "dimensions": [0.0, 0.0, 0.0], "parent": null, "local": [390.6315612792969, -246.46495056152344, -110.78143310546875], "rotation": [-0.21083709597587585, -0.0923997089266777, 0.0], "bounds": [[390.6315612792969, -246.46495056152344, -110.78143310546875], [390.6315612792969, -246.46495056152344, -110.78143310546875]], "properties": {"asset_id": "ext.belly_service.1.1.mount", "module": "ext_ventral"}, "matrix": [[0.9957341551780701, 0.019309770315885544, -0.09022510051727295, 390.6315612792969], [0.0, 0.9778560996055603, 0.20927853882312775, -246.46495056152344], [0.09226828813552856, -0.20838579535484314, 0.9736847281455994, -110.78143310546875], [0.0, 0.0, 0.0, 1.0]]}, "ext.belly_service.1.2.mount": {"location": [112.1280746459961, 231.35348510742188, -98.42180633544922], "dimensions": [0.0, 0.0, 0.0], "parent": null, "local": [112.1280746459961, 231.35348510742188, -98.42180633544922], "rotation": [0.19457994401454926, -0.31504398584365845, 0.0], "bounds": [[112.1280746459961, 231.35348510742188, -98.42180633544922], [112.1280746459961, 231.35348510742188, -98.42180633544922]], "properties": {"asset_id": "ext.belly_service.1.2.mount", "module": "ext_ventral"}, "matrix": [[0.9507827758789062, -0.05991247296333313, -0.30401095747947693, 112.1280746459961], [0.0, 0.981128990650177, -0.19335442781448364, 231.35348510742188], [0.3098582923412323, 0.18383805453777313, 0.9328405261039734, -98.42180633544922], [0.0, 0.0, 0.0, 1.0]]}, "ext.radiator.-1.0.mount": {"location": [-301.4206237792969, -332.2475280761719, 173.64097595214844], "dimensions": [0.0, 0.0, 0.0], "parent": null, "local": [-301.4206237792969, -332.2475280761719, 173.64097595214844], "rotation": [0.3268638849258423, -0.21596860885620117, 0.0], "bounds": [[-301.4206237792969, -332.2475280761719, 173.64097595214844], [-301.4206237792969, -332.2475280761719, 173.64097595214844]], "properties": {"asset_id": "ext.radiator.-1.0.mount", "module": "ext_services"}, "matrix": [[0.9767692685127258, -0.06880423426628113, -0.20294763147830963, -301.4206237792969], [0.0, 0.9470539093017578, -0.32107454538345337, -332.2475280761719], [0.21429362893104553, 0.31361573934555054, 0.9250531792640686, 173.64097595214844], [0.0, 0.0, 0.0, 1.0]]}, "ext.radiator.-1.1.mount": {"location": [-409.3643798828125, -278.5111083984375, 180.5673065185547], "dimensions": [0.0, 0.0, 0.0], "parent": null, "local": [-409.3643798828125, -278.5111083984375, 180.5673065185547], "rotation": [0.5254299640655518, 0.10515573620796204, 0.0], "bounds": [[-409.3643798828125, -278.5111083984375, 180.5673065185547], [-409.3643798828125, -278.5111083984375, 180.5673065185547]], "properties": {"asset_id": "ext.radiator.-1.1.mount", "module": "ext_services"}, "matrix": [[0.9944761991500854, 0.052647389471530914, 0.09080354124307632, -409.3643798828125], [0.0, 0.8651083707809448, -0.5015850067138672, -278.5111083984375], [-0.10496204346418381, 0.4988143742084503, 0.8603296875953674, 180.5673065185547], [0.0, 0.0, 0.0, 1.0]]}, "ext.radiator.-1.2.mount": {"location": [-132.94175720214844, 207.43186950683594, 166.97616577148438], "dimensions": [0.0, 0.0, 0.0], "parent": null, "local": [-132.94175720214844, 207.43186950683594, 166.97616577148438], "rotation": [-0.3548078238964081, -0.4647133946418762, 0.0], "bounds": [[-132.94175720214844, 207.43186950683594, 166.97616577148438], [-132.94175720214844, 207.43186950683594, 166.97616577148438]], "properties": {"asset_id": "ext.radiator.-1.2.mount", "module": "ext_services"}, "matrix": [[0.8939500451087952, 0.15569762885570526, -0.4202517867088318, -132.94175720214844], [0.0, 0.9377132654190063, 0.3474101722240448, 207.43186950683594], [0.4481666088104248, -0.31056734919548035, 0.8382688164710999, 166.97616577148438], [0.0, 0.0, 0.0, 1.0]]}, "ext.radiator.-1.3.mount": {"location": [-481.5934143066406, -442.9988708496094, 88.99104309082031], "dimensions": [0.0, 0.0, 0.0], "parent": null, "local": [-481.5934143066406, -442.9988708496094, 88.99104309082031], "rotation": [0.4427333176136017, -0.2546645998954773, 0.0], "bounds": [[-481.5934143066406, -442.9988708496094, 88.99104309082031], [-481.5934143066406, -442.9988708496094, 88.99104309082031]], "properties": {"asset_id": "ext.radiator.-1.3.mount", "module": "ext_services"}, "matrix": [[0.9677478671073914, -0.10792561620473862, -0.22763165831565857, -481.5934143066406], [0.0, 0.9035840630531311, -0.4284108579158783, -442.9988708496094], [0.2519208490848541, 0.4145936667919159, 0.8744415044784546, 88.99104309082031], [0.0, 0.0, 0.0, 1.0]]}, "ext.radiator.1.0.mount": {"location": [301.4270324707031, -332.1575622558594, 174.1701202392578], "dimensions": [0.0, 0.0, 0.0], "parent": null, "local": [301.4270324707031, -332.1575622558594, 174.1701202392578], "rotation": [0.31332433223724365, 0.2159692347049713, 0.0], "bounds": [[301.4270324707031, -332.1575622558594, 174.1701202392578], [301.4270324707031, -332.1575622558594, 174.1701202392578]], "properties": {"asset_id": "ext.radiator.1.0.mount", "module": "ext_services"}, "matrix": [[0.9767691493034363, 0.06605038046836853, 0.20386116206645966, 301.4270324707031], [0.0, 0.9513142108917236, -0.30822283029556274, -332.1575622558594], [-0.21429425477981567, 0.30106255412101746, 0.929214358329773, 174.1701202392578], [0.0, 0.0, 0.0, 1.0]]}, "ext.radiator.1.1.mount": {"location": [409.3643798828125, -278.5111083984375, 180.56732177734375], "dimensions": [0.0, 0.0, 0.0], "parent": null, "local": [409.3643798828125, -278.5111083984375, 180.56732177734375], "rotation": [0.5254310369491577, -0.10515501350164413, 0.0], "bounds": [[409.3643798828125, -278.5111083984375, 180.56732177734375], [409.3643798828125, -278.5111083984375, 180.56732177734375]], "properties": {"asset_id": "ext.radiator.1.1.mount", "module": "ext_services"}, "matrix": [[0.994476318359375, -0.052647124975919724, -0.090802863240242, 409.3643798828125], [0.0, 0.8651078343391418, -0.5015859603881836, -278.5111083984375], [0.1049613282084465, 0.4988153278827667, 0.8603292107582092, 180.56732177734375], [0.0, 0.0, 0.0, 1.0]]}, "ext.radiator.1.2.mount": {"location": [132.94178771972656, 207.43186950683594, 166.97613525390625], "dimensions": [0.0, 0.0, 0.0], "parent": null, "local": [132.94178771972656, 207.43186950683594, 166.97613525390625], "rotation": [-0.35480770468711853, 0.46471863985061646, 0.0], "bounds": [[132.94178771972656, 207.43186950683594, 166.97613525390625], [132.94178771972656, 207.43186950683594, 166.97613525390625]], "properties": {"asset_id": "ext.radiator.1.2.mount", "module": "ext_services"}, "matrix": [[0.8939477205276489, -0.1556992083787918, 0.42025619745254517, 132.94178771972656], [0.0, 0.9377133250236511, 0.34741005301475525, 207.43186950683594], [-0.4481712877750397, -0.31056642532348633, 0.8382666707038879, 166.97613525390625], [0.0, 0.0, 0.0, 1.0]]}, "ext.radiator.1.3.mount": {"location": [481.5934143066406, -442.9988708496094, 88.99107360839844], "dimensions": [0.0, 0.0, 0.0], "parent": null, "local": [481.5934143066406, -442.9988708496094, 88.99107360839844], "rotation": [0.4427313804626465, 0.2546656131744385, 0.0], "bounds": [[481.5934143066406, -442.9988708496094, 88.99107360839844], [481.5934143066406, -442.9988708496094, 88.99107360839844]], "properties": {"asset_id": "ext.radiator.1.3.mount", "module": "ext_services"}, "matrix": [[0.9677475690841675, 0.10792560130357742, 0.22763274610042572, 481.5934143066406], [0.0, 0.903584897518158, -0.4284090995788574, -442.9988708496094], [-0.2519218325614929, 0.41459187865257263, 0.8744421005249023, 88.99107360839844], [0.0, 0.0, 0.0, 1.0]]}}, "owner_thread": null, "status": "awaiting_user_design_review_not_dispatched", "mount_tolerance_m": 0.02, "assembly_transform": "identity; retain source world matrices and local inherited scale"}];const labels={"stern": "宽端舰尾 · 主视角", "bow": "尖端舰首 · +Y", "side": "侧面 · 舰尾排气", "top": "俯视 · 1800 × 2610 m", "laser": "大激光炮 · 装船外观", "laser_mechanism": "大激光炮 · 去壳机械视图", "laser_inside": "大激光炮 · 下方接口", "turret": "炮塔 · 轴承与回位筒", "drive": "推进器 · 联动环与执行器", "radiator": "背部 · 百叶联动机构", "service": "腹部 · 检修组件", "portal": "保留原位 · 40 × 24 m入口", "modules": "四类模块分区 · 颜色仅作说明"};const $=id=>document.getElementById(id);let current=modules[0],projection={
+  "stern": {
+    "L": [
+      0.35760316252708435,
+      0.4066067337989807,
+      2807.992919921875
+    ],
+    "T1": [
+      0.29800939559936523,
+      0.6060599684715271,
+      3498.4736328125
+    ],
+    "T2": [
+      0.6169225573539734,
+      0.4759586453437805,
+      2808.28466796875
+    ],
+    "P1": [
+      0.2937319576740265,
+      0.400153249502182,
+      3172.227294921875
+    ],
+    "P2": [
+      0.4751043915748596,
+      0.3261619806289673,
+      2779.702880859375
+    ],
+    "S": [
+      0.5293391942977905,
+      0.4958643913269043,
+      2985.86669921875
+    ],
+    "ENTRY": [
+      0.40904900431632996,
+      0.3635282516479492,
+      2761.986328125
+    ],
+    "BOW": [
+      0.6756847500801086,
+      0.6206458210945129,
+      4110.57275390625
+    ],
+    "STERN": [
+      0.34835660457611084,
+      0.37287506461143494,
+      2796.146484375
+    ]
+  },
+  "bow": {
+    "L": [
+      0.3427296280860901,
+      0.6249396800994873,
+      3914.540771484375
+    ],
+    "T1": [
+      0.6020560264587402,
+      0.6736612915992737,
+      3804.153076171875
+    ],
+    "T2": [
+      0.2832290530204773,
+      0.5459753274917603,
+      3111.298095703125
+    ],
+    "P1": [
+      0.4602198004722595,
+      0.5773822069168091,
+      4062.693603515625
+    ],
+    "P2": [
+      0.27889642119407654,
+      0.5047645568847656,
+      3668.65283203125
+    ],
+    "S": [
+      0.36339065432548523,
+      0.5707523226737976,
+      3319.124267578125
+    ],
+    "ENTRY": [
+      0.3035045862197876,
+      0.5729568600654602,
+      3818.540283203125
+    ],
+    "BOW": [
+      0.6609707474708557,
+      0.3619980812072754,
+      2658.1025390625
+    ],
+    "STERN": [
+      0.3334784507751465,
+      0.6049813032150269,
+      3976.58837890625
+    ]
+  },
+  "side": {
+    "L": [
+      0.23674549162387848,
+      0.565756618976593,
+      2055.45947265625
+    ],
+    "T1": [
+      0.3888152241706848,
+      0.5711938738822937,
+      2801.32373046875
+    ],
+    "T2": [
+      0.49083980917930603,
+      0.6927185654640198,
+      1583.3448486328125
+    ],
+    "P1": [
+      0.26226502656936646,
+      0.44442281126976013,
+      2404.003173828125
+    ],
+    "P2": [
+      0.3202884793281555,
+      0.5135363936424255,
+      1711.313720703125
+    ],
+    "S": [
+      0.4564823806285858,
+      0.6460278630256653,
+      1894.5877685546875
+    ],
+    "ENTRY": [
+      0.2636618912220001,
+      0.5439729690551758,
+      1876.4046630859375
+    ],
+    "BOW": [
+      0.8835994005203247,
+      0.49523743987083435,
+      2398.43701171875
+    ],
+    "STERN": [
+      0.21794158220291138,
+      0.5316454768180847,
+      2033.5379638671875
+    ]
+  },
+  "top": {
+    "L": [
+      0.5,
+      0.12227603048086166,
+      3335.0
+    ],
+    "T1": [
+      0.28542372584342957,
+      0.3837772309780121,
+      3192.0
+    ],
+    "T2": [
+      0.714576244354248,
+      0.3837772309780121,
+      3192.0
+    ],
+    "P1": [
+      0.37796610593795776,
+      0.19249394536018372,
+      3490.0
+    ],
+    "P2": [
+      0.6220338940620422,
+      0.19249394536018372,
+      3490.0
+    ],
+    "S": [
+      0.6016949415206909,
+      0.3740920126438141,
+      3220.0
+    ],
+    "ENTRY": [
+      0.5610169768333435,
+      0.13825665414333344,
+      3406.0
+    ],
+    "BOW": [
+      0.5,
+      0.9552057981491089,
+      3400.0
+    ],
+    "STERN": [
+      0.5,
+      0.09806295484304428,
+      3400.0
+    ]
+  },
+  "laser": {
+    "L": [
+      0.3825502097606659,
+      0.49767178297042847,
+      399.1964111328125
+    ],
+    "T1": [
+      -0.06684240698814392,
+      2.0346953868865967,
+      1117.8193359375
+    ],
+    "T2": [
+      2.5695548057556152,
+      1.054908037185669,
+      389.0078125
+    ],
+    "P1": [
+      -0.13384568691253662,
+      0.3728538751602173,
+      766.676025390625
+    ],
+    "P2": [
+      1.3655272722244263,
+      -0.18437126278877258,
+      352.18603515625
+    ],
+    "S": [
+      1.8439170122146606,
+      1.1934738159179688,
+      575.2350463867188
+    ],
+    "ENTRY": [
+      0.8104872107505798,
+      0.14009149372577667,
+      344.070068359375
+    ],
+    "BOW": [
+      3.149857997894287,
+      1.9905381202697754,
+      1702.699462890625
+    ],
+    "STERN": [
+      0.30210521817207336,
+      0.21749424934387207,
+      383.82684326171875
+    ]
+  },
+  "turret": {
+    "L": [
+      3.1521799564361572,
+      -0.06699318438768387,
+      433.8647155761719
+    ],
+    "T1": [
+      0.4682818651199341,
+      0.5249308943748474,
+      370.6103210449219
+    ],
+    "T2": [
+      3.5523815155029297,
+      2.0414602756500244,
+      1132.44091796875
+    ],
+    "P1": [
+      1.9685773849487305,
+      -0.953848123550415,
+      379.2207336425781
+    ],
+    "P2": [
+      3.722567558288574,
+      -0.09136702865362167,
+      812.4893188476562
+    ],
+    "S": [
+      2.783451795578003,
+      1.4965083599090576,
+      929.2921752929688
+    ],
+    "ENTRY": [
+      3.52089786529541,
+      -0.10619435459375381,
+      593.215087890625
+    ],
+    "BOW": [
+      -0.4848182797431946,
+      2.031726598739624,
+      1652.07177734375
+    ],
+    "STERN": [
+      3.257906675338745,
+      -0.41097670793533325,
+      424.97686767578125
+    ]
+  },
+  "drive": {
+    "L": [
+      -0.47006484866142273,
+      0.9179004430770874,
+      647.4326782226562
+    ],
+    "T1": [
+      -0.7566817402839661,
+      0.4241594076156616,
+      1472.3458251953125
+    ],
+    "T2": [
+      1.6096166372299194,
+      1.4194475412368774,
+      679.128173828125
+    ],
+    "P1": [
+      -0.9022104144096375,
+      -0.015731321647763252,
+      923.8945922851562
+    ],
+    "P2": [
+      0.44355183839797974,
+      0.5503092408180237,
+      472.7755432128906
+    ],
+    "S": [
+      0.9539967179298401,
+      1.0810084342956543,
+      864.3820190429688
+    ],
+    "ENTRY": [
+      -0.07883621007204056,
+      0.7909671664237976,
+      534.3961791992188
+    ],
+    "BOW": [
+      2.38555645942688,
+      -0.823442280292511,
+      1839.1385498046875
+    ],
+    "STERN": [
+      -0.5530771017074585,
+      0.7431350946426392,
+      590.6183471679688
+    ]
+  },
+  "radiator": {
+    "L": [
+      -3.20143723487854,
+      -1.8499799966812134,
+      167.63406372070312
+    ],
+    "T1": [
+      -4.527050971984863,
+      4.371333599090576,
+      664.1015625
+    ],
+    "T2": [
+      2.32635760307312,
+      -0.4033609926700592,
+      121.32730102539062
+    ],
+    "P1": [
+      -4.586091995239258,
+      -0.8157830834388733,
+      513.6390991210938
+    ],
+    "P2": [
+      -0.6884188652038574,
+      -3.5312490463256836,
+      204.95230102539062
+    ],
+    "S": [
+      0.4458656311035156,
+      0.5517067313194275,
+      271.1634216308594
+    ],
+    "ENTRY": [
+      -2.098618745803833,
+      -2.852407455444336,
+      158.32122802734375
+    ],
+    "BOW": [
+      3.49092435836792,
+      6.720588207244873,
+      1237.7109375
+    ],
+    "STERN": [
+      -3.395982265472412,
+      -2.5670881271362305,
+      181.91265869140625
+    ]
+  },
+  "service": {
+    "L": [
+      -2.3440070152282715,
+      3.1708719730377197,
+      90.15364074707031
+    ],
+    "T1": [
+      -3.4388413429260254,
+      0.13069075345993042,
+      829.890625
+    ],
+    "T2": [
+      2.539238691329956,
+      3.8652241230010986,
+      219.6086883544922
+    ],
+    "P1": [
+      -3.5353055000305176,
+      0.48019838333129883,
+      266.54412841796875
+    ],
+    "P2": [
+      -0.13544961810112,
+      2.6041033267974854,
+      -80.53564453125
+    ],
+    "S": [
+      0.8966495990753174,
+      2.7721309661865234,
+      350.67205810546875
+    ],
+    "ENTRY": [
+      -1.3782858848571777,
+      3.088496446609497,
+      -16.997055053710938
+    ],
+    "BOW": [
+      3.6893887519836426,
+      -4.100757122039795,
+      1168.0338134765625
+    ],
+    "STERN": [
+      -2.5193965435028076,
+      2.9278697967529297,
+      19.4444580078125
+    ]
+  },
+  "portal": {
+    "L": [
+      -0.745253324508667,
+      1.171055793762207,
+      181.87493896484375
+    ],
+    "T1": [
+      -3.429295301437378,
+      3.6406993865966797,
+      877.14697265625
+    ],
+    "T2": [
+      4.471353530883789,
+      2.952195405960083,
+      437.7449645996094
+    ],
+    "P1": [
+      -2.6518630981445312,
+      0.12009259313344955,
+      465.91986083984375
+    ],
+    "P2": [
+      1.8413970470428467,
+      -0.27147361636161804,
+      216.02297973632812
+    ],
+    "S": [
+      2.3463213443756104,
+      2.841219186782837,
+      539.3943481445312
+    ],
+    "ENTRY": [
+      0.4554457664489746,
+      0.45370543003082275,
+      161.40846252441406
+    ],
+    "BOW": [
+      3.288090705871582,
+      3.049612283706665,
+      1781.1533203125
+    ],
+    "STERN": [
+      -0.8625016212463379,
+      0.48785415291786194,
+      146.24334716796875
+    ]
+  },
+  "laser_inside": {
+    "L": [
+      0.6002264618873596,
+      0.6699885129928589,
+      363.1285400390625
+    ],
+    "T1": [
+      -1.5555158853530884,
+      1.0966660976409912,
+      466.4747619628906
+    ],
+    "T2": [
+      1.090667963027954,
+      0.1609407365322113,
+      1174.46337890625
+    ],
+    "P1": [
+      -0.37582483887672424,
+      0.24899742007255554,
+      219.7164306640625
+    ],
+    "P2": [
+      1.129113793373108,
+      -0.2831687033176422,
+      622.3639526367188
+    ],
+    "S": [
+      0.42547276616096497,
+      0.3292330801486969,
+      963.6823120117188
+    ],
+    "ENTRY": [
+      0.9255769848823547,
+      0.25570613145828247,
+      464.9834899902344
+    ],
+    "BOW": [
+      -2.0519192218780518,
+      -1.2805148363113403,
+      1645.20068359375
+    ],
+    "STERN": [
+      0.6773236989974976,
+      0.49287959933280945,
+      303.4149169921875
+    ]
+  }
+};function zoom(src){$('zoomDialog').querySelector('img').src=src;$('zoomDialog').showModal()}
+function button(text,fn,host){let b=document.createElement('button');b.textContent=text;b.onclick=()=>{[...host.children].forEach(x=>x.classList.remove('active'));b.classList.add('active');fn()};host.appendChild(b);return b}
+function selectHero(n){$('hero').src='../renders/preview/r2/'+n+'.png';$('heroCaption').textContent=labels[n];let pts=projection[n==='modules'?'stern':n]||{};let wanted=n==='modules'?['L','T1','T2','P1','P2','S']:n==='top'?['BOW','STERN','ENTRY']:['BOW','ENTRY'];$('callouts').innerHTML=wanted.filter(k=>pts[k]).map(k=>{let [x,y]=pts[k];x*=1500;y=(1-y)*1050;return `<circle cx="${x}" cy="${y}" r="8" fill="#fff"/><path d="M${x} ${y}l25 -45h110" fill="none" stroke="#fff" stroke-width="2"/><text x="${x+28}" y="${y-51}" fill="white" font-size="22" style="paint-order:stroke;stroke:#151725;stroke-width:5">${k==='BOW'?'+Y 舰首':k==='STERN'?'−Y 舰尾':k==='ENTRY'?'入口原位':k}</text>`}).join('')}
+['stern','modules','bow','top'].forEach((n,i)=>{let b=button(labels[n],()=>selectHero(n),$('heroTabs'));if(i===0)b.classList.add('active')});
+function view(n){$('detailImage').src='../renders/preview/r2/'+n+'.png';$('detailCaption').textContent=labels[n]}
+function select(m){current=m;$('moduleTitle').textContent=m.id+' / '+m.title;$('moduleTitle').style.color=m.color;$('moduleText').textContent=m.text;$('rangeText').textContent=m.motion;$('moduleLimits').textContent=m.limits;$('detailViews').innerHTML='';m.views.forEach((n,i)=>{let b=button(labels[n],()=>view(n),$('detailViews'));if(i===0)b.classList.add('active')});view(m.view);$('motion').value=0;draw()}
+modules.forEach((m,i)=>{let b=button(m.id+' '+m.title,()=>select(m),$('moduleTabs'));if(!i)b.classList.add('active')});
+function draw(){let t=+$('motion').value/100,c=current.color,s='';if(current.id==='L'){let d=60*t;s=`<path d="M65 120H345" stroke="#777f96" stroke-width="10"/><rect x="${70+d}" y="55" width="160" height="45" rx="8" fill="${c}"/><circle cx="${70+d}" cy="77" r="30" fill="#dc6a67"/><path d="M245 35h70l-12 -7m12 7l-12 7" stroke="white" fill="none"/><text x="247" y="24" fill="white" font-size="13">+Y 后坐</text>`;$('motionLabel').textContent=(12*t).toFixed(1)+' m / 提议行程12 m'}else if(current.id==='T'){let a=25*t;s=`<rect x="90" y="108" width="125" height="25" rx="4" fill="#5a6074"/><circle cx="140" cy="100" r="34" fill="${c}"/><g transform="rotate(${-a} 140 100)"><rect x="137" y="89" width="190" height="22" rx="4" fill="#cdd4dd"/></g><path d="M335 98Q329 60 305 30" stroke="${c}" fill="none" stroke-dasharray="4 4"/>`;$('motionLabel').textContent=(25*t).toFixed(1)+'° 上抬 / 局部X负角'}else if(current.id==='P'){let a=8*t;s=`<path d="M150 48H325V124H150" fill="none" stroke="#929eb0" stroke-width="12"/><g transform="rotate(${a} 150 48)"><path d="M150 48H50" stroke="${c}" stroke-width="9"/></g><g transform="rotate(${-a} 150 124)"><path d="M150 124H50" stroke="${c}" stroke-width="9"/></g><path d="M130 86H35l13 -8m-13 8l13 8" fill="none" stroke="#fff"/><text x="200" y="157" fill="white" font-size="13">−Y 排气方向保持</text>`;$('motionLabel').textContent=(8*t).toFixed(1)+'° 喷口片外张'}else{let a=25*t;for(let i=0;i<6;i++)s+=`<g transform="translate(${70+i*48},80) rotate(${-a})"><rect x="-20" y="-5" width="40" height="10" fill="${c}"/><circle r="3" fill="white"/></g>`;s+='<path d="M45 118H357" stroke="#6e7c92" stroke-width="7"/>';$('motionLabel').textContent=(25*t).toFixed(1)+'° / 相对静止角向外'}$('mechanism').innerHTML=s}
+$('motion').oninput=draw;$('compare').oninput=e=>{let v=e.target.value;document.querySelector('.after').style.clipPath=`inset(0 0 0 ${v}%)`;document.querySelector('.bar').style.left=v+'%'};select(modules[0]);selectHero('stern');</script></html>

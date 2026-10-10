@@ -1,0 +1,29 @@
+{
+  "old_fraction": [
+    "1",
+    "2"
+  ],
+  "new_recovered": [
+    "1",
+    "2"
+  ],
+  "expected": {
+    "table": [
+      {
+        "key": "A"
+      },
+      {
+        "key": "B"
+      }
+    ]
+  },
+  "omitted": {
+    "table": [
+      {
+        "key": "A"
+      }
+    ]
+  },
+  "omitted_digest": "1d84719a3bfca7718e93fb841c342889318e22eaafc15d98eb678adf51bac126",
+  "rejected_by_independent_expectation": true
+}

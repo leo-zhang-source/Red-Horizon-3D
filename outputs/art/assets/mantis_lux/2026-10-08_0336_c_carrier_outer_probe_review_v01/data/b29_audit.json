@@ -1,0 +1,56 @@
+{
+  "b29_fixed_sha256": "249bc720f66b3f03caa4df197cc21c0d5d35eb70a1417f2b05643e9e0e16107f",
+  "files_checked": 32,
+  "files_matching": 32,
+  "hash_failures": [],
+  "scene_snapshot_exact": true,
+  "shoe": {
+    "vertices": 200,
+    "triangles": 396,
+    "lower_ids_exact": true,
+    "upper_ids_exact": true,
+    "wall_ids_exact": true,
+    "lower_vertex_ids_exact": true,
+    "upper_vertex_ids_exact": true,
+    "lower_upper_vertex_disjoint": true,
+    "wall_vertices_only_lower_or_upper": true,
+    "lower_perimeter_count": 34,
+    "upper_perimeter_count": 34,
+    "lower_max_edge_incidence": 2,
+    "upper_max_edge_incidence": 2,
+    "same_xy_unique_pairs": 100,
+    "vertex_thickness_range": [
+      0.7949981689453125,
+      5.355987548828125
+    ],
+    "protected_upper_records_exact": true,
+    "lower_faces_match_B28_xyz": true,
+    "lower_footprint_area": 123.62865640651762,
+    "upper_footprint_area": 123.62865640651762,
+    "upper_lower_footprint_symdiff": 0.0,
+    "lower_projected_overlap_area": 0.0,
+    "upper_projected_overlap_area": 0.0,
+    "thickness_intersection_count": 164,
+    "thickness_overlap_area": 123.62865640651762,
+    "full_vertical_thickness_range": [
+      0.7949981689453125,
+      5.355987548828125
+    ]
+  },
+  "brace_upper_interface": {
+    "overlay_pair_count": 289,
+    "brace_triangle_count": 16,
+    "overlay_sum_area": 123.62865640651765,
+    "overlay_union_area": 123.62865640651762,
+    "overlay_overlap_area": 2.842170943040401e-14,
+    "top_uncovered_area": 0.0,
+    "gap_range": [
+      0.0049896240234375,
+      4.6280059814453125
+    ],
+    "contact_within_0_02_area": 70.85023089889658,
+    "free_gap_over_0_02_area": 52.77842550762104,
+    "contact_top_triangle_count": 131
+  },
+  "scope": "B29 frozen extraction arithmetic only; no C Blender reopen, model edit or future shoe acceptance"
+}

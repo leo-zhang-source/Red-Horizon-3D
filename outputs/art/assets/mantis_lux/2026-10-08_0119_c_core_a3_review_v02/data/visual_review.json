@@ -1,0 +1,16 @@
+{
+  "role": "C_independent_targeted_visual_review",
+  "candidate_sha256": "b4b473cdc57e095215036993e393cd2d931fd327f5364a2f587c30ccee2115b0",
+  "handoff_sha256": "6c708e834dac5f10961e0bbef0d429ae77cbabf655b6c7d327b894a82157c64f",
+  "views_seen": ["core_low_sample_front", "core_top", "inner_landing", "outer_foot", "sample_side", "section_x6"],
+  "comparisons_seen": ["a1 outer_foot", "a1 sample_side", "a1 inner_landing", "a1 core_low_sample_front", "v10 energy_core_proposal"],
+  "result": "failed_visual_partial_improvement",
+  "improvement": "wide purple shoe reduces narrow black post appearance",
+  "remaining_visual_failures": ["bronze toe still reads elevated over shoe", "striped triangular shadows and fragmented facets on purple base", "local side view still reads raised bridge"],
+  "author_hard_failures_not_remeasured_by_C": ["carriers 16 and 6 nonmanifold edges", "7602 bottom samples: 44 missing hits, maximum gap 1.13385 m", "36 of 150 local emission rays blocked"],
+  "section_x6_limit": "camera near plane at world X=6, unfilled black cut is not exterior material or hole evidence",
+  "blender_run_by_C": false,
+  "first_piece_accepted": false,
+  "whole_core_accepted": false,
+  "user_acceptance": "pending"
+}

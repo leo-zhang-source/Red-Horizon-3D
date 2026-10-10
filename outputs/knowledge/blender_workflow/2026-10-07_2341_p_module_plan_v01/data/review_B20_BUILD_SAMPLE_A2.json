@@ -1,0 +1,44 @@
+{
+  "task_id": "B20_BUILD_SAMPLE_A2",
+  "registration_sha256": "7090ac799c29afb61d166c6fa0170cf8ca422747d0983f99f898dcc56349a85d",
+  "scope_review": "accepted_for_bounded_execution",
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_0012_surface_contact_sample_v20",
+  "module_ids": [
+    "B14.shield.inner.1",
+    "B14.shield.root.1",
+    "ext.rcs.-1.0.body",
+    "ext.rcs.-1.0.flange",
+    "ext.rcs.-1.0.mount",
+    "ext.rcs.-1.0.nozzle",
+    "ext.rcs.-1.0.throat",
+    "ext.rcs.-1.1.body",
+    "ext.rcs.-1.1.flange",
+    "ext.rcs.-1.1.mount",
+    "ext.rcs.-1.1.nozzle",
+    "ext.rcs.-1.1.throat",
+    "ext.rcs.1.0.body",
+    "ext.rcs.1.0.flange",
+    "ext.rcs.1.0.mount",
+    "ext.rcs.1.0.nozzle",
+    "ext.rcs.1.0.throat",
+    "ext.rcs.1.1.body",
+    "ext.rcs.1.1.flange",
+    "ext.rcs.1.1.mount",
+    "ext.rcs.1.1.nozzle",
+    "ext.rcs.1.1.throat",
+    "ext.repair_skin.lower",
+    "ext.repair_skin.upper"
+  ],
+  "reviewed_scripts": [
+    "build_sample.py",
+    "scene_records.py"
+  ],
+  "findings": [
+    "P read full prior scripts and exact a2 diff: library list copied to prevent in-place replacement of string IDs with Object references.",
+    "Fresh a2 snapshot/candidate/build metadata paths, unchanged model method/24-ID scope and non-target invariants.",
+    "Failed a1 preserved; no model saved on failed restore. Actual restoration/topology/contact and C visual still pending."
+  ],
+  "model_execution": "by B only, not executed by P",
+  "guard_preflight": "passed",
+  "registered_at": "2026-10-08T07:41:55.982857+00:00"
+}

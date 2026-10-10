@@ -1,0 +1,18 @@
+{
+  "assignment": "P38_CORE06_MODULE",
+  "candidate": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/workfiles/carrier06_correction1.blend",
+  "candidate_sha256": "5d8cf2eb4ac3872e927a6e2437762a8efe3032258555d078fde61650aeda34a0",
+  "payload_sha256": "de645b19948eff541bff08e39e955f674f816359023d9d567db4fe4de74b218b",
+  "changed_objects": [
+    "B16.core.contact.carrier.06"
+  ],
+  "non_target_object_count": 1942,
+  "scene_materials_worlds_preserved": true,
+  "initial_attempt_used": 1,
+  "local_corrections_used": 1,
+  "blender": "5.2.1 LTS",
+  "executable": "/Applications/Blender.app/Contents/MacOS/Blender",
+  "elapsed_seconds": 0.7197982500074431,
+  "peak_rss_bytes_macos": 373538816,
+  "status": "built_pending_reopen_visual_and_independent_review"
+}

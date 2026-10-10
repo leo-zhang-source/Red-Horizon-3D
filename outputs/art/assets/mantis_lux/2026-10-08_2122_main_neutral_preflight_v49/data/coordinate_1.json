@@ -1,0 +1,6417 @@
+{
+  "object": "B14.laser.trunnion.1",
+  "correspondence": "same ID, same vertex count, exact same ordered triangles",
+  "translation": [
+    0,
+    -16,
+    -14
+  ],
+  "vertex_count": 256,
+  "tested_vertices": 256,
+  "maximum_exact": "1/131072",
+  "bound_exact": "1/10000",
+  "rows": [
+    {
+      "vertex": 0,
+      "reference_world": [
+        33.0,
+        -726.0,
+        130.0
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-742",
+        "116"
+      ],
+      "actual_world": [
+        33.0,
+        -742.0,
+        116.0
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 1,
+      "reference_world": [
+        33.0,
+        -726.0481567382812,
+        130.9801788330078
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12157717/16384",
+        "7666413/65536"
+      ],
+      "actual_world": [
+        33.0,
+        -742.0481567382812,
+        116.98017883300781
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 2,
+      "reference_world": [
+        33.0,
+        -726.192138671875,
+        131.95089721679688
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-3040019/4096",
+        "3865015/32768"
+      ],
+      "actual_world": [
+        33.0,
+        -742.192138671875,
+        117.95089721679688
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 3,
+      "reference_world": [
+        33.0,
+        -726.4306030273438,
+        132.90284729003906
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12163983/16384",
+        "7792417/65536"
+      ],
+      "actual_world": [
+        33.0,
+        -742.4306030273438,
+        118.90284729003906
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 4,
+      "reference_world": [
+        33.0,
+        -726.76123046875,
+        133.8268280029297
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-1521175/2048",
+        "7852971/65536"
+      ],
+      "actual_world": [
+        33.0,
+        -742.76123046875,
+        119.82682800292969
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 5,
+      "reference_world": [
+        33.0,
+        -727.1807861328125,
+        134.71397399902344
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-6088137/8192",
+        "7911111/65536"
+      ],
+      "actual_world": [
+        33.0,
+        -743.1807861328125,
+        120.71397399902344
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 6,
+      "reference_world": [
+        33.0,
+        -727.685302734375,
+        135.5557098388672
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-3046135/4096",
+        "7966275/65536"
+      ],
+      "actual_world": [
+        33.0,
+        -743.685302734375,
+        121.55570983886719
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 7,
+      "reference_world": [
+        33.0,
+        -728.2698974609375,
+        136.34393310546875
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-6097059/8192",
+        "2004483/16384"
+      ],
+      "actual_world": [
+        33.0,
+        -744.2698974609375,
+        122.34393310546875
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 8,
+      "reference_world": [
+        33.0,
+        -728.928955078125,
+        137.07107543945312
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-3051229/4096",
+        "4032793/32768"
+      ],
+      "actual_world": [
+        33.0,
+        -744.928955078125,
+        123.07107543945312
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 9,
+      "reference_world": [
+        33.0,
+        -729.6560668945312,
+        137.7301025390625
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12216829/16384",
+        "1013597/8192"
+      ],
+      "actual_world": [
+        33.0,
+        -745.6560668945312,
+        123.7301025390625
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 10,
+      "reference_world": [
+        33.0,
+        -730.4442749023438,
+        138.314697265625
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12229743/16384",
+        "509193/4096"
+      ],
+      "actual_world": [
+        33.0,
+        -746.4442749023438,
+        124.314697265625
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 11,
+      "reference_world": [
+        33.0,
+        -731.2860107421875,
+        138.8192138671875
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-6121767/8192",
+        "1022519/8192"
+      ],
+      "actual_world": [
+        33.0,
+        -747.2860107421875,
+        124.8192138671875
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 12,
+      "reference_world": [
+        33.0,
+        -732.1731567382812,
+        139.23880004882812
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12258069/16384",
+        "4103825/32768"
+      ],
+      "actual_world": [
+        33.0,
+        -748.1731567382812,
+        125.23880004882812
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 13,
+      "reference_world": [
+        33.0,
+        -733.09716796875,
+        139.56939697265625
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-1534151/2048",
+        "2057329/16384"
+      ],
+      "actual_world": [
+        33.0,
+        -749.09716796875,
+        125.56939697265625
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 14,
+      "reference_world": [
+        33.0,
+        -734.049072265625,
+        139.80784606933594
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-3072201/4096",
+        "8244943/65536"
+      ],
+      "actual_world": [
+        33.0,
+        -750.049072265625,
+        125.80784606933594
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 15,
+      "reference_world": [
+        33.0,
+        -735.0198364257812,
+        139.95184326171875
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12304709/16384",
+        "2063595/16384"
+      ],
+      "actual_world": [
+        33.0,
+        -751.0198364257812,
+        125.95184326171875
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 16,
+      "reference_world": [
+        33.0,
+        -736.0,
+        140.0
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-752",
+        "126"
+      ],
+      "actual_world": [
+        33.0,
+        -752.0,
+        126.0
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 17,
+      "reference_world": [
+        33.0,
+        -736.9801635742188,
+        139.95184326171875
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12336827/16384",
+        "2063595/16384"
+      ],
+      "actual_world": [
+        33.0,
+        -752.9801635742188,
+        125.95184326171875
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 18,
+      "reference_world": [
+        33.0,
+        -737.950927734375,
+        139.80784606933594
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-3088183/4096",
+        "8244943/65536"
+      ],
+      "actual_world": [
+        33.0,
+        -753.950927734375,
+        125.80784606933594
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 19,
+      "reference_world": [
+        33.0,
+        -738.90283203125,
+        139.56939697265625
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-1546041/2048",
+        "2057329/16384"
+      ],
+      "actual_world": [
+        33.0,
+        -754.90283203125,
+        125.56939697265625
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 20,
+      "reference_world": [
+        33.0,
+        -739.8268432617188,
+        139.23880004882812
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12383467/16384",
+        "4103825/32768"
+      ],
+      "actual_world": [
+        33.0,
+        -755.8268432617188,
+        125.23880004882812
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 21,
+      "reference_world": [
+        33.0,
+        -740.7139892578125,
+        138.8192138671875
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-6199001/8192",
+        "1022519/8192"
+      ],
+      "actual_world": [
+        33.0,
+        -756.7139892578125,
+        124.8192138671875
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 22,
+      "reference_world": [
+        33.0,
+        -741.5557250976562,
+        138.314697265625
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12411793/16384",
+        "509193/4096"
+      ],
+      "actual_world": [
+        33.0,
+        -757.5557250976562,
+        124.314697265625
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 23,
+      "reference_world": [
+        33.0,
+        -742.3439331054688,
+        137.7301025390625
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12424707/16384",
+        "1013597/8192"
+      ],
+      "actual_world": [
+        33.0,
+        -758.3439331054688,
+        123.7301025390625
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 24,
+      "reference_world": [
+        33.0,
+        -743.071044921875,
+        137.07107543945312
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-3109155/4096",
+        "4032793/32768"
+      ],
+      "actual_world": [
+        33.0,
+        -759.071044921875,
+        123.07107543945312
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 25,
+      "reference_world": [
+        33.0,
+        -743.7301025390625,
+        136.34393310546875
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-6223709/8192",
+        "2004483/16384"
+      ],
+      "actual_world": [
+        33.0,
+        -759.7301025390625,
+        122.34393310546875
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 26,
+      "reference_world": [
+        33.0,
+        -744.314697265625,
+        135.5557098388672
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-3114249/4096",
+        "7966275/65536"
+      ],
+      "actual_world": [
+        33.0,
+        -760.314697265625,
+        121.55570983886719
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 27,
+      "reference_world": [
+        33.0,
+        -744.8192138671875,
+        134.71397399902344
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-6232631/8192",
+        "7911111/65536"
+      ],
+      "actual_world": [
+        33.0,
+        -760.8192138671875,
+        120.71397399902344
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 28,
+      "reference_world": [
+        33.0,
+        -745.23876953125,
+        133.8268280029297
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-1559017/2048",
+        "7852971/65536"
+      ],
+      "actual_world": [
+        33.0,
+        -761.23876953125,
+        119.82682800292969
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 29,
+      "reference_world": [
+        33.0,
+        -745.5693969726562,
+        132.90284729003906
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12477553/16384",
+        "7792417/65536"
+      ],
+      "actual_world": [
+        33.0,
+        -761.5693969726562,
+        118.90284729003906
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 30,
+      "reference_world": [
+        33.0,
+        -745.807861328125,
+        131.95089721679688
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-3120365/4096",
+        "3865015/32768"
+      ],
+      "actual_world": [
+        33.0,
+        -761.807861328125,
+        117.95089721679688
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 31,
+      "reference_world": [
+        33.0,
+        -745.9518432617188,
+        130.9801788330078
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12483819/16384",
+        "7666413/65536"
+      ],
+      "actual_world": [
+        33.0,
+        -761.9518432617188,
+        116.98017883300781
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 32,
+      "reference_world": [
+        33.0,
+        -746.0,
+        130.0
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-762",
+        "116"
+      ],
+      "actual_world": [
+        33.0,
+        -762.0,
+        116.0
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 33,
+      "reference_world": [
+        33.000003814697266,
+        -745.9518432617188,
+        129.0198211669922
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12483819/16384",
+        "7537939/65536"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -761.9518432617188,
+        115.01982116699219
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 34,
+      "reference_world": [
+        33.000003814697266,
+        -745.807861328125,
+        128.04910278320312
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-3120365/4096",
+        "3737161/32768"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -761.807861328125,
+        114.04910278320312
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 35,
+      "reference_world": [
+        33.000003814697266,
+        -745.5693969726562,
+        127.09715270996094
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12477553/16384",
+        "7411935/65536"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -761.5693969726562,
+        113.09715270996094
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 36,
+      "reference_world": [
+        33.000003814697266,
+        -745.23876953125,
+        126.17317199707031
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-1559017/2048",
+        "7351381/65536"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -761.23876953125,
+        112.17317199707031
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 37,
+      "reference_world": [
+        33.000003814697266,
+        -744.8192138671875,
+        125.28602600097656
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-6232631/8192",
+        "7293241/65536"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -760.8192138671875,
+        111.28602600097656
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 38,
+      "reference_world": [
+        33.000003814697266,
+        -744.314697265625,
+        124.44429016113281
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-3114249/4096",
+        "7238077/65536"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -760.314697265625,
+        110.44429016113281
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 39,
+      "reference_world": [
+        33.000003814697266,
+        -743.7301025390625,
+        123.65606689453125
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-6223709/8192",
+        "1796605/16384"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -759.7301025390625,
+        109.65606689453125
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 40,
+      "reference_world": [
+        33.000003814697266,
+        -743.071044921875,
+        122.92892456054688
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-3109155/4096",
+        "3569383/32768"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -759.071044921875,
+        108.92892456054688
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 41,
+      "reference_world": [
+        33.000003814697266,
+        -742.3439331054688,
+        122.2698974609375
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12424707/16384",
+        "886947/8192"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -758.3439331054688,
+        108.2698974609375
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 42,
+      "reference_world": [
+        33.000003814697266,
+        -741.5557250976562,
+        121.685302734375
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12411793/16384",
+        "441079/4096"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -757.5557250976562,
+        107.685302734375
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 43,
+      "reference_world": [
+        33.000003814697266,
+        -740.7139892578125,
+        121.1807861328125
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-6199001/8192",
+        "878025/8192"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -756.7139892578125,
+        107.1807861328125
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 44,
+      "reference_world": [
+        33.000003814697266,
+        -739.8268432617188,
+        120.7612075805664
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12383467/16384",
+        "13993405/131072"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -755.8268432617188,
+        106.7612075805664
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 45,
+      "reference_world": [
+        33.000003814697266,
+        -738.90283203125,
+        120.43059539794922
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-1546041/2048",
+        "13950071/131072"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -754.90283203125,
+        106.43059539794922
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 46,
+      "reference_world": [
+        33.000003814697266,
+        -737.950927734375,
+        120.19214630126953
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-3088183/4096",
+        "13918817/131072"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -753.950927734375,
+        106.19214630126953
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 47,
+      "reference_world": [
+        33.000003814697266,
+        -736.9801635742188,
+        120.04814910888672
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12336827/16384",
+        "13899943/131072"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -752.9801635742188,
+        106.04814910888672
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 48,
+      "reference_world": [
+        33.000003814697266,
+        -736.0,
+        120.0
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-752",
+        "106"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -752.0,
+        106.0
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 49,
+      "reference_world": [
+        33.000003814697266,
+        -735.0198364257812,
+        120.04814910888672
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12304709/16384",
+        "13899943/131072"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -751.0198364257812,
+        106.04814910888672
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 50,
+      "reference_world": [
+        33.000003814697266,
+        -734.049072265625,
+        120.19214630126953
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-3072201/4096",
+        "13918817/131072"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -750.049072265625,
+        106.19214630126953
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 51,
+      "reference_world": [
+        33.000003814697266,
+        -733.09716796875,
+        120.43059539794922
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-1534151/2048",
+        "13950071/131072"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -749.09716796875,
+        106.43059539794922
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 52,
+      "reference_world": [
+        33.000003814697266,
+        -732.1731567382812,
+        120.7612075805664
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12258069/16384",
+        "13993405/131072"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -748.1731567382812,
+        106.7612075805664
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 53,
+      "reference_world": [
+        33.000003814697266,
+        -731.2860107421875,
+        121.1807861328125
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-6121767/8192",
+        "878025/8192"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -747.2860107421875,
+        107.1807861328125
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 54,
+      "reference_world": [
+        33.000003814697266,
+        -730.4442749023438,
+        121.685302734375
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12229743/16384",
+        "441079/4096"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -746.4442749023438,
+        107.685302734375
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 55,
+      "reference_world": [
+        33.000003814697266,
+        -729.6560668945312,
+        122.2698974609375
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12216829/16384",
+        "886947/8192"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -745.6560668945312,
+        108.2698974609375
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 56,
+      "reference_world": [
+        33.000003814697266,
+        -728.928955078125,
+        122.92892456054688
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-3051229/4096",
+        "3569383/32768"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -744.928955078125,
+        108.92892456054688
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 57,
+      "reference_world": [
+        33.000003814697266,
+        -728.2698974609375,
+        123.65606689453125
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-6097059/8192",
+        "1796605/16384"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -744.2698974609375,
+        109.65606689453125
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 58,
+      "reference_world": [
+        33.000003814697266,
+        -727.685302734375,
+        124.44429016113281
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-3046135/4096",
+        "7238077/65536"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -743.685302734375,
+        110.44429016113281
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 59,
+      "reference_world": [
+        33.000003814697266,
+        -727.1807861328125,
+        125.28602600097656
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-6088137/8192",
+        "7293241/65536"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -743.1807861328125,
+        111.28602600097656
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 60,
+      "reference_world": [
+        33.000003814697266,
+        -726.76123046875,
+        126.17317199707031
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-1521175/2048",
+        "7351381/65536"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -742.76123046875,
+        112.17317199707031
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 61,
+      "reference_world": [
+        33.000003814697266,
+        -726.4306030273438,
+        127.09715270996094
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12163983/16384",
+        "7411935/65536"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -742.4306030273438,
+        113.09715270996094
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 62,
+      "reference_world": [
+        33.000003814697266,
+        -726.192138671875,
+        128.04910278320312
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-3040019/4096",
+        "3737161/32768"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -742.192138671875,
+        114.04910278320312
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 63,
+      "reference_world": [
+        33.000003814697266,
+        -726.0481567382812,
+        129.0198211669922
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12157717/16384",
+        "7537939/65536"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -742.0481567382812,
+        115.01982116699219
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 64,
+      "reference_world": [
+        64.0,
+        -726.0,
+        130.0
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-742",
+        "116"
+      ],
+      "actual_world": [
+        64.0,
+        -742.0,
+        116.00000762939453
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 65,
+      "reference_world": [
+        64.0,
+        -726.0481567382812,
+        130.9801788330078
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12157717/16384",
+        "7666413/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -742.0481567382812,
+        116.98018646240234
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 66,
+      "reference_world": [
+        64.0,
+        -726.192138671875,
+        131.95089721679688
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3040019/4096",
+        "3865015/32768"
+      ],
+      "actual_world": [
+        64.0,
+        -742.192138671875,
+        117.9509048461914
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 67,
+      "reference_world": [
+        64.0,
+        -726.4306030273438,
+        132.90284729003906
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12163983/16384",
+        "7792417/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -742.4306030273438,
+        118.9028549194336
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 68,
+      "reference_world": [
+        64.0,
+        -726.76123046875,
+        133.8268280029297
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-1521175/2048",
+        "7852971/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -742.76123046875,
+        119.82683563232422
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 69,
+      "reference_world": [
+        64.0,
+        -727.1807861328125,
+        134.71397399902344
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-6088137/8192",
+        "7911111/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -743.1807861328125,
+        120.71398162841797
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 70,
+      "reference_world": [
+        64.0,
+        -727.685302734375,
+        135.5557098388672
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3046135/4096",
+        "7966275/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -743.685302734375,
+        121.55571746826172
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 71,
+      "reference_world": [
+        64.0,
+        -728.2698974609375,
+        136.34393310546875
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-6097059/8192",
+        "2004483/16384"
+      ],
+      "actual_world": [
+        64.0,
+        -744.2698974609375,
+        122.34394073486328
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 72,
+      "reference_world": [
+        64.0,
+        -728.928955078125,
+        137.07107543945312
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3051229/4096",
+        "4032793/32768"
+      ],
+      "actual_world": [
+        64.0,
+        -744.928955078125,
+        123.07108306884766
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 73,
+      "reference_world": [
+        64.0,
+        -729.6560668945312,
+        137.7301025390625
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12216829/16384",
+        "1013597/8192"
+      ],
+      "actual_world": [
+        64.0,
+        -745.6560668945312,
+        123.73011016845703
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 74,
+      "reference_world": [
+        64.0,
+        -730.4442749023438,
+        138.314697265625
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12229743/16384",
+        "509193/4096"
+      ],
+      "actual_world": [
+        64.0,
+        -746.4442749023438,
+        124.31470489501953
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 75,
+      "reference_world": [
+        64.0,
+        -731.2860107421875,
+        138.8192138671875
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-6121767/8192",
+        "1022519/8192"
+      ],
+      "actual_world": [
+        64.0,
+        -747.2860107421875,
+        124.81922149658203
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 76,
+      "reference_world": [
+        64.0,
+        -732.1731567382812,
+        139.23880004882812
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12258069/16384",
+        "4103825/32768"
+      ],
+      "actual_world": [
+        64.0,
+        -748.1731567382812,
+        125.23880767822266
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 77,
+      "reference_world": [
+        64.0,
+        -733.09716796875,
+        139.56939697265625
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-1534151/2048",
+        "2057329/16384"
+      ],
+      "actual_world": [
+        64.0,
+        -749.09716796875,
+        125.56940460205078
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 78,
+      "reference_world": [
+        64.0,
+        -734.049072265625,
+        139.80784606933594
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3072201/4096",
+        "8244943/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -750.049072265625,
+        125.80785369873047
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 79,
+      "reference_world": [
+        64.0,
+        -735.0198364257812,
+        139.95184326171875
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12304709/16384",
+        "2063595/16384"
+      ],
+      "actual_world": [
+        64.0,
+        -751.0198364257812,
+        125.95185089111328
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 80,
+      "reference_world": [
+        64.0,
+        -736.0,
+        140.0
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-752",
+        "126"
+      ],
+      "actual_world": [
+        64.0,
+        -752.0,
+        126.00000762939453
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 81,
+      "reference_world": [
+        64.0,
+        -736.9801635742188,
+        139.95184326171875
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12336827/16384",
+        "2063595/16384"
+      ],
+      "actual_world": [
+        64.0,
+        -752.9801635742188,
+        125.95185089111328
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 82,
+      "reference_world": [
+        64.0,
+        -737.950927734375,
+        139.80784606933594
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3088183/4096",
+        "8244943/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -753.950927734375,
+        125.80785369873047
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 83,
+      "reference_world": [
+        64.0,
+        -738.90283203125,
+        139.56939697265625
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-1546041/2048",
+        "2057329/16384"
+      ],
+      "actual_world": [
+        64.0,
+        -754.90283203125,
+        125.56940460205078
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 84,
+      "reference_world": [
+        64.0,
+        -739.8268432617188,
+        139.23880004882812
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12383467/16384",
+        "4103825/32768"
+      ],
+      "actual_world": [
+        64.0,
+        -755.8268432617188,
+        125.23880767822266
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 85,
+      "reference_world": [
+        64.0,
+        -740.7139892578125,
+        138.8192138671875
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-6199001/8192",
+        "1022519/8192"
+      ],
+      "actual_world": [
+        64.0,
+        -756.7139892578125,
+        124.81922149658203
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 86,
+      "reference_world": [
+        64.0,
+        -741.5557250976562,
+        138.314697265625
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12411793/16384",
+        "509193/4096"
+      ],
+      "actual_world": [
+        64.0,
+        -757.5557250976562,
+        124.31470489501953
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 87,
+      "reference_world": [
+        64.0,
+        -742.3439331054688,
+        137.7301025390625
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12424707/16384",
+        "1013597/8192"
+      ],
+      "actual_world": [
+        64.0,
+        -758.3439331054688,
+        123.73011016845703
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 88,
+      "reference_world": [
+        64.0,
+        -743.071044921875,
+        137.07107543945312
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3109155/4096",
+        "4032793/32768"
+      ],
+      "actual_world": [
+        64.0,
+        -759.071044921875,
+        123.07108306884766
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 89,
+      "reference_world": [
+        64.0,
+        -743.7301025390625,
+        136.34393310546875
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-6223709/8192",
+        "2004483/16384"
+      ],
+      "actual_world": [
+        64.0,
+        -759.7301025390625,
+        122.34394073486328
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 90,
+      "reference_world": [
+        64.0,
+        -744.314697265625,
+        135.5557098388672
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3114249/4096",
+        "7966275/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -760.314697265625,
+        121.55571746826172
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 91,
+      "reference_world": [
+        64.0,
+        -744.8192138671875,
+        134.71397399902344
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-6232631/8192",
+        "7911111/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -760.8192138671875,
+        120.71398162841797
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 92,
+      "reference_world": [
+        64.0,
+        -745.23876953125,
+        133.8268280029297
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-1559017/2048",
+        "7852971/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -761.23876953125,
+        119.82683563232422
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 93,
+      "reference_world": [
+        64.0,
+        -745.5693969726562,
+        132.90284729003906
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12477553/16384",
+        "7792417/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -761.5693969726562,
+        118.9028549194336
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 94,
+      "reference_world": [
+        64.0,
+        -745.807861328125,
+        131.95089721679688
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3120365/4096",
+        "3865015/32768"
+      ],
+      "actual_world": [
+        64.0,
+        -761.807861328125,
+        117.9509048461914
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 95,
+      "reference_world": [
+        64.0,
+        -745.9518432617188,
+        130.9801788330078
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12483819/16384",
+        "7666413/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -761.9518432617188,
+        116.98018646240234
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 96,
+      "reference_world": [
+        64.0,
+        -746.0,
+        130.0
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-762",
+        "116"
+      ],
+      "actual_world": [
+        64.0,
+        -762.0,
+        116.00000762939453
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 97,
+      "reference_world": [
+        64.0,
+        -745.9518432617188,
+        129.0198211669922
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12483819/16384",
+        "7537939/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -761.9518432617188,
+        115.01982879638672
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 98,
+      "reference_world": [
+        64.0,
+        -745.807861328125,
+        128.04910278320312
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3120365/4096",
+        "3737161/32768"
+      ],
+      "actual_world": [
+        64.0,
+        -761.807861328125,
+        114.04911041259766
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 99,
+      "reference_world": [
+        64.0,
+        -745.5693969726562,
+        127.09716033935547
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12477553/16384",
+        "14823871/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -761.5693969726562,
+        113.09716033935547
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 100,
+      "reference_world": [
+        64.0,
+        -745.23876953125,
+        126.17317962646484
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-1559017/2048",
+        "14702763/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -761.23876953125,
+        112.17317962646484
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 101,
+      "reference_world": [
+        64.0,
+        -744.8192138671875,
+        125.2860336303711
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-6232631/8192",
+        "14586483/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -760.8192138671875,
+        111.2860336303711
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 102,
+      "reference_world": [
+        64.0,
+        -744.314697265625,
+        124.44429779052734
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3114249/4096",
+        "14476155/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -760.314697265625,
+        110.44429779052734
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 103,
+      "reference_world": [
+        64.0,
+        -743.7301025390625,
+        123.65607452392578
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-6223709/8192",
+        "14372841/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -759.7301025390625,
+        109.65607452392578
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 104,
+      "reference_world": [
+        64.0,
+        -743.071044921875,
+        122.9289321899414
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3109155/4096",
+        "14277533/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -759.071044921875,
+        108.9289321899414
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 105,
+      "reference_world": [
+        64.0,
+        -742.3439331054688,
+        122.26990509033203
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12424707/16384",
+        "14191153/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -758.3439331054688,
+        108.26990509033203
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 106,
+      "reference_world": [
+        64.0,
+        -741.5557250976562,
+        121.68531036376953
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12411793/16384",
+        "14114529/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -757.5557250976562,
+        107.68531036376953
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 107,
+      "reference_world": [
+        64.0,
+        -740.7139892578125,
+        121.18079376220703
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-6199001/8192",
+        "14048401/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -756.7139892578125,
+        107.18079376220703
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 108,
+      "reference_world": [
+        64.0,
+        -739.8268432617188,
+        120.76121520996094
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12383467/16384",
+        "6996703/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -755.8268432617188,
+        106.76121520996094
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 109,
+      "reference_world": [
+        64.0,
+        -738.90283203125,
+        120.43060302734375
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-1546041/2048",
+        "1743759/16384"
+      ],
+      "actual_world": [
+        64.0,
+        -754.90283203125,
+        106.43060302734375
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 110,
+      "reference_world": [
+        64.0,
+        -737.950927734375,
+        120.19215393066406
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3088183/4096",
+        "6959409/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -753.950927734375,
+        106.19215393066406
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 111,
+      "reference_world": [
+        64.0,
+        -736.9801635742188,
+        120.04815673828125
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12336827/16384",
+        "1737493/16384"
+      ],
+      "actual_world": [
+        64.0,
+        -752.9801635742188,
+        106.04815673828125
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 112,
+      "reference_world": [
+        64.0,
+        -736.0,
+        120.00000762939453
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-752",
+        "13893633/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -752.0,
+        106.00000762939453
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 113,
+      "reference_world": [
+        64.0,
+        -735.0198364257812,
+        120.04815673828125
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12304709/16384",
+        "1737493/16384"
+      ],
+      "actual_world": [
+        64.0,
+        -751.0198364257812,
+        106.04815673828125
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 114,
+      "reference_world": [
+        64.0,
+        -734.049072265625,
+        120.19215393066406
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3072201/4096",
+        "6959409/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -750.049072265625,
+        106.19215393066406
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 115,
+      "reference_world": [
+        64.0,
+        -733.09716796875,
+        120.43060302734375
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-1534151/2048",
+        "1743759/16384"
+      ],
+      "actual_world": [
+        64.0,
+        -749.09716796875,
+        106.43060302734375
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 116,
+      "reference_world": [
+        64.0,
+        -732.1731567382812,
+        120.76121520996094
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12258069/16384",
+        "6996703/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -748.1731567382812,
+        106.76121520996094
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 117,
+      "reference_world": [
+        64.0,
+        -731.2860107421875,
+        121.18079376220703
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-6121767/8192",
+        "14048401/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -747.2860107421875,
+        107.18079376220703
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 118,
+      "reference_world": [
+        64.0,
+        -730.4442749023438,
+        121.68531036376953
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12229743/16384",
+        "14114529/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -746.4442749023438,
+        107.68531036376953
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 119,
+      "reference_world": [
+        64.0,
+        -729.6560668945312,
+        122.26990509033203
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12216829/16384",
+        "14191153/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -745.6560668945312,
+        108.26990509033203
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 120,
+      "reference_world": [
+        64.0,
+        -728.928955078125,
+        122.9289321899414
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3051229/4096",
+        "14277533/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -744.928955078125,
+        108.9289321899414
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 121,
+      "reference_world": [
+        64.0,
+        -728.2698974609375,
+        123.65607452392578
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-6097059/8192",
+        "14372841/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -744.2698974609375,
+        109.65607452392578
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 122,
+      "reference_world": [
+        64.0,
+        -727.685302734375,
+        124.44429779052734
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3046135/4096",
+        "14476155/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -743.685302734375,
+        110.44429779052734
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 123,
+      "reference_world": [
+        64.0,
+        -727.1807861328125,
+        125.2860336303711
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-6088137/8192",
+        "14586483/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -743.1807861328125,
+        111.2860336303711
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 124,
+      "reference_world": [
+        64.0,
+        -726.76123046875,
+        126.17317962646484
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-1521175/2048",
+        "14702763/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -742.76123046875,
+        112.17317962646484
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 125,
+      "reference_world": [
+        64.0,
+        -726.4306030273438,
+        127.09716033935547
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12163983/16384",
+        "14823871/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -742.4306030273438,
+        113.09716033935547
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 126,
+      "reference_world": [
+        64.0,
+        -726.192138671875,
+        128.04910278320312
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3040019/4096",
+        "3737161/32768"
+      ],
+      "actual_world": [
+        64.0,
+        -742.192138671875,
+        114.04911041259766
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 127,
+      "reference_world": [
+        64.0,
+        -726.0481567382812,
+        129.0198211669922
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12157717/16384",
+        "7537939/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -742.0481567382812,
+        115.01982879638672
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 128,
+      "reference_world": [
+        64.0,
+        -733.5,
+        130.0
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-1499/2",
+        "116"
+      ],
+      "actual_world": [
+        64.0,
+        -749.5,
+        116.00000762939453
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 129,
+      "reference_world": [
+        64.0,
+        -733.5120239257812,
+        130.2450408935547
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12280005/16384",
+        "7618235/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -749.5120239257812,
+        116.24504852294922
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 130,
+      "reference_world": [
+        64.0,
+        -733.5480346679688,
+        130.48773193359375
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12280595/16384",
+        "1908535/16384"
+      ],
+      "actual_world": [
+        64.0,
+        -749.5480346679688,
+        116.48773956298828
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 131,
+      "reference_world": [
+        64.0,
+        -733.607666015625,
+        130.7257080078125
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3070393/4096",
+        "956217/8192"
+      ],
+      "actual_world": [
+        64.0,
+        -749.607666015625,
+        116.72571563720703
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 132,
+      "reference_world": [
+        64.0,
+        -733.6903076171875,
+        130.9567108154297
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-6141463/8192",
+        "7664875/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -749.6903076171875,
+        116.95671844482422
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 133,
+      "reference_world": [
+        64.0,
+        -733.7952270507812,
+        131.17849731445312
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12284645/16384",
+        "3839705/32768"
+      ],
+      "actual_world": [
+        64.0,
+        -749.7952270507812,
+        117.17850494384766
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 134,
+      "reference_world": [
+        64.0,
+        -733.9213256835938,
+        131.38893127441406
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12286711/16384",
+        "7693201/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -749.9213256835938,
+        117.3889389038086
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 135,
+      "reference_world": [
+        64.0,
+        -734.0674438476562,
+        131.5859832763672
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12289105/16384",
+        "7706115/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -750.0674438476562,
+        117.58599090576172
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 136,
+      "reference_world": [
+        64.0,
+        -734.2322387695312,
+        131.76776123046875
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12291805/16384",
+        "1929507/16384"
+      ],
+      "actual_world": [
+        64.0,
+        -750.2322387695312,
+        117.76776885986328
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 137,
+      "reference_world": [
+        64.0,
+        -734.4140014648438,
+        131.93252563476562
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12294783/16384",
+        "3864413/32768"
+      ],
+      "actual_world": [
+        64.0,
+        -750.4140014648438,
+        117.93253326416016
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 138,
+      "reference_world": [
+        64.0,
+        -734.611083984375,
+        132.07867431640625
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3074503/4096",
+        "1934601/16384"
+      ],
+      "actual_world": [
+        64.0,
+        -750.611083984375,
+        118.07868194580078
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 139,
+      "reference_world": [
+        64.0,
+        -734.821533203125,
+        132.20480346679688
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3075365/4096",
+        "3873335/32768"
+      ],
+      "actual_world": [
+        64.0,
+        -750.821533203125,
+        118.2048110961914
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 140,
+      "reference_world": [
+        64.0,
+        -735.0432739257812,
+        132.3096923828125
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12305093/16384",
+        "969193/8192"
+      ],
+      "actual_world": [
+        64.0,
+        -751.0432739257812,
+        118.30970001220703
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 141,
+      "reference_world": [
+        64.0,
+        -735.2742919921875,
+        132.39234924316406
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-6154439/8192",
+        "7758961/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -751.2742919921875,
+        118.3923568725586
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 142,
+      "reference_world": [
+        64.0,
+        -735.5122680664062,
+        132.45196533203125
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12312777/16384",
+        "1940717/16384"
+      ],
+      "actual_world": [
+        64.0,
+        -751.5122680664062,
+        118.45197296142578
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 143,
+      "reference_world": [
+        64.0,
+        -735.7549438476562,
+        132.4879608154297
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12316753/16384",
+        "7765227/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -751.7549438476562,
+        118.48796844482422
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 144,
+      "reference_world": [
+        64.0,
+        -736.0,
+        132.5
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-752",
+        "237/2"
+      ],
+      "actual_world": [
+        64.0,
+        -752.0,
+        118.50000762939453
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 145,
+      "reference_world": [
+        64.0,
+        -736.2450561523438,
+        132.4879608154297
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12324783/16384",
+        "7765227/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -752.2450561523438,
+        118.48796844482422
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 146,
+      "reference_world": [
+        64.0,
+        -736.4877319335938,
+        132.45196533203125
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12328759/16384",
+        "1940717/16384"
+      ],
+      "actual_world": [
+        64.0,
+        -752.4877319335938,
+        118.45197296142578
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 147,
+      "reference_world": [
+        64.0,
+        -736.7257080078125,
+        132.39234924316406
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-6166329/8192",
+        "7758961/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -752.7257080078125,
+        118.3923568725586
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 148,
+      "reference_world": [
+        64.0,
+        -736.9567260742188,
+        132.3096923828125
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12336443/16384",
+        "969193/8192"
+      ],
+      "actual_world": [
+        64.0,
+        -752.9567260742188,
+        118.30970001220703
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 149,
+      "reference_world": [
+        64.0,
+        -737.178466796875,
+        132.20480346679688
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3085019/4096",
+        "3873335/32768"
+      ],
+      "actual_world": [
+        64.0,
+        -753.178466796875,
+        118.2048110961914
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 150,
+      "reference_world": [
+        64.0,
+        -737.388916015625,
+        132.07867431640625
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3085881/4096",
+        "1934601/16384"
+      ],
+      "actual_world": [
+        64.0,
+        -753.388916015625,
+        118.07868194580078
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 151,
+      "reference_world": [
+        64.0,
+        -737.5859985351562,
+        131.93252563476562
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12346753/16384",
+        "3864413/32768"
+      ],
+      "actual_world": [
+        64.0,
+        -753.5859985351562,
+        117.93253326416016
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 152,
+      "reference_world": [
+        64.0,
+        -737.7677612304688,
+        131.76776123046875
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12349731/16384",
+        "1929507/16384"
+      ],
+      "actual_world": [
+        64.0,
+        -753.7677612304688,
+        117.76776885986328
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 153,
+      "reference_world": [
+        64.0,
+        -737.9325561523438,
+        131.5859832763672
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12352431/16384",
+        "7706115/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -753.9325561523438,
+        117.58599090576172
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 154,
+      "reference_world": [
+        64.0,
+        -738.0786743164062,
+        131.38893127441406
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12354825/16384",
+        "7693201/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -754.0786743164062,
+        117.3889389038086
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 155,
+      "reference_world": [
+        64.0,
+        -738.2047729492188,
+        131.17849731445312
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12356891/16384",
+        "3839705/32768"
+      ],
+      "actual_world": [
+        64.0,
+        -754.2047729492188,
+        117.17850494384766
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 156,
+      "reference_world": [
+        64.0,
+        -738.3096923828125,
+        130.9567108154297
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-6179305/8192",
+        "7664875/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -754.3096923828125,
+        116.95671844482422
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 157,
+      "reference_world": [
+        64.0,
+        -738.392333984375,
+        130.7257080078125
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3089991/4096",
+        "956217/8192"
+      ],
+      "actual_world": [
+        64.0,
+        -754.392333984375,
+        116.72571563720703
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 158,
+      "reference_world": [
+        64.0,
+        -738.4519653320312,
+        130.48773193359375
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12360941/16384",
+        "1908535/16384"
+      ],
+      "actual_world": [
+        64.0,
+        -754.4519653320312,
+        116.48773956298828
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 159,
+      "reference_world": [
+        64.0,
+        -738.4879760742188,
+        130.2450408935547
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12361531/16384",
+        "7618235/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -754.4879760742188,
+        116.24504852294922
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 160,
+      "reference_world": [
+        64.0,
+        -738.5,
+        130.0
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-1509/2",
+        "116"
+      ],
+      "actual_world": [
+        64.0,
+        -754.5,
+        116.00000762939453
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 161,
+      "reference_world": [
+        64.0,
+        -738.4879760742188,
+        129.7549591064453
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12361531/16384",
+        "7586117/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -754.4879760742188,
+        115.75496673583984
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 162,
+      "reference_world": [
+        64.0,
+        -738.4519653320312,
+        129.51226806640625
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12360941/16384",
+        "1892553/16384"
+      ],
+      "actual_world": [
+        64.0,
+        -754.4519653320312,
+        115.51227569580078
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 163,
+      "reference_world": [
+        64.0,
+        -738.392333984375,
+        129.2742919921875
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3089991/4096",
+        "944327/8192"
+      ],
+      "actual_world": [
+        64.0,
+        -754.392333984375,
+        115.27429962158203
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 164,
+      "reference_world": [
+        64.0,
+        -738.3096923828125,
+        129.0432891845703
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-6179305/8192",
+        "7539477/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -754.3096923828125,
+        115.04329681396484
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 165,
+      "reference_world": [
+        64.0,
+        -738.2047729492188,
+        128.82150268554688
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12356891/16384",
+        "3762471/32768"
+      ],
+      "actual_world": [
+        64.0,
+        -754.2047729492188,
+        114.8215103149414
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 166,
+      "reference_world": [
+        64.0,
+        -738.0786743164062,
+        128.61106872558594
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12354825/16384",
+        "7511151/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -754.0786743164062,
+        114.61107635498047
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 167,
+      "reference_world": [
+        64.0,
+        -737.9325561523438,
+        128.4140167236328
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12352431/16384",
+        "7498237/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -753.9325561523438,
+        114.41402435302734
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 168,
+      "reference_world": [
+        64.0,
+        -737.7677612304688,
+        128.23223876953125
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12349731/16384",
+        "1871581/16384"
+      ],
+      "actual_world": [
+        64.0,
+        -753.7677612304688,
+        114.23224639892578
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 169,
+      "reference_world": [
+        64.0,
+        -737.5859985351562,
+        128.06747436523438
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12346753/16384",
+        "3737763/32768"
+      ],
+      "actual_world": [
+        64.0,
+        -753.5859985351562,
+        114.0674819946289
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 170,
+      "reference_world": [
+        64.0,
+        -737.388916015625,
+        127.92133331298828
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3085881/4096",
+        "14931897/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -753.388916015625,
+        113.92133331298828
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 171,
+      "reference_world": [
+        64.0,
+        -737.178466796875,
+        127.79520416259766
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3085019/4096",
+        "14915365/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -753.178466796875,
+        113.79520416259766
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 172,
+      "reference_world": [
+        64.0,
+        -736.9567260742188,
+        127.69031524658203
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12336443/16384",
+        "14901617/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -752.9567260742188,
+        113.69031524658203
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 173,
+      "reference_world": [
+        64.0,
+        -736.7257080078125,
+        127.60765838623047
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-6166329/8192",
+        "14890783/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -752.7257080078125,
+        113.60765838623047
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 174,
+      "reference_world": [
+        64.0,
+        -736.4877319335938,
+        127.54804229736328
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12328759/16384",
+        "14882969/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -752.4877319335938,
+        113.54804229736328
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 175,
+      "reference_world": [
+        64.0,
+        -736.2450561523438,
+        127.51204681396484
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12324783/16384",
+        "14878251/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -752.2450561523438,
+        113.51204681396484
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 176,
+      "reference_world": [
+        64.0,
+        -736.0,
+        127.50000762939453
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-752",
+        "14876673/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -752.0,
+        113.50000762939453
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 177,
+      "reference_world": [
+        64.0,
+        -735.7549438476562,
+        127.51204681396484
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12316753/16384",
+        "14878251/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -751.7549438476562,
+        113.51204681396484
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 178,
+      "reference_world": [
+        64.0,
+        -735.5122680664062,
+        127.54804229736328
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12312777/16384",
+        "14882969/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -751.5122680664062,
+        113.54804229736328
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 179,
+      "reference_world": [
+        64.0,
+        -735.2742919921875,
+        127.60765838623047
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-6154439/8192",
+        "14890783/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -751.2742919921875,
+        113.60765838623047
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 180,
+      "reference_world": [
+        64.0,
+        -735.0432739257812,
+        127.69031524658203
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12305093/16384",
+        "14901617/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -751.0432739257812,
+        113.69031524658203
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 181,
+      "reference_world": [
+        64.0,
+        -734.821533203125,
+        127.79520416259766
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3075365/4096",
+        "14915365/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -750.821533203125,
+        113.79520416259766
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 182,
+      "reference_world": [
+        64.0,
+        -734.611083984375,
+        127.92133331298828
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3074503/4096",
+        "14931897/131072"
+      ],
+      "actual_world": [
+        64.0,
+        -750.611083984375,
+        113.92133331298828
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 183,
+      "reference_world": [
+        64.0,
+        -734.4140014648438,
+        128.06747436523438
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12294783/16384",
+        "3737763/32768"
+      ],
+      "actual_world": [
+        64.0,
+        -750.4140014648438,
+        114.0674819946289
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 184,
+      "reference_world": [
+        64.0,
+        -734.2322387695312,
+        128.23223876953125
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12291805/16384",
+        "1871581/16384"
+      ],
+      "actual_world": [
+        64.0,
+        -750.2322387695312,
+        114.23224639892578
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 185,
+      "reference_world": [
+        64.0,
+        -734.0674438476562,
+        128.4140167236328
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12289105/16384",
+        "7498237/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -750.0674438476562,
+        114.41402435302734
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 186,
+      "reference_world": [
+        64.0,
+        -733.9213256835938,
+        128.61106872558594
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12286711/16384",
+        "7511151/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -749.9213256835938,
+        114.61107635498047
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 187,
+      "reference_world": [
+        64.0,
+        -733.7952270507812,
+        128.82150268554688
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12284645/16384",
+        "3762471/32768"
+      ],
+      "actual_world": [
+        64.0,
+        -749.7952270507812,
+        114.8215103149414
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 188,
+      "reference_world": [
+        64.0,
+        -733.6903076171875,
+        129.0432891845703
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-6141463/8192",
+        "7539477/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -749.6903076171875,
+        115.04329681396484
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 189,
+      "reference_world": [
+        64.0,
+        -733.607666015625,
+        129.2742919921875
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-3070393/4096",
+        "944327/8192"
+      ],
+      "actual_world": [
+        64.0,
+        -749.607666015625,
+        115.27429962158203
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 190,
+      "reference_world": [
+        64.0,
+        -733.5480346679688,
+        129.51226806640625
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12280595/16384",
+        "1892553/16384"
+      ],
+      "actual_world": [
+        64.0,
+        -749.5480346679688,
+        115.51227569580078
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 191,
+      "reference_world": [
+        64.0,
+        -733.5120239257812,
+        129.7549591064453
+      ],
+      "reference_neutral_exact": [
+        "64",
+        "-12280005/16384",
+        "7586117/65536"
+      ],
+      "actual_world": [
+        64.0,
+        -749.5120239257812,
+        115.75496673583984
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "1/131072"
+      ],
+      "max_coordinate_difference_exact": "1/131072",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 192,
+      "reference_world": [
+        33.0,
+        -733.5,
+        130.0
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-1499/2",
+        "116"
+      ],
+      "actual_world": [
+        33.0,
+        -749.5,
+        116.0
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 193,
+      "reference_world": [
+        33.0,
+        -733.5120239257812,
+        130.2450408935547
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12280005/16384",
+        "7618235/65536"
+      ],
+      "actual_world": [
+        33.0,
+        -749.5120239257812,
+        116.24504089355469
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 194,
+      "reference_world": [
+        33.0,
+        -733.5480346679688,
+        130.48773193359375
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12280595/16384",
+        "1908535/16384"
+      ],
+      "actual_world": [
+        33.0,
+        -749.5480346679688,
+        116.48773193359375
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 195,
+      "reference_world": [
+        33.0,
+        -733.607666015625,
+        130.7257080078125
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-3070393/4096",
+        "956217/8192"
+      ],
+      "actual_world": [
+        33.0,
+        -749.607666015625,
+        116.7257080078125
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 196,
+      "reference_world": [
+        33.0,
+        -733.6903076171875,
+        130.9567108154297
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-6141463/8192",
+        "7664875/65536"
+      ],
+      "actual_world": [
+        33.0,
+        -749.6903076171875,
+        116.95671081542969
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 197,
+      "reference_world": [
+        33.0,
+        -733.7952270507812,
+        131.17849731445312
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12284645/16384",
+        "3839705/32768"
+      ],
+      "actual_world": [
+        33.0,
+        -749.7952270507812,
+        117.17849731445312
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 198,
+      "reference_world": [
+        33.0,
+        -733.9213256835938,
+        131.38893127441406
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12286711/16384",
+        "7693201/65536"
+      ],
+      "actual_world": [
+        33.0,
+        -749.9213256835938,
+        117.38893127441406
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 199,
+      "reference_world": [
+        33.0,
+        -734.0674438476562,
+        131.5859832763672
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12289105/16384",
+        "7706115/65536"
+      ],
+      "actual_world": [
+        33.0,
+        -750.0674438476562,
+        117.58598327636719
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 200,
+      "reference_world": [
+        33.0,
+        -734.2322387695312,
+        131.76776123046875
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12291805/16384",
+        "1929507/16384"
+      ],
+      "actual_world": [
+        33.0,
+        -750.2322387695312,
+        117.76776123046875
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 201,
+      "reference_world": [
+        33.0,
+        -734.4140014648438,
+        131.93252563476562
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12294783/16384",
+        "3864413/32768"
+      ],
+      "actual_world": [
+        33.0,
+        -750.4140014648438,
+        117.93252563476562
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 202,
+      "reference_world": [
+        33.0,
+        -734.611083984375,
+        132.07867431640625
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-3074503/4096",
+        "1934601/16384"
+      ],
+      "actual_world": [
+        33.0,
+        -750.611083984375,
+        118.07867431640625
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 203,
+      "reference_world": [
+        33.0,
+        -734.821533203125,
+        132.20480346679688
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-3075365/4096",
+        "3873335/32768"
+      ],
+      "actual_world": [
+        33.0,
+        -750.821533203125,
+        118.20480346679688
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 204,
+      "reference_world": [
+        33.0,
+        -735.0432739257812,
+        132.3096923828125
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12305093/16384",
+        "969193/8192"
+      ],
+      "actual_world": [
+        33.0,
+        -751.0432739257812,
+        118.3096923828125
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 205,
+      "reference_world": [
+        33.0,
+        -735.2742919921875,
+        132.39234924316406
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-6154439/8192",
+        "7758961/65536"
+      ],
+      "actual_world": [
+        33.0,
+        -751.2742919921875,
+        118.39234924316406
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 206,
+      "reference_world": [
+        33.0,
+        -735.5122680664062,
+        132.45196533203125
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12312777/16384",
+        "1940717/16384"
+      ],
+      "actual_world": [
+        33.0,
+        -751.5122680664062,
+        118.45196533203125
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 207,
+      "reference_world": [
+        33.0,
+        -735.7549438476562,
+        132.4879608154297
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12316753/16384",
+        "7765227/65536"
+      ],
+      "actual_world": [
+        33.0,
+        -751.7549438476562,
+        118.48796081542969
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 208,
+      "reference_world": [
+        33.0,
+        -736.0,
+        132.5
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-752",
+        "237/2"
+      ],
+      "actual_world": [
+        33.0,
+        -752.0,
+        118.5
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 209,
+      "reference_world": [
+        33.0,
+        -736.2450561523438,
+        132.4879608154297
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12324783/16384",
+        "7765227/65536"
+      ],
+      "actual_world": [
+        33.0,
+        -752.2450561523438,
+        118.48796081542969
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 210,
+      "reference_world": [
+        33.0,
+        -736.4877319335938,
+        132.45196533203125
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12328759/16384",
+        "1940717/16384"
+      ],
+      "actual_world": [
+        33.0,
+        -752.4877319335938,
+        118.45196533203125
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 211,
+      "reference_world": [
+        33.0,
+        -736.7257080078125,
+        132.39234924316406
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-6166329/8192",
+        "7758961/65536"
+      ],
+      "actual_world": [
+        33.0,
+        -752.7257080078125,
+        118.39234924316406
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 212,
+      "reference_world": [
+        33.0,
+        -736.9567260742188,
+        132.3096923828125
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12336443/16384",
+        "969193/8192"
+      ],
+      "actual_world": [
+        33.0,
+        -752.9567260742188,
+        118.3096923828125
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 213,
+      "reference_world": [
+        33.0,
+        -737.178466796875,
+        132.20480346679688
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-3085019/4096",
+        "3873335/32768"
+      ],
+      "actual_world": [
+        33.0,
+        -753.178466796875,
+        118.20480346679688
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 214,
+      "reference_world": [
+        33.0,
+        -737.388916015625,
+        132.07867431640625
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-3085881/4096",
+        "1934601/16384"
+      ],
+      "actual_world": [
+        33.0,
+        -753.388916015625,
+        118.07867431640625
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 215,
+      "reference_world": [
+        33.0,
+        -737.5859985351562,
+        131.93252563476562
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12346753/16384",
+        "3864413/32768"
+      ],
+      "actual_world": [
+        33.0,
+        -753.5859985351562,
+        117.93252563476562
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 216,
+      "reference_world": [
+        33.0,
+        -737.7677612304688,
+        131.76776123046875
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12349731/16384",
+        "1929507/16384"
+      ],
+      "actual_world": [
+        33.0,
+        -753.7677612304688,
+        117.76776123046875
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 217,
+      "reference_world": [
+        33.0,
+        -737.9325561523438,
+        131.5859832763672
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12352431/16384",
+        "7706115/65536"
+      ],
+      "actual_world": [
+        33.0,
+        -753.9325561523438,
+        117.58598327636719
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 218,
+      "reference_world": [
+        33.0,
+        -738.0786743164062,
+        131.38893127441406
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12354825/16384",
+        "7693201/65536"
+      ],
+      "actual_world": [
+        33.0,
+        -754.0786743164062,
+        117.38893127441406
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 219,
+      "reference_world": [
+        33.0,
+        -738.2047729492188,
+        131.17849731445312
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12356891/16384",
+        "3839705/32768"
+      ],
+      "actual_world": [
+        33.0,
+        -754.2047729492188,
+        117.17849731445312
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 220,
+      "reference_world": [
+        33.0,
+        -738.3096923828125,
+        130.9567108154297
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-6179305/8192",
+        "7664875/65536"
+      ],
+      "actual_world": [
+        33.0,
+        -754.3096923828125,
+        116.95671081542969
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 221,
+      "reference_world": [
+        33.0,
+        -738.392333984375,
+        130.7257080078125
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-3089991/4096",
+        "956217/8192"
+      ],
+      "actual_world": [
+        33.0,
+        -754.392333984375,
+        116.7257080078125
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 222,
+      "reference_world": [
+        33.0,
+        -738.4519653320312,
+        130.48773193359375
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12360941/16384",
+        "1908535/16384"
+      ],
+      "actual_world": [
+        33.0,
+        -754.4519653320312,
+        116.48773193359375
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 223,
+      "reference_world": [
+        33.0,
+        -738.4879760742188,
+        130.2450408935547
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-12361531/16384",
+        "7618235/65536"
+      ],
+      "actual_world": [
+        33.0,
+        -754.4879760742188,
+        116.24504089355469
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 224,
+      "reference_world": [
+        33.0,
+        -738.5,
+        130.0
+      ],
+      "reference_neutral_exact": [
+        "33",
+        "-1509/2",
+        "116"
+      ],
+      "actual_world": [
+        33.0,
+        -754.5,
+        116.0
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 225,
+      "reference_world": [
+        33.000003814697266,
+        -738.4879760742188,
+        129.7549591064453
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12361531/16384",
+        "7586117/65536"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -754.4879760742188,
+        115.75495910644531
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 226,
+      "reference_world": [
+        33.000003814697266,
+        -738.4519653320312,
+        129.51226806640625
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12360941/16384",
+        "1892553/16384"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -754.4519653320312,
+        115.51226806640625
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 227,
+      "reference_world": [
+        33.000003814697266,
+        -738.392333984375,
+        129.2742919921875
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-3089991/4096",
+        "944327/8192"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -754.392333984375,
+        115.2742919921875
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 228,
+      "reference_world": [
+        33.000003814697266,
+        -738.3096923828125,
+        129.0432891845703
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-6179305/8192",
+        "7539477/65536"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -754.3096923828125,
+        115.04328918457031
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 229,
+      "reference_world": [
+        33.000003814697266,
+        -738.2047729492188,
+        128.82150268554688
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12356891/16384",
+        "3762471/32768"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -754.2047729492188,
+        114.82150268554688
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 230,
+      "reference_world": [
+        33.000003814697266,
+        -738.0786743164062,
+        128.61106872558594
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12354825/16384",
+        "7511151/65536"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -754.0786743164062,
+        114.61106872558594
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 231,
+      "reference_world": [
+        33.000003814697266,
+        -737.9325561523438,
+        128.4140167236328
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12352431/16384",
+        "7498237/65536"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -753.9325561523438,
+        114.41401672363281
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 232,
+      "reference_world": [
+        33.000003814697266,
+        -737.7677612304688,
+        128.23223876953125
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12349731/16384",
+        "1871581/16384"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -753.7677612304688,
+        114.23223876953125
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 233,
+      "reference_world": [
+        33.000003814697266,
+        -737.5859985351562,
+        128.06747436523438
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12346753/16384",
+        "3737763/32768"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -753.5859985351562,
+        114.06747436523438
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 234,
+      "reference_world": [
+        33.000003814697266,
+        -737.388916015625,
+        127.92132568359375
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-3085881/4096",
+        "1866487/16384"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -753.388916015625,
+        113.92132568359375
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 235,
+      "reference_world": [
+        33.000003814697266,
+        -737.178466796875,
+        127.79519653320312
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-3085019/4096",
+        "3728841/32768"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -753.178466796875,
+        113.79519653320312
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 236,
+      "reference_world": [
+        33.000003814697266,
+        -736.9567260742188,
+        127.6903076171875
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12336443/16384",
+        "931351/8192"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -752.9567260742188,
+        113.6903076171875
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 237,
+      "reference_world": [
+        33.000003814697266,
+        -736.7257080078125,
+        127.60765075683594
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-6166329/8192",
+        "7445391/65536"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -752.7257080078125,
+        113.60765075683594
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 238,
+      "reference_world": [
+        33.000003814697266,
+        -736.4877319335938,
+        127.54803466796875
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12328759/16384",
+        "1860371/16384"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -752.4877319335938,
+        113.54803466796875
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 239,
+      "reference_world": [
+        33.000003814697266,
+        -736.2450561523438,
+        127.51203918457031
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12324783/16384",
+        "7439125/65536"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -752.2450561523438,
+        113.51203918457031
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 240,
+      "reference_world": [
+        33.000003814697266,
+        -736.0,
+        127.5
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-752",
+        "227/2"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -752.0,
+        113.5
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 241,
+      "reference_world": [
+        33.000003814697266,
+        -735.7549438476562,
+        127.51203918457031
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12316753/16384",
+        "7439125/65536"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -751.7549438476562,
+        113.51203918457031
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 242,
+      "reference_world": [
+        33.000003814697266,
+        -735.5122680664062,
+        127.54803466796875
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12312777/16384",
+        "1860371/16384"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -751.5122680664062,
+        113.54803466796875
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 243,
+      "reference_world": [
+        33.000003814697266,
+        -735.2742919921875,
+        127.60765075683594
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-6154439/8192",
+        "7445391/65536"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -751.2742919921875,
+        113.60765075683594
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 244,
+      "reference_world": [
+        33.000003814697266,
+        -735.0432739257812,
+        127.6903076171875
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12305093/16384",
+        "931351/8192"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -751.0432739257812,
+        113.6903076171875
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 245,
+      "reference_world": [
+        33.000003814697266,
+        -734.821533203125,
+        127.79519653320312
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-3075365/4096",
+        "3728841/32768"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -750.821533203125,
+        113.79519653320312
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 246,
+      "reference_world": [
+        33.000003814697266,
+        -734.611083984375,
+        127.92132568359375
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-3074503/4096",
+        "1866487/16384"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -750.611083984375,
+        113.92132568359375
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 247,
+      "reference_world": [
+        33.000003814697266,
+        -734.4140014648438,
+        128.06747436523438
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12294783/16384",
+        "3737763/32768"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -750.4140014648438,
+        114.06747436523438
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 248,
+      "reference_world": [
+        33.000003814697266,
+        -734.2322387695312,
+        128.23223876953125
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12291805/16384",
+        "1871581/16384"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -750.2322387695312,
+        114.23223876953125
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 249,
+      "reference_world": [
+        33.000003814697266,
+        -734.0674438476562,
+        128.4140167236328
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12289105/16384",
+        "7498237/65536"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -750.0674438476562,
+        114.41401672363281
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 250,
+      "reference_world": [
+        33.000003814697266,
+        -733.9213256835938,
+        128.61106872558594
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12286711/16384",
+        "7511151/65536"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -749.9213256835938,
+        114.61106872558594
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 251,
+      "reference_world": [
+        33.000003814697266,
+        -733.7952270507812,
+        128.82150268554688
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12284645/16384",
+        "3762471/32768"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -749.7952270507812,
+        114.82150268554688
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 252,
+      "reference_world": [
+        33.000003814697266,
+        -733.6903076171875,
+        129.0432891845703
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-6141463/8192",
+        "7539477/65536"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -749.6903076171875,
+        115.04328918457031
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 253,
+      "reference_world": [
+        33.000003814697266,
+        -733.607666015625,
+        129.2742919921875
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-3070393/4096",
+        "944327/8192"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -749.607666015625,
+        115.2742919921875
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 254,
+      "reference_world": [
+        33.000003814697266,
+        -733.5480346679688,
+        129.51226806640625
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12280595/16384",
+        "1892553/16384"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -749.5480346679688,
+        115.51226806640625
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    },
+    {
+      "vertex": 255,
+      "reference_world": [
+        33.000003814697266,
+        -733.5120239257812,
+        129.7549591064453
+      ],
+      "reference_neutral_exact": [
+        "8650753/262144",
+        "-12280005/16384",
+        "7586117/65536"
+      ],
+      "actual_world": [
+        33.000003814697266,
+        -749.5120239257812,
+        115.75495910644531
+      ],
+      "difference_exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_coordinate_difference_exact": "0",
+      "within_representation_bound": true
+    }
+  ],
+  "passed": true,
+  "physical_tolerance_added": false
+}

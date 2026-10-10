@@ -1,0 +1,133 @@
+{
+  "adapter": "Apple M4 (Apple9)",
+  "completed": true,
+  "first_settle_s": 0.0,
+  "ready_ms": 752.25,
+  "undrawn_waits": 0,
+  "views": [
+    {
+      "at": [
+        0.0,
+        3.0,
+        120.0
+      ],
+      "id": "01_door_eye",
+      "mode": "before",
+      "pos": [
+        0.0,
+        1.70000004768372,
+        16.0
+      ],
+      "preset_1_mid": {
+        "draw_shadow": 1349.0,
+        "draw_visible": 408.0,
+        "frame_ms": 8.45,
+        "objects_visible": 408.0,
+        "primitives_shadow": 151434.0,
+        "primitives_visible": 46504.0,
+        "samples": 24
+      },
+      "terrain_settle_s": 0.0
+    },
+    {
+      "at": [
+        0.0,
+        3.0,
+        60.0
+      ],
+      "id": "02_platform",
+      "mode": "before",
+      "pos": [
+        -5.98999977111816,
+        3.26999998092651,
+        -1.9099999666214
+      ],
+      "preset_1_mid": {
+        "draw_shadow": 4507.0,
+        "draw_visible": 992.0,
+        "frame_ms": 10.41,
+        "objects_visible": 992.0,
+        "primitives_shadow": 558907.0,
+        "primitives_visible": 123356.0,
+        "samples": 24
+      },
+      "terrain_settle_s": 0.0
+    },
+    {
+      "at": [
+        0.0,
+        6.0,
+        400.0
+      ],
+      "id": "03_apron_out",
+      "mode": "before",
+      "pos": [
+        0.0,
+        1.70000004768372,
+        44.0
+      ],
+      "preset_1_mid": {
+        "draw_shadow": 67.0,
+        "draw_visible": 16.0,
+        "frame_ms": 6.32,
+        "objects_visible": 16.0,
+        "primitives_shadow": 3342.0,
+        "primitives_visible": 738.0,
+        "samples": 24
+      },
+      "terrain_settle_s": 0.0
+    },
+    {
+      "at": [
+        0.0,
+        2.40000009536743,
+        3.0
+      ],
+      "id": "04_chase_cam",
+      "mode": "before",
+      "pos": [
+        0.0,
+        6.19999980926514,
+        -10.0
+      ],
+      "preset_1_mid": {
+        "draw_shadow": 5980.0,
+        "draw_visible": 1572.0,
+        "frame_ms": 11.6,
+        "objects_visible": 1572.0,
+        "primitives_shadow": 824537.0,
+        "primitives_visible": 212482.0,
+        "samples": 24
+      },
+      "terrain_settle_s": 0.0
+    },
+    {
+      "at": [
+        0.0,
+        6.0,
+        0.0
+      ],
+      "id": "05_back_at_hangar",
+      "mode": "before",
+      "pos": [
+        70.0,
+        28.0,
+        190.0
+      ],
+      "preset_1_mid": {
+        "draw_shadow": 9059.0,
+        "draw_visible": 2543.0,
+        "frame_ms": 8.2,
+        "objects_visible": 2543.0,
+        "primitives_shadow": 1023079.0,
+        "primitives_visible": 282389.0,
+        "samples": 24
+      },
+      "terrain_settle_s": 0.0
+    }
+  ],
+  "window": [
+    3420,
+    2146
+  ]
+}

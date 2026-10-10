@@ -1,0 +1,114 @@
+{
+  "input_hashes": {
+    "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a",
+    "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749"
+  },
+  "candidate": "outputs/art/assets/mantis_lux/2026-10-08_0012_surface_contact_sample_v20/workfiles/candidate_a4.blend",
+  "sha256": "2f7f39dfab9de26d6f7d0e58e000984502f9eca17b523c33c6ec8fe081cf88cc",
+  "restore_ids": [
+    "ext.rcs.-1.0.body",
+    "ext.rcs.-1.0.flange",
+    "ext.rcs.-1.0.mount",
+    "ext.rcs.-1.0.nozzle",
+    "ext.rcs.-1.0.throat",
+    "ext.rcs.-1.1.body",
+    "ext.rcs.-1.1.flange",
+    "ext.rcs.-1.1.mount",
+    "ext.rcs.-1.1.nozzle",
+    "ext.rcs.-1.1.throat",
+    "ext.rcs.1.0.body",
+    "ext.rcs.1.0.flange",
+    "ext.rcs.1.0.mount",
+    "ext.rcs.1.0.nozzle",
+    "ext.rcs.1.0.throat",
+    "ext.rcs.1.1.body",
+    "ext.rcs.1.1.flange",
+    "ext.rcs.1.1.mount",
+    "ext.rcs.1.1.nozzle",
+    "ext.rcs.1.1.throat",
+    "ext.repair_skin.lower",
+    "ext.repair_skin.upper"
+  ],
+  "edited": {
+    "B14.shield.inner.1": {
+      "original_bearing_vertices": 148,
+      "original_bearing_faces": 211,
+      "footprint": [
+        [
+          246,
+          -215
+        ],
+        [
+          464,
+          -238
+        ],
+        [
+          561,
+          -340
+        ],
+        [
+          460,
+          -438
+        ],
+        [
+          263,
+          -371
+        ]
+      ],
+      "thickness": 3.0,
+      "contact_offset": 0.005,
+      "source_faces": 120,
+      "plane_switch_constraints": 51,
+      "risers": 17,
+      "cdt_constraints": 211,
+      "planar_numerical_merge_m": 0.0005
+    },
+    "B14.shield.root.1": {
+      "original_bearing_vertices": 308,
+      "original_bearing_faces": 505,
+      "footprint": [
+        [
+          256,
+          -20
+        ],
+        [
+          464,
+          -55
+        ],
+        [
+          590,
+          -149
+        ],
+        [
+          461,
+          -206
+        ],
+        [
+          238,
+          -181
+        ]
+      ],
+      "thickness": 3.0,
+      "contact_offset": 0.005,
+      "source_faces": 155,
+      "plane_switch_constraints": 102,
+      "risers": 3,
+      "cdt_constraints": 277,
+      "planar_numerical_merge_m": 0.0005
+    }
+  },
+  "non_target_count": 1935,
+  "non_target_changed": [],
+  "objects": 1959,
+  "timing": {
+    "total_seconds": 0.9243935420236085,
+    "save_seconds": 0.0383526660152711,
+    "peak_rss_bytes": 406454272
+  },
+  "status": "built_pending_independent_author_check",
+  "environment": {
+    "blender": "5.2.1 LTS",
+    "executable": "/Applications/Blender.app/Contents/MacOS/Blender",
+    "renderer": "CYCLES"
+  }
+}

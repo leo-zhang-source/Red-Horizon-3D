@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "reviewer": "assistant actual image inspection",
+  "scope": "exterior detail pass; user visual acceptance pending",
+  "views": [
+    {
+      "path": "renders/preview/planar/hero.png",
+      "observed": true,
+      "finding": "Original manta silhouette retained; clean narrow armor courses, small entry and dominant laser. Sampled-grid speckling absent."
+    },
+    {
+      "path": "renders/preview/planar/top.png",
+      "observed": true,
+      "finding": "194 separate fitted armor panels; service-bay legacy opening covered, no serrated panel fragments."
+    },
+    {
+      "path": "renders/preview/planar/rear.png",
+      "observed": true,
+      "finding": "Complete tail and both wing tips visible; no crop after wider framing."
+    },
+    {
+      "path": "renders/preview/planar/belly.png",
+      "observed": true,
+      "finding": "Service cassettes lie along hull slopes; nozzle clusters readable under temporary fill; source shell fold relief retained."
+    },
+    {
+      "path": "renders/preview/planar/laser.png",
+      "observed": true,
+      "finding": "Independent muzzle segments, focus clamps and cradle braces; small entry remains distinct."
+    },
+    {
+      "path": "renders/preview/planar/portal.png",
+      "observed": true,
+      "finding": "Three reference craft visible across compact deck; added jamb pieces outside opening."
+    },
+    {
+      "path": "renders/preview/planar/dorsal.png",
+      "observed": true,
+      "finding": "Ring clamps, rams, spine crossbars and sloped louver banks readable."
+    },
+    {
+      "path": "renders/preview/planar/turret.png",
+      "observed": true,
+      "finding": "Original pod retained; cheek armor, vents, sensor and barrel sleeves readable, no apparent hovering service tables."
+    },
+    {
+      "path": "renders/preview/planar/solid_hero.png",
+      "observed": true,
+      "finding": "Clean solid depth rendering with near clip 2m; no former large patches."
+    },
+    {
+      "path": "renders/preview/planar/solid_rear.png",
+      "observed": true,
+      "finding": "Solid rear view retains seams without prior fragmentation."
+    }
+  ],
+  "diagnostic_comparison": [
+    "renders/preview/source_clip_0.01.png",
+    "renders/preview/source_clip_2.png"
+  ],
+  "limitations": [
+    "No live GUI orbit/frame-rate measurement",
+    "No motion or Godot gameplay validation",
+    "Original faceted silhouette retained; not final texture/LOD pass"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "scope": "Document coverage and four source hashes only; no runtime/scene tests",
+  "passed": true,
+  "checks": [
+    {
+      "name": "outputs/knowledge/mantis_handoff/2026-10-05_2236_combat_exploration_v01/reports/HANDOFF.md",
+      "passed": true
+    },
+    {
+      "name": "outputs/art/assets/mantis_lux/2026-10-05_2004_alien_decks_v03/data/architecture.json",
+      "passed": true
+    },
+    {
+      "name": "outputs/art/assets/mantis_lux/2026-10-05_2004_alien_decks_v03/models/checkpoints/mantis_lux_v03_review.blend",
+      "passed": true
+    },
+    {
+      "name": "godot_project/project.godot",
+      "passed": true
+    },
+    {
+      "name": "room_section_r01",
+      "passed": true
+    },
+    {
+      "name": "room_section_r02",
+      "passed": true
+    },
+    {
+      "name": "room_section_r03",
+      "passed": true
+    },
+    {
+      "name": "room_section_r04",
+      "passed": true
+    },
+    {
+      "name": "room_section_r05",
+      "passed": true
+    },
+    {
+      "name": "room_section_r06",
+      "passed": true
+    },
+    {
+      "name": "room_section_r07",
+      "passed": true
+    },
+    {
+      "name": "room_section_r08",
+      "passed": true
+    },
+    {
+      "name": "room_section_r09",
+      "passed": true
+    },
+    {
+      "name": "lower_route_is_optional",
+      "passed": true
+    }
+  ]
+}

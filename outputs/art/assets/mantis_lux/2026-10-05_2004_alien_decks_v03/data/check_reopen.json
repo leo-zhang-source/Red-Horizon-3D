@@ -1,0 +1,98 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "322 original exterior flight core mechanism objects protected",
+      "passed": true,
+      "detail": {
+        "max_error": 0,
+        "bad": []
+      }
+    },
+    {
+      "name": "sampled route floors continuous on flat and stairs",
+      "passed": true,
+      "detail": {
+        "samples": 17172,
+        "failures": []
+      }
+    },
+    {
+      "name": "2.1m headroom above actual sampled ground",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "0.8m-wide body route sweeps clear",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "six actual stair flights: 0.2m risers / 0.4m treads / >=6m width",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "three 16m-separated functional decks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "nine rooms retain distinct missions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "keel supports terminate at measured inner hull",
+      "passed": true,
+      "detail": {
+        "count": 23,
+        "bad": []
+      }
+    },
+    {
+      "name": "original fly-in and landing route preserved",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "40m inlet still permits three span envelopes",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "lift independent parked platform and closed remote gates",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "airlock has four independently sliding leaves",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coolant supply return and laser power trunk modeled",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous source and 555 runtime files unchanged",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "IDs unique and asset budget respected",
+      "passed": true,
+      "detail": {
+        "objects": 1806,
+        "triangles": 73611
+      }
+    },
+    {
+      "name": "no external texture dependencies",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "triangles": 73611
+}

@@ -1,0 +1,202 @@
+{
+  "status": "planning_only_no_new_scene",
+  "actual_source_manifest": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json",
+  "owned_count": 25,
+  "meshes": 22,
+  "changed_ids": [
+    "B14.laser.fitted_plinth",
+    "B14.laser.foundation",
+    "B21.laser.support.yaw_bridge",
+    "B14.laser.yoke.-1",
+    "B14.laser.yoke.1"
+  ],
+  "unchanged_meshes": 17,
+  "protected_roots": 3,
+  "protected_non_target": 1913,
+  "new_ids": [],
+  "removed_ids": [],
+  "interfaces": "data/interface_targets.json",
+  "licenses_and_old_proofs_are_different": "data/evidence_invalidation.json",
+  "old_pair_proofs_invalidated": 95,
+  "old_pair_proofs_conditional": 136,
+  "source_is_unaccepted": true,
+  "assembly_writer": "P-assigned assembly B only; not this task",
+  "source_manifest_sha256": "da7ddf54c108601b9a30eaf2664846253203ba5b1e1493a6db661e36a36cf750",
+  "object_plan_entries": [
+    {
+      "id": "B14.laser.platform",
+      "old_parent": "laser.mount",
+      "geometry_change_proposed": false,
+      "matrix_policy": "exact frozen original matrix; no rest placement change",
+      "entry_source": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json#owned_objects/B14.laser.platform"
+    },
+    {
+      "id": "B14.laser.yaw",
+      "old_parent": "B14.laser.platform",
+      "geometry_change_proposed": false,
+      "matrix_policy": "exact frozen original matrix; no rest placement change",
+      "entry_source": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json#owned_objects/B14.laser.yaw"
+    },
+    {
+      "id": "B14.laser.pitch",
+      "old_parent": "B14.laser.yaw",
+      "geometry_change_proposed": false,
+      "matrix_policy": "exact frozen original matrix; no rest placement change",
+      "entry_source": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json#owned_objects/B14.laser.pitch"
+    },
+    {
+      "id": "B14.laser.fitted_plinth",
+      "old_parent": "B14.laser.platform",
+      "geometry_change_proposed": true,
+      "matrix_policy": "exact frozen original matrix; no rest placement change",
+      "entry_source": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json#owned_objects/B14.laser.fitted_plinth"
+    },
+    {
+      "id": "B14.laser.foundation",
+      "old_parent": "B14.laser.platform",
+      "geometry_change_proposed": true,
+      "matrix_policy": "exact frozen original matrix; no rest placement change",
+      "entry_source": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json#owned_objects/B14.laser.foundation"
+    },
+    {
+      "id": "B14.laser.bearing",
+      "old_parent": "B14.laser.platform",
+      "geometry_change_proposed": false,
+      "matrix_policy": "exact frozen original matrix; no rest placement change",
+      "entry_source": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json#owned_objects/B14.laser.bearing"
+    },
+    {
+      "id": "B14.laser.bearing_inlay",
+      "old_parent": "B14.laser.platform",
+      "geometry_change_proposed": false,
+      "matrix_policy": "exact frozen original matrix; no rest placement change",
+      "entry_source": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json#owned_objects/B14.laser.bearing_inlay"
+    },
+    {
+      "id": "B14.laser.yoke.-1",
+      "old_parent": "B14.laser.yaw",
+      "geometry_change_proposed": true,
+      "matrix_policy": "exact frozen original matrix; no rest placement change",
+      "entry_source": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json#owned_objects/B14.laser.yoke.-1"
+    },
+    {
+      "id": "B14.laser.yoke.1",
+      "old_parent": "B14.laser.yaw",
+      "geometry_change_proposed": true,
+      "matrix_policy": "exact frozen original matrix; no rest placement change",
+      "entry_source": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json#owned_objects/B14.laser.yoke.1"
+    },
+    {
+      "id": "B14.laser.yoke_trim.-1",
+      "old_parent": "B14.laser.yaw",
+      "geometry_change_proposed": false,
+      "matrix_policy": "exact frozen original matrix; no rest placement change",
+      "entry_source": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json#owned_objects/B14.laser.yoke_trim.-1"
+    },
+    {
+      "id": "B14.laser.yoke_trim.1",
+      "old_parent": "B14.laser.yaw",
+      "geometry_change_proposed": false,
+      "matrix_policy": "exact frozen original matrix; no rest placement change",
+      "entry_source": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json#owned_objects/B14.laser.yoke_trim.1"
+    },
+    {
+      "id": "B14.laser.trunnion.-1",
+      "old_parent": "B14.laser.pitch",
+      "geometry_change_proposed": false,
+      "matrix_policy": "exact frozen original matrix; no rest placement change",
+      "entry_source": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json#owned_objects/B14.laser.trunnion.-1"
+    },
+    {
+      "id": "B14.laser.trunnion.1",
+      "old_parent": "B14.laser.pitch",
+      "geometry_change_proposed": false,
+      "matrix_policy": "exact frozen original matrix; no rest placement change",
+      "entry_source": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json#owned_objects/B14.laser.trunnion.1"
+    },
+    {
+      "id": "B14.laser.axle_cap.-1",
+      "old_parent": "B14.laser.pitch",
+      "geometry_change_proposed": false,
+      "matrix_policy": "exact frozen original matrix; no rest placement change",
+      "entry_source": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json#owned_objects/B14.laser.axle_cap.-1"
+    },
+    {
+      "id": "B14.laser.axle_cap.1",
+      "old_parent": "B14.laser.pitch",
+      "geometry_change_proposed": false,
+      "matrix_policy": "exact frozen original matrix; no rest placement change",
+      "entry_source": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json#owned_objects/B14.laser.axle_cap.1"
+    },
+    {
+      "id": "B21.laser.support.yaw_bridge",
+      "old_parent": "B14.laser.yaw",
+      "geometry_change_proposed": true,
+      "matrix_policy": "exact frozen original matrix; no rest placement change",
+      "entry_source": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json#owned_objects/B21.laser.support.yaw_bridge"
+    },
+    {
+      "id": "B14.laser.optical_hull",
+      "old_parent": "B14.laser.pitch",
+      "geometry_change_proposed": false,
+      "matrix_policy": "exact frozen original matrix; no rest placement change",
+      "entry_source": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json#owned_objects/B14.laser.optical_hull"
+    },
+    {
+      "id": "B14.laser.rear_collar",
+      "old_parent": "B14.laser.pitch",
+      "geometry_change_proposed": false,
+      "matrix_policy": "exact frozen original matrix; no rest placement change",
+      "entry_source": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json#owned_objects/B14.laser.rear_collar"
+    },
+    {
+      "id": "B14.laser.muzzle_armor",
+      "old_parent": "B14.laser.pitch",
+      "geometry_change_proposed": false,
+      "matrix_policy": "exact frozen original matrix; no rest placement change",
+      "entry_source": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json#owned_objects/B14.laser.muzzle_armor"
+    },
+    {
+      "id": "B14.laser.focus_bezel",
+      "old_parent": "B14.laser.pitch",
+      "geometry_change_proposed": false,
+      "matrix_policy": "exact frozen original matrix; no rest placement change",
+      "entry_source": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json#owned_objects/B14.laser.focus_bezel"
+    },
+    {
+      "id": "B14.laser.focus_outer",
+      "old_parent": "B14.laser.pitch",
+      "geometry_change_proposed": false,
+      "matrix_policy": "exact frozen original matrix; no rest placement change",
+      "entry_source": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json#owned_objects/B14.laser.focus_outer"
+    },
+    {
+      "id": "B14.laser.focus_red",
+      "old_parent": "B14.laser.pitch",
+      "geometry_change_proposed": false,
+      "matrix_policy": "exact frozen original matrix; no rest placement change",
+      "entry_source": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json#owned_objects/B14.laser.focus_red"
+    },
+    {
+      "id": "B14.laser.recessed_lens",
+      "old_parent": "B14.laser.pitch",
+      "geometry_change_proposed": false,
+      "matrix_policy": "exact frozen original matrix; no rest placement change",
+      "entry_source": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json#owned_objects/B14.laser.recessed_lens"
+    },
+    {
+      "id": "B14.laser.inner_optic",
+      "old_parent": "B14.laser.pitch",
+      "geometry_change_proposed": false,
+      "matrix_policy": "exact frozen original matrix; no rest placement change",
+      "entry_source": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json#owned_objects/B14.laser.inner_optic"
+    },
+    {
+      "id": "B14.laser.dorsal_cap",
+      "old_parent": "B14.laser.pitch",
+      "geometry_change_proposed": false,
+      "matrix_policy": "exact frozen original matrix; no rest placement change",
+      "entry_source": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json#owned_objects/B14.laser.dorsal_cap"
+    }
+  ]
+}

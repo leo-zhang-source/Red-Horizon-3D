@@ -1,0 +1,24 @@
+{
+  "passed": 17,
+  "fixtures": [
+    "closed_tetra",
+    "orientation_reversed_still_closed",
+    "open_boundary",
+    "duplicate_triangle",
+    "degenerate",
+    "inconsistent_winding",
+    "disjoint_components",
+    "vertex_link_pinch",
+    "coplanar_common_edge",
+    "coplanar_common_vertex",
+    "coplanar_area_overlap",
+    "noncoplanar_crossing",
+    "noncoplanar_edge",
+    "tiny_positive_gap",
+    "unindexed_coincident_vertex_not_welded",
+    "strict_cell_budget",
+    "strict_narrow_budget"
+  ],
+  "production_geometry_runs": 0,
+  "Blender_runs": 0
+}

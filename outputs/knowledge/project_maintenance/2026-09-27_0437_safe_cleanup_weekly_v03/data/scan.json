@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-09-27T11:13:03-07:00",
+  "mode": "dry_run",
+  "candidate_count": 3,
+  "candidate_bytes": 368946502,
+  "candidates": [
+    {
+      "path": "outputs/game/systems/frontal_combat/2026-09-13_2251_frontal_combat_v01/temp/godot_copy/.godot",
+      "rule": "historical_engine_cache",
+      "kind": "directory",
+      "age_days": 13.43,
+      "size_bytes": 122995147
+    },
+    {
+      "path": "outputs/game/systems/frontal_combat/2026-09-14_2115_m5_validation_v02/temp/godot_copy/.godot",
+      "rule": "historical_engine_cache",
+      "kind": "directory",
+      "age_days": 12.58,
+      "size_bytes": 122995150
+    },
+    {
+      "path": "outputs/game/systems/mars_terrain/2026-09-13_1637_zion_restyle_plan_v01/temp/godot_copy/.godot",
+      "rule": "historical_engine_cache",
+      "kind": "directory",
+      "age_days": 13.79,
+      "size_bytes": 122956205
+    }
+  ],
+  "protected_current_targets": [
+    "godot_project",
+    "outputs/art/assets/robot_arm/2026-09-08_1735_robot_arm_animation_v09",
+    "outputs/art/worlds/red_horizon_hangar/2026-09-09_1539_texture_tiling_fix_v11",
+    "outputs/game/levels/red_horizon_hangar/exterior/2026-09-13_1341_exterior_v01",
+    "outputs/game/levels/red_horizon_hangar/intro/2026-09-13_1459_distance_limit_off_v12",
+    "outputs/game/levels/red_horizon_hangar/robot_arm/2026-09-09_1648_robot_autoplay_sparks_v02",
+    "outputs/game/systems/frontal_combat/2026-09-15_1546_arc_dogfight_v03",
+    "outputs/game/systems/mars_terrain/2026-09-12_1824_infinite_terrain_v01",
+    "outputs/game/systems/mars_terrain/2026-09-13_1804_zion_restyle_v02",
+    "outputs/knowledge/animation_workflows/2026-09-09_1532_animation_workflow_lessons_v01",
+    "outputs/knowledge/animation_workflows/2026-09-09_1532_animation_workflow_lessons_v01/reports/animation_workflow_lessons.md"
+  ]
+}

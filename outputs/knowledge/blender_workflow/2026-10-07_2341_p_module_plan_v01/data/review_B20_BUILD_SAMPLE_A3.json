@@ -1,0 +1,41 @@
+{
+  "task_id": "B20_BUILD_SAMPLE_A3",
+  "registration_sha256": "70758dbdd28fd1b7f6cd41b9ba08bc680dc87e795a754aeecfefb37cc815e034",
+  "scope_review": "accepted_for_bounded_execution",
+  "module_ids": [
+    "B14.shield.inner.1",
+    "B14.shield.root.1",
+    "ext.rcs.-1.0.body",
+    "ext.rcs.-1.0.flange",
+    "ext.rcs.-1.0.mount",
+    "ext.rcs.-1.0.nozzle",
+    "ext.rcs.-1.0.throat",
+    "ext.rcs.-1.1.body",
+    "ext.rcs.-1.1.flange",
+    "ext.rcs.-1.1.mount",
+    "ext.rcs.-1.1.nozzle",
+    "ext.rcs.-1.1.throat",
+    "ext.rcs.1.0.body",
+    "ext.rcs.1.0.flange",
+    "ext.rcs.1.0.mount",
+    "ext.rcs.1.0.nozzle",
+    "ext.rcs.1.0.throat",
+    "ext.rcs.1.1.body",
+    "ext.rcs.1.1.flange",
+    "ext.rcs.1.1.mount",
+    "ext.rcs.1.1.nozzle",
+    "ext.rcs.1.1.throat",
+    "ext.repair_skin.lower",
+    "ext.repair_skin.upper"
+  ],
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_0012_surface_contact_sample_v20",
+  "findings": [
+    "P read entire a3 script and A2_FAILURE_METHOD evidence; restore22 unchanged and only two shield meshes.",
+    "Adds actual plane-switch constraints/step risers, outward-only thickness; does not modify source upper/lower surfaces. Actual solved surface contact/topology/self-intersection still unverified.",
+    "Preserves two unused original materials in allowed unused slots; metadata outputs a3 separate. First geometry repair.",
+    "Original signed gap<=.02 remains. Any nearest-contact check supplement must not conceal real interior vertical-gap/penetration failures; classify step boundaries with explicit actual triangles and evidence."
+  ],
+  "guard_preflight": "passed",
+  "registered_at": "2026-10-08T08:01:31.270964+00:00",
+  "model_execution": "by B only, not executed by P"
+}

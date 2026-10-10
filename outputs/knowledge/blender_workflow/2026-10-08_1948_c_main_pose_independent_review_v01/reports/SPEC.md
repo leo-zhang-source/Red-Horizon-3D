@@ -1,0 +1,3 @@
+# C scope — B42 frozen read-only pose validation
+
+P23 `C_READONLY_POSE_REVIEW_TASK.md` assigns C an independent read-only audit of B42's fixed actual extraction on the unchanged B38 candidate. Verify 150 local files/190 input references, the 117 pose grid, 13 pitch/5 yaw/4 fixed meshes plus three roots, actual evaluated matrices and actual world vertices against an independently composed binary64 ideal transform, the original B38 failed method, and frozen neutral/protection/restoration evidence. The 1e-4 m maximum coordinate bound remains fixed. This is a sampled temporary pose-method review, not a continuous motion, collision, interface, model or visual acceptance. No Blender process or model write is authorized.

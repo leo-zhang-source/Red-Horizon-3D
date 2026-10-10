@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-10-06_2127_motion_design_v07",
+  "source_runs": [
+    "2026-10-06_2021_orientation_fix_v06"
+  ],
+  "stage": "stage 3 static design blockout ready for user review",
+  "current_task": "V07-MECHANICAL-DESIGN",
+  "status": "design_blockout_validated_user_review_pending",
+  "candidate": "workfiles/mechanical_design_candidate.blend",
+  "accepted_checkpoint": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-06_2127_motion_design_v07/models/checkpoints/mantis_lux_mechanical_design_v07.blend",
+    "sha256": "90a4db6b39858284beab450cefa1eb0a6339f4ceefb58582c330a84d6044e139",
+    "scope": "Stage 3 static design: 18 reopened checks and 13 inspected views; user design acceptance pending; not production or independent C acceptance"
+  },
+  "attempt_count": 3,
+  "repair_limit": 3,
+  "spec_path": "reports/SPEC.md",
+  "plan_path": "reports/PLAN.md",
+  "manifest_path": "data/scene_manifest.json",
+  "environment_path": "data/source_snapshot.json",
+  "validation": {
+    "structural": {
+      "status": "passed",
+      "evidence": "data/check_reopen.json",
+      "checks": 18
+    },
+    "visual": {
+      "status": "passed_for_design_stage",
+      "evidence": "data/visual_review.json",
+      "views": 13
+    },
+    "author_self_check": "passed_for_static_design_stage",
+    "independent_component_review": "not_run_not_dispatched",
+    "early_assembly_check": "not_run",
+    "assembly_change_review": "not_run",
+    "user_design_review": "pending",
+    "user_final_acceptance": "not_run",
+    "motion_clearance": "not_run",
+    "engine_validation": "not_run",
+    "export": "not_required_for_stage3_review_blend"
+  },
+  "known_issues": [
+    "All proposed motion ranges await user design review and later actual full-motion checks",
+    "Laser guide hidden by source armor; cutaway render exposes mechanism",
+    "Independent B/C production and engine integration not started",
+    "Offline rendering does not measure interactive viewport or game frame rate"
+  ],
+  "blocked_reason": null,
+  "next_action": "User review v07 actual blockout and mechanical proposals, then freeze interface and initiate isolated part production/independent assembly according to docs/BLENDER_MODELING_PLAN.md",
+  "updated_at": "2026-10-06T21:48:40.572529-07:00",
+  "repair_count": 2,
+  "candidate_sha256": "0d37504c53bfd73709990f6876e4c21a789d7d86e26d985902d4b65105d9ba58"
+}

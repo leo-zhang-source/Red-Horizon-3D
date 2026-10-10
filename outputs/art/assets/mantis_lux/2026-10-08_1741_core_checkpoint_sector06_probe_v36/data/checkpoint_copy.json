@@ -1,0 +1,13 @@
+{
+  "source": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/workfiles/outer_local_initial.blend",
+    "sha256": "0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f"
+  },
+  "destination": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36/models/checkpoints/core05_outer_context_stage_checkpoint.blend",
+    "sha256": "0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f"
+  },
+  "byte_identical": true,
+  "blender_resave": false,
+  "scope": "A1739 local blockout acceptance of P13 base05 outer cap and outer.1 lower adaptation; C32 protected regressions. Inherited carrier05 technical scope retained. Entire context/final/user acceptance excluded."
+}

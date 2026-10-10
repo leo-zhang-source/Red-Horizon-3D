@@ -1,0 +1,58 @@
+{
+  "checks": {
+    "base_whole_vertical_thickness": true,
+    "shoe_whole_vertical_thickness": true,
+    "brace_upper_interface_nonpenetration": true,
+    "entire_shoe_top_exact_source": true
+  },
+  "passed": true,
+  "base": {
+    "upper_triangles": 129,
+    "lower_triangles": 169,
+    "upper_area_m2": 1796.4023280481751,
+    "lower_area_m2": 1796.4023280481751,
+    "upper_overlap_area_m2": 0,
+    "lower_overlap_area_m2": 0,
+    "upper_uncovered_area_m2": 0.0,
+    "lower_uncovered_area_m2": 0.0,
+    "covered_area_m2": 1796.4023280481742,
+    "cells": 322,
+    "minimum_signed_gap_m": 5.9944000244140625,
+    "maximum_signed_gap_m": 25.998397827148438,
+    "contact_within_0_02m_area_m2": 0.0,
+    "positive_free_gap_over_0_02m_area_m2": 1796.4023280481742
+  },
+  "shoe": {
+    "upper_triangles": 164,
+    "lower_triangles": 164,
+    "upper_area_m2": 123.62865640651762,
+    "lower_area_m2": 123.62865640651762,
+    "upper_overlap_area_m2": 0,
+    "lower_overlap_area_m2": 0,
+    "upper_uncovered_area_m2": 0.0,
+    "lower_uncovered_area_m2": 0.0,
+    "covered_area_m2": 123.62865640651762,
+    "cells": 164,
+    "minimum_signed_gap_m": 0.7946319580078125,
+    "maximum_signed_gap_m": 5.3633880615234375,
+    "contact_within_0_02m_area_m2": 0.0,
+    "positive_free_gap_over_0_02m_area_m2": 123.62865640651762
+  },
+  "brace_vs_shoe_top": {
+    "upper_triangles": 132,
+    "lower_triangles": 164,
+    "upper_area_m2": 2082.3056297442126,
+    "lower_area_m2": 123.62865640651762,
+    "upper_overlap_area_m2": 0,
+    "lower_overlap_area_m2": 0,
+    "upper_uncovered_area_m2": 1958.676973337695,
+    "lower_uncovered_area_m2": 0.0,
+    "covered_area_m2": 123.62865640651765,
+    "cells": 289,
+    "minimum_signed_gap_m": 0.0049896240234375,
+    "maximum_signed_gap_m": 4.6280059814453125,
+    "contact_within_0_02m_area_m2": 70.85023089889658,
+    "positive_free_gap_over_0_02m_area_m2": 52.778425507621044
+  },
+  "method": "Analytic extrema on all nonzero-area intersections of actual evaluated upper/lower triangle projections; unmodified shoe top and brace prove preserved contact/free regions even when classification cells straddle 0.02m."
+}

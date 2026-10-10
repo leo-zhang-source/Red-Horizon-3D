@@ -1,0 +1,3120 @@
+{
+  "hoses": [
+    {
+      "object": "EXP_Robot_HydraulicHose_0",
+      "source_curve": "Robot_HydraulicHose",
+      "bones": [
+        "HOSE_0_0",
+        "HOSE_0_1",
+        "HOSE_0_2",
+        "HOSE_0_3",
+        "HOSE_0_4",
+        "HOSE_0_5"
+      ],
+      "radius": 0.03500000014901161,
+      "vertices": 492,
+      "max_weight_error": 0.0
+    },
+    {
+      "object": "EXP_Robot_HydraulicHose_1",
+      "source_curve": "Robot_HydraulicHose.001",
+      "bones": [
+        "HOSE_1_0",
+        "HOSE_1_1",
+        "HOSE_1_2",
+        "HOSE_1_3",
+        "HOSE_1_4",
+        "HOSE_1_5"
+      ],
+      "radius": 0.03500000014901161,
+      "vertices": 492,
+      "max_weight_error": 0.0
+    },
+    {
+      "object": "EXP_Robot_HydraulicHose_2",
+      "source_curve": "Robot_HydraulicHose.002",
+      "bones": [
+        "HOSE_2_0",
+        "HOSE_2_1",
+        "HOSE_2_2",
+        "HOSE_2_3",
+        "HOSE_2_4",
+        "HOSE_2_5"
+      ],
+      "radius": 0.03500000014901161,
+      "vertices": 492,
+      "max_weight_error": 0.0
+    }
+  ],
+  "checks": [
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            9.902267292640298e-07,
+            1.1182822608526778e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            5.840038639982171e-07,
+            1.5266237824995157e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            7.152557373046875e-07,
+            1.215700987241932e-06
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.462793575839834,
+          "overlap_m": 0.5376073684123952,
+          "closed_end_clearance_m": 0.3641963066753589,
+          "aim_direction_error": 1.2435161866601197e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.0018288411717569,
+          "overlap_m": 0.5137126139249408,
+          "closed_end_clearance_m": 0.15739178809687498,
+          "aim_direction_error": 5.972094663188382e-08
+        }
+      ],
+      "sample": 0
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.2839233415447482e-06,
+            9.830249847454215e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.5266237824995157e-06,
+            1.066240299940009e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            3.371747880871523e-07,
+            4.76837158203125e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.4651959592464363,
+          "overlap_m": 0.5352049850057929,
+          "closed_end_clearance_m": 0.36659869008196116,
+          "aim_direction_error": 1.5013659396310624e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.005366105271766,
+          "overlap_m": 0.5101753498249317,
+          "closed_end_clearance_m": 0.16092905219688408,
+          "aim_direction_error": 5.963374150388733e-08
+        }
+      ],
+      "sample": 1
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            2.0784849851325388e-06,
+            8.259061849445711e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.1680077279964342e-06,
+            2.037049232797034e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            3.371747880871523e-07,
+            3.371747880871523e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.4675896375483541,
+          "overlap_m": 0.5328113067038751,
+          "closed_end_clearance_m": 0.368992368383879,
+          "aim_direction_error": 1.1697648814400719e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.0088905243808282,
+          "overlap_m": 0.5066509307158695,
+          "closed_end_clearance_m": 0.16445347130594629,
+          "aim_direction_error": 6.666604492132843e-08
+        }
+      ],
+      "sample": 2
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.3696104637475082e-06,
+            1.39020726557858e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.215700987241932e-06,
+            1.5451289888400699e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            5.840038639982171e-07,
+            5.331201499700045e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.4699752228152148,
+          "overlap_m": 0.5304257214370145,
+          "closed_end_clearance_m": 0.3713779536507396,
+          "aim_direction_error": 7.242792135187827e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.0124041755042343,
+          "overlap_m": 0.5031372795924633,
+          "closed_end_clearance_m": 0.16796712242935247,
+          "aim_direction_error": 6.674406255472048e-08
+        }
+      ],
+      "sample": 3
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.2672121301573098e-06,
+            8.596304119739507e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.066240299940009e-06,
+            2.0509541671377722e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.0115243642614567e-06,
+            8.920806376395086e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.4723521010698073,
+          "overlap_m": 0.528048843182422,
+          "closed_end_clearance_m": 0.37375483190533215,
+          "aim_direction_error": 1.194999734487045e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.015904145123587,
+          "overlap_m": 0.4996373099731106,
+          "closed_end_clearance_m": 0.1714670920487052,
+          "aim_direction_error": 1.3339712671781986e-07
+        }
+      ],
+      "sample": 4
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.5451289888400699e-06,
+            8.259061849445711e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.9804534585280597e-06,
+            1.3696104637475082e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.1680077279964342e-06,
+            1.1680077279964342e-06
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.474720545708645,
+          "overlap_m": 0.5256803985435843,
+          "closed_end_clearance_m": 0.3761232765441698,
+          "aim_direction_error": 2.6143470495228097e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.0193919153353797,
+          "overlap_m": 0.49614953976131804,
+          "closed_end_clearance_m": 0.17495486226049778,
+          "aim_direction_error": 5.963374150388733e-08
+        }
+      ],
+      "sample": 5
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.5993604499100135e-06,
+            1.581489939859104e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.5078914929239175e-06,
+            1.430511474609375e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.0925711858167266e-06,
+            3.371747880871523e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.477080338079901,
+          "overlap_m": 0.5233206061723283,
+          "closed_end_clearance_m": 0.37848306891542577,
+          "aim_direction_error": 1.3416218091077437e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.0228675890800665,
+          "overlap_m": 0.4926738660166312,
+          "closed_end_clearance_m": 0.1784305360051846,
+          "aim_direction_error": 1.3328003749250113e-07
+        }
+      ],
+      "sample": 6
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.7881393432617188e-06,
+            8.920806376395086e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            6.743495761743046e-07,
+            2.261837239385876e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            5.840038639982171e-07,
+            1.066240299940009e-06
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.4794314438086884,
+          "overlap_m": 0.5209695004435408,
+          "closed_end_clearance_m": 0.38083417464421326,
+          "aim_direction_error": 1.5721431259817773e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.0263305415302058,
+          "overlap_m": 0.48921091356649193,
+          "closed_end_clearance_m": 0.18189348845532388,
+          "aim_direction_error": 1.3328003749250113e-07
+        }
+      ],
+      "sample": 7
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            8.596304119739507e-07,
+            1.5078914929239175e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            9.830249847454215e-07,
+            2.3960770657350755e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.3058723390225556e-06,
+            1.2839233415447482e-06
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.481774113383431,
+          "overlap_m": 0.5186268308687982,
+          "closed_end_clearance_m": 0.38317684421895587,
+          "aim_direction_error": 9.541398640621973e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.0297805465029373,
+          "overlap_m": 0.4857609085937604,
+          "closed_end_clearance_m": 0.1853434934280554,
+          "aim_direction_error": 8.431427402612772e-08
+        }
+      ],
+      "sample": 8
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            8.596304119739507e-07,
+            1.066240299940009e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.5993604499100135e-06,
+            2.0921145409088427e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            9.830249847454215e-07,
+            5.840038639982171e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.4841081826494589,
+          "overlap_m": 0.5162927616027704,
+          "closed_end_clearance_m": 0.38551091348498373,
+          "aim_direction_error": 1.2293457984924316e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.033218699976281,
+          "overlap_m": 0.4823227551204168,
+          "closed_end_clearance_m": 0.18878164690139904,
+          "aim_direction_error": 5.960464477539063e-08
+        }
+      ],
+      "sample": 9
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.3328003749250113e-06,
+            7.152557373046875e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            8.920806376395086e-07,
+            1.9369216929998304e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.0115243642614567e-06,
+            8.596304119739507e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.4864334404047999,
+          "overlap_m": 0.5139675038474294,
+          "closed_end_clearance_m": 0.3878361712403247,
+          "aim_direction_error": 1.3017211265605798e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.036644670670464,
+          "overlap_m": 0.47889678442623373,
+          "closed_end_clearance_m": 0.19220761759558208,
+          "aim_direction_error": 1.2289223971371862e-07
+        }
+      ],
+      "sample": 10
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.4745374771181322e-06,
+            8.259061849445711e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.4502435994859265e-06,
+            1.0115243642614567e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.066240299940009e-06,
+            5.331201499700045e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.4887501734747794,
+          "overlap_m": 0.5116507707774498,
+          "closed_end_clearance_m": 0.3901529043103043,
+          "aim_direction_error": 2.26600562419676e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.0400561397621269,
+          "overlap_m": 0.47548531533457083,
+          "closed_end_clearance_m": 0.19561908668724498,
+          "aim_direction_error": 6.666604492132843e-08
+        }
+      ],
+      "sample": 11
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.8000207985092997e-06,
+            1.1182822608526778e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.4502435994859265e-06,
+            1.0115243642614567e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            5.331201499700045e-07,
+            3.371747880871523e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.491058544017684,
+          "overlap_m": 0.5093424002345452,
+          "closed_end_clearance_m": 0.39246127485320886,
+          "aim_direction_error": 9.570444061357624e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.0434573801476963,
+          "overlap_m": 0.4720840749490014,
+          "closed_end_clearance_m": 0.19902032707281442,
+          "aim_direction_error": 5.963374150388733e-08
+        }
+      ],
+      "sample": 12
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.3328003749250113e-06,
+            7.152557373046875e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            3.371747880871523e-07,
+            1.6170334775746508e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            5.331201499700045e-07,
+            8.920806376395086e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.4933575384149675,
+          "overlap_m": 0.5070434058372617,
+          "closed_end_clearance_m": 0.3947602692504924,
+          "aim_direction_error": 7.928832118881033e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.046844228344079,
+          "overlap_m": 0.4686972267526186,
+          "closed_end_clearance_m": 0.20240717526919721,
+          "aim_direction_error": 6.666604492132843e-08
+        }
+      ],
+      "sample": 13
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.4155318840787312e-06,
+            5.331201499700045e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            5.840038639982171e-07,
+            1.877309769156411e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            9.830249847454215e-07,
+            7.152557373046875e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.4956486750522566,
+          "overlap_m": 0.5047522691999726,
+          "closed_end_clearance_m": 0.3970514058877815,
+          "aim_direction_error": 6.155189738369847e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.0502178558154969,
+          "overlap_m": 0.4653235992812008,
+          "closed_end_clearance_m": 0.205780802740615,
+          "aim_direction_error": 6.666604492132843e-08
+        }
+      ],
+      "sample": 14
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.215700987241932e-06,
+            6.743495761743046e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            5.331201499700045e-07,
+            1.922192036699903e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            5.840038639982171e-07,
+            5.331201499700045e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.4979307185290924,
+          "overlap_m": 0.5024702257231368,
+          "closed_end_clearance_m": 0.3993334493646173,
+          "aim_direction_error": 1.8863363416749483e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.0535794998177261,
+          "overlap_m": 0.46196195527897155,
+          "closed_end_clearance_m": 0.20914244674284427,
+          "aim_direction_error": 8.431427402612772e-08
+        }
+      ],
+      "sample": 15
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.5993604499100135e-06,
+            9.830249847454215e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.3696104637475082e-06,
+            1.9369216929998304e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            5.331201499700045e-07,
+            5.331201499700045e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5002042616098124,
+          "overlap_m": 0.5001966826424169,
+          "closed_end_clearance_m": 0.4016069924453372,
+          "aim_direction_error": 2.26600562419676e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.0569279670532516,
+          "overlap_m": 0.45861348804344604,
+          "closed_end_clearance_m": 0.21249091397836978,
+          "aim_direction_error": 6.666604492132843e-08
+        }
+      ],
+      "sample": 16
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.922192036699903e-06,
+            7.152557373046875e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.1680077279964342e-06,
+            2.1457672119140625e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            6.743495761743046e-07,
+            8.596304119739507e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5024690007194572,
+          "overlap_m": 0.49793194353277204,
+          "closed_end_clearance_m": 0.40387173155498207,
+          "aim_direction_error": 1.2665987014770508e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.0602628166825772,
+          "overlap_m": 0.45527863841412053,
+          "closed_end_clearance_m": 0.2158257636076953,
+          "aim_direction_error": 5.972094663188382e-08
+        }
+      ],
+      "sample": 17
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.1740753414387827e-06,
+            1.066240299940009e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            7.152557373046875e-07,
+            1.5266237824995157e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            6.743495761743046e-07,
+            5.840038639982171e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.504724764554347,
+          "overlap_m": 0.49567617969788236,
+          "closed_end_clearance_m": 0.40612749538987175,
+          "aim_direction_error": 9.548668278736097e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.0635846706628918,
+          "overlap_m": 0.45195678443380594,
+          "closed_end_clearance_m": 0.21914761758800988,
+          "aim_direction_error": 1.3329305248569582e-07
+        }
+      ],
+      "sample": 18
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.353957258653706e-06,
+            1.0115243642614567e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            8.596304119739507e-07,
+            2.5005551532987393e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.0925711858167266e-06,
+            2.384185791015625e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5069722151366605,
+          "overlap_m": 0.4934287291155688,
+          "closed_end_clearance_m": 0.4083749459721853,
+          "aim_direction_error": 2.7486483373786085e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.0668945023615242,
+          "overlap_m": 0.4486469527351735,
+          "closed_end_clearance_m": 0.2224574492866423,
+          "aim_direction_error": 2.9802322387695312e-08
+        }
+      ],
+      "sample": 19
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.2839233415447482e-06,
+            9.830249847454215e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            8.259061849445711e-07,
+            1.1680077279964342e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.0925711858167266e-06,
+            8.596304119739507e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5092103664663656,
+          "overlap_m": 0.4911905777858636,
+          "closed_end_clearance_m": 0.4106130973018905,
+          "aim_direction_error": 1.40774575082147e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.0701901050063265,
+          "overlap_m": 0.4453513500903712,
+          "closed_end_clearance_m": 0.22575305193144463,
+          "aim_direction_error": 1.0751835770653048e-07
+        }
+      ],
+      "sample": 20
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            9.610960183499514e-07,
+            1.2839233415447482e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.1920928955078125e-06,
+            1.1680077279964342e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            7.152557373046875e-07,
+            1.0925711858167266e-06
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.511440417045168,
+          "overlap_m": 0.4889605272070612,
+          "closed_end_clearance_m": 0.41284314788069293,
+          "aim_direction_error": 1.6408201713521212e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.073472102434041,
+          "overlap_m": 0.4420693526626567,
+          "closed_end_clearance_m": 0.22903504935915914,
+          "aim_direction_error": 1.2293457984924316e-07
+        }
+      ],
+      "sample": 21
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.1920928955078125e-06,
+            1.430511474609375e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            7.152557373046875e-07,
+            1.877309769156411e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.7841612752790171e-06,
+            8.920806376395086e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.513660993690757,
+          "overlap_m": 0.48673995056147223,
+          "closed_end_clearance_m": 0.4150637245262819,
+          "aim_direction_error": 1.3348812510944096e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.0767421655767435,
+          "overlap_m": 0.43879928951995417,
+          "closed_end_clearance_m": 0.23230511250186164,
+          "aim_direction_error": 8.437597493012342e-08
+        }
+      ],
+      "sample": 22
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.5451289888400699e-06,
+            6.743495761743046e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            5.331201499700045e-07,
+            2.1851423716334533e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            5.840038639982171e-07,
+            8.596304119739507e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5158733581973345,
+          "overlap_m": 0.48452758605489477,
+          "closed_end_clearance_m": 0.41727608903285934,
+          "aim_direction_error": 2.0874926039758176e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.0799983194352556,
+          "overlap_m": 0.4355431356614421,
+          "closed_end_clearance_m": 0.23556126636037372,
+          "aim_direction_error": 1.2293457984924316e-07
+        }
+      ],
+      "sample": 23
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.3696104637475082e-06,
+            1.2839233415447482e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.2839233415447482e-06,
+            1.8621086301581035e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.4697108275816383e-06,
+            1.1920928955078125e-06
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.518076744025986,
+          "overlap_m": 0.48232420022624334,
+          "closed_end_clearance_m": 0.41947947486151077,
+          "aim_direction_error": 1.5840151626966372e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.083240827001839,
+          "overlap_m": 0.4323006280948587,
+          "closed_end_clearance_m": 0.23880377392695712,
+          "aim_direction_error": 3.725290298461914e-09
+        }
+      ],
+      "sample": 24
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.3486991523486091e-06,
+            1.1680077279964342e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.3696104637475082e-06,
+            1.2839233415447482e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            5.331201499700045e-07,
+            9.830249847454215e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5202708973918864,
+          "overlap_m": 0.4801300468603429,
+          "closed_end_clearance_m": 0.4216736282274112,
+          "aim_direction_error": 1.40774575082147e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.0864697041633748,
+          "overlap_m": 0.42907175093332284,
+          "closed_end_clearance_m": 0.24203265108849298,
+          "aim_direction_error": 6.705522537231445e-08
+        }
+      ],
+      "sample": 25
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.5125963140069866e-06,
+            7.152557373046875e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            2.0509541671377722e-06,
+            2.0509541671377722e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.4697108275816383e-06,
+            2.384185791015625e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5224567525523514,
+          "overlap_m": 0.4779441916998779,
+          "closed_end_clearance_m": 0.4238594833878762,
+          "aim_direction_error": 1.5840151626966372e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.0896853284871697,
+          "overlap_m": 0.425856126609528,
+          "closed_end_clearance_m": 0.24524827541228783,
+          "aim_direction_error": 6.666604492132843e-08
+        }
+      ],
+      "sample": 26
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            2.2365645217053555e-06,
+            7.152557373046875e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            5.331201499700045e-07,
+            1.0925711858167266e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.066240299940009e-06,
+            7.152557373046875e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5246337343486631,
+          "overlap_m": 0.47576720990356614,
+          "closed_end_clearance_m": 0.426036465184188,
+          "aim_direction_error": 1.8881746973803918e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.0928876874261073,
+          "overlap_m": 0.4226537676705904,
+          "closed_end_clearance_m": 0.24845063435122544,
+          "aim_direction_error": 2.9802322387695312e-08
+        }
+      ],
+      "sample": 27
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.6214216361922555e-06,
+            8.920806376395086e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.066240299940009e-06,
+            1.877309769156411e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            7.539457464619588e-07,
+            1.1182822608526778e-06
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5268013317524947,
+          "overlap_m": 0.4735996124997346,
+          "closed_end_clearance_m": 0.4282040625880195,
+          "aim_direction_error": 6.674406255472048e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.0960762141020726,
+          "overlap_m": 0.4194652409946251,
+          "closed_end_clearance_m": 0.2516391610271907,
+          "aim_direction_error": 8.431427402612772e-08
+        }
+      ],
+      "sample": 28
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.5125963140069866e-06,
+            5.331201499700045e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.0925711858167266e-06,
+            1.7357134555054946e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            5.331201499700045e-07,
+            8.596304119739507e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5289606689128212,
+          "overlap_m": 0.471440275339408,
+          "closed_end_clearance_m": 0.4303633997483461,
+          "aim_direction_error": 1.228781230931777e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.0992506696549655,
+          "overlap_m": 0.41629078544173215,
+          "closed_end_clearance_m": 0.25481361658008367,
+          "aim_direction_error": 1.192238405779396e-07
+        }
+      ],
+      "sample": 29
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.215700987241932e-06,
+            1.066240299940009e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.6170334775746508e-06,
+            2.0509541671377722e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.966049969490843e-06,
+            9.830249847454215e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.531110824584304,
+          "overlap_m": 0.46929011966792533,
+          "closed_end_clearance_m": 0.4325135554198288,
+          "aim_direction_error": 2.0281460268521606e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.102412412434547,
+          "overlap_m": 0.4131290426621508,
+          "closed_end_clearance_m": 0.25797535935966504,
+          "aim_direction_error": 6.674406255472048e-08
+        }
+      ],
+      "sample": 30
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.2839233415447482e-06,
+            9.5367431640625e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.3696104637475082e-06,
+            1.922192036699903e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.5266237824995157e-06,
+            5.331201499700045e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5332523330457672,
+          "overlap_m": 0.467148611206462,
+          "closed_end_clearance_m": 0.4346550638812921,
+          "aim_direction_error": 1.0751835770653048e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.1055598633443846,
+          "overlap_m": 0.4099815917523131,
+          "closed_end_clearance_m": 0.26112281026950274,
+          "aim_direction_error": 8.948454372185702e-08
+        }
+      ],
+      "sample": 31
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            8.596304119739507e-07,
+            7.152557373046875e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            7.152557373046875e-07,
+            1.9804534585280597e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            5.331201499700045e-07,
+            1.3696104637475082e-06
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5353844395089629,
+          "overlap_m": 0.4650165047432664,
+          "closed_end_clearance_m": 0.4367871703444877,
+          "aim_direction_error": 2.0914776396182476e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.1086928820176014,
+          "overlap_m": 0.4068485730790963,
+          "closed_end_clearance_m": 0.26425582894271954,
+          "aim_direction_error": 2.9802322387695312e-08
+        }
+      ],
+      "sample": 32
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.922192036699903e-06,
+            1.430511474609375e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            7.152557373046875e-07,
+            1.9804534585280597e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.5266237824995157e-06,
+            8.920806376395086e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5375078639344466,
+          "overlap_m": 0.46289308031778265,
+          "closed_end_clearance_m": 0.43891059476997146,
+          "aim_direction_error": 6.705522537231445e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.1118134534209825,
+          "overlap_m": 0.4037280016757152,
+          "closed_end_clearance_m": 0.2673764003461006,
+          "aim_direction_error": 5.960464477539063e-08
+        }
+      ],
+      "sample": 33
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.1920928955078125e-06,
+            6.743495761743046e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            8.920806376395086e-07,
+            9.830249847454215e-07
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.0925711858167266e-06,
+            3.371747880871523e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5396225236836065,
+          "overlap_m": 0.4607784205686227,
+          "closed_end_clearance_m": 0.4410252545191314,
+          "aim_direction_error": 9.548668278736097e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.114919440055048,
+          "overlap_m": 0.40062201504164974,
+          "closed_end_clearance_m": 0.2704823869801661,
+          "aim_direction_error": 2.986047331594191e-08
+        }
+      ],
+      "sample": 34
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.3328003749250113e-06,
+            6.743495761743046e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.581489939859104e-06,
+            1.5993604499100135e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.0925711858167266e-06,
+            3.371747880871523e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5417282083583572,
+          "overlap_m": 0.45867273589387203,
+          "closed_end_clearance_m": 0.4431309391938821,
+          "aim_direction_error": 1.2065570608304177e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.118011040112825,
+          "overlap_m": 0.39753041498387276,
+          "closed_end_clearance_m": 0.27357398703794306,
+          "aim_direction_error": 5.960464477539063e-08
+        }
+      ],
+      "sample": 35
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.723388707018013e-06,
+            8.596304119739507e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.5078914929239175e-06,
+            1.3696104637475082e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.0925711858167266e-06,
+            2.384185791015625e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5438245251643385,
+          "overlap_m": 0.4565764190878907,
+          "closed_end_clearance_m": 0.4452272559998634,
+          "aim_direction_error": 5.960464477539063e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.1210892099912027,
+          "overlap_m": 0.39445224510549504,
+          "closed_end_clearance_m": 0.2766521569163208,
+          "aim_direction_error": 1.3329305248569582e-07
+        }
+      ],
+      "sample": 36
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.066240299940009e-06,
+            6.743495761743046e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.966049969490843e-06,
+            1.5993604499100135e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.3696104637475082e-06,
+            7.152557373046875e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5459117869248367,
+          "overlap_m": 0.4544891573273926,
+          "closed_end_clearance_m": 0.4473145177603615,
+          "aim_direction_error": 3.003425057343598e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.1241527908046607,
+          "overlap_m": 0.391388664292037,
+          "closed_end_clearance_m": 0.2797157377297788,
+          "aim_direction_error": 1.4901161193847656e-07
+        }
+      ],
+      "sample": 37
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.1920928955078125e-06,
+            1.2839233415447482e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.066240299940009e-06,
+            2.261837239385876e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            7.152557373046875e-07,
+            8.920806376395086e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.547990699284726,
+          "overlap_m": 0.45241024496750315,
+          "closed_end_clearance_m": 0.44939343012025096,
+          "aim_direction_error": 2.403894931808364e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.127203061525995,
+          "overlap_m": 0.38833839357070277,
+          "closed_end_clearance_m": 0.28276600845111305,
+          "aim_direction_error": 5.963374150388733e-08
+        }
+      ],
+      "sample": 38
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.2894456179609261e-06,
+            1.1182822608526778e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.581489939859104e-06,
+            1.0115243642614567e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            9.830249847454215e-07,
+            7.539457464619588e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.550060195118113,
+          "overlap_m": 0.45034074913411626,
+          "closed_end_clearance_m": 0.45146292595363785,
+          "aim_direction_error": 8.437597493012342e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.1302386269336895,
+          "overlap_m": 0.3853028281630082,
+          "closed_end_clearance_m": 0.2858015738588076,
+          "aim_direction_error": 5.960464477539063e-08
+        }
+      ],
+      "sample": 39
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.1920928955078125e-06,
+            8.596304119739507e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.1680077279964342e-06,
+            2.5005551532987393e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.0925711858167266e-06,
+            8.920806376395086e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5521208497201362,
+          "overlap_m": 0.44828009453209305,
+          "closed_end_clearance_m": 0.45352358055566105,
+          "aim_direction_error": 3.003425057343598e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.1332609003670737,
+          "overlap_m": 0.38228055472962397,
+          "closed_end_clearance_m": 0.28882384729219185,
+          "aim_direction_error": 8.429369702178807e-08
+        }
+      ],
+      "sample": 40
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.5859764451563442e-06,
+            8.596304119739507e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.066240299940009e-06,
+            8.920806376395086e-07
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            7.152557373046875e-07,
+            8.920806376395086e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.554172262011329,
+          "overlap_m": 0.4462286822409003,
+          "closed_end_clearance_m": 0.4555749928468538,
+          "aim_direction_error": 1.7943374184954607e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.136268420752582,
+          "overlap_m": 0.37927303434411574,
+          "closed_end_clearance_m": 0.29183136767770007,
+          "aim_direction_error": 5.963374150388733e-08
+        }
+      ],
+      "sample": 41
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.5266237824995157e-06,
+            5.331201499700045e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.5266237824995157e-06,
+            2.261837239385876e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            7.152557373046875e-07,
+            1.0115243642614567e-06
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5562150191189843,
+          "overlap_m": 0.44418592513324495,
+          "closed_end_clearance_m": 0.45761774995450916,
+          "aim_direction_error": 6.006850114687196e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.1392612231813937,
+          "overlap_m": 0.376280231915304,
+          "closed_end_clearance_m": 0.2948241701065118,
+          "aim_direction_error": 1.2289223971371862e-07
+        }
+      ],
+      "sample": 42
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.5266237824995157e-06,
+            9.830249847454215e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.430511474609375e-06,
+            1.2839233415447482e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            8.920806376395086e-07,
+            7.152557373046875e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.558248146210742,
+          "overlap_m": 0.4421527980414872,
+          "closed_end_clearance_m": 0.4596508770462669,
+          "aim_direction_error": 5.972094663188382e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.1422408974900244,
+          "overlap_m": 0.37330055760667324,
+          "closed_end_clearance_m": 0.29780384441514257,
+          "aim_direction_error": 6.666604492132843e-08
+        }
+      ],
+      "sample": 43
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.215700987241932e-06,
+            6.743495761743046e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.5266237824995157e-06,
+            1.9804534585280597e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            6.743495761743046e-07,
+            5.331201499700045e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.560272583441117,
+          "overlap_m": 0.4401283608111122,
+          "closed_end_clearance_m": 0.46167531427664193,
+          "aim_direction_error": 5.972094663188382e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.1452048722322437,
+          "overlap_m": 0.37033658286445403,
+          "closed_end_clearance_m": 0.3007678191573618,
+          "aim_direction_error": 1.862645149230957e-09
+        }
+      ],
+      "sample": 44
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.2672121301573098e-06,
+            4.76837158203125e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            2.261837239385876e-06,
+            1.066240299940009e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.0115243642614567e-06,
+            1.3058723390225556e-06
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5622879449178777,
+          "overlap_m": 0.43811299933435155,
+          "closed_end_clearance_m": 0.46369067575340256,
+          "aim_direction_error": 8.437597493012342e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.1481551833024473,
+          "overlap_m": 0.36738627179425043,
+          "closed_end_clearance_m": 0.3037181302275654,
+          "aim_direction_error": 6.666604492132843e-08
+        }
+      ],
+      "sample": 45
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.066240299940009e-06,
+            8.259061849445711e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            7.152557373046875e-07,
+            1.1680077279964342e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.0115243642614567e-06,
+            5.840038639982171e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.564294108543537,
+          "overlap_m": 0.43610683570869235,
+          "closed_end_clearance_m": 0.46569683937906176,
+          "aim_direction_error": 1.911549510161206e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.1510909972325662,
+          "overlap_m": 0.36445045786413144,
+          "closed_end_clearance_m": 0.3066539441576844,
+          "aim_direction_error": 1.2289223971371862e-07
+        }
+      ],
+      "sample": 46
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.5993604499100135e-06,
+            8.596304119739507e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.6689300537109375e-06,
+            2.3960770657350755e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            5.331201499700045e-07,
+            8.920806376395086e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5662912428521751,
+          "overlap_m": 0.4341097014000541,
+          "closed_end_clearance_m": 0.4676939736877,
+          "aim_direction_error": 1.228781230931777e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.1540115143348892,
+          "overlap_m": 0.36152994076180844,
+          "closed_end_clearance_m": 0.30957446126000737,
+          "aim_direction_error": 5.963374150388733e-08
+        }
+      ],
+      "sample": 47
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.877309769156411e-06,
+            1.8621086301581035e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.6170334775746508e-06,
+            1.7357134555054946e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.0925711858167266e-06,
+            5.331201499700045e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5682794203454917,
+          "overlap_m": 0.4321215239067375,
+          "closed_end_clearance_m": 0.4696821511810166,
+          "aim_direction_error": 1.341104507446289e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.15691893702343,
+          "overlap_m": 0.3586225180732676,
+          "closed_end_clearance_m": 0.3124818839485482,
+          "aim_direction_error": 1.3333208984265686e-07
+        }
+      ],
+      "sample": 48
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.7357134555054946e-06,
+            1.5266237824995157e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.0115243642614567e-06,
+            1.5451289888400699e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            8.920806376395086e-07,
+            1.215700987241932e-06
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5702578399584541,
+          "overlap_m": 0.4301431042937751,
+          "closed_end_clearance_m": 0.471660570793979,
+          "aim_direction_error": 9.06402249678704e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.1598111346614532,
+          "overlap_m": 0.35573032043524444,
+          "closed_end_clearance_m": 0.3153740815865714,
+          "aim_direction_error": 6.664001874625056e-08
+        }
+      ],
+      "sample": 49
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.6561083781063323e-06,
+            1.066240299940009e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.5266237824995157e-06,
+            1.7357134555054946e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.4697108275816383e-06,
+            8.920806376395086e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5722281686988877,
+          "overlap_m": 0.42817277555334154,
+          "closed_end_clearance_m": 0.47363089953441256,
+          "aim_direction_error": 6.664001874625056e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.1626883874759772,
+          "overlap_m": 0.35285306762072044,
+          "closed_end_clearance_m": 0.3182513344010954,
+          "aim_direction_error": 1.3339712671781986e-07
+        }
+      ],
+      "sample": 50
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.215700987241932e-06,
+            8.920806376395086e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            7.539457464619588e-07,
+            2.431401974483864e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            5.331201499700045e-07,
+            1.3696104637475082e-06
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5741883923074007,
+          "overlap_m": 0.42621255194482854,
+          "closed_end_clearance_m": 0.47559112314292556,
+          "aim_direction_error": 1.7896908744371404e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.1655511289567972,
+          "overlap_m": 0.34999032613990044,
+          "closed_end_clearance_m": 0.3211140758819154,
+          "aim_direction_error": 7.452908539676128e-08
+        }
+      ],
+      "sample": 51
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.3696104637475082e-06,
+            1.39020726557858e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.0925711858167266e-06,
+            2.431401974483864e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            7.152557373046875e-07,
+            2.384185791015625e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.576139805897678,
+          "overlap_m": 0.42426113835455115,
+          "closed_end_clearance_m": 0.47754253673320296,
+          "aim_direction_error": 1.0745380149674383e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.168400084311985,
+          "overlap_m": 0.34714137078471263,
+          "closed_end_clearance_m": 0.3239630312371032,
+          "aim_direction_error": 1.501712528671799e-08
+        }
+      ],
+      "sample": 52
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.7841612752790171e-06,
+            1.1680077279964342e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.430511474609375e-06,
+            1.1680077279964342e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            7.152557373046875e-07,
+            7.90744969929552e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5780819605810246,
+          "overlap_m": 0.4223189836712047,
+          "closed_end_clearance_m": 0.4794846914165494,
+          "aim_direction_error": 1.60663266873716e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.1712327555488307,
+          "overlap_m": 0.344308699547867,
+          "closed_end_clearance_m": 0.3267957024739488,
+          "aim_direction_error": 1.273292017036125e-07
+        }
+      ],
+      "sample": 53
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.7841612752790171e-06,
+            1.6689300537109375e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.0925711858167266e-06,
+            2.431401974483864e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            3.371747880871523e-07,
+            9.5367431640625e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5800154374999942,
+          "overlap_m": 0.42038550675223507,
+          "closed_end_clearance_m": 0.48141816833551904,
+          "aim_direction_error": 1.494301193962364e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.1740513579043292,
+          "overlap_m": 0.34149009719236845,
+          "closed_end_clearance_m": 0.32961430482944737,
+          "aim_direction_error": 1.2293457984924316e-07
+        }
+      ],
+      "sample": 54
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            2.0921145409088427e-06,
+            9.5367431640625e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.0115243642614567e-06,
+            1.1680077279964342e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            5.331201499700045e-07,
+            9.830249847454215e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5819391758050991,
+          "overlap_m": 0.4184617684471301,
+          "closed_end_clearance_m": 0.483341906640624,
+          "aim_direction_error": 1.3333208984265686e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.1768548370711711,
+          "overlap_m": 0.3386866180255266,
+          "closed_end_clearance_m": 0.33241778399628924,
+          "aim_direction_error": 1.273292017036125e-07
+        }
+      ],
+      "sample": 55
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.63885677872509e-06,
+            0.0
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            7.152557373046875e-07,
+            1.5266237824995157e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            2.384185791015625e-07,
+            3.371747880871523e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5838537754718547,
+          "overlap_m": 0.41654716878037457,
+          "closed_end_clearance_m": 0.48525650630737954,
+          "aim_direction_error": 1.3333208984265686e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.179644305109628,
+          "overlap_m": 0.33589714998706977,
+          "closed_end_clearance_m": 0.33520725203474605,
+          "aim_direction_error": 6.666604492132843e-08
+        }
+      ],
+      "sample": 56
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            8.678567277527473e-07,
+            5.331201499700045e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            8.259061849445711e-07,
+            8.259061849445711e-07
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.0925711858167266e-06,
+            5.331201499700045e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5857592696014404,
+          "overlap_m": 0.4146416746507888,
+          "closed_end_clearance_m": 0.4871620004369653,
+          "aim_direction_error": 5.972094663188382e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.1824178101620104,
+          "overlap_m": 0.33312364493468727,
+          "closed_end_clearance_m": 0.33798075708712855,
+          "aim_direction_error": 6.666604492132843e-08
+        }
+      ],
+      "sample": 57
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.6900833700606615e-06,
+            4.76837158203125e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.5993604499100135e-06,
+            1.6170334775746508e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.6170334775746508e-06,
+            7.90744969929552e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5876555408088666,
+          "overlap_m": 0.41274540344336264,
+          "closed_end_clearance_m": 0.4890582716443915,
+          "aim_direction_error": 1.0751835770653048e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.1851772527982525,
+          "overlap_m": 0.3303642022984452,
+          "closed_end_clearance_m": 0.3407401997233706,
+          "aim_direction_error": 5.960464477539063e-08
+        }
+      ],
+      "sample": 58
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            2.4805846269947067e-06,
+            4.76837158203125e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.0115243642614567e-06,
+            2.431401974483864e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.4502435994859265e-06,
+            5.840038639982171e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5895422471221567,
+          "overlap_m": 0.4108586971300725,
+          "closed_end_clearance_m": 0.4909449779576816,
+          "aim_direction_error": 3.725290298461914e-09
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.1879207898485715,
+          "overlap_m": 0.32762066524812616,
+          "closed_end_clearance_m": 0.34348373677368965,
+          "aim_direction_error": 2.986047331594191e-08
+        }
+      ],
+      "sample": 59
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.5078914929239175e-06,
+            1.2839233415447482e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            7.152557373046875e-07,
+            1.5451289888400699e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.066240299940009e-06,
+            1.066240299940009e-06
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5914202746331385,
+          "overlap_m": 0.40898066961909074,
+          "closed_end_clearance_m": 0.49282300546866337,
+          "aim_direction_error": 0.0
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.1906499267036446,
+          "overlap_m": 0.32489152839305313,
+          "closed_end_clearance_m": 0.3462128736287627,
+          "aim_direction_error": 5.963374150388733e-08
+        }
+      ],
+      "sample": 60
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.6689300537109375e-06,
+            1.2839233415447482e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.1920928955078125e-06,
+            1.215700987241932e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            6.743495761743046e-07,
+            4.1295309247228556e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5932887094335126,
+          "overlap_m": 0.4071122348187166,
+          "closed_end_clearance_m": 0.4946914402690375,
+          "aim_direction_error": 1.8852324677824966e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.1933645779815059,
+          "overlap_m": 0.32217687711519183,
+          "closed_end_clearance_m": 0.348927524906624,
+          "aim_direction_error": 2.986047331594191e-08
+        }
+      ],
+      "sample": 61
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.8039638937022157e-06,
+            9.830249847454215e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            9.5367431640625e-07,
+            1.430511474609375e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.5078914929239175e-06,
+            1.0115243642614567e-06
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5951477907460272,
+          "overlap_m": 0.40525315350620206,
+          "closed_end_clearance_m": 0.49655052158155205,
+          "aim_direction_error": 1.3374777936202467e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.1960628115783283,
+          "overlap_m": 0.3194786435183694,
+          "closed_end_clearance_m": 0.3516257585034464,
+          "aim_direction_error": 2.986047331594191e-08
+        }
+      ],
+      "sample": 62
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.7841612752790171e-06,
+            8.259061849445711e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.4697108275816383e-06,
+            1.877309769156411e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.581489939859104e-06,
+            5.331201499700045e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5969975885590977,
+          "overlap_m": 0.40340335569313157,
+          "closed_end_clearance_m": 0.49840031939462254,
+          "aim_direction_error": 1.0751835770653048e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.198747062883874,
+          "overlap_m": 0.3167943922128238,
+          "closed_end_clearance_m": 0.354310009808992,
+          "aim_direction_error": 2.986047331594191e-08
+        }
+      ],
+      "sample": 63
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.2839233415447482e-06,
+            1.066240299940009e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            9.830249847454215e-07,
+            1.5451289888400699e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            6.743495761743046e-07,
+            3.371747880871523e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.5988379952948317,
+          "overlap_m": 0.4015629489573975,
+          "closed_end_clearance_m": 0.5002407261303565,
+          "aim_direction_error": 8.503133215392624e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.20141451711412,
+          "overlap_m": 0.31412693798257774,
+          "closed_end_clearance_m": 0.3569774640392381,
+          "aim_direction_error": 7.450580596923828e-08
+        }
+      ],
+      "sample": 64
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            9.5367431640625e-07,
+            1.39020726557858e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            5.331201499700045e-07,
+            1.430511474609375e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.066240299940009e-06,
+            8.596304119739507e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.6006690526553966,
+          "overlap_m": 0.39973189159683264,
+          "closed_end_clearance_m": 0.5020717834909214,
+          "aim_direction_error": 1.336050319703616e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.2040681570654412,
+          "overlap_m": 0.31147329803125645,
+          "closed_end_clearance_m": 0.35963110399055936,
+          "aim_direction_error": 6.146728992462158e-08
+        }
+      ],
+      "sample": 65
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.430511474609375e-06,
+            9.830249847454215e-07
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.2839233415447482e-06,
+            1.7357134555054946e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.0925711858167266e-06,
+            1.2388592774168568e-06
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.602490997261966,
+          "overlap_m": 0.39790994699026316,
+          "closed_end_clearance_m": 0.5038937280974909,
+          "aim_direction_error": 6.705522537231445e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.2067057832053159,
+          "overlap_m": 0.30883567189138184,
+          "closed_end_clearance_m": 0.362268730130434,
+          "aim_direction_error": 3.725290298461914e-09
+        }
+      ],
+      "sample": 66
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.8810908601354956e-06,
+            1.066240299940009e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.3696104637475082e-06,
+            1.5993604499100135e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.0115243642614567e-06,
+            7.539457464619588e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.6043039530439354,
+          "overlap_m": 0.3960969912082939,
+          "closed_end_clearance_m": 0.5057066838794602,
+          "aim_direction_error": 8.437597493012342e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.2093290805926067,
+          "overlap_m": 0.306212374504091,
+          "closed_end_clearance_m": 0.3648920275177248,
+          "aim_direction_error": 5.963374150388733e-08
+        }
+      ],
+      "sample": 67
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.6170334775746508e-06,
+            1.5266237824995157e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.5078914929239175e-06,
+            1.6170334775746508e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            7.152557373046875e-07,
+            8.596304119739507e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.6061072267715562,
+          "overlap_m": 0.3942937174806731,
+          "closed_end_clearance_m": 0.507509957607081,
+          "aim_direction_error": 1.0785664388390948e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.211936042846253,
+          "overlap_m": 0.3036054122504448,
+          "closed_end_clearance_m": 0.367498989771371,
+          "aim_direction_error": 1.3328003749250113e-07
+        }
+      ],
+      "sample": 68
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.066240299940009e-06,
+            1.2839233415447482e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.5266237824995157e-06,
+            7.152557373046875e-07
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.5266237824995157e-06,
+            7.152557373046875e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.6079010363695783,
+          "overlap_m": 0.392499907882651,
+          "closed_end_clearance_m": 0.5093037672051031,
+          "aim_direction_error": 1.0803341865539551e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.214528124756789,
+          "overlap_m": 0.30101333033990874,
+          "closed_end_clearance_m": 0.3700910716819071,
+          "aim_direction_error": 5.963374150388733e-08
+        }
+      ],
+      "sample": 69
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.877309769156411e-06,
+            1.581489939859104e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            1.922192036699903e-06,
+            1.1680077279964342e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            3.371747880871523e-07,
+            5.331201499700045e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.609685478278377,
+          "overlap_m": 0.3907154659738523,
+          "closed_end_clearance_m": 0.5110882091139017,
+          "aim_direction_error": 1.6156769128293873e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.2171040379239377,
+          "overlap_m": 0.29843741717275996,
+          "closed_end_clearance_m": 0.37266698484905586,
+          "aim_direction_error": 1.201947465904182e-07
+        }
+      ],
+      "sample": 70
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            1.215700987241932e-06,
+            1.2839233415447482e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            7.152557373046875e-07,
+            1.0925711858167266e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.2839233415447482e-06,
+            1.1182822608526778e-06
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.6114607500635545,
+          "overlap_m": 0.38894019418867476,
+          "closed_end_clearance_m": 0.5128634808990793,
+          "aim_direction_error": 3.25296990509573e-08
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.2196651187522458,
+          "overlap_m": 0.2958763363444519,
+          "closed_end_clearance_m": 0.37522806567736394,
+          "aim_direction_error": 7.459888009168501e-08
+        }
+      ],
+      "sample": 71
+    },
+    {
+      "hoses": [
+        {
+          "hose": 0,
+          "endpoint_error_m": [
+            7.996802249550068e-07,
+            1.066240299940009e-06
+          ]
+        },
+        {
+          "hose": 1,
+          "endpoint_error_m": [
+            8.596304119739507e-07,
+            2.1457672119140625e-06
+          ]
+        },
+        {
+          "hose": 2,
+          "endpoint_error_m": [
+            1.1680077279964342e-06,
+            8.920806376395086e-07
+          ]
+        }
+      ],
+      "hydraulics": [
+        {
+          "name": "Shoulder",
+          "endpoint_distance": 1.6132265679453464,
+          "overlap_m": 0.3871743763068829,
+          "closed_end_clearance_m": 0.5146292987808712,
+          "aim_direction_error": 1.3374777936202467e-07
+        },
+        {
+          "name": "Elbow",
+          "endpoint_distance": 1.2222108508844336,
+          "overlap_m": 0.2933306042122641,
+          "closed_end_clearance_m": 0.3777737978095517,
+          "aim_direction_error": 1.201514409696321e-07
+        }
+      ],
+      "sample": 72
+    }
+  ],
+  "major_shell_collisions": [],
+  "collision_method": "BVH evaluated hose tube against 4 pivots, 4 gearcases and 4 arm beams; first/last 3 tube rings reserved for seated end fittings.",
+  "bone_count": 32
+}

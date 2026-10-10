@@ -1,0 +1,34 @@
+{
+  "task": "P27_BRIDGE_RULE_PRECISION",
+  "role": "B_SURFACE",
+  "stage": "rule_definition_revision",
+  "status": "ready_for_C_precision_review_via_P",
+  "A_semantic_decision": "conditionally_approved",
+  "A_decision": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_2048_bridge_common_representation_decision_v24/reports/DECISION.md",
+    "sha256": "fb396b4f4172e7571ac475dc16e90fdcd3dcb405f84867e177381d7dc0a7e612"
+  },
+  "P_new_production_registration": "not_issued",
+  "C_precision_review": "pending",
+  "current_budget": {
+    "numeric": 0,
+    "model": 0,
+    "blender": 0,
+    "render": 0
+  },
+  "executions": {
+    "numeric": 0,
+    "model": 0,
+    "blender": 0,
+    "render": 0
+  },
+  "new_targets_created": 0,
+  "geometry_implementation_created": false,
+  "prior_B41_used": 1,
+  "prior_budget_reset": false,
+  "programmatic_static_check": "passed_file_hash_JSON_AST_schema_only",
+  "visual_review": "not_applicable_definition_only",
+  "whole_bridge_feasibility": "unverified",
+  "user_visual_acceptance": "not_tested",
+  "next_action": "P forwards fixed definition packet to C; only after C and P registration may a new numeric task run"
+}

@@ -1,0 +1,71 @@
+{
+  "checks": {
+    "frozen_inputs_scope_4_87_12_1840": true,
+    "all_raw_3863_saved_including_436_lines": true,
+    "all_15539_typed_intersections_saved": true,
+    "root_graph_saved_full_counts": true,
+    "only_root_graph_no_mapped_or_compiled": true,
+    "only_inventory_pass_recorded": true,
+    "worker_failed_at_owner_check": true,
+    "single_started_numeric_no_model": true,
+    "worker_exit_not_watchdog_stop": true,
+    "resource_samples_are_bounded_not_kernel_peak": true,
+    "no_input_mismatches": true
+  },
+  "passed": true,
+  "typed_intersections": {
+    "count": 15539,
+    "kind_counts": {
+      "source_piece": 87,
+      "raw_source": 15452
+    },
+    "top_level_types": {
+      "Polygon": 13793,
+      "LineString": 1744,
+      "MultiPolygon": 2
+    }
+  },
+  "raw_projection_types": {
+    "Polygon": 3427,
+    "LineString": 436
+  },
+  "graph_stats": {
+    "original_segments": 342,
+    "intersection_candidates": 7327,
+    "nodes": 867,
+    "edges": 1766,
+    "cycles": 901,
+    "cells": 900
+  },
+  "saved_data_filenames": [
+    "checks.json",
+    "constraints_B26.root.1.json",
+    "delivery_state.json",
+    "diagram_paths.json",
+    "dispatch.json",
+    "environment.json",
+    "execution_started.json",
+    "final_handoff.json",
+    "first_failure.json",
+    "fixed_handoff.json",
+    "graph_B26.root.1.json",
+    "inputs.json",
+    "parameters.json",
+    "part_relations.json",
+    "raw_source_inventory.json",
+    "registration_request.json",
+    "resource_progress.json",
+    "scene_manifest.json",
+    "state.json",
+    "static_inventory.json",
+    "typed_intersections.json",
+    "watchdog_result.json"
+  ],
+  "resource": {
+    "elapsed_seconds": 2.309480625,
+    "sampled_peak_tree_rss_bytes": 125730816,
+    "rss_samples": 19,
+    "stop": null
+  },
+  "limit": "Saved-stage audit only; not a replay of unexecuted full-domain, float32, feet, bridge, or model checks."
+}

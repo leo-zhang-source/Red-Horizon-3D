@@ -1,0 +1,17 @@
+{
+  "results": [
+    {
+      "script": "audit_structure.py",
+      "exit_code": 1
+    },
+    {
+      "script": "audit_contact.py",
+      "exit_code": 1
+    },
+    {
+      "script": "audit_pairs.py",
+      "exit_code": 1
+    }
+  ],
+  "passed": false
+}

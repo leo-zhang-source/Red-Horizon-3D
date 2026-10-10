@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "check_reopen.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "check_additional_planar.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "module_reopen_r1.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "visual_review.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "export_check.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "review links exist",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "deliverables present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "runtime unchanged at delivery",
+      "passed": true,
+      "detail": {
+        "count": 728,
+        "changed": []
+      }
+    },
+    {
+      "name": "source unchanged",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "sha256": {
+    "models/checkpoints/mantis_lux_exterior_v04.blend": "0c7a471e9355a4b4fa7dbbd458343d601c41237be32515a1f42b0cfc4a0ed8c5",
+    "models/turret_detail_v04.blend": "6fa3f0835012f4c151e8898b15e7f520417e8b599bdf5a5ec2f63b2e6c3b268a",
+    "exports/mantis_lux_exterior_v04.glb": "95dc0020c724fd27d19622740239331e3492af1a5631d793362925c28e30c908"
+  }
+}

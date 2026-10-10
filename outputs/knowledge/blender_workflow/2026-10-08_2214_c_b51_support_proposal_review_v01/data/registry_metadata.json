@@ -1,0 +1,9 @@
+{
+  "run_id": "2026-10-08_2214_c_b51_support_proposal_review_v01",
+  "title": "C independent static review of B51 support revision proposal",
+  "status": "complete",
+  "version": "v01",
+  "source_runs": ["2026-10-08_2157_main_support_revision_proposal_v51", "2026-10-08_2157_main_support_revision_plan_v32", "2026-10-08_2146_c_neutral_preflight_independent_review_v01"],
+  "primary_outputs": ["reports/B51_STATIC_REVIEW.md"],
+  "tags": ["mantis_lux", "C", "main_mount", "support_proposal", "static_review", "readonly"]
+}

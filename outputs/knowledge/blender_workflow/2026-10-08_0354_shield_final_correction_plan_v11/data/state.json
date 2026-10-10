@@ -1,0 +1,24 @@
+{
+  "role": "P",
+  "status": "final_attempt_failed_no_candidate_readonly_C_review",
+  "assignment": "P11_SHIELD_FINAL_CORRECTION",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_0354_shield_final_correction_plan_v11/reports/TASK_CONTRACT.md",
+    "sha256": "2f4d4b948776842e82b08627ed80d61974de4d1c5ddf65c51844a31b0c9f4fbd"
+  },
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_0354_shield_final_correction_v30",
+  "model_command_registered": true,
+  "remaining_model_corrections_before_execution": 1,
+  "remaining_after_execution": 0,
+  "source": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+    "sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749"
+  },
+  "next_action": "C fixed failure method audit; P summarize to A before any newly authorized method",
+  "model_command_executed": true,
+  "failure_packet": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0354_shield_final_correction_v30/data/fixed_handoff.json",
+    "sha256": "9ca5a508b2675bff832d3658e6f8b73638118ea7288eca29687722c9cabc49d2"
+  },
+  "updated_at": "2026-10-08T15:09:33.958666+00:00"
+}

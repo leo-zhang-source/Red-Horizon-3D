@@ -1,0 +1,29 @@
+{
+  "assignment": "P28_MAIN_EVIDENCE_AUDIT",
+  "role": "B_WEAPONS",
+  "status": "E0_capture_complete_precision_unknown_pending_C",
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/workfiles/main_mount_correction2.blend",
+    "sha256": "fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a"
+  },
+  "model_writes": 0,
+  "Blender_runs": 1,
+  "root_setter_calls": 0,
+  "render_runs": 0,
+  "E0_capture_attempts": 1,
+  "G0_actual_runs": 0,
+  "G0_preparation": "symbolic mapping only; no solver submitted",
+  "E1_runs": 0,
+  "P02_used": 2,
+  "reserved_not_authorized": 1,
+  "program_checks": "capture/protection/resource/hash checks passed; no new geometry proof",
+  "visual_review": "not_run",
+  "C_review": "pending",
+  "user_acceptance": "not_claimed",
+  "continuous_precision": "unknown",
+  "source_review_budget": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_2055_main_evidence_audit_v47/data/source_review_budget.json",
+    "sha256": "6dbe799c2c94059739e0281558ba6e6e52ae508461bf97e37e3d3a890ed33289"
+  },
+  "next": "P/C inspect fixed E0 scope and G0 mapping; any G0 real-coordinate/topology/volume run separately registered; E1 not released"
+}

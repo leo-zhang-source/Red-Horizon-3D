@@ -1,0 +1,191 @@
+{
+  "status": "PROPOSED_FOR_P_FREEZE_NO_MODEL_COMMAND_REGISTERED",
+  "assignment": "P05_MAIN_SEAT_REPAIR",
+  "attempt": "P02 correction1 not started",
+  "input": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0056_main_gun_seating_v21/workfiles/main_seating_l0.blend",
+    "sha256": "40f4ce91f48f5b07a39a784b07d960b57772ec3f443fe56a5d37567bd4b87de6"
+  },
+  "roots": {
+    "platform": [
+      0,
+      -788.0,
+      63.21743270676236
+    ],
+    "yaw": [
+      0,
+      -788.0,
+      79.5
+    ],
+    "pitch": [
+      0,
+      -736,
+      130
+    ]
+  },
+  "rigid_optical_delta": [
+    0,
+    0,
+    -6
+  ],
+  "yaw_axis_world": [
+    0,
+    0,
+    1
+  ],
+  "pitch_axis_neutral_world": [
+    1,
+    0,
+    0
+  ],
+  "ranges": {
+    "world_yaw": [
+      -25,
+      25
+    ],
+    "world_elevation": [
+      0,
+      20
+    ],
+    "unintended_roll": 0
+  },
+  "fixed_seat": {
+    "id": "B14.laser.fitted_plinth",
+    "center_xy": [
+      0,
+      -788
+    ],
+    "rx": 66,
+    "ry_aft": 36,
+    "ry_fore": 24,
+    "segments": 64,
+    "lower_z": "topmost actual source atXY +0.008",
+    "upper_z": "r<=22:75.3; r>22: linear radial blend of75.3 to source_z+2 at asymmetric outer boundary",
+    "source_geometry": {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/actual_geometry.json",
+      "sha256": "b526f16971ed6a7f3d118ad5c431f3e9f644355e744c68211be3b4eeca3f236d"
+    },
+    "domain_evidence": {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/vertical_axis_candidate_v2.json",
+      "sha256": "0ff8bb0d538702802e811cc9943156c47a960762597d44340c519781568a97a5"
+    },
+    "section_evidence": {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/seat_sections_v2.json",
+      "sha256": "e41d31fba2adfc5f82e0661d39d17eb44b43fa9afdcb0faf29424a50ee90b0a4"
+    }
+  },
+  "foundation": {
+    "id": "B14.laser.foundation",
+    "radii": [
+      9,
+      22
+    ],
+    "z": [
+      75.3,
+      77.3
+    ],
+    "segments": 64
+  },
+  "bearing": {
+    "id": "B14.laser.bearing",
+    "radii": [
+      9,
+      20
+    ],
+    "z": [
+      77.3,
+      79.5
+    ],
+    "segments": 64
+  },
+  "inlay": {
+    "id": "B14.laser.bearing_inlay",
+    "radii": [
+      18,
+      20
+    ],
+    "z": [
+      79.3,
+      79.5
+    ],
+    "segments": 64
+  },
+  "yaw_frame": {
+    "id": "B21.laser.support.yaw_bridge",
+    "center_xy": [
+      0,
+      -788
+    ],
+    "rx": 60,
+    "ry": 20,
+    "z": [
+      79.5,
+      87
+    ],
+    "segments": 64,
+    "parent": "B14.laser.yaw"
+  },
+  "eight_yoke_axle_parts": "B14.laser.yoke/yoke_trim/trunnion/axle_cap +/-1: preserve actual l0 geometry; common world translationZ-6, original parents retained",
+  "removed_ids": [
+    "B15.laser.support.fore_web.-1",
+    "B15.laser.support.fore_web.1",
+    "B15.laser.support.aft_web.-1",
+    "B15.laser.support.aft_web.1"
+  ],
+  "removed_function_replacement": "continuous actual fixed seat carries foundation; no separate black cheeks",
+  "protected_ids": {
+    "interface_roots": [
+      "B14.laser.platform",
+      "B14.laser.yaw",
+      "B14.laser.pitch"
+    ],
+    "editable_support": [
+      "B14.laser.fitted_plinth",
+      "B14.laser.foundation",
+      "B14.laser.bearing",
+      "B14.laser.bearing_inlay",
+      "B14.laser.yoke.-1",
+      "B14.laser.yoke.1",
+      "B14.laser.yoke_trim.-1",
+      "B14.laser.yoke_trim.1",
+      "B14.laser.trunnion.-1",
+      "B14.laser.trunnion.1",
+      "B14.laser.axle_cap.-1",
+      "B14.laser.axle_cap.1",
+      "B15.laser.support.fore_web.-1",
+      "B15.laser.support.aft_web.-1",
+      "B15.laser.support.fore_web.1",
+      "B15.laser.support.aft_web.1",
+      "B21.laser.support.yaw_bridge"
+    ],
+    "rigid_body_only": [
+      "B14.laser.optical_hull",
+      "B14.laser.rear_collar",
+      "B14.laser.muzzle_armor",
+      "B14.laser.focus_bezel",
+      "B14.laser.focus_outer",
+      "B14.laser.focus_red",
+      "B14.laser.recessed_lens",
+      "B14.laser.inner_optic",
+      "B14.laser.dorsal_cap"
+    ]
+  },
+  "acceptance_patch_area_m2": {
+    "bearing_to_frame_at_z79_5": 1000.5589684841547,
+    "each_yoke_to_frame_at_z87": 148.917617974
+  },
+  "patch_area_relative_tolerance": 0.01,
+  "minimum_declared_bearing_gap_m": 0,
+  "maximum_abs_declared_bearing_gap_m": 0.02,
+  "scope_limits": [
+    "no extra objects or materials required",
+    "no model creation in numeric probe",
+    "original3mount/1913non-target and9optical local meshes protected",
+    "new complete scene collision tests required; probe ROI not final scope"
+  ],
+  "risks": [
+    "401-sample section integration is approximate, actual post-build sections mandatory",
+    "no candidate created, no exact full collision proof",
+    "steep tail chamfer remains a visual risk; contour must pass same side view"
+  ]
+}

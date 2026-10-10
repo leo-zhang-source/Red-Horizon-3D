@@ -1,0 +1,26 @@
+{
+  "report_source": "C message SHA verified",
+  "other_artifacts": "P hashed current C-declared fixed evidence for handoff",
+  "files": [
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2244_c_b52_integrated_support_static_review_v01/reports/B52_STATIC_REVIEW.md",
+      "sha256": "36a8e2b8fd07f33d6602d0dda465c6cb176af12a6c6fa34833745de9327071be"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2244_c_b52_integrated_support_static_review_v01/data/static_audit.json",
+      "sha256": "590cdafaadbc9ff478b839cbc1e8dc7d4e1a02978935756fd47014e0b7ff846f"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2244_c_b52_integrated_support_static_review_v01/data/definition_conditions.json",
+      "sha256": "017ab0667c435f9e0f61a6428e836fb1786c689a5d41aa763a28311e584ab244"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2244_c_b52_integrated_support_static_review_v01/data/visual_receipt.json",
+      "sha256": "530f052bbe0986e5814ea0896137f457abab395ee191daeec1210b7c1a07249f"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2244_c_b52_integrated_support_static_review_v01/data/registry_metadata.json",
+      "sha256": "98756934908acba54437228e5b2c5cc63437905446145b565c47f63183c31942"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "all_source_backups_match_recorded_hashes": true,
+    "protected_file_inventory_and_content_unchanged": true,
+    "installed_skill_equals_archived_delivery": true,
+    "plan_snapshot_current": true,
+    "AGENTS_changes_limited_to_multichat_section": true,
+    "v07_replay_matches_source_roles_and_approval": true,
+    "v07_recorded_model_hash_matches_file": true
+  },
+  "all_passed": true,
+  "protected_file_count": 1350,
+  "changed_or_missing_protected_files": [],
+  "new_protected_scope_files": [],
+  "scope": "format/package/protected-file verification only; no independent review or agent-behavior test"
+}

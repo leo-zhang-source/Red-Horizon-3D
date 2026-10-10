@@ -1,0 +1,43 @@
+{
+ "run_id": "2026-09-14_0859_gpu_streaming_setup_v01",
+ "game_files_changed": false,
+ "new_project_tool": "tools/gpu_remote.py",
+ "host": {
+  "ssh_alias": "gpu",
+  "address": "192.168.2.156",
+  "machine": "DESKTOP-ASELEMC",
+  "os": "Windows 11 Pro 10.0.26200",
+  "gpu": "NVIDIA GeForce RTX 5080 16GB, driver 591.86",
+  "cpu": "AMD Ryzen 7 7800X3D",
+  "ram_gb": 127.1,
+  "display": "3840x2160@60, 300% scaling",
+  "session_state_at_test": "locked (foreground LockApp)"
+ },
+ "installed": {
+  "godot": {"version": "4.6.3.stable.official.7d41c59c4", "path": "C:\\Users\\zxzok\\RedHorizon\\godot", "zip_bytes": 79844616, "sha512_matches_official": true},
+  "sunshine": {"version": "2026.906.222525", "source": "winget LizardByte.Sunshine", "service": "SunshineService Running Automatic", "encoders": ["h264_nvenc", "hevc_nvenc", "av1_nvenc"]},
+  "moonlight_mac": {"version": "6.1.0", "source": "brew cask moonlight"},
+  "sunshine_apps_added": ["Red Horizon 3D (F5 Hangar)", "Red Horizon 3D (F6 Combat Test)"]
+ },
+ "sync": {"files": 310, "raw_mb": 223.9, "gz_mb": 86.8, "upload_s": 7.6, "import_exit": 0, "import_error_lines": 0, "manifest": "data/sync_manifest_r1.json"},
+ "hash_verify": {"manifest_files": 310, "remote_files": 310, "identical": 310, "missing": 0, "changed": 0, "extra": 0},
+ "launch": [
+  {"scene": "f5", "session": 1, "renderer": "Vulkan 1.4.325 - Forward+ - NVIDIA GeForce RTX 5080", "gpu_util_pct": 13, "log_errors": 0},
+  {"scene": "f6", "session": 1, "renderer": "Vulkan 1.4.325 - Forward+ - NVIDIA GeForce RTX 5080", "gpu_util_pct": 10, "log_errors": 0}
+ ],
+ "desktop_capture": {"result": "lock screen photo, not the game", "cause": "session locked", "evidence": ["renders/preview/f5_desktop_r1.png", "logs/probe_f5_r2a_before_capture.log"], "lock_detection_added": true, "lock_detection_verified": "logs/capture_lockcheck_r3.log"},
+ "windowed_flag": {"passed_to_godot": true, "effective": false, "note": "window stays borderless fullscreen (style 0x96000000); cause not found"},
+ "movie_maker": [
+  {"scene": "f5", "frames": 90, "size": "1280x720", "seconds": 31, "visual_check": "hangar, stairs, ARES-07, Chinese prompt correct", "diff_0_45_changed_pct": 31.6, "diff_45_89_changed_pct": 0.0},
+  {"scene": "f6", "frames": 90, "size": "1280x720", "seconds": 9, "visual_check": "fighter, grid terrain, pillars, HUD, start panel correct", "frame0_near_black_pct": 37.8, "diff_45_89_changed_pct": 0.0}
+ ],
+ "network_wifi": {"box_to_mac_mbit": 161, "mac_to_box_mbit": [41, 77], "ping_ms": {"median": 11.0, "p90": 51.2, "max": 94.1, "over_30ms_pct": 14}},
+ "unverified": [
+  "Moonlight end-to-end streaming (needs user: Sunshine credentials, pairing, Windows unlock)",
+  "stream latency and feel",
+  "Sunshine app entries actually launching the game",
+  "hangar exterior sign font on Windows (macOS system fonts missing)",
+  "why --windowed / --resolution are not honoured on the box"
+ ],
+ "errors_recorded": ["cedb14b11175", "799574ce40df", "a7cb71f7c441 (expected, see 046309d6b9f0)", "90159bbac74d (expected, see 046309d6b9f0)"]
+}

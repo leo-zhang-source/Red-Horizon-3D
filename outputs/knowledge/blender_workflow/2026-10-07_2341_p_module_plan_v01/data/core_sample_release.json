@@ -1,0 +1,27 @@
+{
+  "assignment_id": "P01_CORE_CONTACT_SAMPLE",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/LOCAL_CORE_CONTACT_SAMPLE.md",
+    "sha256": "2adfc9f9c8705bc17e54344c4a91e10c7e65a5cedda4d47fa1834c8eff92e385"
+  },
+  "module_ids": [
+    "B14.core.base.05",
+    "B14.core.base.06",
+    "B14.core.pressure.05",
+    "B14.core.pressure.06",
+    "B14.core.basin.05",
+    "B14.core.basin.06",
+    "B14.core.emitter.05",
+    "B14.core.emitter.06",
+    "B14.core.brace.0",
+    "B14.core.brace.inset.0"
+  ],
+  "id_validation": "all 10 exist in fixed R3 manifest; brace.0 lies +Y between sectors05/06",
+  "A_effect_decision": "recorded in task from A message",
+  "C_review": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0008_c_core_stage_review_v01/reports/CORE_STAGE_REVIEW.md",
+    "sha256": "4f154f9eb6c91688f3448a6831bd872878a3125aa5320aace412fa34e1191e80"
+  },
+  "model_execution": "not_yet; B authors implementation",
+  "time": "2026-10-08T07:17:51.306752+00:00"
+}

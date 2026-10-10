@@ -1,0 +1,12 @@
+{
+  "automationId": "automation-2",
+  "name": "建模流程节点报告",
+  "status": "ACTIVE",
+  "kind": "heartbeat",
+  "interval_hours": 1,
+  "targetThreadId": "01a11f6a-c8f8-7582-9072-899dd9d1e3e4",
+  "created_in_tool": true,
+  "future_trigger_verified": false,
+  "scope": "read_only_milestone_reporting",
+  "D_chat_created": false
+}

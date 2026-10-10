@@ -1,0 +1,47 @@
+{
+  "run_id": "2026-10-06_1734_exterior_detail_v04",
+  "source_runs": [
+    "2026-10-05_2004_alien_decks_v03"
+  ],
+  "stage": "exterior refinement first pass delivered",
+  "status": "validated_exterior_detail_user_review_pending",
+  "attempt_count": 5,
+  "repair_limit": 3,
+  "accepted_checkpoint": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-06_1734_exterior_detail_v04/models/checkpoints/mantis_lux_exterior_v04.blend",
+    "sha256": "0c7a471e9355a4b4fa7dbbd458343d601c41237be32515a1f42b0cfc4a0ed8c5",
+    "acceptance_scope": "independent structural and assistant visual checks; user appearance review pending"
+  },
+  "spec_path": "reports/SPEC.md",
+  "plan_path": "reports/PLAN.md",
+  "manifest_path": "data/scene_manifest.json",
+  "validation": {
+    "structural": "passed: 15 reopen checks plus 4 additional checks",
+    "visual": "passed: 10 final views and 2 source clipping comparisons observed",
+    "standalone_module": "passed: exact full-scene module comparison after reopen",
+    "glb_readback": "passed: 10 checks",
+    "delivery_package": "passed",
+    "user_acceptance": "pending",
+    "godot_runtime": "unchanged, asset integration not performed"
+  },
+  "known_issues": [
+    "Animation, dynamic collision, LOD and final textures are not completed.",
+    "Godot appearance and live interactive FPS have not been measured.",
+    "User exterior appearance review pending."
+  ],
+  "next_action": "Review exterior appearance; continue from v04 checkpoint for authorized local revisions. Interior gameplay discussion is separate.",
+  "candidate": "workfiles/exterior_candidate.blend",
+  "repair_count": 3,
+  "current_method": "whole narrow single-sector panels; full-footprint fit gate",
+  "method_attempt": 1,
+  "previous_method": "sampled grid; stopped after three repairs",
+  "evidence": [
+    "data/check_reopen.json",
+    "data/check_additional_planar.json",
+    "data/visual_review.json",
+    "data/module_reopen_r1.json",
+    "data/export_check.json",
+    "data/delivery_check.json"
+  ],
+  "candidate_sha256": "5faf077052b86351e7e13bf8615147deeb68c544325cb70c15631650c04f8ba9"
+}

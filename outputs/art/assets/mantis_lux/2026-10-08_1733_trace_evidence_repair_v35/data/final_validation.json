@@ -1,0 +1,21 @@
+{
+  "status": "local trace and delivery references verified; method untested; model absent",
+  "registered_refs_verified": 40,
+  "prior_fixed_references_verified": {
+    "2026-10-08_1723_shield_domain_diagnosis_v33": 51,
+    "2026-10-08_0354_shield_final_correction_v30": 55,
+    "2026-10-08_0259_shield_local_bridge_proposal_v27": 112
+  },
+  "two_cells_complete": true,
+  "original_assertion_preserved": true,
+  "four_none_entries_reported": true,
+  "final_diagrams": [
+    "root_context.png",
+    "node_local.png",
+    "node_rounding.png",
+    "sliver_detail.png"
+  ],
+  "model_budget": 0,
+  "combined_diagnostic_executions": 2,
+  "input_mismatches": []
+}

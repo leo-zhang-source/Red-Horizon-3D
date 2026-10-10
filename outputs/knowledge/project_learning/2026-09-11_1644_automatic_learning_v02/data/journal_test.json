@@ -1,0 +1,13 @@
+{
+  "checks": 7,
+  "failures": [],
+  "verified": [
+    "failed exit7",
+    "error MD",
+    "runtime sync",
+    "resync dedup",
+    "lesson MD",
+    "relative/absolute aliases",
+    "legacy ID compatibility"
+  ]
+}

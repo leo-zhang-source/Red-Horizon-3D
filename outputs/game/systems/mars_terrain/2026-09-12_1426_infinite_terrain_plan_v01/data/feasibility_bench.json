@@ -1,0 +1,26 @@
+{
+  "array_mesh_ms_median_dummy_renderer": 0.062,
+  "checksum": -463306.491463985,
+  "chunk_build_ms_single_thread": {
+    "16": 0.44,
+    "32": 1.483,
+    "64": 5.334,
+    "8": 0.15
+  },
+  "godot": "4.6.3-stable (official)",
+  "height_sample_us": 1.099725,
+  "heightmap_shape_ms": 0.545,
+  "pool_per_job": {
+    "height_mismatches": 0,
+    "jobs": 48,
+    "lod0_chunks_per_second": 286.500456610103,
+    "wall_ms": 167.539
+  },
+  "pool_shared": {
+    "height_mismatches": 0,
+    "jobs": 48,
+    "lod0_chunks_per_second": 287.328799923379,
+    "wall_ms": 167.056
+  },
+  "processor_count": 10
+}

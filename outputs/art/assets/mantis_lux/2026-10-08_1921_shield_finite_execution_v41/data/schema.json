@@ -1,0 +1,685 @@
+{
+  "format_version": "P22-certificate-1",
+  "status": "implemented_pending_static_checks_and_P_registration",
+  "contains_actual_geometry_records": false,
+  "current_execution_budgets": {
+    "numeric": 1,
+    "model": 0
+  },
+  "normative_document": "reports/EVIDENCE_SCHEMA_DRAFT.md",
+  "main_contract": "reports/IMPLEMENTATION_CONTRACT_DRAFT.md",
+  "types": {
+    "Q": "reduced decimal-string [numerator,positive_denominator]",
+    "R2": "Q[2]",
+    "R3": "Q[3]",
+    "ID": "nonempty stable ASCII string",
+    "SHA": "64 lowercase hex",
+    "Hex32": "8 lowercase hex IEEE754 bits, finite",
+    "Hex64": "16 lowercase hex IEEE754 bits, finite",
+    "RelPath": "project-relative path",
+    "PathSHA": "{path:RelPath,sha256:SHA}",
+    "Status": "planned|unperformed|proved|failed|unverified",
+    "Stage": "ideal|simulated|evaluated|reopened",
+    "Domain": "{dimension:0|1|2,outer:R2[],holes:R2[][],points:R2[],segments:R2[][2],orientation:int}",
+    "Poly2": "{terms:[{powers:uint[2],coeff:R3}],variables:string[2],degree:uint<=2}",
+    "ScalarPoly2": "Poly2 with scalar Q coefficient",
+    "Poly1R3": "ordered R3 coefficients of s^0,s^1,... with explicit degree",
+    "SideLabels": "{reference_ids:ID[],declared_sources:ID[],highest_sources:ID[],part_id:ID|null,object_id:ID|null,material_id:ID|null,interface_id:ID|null}",
+    "Limits": "exact frozen limits in main contract section7"
+  },
+  "tables": {
+    "run_manifest": {
+      "fields": {
+        "task": "ID",
+        "contract_sha256": "SHA",
+        "schema_sha256": "SHA",
+        "stage": "enum(simulated,evaluated,reopened)",
+        "inputs": "array(PathSHA)",
+        "code_and_argv": "array(PathSHA)|argv:string[]",
+        "blocks": "array{table:ID,path:RelPath,sha256:SHA,bytes:uint,records:uint,first_id:ID,last_id:ID}",
+        "checks": "array{check_id:ID,status:Status,evidence_ids:ID[],unperformed_reason:string|null}",
+        "fixed_limits": "Limits",
+        "first_stop": "ID|null"
+      },
+      "invariants": [
+        "All declared input files hash-match; every table record belongs to exactly one hashed block.",
+        "Stage cannot elevate a simulated result to actual evaluated or reopened.",
+        "No status is inferred from missing records."
+      ]
+    },
+    "original_sources": {
+      "fields": {
+        "id": "ID",
+        "input_path": "RelPath",
+        "json_pointer": "string",
+        "object_id": "ID",
+        "triangle_index": "uint",
+        "polygon_index": "uint|null",
+        "vertex_indices": "uint[3]",
+        "vertices_binary64_hex": "Hex64[3][3]",
+        "vertices_Q": "R3[3]",
+        "projection_dimension": "enum(0,1,2)",
+        "projection_domain": "Domain",
+        "z_interval": "Q[2]",
+        "degeneracy_type": "string"
+      },
+      "invariants": [
+        "Exactly all 3863 input triangles, no normal/projection-area filtering.",
+        "Rational vertices equal exact decoded input binary64 values.",
+        "Zero-dimensional and line projections retain full 3D coordinates and Z ranges."
+      ]
+    },
+    "references": {
+      "fields": {
+        "id": "ID",
+        "kind": "enum(plate_declared,bridge_bottom,bridge_top,plate_side,foot_sole,foot_side,foot_upper,protected_boundary)",
+        "input_ref": "{path:RelPath,sha256:SHA,pointer:string}",
+        "original_id": "string",
+        "domain": "Domain",
+        "source_ids": "ID[]",
+        "S": "Poly2",
+        "parameterization": "{variables:string[2],units:string,orientation:int}",
+        "priority_rule": "ID",
+        "secondary_field": "ScalarPoly2|null",
+        "secondary_residual_proof": "ID|null",
+        "part_id": "ID",
+        "object_id": "ID",
+        "material_id": "ID",
+        "approved_role": "string"
+      },
+      "invariants": [
+        "87 declared pieces, 1840 bridge references, 18 boundary segments and 12 feet are complete and traceable, without count-only acceptance.",
+        "Existing field values and historical source identities are not rewritten.",
+        "Gap extension and bridge-vertex priority require this contract to be approved first."
+      ]
+    },
+    "source_relations": {
+      "fields": {
+        "id": "ID",
+        "scope_id": "ID",
+        "domain": "Domain",
+        "candidate_sources": "ID[]",
+        "candidate_pair_cover_id": "ID",
+        "highest_ids": "ID[]",
+        "support_ids": "ID[]",
+        "linear_order_proofs": "array{above:ID,below:ID,difference:ScalarPoly2,extrema:Q[2],witnesses:R2[]}",
+        "line_point_constraints": "array{source_id:ID,domain:Domain,z_interval:Q[2]}",
+        "old_field_minus_H": "array{reference_id:ID,extrema:Q[2],proof_id:ID}",
+        "authority_status": "enum(compatible,same_field_alias,conflict,undefined)",
+        "conflict_evidence": "ID|null"
+      },
+      "invariants": [
+        "Highest IDs include every tied maximum on each complete closed subdomain.",
+        "Candidate cover is exhaustive over complete original source inventory.",
+        "Old S minus H is independently retained, not charged away as representation error."
+      ]
+    },
+    "atlas_cells": {
+      "fields": {
+        "id": "ID",
+        "surface_role": "enum(exterior,internal_attachment)",
+        "object_id": "ID",
+        "part_id": "ID",
+        "domain": "Domain",
+        "reference_ids": "ID[]",
+        "count_once_owner": "ID",
+        "boundary_ids": "ID[]",
+        "adjacency_ids": "ID[]",
+        "source_relation_ids": "ID[]",
+        "partition_proof_id": "ID"
+      },
+      "invariants": [
+        "Exterior physical cells count once regardless of overlapping historical reference labels.",
+        "All reference domains are independently covered with their own constraints.",
+        "Internal attachments do not duplicate exterior K coverage."
+      ]
+    },
+    "physical_edges": {
+      "fields": {
+        "id": "ID",
+        "original_ids": "string[]",
+        "ordered_curve": "Poly1R3",
+        "left": "SideLabels",
+        "right": "SideLabels",
+        "class": "enum(protected_outline,protected_fold,protected_interface,protected_material,diagnostic_only,source_obstacle)",
+        "retain_physical_edge": "bool",
+        "required_breakpoints": "Q[]",
+        "reason_rule": "ID",
+        "same_field_proof": "ID|null",
+        "same_tangent_proof": "ID|null",
+        "classification_status": "Status",
+        "review_rule_sha256": "SHA",
+        "output_edge_map_ids": "ID[]"
+      },
+      "invariants": [
+        "No proximity, length or area cutoff classifies an edge.",
+        "Diagnostic omission requires complete same-field/semantic justification.",
+        "All approved outline corners, 12 full foot rings, 18 bridge segments and genuine folds/interfaces are preserved."
+      ]
+    },
+    "finite_vertices": {
+      "fields": {
+        "id": "ID",
+        "object_id": "ID",
+        "V_star": "R3",
+        "V64_bits": "Hex64[3]",
+        "V64_Q": "R3",
+        "V32_bits": "Hex32[3]",
+        "V32_Q": "R3",
+        "stored_bits": "Hex32[3]|null",
+        "evaluated_Q": "R3|null",
+        "reopened_Q": "R3|null",
+        "actual_pipeline_status": "Status",
+        "parent": "null",
+        "basis": "Q[16]",
+        "matrix_world": "Q[16]",
+        "source_mapping_ids": "ID[]"
+      },
+      "invariants": [
+        "Round nearest-even rational to binary64, then binary64 to binary32, as two explicit steps.",
+        "All matrices remain identity; original object origins and parent identity are preserved.",
+        "Simulated records have stored/evaluated/reopened null and unverified, never fabricated zero error."
+      ]
+    },
+    "finite_faces": {
+      "fields": {
+        "id": "ID",
+        "object_id": "ID",
+        "component_id": "ID",
+        "vertex_ids": "ID[3]",
+        "role": "enum(upper,lower,side,bridge,foot_sole,foot_side)",
+        "orientation": "int",
+        "reference_ids": "ID[]",
+        "mapping_ids": "ID[]",
+        "uv_partition_id": "ID",
+        "halfedge_ids": "ID[3]"
+      },
+      "invariants": [
+        "Three actual stored positions non-collinear and face correctly oriented.",
+        "No duplicate internal attachment faces.",
+        "Faces and vertices satisfy frozen total caps."
+      ]
+    },
+    "proof_triangles": {
+      "fields": {
+        "id": "ID",
+        "atlas_cell_id": "ID",
+        "domain_vertices": "R2[3]",
+        "reference_ids": "ID[]",
+        "source_relation_ids": "ID[]",
+        "signed_area2": "Q",
+        "boundary_provenance": "ID[3]",
+        "parent_proof_id": "ID|null",
+        "subdivision_level": "uint"
+      },
+      "invariants": [
+        "Every positive domain remains represented with exact positive area; no small-area removal.",
+        "Proof subdivision is not physical output topology."
+      ]
+    },
+    "mappings": {
+      "fields": {
+        "id": "ID",
+        "proof_triangle_id": "ID",
+        "face_id": "ID",
+        "lambda_coefficients": "Q[3][3]",
+        "image_uv_vertices": "R2[3]",
+        "image_signed_area2": "Q",
+        "orientation_convention": "string",
+        "error_bound_ids": "ID[]"
+      },
+      "invariants": [
+        "Each row gives c0+c1*u+c2*v; sum lambda is exactly one as a polynomial.",
+        "All image vertices inside standard face triangle; image determinant strictly positive under fixed orientation.",
+        "Every valid reference on the atlas cell has full-point error proof."
+      ]
+    },
+    "partitions": {
+      "fields": {
+        "id": "ID",
+        "kind": "enum(physical_domain,reference_domain,face_uv,internal_attachment)",
+        "owner_id": "ID",
+        "expected_domain": "Domain",
+        "member_ids": "ID[]",
+        "oriented_boundary_chains": "array{edge_id:ID,parameters:Q[],directions:int[]}",
+        "internal_edge_cancellations": "array{edge_ids:ID[2],opposite:bool}",
+        "sum_area2": "Q",
+        "expected_area2": "Q",
+        "overlap_pair_tree_id": "ID"
+      },
+      "invariants": [
+        "Boundary equality, exact area equality and complete no-overlap evidence are all required.",
+        "No duplicate reference labels count twice in face_uv.",
+        "Every face has a complete inverse cover from physical atlas."
+      ]
+    },
+    "edge_maps": {
+      "fields": {
+        "id": "ID",
+        "edge_id": "ID",
+        "segments": "array{parameter_interval:Q[2],left_map_id:ID,right_map_id:ID,left_curve_star:Poly1R3,right_curve_star:Poly1R3,left_curve_sim:Poly1R3,right_curve_sim:Poly1R3,node_identity:ID[],storage_vertex_ids:ID[]}",
+        "ordered_breakpoints": "Q[]",
+        "evaluated_curve_records": "ID[]|null",
+        "stage": "Stage"
+      },
+      "invariants": [
+        "Intervals partition [0,1] in order without gap/reversal/overlap.",
+        "Two sides have identical 3D polynomial coefficients in each stage.",
+        "Logical interior nodes share rational identity; actual mesh vertices share stored IDs."
+      ]
+    },
+    "topology": {
+      "fields": {
+        "id": "ID",
+        "stage": "Stage",
+        "halfedges": "array{id:ID,origin:ID,destination:ID,face:ID,twin:ID,next:ID}",
+        "vertex_links": "array{vertex_id:ID,ordered_face_cycle:ID[]}",
+        "components": "array{id:ID,object_id:ID,faces:ID[],V:uint,E:uint,F:uint,euler:int,genus:uint,oriented_volume:Q}",
+        "attachment_graph": "array{foot_or_bridge_id:ID,part_id:ID,interface_ids:ID[],boundary_face_ids:ID[]}",
+        "expected_M_hash": "SHA",
+        "pair_tree_ids": "ID[]",
+        "containment_ids": "ID[]"
+      },
+      "invariants": [
+        "Every closed edge has exactly two opposite halfedges and every vertex link one cycle.",
+        "Root one component, inner three; each genus0/Euler2 and positive volume.",
+        "Counts supplement full adjacency and intersection proofs; they never replace them."
+      ]
+    },
+    "containment": {
+      "fields": {
+        "id": "ID",
+        "point_component": "ID",
+        "against_component": "ID",
+        "point": "R3",
+        "point_face_id": "ID",
+        "ray_direction": "R3",
+        "candidate_pair_tree_id": "ID",
+        "intersections": "array{face_id:ID,t:Q,position:R3,orientation:int,degenerate:bool}",
+        "classification": "enum(outside,inside,unproved)",
+        "proof_prerequisites": "ID[]"
+      },
+      "invariants": [
+        "Every ordered distinct component pair covered after closure/nonintersection proved.",
+        "Inside is failure; ambiguous edge/vertex ray handling without certificate is unproved.",
+        "Original potentially open source geometry is not treated as a closed solid."
+      ]
+    },
+    "pair_coverage": {
+      "fields": {
+        "id": "ID",
+        "purpose": "enum(K_self,K_cross,K_source,partition_overlap,highest_candidates,minimum_distance,ray_candidates)",
+        "mode": "enum(SELF_UNORDERED,CROSS)",
+        "left_leaf_ids": "ID[]",
+        "right_leaf_ids": "ID[]",
+        "root_node_id": "ID",
+        "expected_pair_count": "uint",
+        "nodes": "array{id:ID,left_interval:uint[2],right_interval:uint[2],kind:enum(split,excluded,tested),children:ID[],axis:R3|null,left_interval_Q:Q[2]|null,right_interval_Q:Q[2]|null,leaf_test_ids:ID[]}"
+      },
+      "invariants": [
+        "Leaf intervals are half-open into hashed ordered ID tables.",
+        "For self mode retain only i<j, split diagonal blocks without duplication.",
+        "Children partition exactly the parent pair set; roots cover prescribed full inventory.",
+        "Strict separation only; touching bounds cannot be discarded."
+      ]
+    },
+    "pair_leaves": {
+      "fields": {
+        "id": "ID",
+        "pair_ids": "ID[2]",
+        "predicate_kind": "enum(triangle_intersection,domain_intersection,plane_order,distance,ray)",
+        "exact_intersection_kind": "enum(empty,point,segment,polygon,not_applicable)",
+        "exact_coordinates": "R3[]",
+        "degenerate_input_kind": "string|null",
+        "expected_common_simplex": "ID[]",
+        "contact_authority": "ID|null",
+        "distance_candidates": "array{feature_ids:ID[],squared_distance:Q,closest_points:R3[2]}",
+        "distance_lower_bound_squared": "Q|null",
+        "result": "Status"
+      },
+      "invariants": [
+        "C recomputes predicates from actual vertices, including adjacent triangles and all source degeneracies.",
+        "K neighbors intersect only in expected shared simplex; nonneighbors and disjoint components cannot touch.",
+        "Source contact requires authorized domain and nonnegative relation; crossing or area overlap fails.",
+        "Minimum distance needs complete candidates or certified lower-bound exclusion."
+      ]
+    },
+    "error_bounds": {
+      "fields": {
+        "id": "ID",
+        "proof_triangle_id": "ID",
+        "reference_id": "ID",
+        "stage": "Stage",
+        "Q_to_local": "Q[3][3]",
+        "degree": "enum(1,2)",
+        "bernstein_multiindices": "uint[][3]",
+        "difference_coefficients": "R3[]",
+        "coefficient_norm_squared": "Q[]",
+        "geom_upper": "Q",
+        "vertex_error_ids": "ID[]",
+        "E64_upper": "Q",
+        "E32_upper": "Q",
+        "Eeval_upper": "Q|null",
+        "storage_upper": "Q",
+        "total_upper": "Q",
+        "evaluation_status": "Status"
+      },
+      "invariants": [
+        "Coefficients represent G-S in full XYZ, not sampled Z differences.",
+        "All coefficient squared norms <= (1/50000)^2; geom<=20e-6.",
+        "Nonnegative rational b64/b32/beval are proven norm upper bounds; their sum<=1/12500.",
+        "Actual no-deformation pipeline demands Eeval exactly0; simulated stage cannot claim that was measured.",
+        "Total<=1/10000, no post-failure allocation transfers."
+      ]
+    },
+    "vertex_errors": {
+      "fields": {
+        "id": "ID",
+        "vertex_id": "ID",
+        "d64_squared": "Q",
+        "d32_squared": "Q",
+        "deval_squared": "Q|null",
+        "readback_bits_equal": "bool|null",
+        "reopened_bits_equal": "bool|null"
+      },
+      "invariants": [
+        "Rational squared norms are exactly recomputed from the same world-space vertex correspondence.",
+        "Actual evaluation and reopen fields remain null until separately authorized and measured."
+      ]
+    },
+    "contact_regions": {
+      "fields": {
+        "id": "ID",
+        "foot_id": "ID",
+        "region_kind": "enum(whole_sole,whole_upper_interface,sole_source_subdomain)",
+        "domain_partition_id": "ID",
+        "mapping_ids": "ID[]",
+        "highest_relation_ids": "ID[]",
+        "g_z_polynomial": "ScalarPoly2|null",
+        "g_z_extrema": "Q[2]|null",
+        "extrema_witnesses": "R2[]",
+        "vertical_boundary_proofs": "ID[]",
+        "target_offset": "Q",
+        "target_error_ids": "ID[]",
+        "minimum_3d_squared": "Q|null",
+        "distance_tree_id": "ID|null",
+        "attachment_topology_id": "ID",
+        "stage": "Stage"
+      },
+      "invariants": [
+        "All 12 entire sole domains and entire upper interfaces retained, not just centers.",
+        "Every closed subdomain has actual min gap>=0 and max gap<=1/50m including boundary sources.",
+        "Target sole offset1/200m and upper1/4m remain frozen references, not measured actual offsets.",
+        "Global min3D distance alone is not proof of whole-domain support."
+      ]
+    },
+    "bridge_correspondence": {
+      "fields": {
+        "id": "ID",
+        "original_surface_id": "ID|null",
+        "original_side_segment_id": "ID|null",
+        "reference_ids": "ID[]",
+        "atlas_cell_ids": "ID[]",
+        "mapping_ids": "ID[]",
+        "edge_map_ids": "ID[]",
+        "partition_ids": "ID[]",
+        "error_bound_ids": "ID[]",
+        "target_nominal_thickness": "Q",
+        "component_id": "ID",
+        "secondary_plane_residual_id": "ID|null"
+      },
+      "invariants": [
+        "1840 source surfaces and left8/right6/start2/end2 segments all bidirectionally accounted for.",
+        "Retained physical bridge folds and side breakpoints cannot disappear.",
+        "Target top-bottom offset3m; actual finite offsets bounded by separate representation certificates."
+      ]
+    },
+    "resources": {
+      "fields": {
+        "id": "ID",
+        "elapsed_wall_seconds": "number",
+        "worker_seconds": "number",
+        "rss_tree_bytes": "uint",
+        "rss_sample_method": "string",
+        "rss_sample_interval_seconds": "number",
+        "rss_sampling_gaps": "number[]",
+        "counters": "map(ID,uint)",
+        "maximum_fraction_bits": "uint",
+        "evidence_bytes": "uint",
+        "allocation_precheck_id": "ID",
+        "limits_sha256": "SHA",
+        "sampling_is_kernel_peak": "false"
+      },
+      "invariants": [
+        "Hard recommendation30min/8GiB, early stop6GiB/1740s and worker1680s; monitoring failure stops.",
+        "Counts, fraction widths and output limits checked before allocation, not only after memory growth.",
+        "Observed sampled peak is labeled as such."
+      ]
+    },
+    "stop": {
+      "fields": {
+        "id": "ID",
+        "category": "enum(DESIGN_CONFLICT,REPRESENTATION_INFEASIBLE,PROOF_INCOMPLETE,RESOURCE_STOP,EXECUTION_ERROR)",
+        "stage": "string",
+        "check_id": "ID",
+        "first_witness_ids": "ID[]",
+        "completed_block_ids": "ID[]",
+        "unperformed_check_ids": "ID[]",
+        "resource_id": "ID",
+        "input_manifest_sha256": "SHA",
+        "retry_authorized": "false"
+      },
+      "invariants": [
+        "First failure ends the one registered execution, preserving exact evidence and unfinished scope.",
+        "No automatic repair, parameter search, threshold movement or new attempt."
+      ]
+    }
+  },
+  "verification_order": [
+    "run_manifest",
+    "original_sources",
+    "references",
+    "source_relations",
+    "atlas_cells",
+    "physical_edges",
+    "finite_vertices",
+    "finite_faces",
+    "proof_triangles",
+    "mappings",
+    "partitions",
+    "edge_maps",
+    "topology",
+    "pair_coverage",
+    "pair_leaves",
+    "containment",
+    "vertex_errors",
+    "error_bounds",
+    "contact_regions",
+    "bridge_correspondence",
+    "resources",
+    "stop"
+  ],
+  "note": "Verification dependencies may require multiple read passes; order is explanatory, not permission to skip cross references.",
+  "normative_contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_1921_shield_finite_execution_plan_v22/reports/TASK_CONTRACT.md",
+    "sha256": "472e6346cb76d84124ab0da44002a39de313ccbc930f977acfc07222644c05e7"
+  },
+  "source_schema": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1852_shield_contract_completion_v40/data/evidence_schema_draft.json",
+    "sha256": "7645f81904a574185a259ec0f09a92d43824c41860a8daaaf8d8d3f7b0d12cef"
+  },
+  "expected_M_spec_sha256": "239baed032ffcec4a77a76e7d592a120b796cbc44e8050d047eda50faed05033",
+  "amendments": {
+    "internal_attachment_branch": {
+      "tables": [
+        "internal_attachments",
+        "attachment_triangles",
+        "attachment_mappings",
+        "attachment_topology"
+      ],
+      "exterior_face_id": "must be null",
+      "domain_complete_area": true,
+      "boundary_nodes": "IDs of actual exterior lower/foot-wall attachment ring",
+      "mapping": "full positive UV and full-point error, not exterior face_uv"
+    },
+    "expected_M": {
+      "table": "expected_M",
+      "source": "original B27 plus frozen EXPECTED_M_DERIVATION.md P22-M-1",
+      "self_signed_from_K": false
+    },
+    "simulated_error": {
+      "geom_upper": "Q<=1/50000",
+      "E64_upper": "Q",
+      "E32_upper": "Q",
+      "simulated_storage_upper": "Q=E64_upper+E32_upper<=1/12500",
+      "simulated_total_upper": "Q=geom_upper+simulated_storage_upper<=1/10000",
+      "Eeval_upper": null,
+      "actual_upper": null,
+      "actual_status": "unverified"
+    },
+    "declared_roles": {
+      "base_id": "<part>.declared.<index4>",
+      "unique_derived_ids": [
+        "base.lower",
+        "base.upper"
+      ],
+      "derived_from": "base_id",
+      "surface_role": [
+        "lower",
+        "upper"
+      ],
+      "offsets_Q": [
+        [
+          "1",
+          "4"
+        ],
+        [
+          "13",
+          "4"
+        ]
+      ],
+      "bridge_priority": "active domain excludes inner1 approved bridge region"
+    }
+  },
+  "wire_format": {
+    "Q": "[decimal_numerator_string,positive_decimal_denominator_string] reduced",
+    "vectors": "arrays of Q",
+    "IDs": "stable strings, integer vertex IDs are indexed references into finite_vertices",
+    "main_tables": {
+      "original_sources": [
+        "id",
+        "xyz",
+        "xy",
+        "plane",
+        "projection_dimension"
+      ],
+      "references": [
+        "id",
+        "kind",
+        "surface_role",
+        "derived_from",
+        "offset",
+        "field",
+        "domain",
+        "source_id",
+        "part_id"
+      ],
+      "source_relations": [
+        "id",
+        "scope_id",
+        "reference_id",
+        "domain",
+        "candidate_sources",
+        "highest_ids",
+        "source_differences",
+        "old_field_minus_H_extrema"
+      ],
+      "atlas_cells": [
+        "id",
+        "part_id",
+        "poly",
+        "references",
+        "field",
+        "highest_field",
+        "highest_ids",
+        "foot_id"
+      ],
+      "finite_vertices": [
+        "id",
+        "V_star",
+        "V64_Q",
+        "V32_Q",
+        "V64_bits",
+        "V32_bits",
+        "Eeval",
+        "actual_total"
+      ],
+      "finite_faces": [
+        "id",
+        "vertex_ids",
+        "role",
+        "part_id",
+        "references",
+        "star",
+        "simulated"
+      ],
+      "mappings": [
+        "id",
+        "atlas_cell_id",
+        "face_id",
+        "domain_vertices",
+        "lambda_coefficients",
+        "image_uv_vertices",
+        "reference_ids"
+      ],
+      "error_bounds": [
+        "id",
+        "reference_id",
+        "difference_coefficients",
+        "geom_upper",
+        "E64_upper",
+        "E32_upper",
+        "Eeval_upper",
+        "simulated_total_upper",
+        "actual_upper",
+        "actual_status"
+      ]
+    },
+    "additional_normative_tables": {
+      "expected_M": "input-derived topology authority, before any K",
+      "declared_sources": "87 raw declared identities with exact two role IDs",
+      "bridge_plane_audit": "1840 target-vs-saved-plane residuals",
+      "source_sheet_connectivity": "exact-edge source sheet labels",
+      "arrangement_steps": "convex split parent/children/line, complete cover",
+      "highest_splits": "exact source-order split parent/children",
+      "boundary_highest": "complete closed-edge source endpoints, all highest ties",
+      "atlas_domain_partition": "original-domain full coverage via split ancestry",
+      "physical_regions": "merged loops/members/faces",
+      "physical_edges": "semantically classified edge provenance",
+      "internal_attachments": "full positive internal domain and refs, no exterior face",
+      "attachment_triangles": "virtual internal continuation from actual boundary IDs",
+      "attachment_mappings": "positive internal domain-to-virtual UV and error refs",
+      "attachment_topology": "full sole/plate-cutout/wall connection",
+      "reference_coverage": "every lower/upper active-domain area and mapping IDs",
+      "bridge_correspondence": "all1840 target IDs and finite-map provenance",
+      "bridge_side_correspondence": "all18 complete ordered edge chains",
+      "edge_maps": "shared full interval identity, ideal and simulated polynomial coefficients",
+      "partitions": "face UV full cover, no-overlap tree",
+      "partition_pairs": "exact partition overlap tree per face",
+      "halfedges": "all opposite edge incidences",
+      "vertex_links": "single connected link cycles",
+      "topology": "four full components/genus0/positive volume, frozen M hash",
+      "K_pair_coverage": "complete self/cross finite face pairs",
+      "K_source_pair_coverage": "complete finite face vs all3863 source pairs",
+      "containment": "complete ordered component relations",
+      "contact_regions": "actual source subdomains and gap bounds",
+      "minimum_distance_pairs": "all sole/source pairs, exact distance or certified lower-bound exclusion",
+      "whole_foot_minimum_distance": "global exact minimum, separate from whole-domain max bearing",
+      "protected_ring_correspondence": "full ordered original outline upper/lower and whole foot sole/attachment rings"
+    },
+    "pair_tree_key": "table + scope (face_id where present) + recursive id; root uses full ordered leaf inventory from preceding tables",
+    "fields_not_measured": "actual Blender values must remain null/unverified",
+    "partial_run": "missing tables/stages are unperformed, never a proof; numeric_result binds all completed block hashes",
+    "field_aliases": "wire main_tables fields are concrete equivalents of B40 semantic fields; field=[a,b,c] means S(u,v)=(u,v,a*u+b*v+c); domain arrays are ordered rings; role and stage conditions take priority over old generic nullable wording"
+  }
+}

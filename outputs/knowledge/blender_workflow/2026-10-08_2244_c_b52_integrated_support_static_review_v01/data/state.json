@@ -1,0 +1,11 @@
+{
+  "task": "B52/P33 independent static review",
+  "status": "complete",
+  "input_handoff": "outputs/art/assets/mantis_lux/2026-10-08_2223_integrated_support_proposal_v52/data/fixed_handoff.json",
+  "input_sha256": "64b4cca63bc8dd660cfceae9dff2925411d3a9fa6d9cbe7de614c6ba277e200d",
+  "checks": {"binding": "79/79 matched", "static": "complete with pre-model source and representation conditions", "visual": "seven existing images viewed; A effect decision pending"},
+  "model_or_blender_run": false,
+  "candidate": null,
+  "Aplan_numeric_evaluation": false,
+  "next": "P registers fixed report and hands the static conditions plus A preliminary direction to A for one scope/effect decision."
+}

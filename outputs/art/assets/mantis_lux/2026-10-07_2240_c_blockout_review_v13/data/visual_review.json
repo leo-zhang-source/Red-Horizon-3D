@@ -1,0 +1,33 @@
+{
+  "reviewer_role": "C",
+  "reviewer_thread_id": "01a119ef-aef0-74e0-8cdd-26096f530faa",
+  "candidate_path": "outputs/art/assets/mantis_lux/2026-10-07_2202_approved_blockout_v11/workfiles/blockout_surface_v2.blend",
+  "candidate_sha256": "b78aa4893dd1366578872d039215e04407ee097d768e521c1444a4610cbb37e6",
+  "image_hash_source": "outputs/art/assets/mantis_lux/2026-10-07_2202_approved_blockout_v11/data/c_handoff.json",
+  "all_nine_hashes_verified": true,
+  "personally_viewed": true,
+  "views": [
+    {"name": "top", "observation": "Original pointed +Y bow and broad -Y stern silhouette retained. Large directional panels and two continuous center spines read clearly; two turrets, main laser, eight fins and dominant red core remain legible. No visible fragmenting or stair-step seams at this scale."},
+    {"name": "stern", "observation": "Both larger cyan outlets are visible under the wide stern with curved shoulders. Central red optical main laser and two smaller turrets remain separate. Hull transition shows no obvious floating component."},
+    {"name": "bow", "observation": "Front silhouette and broad wing sweep match the protected hull; core and fin height rhythm are readable. No obvious new protrusion changes the +Y tip."},
+    {"name": "side", "observation": "Raised shallow core, low spines, main laser and twin propulsion occupy distinct height layers. Coarse fin silhouettes and plate regions remain readable without an obvious break in the hull edge."},
+    {"name": "core", "observation": "Wide base, dark retaining ring, illuminated circular band and red convex dome form visible three-level volume. Dark triangular slots on both sides correspond to slots already visible in the v06 top reference; no demonstrated new cut through the protected hull."},
+    {"name": "propulsion", "observation": "Outlet lip, recessed cyan throat and long curved shoulder read as a connected propulsion form. A dark root recess is visible but no open separation or hovering shell is apparent in this angle; static geometric and original-hull protection checks support the view."},
+    {"name": "weapons", "observation": "Main laser is substantially thicker than the former tube; red optical aperture, side bearing and hull seat are distinguishable. Adjacent armor seams remain broad and coherent."},
+    {"name": "portal", "observation": "Original illuminated entrance ramp remains visible below the overhanging hull; main laser and propulsion are laterally separate in this view. A single exterior image does not prove the full interior route or moving clearance."},
+    {"name": "turret_detail", "observation": "Two emitter barrels, thick shared housing, side trunnion and low yaw base are readable. This is a static coarse articulation preview, not proof of a full motion sweep."}
+  ],
+  "references_viewed": [
+    "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/renders/preview/r0/top.png",
+    "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/renders/preview/r0/drive_detail.png",
+    "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/renders/preview/r0/portal.png",
+    "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+    "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png"
+  ],
+  "initial_observation_scope": "The per-view observations above record local visibility and apparent surface continuity. They do not establish conformance to the approved design. The initial pass conclusion is preserved in backups/visual_review_initial.json and superseded here.",
+  "design_comparison_evidence": "reports/DESIGN_CONFORMANCE_REVIEW.md",
+  "user_feedback_via_A": "这个你现在粗模跟计划也不一样了。我看完全脱离了你的设计计划。",
+  "blocking_visual_issues": ["C-01", "C-02", "C-03", "C-04", "C-05", "C-06"],
+  "visual_scope_result": "failed_approved_design_conformance_return_to_A",
+  "unverified": ["full interior navigation clearance", "yaw/pitch extreme poses", "energy/barrage travel", "Godot appearance and performance", "final detailed surfaces and materials", "user acceptance"]
+}

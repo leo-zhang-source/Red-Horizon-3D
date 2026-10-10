@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "22_planned_tables_no_actual_records": true,
+    "zero_current_budgets": true,
+    "four_parts_12_feet_1840_bridge_18_segments": true,
+    "physical_and_reference_partitions_distinct": true,
+    "atlas_has_internal_attachment_but_finite_faces_do_not": true,
+    "simulated_Eeval_nullable_storage_total_nonnullable": true,
+    "plate_reference_kind_does_not_distinguish_upper_lower": true,
+    "topology_has_expected_M_hash_but_no_M_table": true,
+    "all_pair_certificate_tables_present": true
+  },
+  "passed": true,
+  "meaning": "True means each stated static schema observation is confirmed; it does not label the proposal valid or invalid. The C report interprets the semantic gaps."
+}

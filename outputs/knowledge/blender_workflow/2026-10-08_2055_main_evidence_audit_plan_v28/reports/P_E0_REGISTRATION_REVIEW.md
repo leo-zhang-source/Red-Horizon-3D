@@ -1,0 +1,7 @@
+# P审读E0只读捕获登记
+
+已全文读B47 SPEC/PLAN/G0_MAPPING_PREPARATION、capture_e0.py与run_e0_supervised.py，并沿用已核B43 supervisor_support。capture无姿态setter、角度循环、几何求解、save/render；实际读取build/RNA/25通道、完整中立前后快照、相关已加载库身份/有限Mach-O UUID与可读SHA。dladdr只识别符号、不调用三角函数；fegetround原码不猜精度。app Resources源文件名扫描限30000项及40秒，不全盘/网络。
+
+监督前后426项目引用+2运行时SHA，外部运行时独立绑定，不绕过项目内evidence要求。严格ps3字段，60s/3GiB单进程组、异常finally回收自组、TERM3s再KILL，独立start防重跑。外层journal90s。实际捕获成功也只说明元数据可读、保护不变，不证明全域误差或G0。
+
+登记请求SHA fdb07cd47c089c38176f9f48cde171299859e93d14b7afdc6437d5075d9645b4。P日志02核428引用一致，日志03注册B47_E0_PROVENANCE_CAPTURE，日志04对内层Blender精确argv另行原守卫preflight通过。P不实际运行Blender；交B按登记一次执行，后续来源审阅30分钟限域。G0仅符号映射准备，未登记真实变换/体积/拓扑/连续动作。

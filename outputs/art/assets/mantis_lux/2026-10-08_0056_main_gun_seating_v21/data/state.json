@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "task": "P02_MAIN_GUN_SEATING",
+  "project_stage_ref": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_0056_main_gun_layout_plan_v02/reports/TASK_CONTRACT.md",
+    "sha256": "8bcef3d5966a6f9a3ff0ecc813f4bccee813aeb7c45263c8969b93ab006ca276"
+  },
+  "role": "B_WEAPONS",
+  "method_stage": "M3/M5 local layout sample",
+  "status": "l0_frozen_B_visual_not_passed_C_pending",
+  "candidate": {
+    "candidate": "outputs/art/assets/mantis_lux/2026-10-08_0056_main_gun_seating_v21/workfiles/main_seating_l0.blend",
+    "sha256": "40f4ce91f48f5b07a39a784b07d960b57772ec3f443fe56a5d37567bd4b87de6",
+    "seconds": 1.2303594589757267,
+    "rss_bytes": 446005248,
+    "owned": [
+      "B14.laser.fitted_plinth",
+      "B14.laser.foundation",
+      "B14.laser.bearing",
+      "B14.laser.bearing_inlay",
+      "B15.laser.support.fore_web.-1",
+      "B15.laser.support.aft_web.-1",
+      "B15.laser.support.fore_web.1",
+      "B15.laser.support.aft_web.1",
+      "B21.laser.support.yaw_bridge",
+      "B14.laser.yoke.-1",
+      "B14.laser.yoke_trim.-1",
+      "B14.laser.trunnion.-1",
+      "B14.laser.axle_cap.-1",
+      "B14.laser.yoke.1",
+      "B14.laser.yoke_trim.1",
+      "B14.laser.trunnion.1",
+      "B14.laser.axle_cap.1"
+    ],
+    "unexpected_non_target": [],
+    "contact_triangles": 34
+  },
+  "history": {
+    "v14_visual_repairs": 3,
+    "v19_initial": "a0 visual failed",
+    "v19_corrections": [
+      "a1 technical passed"
+    ],
+    "P02_initial": "l0 built",
+    "P02_corrections": []
+  },
+  "validation": {
+    "program": "18 primary + 3 supplement checks passed within stated scope",
+    "visual": "B not passed: pedestal impression; six actual images reviewed",
+    "C": "pending",
+    "user": "not_accepted"
+  },
+  "next_action": "C independent review; A/P decides disposition; no further model operation",
+  "evidence": [
+    "reports/L0_HANDOFF.md",
+    "reports/L0_VISUAL_REVIEW.md",
+    "data/check_l0.json",
+    "data/yaw_sweep_l0.json",
+    "renders/preview/l0/metrics.json"
+  ]
+}

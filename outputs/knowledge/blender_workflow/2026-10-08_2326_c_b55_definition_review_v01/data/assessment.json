@@ -1,0 +1,11 @@
+{
+  "task": "B55 EP1.1 six-definition independent C review",
+  "review_complete": true,
+  "definition_fully_closed": false,
+  "blocking_ordinary_technical_gap": "79 nonpair emit sites lack per-site independently derivable event domains, ordered loop/branch recipes and missing-event counterexamples; each-node origin depends on these obligations",
+  "other_definition_clarifications": ["old JSON tuple/container subclass admissible boundary", "index upper-bound multiplier not proven; exact prewrite accounting must govern"],
+  "static_bindings": {"internal_verified": 43, "external_verified": 60, "source_scripts": 20, "direct_emit_sites": 79, "pair_calls": 6, "tables": 66, "namespaces": 66, "reference_rules": 247, "stages": 29},
+  "literal_expected_results": 17,
+  "production_geometry_or_model_verified": false,
+  "primary_report": "reports/B55_DEFINITION_REVIEW.md"
+}

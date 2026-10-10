@@ -1,0 +1,81 @@
+{
+  "input": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+    "sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+    "status": "candidate_not_accepted"
+  },
+  "views": {
+    "core_top": {
+      "seconds": 7.47562216699589,
+      "camera_location": [
+        0,
+        -67.5,
+        1100
+      ],
+      "target": [
+        0,
+        -67.5,
+        230
+      ],
+      "ortho_scale": 460
+    },
+    "core_low": {
+      "seconds": 5.350275083997985,
+      "camera_location": [
+        360,
+        -650,
+        360
+      ],
+      "target": [
+        0,
+        -67.5,
+        245
+      ],
+      "ortho_scale": 475
+    },
+    "core_side": {
+      "seconds": 4.375335707998602,
+      "camera_location": [
+        700,
+        -67.5,
+        248
+      ],
+      "target": [
+        0,
+        -67.5,
+        248
+      ],
+      "ortho_scale": 470
+    },
+    "core_under_support": {
+      "seconds": 6.372340708010597,
+      "camera_location": [
+        275,
+        -365,
+        262
+      ],
+      "target": [
+        0,
+        -67.5,
+        240
+      ],
+      "ortho_scale": 390
+    },
+    "overall": {
+      "seconds": 2.60750216699671,
+      "camera_location": [
+        1700,
+        -2300,
+        2300
+      ],
+      "target": [
+        0,
+        -60,
+        45
+      ],
+      "ortho_scale": 2900
+    }
+  },
+  "settings": "Cycles CPU,16 samples,1100x825,original lights/world/materials,all geometry visible",
+  "peak_rss_bytes_macos": 1859436544
+}

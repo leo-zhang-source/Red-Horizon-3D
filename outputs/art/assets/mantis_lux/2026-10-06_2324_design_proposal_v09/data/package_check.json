@@ -1,0 +1,131 @@
+{
+  "kind": "design_package_checks_not_model_acceptance",
+  "passed": true,
+  "checks": [
+    {
+      "name": "Source paths and hashes",
+      "passed": true,
+      "detail": 4
+    },
+    {
+      "name": "Previously captured Mantis files unchanged",
+      "passed": true,
+      "detail": {
+        "count": 622,
+        "changed": []
+      }
+    },
+    {
+      "name": "Exact v08 scope quarantined",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Withdrawn original paths absent",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Quarantine digests still match",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Quarantine file count matches receipt",
+      "passed": true,
+      "detail": 48
+    },
+    {
+      "name": "Restore dry-run has no collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Existing retention policy honored",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "No new model artifacts",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Outer stage remains proposal without model authorization",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Current proposal points to this deliverable",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "No inner modeling stage or user approval fabricated",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "All six design groups documented",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "All local page resources exist",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Offline page has no remote dependencies",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Three image views and six module selectors",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Embedded JavaScript parses",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Report links resolve",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Selected concept image matches metadata",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Prompts and rejected draft retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Reference copies match original images",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Formal model pointer retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "v08 registry has no deleted model primary output",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Browser limitation disclosed",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "user_acceptance": "pending",
+  "model_or_C_checks": "not_executed"
+}

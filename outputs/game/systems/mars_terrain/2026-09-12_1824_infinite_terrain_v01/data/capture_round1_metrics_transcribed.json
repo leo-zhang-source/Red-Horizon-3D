@@ -1,0 +1,213 @@
+{
+ "note": "Round-1 metrics transcribed from the console summary printed in this session right after capture_after_attempt1 / capture_before_attempt1 (21:36). The original round-1 JSON files were overwritten by round 2 before they were copied; the numbers below are the values that summary printed, not a re-measurement.",
+ "ready_ms": {
+  "before": 1535.882,
+  "after": 1874.854
+ },
+ "preset_1_mid": {
+  "01_door_eye": {
+   "after": {
+    "frame_ms": 8.34,
+    "draw_visible": 515,
+    "draw_shadow": 1410,
+    "primitives_visible": 183528,
+    "primitives_shadow": 411572
+   },
+   "before": {
+    "frame_ms": 8.45,
+    "draw_visible": 424,
+    "draw_shadow": 1378,
+    "primitives_visible": 44012,
+    "primitives_shadow": 143130
+   }
+  },
+  "02_platform": {
+   "after": {
+    "frame_ms": 13.01,
+    "draw_visible": 1119,
+    "draw_shadow": 4693,
+    "primitives_visible": 275846,
+    "primitives_shadow": 877719
+   },
+   "before": {
+    "frame_ms": 8.7,
+    "draw_visible": 1024,
+    "draw_shadow": 4639,
+    "primitives_visible": 122298,
+    "primitives_shadow": 553099
+   }
+  },
+  "03_apron_out": {
+   "after": {
+    "frame_ms": 8.35,
+    "draw_visible": 109,
+    "draw_shadow": 95,
+    "primitives_visible": 125616,
+    "primitives_shadow": 245972
+   },
+   "before": {
+    "frame_ms": 8.35,
+    "draw_visible": 16,
+    "draw_shadow": 67,
+    "primitives_visible": 738,
+    "primitives_shadow": 3342
+   }
+  },
+  "04_chase_cam": {
+   "after": {
+    "frame_ms": 21.43,
+    "draw_visible": 1712,
+    "draw_shadow": 6158,
+    "primitives_visible": 367842,
+    "primitives_shadow": 1173077
+   },
+   "before": {
+    "frame_ms": 9.45,
+    "draw_visible": 1615,
+    "draw_shadow": 6097,
+    "primitives_visible": 207478,
+    "primitives_shadow": 800665
+   }
+  },
+  "05_back_at_hangar": {
+   "after": {
+    "frame_ms": 20.5,
+    "draw_visible": 2647,
+    "draw_shadow": 9156,
+    "primitives_visible": 439869,
+    "primitives_shadow": 1355339
+   },
+   "before": {
+    "frame_ms": 13.34,
+    "draw_visible": 2543,
+    "draw_shadow": 9059,
+    "primitives_visible": 254225,
+    "primitives_shadow": 919839
+   }
+  },
+  "06_overview_300m": {
+   "after": {
+    "frame_ms": 15.75,
+    "draw_visible": 2641,
+    "draw_shadow": 6559,
+    "primitives_visible": 364273,
+    "primitives_shadow": 745152
+   }
+  },
+  "10_far_20km": {
+   "after": {
+    "frame_ms": 8.4,
+    "draw_visible": 112,
+    "draw_shadow": 108,
+    "primitives_visible": 141808,
+    "primitives_shadow": 295888
+   }
+  },
+  "10_far_100km": {
+   "after": {
+    "frame_ms": 8.36,
+    "draw_visible": 108,
+    "draw_shadow": 97,
+    "primitives_visible": 123296,
+    "primitives_shadow": 209792
+   }
+  },
+  "11_far_1000km_origin_shift": {
+   "after": {
+    "frame_ms": 8.39,
+    "draw_visible": 112,
+    "draw_shadow": 125,
+    "primitives_visible": 178848,
+    "primitives_shadow": 360016
+   }
+  }
+ },
+ "pixel_samples_round1": {
+  "03_apron_out_before": {
+   "near": [
+    [
+     0.3564,
+     0.0874,
+     0.0
+    ],
+    0.0281
+   ],
+   "mid": [
+    [
+     0.2124,
+     0.0518,
+     0.0
+    ],
+    0.0119
+   ],
+   "horizon_band": [
+    [
+     0.1825,
+     0.0432,
+     0.0
+    ],
+    0.0085
+   ],
+   "sky": [
+    [
+     0.8405,
+     0.6714,
+     0.586
+    ],
+    0.4811
+   ]
+  },
+  "03_apron_out_after": {
+   "near": [
+    [
+     0.3543,
+     0.0821,
+     0.0
+    ],
+    0.0273
+   ],
+   "mid": [
+    [
+     0.3636,
+     0.0888,
+     0.0
+    ],
+    0.0291
+   ],
+   "horizon_band": [
+    [
+     0.3524,
+     0.0984,
+     0.0004
+    ],
+    0.0288
+   ],
+   "sky": [
+    [
+     0.8745,
+     0.7059,
+     0.6196
+    ],
+    0.508
+   ]
+  },
+  "01_door_eye": {
+   "before_beyond_apron": [
+    [
+     0.2497,
+     0.0972,
+     0.0206
+    ],
+    0.0191
+   ],
+   "after_beyond_apron": [
+    [
+     0.2954,
+     0.1083,
+     0.0204
+    ],
+    0.0239
+   ]
+  }
+ }
+}

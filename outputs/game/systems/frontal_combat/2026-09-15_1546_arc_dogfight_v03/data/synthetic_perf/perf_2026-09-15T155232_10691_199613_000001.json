@@ -1,0 +1,84 @@
+{
+ "attempt": 8,
+ "cpu": "Apple M4",
+ "display_backend": "headless",
+ "event_overflow": 0,
+ "events": [
+  {
+   "enemy_rounds": 0,
+   "fight_seconds": 0.0,
+   "frame_sample": 0,
+   "hp": 5,
+   "kind": "start",
+   "player": [
+    0.0,
+    17.0,
+    -2.0
+   ]
+  }
+ ],
+ "frame_clock": "monotonic_wall_clock_usec",
+ "frame_samples_dropped": 0,
+ "frame_samples_total": 0,
+ "frames": {
+  "avg": 0.0,
+  "count": 0,
+  "max": 0.0,
+  "over_16_7ms": 0,
+  "over_33ms": 0,
+  "p50": 0.0,
+  "p95": 0.0,
+  "p99": 0.0
+ },
+ "godot": "4.6.3-stable (official)",
+ "gpu": "",
+ "match": {
+  "dashes": 0,
+  "diagnostic_used": true,
+  "enemy_hp": 345,
+  "enemy_motion_mode": 0,
+  "hits_taken": 0,
+  "invincible_diag": false,
+  "result": "战斗",
+  "salvos": 0,
+  "scripted": true,
+  "shots": 0,
+  "shots_hit": 0,
+  "time": 12.0
+ },
+ "model": "Mac16,12",
+ "os": "macOS",
+ "peak_enemy_rounds": 0,
+ "physical_window": "(0, 0)",
+ "reason": "manual",
+ "result_capture_seconds": 0.0,
+ "result_frames": {
+  "avg": 0.0,
+  "count": 0,
+  "max": 0.0,
+  "over_16_7ms": 0,
+  "over_33ms": 0,
+  "p50": 0.0,
+  "p95": 0.0,
+  "p99": 0.0
+ },
+ "sample_scope": "recent_fight_frames_only",
+ "schema_version": 2,
+ "session_id": "2026-09-15T155232_10691_199613",
+ "settings": {
+  "arc_half_angle": 1.45641683315593,
+  "arc_radius": 72.0,
+  "bullet_radius": 0.42,
+  "bullet_speed": 30.0,
+  "camera_fov": 65.0,
+  "combat_revision": "arc_dogfight_v03",
+  "core_radius": 0.55,
+  "dash_distance": 5.5,
+  "dash_duration": 0.32,
+  "enemy_max_hp": 600
+ },
+ "time": "2026-09-15T15:52:32",
+ "vsync": 1,
+ "window": "(64.0, 64.0)",
+ "window_mode": 1
+}

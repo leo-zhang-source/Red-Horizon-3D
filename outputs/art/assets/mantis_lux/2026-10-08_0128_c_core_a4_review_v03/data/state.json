@@ -1,0 +1,14 @@
+{
+  "task": "P01_CORE_CONTACT_SAMPLE_C_A4_TERMINAL_REVIEW",
+  "status": "a4_visual_failed_method_review_needed",
+  "candidate": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/workfiles/core_contact_a4.blend",
+  "candidate_sha256": "44cdea121e1513a8f996003796221b91357bc4a8217681fe622a25edf7307dfb",
+  "fixed_handoff": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/data/a4_fixed_failure.json",
+  "fixed_handoff_sha256": "17a694e0437da928adebc8020855784dec6ff29bafb683a4bf89a11afdbde364",
+  "model_modified_by_C": false,
+  "program_check": "36 fixed-file hashes match; no C Blender geometry check",
+  "visual_check": "six a4 views seen and compared with a1/a3/v10; still failed",
+  "user_acceptance": "pending",
+  "report": "reports/CORE_A4_REVIEW.md",
+  "next_step": "P reviews alternative one-carrier method; no a5 under exhausted current method"
+}

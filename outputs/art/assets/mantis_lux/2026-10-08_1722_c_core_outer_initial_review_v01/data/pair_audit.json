@@ -1,0 +1,188 @@
+{
+  "checks": {
+    "B14.core.base.05 self zero": true,
+    "B16.core.contact.outer.1 self zero": true,
+    "B14.core.base.05 / B14.core.base.04 no new": true,
+    "B14.core.base.05 / B14.core.brace.0 no new": true,
+    "B14.core.base.05 / B14.core.brace.inset.0 no new": true,
+    "B14.core.base.05 / B16.core.band_backing.05 no new": true,
+    "B14.core.base.05 / B16.core.contact.carrier.05 no new": true,
+    "B14.core.base.05 / hull.upper no new": true,
+    "B14.core.base.05 / B16.core.contact.outer.1 zero": true,
+    "B16.core.contact.outer.1 / B14.core.base.04 no new": true,
+    "B16.core.contact.outer.1 / B14.core.brace.0 no new": true,
+    "B16.core.contact.outer.1 / B14.core.brace.inset.0 no new": true,
+    "B16.core.contact.outer.1 / B16.core.band_backing.05 no new": true,
+    "B16.core.contact.outer.1 / B16.core.contact.carrier.05 no new": true,
+    "B16.core.contact.outer.1 / hull.upper no new": true
+  },
+  "passed": true,
+  "pairs": {
+    "B14.core.base.05 self": {
+      "source_all_pairs": 86320,
+      "candidate_all_pairs": 70500,
+      "source_aabb": 3489,
+      "candidate_aabb": 3252,
+      "source_unexpected": 0,
+      "candidate_unexpected": 0,
+      "new_signature_hits": 0,
+      "new_examples": [],
+      "candidate_examples": []
+    },
+    "B16.core.contact.outer.1 self": {
+      "source_all_pairs": 78210,
+      "candidate_all_pairs": 78210,
+      "source_aabb": 4275,
+      "candidate_aabb": 4282,
+      "source_unexpected": 0,
+      "candidate_unexpected": 0,
+      "new_signature_hits": 0,
+      "new_examples": [],
+      "candidate_examples": []
+    },
+    "B14.core.base.05 / B14.core.base.04": {
+      "source_all_pairs": 43264,
+      "candidate_all_pairs": 39104,
+      "source_aabb": 161,
+      "candidate_aabb": 156,
+      "source_unexpected": 0,
+      "candidate_unexpected": 0,
+      "new_signature_hits": 0,
+      "new_examples": [],
+      "candidate_examples": []
+    },
+    "B14.core.base.05 / B14.core.brace.0": {
+      "source_all_pairs": 138112,
+      "candidate_all_pairs": 124832,
+      "source_aabb": 212,
+      "candidate_aabb": 174,
+      "source_unexpected": 0,
+      "candidate_unexpected": 0,
+      "new_signature_hits": 0,
+      "new_examples": [],
+      "candidate_examples": []
+    },
+    "B14.core.base.05 / B14.core.brace.inset.0": {
+      "source_all_pairs": 236288,
+      "candidate_all_pairs": 213568,
+      "source_aabb": 0,
+      "candidate_aabb": 0,
+      "source_unexpected": 0,
+      "candidate_unexpected": 0,
+      "new_signature_hits": 0,
+      "new_examples": [],
+      "candidate_examples": []
+    },
+    "B14.core.base.05 / B16.core.band_backing.05": {
+      "source_all_pairs": 58240,
+      "candidate_all_pairs": 52640,
+      "source_aabb": 0,
+      "candidate_aabb": 0,
+      "source_unexpected": 0,
+      "candidate_unexpected": 0,
+      "new_signature_hits": 0,
+      "new_examples": [],
+      "candidate_examples": []
+    },
+    "B14.core.base.05 / B16.core.contact.carrier.05": {
+      "source_all_pairs": 203008,
+      "candidate_all_pairs": 183488,
+      "source_aabb": 3372,
+      "candidate_aabb": 3372,
+      "source_unexpected": 0,
+      "candidate_unexpected": 0,
+      "new_signature_hits": 0,
+      "new_examples": [],
+      "candidate_examples": []
+    },
+    "B14.core.base.05 / hull.upper": {
+      "source_all_pairs": 794144,
+      "candidate_all_pairs": 717784,
+      "source_aabb": 351,
+      "candidate_aabb": 330,
+      "source_unexpected": 0,
+      "candidate_unexpected": 0,
+      "new_signature_hits": 0,
+      "new_examples": [],
+      "candidate_examples": []
+    },
+    "B14.core.base.05 / B16.core.contact.outer.1": {
+      "source_all_pairs": 164736,
+      "candidate_all_pairs": 148896,
+      "source_aabb": 1652,
+      "candidate_aabb": 1404,
+      "source_unexpected": 0,
+      "candidate_unexpected": 0,
+      "new_signature_hits": 0,
+      "new_examples": [],
+      "candidate_examples": []
+    },
+    "B16.core.contact.outer.1 / B14.core.base.04": {
+      "source_all_pairs": 41184,
+      "candidate_all_pairs": 41184,
+      "source_aabb": 0,
+      "candidate_aabb": 0,
+      "source_unexpected": 0,
+      "candidate_unexpected": 0,
+      "new_signature_hits": 0,
+      "new_examples": [],
+      "candidate_examples": []
+    },
+    "B16.core.contact.outer.1 / B14.core.brace.0": {
+      "source_all_pairs": 131472,
+      "candidate_all_pairs": 131472,
+      "source_aabb": 675,
+      "candidate_aabb": 675,
+      "source_unexpected": 0,
+      "candidate_unexpected": 0,
+      "new_signature_hits": 0,
+      "new_examples": [],
+      "candidate_examples": []
+    },
+    "B16.core.contact.outer.1 / B14.core.brace.inset.0": {
+      "source_all_pairs": 224928,
+      "candidate_all_pairs": 224928,
+      "source_aabb": 0,
+      "candidate_aabb": 0,
+      "source_unexpected": 0,
+      "candidate_unexpected": 0,
+      "new_signature_hits": 0,
+      "new_examples": [],
+      "candidate_examples": []
+    },
+    "B16.core.contact.outer.1 / B16.core.band_backing.05": {
+      "source_all_pairs": 55440,
+      "candidate_all_pairs": 55440,
+      "source_aabb": 0,
+      "candidate_aabb": 0,
+      "source_unexpected": 0,
+      "candidate_unexpected": 0,
+      "new_signature_hits": 0,
+      "new_examples": [],
+      "candidate_examples": []
+    },
+    "B16.core.contact.outer.1 / B16.core.contact.carrier.05": {
+      "source_all_pairs": 193248,
+      "candidate_all_pairs": 193248,
+      "source_aabb": 0,
+      "candidate_aabb": 0,
+      "source_unexpected": 0,
+      "candidate_unexpected": 0,
+      "new_signature_hits": 0,
+      "new_examples": [],
+      "candidate_examples": []
+    },
+    "B16.core.contact.outer.1 / hull.upper": {
+      "source_all_pairs": 755964,
+      "candidate_all_pairs": 755964,
+      "source_aabb": 0,
+      "candidate_aabb": 0,
+      "source_unexpected": 0,
+      "candidate_unexpected": 0,
+      "new_signature_hits": 0,
+      "new_examples": [],
+      "candidate_examples": []
+    }
+  },
+  "method": "All target/self and target/actual-AABB-neighbor evaluated triangle pairs; AABB then coplanar polygon area or segment/triangle intersection; self shared geometry only exempt when hit lies on real common point/edge; source signature comparison for preexisting neighbor contacts."
+}

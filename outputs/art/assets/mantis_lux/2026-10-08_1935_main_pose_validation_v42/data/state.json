@@ -1,0 +1,22 @@
+{
+  "assignment": "P23_MAIN_POSE_VALIDATION",
+  "role": "B_WEAPONS",
+  "status": "fixed_readonly_pose_validation_pass_C_review_pending",
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/workfiles/main_mount_correction2.blend",
+    "sha256": "fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a"
+  },
+  "model_budget": 0,
+  "P02_used": 2,
+  "reserved_not_authorized": 1,
+  "readonly_attempts_used": 1,
+  "readonly_attempts_allowed": 1,
+  "method": "local XYZ Euler channels",
+  "actual_checks": "117poses;2574mesh and351root comparisons pass original1e-4; no physical acceptance",
+  "visual": "not_run",
+  "C_review": "pending",
+  "next": "P fixed-packet verification then C independent review; no remaining8checks/render without new registration",
+  "candidate_unchanged": true,
+  "temporary_restore": true,
+  "model_saved": false
+}

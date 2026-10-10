@@ -1,0 +1,94 @@
+{
+  "checks": 14,
+  "failures": [],
+  "rays_near_spawn": {
+    "apron": 0.0,
+    "corridor_z95": -0.200000762939453,
+    "former_ridge18": -0.200000762939453
+  },
+  "rays_old_patch_area": {
+    "old_slab_edge": {
+      "height_at": 4.44023513793945,
+      "ray": 4.44023132324219
+    },
+    "ridge12": {
+      "height_at": 1.68923723697662,
+      "ray": 1.69454193115234
+    },
+    "ridge13": {
+      "height_at": 2.5476438999176,
+      "ray": 2.55313873291016
+    },
+    "ridge17": {
+      "height_at": 0.122183836996555,
+      "ray": 0.124786376953125
+    }
+  },
+  "settle_s": 0.696,
+  "stats_at_spawn": {
+    "applied": 208,
+    "by_lod": [
+      16,
+      36,
+      96,
+      60
+    ],
+    "chunks": 208,
+    "collision_chunks": 12,
+    "in_flight": 0,
+    "job_ms_total": 536.717,
+    "jobs_done": 208,
+    "last_apply_ms": 0.116,
+    "max_apply_ms": 3.682,
+    "max_plan_ms": 0.596,
+    "max_process_ms": 186.232,
+    "patch_apply_ms": 186.211,
+    "patch_faces_removed": 1006,
+    "patch_meshes_hidden": 21,
+    "patch_replaced": true,
+    "queued": 0,
+    "ready": 0,
+    "seed": 20260912,
+    "slow_frames": 1,
+    "view_distance": 964.0
+  },
+  "stats_end": {
+    "applied": 505,
+    "by_lod": [
+      15,
+      37,
+      102,
+      80
+    ],
+    "chunks": 234,
+    "collision_chunks": 10,
+    "in_flight": 0,
+    "job_ms_total": 1480.654,
+    "jobs_done": 508,
+    "last_apply_ms": 0.059,
+    "max_apply_ms": 3.682,
+    "max_plan_ms": 1.574,
+    "max_process_ms": 186.232,
+    "patch_apply_ms": 186.211,
+    "patch_faces_removed": 1006,
+    "patch_meshes_hidden": 21,
+    "patch_replaced": true,
+    "queued": 0,
+    "ready": 0,
+    "seed": 20260912,
+    "slow_frames": 1,
+    "view_distance": 964.0
+  },
+  "walker": {
+    "corridor": {
+      "ground": -0.200000002980232,
+      "on_floor": true,
+      "y": -0.199714928865433
+    },
+    "hill": {
+      "ground": 8.48269176483154,
+      "on_floor": true,
+      "y": 8.48326396942139
+    }
+  }
+}

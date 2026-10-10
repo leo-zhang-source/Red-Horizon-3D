@@ -1,0 +1,1271 @@
+{
+  "adapter": "Apple M4 (Apple9)",
+  "completed": true,
+  "first_settle_s": 0.969,
+  "project": "Red Horizon 3D zion plan copy",
+  "spots": {
+    "badlands": [
+      7410.0,
+      -6280.0
+    ],
+    "canyon": [
+      8350.0,
+      4060.0
+    ],
+    "crater": [
+      22628.392578125,
+      14593.1806640625
+    ],
+    "mesa": [
+      8350.0,
+      -2520.0
+    ],
+    "old_dune_site": [
+      -4050.0,
+      -8280.0
+    ],
+    "slickrock": [
+      11170.0,
+      3120.0
+    ]
+  },
+  "undrawn_waits": 0,
+  "views": [
+    {
+      "at": [
+        0.0,
+        3.0,
+        60.0
+      ],
+      "file": "renders/comparison/i2_platform_v01_r1.png",
+      "fov": 75.0,
+      "frames_drawn_after_move": 12,
+      "id": "i2_platform",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "mode": "v01_r1",
+      "pos": [
+        -5.98999977111816,
+        3.26999998092651,
+        -1.9099999666214
+      ],
+      "terrain": {
+        "applied": 208,
+        "by_lod": [
+          16,
+          36,
+          96,
+          60
+        ],
+        "chunks": 208,
+        "collision_chunks": 12,
+        "in_flight": 0,
+        "job_ms_total": 595.881999999999,
+        "jobs_done": 208,
+        "last_apply_ms": 0.171,
+        "max_apply_ms": 1.618,
+        "max_plan_ms": 0.595,
+        "max_process_ms": 192.763,
+        "patch_apply_ms": 191.147,
+        "patch_faces_removed": 1064,
+        "patch_meshes_hidden": 21,
+        "patch_replaced": true,
+        "queued": 0,
+        "ready": 0,
+        "seed": 20260912,
+        "slow_frames": 1,
+        "view_distance": 964.0
+      },
+      "terrain_settle_s": 0.011
+    },
+    {
+      "at": [
+        2.0,
+        15.0,
+        -12.0
+      ],
+      "file": "renders/comparison/i4_ceiling_v01_r1.png",
+      "fov": 75.0,
+      "frames_drawn_after_move": 12,
+      "id": "i4_ceiling",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "mode": "v01_r1",
+      "pos": [
+        0.0,
+        2.0,
+        5.0
+      ],
+      "terrain": {
+        "applied": 208,
+        "by_lod": [
+          16,
+          36,
+          96,
+          60
+        ],
+        "chunks": 208,
+        "collision_chunks": 12,
+        "in_flight": 0,
+        "job_ms_total": 595.881999999999,
+        "jobs_done": 208,
+        "last_apply_ms": 0.171,
+        "max_apply_ms": 1.618,
+        "max_plan_ms": 0.595,
+        "max_process_ms": 192.763,
+        "patch_apply_ms": 191.147,
+        "patch_faces_removed": 1064,
+        "patch_meshes_hidden": 21,
+        "patch_replaced": true,
+        "queued": 0,
+        "ready": 0,
+        "seed": 20260912,
+        "slow_frames": 1,
+        "view_distance": 964.0
+      },
+      "terrain_settle_s": 0.004
+    },
+    {
+      "at": [
+        4.0,
+        1.5,
+        8.0
+      ],
+      "file": "renders/comparison/i5_overview_v01_r1.png",
+      "fov": 75.0,
+      "frames_drawn_after_move": 12,
+      "id": "i5_overview",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "mode": "v01_r1",
+      "pos": [
+        -15.0,
+        9.5,
+        -26.0
+      ],
+      "terrain": {
+        "applied": 215,
+        "by_lod": [
+          16,
+          38,
+          96,
+          61
+        ],
+        "chunks": 211,
+        "collision_chunks": 10,
+        "in_flight": 0,
+        "job_ms_total": 607.548999999999,
+        "jobs_done": 215,
+        "last_apply_ms": 0.21,
+        "max_apply_ms": 1.944,
+        "max_plan_ms": 0.595,
+        "max_process_ms": 192.763,
+        "patch_apply_ms": 191.147,
+        "patch_faces_removed": 1064,
+        "patch_meshes_hidden": 21,
+        "patch_replaced": true,
+        "queued": 0,
+        "ready": 0,
+        "seed": 20260912,
+        "slow_frames": 1,
+        "view_distance": 964.0
+      },
+      "terrain_settle_s": 0.052
+    },
+    {
+      "at": [
+        -15.0,
+        15.0,
+        -21.0
+      ],
+      "file": "renders/comparison/i7_breach_from_floor_v01_r1.png",
+      "fov": 75.0,
+      "frames_drawn_after_move": 12,
+      "id": "i7_breach_from_floor",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "mode": "v01_r1",
+      "pos": [
+        -6.0,
+        1.70000004768372,
+        -8.0
+      ],
+      "terrain": {
+        "applied": 215,
+        "by_lod": [
+          16,
+          38,
+          96,
+          61
+        ],
+        "chunks": 211,
+        "collision_chunks": 12,
+        "in_flight": 0,
+        "job_ms_total": 607.548999999999,
+        "jobs_done": 215,
+        "last_apply_ms": 0.21,
+        "max_apply_ms": 1.944,
+        "max_plan_ms": 0.616,
+        "max_process_ms": 192.763,
+        "patch_apply_ms": 191.147,
+        "patch_faces_removed": 1064,
+        "patch_meshes_hidden": 21,
+        "patch_replaced": true,
+        "queued": 0,
+        "ready": 0,
+        "seed": 20260912,
+        "slow_frames": 1,
+        "view_distance": 964.0
+      },
+      "terrain_settle_s": 0.003
+    },
+    {
+      "at": [
+        -15.5,
+        17.0,
+        -22.0
+      ],
+      "file": "renders/comparison/i8_breach_looking_up_v01_r1.png",
+      "fov": 75.0,
+      "frames_drawn_after_move": 12,
+      "id": "i8_breach_looking_up",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "mode": "v01_r1",
+      "pos": [
+        -13.5,
+        1.70000004768372,
+        -16.5
+      ],
+      "terrain": {
+        "applied": 215,
+        "by_lod": [
+          16,
+          38,
+          96,
+          61
+        ],
+        "chunks": 211,
+        "collision_chunks": 12,
+        "in_flight": 0,
+        "job_ms_total": 607.548999999999,
+        "jobs_done": 215,
+        "last_apply_ms": 0.21,
+        "max_apply_ms": 1.944,
+        "max_plan_ms": 0.616,
+        "max_process_ms": 192.763,
+        "patch_apply_ms": 191.147,
+        "patch_faces_removed": 1064,
+        "patch_meshes_hidden": 21,
+        "patch_replaced": true,
+        "queued": 0,
+        "ready": 0,
+        "seed": 20260912,
+        "slow_frames": 1,
+        "view_distance": 964.0
+      },
+      "terrain_settle_s": 0.002
+    },
+    {
+      "at": [
+        0.0,
+        3.0,
+        120.0
+      ],
+      "file": "renders/comparison/01_door_eye_v01_r1.png",
+      "fov": 70.0,
+      "frames_drawn_after_move": 36,
+      "id": "01_door_eye",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "metrics": {
+        "draw_shadow": 964.0,
+        "draw_visible": 438.0,
+        "frame_ms": 8.4,
+        "primitives_shadow": 170530.0,
+        "primitives_visible": 167476.0,
+        "samples": 24
+      },
+      "mode": "v01_r1",
+      "pos": [
+        0.0,
+        1.70000004768372,
+        16.0
+      ],
+      "terrain": {
+        "applied": 221,
+        "by_lod": [
+          16,
+          36,
+          96,
+          65
+        ],
+        "chunks": 213,
+        "collision_chunks": 12,
+        "in_flight": 0,
+        "job_ms_total": 611.365999999999,
+        "jobs_done": 221,
+        "last_apply_ms": 0.138,
+        "max_apply_ms": 1.944,
+        "max_plan_ms": 0.616,
+        "max_process_ms": 192.763,
+        "patch_apply_ms": 191.147,
+        "patch_faces_removed": 1064,
+        "patch_meshes_hidden": 21,
+        "patch_replaced": true,
+        "queued": 0,
+        "ready": 0,
+        "seed": 20260912,
+        "slow_frames": 1,
+        "view_distance": 964.0
+      },
+      "terrain_settle_s": 0.027
+    },
+    {
+      "at": [
+        0.0,
+        6.0,
+        400.0
+      ],
+      "file": "renders/comparison/03_apron_out_v01_r1.png",
+      "fov": 70.0,
+      "frames_drawn_after_move": 36,
+      "id": "03_apron_out",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "metrics": {
+        "draw_shadow": 64.0,
+        "draw_visible": 108.0,
+        "frame_ms": 7.2,
+        "primitives_shadow": 63312.0,
+        "primitives_visible": 129452.0,
+        "samples": 24
+      },
+      "mode": "v01_r1",
+      "pos": [
+        0.0,
+        1.70000004768372,
+        44.0
+      ],
+      "terrain": {
+        "applied": 235,
+        "by_lod": [
+          14,
+          40,
+          94,
+          67
+        ],
+        "chunks": 215,
+        "collision_chunks": 10,
+        "in_flight": 0,
+        "job_ms_total": 638.338,
+        "jobs_done": 235,
+        "last_apply_ms": 0.1,
+        "max_apply_ms": 1.944,
+        "max_plan_ms": 0.616,
+        "max_process_ms": 192.763,
+        "patch_apply_ms": 191.147,
+        "patch_faces_removed": 1064,
+        "patch_meshes_hidden": 21,
+        "patch_replaced": true,
+        "queued": 0,
+        "ready": 0,
+        "seed": 20260912,
+        "slow_frames": 1,
+        "view_distance": 964.0
+      },
+      "terrain_settle_s": 0.039
+    },
+    {
+      "at": [
+        0.0,
+        6.0,
+        0.0
+      ],
+      "file": "renders/comparison/05_back_at_hangar_v01_r1.png",
+      "fov": 70.0,
+      "frames_drawn_after_move": 36,
+      "id": "05_back_at_hangar",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "metrics": {
+        "draw_shadow": 5129.0,
+        "draw_visible": 2665.0,
+        "frame_ms": 8.03,
+        "primitives_shadow": 672298.0,
+        "primitives_visible": 485323.0,
+        "samples": 24
+      },
+      "mode": "v01_r1",
+      "pos": [
+        70.0,
+        28.0,
+        190.0
+      ],
+      "terrain": {
+        "applied": 316,
+        "by_lod": [
+          15,
+          37,
+          94,
+          84
+        ],
+        "chunks": 230,
+        "collision_chunks": 9,
+        "in_flight": 0,
+        "job_ms_total": 818.436,
+        "jobs_done": 316,
+        "last_apply_ms": 0.091,
+        "max_apply_ms": 1.944,
+        "max_plan_ms": 0.686,
+        "max_process_ms": 192.763,
+        "patch_apply_ms": 191.147,
+        "patch_faces_removed": 1064,
+        "patch_meshes_hidden": 21,
+        "patch_replaced": true,
+        "queued": 0,
+        "ready": 0,
+        "seed": 20260912,
+        "slow_frames": 1,
+        "view_distance": 964.0
+      },
+      "terrain_settle_s": 0.178
+    },
+    {
+      "at": [
+        150.0,
+        0.0,
+        520.0
+      ],
+      "file": "renders/comparison/06_overview_300m_v01_r1.png",
+      "fov": 70.0,
+      "frames_drawn_after_move": 36,
+      "id": "06_overview_300m",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "metrics": {
+        "draw_shadow": 2544.0,
+        "draw_visible": 2657.0,
+        "frame_ms": 7.41,
+        "primitives_shadow": 297697.0,
+        "primitives_visible": 408965.0,
+        "samples": 24
+      },
+      "mode": "v01_r1",
+      "pos": [
+        -240.0,
+        300.0,
+        -260.0
+      ],
+      "terrain": {
+        "applied": 484,
+        "by_lod": [
+          16,
+          37,
+          113,
+          67
+        ],
+        "chunks": 233,
+        "collision_chunks": 12,
+        "in_flight": 0,
+        "job_ms_total": 1293.687,
+        "jobs_done": 484,
+        "last_apply_ms": 0.229,
+        "max_apply_ms": 1.944,
+        "max_plan_ms": 0.686,
+        "max_process_ms": 192.763,
+        "patch_apply_ms": 191.147,
+        "patch_faces_removed": 1064,
+        "patch_meshes_hidden": 21,
+        "patch_replaced": true,
+        "queued": 0,
+        "ready": 0,
+        "seed": 20260912,
+        "slow_frames": 1,
+        "view_distance": 964.0
+      },
+      "terrain_settle_s": 0.326
+    },
+    {
+      "at": [
+        0.0,
+        15.0,
+        900.0
+      ],
+      "file": "renders/comparison/13_flight_low_v01_r1.png",
+      "fov": 70.0,
+      "frames_drawn_after_move": 36,
+      "id": "13_flight_low",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "metrics": {
+        "draw_shadow": 22.0,
+        "draw_visible": 105.0,
+        "frame_ms": 6.29,
+        "primitives_shadow": 7760.0,
+        "primitives_visible": 130560.0,
+        "samples": 24
+      },
+      "mode": "v01_r1",
+      "pos": [
+        40.0,
+        45.0,
+        380.0
+      ],
+      "terrain": {
+        "applied": 652,
+        "by_lod": [
+          14,
+          48,
+          104,
+          65
+        ],
+        "chunks": 231,
+        "collision_chunks": 10,
+        "in_flight": 0,
+        "job_ms_total": 1775.494,
+        "jobs_done": 652,
+        "last_apply_ms": 0.124,
+        "max_apply_ms": 2.096,
+        "max_plan_ms": 0.686,
+        "max_process_ms": 192.763,
+        "patch_apply_ms": 191.147,
+        "patch_faces_removed": 1064,
+        "patch_meshes_hidden": 21,
+        "patch_replaced": true,
+        "queued": 0,
+        "ready": 0,
+        "seed": 20260912,
+        "slow_frames": 1,
+        "view_distance": 964.0
+      },
+      "terrain_settle_s": 0.282
+    },
+    {
+      "at": [
+        150.0,
+        0.0,
+        1200.0
+      ],
+      "file": "renders/comparison/14_flight_high_v01_r1.png",
+      "fov": 70.0,
+      "frames_drawn_after_move": 36,
+      "id": "14_flight_high",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "metrics": {
+        "draw_shadow": 10.0,
+        "draw_visible": 105.0,
+        "frame_ms": 6.75,
+        "primitives_shadow": 3920.0,
+        "primitives_visible": 106640.0,
+        "samples": 24
+      },
+      "mode": "v01_r1",
+      "pos": [
+        -100.0,
+        180.0,
+        250.0
+      ],
+      "terrain": {
+        "applied": 744,
+        "by_lod": [
+          14,
+          41,
+          99,
+          85
+        ],
+        "chunks": 239,
+        "collision_chunks": 10,
+        "in_flight": 0,
+        "job_ms_total": 1992.9,
+        "jobs_done": 744,
+        "last_apply_ms": 0.576,
+        "max_apply_ms": 2.096,
+        "max_plan_ms": 0.753,
+        "max_process_ms": 192.763,
+        "patch_apply_ms": 191.147,
+        "patch_faces_removed": 1064,
+        "patch_meshes_hidden": 21,
+        "patch_replaced": true,
+        "queued": 0,
+        "ready": 0,
+        "seed": 20260912,
+        "slow_frames": 1,
+        "view_distance": 964.0
+      },
+      "terrain_settle_s": 0.151
+    },
+    {
+      "at": [
+        900.0,
+        5.0,
+        900.0
+      ],
+      "file": "renders/comparison/16_side_700m_v01_r1.png",
+      "fov": 70.0,
+      "frames_drawn_after_move": 36,
+      "id": "16_side_700m",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "metrics": {
+        "draw_shadow": 22.0,
+        "draw_visible": 98.0,
+        "frame_ms": 5.53,
+        "primitives_shadow": 5760.0,
+        "primitives_visible": 115824.0,
+        "samples": 24
+      },
+      "mode": "v01_r1",
+      "pos": [
+        420.0,
+        30.0,
+        520.0
+      ],
+      "terrain": {
+        "applied": 908,
+        "by_lod": [
+          14,
+          43,
+          108,
+          68
+        ],
+        "chunks": 233,
+        "collision_chunks": 10,
+        "in_flight": 0,
+        "job_ms_total": 2481.12,
+        "jobs_done": 908,
+        "last_apply_ms": 0.123,
+        "max_apply_ms": 2.096,
+        "max_plan_ms": 0.753,
+        "max_process_ms": 192.763,
+        "patch_apply_ms": 191.147,
+        "patch_faces_removed": 1064,
+        "patch_meshes_hidden": 21,
+        "patch_replaced": true,
+        "queued": 0,
+        "ready": 0,
+        "seed": 20260912,
+        "slow_frames": 1,
+        "view_distance": 964.0
+      },
+      "terrain_settle_s": 0.273
+    },
+    {
+      "at": [
+        7410.0,
+        26.7638301849365,
+        -6280.0
+      ],
+      "file": "renders/comparison/20_badlands_close_v01_r1.png",
+      "fov": 70.0,
+      "frames_drawn_after_move": 12,
+      "id": "20_badlands_close",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "mode": "v01_r1",
+      "pos": [
+        7360.0,
+        38.7638320922852,
+        -6330.0
+      ],
+      "terrain": {
+        "applied": 1118,
+        "by_lod": [
+          15,
+          37,
+          93,
+          65
+        ],
+        "chunks": 210,
+        "collision_chunks": 9,
+        "in_flight": 0,
+        "job_ms_total": 3026.131,
+        "jobs_done": 1118,
+        "last_apply_ms": 0.068,
+        "max_apply_ms": 2.216,
+        "max_plan_ms": 0.887,
+        "max_process_ms": 192.763,
+        "patch_apply_ms": 191.147,
+        "patch_faces_removed": 1064,
+        "patch_meshes_hidden": 21,
+        "patch_replaced": true,
+        "queued": 0,
+        "ready": 0,
+        "seed": 20260912,
+        "slow_frames": 1,
+        "view_distance": 964.0
+      },
+      "terrain_settle_s": 0.323
+    },
+    {
+      "at": [
+        7410.0,
+        24.7638301849365,
+        -6280.0
+      ],
+      "file": "renders/comparison/21_badlands_mid_v01_r1.png",
+      "fov": 70.0,
+      "frames_drawn_after_move": 12,
+      "id": "21_badlands_mid",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "mode": "v01_r1",
+      "pos": [
+        7170.0,
+        134.763824462891,
+        -6520.0
+      ],
+      "terrain": {
+        "applied": 1245,
+        "by_lod": [
+          16,
+          37,
+          105,
+          73
+        ],
+        "chunks": 231,
+        "collision_chunks": 12,
+        "in_flight": 0,
+        "job_ms_total": 3364.16199999999,
+        "jobs_done": 1245,
+        "last_apply_ms": 0.13,
+        "max_apply_ms": 2.216,
+        "max_plan_ms": 0.887,
+        "max_process_ms": 192.763,
+        "patch_apply_ms": 191.147,
+        "patch_faces_removed": 1064,
+        "patch_meshes_hidden": 21,
+        "patch_replaced": true,
+        "queued": 0,
+        "ready": 0,
+        "seed": 20260912,
+        "slow_frames": 1,
+        "view_distance": 964.0
+      },
+      "terrain_settle_s": 0.217
+    },
+    {
+      "at": [
+        8350.0,
+        -13.9382581710815,
+        4060.0
+      ],
+      "file": "renders/comparison/20_canyon_close_v01_r1.png",
+      "fov": 70.0,
+      "frames_drawn_after_move": 12,
+      "id": "20_canyon_close",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "mode": "v01_r1",
+      "pos": [
+        8300.0,
+        7.15786409378052,
+        4010.0
+      ],
+      "terrain": {
+        "applied": 1455,
+        "by_lod": [
+          14,
+          40,
+          94,
+          62
+        ],
+        "chunks": 210,
+        "collision_chunks": 10,
+        "in_flight": 0,
+        "job_ms_total": 3912.22399999999,
+        "jobs_done": 1455,
+        "last_apply_ms": 0.083,
+        "max_apply_ms": 2.216,
+        "max_plan_ms": 0.887,
+        "max_process_ms": 192.763,
+        "patch_apply_ms": 191.147,
+        "patch_faces_removed": 1064,
+        "patch_meshes_hidden": 21,
+        "patch_replaced": true,
+        "queued": 0,
+        "ready": 0,
+        "seed": 20260912,
+        "slow_frames": 1,
+        "view_distance": 964.0
+      },
+      "terrain_settle_s": 0.369
+    },
+    {
+      "at": [
+        8350.0,
+        -15.9382581710815,
+        4060.0
+      ],
+      "file": "renders/comparison/21_canyon_mid_v01_r1.png",
+      "fov": 70.0,
+      "frames_drawn_after_move": 12,
+      "id": "21_canyon_mid",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "mode": "v01_r1",
+      "pos": [
+        8110.0,
+        105.558479309082,
+        3820.0
+      ],
+      "terrain": {
+        "applied": 1582,
+        "by_lod": [
+          16,
+          38,
+          105,
+          74
+        ],
+        "chunks": 233,
+        "collision_chunks": 10,
+        "in_flight": 0,
+        "job_ms_total": 4243.42799999999,
+        "jobs_done": 1582,
+        "last_apply_ms": 0.108,
+        "max_apply_ms": 2.216,
+        "max_plan_ms": 0.887,
+        "max_process_ms": 192.763,
+        "patch_apply_ms": 191.147,
+        "patch_faces_removed": 1064,
+        "patch_meshes_hidden": 21,
+        "patch_replaced": true,
+        "queued": 0,
+        "ready": 0,
+        "seed": 20260912,
+        "slow_frames": 1,
+        "view_distance": 964.0
+      },
+      "terrain_settle_s": 0.211
+    },
+    {
+      "at": [
+        22628.392578125,
+        -32.737922668457,
+        14593.1806640625
+      ],
+      "file": "renders/comparison/20_crater_close_v01_r1.png",
+      "fov": 70.0,
+      "frames_drawn_after_move": 12,
+      "id": "20_crater_close",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "mode": "v01_r1",
+      "pos": [
+        22578.392578125,
+        -19.0363807678223,
+        14543.1806640625
+      ],
+      "terrain": {
+        "applied": 1789,
+        "by_lod": [
+          15,
+          37,
+          94,
+          61
+        ],
+        "chunks": 207,
+        "collision_chunks": 9,
+        "in_flight": 0,
+        "job_ms_total": 4765.061,
+        "jobs_done": 1789,
+        "last_apply_ms": 0.098,
+        "max_apply_ms": 2.216,
+        "max_plan_ms": 0.961,
+        "max_process_ms": 192.763,
+        "patch_apply_ms": 191.147,
+        "patch_faces_removed": 1064,
+        "patch_meshes_hidden": 21,
+        "patch_replaced": true,
+        "queued": 0,
+        "ready": 0,
+        "seed": 20260912,
+        "slow_frames": 1,
+        "view_distance": 964.0
+      },
+      "terrain_settle_s": 0.313
+    },
+    {
+      "at": [
+        22628.392578125,
+        -34.737922668457,
+        14593.1806640625
+      ],
+      "file": "renders/comparison/21_crater_mid_v01_r1.png",
+      "fov": 70.0,
+      "frames_drawn_after_move": 12,
+      "id": "21_crater_mid",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "mode": "v01_r1",
+      "pos": [
+        22388.392578125,
+        94.4410858154297,
+        14353.1806640625
+      ],
+      "terrain": {
+        "applied": 1917,
+        "by_lod": [
+          15,
+          37,
+          103,
+          75
+        ],
+        "chunks": 230,
+        "collision_chunks": 12,
+        "in_flight": 0,
+        "job_ms_total": 5066.342,
+        "jobs_done": 1917,
+        "last_apply_ms": 0.151,
+        "max_apply_ms": 2.216,
+        "max_plan_ms": 0.961,
+        "max_process_ms": 192.763,
+        "patch_apply_ms": 191.147,
+        "patch_faces_removed": 1064,
+        "patch_meshes_hidden": 21,
+        "patch_replaced": true,
+        "queued": 0,
+        "ready": 0,
+        "seed": 20260912,
+        "slow_frames": 1,
+        "view_distance": 964.0
+      },
+      "terrain_settle_s": 0.213
+    },
+    {
+      "at": [
+        8350.0,
+        56.1733512878418,
+        -2520.0
+      ],
+      "file": "renders/comparison/20_mesa_close_v01_r1.png",
+      "fov": 70.0,
+      "frames_drawn_after_move": 12,
+      "id": "20_mesa_close",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "mode": "v01_r1",
+      "pos": [
+        8300.0,
+        68.1733551025391,
+        -2570.0
+      ],
+      "terrain": {
+        "applied": 2128,
+        "by_lod": [
+          15,
+          39,
+          99,
+          58
+        ],
+        "chunks": 211,
+        "collision_chunks": 12,
+        "in_flight": 0,
+        "job_ms_total": 5632.80999999999,
+        "jobs_done": 2128,
+        "last_apply_ms": 0.111,
+        "max_apply_ms": 2.729,
+        "max_plan_ms": 0.961,
+        "max_process_ms": 192.763,
+        "patch_apply_ms": 191.147,
+        "patch_faces_removed": 1064,
+        "patch_meshes_hidden": 21,
+        "patch_replaced": true,
+        "queued": 0,
+        "ready": 0,
+        "seed": 20260912,
+        "slow_frames": 1,
+        "view_distance": 964.0
+      },
+      "terrain_settle_s": 0.376
+    },
+    {
+      "at": [
+        8350.0,
+        54.1733512878418,
+        -2520.0
+      ],
+      "file": "renders/comparison/21_mesa_mid_v01_r1.png",
+      "fov": 70.0,
+      "frames_drawn_after_move": 12,
+      "id": "21_mesa_mid",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "mode": "v01_r1",
+      "pos": [
+        8110.0,
+        164.173355102539,
+        -2760.0
+      ],
+      "terrain": {
+        "applied": 2250,
+        "by_lod": [
+          14,
+          37,
+          107,
+          70
+        ],
+        "chunks": 228,
+        "collision_chunks": 9,
+        "in_flight": 0,
+        "job_ms_total": 5952.22099999999,
+        "jobs_done": 2250,
+        "last_apply_ms": 0.076,
+        "max_apply_ms": 2.729,
+        "max_plan_ms": 0.961,
+        "max_process_ms": 192.763,
+        "patch_apply_ms": 191.147,
+        "patch_faces_removed": 1064,
+        "patch_meshes_hidden": 21,
+        "patch_replaced": true,
+        "queued": 0,
+        "ready": 0,
+        "seed": 20260912,
+        "slow_frames": 1,
+        "view_distance": 964.0
+      },
+      "terrain_settle_s": 0.183
+    },
+    {
+      "at": [
+        -4050.0,
+        30.0841960906982,
+        -8280.0
+      ],
+      "file": "renders/comparison/20_old_dune_site_close_v01_r1.png",
+      "fov": 70.0,
+      "frames_drawn_after_move": 12,
+      "id": "20_old_dune_site_close",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "mode": "v01_r1",
+      "pos": [
+        -4100.0,
+        42.0841979980469,
+        -8330.0
+      ],
+      "terrain": {
+        "applied": 2458,
+        "by_lod": [
+          16,
+          36,
+          97,
+          59
+        ],
+        "chunks": 208,
+        "collision_chunks": 12,
+        "in_flight": 0,
+        "job_ms_total": 6588.32499999999,
+        "jobs_done": 2458,
+        "last_apply_ms": 0.221,
+        "max_apply_ms": 2.729,
+        "max_plan_ms": 0.961,
+        "max_process_ms": 192.763,
+        "patch_apply_ms": 191.147,
+        "patch_faces_removed": 1064,
+        "patch_meshes_hidden": 21,
+        "patch_replaced": true,
+        "queued": 0,
+        "ready": 0,
+        "seed": 20260912,
+        "slow_frames": 1,
+        "view_distance": 964.0
+      },
+      "terrain_settle_s": 0.382
+    },
+    {
+      "at": [
+        -4050.0,
+        28.0841960906982,
+        -8280.0
+      ],
+      "file": "renders/comparison/21_old_dune_site_mid_v01_r1.png",
+      "fov": 70.0,
+      "frames_drawn_after_move": 12,
+      "id": "21_old_dune_site_mid",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "mode": "v01_r1",
+      "pos": [
+        -4290.0,
+        138.084197998047,
+        -8520.0
+      ],
+      "terrain": {
+        "applied": 2575,
+        "by_lod": [
+          16,
+          35,
+          104,
+          73
+        ],
+        "chunks": 228,
+        "collision_chunks": 9,
+        "in_flight": 0,
+        "job_ms_total": 6881.38999999999,
+        "jobs_done": 2575,
+        "last_apply_ms": 0.11,
+        "max_apply_ms": 2.729,
+        "max_plan_ms": 0.961,
+        "max_process_ms": 192.763,
+        "patch_apply_ms": 191.147,
+        "patch_faces_removed": 1064,
+        "patch_meshes_hidden": 21,
+        "patch_replaced": true,
+        "queued": 0,
+        "ready": 0,
+        "seed": 20260912,
+        "slow_frames": 1,
+        "view_distance": 964.0
+      },
+      "terrain_settle_s": 0.225
+    },
+    {
+      "at": [
+        11170.0,
+        2.20862483978271,
+        3120.0
+      ],
+      "file": "renders/comparison/20_slickrock_close_v01_r1.png",
+      "fov": 70.0,
+      "frames_drawn_after_move": 12,
+      "id": "20_slickrock_close",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "mode": "v01_r1",
+      "pos": [
+        11120.0,
+        14.2086248397827,
+        3070.0
+      ],
+      "terrain": {
+        "applied": 2785,
+        "by_lod": [
+          16,
+          38,
+          96,
+          60
+        ],
+        "chunks": 210,
+        "collision_chunks": 12,
+        "in_flight": 0,
+        "job_ms_total": 7440.05899999999,
+        "jobs_done": 2785,
+        "last_apply_ms": 0.076,
+        "max_apply_ms": 3.011,
+        "max_plan_ms": 1.061,
+        "max_process_ms": 192.763,
+        "patch_apply_ms": 191.147,
+        "patch_faces_removed": 1064,
+        "patch_meshes_hidden": 21,
+        "patch_replaced": true,
+        "queued": 0,
+        "ready": 0,
+        "seed": 20260912,
+        "slow_frames": 1,
+        "view_distance": 964.0
+      },
+      "terrain_settle_s": 0.346
+    },
+    {
+      "at": [
+        11170.0,
+        0.208624809980392,
+        3120.0
+      ],
+      "file": "renders/comparison/21_slickrock_mid_v01_r1.png",
+      "fov": 70.0,
+      "frames_drawn_after_move": 12,
+      "id": "21_slickrock_mid",
+      "image_size": [
+        3420,
+        2146
+      ],
+      "mode": "v01_r1",
+      "pos": [
+        10930.0,
+        110.208625793457,
+        2880.0
+      ],
+      "terrain": {
+        "applied": 2906,
+        "by_lod": [
+          14,
+          35,
+          105,
+          75
+        ],
+        "chunks": 229,
+        "collision_chunks": 9,
+        "in_flight": 0,
+        "job_ms_total": 7697.824,
+        "jobs_done": 2906,
+        "last_apply_ms": 0.05,
+        "max_apply_ms": 3.011,
+        "max_plan_ms": 1.061,
+        "max_process_ms": 192.763,
+        "patch_apply_ms": 191.147,
+        "patch_faces_removed": 1064,
+        "patch_meshes_hidden": 21,
+        "patch_replaced": true,
+        "queued": 0,
+        "ready": 0,
+        "seed": 20260912,
+        "slow_frames": 1,
+        "view_distance": 964.0
+      },
+      "terrain_settle_s": 0.205
+    }
+  ],
+  "window": [
+    3420,
+    2146
+  ]
+}

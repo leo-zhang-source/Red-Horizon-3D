@@ -1,0 +1,82 @@
+{
+  "recorded_at": "2026-09-12T18:24:50-07:00",
+  "files": {
+    "main.tscn": {
+      "sha256": "f8fe2fdab7cf75800fd5c4e34faf379b1adb52a8dc1eeda17e43415c125b4fe0",
+      "bytes": 7686,
+      "mtime": "2026-09-10T21:33:28"
+    },
+    "project.godot": {
+      "sha256": "e4fa59170cfc386ebba274a846bc614a2f17c416c847e2b4b47c3933c97262e5",
+      "bytes": 4039,
+      "mtime": "2026-09-12T00:20:51"
+    },
+    "场景/机库开场3D/hangar_intro_3d.tscn": {
+      "sha256": "77c040596bbee63da790dc36962ae2f8057001dc2cef58d3fcda3ef81bab20d1",
+      "bytes": 664,
+      "mtime": "2026-09-10T23:06:49"
+    },
+    "场景/机库开场3D/hangar_intro_3d.gd": {
+      "sha256": "a6cd502b7d07662645008c048f6d6ab251eef9bd7947c43e31e4a7a893ae551b",
+      "bytes": 10003,
+      "mtime": "2026-09-12T14:12:28"
+    },
+    "场景/机库开场3D/boarding_camera_3d.gd": {
+      "sha256": "f7b8b91b1d52992a6ae8d36f1aad398c144ba2301a64bf34442a5210dac1e1c7",
+      "bytes": 3086,
+      "mtime": "2026-09-12T14:14:20"
+    },
+    "场景/机库开场3D/boarding_interaction_3d.gd": {
+      "sha256": "08764a8e903f36c62a31c74ef314baad878a38ebd11a6f4fea9488161ec8c18f",
+      "bytes": 2315,
+      "mtime": "2026-09-10T23:06:49"
+    },
+    "场景/机库开场3D/preflight_3d.gd": {
+      "sha256": "dab6dfdaef4874c32330ad9380b5f272bae89e0482fe6a472613cd70b4160336",
+      "bytes": 16128,
+      "mtime": "2026-09-12T14:12:28"
+    },
+    "场景/机库开场3D/ground_player_3d.gd": {
+      "sha256": "df2bda37c85b6fd5b95a6fcc1f773d44b91baa1b6fced9dd6178b1262621edb1",
+      "bytes": 634,
+      "mtime": "2026-09-10T23:09:16"
+    },
+    "场景/机库开场3D/ground_player_3d.tscn": {
+      "sha256": "e803db4443e72cab6ef3a69f2d3454707b7a16285bc50cd693271446f5fee7d3",
+      "bytes": 625,
+      "mtime": "2026-09-10T23:06:49"
+    },
+    "场景/机库开场3D/data/collisions_v11/Hangar_Static_Root.res": {
+      "sha256": "529a3c3781e180bf61964d636bc8ddeb1ef324841d57bab22b73ea692eb28c7c",
+      "bytes": 1830111,
+      "mtime": "2026-09-10T17:00:25"
+    },
+    "场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay.glb": {
+      "sha256": "f87e119bdf6ce2b86a670bab7c1f0f45893245a01c487d3a982ffaf75b9bb7f2",
+      "bytes": 39733660,
+      "mtime": "2026-09-10T16:56:32"
+    },
+    "player/player.gd": {
+      "sha256": "76ca2bacc44c30fe92c491cbfac71eded55af7a74d302b380ffa975b8e0583af",
+      "bytes": 4153,
+      "mtime": "2026-09-08T22:13:02"
+    },
+    "player/quality.gd": {
+      "sha256": "a23ea5c096726ab7d833dfa2af97e7813dce863bbb3f96ce331956bc4af0c89a",
+      "bytes": 3202,
+      "mtime": "2026-09-08T23:48:33"
+    },
+    "robot_arm/robot_arm.gd": {
+      "sha256": "39539cbbd80602c2364a47b1a2a04b3b725d9ae5170d89f823ffaea74a05d3c6",
+      "bytes": 6861,
+      "mtime": "2026-09-10T21:33:28"
+    }
+  },
+  "user_decisions": {
+    "1_old_patch": "replace (replace_hangar_patch=true)",
+    "2_seed": "fixed 20260912",
+    "3_test_scene": "none; wait for formal flight",
+    "4_style": "smooth natural, 2 m near"
+  },
+  "plan": "outputs/game/systems/mars_terrain/2026-09-12_1426_infinite_terrain_plan_v01/reports/technical_plan.md"
+}

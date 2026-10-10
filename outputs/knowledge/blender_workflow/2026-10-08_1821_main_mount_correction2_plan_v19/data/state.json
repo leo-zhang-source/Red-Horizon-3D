@@ -1,0 +1,76 @@
+{
+  "role": "P",
+  "assignment": "P19_MAIN_MOUNT_CORRECTION2",
+  "status": "C_diagnosis_complete_B38_validation_failed_successor_P23_readonly",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_1821_main_mount_correction2_plan_v19/reports/TASK_CONTRACT.md",
+    "sha256": "1932df656a20ff2bf44ab24d7c3e070c7e1b27c863509aba201052223c72e36f"
+  },
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38",
+  "input": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/workfiles/main_seat_correction1.blend",
+    "sha256": "fded2c7295acfe6b67723269365182b27255028e0e3f0d3a0785e71d24c3d2f6"
+  },
+  "P02_corrections_used_before": 1,
+  "P02_remaining_before": 2,
+  "this_candidate_build_budget": 1,
+  "automatic_rebuilds": 0,
+  "reserved_after_this_attempt": 1,
+  "next_action": "P23/B42 one readonly pose-method validation on same immutable candidate; no correction3",
+  "motion_erratum": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_1832_c_mount_motion_certificate_correction_v01/reports/ERRATUM.md",
+    "sha256": "1b6788e7e0604e67a46b47651aade2871331d9996f193ddb8fca375cb6d5cf01"
+  },
+  "motion_coverage": "Old810intervals/58809pairs incomplete; missing280interval outcomes unknown. All13actual pitch children and25owned required from actual hierarchy, full saved-candidate geometry and C independent checks.",
+  "registered_task": "B38_BUILD_CORRECTION2",
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/workfiles/main_mount_correction2.blend",
+    "sha256": "fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a"
+  },
+  "P02_used": 2,
+  "remaining_reserved_not_authorized": 1,
+  "actual_validation": "failed_motion_mapping_bound; subsequent8stages_unperformed",
+  "visual_review": "not_run",
+  "C_review": "completed_independent_diagnosis_temporary_pose_chain_not_saved_model_defect",
+  "readonly_check": {
+    "total": 60,
+    "passed": 58,
+    "failed": 2,
+    "reason": "historical v06 all-missing selection exceeds frozen22 restored scope"
+  },
+  "readonly_R2_failure": "KeyError materials for EMPTY restored references; no R2 outputs saved",
+  "readonly_reopening": {
+    "B_checks": 86,
+    "failed": 0,
+    "discrete_poses": 117,
+    "pitch_children": 13,
+    "P_hash_verification": "logs/09_verify_reopening_r3_evidence.log"
+  },
+  "registered_numeric_task": "B38_ACTUAL_NUMERIC_SCHEMA2",
+  "actual_sequence": {
+    "completed_pass": [
+      "all13support_self_intersections"
+    ],
+    "first_failure": "check_motion_actual.py JSON NumPy bool serialization",
+    "geometry_motion_conclusion": "unknown_no_report",
+    "not_run": "remaining8stages_and_render"
+  },
+  "actual_motion_failure": {
+    "errors": 100,
+    "max_component_error_m": 0.00015934330008349207,
+    "bound_m": 0.0001,
+    "source": "data/motion_internal_actual_schema2.json"
+  },
+  "fixed_failure_packet": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/fixed_handoff.json",
+    "sha256": "8f7b40be1cd40993c8d85e40c61522b8ba1afa172dc36f8c79375b6967f5a44d"
+  },
+  "C_diagnosis_contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_1821_main_mount_correction2_plan_v19/reports/C_MOTION_DIAGNOSIS_TASK.md",
+    "sha256": "d80d42733efd4d5f93599f2efdbf82587c85dca7bbb5d70dab72436b4abab81d"
+  },
+  "C_report": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_1928_c_mount_motion_actual_diagnosis_v01/reports/INDEPENDENT_MOTION_DIAGNOSIS.md",
+    "sha256": "39fae843d70ee7b9f03a62f9765ac79f00592370ced0b49bf9181d89eb9030a8"
+  }
+}

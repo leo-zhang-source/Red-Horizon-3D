@@ -1,0 +1,32 @@
+# P05 main gun installation repair, after A0158 and C l0 rejection
+
+Assignment P05_MAIN_SEAT_REPAIR; B_WEAPONS01a11a48-c1a8-7c22-a651-aa3e545ca499. Output outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24. Outer phase remains blockout; only one main-gun installation correction, no dual guns/full module/assembly. A designs, P plans and registers, B performs all model operations, C independently checks.
+
+Frozen inputs and hashes are data/inputs.json. P02 contract and A0051 boundary continue except the explicit source/output/owned bridge/attempt updates here. A0158 effect feedback and C l0 report are mandatory acceptance references. Source l0 SHA40f4ce91f48f5b07a39a784b07d960b57772ec3f443fe56a5d37567bd4b87de6 is a FAILED visual candidate, not checkpoint; its18+3 author checks are historical and cannot be inherited as new passes.
+
+## Concrete effect
+Eliminate the conspicuous dark vertical pedestal/narrow neck between rotating ring and inclined actual ship deck. Neutral front/side/rear must show a broad low real support integrating ring and deck transition. Modest sloped/chamfered support is allowed; no high wedge, false deck, cosmetic enclosure hiding unsupported geometry, extra emissive trim or changed lights. Compact U-arms/axles still support the protected heavy optical body; operational openings allowed, but extreme pose must not read as long thin legs/beam hoisting the gun. Preserve original body size and optical depth. B chooses the actual method and layout.
+
+## Exact groups and protection
+The29 existing IDs in data/target_groups.json are disjointly classified:
+-3 interface roots: candidate local location/rotation only, stable identity/scale and platform->laser.mount, yaw->platform, pitch->yaw hierarchy preserved.
+-17 owned support meshes: original P02 editable16 plus B21.laser.support.yaw_bridge. Their local geometry/transforms may be reworked; inherited four B15 webs and B21 bridge may be replaced/removed with explicit mapping. Required support functionality remains. New objects only B24.laser.support.*, parented to one of3 roots.
+-9 optical pieces: unchanged local vertices/edges/faces/material assignment/modifier data and group-relative geometry, common rigid installation delta only, parent pitch. No shrinking, stretching or separate piece movement.
+All1913 other source objects exact, including lights/world/cameras/materials/collections as applicable; original laser.mount and weapon.0/1.mount matrices equal v06 within1e-5. Do not move source shell, entry or neighbors. Missing22 source restores remain surface-B owned, only read full v06 context. Preserve unused materials via inactive slots in owned supports only.
+
+## Before any model command registration
+B must provide a concrete technical SPEC using actual input deck measurements: support footprint(s) with source triangles and areas, all true bearing regions/upper connections, real source-height range under each, proposed root/axis positions and support bounds/sections, static and predicted motion-clearance risks, and before/after neutral side silhouette expectations. Describe how the vertical pedestal is removed by actual load-bearing structure, not hidden. Bind these numerical parameters and source evidence in immutable registration. P reviews scope and freezes that SPEC hash before authorizing any model command. Read-only inspection may be registered first if needed; no model command is yet registered by this outer task release.
+
+## Revalidation on the actual new saved candidate
+Complete true bearing lower-face interiors and boundaries <=0.02m signed/absolute gap,0miss, highest actual source consistency/no penetration; support chain deck->fixed seat->ring->yaw frame->U-arms/axles/body must have real measurable broad contact or intentional mechanical interfaces, not just a minimum distance or overlap count. Classify bounded free surfaces and intentional mechanical contacts with exact regions. Sample actual solid sections and preserve topology; zero new nonmanifold/degenerate/self-intersecting support geometry.
+
+9 optics same common orthogonal rigid delta(det1) and complete original local mesh/material/modifier comparison;3 roots hierarchy/scale,1913 non-targets and original scene attributes exact. Whole budget3600objects/400000 evaluated triangles.
+
+Neutral firing-Y, yaw+-25/elev0..20 unchanged. Recheck at least5x5 pitch/yaw poses plus13 yaw support positions and identified risk intermediates. Both pitch body versus own frame/fixed seat and entire yaw support group versus own stationary supports AND all external non-targets/full v06 restored context. No whole-object collision exemption; intentional shaft/ring regions explicitly named. Report discrete surface/solid-containment/continuous-sweep limitations separately, no invented complete-motion approval. New static/motion envelope and interfaces must be submitted for C before any neighbor/assembly reliance.
+
+Same-camera neutral front/side/rear/context/extreme views as l0 plus readable support-interface evidence. Original materials/lights/world remain; no hidden neighboring geometry, risk cropping or beauty-camera-only claim. Near-clip unfilled black backs cannot prove an interface: add a documented view that actually reveals contact without saving model changes. Compare actual v09 and l0 images. Visual and structural acceptance separate. C reopens/independently checks technically promising candidate; author data is not C approval.
+
+## Attempts, delivery and stop
+This is P02 method correction1 after initial l0, NOT a new clean attempt chain. Preserve v14 visual3, v19 a0/a1 history, P02 l0 and all failed packets. Current release is one concrete correction; no automatic further correction or expanded scope until P reviews actual evidence. New batch does not reset the original maximum3 corrections after initial P02 failure.
+
+B writes build/check/render scripts and immutable technical registrations, P serially reviews/registers, all Blender via journal. Preserve old batches read-only; new candidates in assigned output only. Deliver saved/reopened editable candidate, exact source/parameters/manifest/hashes, separate independent author checks and raw results, performance/dependencies, actual viewed images, inherited failure history, and fixed packet after logs complete. No accepted checkpoint/current/export/assembly until relevant C and A gates; next user full-blockout review remains future.

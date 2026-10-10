@@ -1,0 +1,43 @@
+{
+  "bound_input_references_verified": 46,
+  "input_mismatches": [],
+  "comparisons": [
+    {
+      "id": "B26.root.1",
+      "outer_boundary_equal": true,
+      "all_feet_equal": true,
+      "entire_record_equal": true
+    },
+    {
+      "id": "B26.inner.1",
+      "outer_boundary_equal": true,
+      "all_feet_equal": true,
+      "entire_record_equal": false
+    },
+    {
+      "id": "B26.inner.2",
+      "outer_boundary_equal": true,
+      "all_feet_equal": true,
+      "entire_record_equal": true
+    },
+    {
+      "id": "B26.inner.3",
+      "outer_boundary_equal": true,
+      "all_feet_equal": true,
+      "entire_record_equal": true
+    }
+  ],
+  "approved_seam_symmetric_difference_m2": 0.0,
+  "feet_unchanged": 12,
+  "new_main_holes": 0,
+  "float32_triangles": 1840,
+  "float32_source_tests": 9076,
+  "float32_minimum_clearance_m": 0.17209482537359122,
+  "float32_coordinate_caveat_retained": {
+    "max_xy_displacement": 2.0983534642816095e-05,
+    "outside_area": 0.0011620821529114513,
+    "inside_missing_area": 0.0011534350435484938,
+    "meaning": "Arithmetic coordinate quantization, explicitly not exact double-boundary equality. Future body must share boundary vertices; outer approved plate/feet/source identities remain frozen. P/C must retain this evidence when setting numeric implementation tolerances."
+  },
+  "status": "final numeric package verified; C pending, no actual model validation"
+}

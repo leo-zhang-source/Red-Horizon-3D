@@ -1,0 +1,89 @@
+{
+  "request": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/data/request_assembly_r1.json",
+    "sha256": "955c01855160894854c8435399aa5601aa2499386141d5f371f0c58ed62e3893"
+  },
+  "task": {
+    "operation": "assembly",
+    "role": "B",
+    "thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+    "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+    "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+    "writes_model": true,
+    "write_scope": "mother_scene",
+    "task_evidence": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38/reports/TASK_CONTRACT.md",
+      "sha256": "880705f78961c82d203efc31adb3c33d624bbe06015a332dc8fec8c821d96b76"
+    },
+    "planning_assignment_id": "P38_CORE06_CONTEXT",
+    "planning_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38/reports/TASK_CONTRACT.md",
+      "sha256": "880705f78961c82d203efc31adb3c33d624bbe06015a332dc8fec8c821d96b76"
+    },
+    "design_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-09_0100_carrier06_design_alignment_v28/reports/DESIGN_BRIEF.md",
+      "sha256": "521977a80a41d8f9d25c76b2ad2f04192a2ae7851585e28bf565c51dc2a5effa"
+    },
+    "design_references": [
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+        "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+      }
+    ],
+    "visual_acceptance": [
+      "Preserve original carrier06 thin curved footprint and Z239 top with source-relative support; no other object changes"
+    ],
+    "inputs": [
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36/models/checkpoints/core05_outer_context_stage_checkpoint.blend",
+        "sha256": "0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/workfiles/carrier06_correction1.blend",
+        "sha256": "5d8cf2eb4ac3872e927a6e2437762a8efe3032258555d078fde61650aeda34a0"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/data/assembly_inputs.json",
+        "sha256": "44345889fa041a013403144e4f4659aabd0cb2c8c0651701fd37dfc7f501a8d4"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/scripts/assemble_context.py",
+        "sha256": "3664326385b9e69a37314a7cf090f84783687ca8a7fadddeeeefb9255d1167bb"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/scripts/read_utils.py",
+        "sha256": "61db908dfc488dc6616af221dc49ada6809b1d569d52e06b40fd31dff08d23e1"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/scripts/trial_supervisor.py",
+        "sha256": "12465ba232f7ccd12574b74eaa9c27921b211db17b39bbc7ad9696ba3352f410"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_2011_main_physical_checks_v43/scripts/supervisor_support.py",
+        "sha256": "b9e70114213f3eb21471c0c6322cce8d19fcbdd55ae62402927becc16b508b7e"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/data/request_assembly_r1.json",
+        "sha256": "955c01855160894854c8435399aa5601aa2499386141d5f371f0c58ed62e3893"
+      },
+      {
+        "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38/reports/TASK_CONTRACT.md",
+        "sha256": "880705f78961c82d203efc31adb3c33d624bbe06015a332dc8fec8c821d96b76"
+      },
+      {
+        "path": "outputs/knowledge/blender_workflow/2026-10-09_0100_carrier06_design_alignment_v28/reports/DESIGN_BRIEF.md",
+        "sha256": "521977a80a41d8f9d25c76b2ad2f04192a2ae7851585e28bf565c51dc2a5effa"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+        "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+      }
+    ],
+    "commands_sha256": [
+      "41db0351037af4ca3d62394c6923851788870f96dd6366ab17855bfabccbdc91",
+      "5f03e2e3f91250a041f095fdf8fd8f1f7e642794ecff26fed834d4bea172e715"
+    ],
+    "bounded_trial_id": "P38_CARRIER06_BOUNDED_TRIAL"
+  },
+  "registered_at": "2026-10-09T08:15:37.941616+00:00"
+}

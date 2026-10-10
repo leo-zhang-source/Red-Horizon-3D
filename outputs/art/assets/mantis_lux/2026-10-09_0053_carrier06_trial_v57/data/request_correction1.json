@@ -1,0 +1,35 @@
+{
+  "task_id": "P38_B57_CORRECTION1",
+  "owner_thread_id": "01a11a48-c47c-7eb3-8021-e089b2447a10",
+  "hard_stop_at": "2026-10-09T01:53:48-07:00",
+  "outer_argv": [
+    "python3",
+    "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/scripts/trial_supervisor.py",
+    "--request",
+    "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/data/request_correction1.json"
+  ],
+  "worker_argv": [
+    "python3",
+    "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/scripts/prepare_module_r1.py"
+  ],
+  "inner_log": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/logs/05_correction1_worker.log",
+  "started_marker": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/data/correction1_started.json",
+  "result_path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/data/correction1_supervisor_result.json",
+  "max_seconds": 60,
+  "rss_cap_bytes": 3221225472,
+  "candidate_attempt": "local_correction_1",
+  "inputs": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/scripts/prepare_module_r1.py",
+      "sha256": "1f3c2b0093072b4855df27b98c6d50c14d4b1e3a6217b2c24f6c81a1ed55f4b7"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36/data/actual_sector06.json",
+      "sha256": "562112d7655c380d80e155398c1bbd0b2887de493fa9e6b3b7ce2b41730300f0"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36/data/completed_scope_stats.json",
+      "sha256": "587fc54f6a89db5f03ae1af5a55f91df5605518002811428a7d0ff9ac100be6d"
+    }
+  ]
+}

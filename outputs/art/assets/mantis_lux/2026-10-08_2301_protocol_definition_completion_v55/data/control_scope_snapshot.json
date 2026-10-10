@@ -1,0 +1,28 @@
+{
+  "source": "config/blender_workflow_control.json",
+  "scope": {
+    "status": "released_narrow_definition_revision",
+    "planner_thread_id": "01a11a3c-0039-74d2-bbd6-3ea560c215ce",
+    "B_thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+    "project_phase": "blockout",
+    "operations": [
+      "planning"
+    ],
+    "write_scope": "protocol_definition_and_literal_only",
+    "planning_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2301_protocol_definition_completion_plan_v36/reports/TASK_CONTRACT.md",
+      "sha256": "275a2c67e50eea4f3be16d0c0143124183b3442bf74486e6d1999708f29c0699"
+    },
+    "design_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2301_protocol_definition_completion_plan_v36/reports/A_TECHNICAL_REVISION_DIRECTION.md",
+      "sha256": "83b3cb5c138eb8f6bce0063a840d95fb96ce950dd852d4082c5b22096f0654cc"
+    },
+    "output_root": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55",
+    "model_write_authorized": false,
+    "new_model_attempt_budget": 0,
+    "new_production_numeric_budget": 0,
+    "same_scope_technical_repair_authorized": true
+  },
+  "not_execution_authorization": true,
+  "shared_control_not_modified": true
+}

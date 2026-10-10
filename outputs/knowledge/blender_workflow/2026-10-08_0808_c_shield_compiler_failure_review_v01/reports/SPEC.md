@@ -1,0 +1,5 @@
+# C P11/B30 fixed compiler-failure method review
+
+Task: independently inspect B30's fixed failed build evidence for `B26.root.1`, as dispatched by P. Input: `outputs/art/assets/mantis_lux/2026-10-08_0354_shield_final_correction_v30/data/fixed_handoff.json` SHA-256 `9ca5a508b2675bff832d3658e6f8b73638118ea7288eca29687722c9cabc49d2`, plus its frozen references and P11 contract. Units are world metres, ship forward +Y. Confirm source triangles 1096/1093 raw shared-edge continuity; locate the failed XY relative to raw triangles, B26 clipped source pieces, approved root contour and B27 bridge; compare contour displacement with extrapolated plane height spread; inspect frozen compiler selection logic. State what an alternative method must prove and which causes remain unobserved.
+
+Read-only C task. Do not execute the compiler or Blender builder, edit or save a model, change B's frozen inputs/scripts, accept a candidate, rerender the design, or assign a B implementation. No candidate exists. Deliver fixed-input hashes, independent numeric audit, code-path analysis, bounded conclusion and logs to P/A. Shared registry is P's serial write.

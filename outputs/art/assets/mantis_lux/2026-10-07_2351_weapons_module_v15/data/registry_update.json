@@ -1,0 +1,17 @@
+{
+  "run_id": "2026-10-07_2351_weapons_module_v15",
+  "status": "diagnosis_complete_model_revision_pending",
+  "title": "B武器模块：R3只读诊断与局部支持方法",
+  "source_runs": [
+    "2026-10-07_2319_b_design_blockout_v14",
+    "2026-10-07_2341_p_module_plan_v01"
+  ],
+  "main_artifacts": [
+    "reports/HANDOFF.md",
+    "reports/METHOD_REVIEW.md",
+    "reports/R3_VISUAL_REVIEW.md",
+    "data/inspection_r3.json",
+    "data/interfaces.json"
+  ],
+  "note": "For P serial registry merge; not model completion"
+}

@@ -1,0 +1,15 @@
+{
+  "source_check_sha256": "3cec5c9f935803078ca80c3649733b868b43fab9b8624950dc9498519622c92d",
+  "candidate_sha256": "ddfff263629ee9fe39ca54d20e36f2cba6ef2679ed7bd4404ea68233d5ba3df4",
+  "source": "actual independently reopened mesh vertices/triangles",
+  "renderer": "Pillow/numpy from bundled runtime; matplotlib unavailable, original proposal not executed",
+  "views": [
+    "diagnostic_lower_wire_v2.png",
+    "diagnostic_wire_normals_v2.png"
+  ],
+  "normal_sampling": "every fourth actual triangle",
+  "normal_world_length": 0.25,
+  "display_only_z_expansion": 6,
+  "model_changed": false,
+  "existing_images_edited": false
+}

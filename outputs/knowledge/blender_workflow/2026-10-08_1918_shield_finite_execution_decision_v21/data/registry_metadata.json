@@ -1,0 +1,20 @@
+{
+  "title": "A护盾有限表示规则及一次有界数值执行决定",
+  "status": "completed",
+  "version": "v21",
+  "source_runs": [
+    "2026-10-08_1852_shield_contract_completion_v40",
+    "2026-10-08_1913_c_shield_contract_testability_review_v01"
+  ],
+  "primary_outputs": [
+    "reports/DECISION.md",
+    "data/inputs.json",
+    "data/state.json"
+  ],
+  "tags": [
+    "blender_workflow",
+    "mantis_lux",
+    "A_design_boundary",
+    "finite_numeric_execution"
+  ]
+}

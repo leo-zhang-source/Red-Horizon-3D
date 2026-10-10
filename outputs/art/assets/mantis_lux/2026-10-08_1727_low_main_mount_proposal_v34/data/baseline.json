@@ -1,0 +1,21 @@
+{
+  "input_refs_verified": 20,
+  "current_objects": 1938,
+  "restored": 22,
+  "nine_body_vertex_maxima": {
+    "B14.laser.optical_hull": 171.5,
+    "B14.laser.rear_collar": 170.0,
+    "B14.laser.muzzle_armor": 170.5,
+    "B14.laser.focus_bezel": 164.5,
+    "B14.laser.focus_outer": 158.5,
+    "B14.laser.focus_red": 153.5,
+    "B14.laser.recessed_lens": 148.0,
+    "B14.laser.inner_optic": 143.0,
+    "B14.laser.dorsal_cap": 182.5
+  },
+  "nine_body_overall_max_z": 182.5,
+  "seat_vertex_column_max_thickness": 22.14156723022461,
+  "seat_column_count": 1058,
+  "limits": "actual paired top/bottom vertex columns; full facet overlay maximum still required for independent same-domain basis",
+  "file_sha": "701acfb9aca85d98f97c46b30d1bf1853be7e849df6d4220de02133d6b81cf68"
+}

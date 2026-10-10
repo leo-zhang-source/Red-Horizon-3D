@@ -1,0 +1,76 @@
+{
+  "status": "verified_bounded_resource_stop_not_geometry_failure",
+  "first_failure": {
+    "category": "RESOURCE_STOP",
+    "code": "evidence_size_limit",
+    "phase": "bridge_parameter_arrangement",
+    "witness": {
+      "table": "parameter_segment_pair_coverage",
+      "file_bytes": 268434340,
+      "total_bytes": 287446998
+    }
+  },
+  "worker_observed_seconds": 18.593763125,
+  "supervisor_after_final_saves_seconds": 18.859170583,
+  "peak_tree_rss_bytes": 92946432,
+  "current_bindings": 380,
+  "completed": [
+    "fixed_inventory_and_derived_references"
+  ],
+  "unperformed": [
+    "original_plate_field_support_edges",
+    "original_protected_edge_derivation",
+    "full_R_P_h_W_Q_construction",
+    "independent_R_P_h_W_partition",
+    "B26.root.1.source_qualification",
+    "B26.inner.1.source_qualification",
+    "B26.inner.2.source_qualification",
+    "B26.inner.3.source_qualification",
+    "finite_storage",
+    "full_point_mappings_and_error",
+    "internal_attachment_mappings_and_error",
+    "bidirectional_partitions_and_attachment_domains",
+    "all_declared_and_bridge_reference_coverage",
+    "shared_and_protected_edge_correspondence",
+    "all_actual_protected_and_new_edge_classification",
+    "all_G_auxiliary_curves_no_new_ridge",
+    "full_original_bridge_XYZ_mapping",
+    "all_Q_lower_upper_mapping",
+    "full_18_side_and_bridge_plate_roles",
+    "all_plate_and_foot_role_ledger",
+    "full_3m_and_foot_thickness_pairs",
+    "topology",
+    "all_3D_pair_checks",
+    "component_containment",
+    "all_internal_full_domain_volume_occupancy",
+    "complete_post_storage_source_and_whole_sole_bearing",
+    "whole_foot_minimum_3D_distance",
+    "complete_15_role_inventory"
+  ],
+  "used_numeric": 1,
+  "remaining_numeric": 0,
+  "old_B41_used": 1,
+  "model": 0,
+  "result_refs": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/data/numeric_result.json",
+      "sha256": "63553e190c691a55857f8296de8d36d39cbfb5be25fea9a2a470bf3b816d6199"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/data/first_failure.json",
+      "sha256": "090c63efe481bd583d99ea18056c90428894e05e11cfb1c16611d72f3526ca2c"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/data/worker_finalization.json",
+      "sha256": "91654cb6e792de844df1ae9bf5abf22dc57b173ad5cb31e5b7212c6893276c7c"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/data/supervisor_result.json",
+      "sha256": "152021c8598560a3072137e57e4cda7bf5efd7c17f2f22cbba07e105aee55ca1"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/data/supervisor_finished.json",
+      "sha256": "601bccd14f2206a5da58ad041f6ee391d17aa8dd98354d6846fecd67f842b553"
+    }
+  ]
+}

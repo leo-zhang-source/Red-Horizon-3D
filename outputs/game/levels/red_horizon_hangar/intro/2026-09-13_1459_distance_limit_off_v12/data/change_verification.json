@@ -1,0 +1,19 @@
+{
+  "runtime": {
+    "checks": 8,
+    "failures": [],
+    "scope": "crosses old radius; not unlimited-distance performance/precision validation",
+    "unrestricted_end": [
+      0.0,
+      90.0,
+      1085.0
+    ]
+  },
+  "exact_change_verified": true,
+  "protected_unchanged": [
+    "godot_project/project.godot",
+    "godot_project/main.tscn",
+    "godot_project/场景/机库开场3D/launch_assist_3d.gd",
+    "godot_project/场景/机库开场3D/flight_chase_3d.gd"
+  ]
+}

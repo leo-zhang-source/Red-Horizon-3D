@@ -1,0 +1,23 @@
+{
+  "result": "passed",
+  "production_phase": "user_paused",
+  "control_and_evidence": {
+    "config/blender_workflow_control.json": "unchanged",
+    "tools/blender_workflow_guard.py": "unchanged",
+    "tools/project_journal.py": "unchanged",
+    "outputs/knowledge/blender_workflow/2026-10-09_0031_professional_workflow_review_v01/reports/专业建模流程对照报告.md": "unchanged",
+    "outputs/knowledge/blender_workflow/2026-10-09_0031_professional_workflow_review_v01/data/sources.json": "unchanged",
+    "pre_modeling": "unchanged",
+    "post_modeling": "unchanged"
+  },
+  "local_links_checked": 31,
+  "unrelated_registry_entries": "unchanged",
+  "changed_document_sha256": {
+    "AGENTS.md": "ecc6e0b977e520147a726642bb79614a6701916846483de91c4be6ed9cc8572d",
+    "README.md": "0e6b042061989526462ce24b6dc0b6c18b7230fe12cf9ad91378bba703db3e68",
+    "docs/BLENDER_MODELING_PLAN.md": "b98a8ae4fb8ec14d3914dbd3e14dea478778a99460174af6d6c250b97cbe8777",
+    "docs/MODELING_GOVERNANCE.md": "2cc581b07f26ff39d4cc169ac5cc0652d59d696e499fbb50fabf3fc9f2a65d49",
+    "docs/C_MODEL_REVIEW_GUIDANCE.md": "6ea1c6075c50ca68ca691b56740355d64d92848e4c7a64192a2fc72eb6280013"
+  },
+  "limits": "document integrity only; no production trial or measured efficiency claim"
+}

@@ -1,0 +1,30 @@
+{
+  "kind": "proposed IDs only; no scene objects created",
+  "actual_scope": [
+    "B14.shield.root.1",
+    "B14.shield.inner.1"
+  ],
+  "proposed_parts": [
+    "B26.root.1",
+    "B26.inner.1",
+    "B26.inner.2",
+    "B26.inner.3"
+  ],
+  "proposed_feet": [
+    "B26.root.1.foot.1",
+    "B26.root.1.foot.2",
+    "B26.root.1.foot.3",
+    "B26.root.1.foot.4",
+    "B26.inner.1.foot.1",
+    "B26.inner.1.foot.2",
+    "B26.inner.1.foot.3",
+    "B26.inner.1.foot.4",
+    "B26.inner.2.foot.1",
+    "B26.inner.2.foot.2",
+    "B26.inner.3.foot.1",
+    "B26.inner.3.foot.2"
+  ],
+  "inputs": "data/inputs.json",
+  "source_and_interfaces": "data/candidate_proposal_v2.json",
+  "protected": "All original source/neighbor objects and all model files. Future22/1672/1935 protections remain."
+}

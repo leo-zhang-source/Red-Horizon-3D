@@ -1,0 +1,13 @@
+{
+  "task_id": "B35_TRACE_EVIDENCE_REPAIR",
+  "B_request_sha256": "57c74fec8bf88bdaeff27bbe37d25c580804fac00853bfbc72418b65c83f7a2d",
+  "registration_sha256": "c56052fa91bfe5413f8e0108eb5828cec6102963fe7eef95234d8bb72c1d13a1",
+  "scope_review": "accepted_single_evidence_serialization_repair_no_model",
+  "findings": [
+    "Reviewed full B33 implementation previously and full B35 instrumentation diff now; changes confined to describe/edge metadata handling, limitations summary and corrected stdout wording.",
+    "Missing/empty/unsupported geometry recorded with null spatial comparison and explicit lack of ancestry proof; mathematical lines/network/selection/threshold body unchanged.",
+    "Same exact expected failed root assertion and stop; old B33 marker stays, new exclusive marker limits one run.",
+    "Combined numeric diagnostic limit2; production/model budget0 and alternative compiler execution unapproved.",
+    "Successful evidence output is not geometric repair or visual acceptance; C independent audit and A future model qualification still required."
+  ]
+}

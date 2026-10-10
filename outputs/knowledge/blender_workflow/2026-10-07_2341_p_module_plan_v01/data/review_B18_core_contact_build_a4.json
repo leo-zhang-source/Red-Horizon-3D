@@ -1,0 +1,27 @@
+{
+  "task_id": "B18_core_contact_build_a4",
+  "registration_sha256": "6d69f4efe7370df270828b14a84db2bb1aacd79036bfc8292adf10390b59e7c0",
+  "scope_review": "accepted_for_bounded_execution",
+  "module_ids": [
+    "B14.core.base.05",
+    "B14.core.base.06",
+    "B14.core.pressure.05",
+    "B14.core.pressure.06",
+    "B14.core.basin.05",
+    "B14.core.basin.06",
+    "B14.core.emitter.05",
+    "B14.core.emitter.06",
+    "B14.core.brace.0",
+    "B14.core.brace.inset.0"
+  ],
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18",
+  "findings": [
+    "P read exact complete a3_final to a4 diff and B fixed failure report. Retains prior helper/base; narrows only owned carrier edge, clips new outer shoes radially, slopes owned brace outer contact and matching shoe within original footprint.",
+    "No acceptance thresholds changed; observed false bottom classification from incorrectly oriented fragments is a failure to be eliminated, not excluded in checking.",
+    "Final third correction of this method. Freeze results and stop repeated adjustments if actual hard or visual checks fail. No whole-core or assembly authority.",
+    "B must independently reopen and retest all downward bearing faces, three real contact patches using new sloped geometry, preserved scope and actual same-camera appearance."
+  ],
+  "guard_preflight": "passed",
+  "registered_at": "2026-10-08T08:19:13.825378+00:00",
+  "model_execution": "by B only, not executed by P"
+}

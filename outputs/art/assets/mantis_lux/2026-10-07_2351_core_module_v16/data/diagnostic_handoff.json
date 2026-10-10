@@ -1,0 +1,88 @@
+{
+  "status": "fixed_read_only_diagnostic_package_not_accepted_model",
+  "B_thread": "01a11a48-c47c-7eb3-8021-e089b2447a10",
+  "P_thread": "01a11a3c-0039-74d2-bbd6-3ea560c215ce",
+  "C_thread": "01a119ef-aef0-74e0-8cdd-26096f530faa",
+  "planning_contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/data/plan_release.json",
+    "sha256": "2c03f716255f221db9eb3017105012beaeb1287c03e0f9c3f1e7c504f72e38ab"
+  },
+  "fixed_candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+    "sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+    "status": "candidate_not_accepted"
+  },
+  "source_refs_unchanged": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+      "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+      "sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+      "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/data/plan_release.json",
+      "sha256": "2c03f716255f221db9eb3017105012beaeb1287c03e0f9c3f1e7c504f72e38ab"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+      "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+      "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+      "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+      "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+    }
+  ],
+  "files": {
+    "reports/DIAGNOSIS.md": "e2c4aae6ac2535f60aacfed41ab817983a97394ee6c7fdcbbe3ae1fb9f2d7ae0",
+    "reports/PLAN.md": "6e3c254e2d5ba991b222d67d5fb1638ef2317c547d1136c061990adc06529852",
+    "reports/SPEC.md": "a6a13375082c1be5d96bbe45968a97d6e6ff2cb917d88bd7bbe583bbe014e3e2",
+    "data/inputs.json": "d2624432275bd7a4ad2076f35dfc68e6b4f1f6d5c32c6cc34df94cc1cf27cd21",
+    "data/inspect_registration.json": "35bc13dd30d27652393644102ec2dd1be63ad74e6682dfe3ba5a939463815a07",
+    "data/inspection_r3.json": "04f4f6a8f41cbc1c61e93aec4debaab01034b5824687ea87fc2a2ce754fc9679",
+    "data/interfaces_diagnostic.json": "416f745f5ad55a8d2830dcbf09095a3b654cc551dc8824a5862f880444572e7c",
+    "data/interfaces_supplement_r3.json": "ba720b2deace53edb7a74fab77ba984788d3b6ebe547a9dc782fe0ca02ae88c1",
+    "data/render_metrics.json": "ea0180d8f15d06e41fe97a84d9e8c0423c566b35d3c5dffe58417e284b327895",
+    "data/render_registration.json": "18309ffdd6a2c49a00bc6662e1a0ea8a3bcd832d8afb370760f0695efad0d448",
+    "data/scene_manifest.json": "b575af3139b8c782deb4d12abb8c887be7dab49159c9dbef8e0d684d615e3448",
+    "data/state.json": "fe6f722d8b4a54754609c251971ea4ee9a8adb4843b0b440f1a7254bab99664e",
+    "data/supplement_registration.json": "0558ce693dc3a34c645d6e0a94ed626874e8eee48a2a2c945fb2e422aeb23f78",
+    "scripts/freeze_diagnostic.py": "b3b908433a4a400f4adcb6ab955c230198ea323c9eb2c9fdce9f54468370d961",
+    "scripts/inspect_core.py": "0585681b4bc4bbdfcfeb748296fd67910f01b6e4ff2977ac6f30747766463b97",
+    "scripts/inspect_core_interfaces.py": "3f7a84f9e0962ed57ca41ccf79e41299b7761486ef0fc432205ba1d7483e8b2b",
+    "scripts/prepare_records.py": "04b0d6364af7282ec2619e8f56f7a6c1c4139e4f4c0382568321a6e8dc49d00e",
+    "scripts/prepare_render_registration.py": "62a5933e0edbb12db8dbcb35e8c6a41af6bc64ed000da3ca8f8b459506275273",
+    "scripts/render_core_readonly.py": "e4e3eebf2f06c880666a57663ff488e80e7fab81f73323e337a84c28beca7cdc",
+    "scripts/summarize_diagnosis.py": "79001250e22a0721b731016f77b6fb77a22c1605b682719d6078866796919add",
+    "renders/preview/core_low.png": "37b78e3c7396fdc0c75253476f586bd654f587be8e8a1e40e2f6c46e7dda22ca",
+    "renders/preview/core_side.png": "29c33d9103b161e348f93a112462ee41184cf9b25e86f4d4f7bfced6f6183048",
+    "renders/preview/core_top.png": "e4bdd6a323e6f51ab07042e8d63009b417b02f75682c232c96dc5d00dfed9f04",
+    "renders/preview/core_under_support.png": "542e100f8d96f46883bc365a2a73e4252f951f8548731e018c9d3c8bf6d572dc",
+    "renders/preview/overall.png": "8e1faabc49a83fb1bde193c16f35ee51fae7a0c9c8ee4362e6ce84066063f5d8",
+    "logs/01_prepare_records.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/02_prepare_render.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/03_syntax.log": "988a212a6afdecc340140e76a94b9fc4829c7648d9930646660872fdfdb1aadd",
+    "logs/04_inspect_r3.log": "a0e9e6aa9d4a25e76f7277bffca548f2312906aee3afd801246fcb639d0fdd38",
+    "logs/05_interface_summary.log": "c735e672786bf9ca773128420185e1898208aaf4d65407e57763e706161b6ff1",
+    "logs/06_render_r3.log": "a21b9b7a6c34e84d8ff1cb4b41ac4e07f900a58a9bb881422f42a1cafbc110ca",
+    "logs/07_interfaces_supplement.log": "d2f2adf4e6c12212cb38bd98007d6a8c5636cbe96786a23770a9de98f9dd06d0"
+  },
+  "model_writes": false,
+  "historical_visual_repair_count": 3,
+  "C_status": "pending",
+  "next_owner": "P dispatch and C independent fixed-source review"
+}

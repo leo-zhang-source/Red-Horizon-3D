@@ -1,0 +1,67 @@
+{
+ "failures": [],
+ "matches": [
+  {
+   "dashes": 0,
+   "enemy_hp": 0,
+   "hits_taken": 0,
+   "idle": false,
+   "result_count": 1,
+   "shots": 606,
+   "shots_hit": 600,
+   "state": "胜利",
+   "time": 50.47,
+   "walls": 13
+  },
+  {
+   "dashes": 0,
+   "enemy_hp": 0,
+   "hits_taken": 0,
+   "idle": false,
+   "result_count": 1,
+   "shots": 606,
+   "shots_hit": 600,
+   "state": "胜利",
+   "time": 50.47,
+   "walls": 13
+  },
+  {
+   "dashes": 0,
+   "enemy_hp": 0,
+   "hits_taken": 0,
+   "idle": false,
+   "result_count": 1,
+   "shots": 606,
+   "shots_hit": 600,
+   "state": "胜利",
+   "time": 50.47,
+   "walls": 13
+  },
+  {
+   "dashes": 0,
+   "enemy_hp": 191,
+   "hits_taken": 5,
+   "idle": true,
+   "result_count": 1,
+   "shots": 412,
+   "shots_hit": 409,
+   "state": "失败",
+   "time": 34.35,
+   "walls": 9
+  }
+ ],
+ "results": {
+  "A5 an idle player loses: no fixed safe spot": {
+   "detail": "{ \"idle\": true, \"state\": \"失败\", \"time\": 34.35, \"hits_taken\": 5, \"dashes\": 0, \"walls\": 9, \"shots\": 412, \"shots_hit\": 409, \"enemy_hp\": 191, \"result_count\": 1 }",
+   "ok": true
+  },
+  "A5/M4 bot wins without dashing": {
+   "detail": "{ \"idle\": false, \"state\": \"胜利\", \"time\": 50.47, \"hits_taken\": 0, \"dashes\": 0, \"walls\": 13, \"shots\": 606, \"shots_hit\": 600, \"enemy_hp\": 0, \"result_count\": 1 }",
+   "ok": true
+  },
+  "bot match times (s)": {
+   "detail": "[50.47, 50.47, 50.47]",
+   "ok": true
+  }
+ }
+}

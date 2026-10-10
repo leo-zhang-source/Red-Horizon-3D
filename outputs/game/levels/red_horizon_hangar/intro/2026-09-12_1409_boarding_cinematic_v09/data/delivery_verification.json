@@ -1,0 +1,50 @@
+{
+  "checks": 125,
+  "unchanged_service_functions": [
+    "configure",
+    "begin",
+    "_phase",
+    "_meshes",
+    "_source_name",
+    "_disable_old_body",
+    "_mesh_body",
+    "_prepare_cable",
+    "_sample",
+    "_update_cable",
+    "_prepare_chocks",
+    "_prepare_engines",
+    "_prepare_robot",
+    "_prepare_arm_collisions",
+    "_update_arm_collisions",
+    "_prepare_hydraulic_pins",
+    "_set_world_bone",
+    "_update_support_bones",
+    "_update_robot",
+    "_apply"
+  ],
+  "protected_inputs": 8,
+  "changed": [
+    "AGENTS.md",
+    "README.md",
+    "docs/PROJECT_BOUNDARIES.md",
+    "docs/HANGAR_INTRO_PROGRESS.md",
+    "docs/run_registry.json",
+    "godot_project/\u573a\u666f/\u673a\u5e93\u5f00\u573a3D/hangar_intro_3d.gd",
+    "godot_project/\u573a\u666f/\u673a\u5e93\u5f00\u573a3D/preflight_3d.gd",
+    "godot_project/\u573a\u666f/\u673a\u5e93\u5f00\u573a3D/README.md"
+  ],
+  "video": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "width": 1280,
+        "height": 720,
+        "nb_frames": "375"
+      }
+    ],
+    "format": {
+      "duration": "12.500000"
+    }
+  }
+}

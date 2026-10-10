@@ -1,0 +1,32 @@
+{
+  "checks": {
+    "saved_full_diff_exact": true,
+    "four_bounded_diff_hunks": true,
+    "all_changes_are_evidence_or_wording": true,
+    "B33_marker_and_failure_preserved": true,
+    "B35_exclusive_marker_and_expected_stop": true,
+    "no_candidate_in_B35_handoff": true,
+    "trace_assertion_unchanged": true
+  },
+  "passed": true,
+  "diff_sha256": "06aa0c465ddeb047a7a61fff59268fb792b9af120494a6767f03b42599a749e9",
+  "hunk_count": 4,
+  "old_marker": {
+    "diagnostic_execution_budget": 1,
+    "model_budget": 0,
+    "argv": [
+      "outputs/art/assets/mantis_lux/2026-10-08_1723_shield_domain_diagnosis_v33/scripts/trace_failed_node.py"
+    ],
+    "status": "started",
+    "script_sha256": "d9c7b8cc1cefbac9922da05c370dabb659de66278fbf8725a819af274fdae290"
+  },
+  "new_marker": {
+    "diagnostic_execution_budget": 1,
+    "model_budget": 0,
+    "argv": [
+      "outputs/art/assets/mantis_lux/2026-10-08_1733_trace_evidence_repair_v35/scripts/trace_failed_node.py"
+    ],
+    "status": "started",
+    "script_sha256": "dba894b0265182d0ea44484ad560ff99d292fd916aa024b1715a6ef001e1a585"
+  }
+}

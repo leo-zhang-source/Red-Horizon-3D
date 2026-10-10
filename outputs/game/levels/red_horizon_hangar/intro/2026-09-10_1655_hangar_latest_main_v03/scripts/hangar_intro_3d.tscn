@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://场景/机库开场3D/hangar_intro_3d.gd" id="1"]
+[ext_resource type="PackedScene" path="res://场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay.glb" id="2"]
+
+[ext_resource type="PackedScene" path="res://场景/机库开场3D/ground_player_3d.tscn" id="3"]
+
+[node name="HangarIntro3D" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Model" parent="." instance=ExtResource("2")]
+
+[node name="InspectionCamera" type="Camera3D" parent="."]
+current = false
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+
+[node name="InspectionLights" type="Node3D" parent="."]
+
+[node name="InspectionUI" type="CanvasLayer" parent="."]
+
+[node name="GroundPlayer" parent="." instance=ExtResource("3")]

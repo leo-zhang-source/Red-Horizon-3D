@@ -1,0 +1,21 @@
+{
+  "title": "A主炮只读姿态设置复核：不消耗修模次数",
+  "status": "completed",
+  "version": "v23",
+  "source_runs": [
+    "2026-10-08_1928_c_mount_motion_actual_diagnosis_v01",
+    "2026-10-08_1935_main_pose_validation_plan_v23",
+    "2026-10-08_1934_main_motion_correction3_scope_v22"
+  ],
+  "primary_outputs": [
+    "reports/DECISION.md",
+    "data/inputs.json",
+    "data/state.json"
+  ],
+  "tags": [
+    "blender_workflow",
+    "mantis_lux",
+    "readonly_pose_validation",
+    "no_model_budget"
+  ]
+}

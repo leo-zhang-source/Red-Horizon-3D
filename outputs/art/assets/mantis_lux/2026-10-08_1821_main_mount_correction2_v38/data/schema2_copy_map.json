@@ -1,0 +1,25 @@
+{
+  "scripts": [
+    "check_motion_actual",
+    "check_exact_source_coverage",
+    "check_interfaces",
+    "check_external_samples",
+    "continuous_envelope",
+    "containment_check",
+    "frame_source_exact",
+    "source_motion_conservative",
+    "check_entry_clearance"
+  ],
+  "outputs": [
+    "motion_internal_actual",
+    "exact_source_coverage",
+    "interfaces_actual",
+    "full_context_preflight",
+    "continuous_envelope",
+    "containment_check",
+    "frame_source_exact",
+    "source_motion_conservative",
+    "entry_clearance_actual"
+  ],
+  "supervisor": "run_actual_checks_schema2.py"
+}

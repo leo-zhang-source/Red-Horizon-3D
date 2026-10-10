@@ -1,0 +1,273 @@
+{
+  "policy": "one heavy render; at most two lightweight inspect jobs; code/method work concurrent",
+  "jobs": [
+    {
+      "task": "B15_WEAPONS_INSPECT_R3",
+      "state": "completed_released"
+    },
+    {
+      "task": "B15_WEAPONS_RENDER_R3",
+      "state": "completed_released"
+    },
+    {
+      "task": "B16_core_inspect_r3",
+      "state": "completed_released"
+    },
+    {
+      "task": "B16_core_render_r3_readonly",
+      "state": "completed_released"
+    },
+    {
+      "task": "B16_core_interfaces_r3",
+      "state": "completed_released"
+    },
+    {
+      "task": "P01_B_SURFACE_INSPECT_R3",
+      "state": "completed_released"
+    },
+    {
+      "task": "P01_B_SURFACE_RENDER_R3",
+      "state": "completed_released"
+    },
+    {
+      "task": "B18_core_contact_build_a1_api_fix",
+      "state": "completed_saved_pending_check"
+    },
+    {
+      "task": "B18_core_contact_check_a1",
+      "state": "guard_rejected_old_hash_preserved_superseded_by_extended_check"
+    },
+    {
+      "task": "B18_core_contact_render_a1",
+      "state": "completed_released_failed_candidate_diagnostic"
+    },
+    {
+      "task": "B19_RENDER_A0",
+      "state": "completed_released"
+    },
+    {
+      "task": "B20_CHECK_SAMPLE_A2",
+      "state": "completed_failed"
+    },
+    {
+      "task": "B18_core_contact_render_a3",
+      "state": "completed_released_failed_candidate_diagnostic"
+    },
+    {
+      "task": "B20_CHECK_SAMPLE_A4",
+      "state": "completed_failed"
+    },
+    {
+      "task": "B20_RENDER_SAMPLE_A4",
+      "state": "completed_released_failed_candidate_diagnostic"
+    },
+    {
+      "task": "B21_MODULE_L0",
+      "state": "completed_saved_l0"
+    },
+    {
+      "task": "B18_core_contact_render_a4",
+      "state": "completed_released_failed_candidate_final_correction"
+    },
+    {
+      "task": "B21_CHECK_L0",
+      "state": "completed_18_author_checks_pass"
+    },
+    {
+      "task": "B21_CHECK_YAW_L0",
+      "state": "B_reported_pass"
+    },
+    {
+      "task": "B21_RENDER_L0",
+      "state": "completed_released"
+    },
+    {
+      "task": "B25_BUILD_CARRIER_T0",
+      "state": "completed_saved_initial"
+    },
+    {
+      "task": "B25_CHECK_CARRIER_T0",
+      "state": "completed_14_author_checks_pass"
+    },
+    {
+      "task": "B25_RENDER_CARRIER_T0",
+      "state": "completed_released_four_views"
+    },
+    {
+      "task": "C25_INSPECT_CARRIER_T0",
+      "state": "completed_readonly_C12_pass_scoped"
+    },
+    {
+      "task": "B24_BUILD_CORRECTION1",
+      "state": "completed_saved_candidate_no_checkpass"
+    },
+    {
+      "task": "B24_CHECK_CORRECTION1_V2",
+      "state": "registered_wait_B_actual_result"
+    },
+    {
+      "task": "B28_INSPECT_BASE05_CAUSE",
+      "state": "completed_fixed_actual_diagnosis"
+    },
+    {
+      "task": "B24_RENDER_CORRECTION1",
+      "state": "completed_seven_diagnostic_views_released_visual_rejected_by_B_and_P"
+    },
+    {
+      "task": "B30_BUILD_FINAL",
+      "state": "failed_no_candidate_final_model_budget_exhausted"
+    },
+    {
+      "task": "B32_BUILD_CORE_OUTER_INITIAL",
+      "state": "completed_scoped_C_technical_and_A_blockout_accepted"
+    },
+    {
+      "task": "B31_FULL_CONTEXT_PROBE",
+      "state": "completed_actual_extraction_failed_numeric_layout"
+    },
+    {
+      "task": "B32_RENDER_CORE_OUTER_INITIAL",
+      "state": "B_reported_actual_exit0_five_views_completed_released"
+    },
+    {
+      "task": "C32_INSPECT_CORE_OUTER_INITIAL",
+      "state": "completed_actual_independent_scoped_pass"
+    },
+    {
+      "task": "B33_TRACE_FAILED_NODE",
+      "state": "failed_evidence_serialization_no_model"
+    },
+    {
+      "task": "B35_TRACE_EVIDENCE_REPAIR",
+      "state": "completed_frozen_trace_C_review_complete_no_model"
+    },
+    {
+      "task": "B36_INSPECT_SECTOR06",
+      "state": "registered_dispatched_readonly_actual_extraction"
+    },
+    {
+      "task": "B37_FULL_DOMAIN_NUMERIC_ONCE",
+      "state": "completed_failed_root_domain_no_retry_released"
+    },
+    {
+      "task": "B42_READONLY_LOCAL_POSE",
+      "state": "B_actual_exit0_117poses_slot_released_pending_C"
+    },
+    {
+      "task": "B41_FINITE_NUMERIC_ONCE",
+      "state": "registered_authorized_one_numeric"
+    },
+    {
+      "task": "B41_FINITE_NUMERIC_ONCE",
+      "state": "actual_exit1_first_bridge_target_uncovered_no_retry_slot_released"
+    },
+    {
+      "task": "C_P23_B42_PROTECTION_SUPPLEMENT",
+      "state": "completed_C_scoped_pass_released"
+    },
+    {
+      "task": "B43_FRONT_PHYSICAL_CHECKS_R3",
+      "state": "registered_authorized_front3_only"
+    },
+    {
+      "task": "B43_FRONT_PHYSICAL_CHECKS_R3",
+      "state": "B_front3_exit0_fixed_packet_pending_C"
+    },
+    {
+      "task": "B47_E0_PROVENANCE_CAPTURE",
+      "state": "registered_one60s_readonly_capture"
+    },
+    {
+      "task": "B47_E0_PROVENANCE_CAPTURE",
+      "state": "actual_exit0_metadata_only_slot_released_pending_C",
+      "seconds": 5.370049500023015,
+      "peak_RSS_bytes": 389349376
+    },
+    {
+      "task": "B50_READONLY_DIAGNOSTIC_RENDER",
+      "state": "registered_authorized_single_preview"
+    },
+    {
+      "task": "B50_READONLY_DIAGNOSTIC_RENDER",
+      "state": "actual_exit0_3views_protection_unchanged_pending_visual_C_A",
+      "seconds": 20.186352666991297,
+      "sampled_peak_RSS_bytes": 1887272960
+    },
+    {
+      "task": "B49_JSON_NEUTRAL_PREFLIGHT_R2",
+      "state": "registered_authorized_single_neutral_preflight"
+    },
+    {
+      "task": "B49_JSON_NEUTRAL_PREFLIGHT_R2",
+      "state": "actual_exit0_author_neutral26mesh_pass_pending_C",
+      "seconds": 12.742854040989187,
+      "peak_RSS_bytes": 269910016
+    },
+    {
+      "task": "C_P30_B49_NEUTRAL_PREFLIGHT_INDEPENDENT_REVIEW",
+      "state": "C_R2_registered_one_pure_JSON_independent_run",
+      "registration": "outputs/knowledge/blender_workflow/2026-10-08_2122_main_neutral_preflight_plan_v30/data/C_R2_execution_registration.json"
+    },
+    {
+      "task": "C_P30_B49_NEUTRAL_PREFLIGHT_INDEPENDENT_REVIEW",
+      "state": "actual_exit0_independent26mesh_pass_fixed_report_pending_slot_released",
+      "seconds": 3.0313596670000003,
+      "peak_RSS_bytes": 184795136
+    },
+    {
+      "task": "P29_BRIDGE_COHERENT_NUMERIC",
+      "state": "R2_registered_one_numeric_authorized",
+      "registration": "outputs/knowledge/blender_workflow/2026-10-08_2118_bridge_coherent_numeric_plan_v29/data/R2_execution_registration.json"
+    },
+    {
+      "task": "P29_BRIDGE_COHERENT_NUMERIC",
+      "state": "R2_actual_exit1_evidence_size_resource_stop_slot_released_no_retry",
+      "seconds": 18.859170583,
+      "peak_RSS_bytes": 92946432
+    },
+    {
+      "task": "P38_B57_INITIAL",
+      "state": "registered_initial_payload_once",
+      "hard_stop_at": "2026-10-09T01:53:48-07:00"
+    },
+    {
+      "task": "P38_B57_INITIAL",
+      "state": "failed_top_classification_no_payload_slot_released",
+      "seconds": 0.275750709
+    },
+    {
+      "task": "P38_B57_RENDER",
+      "state": "released_early_images",
+      "candidate_sha256": "5d8cf2eb4ac3872e927a6e2437762a8efe3032258555d078fde61650aeda34a0"
+    },
+    {
+      "task": "P38_B57_RENDER",
+      "state": "completed_3images_released",
+      "seconds": 8.530582125
+    },
+    {
+      "task": "P38_C_REOPEN_CARRIER06",
+      "state": "completed_source_and_protection_pass_released",
+      "seconds": 2.77
+    },
+    {
+      "task": "P38_B58_ASSEMBLY",
+      "state": "released"
+    },
+    {
+      "task": "P38_CARRIER06_BOUNDED_TRIAL",
+      "state": "stopped_C_structural_failure_no_processes",
+      "initial_used": 1,
+      "correction_used": 1,
+      "stop_at": "2026-10-09T08:20:11.063723+00:00"
+    }
+  ],
+  "observed_execution_constraint": "project_journal.py holds journal.lock across subprocess.run; independent B planning/coding runs overlap, actual wrapped Blender commands serialize through this existing logger; no claim of simultaneous Blender processes",
+  "active_model_commands": [],
+  "pending_technical_registration": [],
+  "updated_at": "2026-10-09T08:07:33.952513+00:00",
+  "heavy_slot": null,
+  "heavy_numeric_slot": null,
+  "pending_B38_registration": false,
+  "heavy_numeric": null
+}

@@ -1,0 +1,112 @@
+{
+  "method": "independent all-pair AABBs then Decimal80 exact-float triangle intersections; shared topology not exempted until intersection proven confined to shared points/edge",
+  "rows": [
+    {
+      "object": "B14.laser.fitted_plinth",
+      "triangles": 472,
+      "aabb_pairs": 5519,
+      "legal_shared_boundary": 3236,
+      "disjoint": 2283,
+      "illegal": []
+    },
+    {
+      "object": "B14.laser.foundation",
+      "triangles": 512,
+      "aabb_pairs": 5368,
+      "legal_shared_boundary": 3072,
+      "disjoint": 2296,
+      "illegal": []
+    },
+    {
+      "object": "B14.laser.bearing",
+      "triangles": 768,
+      "aabb_pairs": 7252,
+      "legal_shared_boundary": 4608,
+      "disjoint": 2644,
+      "illegal": []
+    },
+    {
+      "object": "B14.laser.bearing_inlay",
+      "triangles": 512,
+      "aabb_pairs": 3864,
+      "legal_shared_boundary": 3072,
+      "disjoint": 792,
+      "illegal": []
+    },
+    {
+      "object": "B14.laser.yoke.-1",
+      "triangles": 32,
+      "aabb_pairs": 238,
+      "legal_shared_boundary": 178,
+      "disjoint": 60,
+      "illegal": []
+    },
+    {
+      "object": "B14.laser.yoke.1",
+      "triangles": 32,
+      "aabb_pairs": 238,
+      "legal_shared_boundary": 178,
+      "disjoint": 60,
+      "illegal": []
+    },
+    {
+      "object": "B14.laser.yoke_trim.-1",
+      "triangles": 512,
+      "aabb_pairs": 4672,
+      "legal_shared_boundary": 3072,
+      "disjoint": 1600,
+      "illegal": []
+    },
+    {
+      "object": "B14.laser.yoke_trim.1",
+      "triangles": 512,
+      "aabb_pairs": 4672,
+      "legal_shared_boundary": 3072,
+      "disjoint": 1600,
+      "illegal": []
+    },
+    {
+      "object": "B14.laser.trunnion.-1",
+      "triangles": 512,
+      "aabb_pairs": 5844,
+      "legal_shared_boundary": 3072,
+      "disjoint": 2772,
+      "illegal": []
+    },
+    {
+      "object": "B14.laser.trunnion.1",
+      "triangles": 512,
+      "aabb_pairs": 5846,
+      "legal_shared_boundary": 3072,
+      "disjoint": 2774,
+      "illegal": []
+    },
+    {
+      "object": "B14.laser.axle_cap.-1",
+      "triangles": 512,
+      "aabb_pairs": 6388,
+      "legal_shared_boundary": 3072,
+      "disjoint": 3316,
+      "illegal": []
+    },
+    {
+      "object": "B14.laser.axle_cap.1",
+      "triangles": 512,
+      "aabb_pairs": 6388,
+      "legal_shared_boundary": 3072,
+      "disjoint": 3316,
+      "illegal": []
+    },
+    {
+      "object": "B21.laser.support.yaw_bridge",
+      "triangles": 252,
+      "aabb_pairs": 2830,
+      "legal_shared_boundary": 1870,
+      "disjoint": 960,
+      "illegal": []
+    }
+  ],
+  "failed_objects": 0,
+  "all13_checked": true,
+  "seconds": 1.9841399589786306
+}

@@ -1,0 +1,174 @@
+{
+  "AST": {
+    "exact_preflight.py": 2999,
+    "independent_audit.py": 836,
+    "prepare_registration.py": 1136,
+    "run_neutral_supervised.py": 932,
+    "test_synthetic.py": 999,
+    "worker_neutral.py": 1310
+  },
+  "schema_counts_only": [
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.axle_cap.-1",
+      "vertices": 256,
+      "triangles": 512
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.axle_cap.1",
+      "vertices": 256,
+      "triangles": 512
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.bearing",
+      "vertices": 384,
+      "triangles": 768
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.bearing_inlay",
+      "vertices": 256,
+      "triangles": 512
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.dorsal_cap",
+      "vertices": 24,
+      "triangles": 44
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.fitted_plinth",
+      "vertices": 238,
+      "triangles": 472
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.focus_bezel",
+      "vertices": 32,
+      "triangles": 64
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.focus_outer",
+      "vertices": 32,
+      "triangles": 64
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.focus_red",
+      "vertices": 32,
+      "triangles": 64
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.foundation",
+      "vertices": 256,
+      "triangles": 512
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.inner_optic",
+      "vertices": 32,
+      "triangles": 64
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.muzzle_armor",
+      "vertices": 32,
+      "triangles": 64
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.optical_hull",
+      "vertices": 32,
+      "triangles": 60
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.rear_collar",
+      "vertices": 32,
+      "triangles": 64
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.recessed_lens",
+      "vertices": 16,
+      "triangles": 28
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.trunnion.-1",
+      "vertices": 256,
+      "triangles": 512
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.trunnion.1",
+      "vertices": 256,
+      "triangles": 512
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.yoke.-1",
+      "vertices": 18,
+      "triangles": 32
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.yoke.1",
+      "vertices": 18,
+      "triangles": 32
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.yoke_trim.-1",
+      "vertices": 256,
+      "triangles": 512
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.yoke_trim.1",
+      "vertices": 256,
+      "triangles": 512
+    },
+    {
+      "dataset": "candidate",
+      "object": "B21.laser.support.yaw_bridge",
+      "vertices": 128,
+      "triangles": 252
+    },
+    {
+      "dataset": "reference_original_world",
+      "object": "B14.laser.trunnion.-1",
+      "vertices": 256,
+      "triangles": 512
+    },
+    {
+      "dataset": "reference_original_world",
+      "object": "B14.laser.trunnion.1",
+      "vertices": 256,
+      "triangles": 512
+    },
+    {
+      "dataset": "reference_original_world",
+      "object": "B14.laser.yoke_trim.-1",
+      "vertices": 256,
+      "triangles": 512
+    },
+    {
+      "dataset": "reference_original_world",
+      "object": "B14.laser.yoke_trim.1",
+      "vertices": 256,
+      "triangles": 512
+    }
+  ],
+  "input_triangle_count": 8216,
+  "production_geometry_runs": 0,
+  "Blender_runs": 0,
+  "planned_order": "coordinate references sorted;22candidate sorted;4reference sorted",
+  "bounded_output": "64MiB total worker JSON,16MiB each",
+  "pair_classes": "All i<j within each of26meshes; no cross-object pairs; AABB strict separated or exact narrow, common edge/vertex/disjoint/first unknown"
+}

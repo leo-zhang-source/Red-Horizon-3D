@@ -1,0 +1,260 @@
+{
+  "checks": {
+    "frozen_scene_counts": true,
+    "nine_original_body_meshes_one_rigid_shift": true,
+    "same_neutral_body_height": true,
+    "three_mount_identity_stated_and_source_frozen": true,
+    "actual_B24_full_facet_same_basis": true,
+    "B24_fixed_stack_separately_disclosed": true,
+    "47_cells_exact_9216_footprint": true,
+    "each_cell_real_source_and_bottom_8mm": true,
+    "same_plinth_vertical_definition_below_limit": true,
+    "full_foundation_actual_source_footprint": true
+  },
+  "passed": true,
+  "body": {
+    "B14.laser.optical_hull": {
+      "vertices": 32,
+      "triangles": 60,
+      "max_z_old": 171.5,
+      "max_z_new": 171.5,
+      "distinct_delta": [
+        [
+          0.0,
+          -8.0,
+          0.0
+        ]
+      ],
+      "triangles_exact": true
+    },
+    "B14.laser.rear_collar": {
+      "vertices": 32,
+      "triangles": 64,
+      "max_z_old": 170.0,
+      "max_z_new": 170.0,
+      "distinct_delta": [
+        [
+          0.0,
+          -8.0,
+          0.0
+        ]
+      ],
+      "triangles_exact": true
+    },
+    "B14.laser.muzzle_armor": {
+      "vertices": 32,
+      "triangles": 64,
+      "max_z_old": 170.5,
+      "max_z_new": 170.5,
+      "distinct_delta": [
+        [
+          0.0,
+          -8.0,
+          0.0
+        ]
+      ],
+      "triangles_exact": true
+    },
+    "B14.laser.focus_bezel": {
+      "vertices": 32,
+      "triangles": 64,
+      "max_z_old": 164.5,
+      "max_z_new": 164.5,
+      "distinct_delta": [
+        [
+          0.0,
+          -8.0,
+          0.0
+        ]
+      ],
+      "triangles_exact": true
+    },
+    "B14.laser.focus_outer": {
+      "vertices": 32,
+      "triangles": 64,
+      "max_z_old": 158.5,
+      "max_z_new": 158.5,
+      "distinct_delta": [
+        [
+          0.0,
+          -8.0,
+          0.0
+        ]
+      ],
+      "triangles_exact": true
+    },
+    "B14.laser.focus_red": {
+      "vertices": 32,
+      "triangles": 64,
+      "max_z_old": 153.5,
+      "max_z_new": 153.5,
+      "distinct_delta": [
+        [
+          0.0,
+          -8.0,
+          0.0
+        ]
+      ],
+      "triangles_exact": true
+    },
+    "B14.laser.recessed_lens": {
+      "vertices": 16,
+      "triangles": 28,
+      "max_z_old": 148.0,
+      "max_z_new": 148.0,
+      "distinct_delta": [
+        [
+          0.0,
+          -8.0,
+          0.0
+        ]
+      ],
+      "triangles_exact": true
+    },
+    "B14.laser.inner_optic": {
+      "vertices": 32,
+      "triangles": 64,
+      "max_z_old": 143.0,
+      "max_z_new": 143.0,
+      "distinct_delta": [
+        [
+          0.0,
+          -8.0,
+          0.0
+        ]
+      ],
+      "triangles_exact": true
+    },
+    "B14.laser.dorsal_cap": {
+      "vertices": 24,
+      "triangles": 44,
+      "max_z_old": 182.5,
+      "max_z_new": 182.5,
+      "distinct_delta": [
+        [
+          0.0,
+          -8.0,
+          0.0
+        ]
+      ],
+      "triangles_exact": true
+    }
+  },
+  "mount_matrices": {
+    "laser.mount": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        -650.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        30.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "weapon.0.mount": [
+      [
+        1.5,
+        0.0,
+        0.0,
+        -633.0
+      ],
+      [
+        0.0,
+        1.5,
+        0.0,
+        -285.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.5,
+        173.76942443847656
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "weapon.1.mount": [
+      [
+        1.5,
+        0.0,
+        0.0,
+        633.0
+      ],
+      [
+        0.0,
+        1.5,
+        0.0,
+        -285.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.5,
+        173.7693328857422
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "B24_actual_facet_overlay": {
+    "upper_triangles": 2026,
+    "lower_triangles": 2026,
+    "overlap_pairs": 2026,
+    "common_area_m2": 6210.366370659795,
+    "thickness_range_m": [
+      1.7791671752929688,
+      22.14156723022461
+    ],
+    "foundation_top_vs_plinth_bottom_pairs": 696,
+    "B34_reported_stack_pairs": 669,
+    "combined_stack_max_m": 24.14156723022456,
+    "pair_count_limit": "C polygon-area>1e-9 intersection enumeration gives a different count from B custom clipping; the required whole-stack maximum independently matches."
+  },
+  "B34_seat": {
+    "cells": 47,
+    "footprint_area_m2": 9216.0,
+    "union_area_m2": 9216.000000000002,
+    "sum_cell_area_m2": 9216.000000000002,
+    "missing_area_m2": 6.308272900934145e-13,
+    "outside_area_m2": 0.0,
+    "off_selected_source": [],
+    "wrong_bottom_planes": [],
+    "higher_source_examples": [],
+    "actual_gap_range_m": [
+      0.00799999999988188,
+      10.508003737371794
+    ],
+    "thickness_range_m": [
+      0.491999999999976,
+      21.12379276045118
+    ]
+  },
+  "foundation_source_footprint": {
+    "area_m2": 4064.966843747539,
+    "missing_area_m2": 0.0
+  }
+}

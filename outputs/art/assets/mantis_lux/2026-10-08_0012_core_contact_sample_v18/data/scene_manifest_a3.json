@@ -1,0 +1,129 @@
+{
+  "task": "P01_CORE_CONTACT_SAMPLE",
+  "input": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+    "sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+    "status": "candidate_not_accepted"
+  },
+  "owned_collection": "B18_CORE_CONTACT_SAMPLE",
+  "changed_allowed": [
+    "B14.core.base.05",
+    "B14.core.base.06",
+    "B14.core.pressure.05",
+    "B14.core.pressure.06",
+    "B14.core.basin.05",
+    "B14.core.basin.06",
+    "B14.core.emitter.05",
+    "B14.core.emitter.06",
+    "B14.core.brace.0",
+    "B14.core.brace.inset.0"
+  ],
+  "new_ids": [
+    "B16.core.contact.carrier.05",
+    "B16.core.band_backing.05",
+    "B16.core.contact.carrier.06",
+    "B16.core.band_backing.06",
+    "B16.core.contact.outer.-1",
+    "B16.core.contact.outer.1"
+  ],
+  "reference_only": "all objects outside owned_collection; do not append these during assembly",
+  "contact_declarations": [
+    {
+      "object": "B14.core.base.05",
+      "kind": "base_underside",
+      "target": "complete_source_shell",
+      "selector": "all downward lower surface faces",
+      "gap_target": 0.005
+    },
+    {
+      "object": "B14.core.base.06",
+      "kind": "base_underside",
+      "target": "complete_source_shell",
+      "selector": "all downward lower surface faces",
+      "gap_target": 0.005
+    },
+    {
+      "object": "B16.core.contact.carrier.05",
+      "kind": "shoe_underside",
+      "target": "sample_bases",
+      "gap_target": 0.005
+    },
+    {
+      "object": "B16.core.contact.carrier.06",
+      "kind": "shoe_underside",
+      "target": "sample_bases",
+      "gap_target": 0.005
+    },
+    {
+      "object": "B16.core.contact.outer.-1",
+      "kind": "shoe_underside",
+      "target": "sample_bases",
+      "gap_target": 0.005
+    },
+    {
+      "object": "B16.core.contact.outer.1",
+      "kind": "shoe_underside",
+      "target": "sample_bases",
+      "gap_target": 0.005
+    },
+    {
+      "object": "B14.core.brace.0",
+      "kind": "brace_load_patches",
+      "patches": [
+        {
+          "name": "inner",
+          "z": 240.005,
+          "radius": [
+            113,
+            121
+          ],
+          "target": "B14.core.basin.05/06"
+        },
+        {
+          "name": "shoulder",
+          "z": 268.005,
+          "radius": [
+            124,
+            164
+          ],
+          "target": "B14.core.pressure.05/06"
+        },
+        {
+          "name": "outer",
+          "z": 232.005,
+          "local_y": [
+            185,
+            192
+          ],
+          "local_x_absolute": [
+            1.4,
+            11.5
+          ],
+          "target": "B16.core.contact.outer.-1/1"
+        }
+      ],
+      "free_spans": "all other underside faces, seam strip, and toe192..196 explicitly free; no global-contact claim"
+    }
+  ],
+  "emitter_interface_preserved": {
+    "radius": [
+      150,
+      165
+    ],
+    "z": [
+      243,
+      249
+    ]
+  },
+  "historical_visual_repairs": 3,
+  "new_method_attempt": 3,
+  "retention_only_unused_material_slots": {
+    "target": "B14.core.base.05",
+    "materials": [
+      "ext | Violet edge",
+      "ext | Ceramic violet",
+      "ext | Titanium"
+    ],
+    "no_faces_assigned": true
+  }
+}

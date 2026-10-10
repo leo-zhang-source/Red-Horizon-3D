@@ -1,0 +1,158 @@
+{
+  "status": "limited_independent_arithmetic_checks_passed",
+  "checks": [
+    {
+      "kind": "independent_coordinate_differences",
+      "object": "B14.laser.trunnion.-1",
+      "vertices": 256
+    },
+    {
+      "kind": "independent_coordinate_differences",
+      "object": "B14.laser.trunnion.1",
+      "vertices": 256
+    },
+    {
+      "kind": "independent_coordinate_differences",
+      "object": "B14.laser.yoke_trim.-1",
+      "vertices": 256
+    },
+    {
+      "kind": "independent_coordinate_differences",
+      "object": "B14.laser.yoke_trim.1",
+      "vertices": 256
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B14.laser.axle_cap.-1",
+      "dataset": "candidate"
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B14.laser.axle_cap.1",
+      "dataset": "candidate"
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B14.laser.bearing",
+      "dataset": "candidate"
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B14.laser.bearing_inlay",
+      "dataset": "candidate"
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B14.laser.dorsal_cap",
+      "dataset": "candidate"
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B14.laser.fitted_plinth",
+      "dataset": "candidate"
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B14.laser.focus_bezel",
+      "dataset": "candidate"
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B14.laser.focus_outer",
+      "dataset": "candidate"
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B14.laser.focus_red",
+      "dataset": "candidate"
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B14.laser.foundation",
+      "dataset": "candidate"
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B14.laser.inner_optic",
+      "dataset": "candidate"
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B14.laser.muzzle_armor",
+      "dataset": "candidate"
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B14.laser.optical_hull",
+      "dataset": "candidate"
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B14.laser.rear_collar",
+      "dataset": "candidate"
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B14.laser.recessed_lens",
+      "dataset": "candidate"
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B14.laser.trunnion.-1",
+      "dataset": "candidate"
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B14.laser.trunnion.1",
+      "dataset": "candidate"
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B14.laser.yoke.-1",
+      "dataset": "candidate"
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B14.laser.yoke.1",
+      "dataset": "candidate"
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B14.laser.yoke_trim.-1",
+      "dataset": "candidate"
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B14.laser.yoke_trim.1",
+      "dataset": "candidate"
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B21.laser.support.yaw_bridge",
+      "dataset": "candidate"
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B14.laser.trunnion.-1",
+      "dataset": "reference_original_world"
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B14.laser.trunnion.1",
+      "dataset": "reference_original_world"
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B14.laser.yoke_trim.-1",
+      "dataset": "reference_original_world"
+    },
+    {
+      "kind": "independent_edges_volume_and_coverage_ledger",
+      "object": "B14.laser.yoke_trim.1",
+      "dataset": "reference_original_world"
+    }
+  ],
+  "self_intersection_geometry_independently_recomputed": false,
+  "failure_witness_independently_recomputed": false,
+  "scope": "Coordinate differences and completed-mesh edges/oriented-volume/coverage ledger only; C must independently assess geometric solver and any first failure"
+}

@@ -1,0 +1,192 @@
+{
+  "scope": "frozen input arithmetic and static code reading only; compiler/builder not executed; no candidate or model review",
+  "handoff_sha256": "9ca5a508b2675bff832d3658e6f8b73638118ea7288eca29687722c9cabc49d2",
+  "files_checked": 35,
+  "inputs_checked": 20,
+  "hash_mismatches": [],
+  "compiled_mesh_exists": false,
+  "candidate_exists": false,
+  "failed_xy": [
+    572.4270629882812,
+    -155.94488525390625
+  ],
+  "xy_grid_m": 6.103515625e-05,
+  "lattice_coordinates": [
+    9378645.0,
+    -2555001.0
+  ],
+  "raw_triangles": {
+    "1096": {
+      "vertex_indices": [
+        2200,
+        2201,
+        2202
+      ],
+      "polygon_index": 552,
+      "vertices": [
+        [
+          445.5,
+          -131.25,
+          183.0
+        ],
+        [
+          677.1600341796875,
+          -172.20001220703125,
+          105.0
+        ],
+        [
+          813.9600219726562,
+          -326.0999755859375,
+          105.0
+        ]
+      ],
+      "plane": [
+        -0.3994673401788725,
+        -0.3550821329672224,
+        314.35817009773973
+      ],
+      "point_inside_or_on": true,
+      "point_distance_m": 0.0,
+      "point_to_edge_m": 2.223803680830201,
+      "source_height_at_failed_xy_m": 141.0654962806929
+    },
+    "1093": {
+      "vertex_indices": [
+        2192,
+        2194,
+        2195
+      ],
+      "polygon_index": 550,
+      "vertices": [
+        [
+          341.25,
+          -22.5,
+          183.0
+        ],
+        [
+          677.1600341796875,
+          -172.20001220703125,
+          105.0
+        ],
+        [
+          445.5,
+          -131.25,
+          183.0
+        ]
+      ],
+      "plane": [
+        -0.4053959126589382,
+        -0.3886209093764994,
+        312.59738473389143
+      ],
+      "point_inside_or_on": false,
+      "point_distance_m": 2.223803680830201,
+      "point_to_edge_m": 2.223803680830201,
+      "source_height_at_failed_xy_m": 141.14123622306855
+    }
+  },
+  "exact_common_raw_vertices": [
+    [
+      445.5,
+      -131.25,
+      183.0
+    ],
+    [
+      677.1600341796875,
+      -172.20001220703125,
+      105.0
+    ]
+  ],
+  "plane_height_difference_at_common_vertices_m": [
+    -2.842170943040401e-14,
+    -2.842170943040401e-14
+  ],
+  "plane_height_difference_at_common_midpoint_m": -2.842170943040401e-14,
+  "approved_root": {
+    "contains_failed_xy": false,
+    "independent_ray_contains_failed_xy": false,
+    "distance_to_contour_m": 5.0279961498985334e-05,
+    "nearest_contour_xy": [
+      572.4270426669369,
+      -155.94483926349972
+    ],
+    "independent_closest_contour_segment": {
+      "index": 3,
+      "start": [
+        588.5220300000001,
+        -148.8331
+      ],
+      "end": [
+        460.8822,
+        -205.2321
+      ],
+      "fraction": 0.1260969035532496,
+      "nearest": [
+        572.4270426669369,
+        -155.94483926349972
+      ],
+      "distance_m": 5.027996149786353e-05,
+      "oriented_cross_m2": 0.007016311170218614
+    },
+    "snapped_root_contains_failed_xy": false,
+    "snapped_root_boundary_distance_m": 2.3053839874724802e-05,
+    "all_original_piece_covers": [],
+    "all_individually_snapped_piece_covers": []
+  },
+  "pieces": {
+    "49": {
+      "source": {
+        "source_object": "hull.upper",
+        "triangle_index": 1096,
+        "polygon_index": 552,
+        "normal": [
+          -0.3523048629684177,
+          -0.3131599247676545,
+          -0.8819365878839143
+        ]
+      },
+      "point_inside_or_on": false,
+      "point_distance_m": 5.027996148835903e-05,
+      "snapped_piece_covers_point": false,
+      "source_height_at_failed_xy_m": 141.0654962806929,
+      "bottom_height_at_failed_xy_m": 141.3154962806929,
+      "source_height_change_from_contour_m": 8.212658315187582e-06
+    },
+    "48": {
+      "source": {
+        "source_object": "hull.upper",
+        "triangle_index": 1093,
+        "polygon_index": 550,
+        "normal": [
+          -0.3534720346481018,
+          -0.33884560562818034,
+          -0.8719181018124368
+        ]
+      },
+      "point_inside_or_on": false,
+      "point_distance_m": 2.2238036829686716,
+      "snapped_piece_covers_point": false,
+      "source_height_at_failed_xy_m": 141.14123622306855,
+      "bottom_height_at_failed_xy_m": 141.39123622306855,
+      "source_height_change_from_contour_m": 9.634643674871768e-06
+    }
+  },
+  "root_source_piece_count": 51,
+  "root_source_pieces_all_valid_positive_area": true,
+  "unique_source_plane_pair_matching_reported_spread": [
+    [
+      48,
+      49
+    ]
+  ],
+  "bridge_distance_m": 270.4524753112185,
+  "extrapolated_bottom_height_spread_m": 0.07573994237563397,
+  "spread_over_position_tolerance": 757.3994237563397,
+  "spread_over_contour_height_change": 9222.34183730363,
+  "static_compiler_selection_lines": {
+    "78": "cp=cell.representative_point();hits=list(stree.query(cp));covers=[i for i in hits if sgeoms[i].covers(cp)];si=max(covers,key=lambda i:field(sources[i]['plane'],(cp.x,cp.y))) if covers else int(stree.nearest(cp));ref=sources[si]",
+    "79": "if not covers:outside_by_cell+=cell.area",
+    "92": "for q in dense:nodes[q].append(si)",
+    "97": "world=(xy[0]*G,xy[1]*G);zz=[field(sources[i]['plane'],world) for i in set(indices)];spread=max(zz)-min(zz);maxheightspread=max(maxheightspread,spread);assert spread<=P['position_tolerance_m'],(part['id'],'height interface',world,spread)"
+  }
+}

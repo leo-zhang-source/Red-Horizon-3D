@@ -1,0 +1,2420 @@
+{
+ "aircraft_found": true,
+ "aircraft_global": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+ "aircraft_parent": "Red_Horizon_ARES07_v11_gameplay",
+ "controls": {
+  "CTRL_Aircraft_Canopy_Hinge": {
+   "children": 5,
+   "local": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 2.93, 0.77)]"
+  },
+  "CTRL_Aircraft_DorsalHatch_Hinge": {
+   "children": 9,
+   "local": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-0.705, 2.925, -1.55)]"
+  },
+  "CTRL_Aircraft_Nose_GearHinge": {
+   "children": 15,
+   "local": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 1.34, 4.1)]"
+  },
+  "CTRL_Aircraft_Nose_WheelSpin": {
+   "children": 2,
+   "local": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-0.18, 0.4, 4.3)]"
+  },
+  "CTRL_Aircraft_Nose_WheelSpin_001": {
+   "children": 2,
+   "local": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.18, 0.4, 4.3)]"
+  },
+  "CTRL_Aircraft_Port_GearHinge": {
+   "children": 15,
+   "local": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-2.15, 1.31, -2.9)]"
+  },
+  "CTRL_Aircraft_Port_WheelSpin": {
+   "children": 2,
+   "local": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-2.33, 0.4, -2.7)]"
+  },
+  "CTRL_Aircraft_Port_WheelSpin_001": {
+   "children": 2,
+   "local": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-1.97, 0.4, -2.7)]"
+  },
+  "CTRL_Aircraft_Root": {
+   "children": 283,
+   "local": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]"
+  },
+  "CTRL_Aircraft_Starboard_GearHinge": {
+   "children": 15,
+   "local": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (2.15, 1.31, -2.9)]"
+  },
+  "CTRL_Aircraft_Starboard_WheelSpin": {
+   "children": 2,
+   "local": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (1.97, 0.4, -2.7)]"
+  },
+  "CTRL_Aircraft_Starboard_WheelSpin_001": {
+   "children": 2,
+   "local": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (2.33, 0.4, -2.7)]"
+  }
+ },
+ "instantiate_ms": 4.721,
+ "key_parts": {
+  "Aircraft_CanopyArmoredFrame": {
+   "center": [
+    0.0,
+    2.67,
+    2.48
+   ],
+   "size": [
+    1.9,
+    0.52,
+    3.56
+   ]
+  },
+  "Aircraft_CanopyCenterSpine": {
+   "center": [
+    0.0,
+    3.153,
+    3.295
+   ],
+   "size": [
+    0.06,
+    1.008,
+    1.858
+   ]
+  },
+  "Aircraft_CanopyGlass": {
+   "center": [
+    0.0,
+    3.08,
+    2.5
+   ],
+   "size": [
+    1.73,
+    1.02,
+    3.42
+   ]
+  },
+  "Aircraft_CanopyRearHoop": {
+   "center": [
+    0.0,
+    3.324,
+    2.38
+   ],
+   "size": [
+    1.865,
+    0.688,
+    0.065
+   ]
+  },
+  "Aircraft_Canopy_AftSealFrame": {
+   "center": [
+    0.0,
+    3.215,
+    0.77
+   ],
+   "size": [
+    1.73,
+    0.59,
+    0.06
+   ]
+  },
+  "Aircraft_Canopy_RimGaskets": {
+   "center": [
+    0.0,
+    2.76,
+    2.5
+   ],
+   "size": [
+    1.765,
+    0.426,
+    3.456
+   ]
+  },
+  "Aircraft_Canopy_SpineSeal": {
+   "center": [
+    0.0,
+    3.127,
+    3.295
+   ],
+   "size": [
+    0.037,
+    0.988,
+    1.847
+   ]
+  },
+  "Aircraft_CantedTailFin": {
+   "center": [
+    -1.66,
+    3.623,
+    -3.978
+   ],
+   "size": [
+    0.707,
+    2.045,
+    1.937
+   ]
+  },
+  "Aircraft_CantedTailFin_001": {
+   "center": [
+    1.66,
+    3.623,
+    -3.978
+   ],
+   "size": [
+    0.707,
+    2.045,
+    1.937
+   ]
+  },
+  "Aircraft_EmptyWeaponRail": {
+   "center": [
+    -4.1,
+    1.79,
+    -1.45
+   ],
+   "size": [
+    0.22,
+    0.2,
+    1.75
+   ]
+  },
+  "Aircraft_EmptyWeaponRail_001": {
+   "center": [
+    4.1,
+    1.79,
+    -1.45
+   ],
+   "size": [
+    0.22,
+    0.2,
+    1.75
+   ]
+  },
+  "Aircraft_ExhaustInner": {
+   "center": [
+    -2.15,
+    2.03,
+    -4.54
+   ],
+   "size": [
+    0.36,
+    0.36,
+    0.46
+   ]
+  },
+  "Aircraft_ExhaustInner_001": {
+   "center": [
+    2.15,
+    2.03,
+    -4.54
+   ],
+   "size": [
+    0.36,
+    0.36,
+    0.46
+   ]
+  },
+  "Aircraft_ExhaustRecess": {
+   "center": [
+    -2.15,
+    2.03,
+    -4.275
+   ],
+   "size": [
+    1.19,
+    1.19,
+    0.06
+   ]
+  },
+  "Aircraft_ExhaustRecess_001": {
+   "center": [
+    2.15,
+    2.03,
+    -4.275
+   ],
+   "size": [
+    1.19,
+    1.19,
+    0.06
+   ]
+  },
+  "Aircraft_ExhaustRim": {
+   "center": [
+    -2.15,
+    2.03,
+    -4.97
+   ],
+   "size": [
+    1.52,
+    1.52,
+    0.28
+   ]
+  },
+  "Aircraft_ExhaustRim_001": {
+   "center": [
+    2.15,
+    2.03,
+    -4.97
+   ],
+   "size": [
+    1.52,
+    1.52,
+    0.28
+   ]
+  },
+  "Aircraft_FuselageArmorSeam": {
+   "center": [
+    -1.41,
+    2.51,
+    0.3
+   ],
+   "size": [
+    0.024,
+    0.36,
+    0.036
+   ]
+  },
+  "Aircraft_FuselageArmorSeam_001": {
+   "center": [
+    -1.41,
+    2.51,
+    -0.42
+   ],
+   "size": [
+    0.024,
+    0.36,
+    0.036
+   ]
+  },
+  "Aircraft_FuselageArmorSeam_002": {
+   "center": [
+    -1.41,
+    2.51,
+    -1.14
+   ],
+   "size": [
+    0.024,
+    0.36,
+    0.036
+   ]
+  },
+  "Aircraft_FuselageArmorSeam_003": {
+   "center": [
+    -1.41,
+    2.51,
+    -1.86
+   ],
+   "size": [
+    0.024,
+    0.36,
+    0.036
+   ]
+  },
+  "Aircraft_FuselageArmorSeam_004": {
+   "center": [
+    1.41,
+    2.51,
+    0.3
+   ],
+   "size": [
+    0.024,
+    0.36,
+    0.036
+   ]
+  },
+  "Aircraft_FuselageArmorSeam_005": {
+   "center": [
+    1.41,
+    2.51,
+    -0.42
+   ],
+   "size": [
+    0.024,
+    0.36,
+    0.036
+   ]
+  },
+  "Aircraft_FuselageArmorSeam_006": {
+   "center": [
+    1.41,
+    2.51,
+    -1.14
+   ],
+   "size": [
+    0.024,
+    0.36,
+    0.036
+   ]
+  },
+  "Aircraft_FuselageArmorSeam_007": {
+   "center": [
+    1.41,
+    2.51,
+    -1.86
+   ],
+   "size": [
+    0.024,
+    0.36,
+    0.036
+   ]
+  },
+  "Aircraft_GunBarrel": {
+   "center": [
+    -1.43,
+    1.62,
+    3.175
+   ],
+   "size": [
+    0.18,
+    0.18,
+    1.75
+   ]
+  },
+  "Aircraft_GunBarrel_001": {
+   "center": [
+    1.43,
+    1.62,
+    3.175
+   ],
+   "size": [
+    0.18,
+    0.18,
+    1.75
+   ]
+  },
+  "Aircraft_GunReceiver": {
+   "center": [
+    -1.43,
+    1.68,
+    1.65
+   ],
+   "size": [
+    0.35,
+    0.32,
+    1.3
+   ]
+  },
+  "Aircraft_GunReceiver_001": {
+   "center": [
+    1.43,
+    1.68,
+    1.65
+   ],
+   "size": [
+    0.35,
+    0.32,
+    1.3
+   ]
+  },
+  "Aircraft_NoseAccessRearSeam": {
+   "center": [
+    0.0,
+    2.454,
+    4.551
+   ],
+   "size": [
+    0.87,
+    0.035,
+    0.028
+   ]
+  },
+  "Aircraft_NoseDorsalAccess": {
+   "center": [
+    0.0,
+    2.434,
+    4.985
+   ],
+   "size": [
+    0.839,
+    0.11,
+    0.83
+   ]
+  },
+  "Aircraft_Nose_AxleFork": {
+   "center": [
+    0.0,
+    0.535,
+    4.3
+   ],
+   "size": [
+    0.19,
+    0.3,
+    0.22
+   ]
+  },
+  "Aircraft_Nose_GearBrace": {
+   "center": [
+    0.0,
+    1.11,
+    3.925
+   ],
+   "size": [
+    0.1,
+    1.118,
+    0.832
+   ]
+  },
+  "Aircraft_Nose_GearMountPlate": {
+   "center": [
+    0.0,
+    1.42,
+    4.09
+   ],
+   "size": [
+    0.6,
+    0.16,
+    0.72
+   ]
+  },
+  "Aircraft_Nose_GearPiston": {
+   "center": [
+    0.0,
+    1.14,
+    4.185
+   ],
+   "size": [
+    0.22,
+    1.358,
+    0.447
+   ]
+  },
+  "Aircraft_Nose_GearTrunnion": {
+   "center": [
+    0.0,
+    1.34,
+    4.1
+   ],
+   "size": [
+    0.66,
+    0.29,
+    0.29
+   ]
+  },
+  "Aircraft_Nose_RadomeJoint": {
+   "center": [
+    0.0,
+    1.955,
+    5.47
+   ],
+   "size": [
+    1.284,
+    0.865,
+    0.03
+   ]
+  },
+  "Aircraft_Nose_TorqueClevis_0_7": {
+   "center": [
+    0.0,
+    0.7,
+    4.3
+   ],
+   "size": [
+    0.39,
+    0.13,
+    0.13
+   ]
+  },
+  "Aircraft_Nose_TorqueClevis_1_22": {
+   "center": [
+    0.0,
+    1.22,
+    4.18
+   ],
+   "size": [
+    0.39,
+    0.13,
+    0.13
+   ]
+  },
+  "Aircraft_Nose_TorqueJoint": {
+   "center": [
+    -0.16,
+    0.96,
+    4.51
+   ],
+   "size": [
+    0.055,
+    0.138,
+    0.138
+   ]
+  },
+  "Aircraft_Nose_TorqueJoint_001": {
+   "center": [
+    0.16,
+    0.96,
+    4.51
+   ],
+   "size": [
+    0.055,
+    0.138,
+    0.138
+   ]
+  },
+  "Aircraft_Nose_TorqueLinkLower_L": {
+   "center": [
+    -0.16,
+    0.83,
+    4.405
+   ],
+   "size": [
+    0.07,
+    0.304,
+    0.264
+   ]
+  },
+  "Aircraft_Nose_TorqueLinkLower_R": {
+   "center": [
+    0.16,
+    0.83,
+    4.405
+   ],
+   "size": [
+    0.07,
+    0.304,
+    0.264
+   ]
+  },
+  "Aircraft_Nose_TorqueLinkUpper_L": {
+   "center": [
+    -0.16,
+    1.09,
+    4.345
+   ],
+   "size": [
+    0.07,
+    0.315,
+    0.373
+   ]
+  },
+  "Aircraft_Nose_TorqueLinkUpper_R": {
+   "center": [
+    0.16,
+    1.09,
+    4.345
+   ],
+   "size": [
+    0.07,
+    0.315,
+    0.373
+   ]
+  },
+  "Aircraft_Nose_Tyre": {
+   "center": [
+    -0.18,
+    0.4,
+    4.3
+   ],
+   "size": [
+    0.24,
+    0.8,
+    0.8
+   ]
+  },
+  "Aircraft_Nose_Tyre_001": {
+   "center": [
+    0.18,
+    0.4,
+    4.3
+   ],
+   "size": [
+    0.24,
+    0.8,
+    0.8
+   ]
+  },
+  "Aircraft_Nose_WheelAxle": {
+   "center": [
+    0.0,
+    0.4,
+    4.3
+   ],
+   "size": [
+    0.58,
+    0.207,
+    0.207
+   ]
+  },
+  "Aircraft_Nose_WheelHub": {
+   "center": [
+    -0.306,
+    0.4,
+    4.3
+   ],
+   "size": [
+    0.018,
+    0.36,
+    0.36
+   ]
+  },
+  "Aircraft_Nose_WheelHub_001": {
+   "center": [
+    0.306,
+    0.4,
+    4.3
+   ],
+   "size": [
+    0.018,
+    0.36,
+    0.36
+   ]
+  },
+  "Aircraft_Port_Cannon_MuzzleWearRing": {
+   "center": [
+    -1.43,
+    1.62,
+    4.012
+   ],
+   "size": [
+    0.188,
+    0.188,
+    0.075
+   ]
+  },
+  "Aircraft_Port_Exhaust_HeatPetal_01": {
+   "center": [
+    -1.672,
+    2.172,
+    -4.833
+   ],
+   "size": [
+    0.19,
+    0.274,
+    0.467
+   ]
+  },
+  "Aircraft_Port_Exhaust_HeatPetal_02": {
+   "center": [
+    -1.792,
+    2.388,
+    -4.833
+   ],
+   "size": [
+    0.267,
+    0.267,
+    0.467
+   ]
+  },
+  "Aircraft_Port_Exhaust_HeatPetal_03": {
+   "center": [
+    -2.008,
+    2.508,
+    -4.833
+   ],
+   "size": [
+    0.274,
+    0.19,
+    0.467
+   ]
+  },
+  "Aircraft_Port_Exhaust_HeatPetal_04": {
+   "center": [
+    -2.292,
+    2.508,
+    -4.833
+   ],
+   "size": [
+    0.274,
+    0.19,
+    0.467
+   ]
+  },
+  "Aircraft_Port_Exhaust_HeatPetal_05": {
+   "center": [
+    -2.508,
+    2.388,
+    -4.833
+   ],
+   "size": [
+    0.267,
+    0.267,
+    0.467
+   ]
+  },
+  "Aircraft_Port_Exhaust_HeatPetal_06": {
+   "center": [
+    -2.628,
+    2.172,
+    -4.833
+   ],
+   "size": [
+    0.19,
+    0.274,
+    0.467
+   ]
+  },
+  "Aircraft_Port_Exhaust_HeatPetal_07": {
+   "center": [
+    -2.628,
+    1.888,
+    -4.833
+   ],
+   "size": [
+    0.19,
+    0.274,
+    0.467
+   ]
+  },
+  "Aircraft_Port_Exhaust_HeatPetal_08": {
+   "center": [
+    -2.508,
+    1.672,
+    -4.833
+   ],
+   "size": [
+    0.267,
+    0.267,
+    0.467
+   ]
+  },
+  "Aircraft_Port_Exhaust_HeatPetal_09": {
+   "center": [
+    -2.292,
+    1.552,
+    -4.833
+   ],
+   "size": [
+    0.274,
+    0.19,
+    0.467
+   ]
+  },
+  "Aircraft_Port_Exhaust_HeatPetal_10": {
+   "center": [
+    -2.008,
+    1.552,
+    -4.833
+   ],
+   "size": [
+    0.274,
+    0.19,
+    0.467
+   ]
+  },
+  "Aircraft_Port_Exhaust_HeatPetal_11": {
+   "center": [
+    -1.792,
+    1.672,
+    -4.833
+   ],
+   "size": [
+    0.267,
+    0.267,
+    0.467
+   ]
+  },
+  "Aircraft_Port_Exhaust_HeatPetal_12": {
+   "center": [
+    -1.672,
+    1.888,
+    -4.833
+   ],
+   "size": [
+    0.19,
+    0.274,
+    0.467
+   ]
+  },
+  "Aircraft_Port_Exhaust_HubRetainer": {
+   "center": [
+    -2.15,
+    2.03,
+    -4.443
+   ],
+   "size": [
+    0.41,
+    0.41,
+    0.035
+   ]
+  },
+  "Aircraft_Port_Exhaust_HubSupport_01": {
+   "center": [
+    -1.855,
+    2.058,
+    -4.435
+   ],
+   "size": [
+    0.269,
+    0.093,
+    0.048
+   ]
+  },
+  "Aircraft_Port_Exhaust_HubSupport_02": {
+   "center": [
+    -1.961,
+    2.258,
+    -4.435
+   ],
+   "size": [
+    0.179,
+    0.243,
+    0.05
+   ]
+  },
+  "Aircraft_Port_Exhaust_HubSupport_03": {
+   "center": [
+    -2.178,
+    2.325,
+    -4.435
+   ],
+   "size": [
+    0.099,
+    0.267,
+    0.054
+   ]
+  },
+  "Aircraft_Port_Exhaust_HubSupport_04": {
+   "center": [
+    -2.378,
+    2.219,
+    -4.435
+   ],
+   "size": [
+    0.245,
+    0.176,
+    0.049
+   ]
+  },
+  "Aircraft_Port_Exhaust_HubSupport_05": {
+   "center": [
+    -2.445,
+    2.002,
+    -4.435
+   ],
+   "size": [
+    0.269,
+    0.093,
+    0.048
+   ]
+  },
+  "Aircraft_Port_Exhaust_HubSupport_06": {
+   "center": [
+    -2.339,
+    1.802,
+    -4.435
+   ],
+   "size": [
+    0.179,
+    0.243,
+    0.05
+   ]
+  },
+  "Aircraft_Port_Exhaust_HubSupport_07": {
+   "center": [
+    -2.122,
+    1.735,
+    -4.435
+   ],
+   "size": [
+    0.099,
+    0.267,
+    0.054
+   ]
+  },
+  "Aircraft_Port_Exhaust_HubSupport_08": {
+   "center": [
+    -1.922,
+    1.841,
+    -4.435
+   ],
+   "size": [
+    0.245,
+    0.176,
+    0.049
+   ]
+  },
+  "Aircraft_Port_Exhaust_RimFastener_01": {
+   "center": [
+    -1.494,
+    2.206,
+    -5.112
+   ],
+   "size": [
+    0.048,
+    0.048,
+    0.021
+   ]
+  },
+  "Aircraft_Port_Exhaust_RimFastener_02": {
+   "center": [
+    -1.67,
+    2.51,
+    -5.112
+   ],
+   "size": [
+    0.048,
+    0.048,
+    0.021
+   ]
+  },
+  "Aircraft_Port_Exhaust_RimFastener_03": {
+   "center": [
+    -1.974,
+    2.686,
+    -5.112
+   ],
+   "size": [
+    0.048,
+    0.048,
+    0.021
+   ]
+  },
+  "Aircraft_Port_Exhaust_RimFastener_04": {
+   "center": [
+    -2.326,
+    2.686,
+    -5.112
+   ],
+   "size": [
+    0.048,
+    0.048,
+    0.021
+   ]
+  },
+  "Aircraft_Port_Exhaust_RimFastener_05": {
+   "center": [
+    -2.63,
+    2.51,
+    -5.112
+   ],
+   "size": [
+    0.048,
+    0.048,
+    0.021
+   ]
+  },
+  "Aircraft_Port_Exhaust_RimFastener_06": {
+   "center": [
+    -2.806,
+    2.206,
+    -5.112
+   ],
+   "size": [
+    0.048,
+    0.048,
+    0.021
+   ]
+  },
+  "Aircraft_Port_Exhaust_RimFastener_07": {
+   "center": [
+    -2.806,
+    1.854,
+    -5.112
+   ],
+   "size": [
+    0.048,
+    0.048,
+    0.021
+   ]
+  },
+  "Aircraft_Port_Exhaust_RimFastener_08": {
+   "center": [
+    -2.63,
+    1.55,
+    -5.112
+   ],
+   "size": [
+    0.048,
+    0.048,
+    0.021
+   ]
+  },
+  "Aircraft_Port_Exhaust_RimFastener_09": {
+   "center": [
+    -2.326,
+    1.374,
+    -5.112
+   ],
+   "size": [
+    0.048,
+    0.048,
+    0.021
+   ]
+  },
+  "Aircraft_Port_Exhaust_RimFastener_10": {
+   "center": [
+    -1.974,
+    1.374,
+    -5.112
+   ],
+   "size": [
+    0.048,
+    0.048,
+    0.021
+   ]
+  },
+  "Aircraft_Port_Exhaust_RimFastener_11": {
+   "center": [
+    -1.67,
+    1.55,
+    -5.112
+   ],
+   "size": [
+    0.048,
+    0.048,
+    0.021
+   ]
+  },
+  "Aircraft_Port_Exhaust_RimFastener_12": {
+   "center": [
+    -1.494,
+    1.854,
+    -5.112
+   ],
+   "size": [
+    0.048,
+    0.048,
+    0.021
+   ]
+  },
+  "Aircraft_Port_Exhaust_ThroatBand": {
+   "center": [
+    -2.15,
+    2.03,
+    -4.832
+   ],
+   "size": [
+    1.099,
+    1.099,
+    0.025
+   ]
+  },
+  "Aircraft_Port_Exhaust_ThroatLiner": {
+   "center": [
+    -2.15,
+    2.03,
+    -4.69
+   ],
+   "size": [
+    1.198,
+    1.198,
+    0.78
+   ]
+  },
+  "Aircraft_Port_GearBrace": {
+   "center": [
+    -2.15,
+    1.11,
+    -3.075
+   ],
+   "size": [
+    0.1,
+    1.118,
+    0.832
+   ]
+  },
+  "Aircraft_Port_GearMountPlate": {
+   "center": [
+    -2.15,
+    1.39,
+    -2.91
+   ],
+   "size": [
+    0.6,
+    0.16,
+    0.72
+   ]
+  },
+  "Aircraft_Port_GearPiston": {
+   "center": [
+    -2.15,
+    1.14,
+    -2.815
+   ],
+   "size": [
+    0.22,
+    1.358,
+    0.447
+   ]
+  },
+  "Aircraft_Port_GearTrunnion": {
+   "center": [
+    -2.15,
+    1.31,
+    -2.9
+   ],
+   "size": [
+    0.66,
+    0.29,
+    0.29
+   ]
+  },
+  "Aircraft_Port_NoseCheekPanel": {
+   "center": [
+    -1.088,
+    2.189,
+    3.615
+   ],
+   "size": [
+    0.425,
+    0.697,
+    1.41
+   ]
+  },
+  "Aircraft_Port_NoseShoulderChine": {
+   "center": [
+    -0.617,
+    2.346,
+    4.965
+   ],
+   "size": [
+    0.357,
+    0.213,
+    0.93
+   ]
+  },
+  "Aircraft_Port_TailRootBridge_0": {
+   "center": [
+    -1.37,
+    2.338,
+    -3.25
+   ],
+   "size": [
+    0.504,
+    0.175,
+    0.16
+   ]
+  },
+  "Aircraft_Port_TailRootBridge_1": {
+   "center": [
+    -1.198,
+    2.338,
+    -4.15
+   ],
+   "size": [
+    0.847,
+    0.175,
+    0.16
+   ]
+  },
+  "Aircraft_Port_TailRootBridge_2": {
+   "center": [
+    -1.057,
+    2.303,
+    -4.78
+   ],
+   "size": [
+    1.134,
+    0.213,
+    0.16
+   ]
+  },
+  "Aircraft_Port_TailRootFairing": {
+   "center": [
+    -1.0,
+    2.384,
+    -3.895
+   ],
+   "size": [
+    1.01,
+    0.436,
+    1.85
+   ]
+  },
+  "Aircraft_Port_TailRootSeat_0": {
+   "center": [
+    -1.4,
+    2.48,
+    -3.25
+   ],
+   "size": [
+    0.33,
+    0.24,
+    0.28
+   ]
+  },
+  "Aircraft_Port_TailRootSeat_1": {
+   "center": [
+    -1.4,
+    2.48,
+    -4.15
+   ],
+   "size": [
+    0.33,
+    0.24,
+    0.28
+   ]
+  },
+  "Aircraft_Port_TailRootSeat_2": {
+   "center": [
+    -1.4,
+    2.48,
+    -4.78
+   ],
+   "size": [
+    0.33,
+    0.24,
+    0.28
+   ]
+  },
+  "Aircraft_Port_TailRootSill": {
+   "center": [
+    -1.4,
+    2.57,
+    -3.98
+   ],
+   "size": [
+    0.25,
+    0.075,
+    1.97
+   ]
+  },
+  "Aircraft_Port_VaneAnchorRail_1_77": {
+   "center": [
+    -2.15,
+    1.77,
+    0.895
+   ],
+   "size": [
+    1.18,
+    0.03,
+    0.045
+   ]
+  },
+  "Aircraft_Port_VaneAnchorRail_2_59": {
+   "center": [
+    -2.15,
+    2.59,
+    0.895
+   ],
+   "size": [
+    1.18,
+    0.03,
+    0.045
+   ]
+  },
+  "Aircraft_Port_WeaponRailHanger_0": {
+   "center": [
+    -4.1,
+    1.953,
+    -0.8
+   ],
+   "size": [
+    0.2,
+    0.13,
+    0.16
+   ]
+  },
+  "Aircraft_Port_WeaponRailHanger_1": {
+   "center": [
+    -4.1,
+    1.953,
+    -2.1
+   ],
+   "size": [
+    0.2,
+    0.13,
+    0.16
+   ]
+  },
+  "Aircraft_Port_WheelAxle": {
+   "center": [
+    -2.15,
+    0.4,
+    -2.7
+   ],
+   "size": [
+    0.58,
+    0.207,
+    0.207
+   ]
+  },
+  "Aircraft_Port_WheelHub": {
+   "center": [
+    -2.456,
+    0.4,
+    -2.7
+   ],
+   "size": [
+    0.018,
+    0.36,
+    0.36
+   ]
+  },
+  "Aircraft_Port_WheelHub_001": {
+   "center": [
+    -1.844,
+    0.4,
+    -2.7
+   ],
+   "size": [
+    0.018,
+    0.36,
+    0.36
+   ]
+  },
+  "Aircraft_Starboard_Cannon_MuzzleWearRing": {
+   "center": [
+    1.43,
+    1.62,
+    4.012
+   ],
+   "size": [
+    0.188,
+    0.188,
+    0.075
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_HeatPetal_01": {
+   "center": [
+    1.672,
+    2.172,
+    -4.833
+   ],
+   "size": [
+    0.19,
+    0.274,
+    0.467
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_HeatPetal_02": {
+   "center": [
+    1.792,
+    2.388,
+    -4.833
+   ],
+   "size": [
+    0.267,
+    0.267,
+    0.467
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_HeatPetal_03": {
+   "center": [
+    2.008,
+    2.508,
+    -4.833
+   ],
+   "size": [
+    0.274,
+    0.19,
+    0.467
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_HeatPetal_04": {
+   "center": [
+    2.292,
+    2.508,
+    -4.833
+   ],
+   "size": [
+    0.274,
+    0.19,
+    0.467
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_HeatPetal_05": {
+   "center": [
+    2.508,
+    2.388,
+    -4.833
+   ],
+   "size": [
+    0.267,
+    0.267,
+    0.467
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_HeatPetal_06": {
+   "center": [
+    2.628,
+    2.172,
+    -4.833
+   ],
+   "size": [
+    0.19,
+    0.274,
+    0.467
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_HeatPetal_07": {
+   "center": [
+    2.628,
+    1.888,
+    -4.833
+   ],
+   "size": [
+    0.19,
+    0.274,
+    0.467
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_HeatPetal_08": {
+   "center": [
+    2.508,
+    1.672,
+    -4.833
+   ],
+   "size": [
+    0.267,
+    0.267,
+    0.467
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_HeatPetal_09": {
+   "center": [
+    2.292,
+    1.552,
+    -4.833
+   ],
+   "size": [
+    0.274,
+    0.19,
+    0.467
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_HeatPetal_10": {
+   "center": [
+    2.008,
+    1.552,
+    -4.833
+   ],
+   "size": [
+    0.274,
+    0.19,
+    0.467
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_HeatPetal_11": {
+   "center": [
+    1.792,
+    1.672,
+    -4.833
+   ],
+   "size": [
+    0.267,
+    0.267,
+    0.467
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_HeatPetal_12": {
+   "center": [
+    1.672,
+    1.888,
+    -4.833
+   ],
+   "size": [
+    0.19,
+    0.274,
+    0.467
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_HubRetainer": {
+   "center": [
+    2.15,
+    2.03,
+    -4.443
+   ],
+   "size": [
+    0.41,
+    0.41,
+    0.035
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_HubSupport_01": {
+   "center": [
+    1.855,
+    2.058,
+    -4.435
+   ],
+   "size": [
+    0.267,
+    0.091,
+    0.048
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_HubSupport_02": {
+   "center": [
+    1.961,
+    2.258,
+    -4.435
+   ],
+   "size": [
+    0.174,
+    0.24,
+    0.049
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_HubSupport_03": {
+   "center": [
+    2.178,
+    2.325,
+    -4.435
+   ],
+   "size": [
+    0.095,
+    0.266,
+    0.052
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_HubSupport_04": {
+   "center": [
+    2.378,
+    2.219,
+    -4.435
+   ],
+   "size": [
+    0.241,
+    0.172,
+    0.048
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_HubSupport_05": {
+   "center": [
+    2.445,
+    2.002,
+    -4.435
+   ],
+   "size": [
+    0.267,
+    0.091,
+    0.048
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_HubSupport_06": {
+   "center": [
+    2.339,
+    1.802,
+    -4.435
+   ],
+   "size": [
+    0.174,
+    0.24,
+    0.049
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_HubSupport_07": {
+   "center": [
+    2.122,
+    1.735,
+    -4.435
+   ],
+   "size": [
+    0.095,
+    0.266,
+    0.052
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_HubSupport_08": {
+   "center": [
+    1.922,
+    1.841,
+    -4.435
+   ],
+   "size": [
+    0.241,
+    0.172,
+    0.048
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_RimFastener_01": {
+   "center": [
+    1.494,
+    2.206,
+    -5.112
+   ],
+   "size": [
+    0.047,
+    0.048,
+    0.021
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_RimFastener_02": {
+   "center": [
+    1.67,
+    2.51,
+    -5.112
+   ],
+   "size": [
+    0.047,
+    0.048,
+    0.021
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_RimFastener_03": {
+   "center": [
+    1.974,
+    2.686,
+    -5.112
+   ],
+   "size": [
+    0.047,
+    0.048,
+    0.021
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_RimFastener_04": {
+   "center": [
+    2.326,
+    2.686,
+    -5.112
+   ],
+   "size": [
+    0.048,
+    0.048,
+    0.021
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_RimFastener_05": {
+   "center": [
+    2.63,
+    2.51,
+    -5.112
+   ],
+   "size": [
+    0.048,
+    0.048,
+    0.021
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_RimFastener_06": {
+   "center": [
+    2.806,
+    2.206,
+    -5.112
+   ],
+   "size": [
+    0.048,
+    0.048,
+    0.021
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_RimFastener_07": {
+   "center": [
+    2.806,
+    1.854,
+    -5.112
+   ],
+   "size": [
+    0.048,
+    0.047,
+    0.021
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_RimFastener_08": {
+   "center": [
+    2.63,
+    1.55,
+    -5.112
+   ],
+   "size": [
+    0.048,
+    0.047,
+    0.021
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_RimFastener_09": {
+   "center": [
+    2.326,
+    1.374,
+    -5.112
+   ],
+   "size": [
+    0.048,
+    0.047,
+    0.021
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_RimFastener_10": {
+   "center": [
+    1.974,
+    1.374,
+    -5.112
+   ],
+   "size": [
+    0.047,
+    0.047,
+    0.021
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_RimFastener_11": {
+   "center": [
+    1.67,
+    1.55,
+    -5.112
+   ],
+   "size": [
+    0.047,
+    0.047,
+    0.021
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_RimFastener_12": {
+   "center": [
+    1.494,
+    1.854,
+    -5.112
+   ],
+   "size": [
+    0.047,
+    0.047,
+    0.021
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_ThroatBand": {
+   "center": [
+    2.15,
+    2.03,
+    -4.832
+   ],
+   "size": [
+    1.099,
+    1.099,
+    0.025
+   ]
+  },
+  "Aircraft_Starboard_Exhaust_ThroatLiner": {
+   "center": [
+    2.15,
+    2.03,
+    -4.69
+   ],
+   "size": [
+    1.198,
+    1.198,
+    0.78
+   ]
+  },
+  "Aircraft_Starboard_GearBrace": {
+   "center": [
+    2.15,
+    1.11,
+    -3.075
+   ],
+   "size": [
+    0.1,
+    1.118,
+    0.832
+   ]
+  },
+  "Aircraft_Starboard_GearMountPlate": {
+   "center": [
+    2.15,
+    1.39,
+    -2.91
+   ],
+   "size": [
+    0.6,
+    0.16,
+    0.72
+   ]
+  },
+  "Aircraft_Starboard_GearPiston": {
+   "center": [
+    2.15,
+    1.14,
+    -2.815
+   ],
+   "size": [
+    0.22,
+    1.358,
+    0.447
+   ]
+  },
+  "Aircraft_Starboard_GearTrunnion": {
+   "center": [
+    2.15,
+    1.31,
+    -2.9
+   ],
+   "size": [
+    0.66,
+    0.29,
+    0.29
+   ]
+  },
+  "Aircraft_Starboard_NoseCheekPanel": {
+   "center": [
+    1.088,
+    2.189,
+    3.615
+   ],
+   "size": [
+    0.425,
+    0.697,
+    1.41
+   ]
+  },
+  "Aircraft_Starboard_NoseShoulderChine": {
+   "center": [
+    0.617,
+    2.346,
+    4.965
+   ],
+   "size": [
+    0.357,
+    0.213,
+    0.93
+   ]
+  },
+  "Aircraft_Starboard_TailRootBridge_0": {
+   "center": [
+    1.37,
+    2.338,
+    -3.25
+   ],
+   "size": [
+    0.504,
+    0.175,
+    0.16
+   ]
+  },
+  "Aircraft_Starboard_TailRootBridge_1": {
+   "center": [
+    1.198,
+    2.338,
+    -4.15
+   ],
+   "size": [
+    0.847,
+    0.175,
+    0.16
+   ]
+  },
+  "Aircraft_Starboard_TailRootBridge_2": {
+   "center": [
+    1.057,
+    2.303,
+    -4.78
+   ],
+   "size": [
+    1.134,
+    0.213,
+    0.16
+   ]
+  },
+  "Aircraft_Starboard_TailRootFairing": {
+   "center": [
+    1.0,
+    2.384,
+    -3.895
+   ],
+   "size": [
+    1.01,
+    0.436,
+    1.85
+   ]
+  },
+  "Aircraft_Starboard_TailRootSeat_0": {
+   "center": [
+    1.4,
+    2.48,
+    -3.25
+   ],
+   "size": [
+    0.33,
+    0.24,
+    0.28
+   ]
+  },
+  "Aircraft_Starboard_TailRootSeat_1": {
+   "center": [
+    1.4,
+    2.48,
+    -4.15
+   ],
+   "size": [
+    0.33,
+    0.24,
+    0.28
+   ]
+  },
+  "Aircraft_Starboard_TailRootSeat_2": {
+   "center": [
+    1.4,
+    2.48,
+    -4.78
+   ],
+   "size": [
+    0.33,
+    0.24,
+    0.28
+   ]
+  },
+  "Aircraft_Starboard_TailRootSill": {
+   "center": [
+    1.4,
+    2.57,
+    -3.98
+   ],
+   "size": [
+    0.25,
+    0.075,
+    1.97
+   ]
+  },
+  "Aircraft_Starboard_VaneAnchorRail_1_77": {
+   "center": [
+    2.15,
+    1.77,
+    0.895
+   ],
+   "size": [
+    1.18,
+    0.03,
+    0.045
+   ]
+  },
+  "Aircraft_Starboard_VaneAnchorRail_2_59": {
+   "center": [
+    2.15,
+    2.59,
+    0.895
+   ],
+   "size": [
+    1.18,
+    0.03,
+    0.045
+   ]
+  },
+  "Aircraft_Starboard_WeaponRailHanger_0": {
+   "center": [
+    4.1,
+    1.953,
+    -0.8
+   ],
+   "size": [
+    0.2,
+    0.13,
+    0.16
+   ]
+  },
+  "Aircraft_Starboard_WeaponRailHanger_1": {
+   "center": [
+    4.1,
+    1.953,
+    -2.1
+   ],
+   "size": [
+    0.2,
+    0.13,
+    0.16
+   ]
+  },
+  "Aircraft_Starboard_WheelAxle": {
+   "center": [
+    2.15,
+    0.4,
+    -2.7
+   ],
+   "size": [
+    0.58,
+    0.207,
+    0.207
+   ]
+  },
+  "Aircraft_Starboard_WheelHub": {
+   "center": [
+    1.844,
+    0.4,
+    -2.7
+   ],
+   "size": [
+    0.018,
+    0.36,
+    0.36
+   ]
+  },
+  "Aircraft_Starboard_WheelHub_001": {
+   "center": [
+    2.456,
+    0.4,
+    -2.7
+   ],
+   "size": [
+    0.018,
+    0.36,
+    0.36
+   ]
+  },
+  "Aircraft_Tail_DorsalServiceSkin": {
+   "center": [
+    0.0,
+    2.52,
+    -4.13
+   ],
+   "size": [
+    1.198,
+    0.496,
+    2.1
+   ]
+  },
+  "Aircraft_Tail_TerminalBulkhead": {
+   "center": [
+    0.0,
+    2.166,
+    -5.296
+   ],
+   "size": [
+    0.494,
+    0.174,
+    0.008
+   ]
+  }
+ },
+ "load_ms": 243.893,
+ "local_aabb": {
+  "position": [
+   -5.39029884338379,
+   -0.0000000298023223876953,
+   -5.30000019073486
+  ],
+  "size": [
+   10.7805976867676,
+   4.64539289474487,
+   11.5
+  ]
+ },
+ "mesh_count": 343,
+ "named_parts": [],
+ "surface_count": 346,
+ "top_children": [
+  "Hangar_Static_Root",
+  "Aircraft_Root_Gameplay",
+  "ChargingCable_Root",
+  "WheelChocks_Root",
+  "Robot_Service_Root",
+  "Maintenance_Root"
+ ],
+ "tree_depth3": [
+  "Aircraft_Root_Gameplay <Node3D>",
+  "  CTRL_Aircraft_Root <Node3D>",
+  "    Aircraft_BellyKeel <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Canopy_RimGaskets <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_CanopyArmoredFrame <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_CantedTailFin <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_CantedTailFin_001 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Cockpit_Display <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Cockpit_Headrest <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Cockpit_InstrumentCowl <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Cockpit_RestraintStrap <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Cockpit_SeatBack <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Cockpit_SeatBase <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Cockpit_SeatRunner_0_18 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Cockpit_SeatRunner_-0_18 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Cockpit_Tub <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_DorsalHinge_0_32 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_DorsalHinge_2_77 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_EmptyWeaponRail <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_EmptyWeaponRail_001 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_EngineArmor <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_EngineArmor_001 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_EngineBand <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_EngineBand_001 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_EngineBand_002 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_EngineBand_003 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_EngineBand_004 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_EngineBand_005 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_EngineBand_006 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_EngineBand_007 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_EngineBand_008 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_EngineBand_009 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_EngineCore <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_EngineCore_001 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_ExhaustInner <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_ExhaustInner_001 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_ExhaustRecess <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_ExhaustRecess_001 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_ExhaustRim <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_ExhaustRim_001 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_ExposedEngineRib <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_ExposedEngineRib_001 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_ExposedEngineRib_002 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_ExposedEngineRib_003 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_ExposedEngineRib_004 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_FlapHinge <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_FlapHinge_001 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_FuselageArmorSeam <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_FuselageArmorSeam_001 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_FuselageArmorSeam_002 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_FuselageArmorSeam_003 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_FuselageArmorSeam_004 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_FuselageArmorSeam_005 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_FuselageArmorSeam_006 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_FuselageArmorSeam_007 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_GunBarrel <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_GunBarrel_001 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_GunReceiver <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_GunReceiver_001 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_IntakeDark <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_IntakeDark_001 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_IntakeSurround <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_IntakeSurround_001 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_IntakeVane <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_IntakeVane_001 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_IntakeVane_002 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_IntakeVane_003 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_IntakeVane_004 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_IntakeVane_005 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_IntakeVane_006 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_IntakeVane_007 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_IntakeVane_008 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_IntakeVane_009 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_IntakeVane_010 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_IntakeVane_011 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Main <MeshInstance3D> [mesh surfaces=4]",
+  "    Aircraft_Nose_GearMountPlate <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Nose_RadomeJoint <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_NoseAccessRearSeam <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_NoseDorsalAccess <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Cannon_BoreBack <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Cannon_CoolingSleeve_01 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Cannon_CoolingSleeve_02 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Cannon_CoolingSleeve_03 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Cannon_CoolingSleeve_04 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Cannon_CoolingSleeve_05 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Cannon_CoolingSleeve_06 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Cannon_CoolingSleeve_07 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Cannon_CoolingSleeve_08 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Cannon_MuzzleWearRing <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Cannon_ReceiverAccess <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Cannon_ReceiverLockRing <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Cannon_ReceiverScrew_0 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Cannon_ReceiverScrew_1 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Cannon_ReceiverSocket <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Cannon_ServiceWitnessMark_0 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Cannon_ServiceWitnessMark_1 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Cannon_ServiceWitnessMark_2 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Cannon_SleeveCollar_-3_04 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Cannon_SleeveCollar_-3_88 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_HeatPetal_01 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_HeatPetal_02 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_HeatPetal_03 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_HeatPetal_04 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_HeatPetal_05 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_HeatPetal_06 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_HeatPetal_07 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_HeatPetal_08 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_HeatPetal_09 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_HeatPetal_10 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_HeatPetal_11 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_HeatPetal_12 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_HubRetainer <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_HubSupport_01 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_HubSupport_02 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_HubSupport_03 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_HubSupport_04 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_HubSupport_05 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_HubSupport_06 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_HubSupport_07 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_HubSupport_08 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_RimFastener_01 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_RimFastener_02 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_RimFastener_03 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_RimFastener_04 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_RimFastener_05 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_RimFastener_06 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_RimFastener_07 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_RimFastener_08 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_RimFastener_09 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_RimFastener_10 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_RimFastener_11 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_RimFastener_12 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_ThroatBand <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_Exhaust_ThroatLiner <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_FlapHingeTab_0 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_FlapHingeTab_1 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_GearMountPlate <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_IntakeSlotBolt_1_88 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_IntakeSlotBolt_2_45 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_IntakeSlotCleat_1_88 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_IntakeSlotCleat_2_45 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_IntakeSparSeat_1_971 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_IntakeSparSeat_2_349 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_NoseCheekPanel <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_NoseShoulderChine <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_PodSaddle_0 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_PodSaddle_1 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_SaddleBolt <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_SaddleBolt_001 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_SaddleBolt_002 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_SaddleBolt_003 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_SaddleFoot_0_0 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_SaddleFoot_0_1 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_SaddleFoot_1_0 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_SaddleFoot_1_1 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_SaddleGasket_0_0 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_SaddleGasket_0_1 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_SaddleGasket_1_0 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_SaddleGasket_1_1 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_SweptWing <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_TailRootBridge_0 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_TailRootBridge_1 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_TailRootBridge_2 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_TailRootFairing <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_TailRootSeat_0 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_TailRootSeat_1 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_TailRootSeat_2 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_TailRootSill <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_VaneAnchorRail_1_77 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_VaneAnchorRail_2_59 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_WeaponRailHanger_0 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_WeaponRailHanger_1 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Port_WingRootShearPlate <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_RescueStripe <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_RescueStripe_001 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_ServiceSocketFlange <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_ServiceSocketMount <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Cannon_BoreBack <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Cannon_CoolingSleeve_01 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Cannon_CoolingSleeve_02 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Cannon_CoolingSleeve_03 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Cannon_CoolingSleeve_04 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Cannon_CoolingSleeve_05 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Cannon_CoolingSleeve_06 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Cannon_CoolingSleeve_07 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Cannon_CoolingSleeve_08 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Cannon_MuzzleWearRing <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Cannon_ReceiverAccess <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Cannon_ReceiverLockRing <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Cannon_ReceiverScrew_0 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Cannon_ReceiverScrew_1 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Cannon_ReceiverSocket <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Cannon_ServiceWitnessMark_0 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Cannon_ServiceWitnessMark_1 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Cannon_ServiceWitnessMark_2 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Cannon_SleeveCollar_-3_04 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Cannon_SleeveCollar_-3_88 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_HeatPetal_01 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_HeatPetal_02 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_HeatPetal_03 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_HeatPetal_04 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_HeatPetal_05 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_HeatPetal_06 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_HeatPetal_07 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_HeatPetal_08 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_HeatPetal_09 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_HeatPetal_10 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_HeatPetal_11 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_HeatPetal_12 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_HubRetainer <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_HubSupport_01 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_HubSupport_02 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_HubSupport_03 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_HubSupport_04 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_HubSupport_05 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_HubSupport_06 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_HubSupport_07 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_HubSupport_08 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_RimFastener_01 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_RimFastener_02 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_RimFastener_03 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_RimFastener_04 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_RimFastener_05 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_RimFastener_06 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_RimFastener_07 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_RimFastener_08 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_RimFastener_09 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_RimFastener_10 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_RimFastener_11 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_RimFastener_12 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_ThroatBand <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_Exhaust_ThroatLiner <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_FlapHingeTab_0 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_FlapHingeTab_1 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_GearMountPlate <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_IntakeSlotBolt_1_88 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_IntakeSlotBolt_2_45 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_IntakeSlotCleat_1_88 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_IntakeSlotCleat_2_45 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_IntakeSparSeat_1_971 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_IntakeSparSeat_2_349 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_NoseCheekPanel <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_NoseShoulderChine <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_PodSaddle_0 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_PodSaddle_1 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_SaddleBolt <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_SaddleBolt_001 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_SaddleBolt_002 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_SaddleBolt_003 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_SaddleFoot_0_0 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_SaddleFoot_0_1 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_SaddleFoot_1_0 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_SaddleFoot_1_1 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_SaddleGasket_0_0 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_SaddleGasket_0_1 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_SaddleGasket_1_0 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_SaddleGasket_1_1 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_SweptWing <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_TailRootBridge_0 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_TailRootBridge_1 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_TailRootBridge_2 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_TailRootFairing <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_TailRootSeat_0 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_TailRootSeat_1 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_TailRootSeat_2 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_TailRootSill <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_VaneAnchorRail_1_77 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_VaneAnchorRail_2_59 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_WeaponRailHanger_0 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_WeaponRailHanger_1 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Starboard_WingRootShearPlate <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Tail_DorsalServiceSkin <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_Tail_TerminalBulkhead <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_WingLeadingWear <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_WingLeadingWear_001 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_WingSerial <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_WingSerial_001 <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_WingServicePanel <MeshInstance3D> [mesh surfaces=1]",
+  "    Aircraft_WingServicePanel_001 <MeshInstance3D> [mesh surfaces=1]",
+  "    CTRL_Aircraft_Canopy_Hinge <Node3D>",
+  "      Aircraft_Canopy_AftSealFrame <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Canopy_SpineSeal <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_CanopyCenterSpine <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_CanopyGlass <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_CanopyRearHoop <MeshInstance3D> [mesh surfaces=1]",
+  "    CTRL_Aircraft_DorsalHatch_Hinge <Node3D>",
+  "      Aircraft_DorsalAccessPlate <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_DorsalCoolingLouver <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_DorsalCoolingLouver_001 <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_DorsalCoolingLouver_002 <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_DorsalCoolingLouver_003 <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_DorsalCoolingLouver_004 <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_DorsalCoolingLouver_005 <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_DorsalLouver_Curb_0_59 <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_DorsalLouver_Curb_-0_59 <MeshInstance3D> [mesh surfaces=1]",
+  "    CTRL_Aircraft_Nose_GearHinge <Node3D>",
+  "      Aircraft_Nose_AxleFork <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Nose_GearBrace <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Nose_GearPiston <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Nose_GearTrunnion <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Nose_TorqueClevis_0_7 <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Nose_TorqueClevis_1_22 <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Nose_TorqueJoint <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Nose_TorqueJoint_001 <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Nose_TorqueLinkLower_L <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Nose_TorqueLinkLower_R <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Nose_TorqueLinkUpper_L <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Nose_TorqueLinkUpper_R <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Nose_WheelAxle <MeshInstance3D> [mesh surfaces=1]",
+  "      CTRL_Aircraft_Nose_WheelSpin <Node3D>",
+  "      CTRL_Aircraft_Nose_WheelSpin_001 <Node3D>",
+  "    CTRL_Aircraft_Port_GearHinge <Node3D>",
+  "      Aircraft_Port_AxleFork <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Port_GearBrace <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Port_GearPiston <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Port_GearTrunnion <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Port_TorqueClevis_0_7 <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Port_TorqueClevis_1_22 <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Port_TorqueJoint <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Port_TorqueJoint_001 <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Port_TorqueLinkLower_L <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Port_TorqueLinkLower_R <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Port_TorqueLinkUpper_L <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Port_TorqueLinkUpper_R <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Port_WheelAxle <MeshInstance3D> [mesh surfaces=1]",
+  "      CTRL_Aircraft_Port_WheelSpin <Node3D>",
+  "      CTRL_Aircraft_Port_WheelSpin_001 <Node3D>",
+  "    CTRL_Aircraft_Starboard_GearHinge <Node3D>",
+  "      Aircraft_Starboard_AxleFork <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Starboard_GearBrace <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Starboard_GearPiston <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Starboard_GearTrunnion <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Starboard_TorqueClevis_0_7 <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Starboard_TorqueClevis_1_22 <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Starboard_TorqueJoint <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Starboard_TorqueJoint_001 <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Starboard_TorqueLinkLower_L <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Starboard_TorqueLinkLower_R <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Starboard_TorqueLinkUpper_L <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Starboard_TorqueLinkUpper_R <MeshInstance3D> [mesh surfaces=1]",
+  "      Aircraft_Starboard_WheelAxle <MeshInstance3D> [mesh surfaces=1]",
+  "      CTRL_Aircraft_Starboard_WheelSpin <Node3D>",
+  "      CTRL_Aircraft_Starboard_WheelSpin_001 <Node3D>"
+ ]
+}

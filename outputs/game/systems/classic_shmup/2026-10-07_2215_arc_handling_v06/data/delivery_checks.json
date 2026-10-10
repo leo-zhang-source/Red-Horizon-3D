@@ -1,0 +1,79 @@
+[
+  {
+    "label": "F5/机库/巡航/第一测试场/模型与其他既有文件未改变",
+    "pass": true,
+    "detail": {
+      "protected_count": 730,
+      "unexpected_changes": []
+    }
+  },
+  {
+    "label": "修改前源码已冻结且匹配开工哈希",
+    "pass": true,
+    "detail": []
+  },
+  {
+    "label": "旧敌人玩家全部导出参数保持原样",
+    "pass": true,
+    "detail": {
+      "export_count": 176,
+      "differences": []
+    }
+  },
+  {
+    "label": "旧场景/碰撞资源/纹理/音频保持原字节",
+    "pass": true,
+    "detail": {
+      "resource_count": 186,
+      "differences": []
+    }
+  },
+  {
+    "label": "没有跨工程绝对路径和缺失资源",
+    "pass": true,
+    "detail": {
+      "external": [],
+      "missing": []
+    }
+  },
+  {
+    "label": "handling_checks",
+    "pass": true,
+    "detail": {
+      "count": 28
+    }
+  },
+  {
+    "label": "arc_checks",
+    "pass": true,
+    "detail": {
+      "count": 44
+    }
+  },
+  {
+    "label": "arc_edge_checks",
+    "pass": true,
+    "detail": {
+      "count": 21
+    }
+  },
+  {
+    "label": "storage_checks",
+    "pass": true,
+    "detail": {
+      "count": 10
+    }
+  },
+  {
+    "label": "live_fire_checks",
+    "pass": true,
+    "detail": {
+      "count": 8
+    }
+  },
+  {
+    "label": "最终检查日志无引擎错误和警告",
+    "pass": true,
+    "detail": []
+  }
+]

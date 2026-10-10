@@ -1,0 +1,123 @@
+{
+  "status": "released",
+  "planner_thread_id": "01a11a3c-0039-74d2-bbd6-3ea560c215ce",
+  "B_thread_id": "01a11a48-c47c-7eb3-8021-e089b2447a10",
+  "project_phase": "blockout",
+  "operations": [
+    "module",
+    "check",
+    "render"
+  ],
+  "write_scope": "isolated_module",
+  "planning_contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38/reports/TASK_CONTRACT.md",
+    "sha256": "880705f78961c82d203efc31adb3c33d624bbe06015a332dc8fec8c821d96b76"
+  },
+  "design_contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-09_0100_carrier06_design_alignment_v28/reports/DESIGN_BRIEF.md",
+    "sha256": "521977a80a41d8f9d25c76b2ad2f04192a2ae7851585e28bf565c51dc2a5effa"
+  },
+  "module_ids": [
+    "B16.core.contact.carrier.06"
+  ],
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57",
+  "new_model_attempt_budget": 1,
+  "local_correction_budget": 1,
+  "hard_stop_at": "2026-10-09T01:53:48-07:00",
+  "assignment_id": "P38_CORE06_MODULE",
+  "inputs": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/workfiles/outer_local_initial.blend",
+      "sha256": "0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/data/fixed_handoff.json",
+      "sha256": "19485bca3f661f91708d46653ad6bce4cbc255e9e71d63be1a6e3e005ac517b0"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/reports/DELIVERY.md",
+      "sha256": "6e6cd012fdd92d6e7d1357a204ca1b29977865144971e3a6314e84ebab733e7a"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/data/parameters.json",
+      "sha256": "ce3608c63f05ad9d7748485feacc97bbe3dcb545901ce10171a3049ba3b1ba05"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_1739_core_outer_stage_acceptance_v18/reports/DECISION.md",
+      "sha256": "0e458952d84370e05ad3607468c258ee52218889dd5ea3e8cf52be2a834619a7"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1722_c_core_outer_initial_review_v01/reports/INDEPENDENT_REVIEW.md",
+      "sha256": "6edc7ba0bb61b20321db4a7bca8c61f8db01e7aaa982907cd3d3665d4e10b253"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1722_c_core_outer_initial_review_v01/reports/VISUAL_REVIEW.md",
+      "sha256": "ca16bd63fa8bfedcc05061b2087ca0aee3e7a145ddcee9c2ec9963fdadba598e"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1722_c_core_outer_initial_review_v01/data/structure_audit.json",
+      "sha256": "4d4fecb911ce324929d6f3b37deaa5ba588b9cfc0fa33eabec6d86e57f5713f1"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1722_c_core_outer_initial_review_v01/data/contact_audit.json",
+      "sha256": "b8c106ba55906ac22b295719ee98aa51564c66dc425f208d38d07aa8244908ef"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1722_c_core_outer_initial_review_v01/data/actual_scene.json",
+      "sha256": "11449dbc1ffc9572b3cda6d6316092b565b8a8ced08be6daa798bbbbc304056a"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_0400_core_outer_repair_plan_v13/reports/TASK_CONTRACT.md",
+      "sha256": "04f48580fad6c2755bb141ce61b59a180d42450bf03e87326271cdcb6914c256"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+      "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+      "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36/data/fixed_handoff.json",
+      "sha256": "13e900b25cd95896571b9332700da6e600639f8e1273e47c1fb32a60b9803605"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36/data/scene_manifest.json",
+      "sha256": "4b995ca0d2f99216d3dce35e7055da5690cef47fec10811ab7f20bf00ebbc18a"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36/reports/SECTOR06_DIAGNOSIS.md",
+      "sha256": "f71996f7516a16b50481fd11d0a83fb7556756bfc39cd78d0a2828e6ebdd6236"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36/reports/NEXT_LOCAL_TASK.md",
+      "sha256": "e85c19684c705f95483964a0ecad9e4a20905a6eac292ff107a87a5a89603e06"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36/data/actual_sector06.json",
+      "sha256": "562112d7655c380d80e155398c1bbd0b2887de493fa9e6b3b7ce2b41730300f0"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36/data/contact_layer_audit.json",
+      "sha256": "b7a5c05b78d70b817e1c6b2543dbbc66e6dd531246aa815d2914a9ebfb6ff09d"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36/data/pair_audit06.json",
+      "sha256": "d0cacb446bebe2ba3e45fcc586ec59d98fff71d922f88f656e91788c7fec0a72"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36/models/checkpoints/core05_outer_context_stage_checkpoint.blend",
+      "sha256": "0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_bounded_workflow_trial_v01/reports/TRIAL_BOUNDARY.md",
+      "sha256": "e94c3295aafeee560748fb00b0cfbb659927f19838c93cf60e8bdeac842fe843"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_bounded_workflow_trial_v01/data/user_authorization.json",
+      "sha256": "f09fcdf46cafd47f6fd2f8b535a962f8bc30c6220c21220619d478ef024cc519"
+    }
+  ],
+  "instruction": "Only registered trial commands; original unrelated work remains paused. Submit exact argv/refs to P."
+}

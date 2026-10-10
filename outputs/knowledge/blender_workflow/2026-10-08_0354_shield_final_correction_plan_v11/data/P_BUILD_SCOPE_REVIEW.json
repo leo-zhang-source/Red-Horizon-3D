@@ -1,0 +1,43 @@
+{
+  "task_id": "B30_BUILD_FINAL",
+  "registration_sha256": "3f52a0f5ef7c536f9879df270b1d8e0155858e0ac6cca5eb06860938608cf81c",
+  "scope_review": "accepted_for_bounded_execution",
+  "module_ids": [
+    "B14.shield.root.1",
+    "B14.shield.inner.1",
+    "ext.rcs.-1.0.body",
+    "ext.rcs.-1.0.flange",
+    "ext.rcs.-1.0.mount",
+    "ext.rcs.-1.0.nozzle",
+    "ext.rcs.-1.0.throat",
+    "ext.rcs.-1.1.body",
+    "ext.rcs.-1.1.flange",
+    "ext.rcs.-1.1.mount",
+    "ext.rcs.-1.1.nozzle",
+    "ext.rcs.-1.1.throat",
+    "ext.rcs.1.0.body",
+    "ext.rcs.1.0.flange",
+    "ext.rcs.1.0.mount",
+    "ext.rcs.1.0.nozzle",
+    "ext.rcs.1.0.throat",
+    "ext.rcs.1.1.body",
+    "ext.rcs.1.1.flange",
+    "ext.rcs.1.1.mount",
+    "ext.rcs.1.1.nozzle",
+    "ext.rcs.1.1.throat",
+    "ext.repair_skin.lower",
+    "ext.repair_skin.upper"
+  ],
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_0354_shield_final_correction_v30",
+  "findings": [
+    "P read build_final.py, compile_mesh.py, scene_records.py, fixed parameters and SPEC completely; no Blender execution by P.",
+    "Only two target shield geometries replaced; target-only removal of old generating modifiers is disclosed geometry replacement. All target nongeometry properties and original source modifiers remain protected.",
+    "Twenty-two original objects restored unchanged from frozen v06; 1935 R3 non-target and 1672 original-source records checked, with overlap accounted for; expected scene count 1959.",
+    "One final attempt is marked consumed before compiler execution; compiler invoked only inside registered model operation; no automatic correction loop.",
+    "Shared XY lattice and float32 checks enforce the frozen 0.0001 m representation bound. Nearest-source fallback and numerical compiler checks do not establish actual full-source clearance or independent acceptance; B and C must verify actual candidate.",
+    "Closed oriented topology, face attributes, unchanged original materials/world and protected records are required; candidate remains provisional until independent checks and matched actual views."
+  ],
+  "guard_preflight": "passed",
+  "registered_at": "2026-10-08T11:10:46.179466+00:00",
+  "model_execution": "by B only, not executed by P"
+}

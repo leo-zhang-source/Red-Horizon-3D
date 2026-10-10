@@ -1,0 +1,28 @@
+{
+  "task": "P36_PROTOCOL_DEFINITION_COMPLETION",
+  "role": "B_SURFACE",
+  "project_stage_ref": "P36 TASK_CONTRACT",
+  "method_stage": [
+    "M1",
+    "M2"
+  ],
+  "status": "definitions_fixed_pending_P_C",
+  "inputs": "38 fixed inputs plus contract and 20 static script bindings",
+  "synthetic_attempts": 1,
+  "synthetic_passed": 99,
+  "synthetic_corrections": 0,
+  "production_numeric": 0,
+  "model": 0,
+  "Blender": 0,
+  "render": 0,
+  "old_B48_used": 1,
+  "old_B41_used": 1,
+  "new_production_budget": 0,
+  "old_B53": "read_only",
+  "C_review": "pending",
+  "A_final_scope_decision": "after_C_closure",
+  "visual": "not_applicable",
+  "mathematics": "unverified",
+  "future_capacity": "unknown",
+  "next_action": "P verify -> C independent definition closure; same-scope P/B/C revision loop; no production"
+}

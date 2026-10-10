@@ -1,0 +1,19 @@
+{
+  "run_id": "2026-10-08_0056_main_gun_seating_v21",
+  "title": "P02 main gun low seating l0 technical sample",
+  "status": "technical_checks_passed_B_visual_not_passed_C_pending",
+  "source_run": "2026-10-08_0012_weapon_support_sample_v19",
+  "main_artifacts": [
+    "reports/L0_HANDOFF.md",
+    "reports/L0_VISUAL_REVIEW.md",
+    "data/scene_manifest_l0.json",
+    "workfiles/main_seating_l0.blend"
+  ],
+  "tags": [
+    "mantis_lux",
+    "weapons",
+    "P02",
+    "sample"
+  ],
+  "note": "P serial merge; not accepted checkpoint"
+}

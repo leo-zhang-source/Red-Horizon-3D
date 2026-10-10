@@ -1,0 +1,15 @@
+{
+  "task": "C_P23_B42_READONLY_POSE_INDEPENDENT_REVIEW",
+  "role": "C",
+  "status": "independent_117_pose_method_review_passed_geometry_stages_unrun",
+  "fixed_handoff_sha256": "fbefda77e05e6c5eb3ca8d13dedcc5f19411355b9bc02044679bca51109537fa",
+  "candidate_sha256": "fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a",
+  "planned_numeric_script": "scripts/recompute_pose.py",
+  "planned_blender_supplement": "scripts/protection_supplement.py",
+  "blender_executions": 1,
+  "model_writes": 0,
+  "finding": "B42 actual world vertices max 8.767430676925869e-05m across 117 poses/2574 meshes; all 1913 protected matrices unchanged at every sampled pose; full 1938-object restoration exact; original B38 retains 100 exceedances",
+  "report": "reports/INDEPENDENT_B42_POSE_REVIEW.md",
+  "evidence": ["data/independent_pose_results.json", "data/independent_supplement_audit.json", "data/neutral_full_snapshot.json", "data/restored_full_snapshot.json"],
+  "next_action": "send_to_A_and_P; P may separately register later eight actual geometry stages; no model promotion"
+}

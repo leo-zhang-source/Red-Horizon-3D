@@ -1,0 +1,54 @@
+{
+  "settings": {
+    "export_format": "GLB",
+    "use_selection": true,
+    "export_animations": true,
+    "export_animation_mode": "ACTIONS",
+    "export_anim_single_armature": true,
+    "export_force_sampling": true,
+    "export_frame_step": 1,
+    "export_frame_range": false,
+    "export_anim_slide_to_zero": true,
+    "export_optimize_animation_size": false,
+    "export_rest_position_armature": true,
+    "export_current_frame": true,
+    "export_reset_pose_bones": true,
+    "export_skins": true,
+    "export_def_bones": false,
+    "export_apply": true,
+    "export_yup": true,
+    "export_extras": true,
+    "export_cameras": true,
+    "export_lights": true,
+    "export_merge_animation": "ACTION"
+  },
+  "outputs": [
+    {
+      "file": "RobotArm_ARES_Service_v09.glb",
+      "nodes": 128,
+      "meshes": 95,
+      "animations": [
+        "Robot_Deploy_OneShot",
+        "Robot_Maintenance_Full_OneShot",
+        "Robot_Retract_OneShot",
+        "Robot_Work_Loop"
+      ],
+      "skins": 1
+    },
+    {
+      "file": "Red_Horizon_ARES07_Aircraft_v09.glb",
+      "nodes": 2415,
+      "meshes": 2291,
+      "animations": [
+        "Robot_Deploy_OneShot",
+        "Robot_Maintenance_Full_OneShot",
+        "Robot_Retract_OneShot",
+        "Robot_Work_Loop"
+      ],
+      "skins": 1
+    }
+  ],
+  "static_world_matrix_max_error_m": 0,
+  "static_material_assignment_errors": [],
+  "export_runtime_dependencies": []
+}

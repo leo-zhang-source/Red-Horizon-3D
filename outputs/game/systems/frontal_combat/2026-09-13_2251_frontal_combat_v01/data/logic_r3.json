@@ -1,0 +1,149 @@
+{
+ "checks": 35,
+ "failures": [
+  "A4 a muzzle-to-target line through a pillar is blocked",
+  "A5 no legal position outside the gap is safe (incl. blocker shadows)"
+ ],
+ "results": {
+  "A1 26 directions x 6 s: hull never leaves arena or enters blockers": {
+   "detail": "worst margin 0.0000",
+   "ok": true
+  },
+  "A1 all six faces reachable (hull outline, not centre)": {
+   "detail": "[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]",
+   "ok": true
+  },
+  "A1 descending over the ridge stops on its top": {
+   "detail": "y 7.002",
+   "ok": true
+  },
+  "A1 diagonal is not faster than a single axis": {
+   "detail": "diag 12.17 m/s, lateral 14.0",
+   "ok": true
+  },
+  "A1 low flight stops at the ridge side": {
+   "detail": "x 3.608, ridge limit 3.610",
+   "ok": true
+  },
+  "A1 releasing input settles quickly": {
+   "detail": "0.167 s",
+   "ok": true
+  },
+  "A4 a dash sweeping through a waiting round is detected": {
+   "detail": "",
+   "ok": true
+  },
+  "A4 a muzzle-to-target line through a pillar is blocked": {
+   "detail": "t 0.000",
+   "ok": false
+  },
+  "A4 a round crossing the core in one long step still hits": {
+   "detail": "",
+   "ok": true
+  },
+  "A4 a round passing 5 m in front does not hit": {
+   "detail": "",
+   "ok": true
+  },
+  "A4 dash invulnerability lets a round pass without consuming it": {
+   "detail": "",
+   "ok": true
+  },
+  "A4 hurt protection stops same-instant drain but never chains into permanent invulnerability": {
+   "detail": "[0.0, 0.6, 1.2]",
+   "ok": true
+  },
+  "A4 one round damages once and is consumed": {
+   "detail": "hits 1 hp 4",
+   "ok": true
+  },
+  "A4 same screen position, 12 m deeper: no hit": {
+   "detail": "screen gap 0.00 px",
+   "ok": true
+  },
+  "A5 every gap is a legal hull position (ridge respected)": {
+   "detail": "0",
+   "ok": true
+  },
+  "A5 first wall reachable from anywhere without dashing": {
+   "detail": "worst margin 3.60 s",
+   "ok": true
+  },
+  "A5 gap to next gap reachable at the late (fastest) rhythm": {
+   "detail": "worst margin 1.87 s",
+   "ok": true
+  },
+  "A5 hex spacing leaves no hole the core fits through": {
+   "detail": "hole 1.270 < clearance 1.350",
+   "ok": true
+  },
+  "A5 next gap reachable even from the far corners at the late rhythm": {
+   "detail": "worst margin 1.21 s",
+   "ok": true
+  },
+  "A5 no legal position outside the gap is safe (incl. blocker shadows)": {
+   "detail": "1236 uncovered of 22342 samples",
+   "ok": false
+  },
+  "A5 no single spot is inside every rotating gap": {
+   "detail": "",
+   "ok": true
+  },
+  "A5 the core is safe anywhere inside the gap": {
+   "detail": "0",
+   "ok": true
+  },
+  "A5 wall facts": {
+   "detail": "rounds/wall 173, region [P: (-14.6097, 5.0), S: (29.2194, 17.3546)], clearance 1.35",
+   "ok": true
+  },
+  "A5 walls cross the whole depth: backing off only delays them": {
+   "detail": "6.8 s to kill depth",
+   "ok": true
+  },
+  "A5 warning to first possible hit (player waiting at the front)": {
+   "detail": "3.44 s",
+   "ok": true
+  },
+  "A6 Space without direction does nothing": {
+   "detail": "",
+   "ok": true
+  },
+  "A6 dash cannot pass through the ridge": {
+   "detail": "",
+   "ok": true
+  },
+  "A6 dash distance and duration": {
+   "detail": "9.000 m in 0.221 s",
+   "ok": true
+  },
+  "A6 dash into the arena edge is truncated; invulnerability still ends on time": {
+   "detail": "x 14.610 / 14.610, last invuln 0.167 s",
+   "ok": true
+  },
+  "A6 dash spends the charge": {
+   "detail": "",
+   "ok": true
+  },
+  "A6 invulnerable only inside its window": {
+   "detail": "0.033-0.188 s",
+   "ok": true
+  },
+  "A6 no charge: no second dash": {
+   "detail": "",
+   "ok": true
+  },
+  "A6 no direction: no dash, no charge spent": {
+   "detail": "",
+   "ok": true
+  },
+  "A6 recharge starts after the dash ends": {
+   "detail": "2.225 s",
+   "ok": true
+  },
+  "parameters": {
+   "detail": "{\"camera\":{\"back_distance\":\"26.0\",\"combat_fov\":\"65.0\",\"follow_fraction\":\"Vector3(0.35, 0.5, 0.85)\",\"follow_response\":\"5.0\",\"height\":\"10.0\",\"look_ahead\":\"40.0\",\"look_height\":\"1.0\"},\"enemy\":{\"altitude_max\":\"24.0\",\"altitude_min\":\"8.0\",\"altitude_offset\":\"3.0\",\"altitude_response\":\"0.8\",\"auto_static_time\":\"14.0\",\"max_hp\":\"400\",\"sweep_amplitude\":\"10.0\",\"sweep_period\":\"9.0\"},\"enemy_rounds\":{\"capacity\":\"1024\",\"core_color\":\"Color(1, 0.96, 1, 1)\",\"grow_time\":\"0.35\",\"kill_z\":\"-45.0\",\"max_life\":\"14.0\",\"rim_color\":\"Color(1, 0.16, 0.82, 1)\",\"trail_length\":\"2.6\"},\"gun\":{\"assist_pixels\":\"60.0\",\"assist_release_pixels\":\"95.0\",\"capacity\":\"256\",\"damage\":\"1\",\"fire_arc_degrees\":\"28.0\",\"fire_rate\":\"12.0\",\"hit_tolerance\":\"0.5\",\"round_radius\":\"0.12\",\"round_range\":\"160.0\",\"round_speed\":\"220.0\"},\"hull\":\"AABB(-5.3903, 0, -5.3, 10.7806, 4.6454, 11.5)\",\"player\":{\"acceleration\":\"60.0\",\"attitude_response\":\"8.0\",\"bank_degrees\":\"22.0\",\"core_offset\":\"Vector3(0, 2, 0.5)\",\"core_radius\":\"0.55\",\"dash_distance\":\"9.0\",\"dash_duration\":\"0.22\",\"dash_invuln_end\":\"0.19\",\"dash_invuln_start\":\"0.03\",\"dash_recharge\":\"2.0\",\"deceleration\":\"90.0\",\"depth_speed\":\"8.0\",\"hurt_protection\":\"0.6\",\"lateral_speed\":\"14.0\",\"max_hp\":\"5\",\"pitch_degrees\":\"7.0\",\"vertical_speed\":\"10.0\"},\"scene\":{\"arena\":\"AABB(-20, 3, -12, 40, 22, 26)\",\"enemy_home\":\"Vector3(0, 13, 70)\",\"first_wall_delay\":\"1.5\",\"gap_size\":\"Vector2(5, 4)\",\"pillars\":\"Array[AABB]([AABB(9, 0, 50, 3, 16, 3), AABB(-12, 0, 50, 3, 16, 3)])\",\"ridge\":\"AABB(9, 0, -16, 5, 7, 34)\",\"round_radius\":\"0.8\",\"spawn\":\"Vector3(0, 9, -2)\",\"wall_form_z\":\"44.0\",\"wall_interval\":\"4.2\",\"wall_interval_late\":\"3.4\",\"wall_spacing\":\"2.2\",\"wall_speed\":\"13.0\",\"wall_telegraph\":\"0.8\"}}",
+   "ok": true
+  }
+ }
+}

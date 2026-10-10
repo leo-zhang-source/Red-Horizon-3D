@@ -1,0 +1,870 @@
+{
+  "passed": 99,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "legacy_projection_roundtrip_0",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "legacy_projection_roundtrip_1",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "legacy_projection_roundtrip_2",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "legacy_projection_roundtrip_3",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "legacy_projection_roundtrip_4",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "legacy_projection_roundtrip_5",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "legacy_projection_roundtrip_6",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "legacy_projection_roundtrip_7",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "legacy_projection_roundtrip_8",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "legacy_projection_roundtrip_9",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "legacy_projection_roundtrip_10",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "legacy_projection_roundtrip_11",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "legacy_projection_roundtrip_12",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "legacy_projection_roundtrip_13",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "legacy_projection_roundtrip_14",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "legacy_projection_roundtrip_15",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "C_fraction_counterexample_repaired",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "fraction_and_literal_list_share_legacy_domain",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "typed_cross_reference_grammar",
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "key_projection_collision",
+      "passed": true,
+      "expect": "reject",
+      "observed": "projected_key_collision",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "old_unsupported_frozenset",
+      "passed": true,
+      "expect": "reject",
+      "observed": "old_unsupported_type",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "old_unsupported_bytes",
+      "passed": true,
+      "expect": "reject",
+      "observed": "old_unsupported_type",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "old_unsupported_complex",
+      "passed": true,
+      "expect": "reject",
+      "observed": "old_unsupported_type",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "old_unsupported_mixed_set",
+      "passed": true,
+      "expect": "reject",
+      "observed": "old_set_unsortable",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "old_unsupported_tuple_key",
+      "passed": true,
+      "expect": "reject",
+      "observed": "old_unsupported_key",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "old_unsupported_nan",
+      "passed": true,
+      "expect": "reject",
+      "observed": "nonfinite",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "old_unsupported_infinity",
+      "passed": true,
+      "expect": "reject",
+      "observed": "nonfinite",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "cyclic_value",
+      "passed": true,
+      "expect": "reject",
+      "observed": "cycle",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "2049_bit_fraction",
+      "passed": true,
+      "expect": "reject",
+      "observed": "fraction_bits",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "2048_bit_fraction",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "typed_integer_leading_zero",
+      "passed": true,
+      "expect": "reject",
+      "observed": "int_canonical",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "typed_duplicate_dict_key",
+      "passed": true,
+      "expect": "reject",
+      "observed": "dict_key_order_or_duplicate",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "typed_unknown_tag",
+      "passed": true,
+      "expect": "reject",
+      "observed": "unknown_tag",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "typed_bool_is_not_int",
+      "passed": true,
+      "expect": "reject",
+      "observed": "bool_shape",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "json_type_sensitive_equality",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "fraction_equivalence_domain"
+      ]
+    },
+    {
+      "name": "exact_five_unsigned_keys",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "row_hash_wording"
+      ]
+    },
+    {
+      "name": "tamper_unsigned_seq",
+      "passed": true,
+      "expect": "reject",
+      "observed": "row_hash_mismatch",
+      "gaps": [
+        "row_hash_wording"
+      ]
+    },
+    {
+      "name": "tamper_unsigned_scope",
+      "passed": true,
+      "expect": "reject",
+      "observed": "row_hash_mismatch",
+      "gaps": [
+        "row_hash_wording"
+      ]
+    },
+    {
+      "name": "tamper_unsigned_meta",
+      "passed": true,
+      "expect": "reject",
+      "observed": "row_hash_mismatch",
+      "gaps": [
+        "row_hash_wording"
+      ]
+    },
+    {
+      "name": "tamper_unsigned_previous",
+      "passed": true,
+      "expect": "reject",
+      "observed": "row_hash_mismatch",
+      "gaps": [
+        "row_hash_wording"
+      ]
+    },
+    {
+      "name": "tamper_unsigned_payload",
+      "passed": true,
+      "expect": "reject",
+      "observed": "row_hash_mismatch",
+      "gaps": [
+        "row_hash_wording"
+      ]
+    },
+    {
+      "name": "hash_must_not_include_itself",
+      "passed": true,
+      "expect": "reject",
+      "observed": "unsigned_exact_five",
+      "gaps": [
+        "row_hash_wording"
+      ]
+    },
+    {
+      "name": "row_extra_field",
+      "passed": true,
+      "expect": "reject",
+      "observed": "row_exact_six",
+      "gaps": [
+        "row_hash_wording"
+      ]
+    },
+    {
+      "name": "row_boolean_seq",
+      "passed": true,
+      "expect": "reject",
+      "observed": "sequence_type",
+      "gaps": [
+        "row_hash_wording"
+      ]
+    },
+    {
+      "name": "independent_upstream_and_six_scope_rules",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "scope_expectation"
+      ]
+    },
+    {
+      "name": "upstream_omitted_face_even_if_catalog_agrees",
+      "passed": true,
+      "expect": "reject",
+      "observed": "upstream_not_complete",
+      "gaps": [
+        "scope_expectation"
+      ]
+    },
+    {
+      "name": "cyclic_upstream_self_certification",
+      "passed": true,
+      "expect": "reject",
+      "observed": "cyclic_upstream",
+      "gaps": [
+        "scope_expectation"
+      ]
+    },
+    {
+      "name": "missing_upstream_not_empty",
+      "passed": true,
+      "expect": "reject",
+      "observed": "missing_upstream_rule",
+      "gaps": [
+        "scope_expectation"
+      ]
+    },
+    {
+      "name": "omitted_whole_scope_PA",
+      "passed": true,
+      "expect": "reject",
+      "observed": "entire_scope_omission_or_extra",
+      "gaps": [
+        "scope_expectation"
+      ]
+    },
+    {
+      "name": "omitted_whole_scope_HP",
+      "passed": true,
+      "expect": "reject",
+      "observed": "entire_scope_omission_or_extra",
+      "gaps": [
+        "scope_expectation"
+      ]
+    },
+    {
+      "name": "omitted_whole_scope_KS",
+      "passed": true,
+      "expect": "reject",
+      "observed": "entire_scope_omission_or_extra",
+      "gaps": [
+        "scope_expectation"
+      ]
+    },
+    {
+      "name": "omitted_whole_scope_KO",
+      "passed": true,
+      "expect": "reject",
+      "observed": "entire_scope_omission_or_extra",
+      "gaps": [
+        "scope_expectation"
+      ]
+    },
+    {
+      "name": "omitted_whole_scope_FP",
+      "passed": true,
+      "expect": "reject",
+      "observed": "entire_scope_omission_or_extra",
+      "gaps": [
+        "scope_expectation"
+      ]
+    },
+    {
+      "name": "omitted_whole_scope_RP",
+      "passed": true,
+      "expect": "reject",
+      "observed": "entire_scope_omission_or_extra",
+      "gaps": [
+        "scope_expectation"
+      ]
+    },
+    {
+      "name": "omitted_entire_table",
+      "passed": true,
+      "expect": "reject",
+      "observed": "entire_table_omission",
+      "gaps": [
+        "scope_expectation"
+      ]
+    },
+    {
+      "name": "wrong_root_with_recomputed_hash",
+      "passed": true,
+      "expect": "reject",
+      "observed": "scope_root_context_order",
+      "gaps": [
+        "scope_expectation"
+      ]
+    },
+    {
+      "name": "empty_call_must_exist",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "scope_expectation"
+      ]
+    },
+    {
+      "name": "empty_call_omitted",
+      "passed": true,
+      "expect": "reject",
+      "observed": "entire_scope_omission_or_extra",
+      "gaps": [
+        "scope_expectation"
+      ]
+    },
+    {
+      "name": "all_29_registered_stages",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "scope_expectation"
+      ]
+    },
+    {
+      "name": "whole_stage_omitted",
+      "passed": true,
+      "expect": "reject",
+      "observed": "missing_or_extra_stage",
+      "gaps": [
+        "scope_expectation"
+      ]
+    },
+    {
+      "name": "self_consistent_omitted_catalog_digest",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "scope_expectation"
+      ]
+    },
+    {
+      "name": "C_entire_B_scope_omission",
+      "passed": true,
+      "expect": "reject",
+      "observed": "entire_scope_omission_or_extra",
+      "gaps": [
+        "scope_expectation"
+      ]
+    },
+    {
+      "name": "C_A_and_B_complete",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "scope_expectation"
+      ]
+    },
+    {
+      "name": "contiguous_and_explicit_empty_scope",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "stream_order"
+      ]
+    },
+    {
+      "name": "scope_stream_interleave",
+      "passed": true,
+      "expect": "reject",
+      "observed": "scope_interleave",
+      "gaps": [
+        "scope_expectation",
+        "stream_order"
+      ]
+    },
+    {
+      "name": "scope_stream_order",
+      "passed": true,
+      "expect": "reject",
+      "observed": "scope_order_or_reopen",
+      "gaps": [
+        "scope_expectation",
+        "stream_order"
+      ]
+    },
+    {
+      "name": "scope_stream_reopen",
+      "passed": true,
+      "expect": "reject",
+      "observed": "scope_order_or_reopen",
+      "gaps": [
+        "scope_expectation",
+        "stream_order"
+      ]
+    },
+    {
+      "name": "scope_stream_orphan",
+      "passed": true,
+      "expect": "reject",
+      "observed": "row_orphan_or_wrong_scope",
+      "gaps": [
+        "scope_expectation",
+        "stream_order"
+      ]
+    },
+    {
+      "name": "scope_stream_missing_end",
+      "passed": true,
+      "expect": "reject",
+      "observed": "missing_scope_or_end",
+      "gaps": [
+        "scope_expectation",
+        "stream_order"
+      ]
+    },
+    {
+      "name": "scope_stream_wrong_scope_row",
+      "passed": true,
+      "expect": "reject",
+      "observed": "row_orphan_or_wrong_scope",
+      "gaps": [
+        "scope_expectation",
+        "stream_order"
+      ]
+    },
+    {
+      "name": "same_spelling_distinct_domains",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "typed_cross_reference_grammar"
+      ]
+    },
+    {
+      "name": "wrong_namespace",
+      "passed": true,
+      "expect": "reject",
+      "observed": "reference_cardinality",
+      "gaps": [
+        "typed_cross_reference_grammar"
+      ]
+    },
+    {
+      "name": "wrong_scope_context",
+      "passed": true,
+      "expect": "reject",
+      "observed": "reference_cardinality",
+      "gaps": [
+        "scope_expectation",
+        "typed_cross_reference_grammar"
+      ]
+    },
+    {
+      "name": "duplicate_target_is_ambiguous",
+      "passed": true,
+      "expect": "reject",
+      "observed": "reference_cardinality",
+      "gaps": [
+        "typed_cross_reference_grammar"
+      ]
+    },
+    {
+      "name": "unresolved_forward_reference",
+      "passed": true,
+      "expect": "reject",
+      "observed": "reference_cardinality",
+      "gaps": [
+        "typed_cross_reference_grammar"
+      ]
+    },
+    {
+      "name": "forward_reference_finally_unique",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "typed_cross_reference_grammar"
+      ]
+    },
+    {
+      "name": "shape_triple",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "typed_cross_reference_grammar"
+      ]
+    },
+    {
+      "name": "shape_empty",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "typed_cross_reference_grammar"
+      ]
+    },
+    {
+      "name": "shape_nullable",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "typed_cross_reference_grammar"
+      ]
+    },
+    {
+      "name": "shape_wrong_arity",
+      "passed": true,
+      "expect": "reject",
+      "observed": "wrong_shape_cardinality",
+      "gaps": [
+        "typed_cross_reference_grammar"
+      ]
+    },
+    {
+      "name": "shape_wrong_value_shape",
+      "passed": true,
+      "expect": "reject",
+      "observed": "list_required",
+      "gaps": [
+        "typed_cross_reference_grammar"
+      ]
+    },
+    {
+      "name": "shape_null_not_empty",
+      "passed": true,
+      "expect": "reject",
+      "observed": "list_required",
+      "gaps": [
+        "typed_cross_reference_grammar"
+      ]
+    },
+    {
+      "name": "shape_boolean_index",
+      "passed": true,
+      "expect": "reject",
+      "observed": "reference_element_type",
+      "gaps": [
+        "typed_cross_reference_grammar"
+      ]
+    },
+    {
+      "name": "index_exact_budget",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "stream_order"
+      ]
+    },
+    {
+      "name": "index_table_overflow",
+      "passed": true,
+      "expect": "reject",
+      "observed": "index_table_capacity",
+      "gaps": [
+        "scope_expectation",
+        "stream_order"
+      ]
+    },
+    {
+      "name": "index_total_overflow",
+      "passed": true,
+      "expect": "reject",
+      "observed": "index_total_capacity",
+      "gaps": [
+        "stream_order"
+      ]
+    },
+    {
+      "name": "merge_scratch_also_counts",
+      "passed": true,
+      "expect": "reject",
+      "observed": "index_table_capacity",
+      "gaps": [
+        "stream_order"
+      ]
+    },
+    {
+      "name": "premarker_parse_geometry",
+      "passed": true,
+      "expect": "reject",
+      "observed": "production_before_durable_marker",
+      "gaps": [
+        "pre_marker_read"
+      ]
+    },
+    {
+      "name": "premarker_construct",
+      "passed": true,
+      "expect": "reject",
+      "observed": "production_before_durable_marker",
+      "gaps": [
+        "pre_marker_read"
+      ]
+    },
+    {
+      "name": "premarker_solve",
+      "passed": true,
+      "expect": "reject",
+      "observed": "production_before_durable_marker",
+      "gaps": [
+        "pre_marker_read"
+      ]
+    },
+    {
+      "name": "premarker_stream_hash_only",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "pre_marker_read"
+      ]
+    },
+    {
+      "name": "premarker_registration_identity",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "pre_marker_read"
+      ]
+    },
+    {
+      "name": "created_not_durable_cannot_parse",
+      "passed": true,
+      "expect": "reject",
+      "observed": "marker_not_durable_spent",
+      "gaps": [
+        "pre_marker_read"
+      ]
+    },
+    {
+      "name": "creation_already_spent",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "pre_marker_read"
+      ]
+    },
+    {
+      "name": "post_durable_parse",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "pre_marker_read"
+      ]
+    },
+    {
+      "name": "second_marker_after_durable",
+      "passed": true,
+      "expect": "reject",
+      "observed": "duplicate_or_invalid_operation",
+      "gaps": [
+        "pre_marker_read"
+      ]
+    },
+    {
+      "name": "damaged_existing_marker_spent",
+      "passed": true,
+      "expect": "reject",
+      "observed": "spent_no_restart",
+      "gaps": [
+        "pre_marker_read"
+      ]
+    },
+    {
+      "name": "missing_marker_but_history_spent",
+      "passed": true,
+      "expect": "reject",
+      "observed": "spent_no_restart",
+      "gaps": [
+        "pre_marker_read"
+      ]
+    },
+    {
+      "name": "66_complete_table_correspondence",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "scope_expectation",
+        "typed_cross_reference_grammar"
+      ]
+    },
+    {
+      "name": "79_emit_variants_bound",
+      "passed": true,
+      "expect": "accept",
+      "gaps": [
+        "typed_cross_reference_grammar"
+      ]
+    }
+  ],
+  "mathematical_checks": false,
+  "production_implementation": false
+}

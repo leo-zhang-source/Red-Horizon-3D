@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "R through input handler restarts while paused": {
+      "detail": null,
+      "ok": false
+    },
+    "READY frames excluded from fight stats": {
+      "detail": 1,
+      "ok": false
+    },
+    "paused frames excluded from fight stats": {
+      "detail": 1,
+      "ok": false
+    },
+    "restart clears per-match performance state": {
+      "detail": null,
+      "ok": false
+    }
+  },
+  "failures": [
+    "READY frames excluded from fight stats",
+    "paused frames excluded from fight stats",
+    "R through input handler restarts while paused",
+    "restart clears per-match performance state"
+  ]
+}

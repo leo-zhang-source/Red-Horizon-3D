@@ -1,0 +1,54 @@
+{
+  "A": "01a1149d-1e3e-70b0-958c-31c56f941ff9",
+  "P": "01a11a3c-0039-74d2-bbd6-3ea560c215ce",
+  "B_existing": [
+    "01a11a29-9f49-7192-bd0a-cb0fe370a73c"
+  ],
+  "C": "01a119ef-aef0-74e0-8cdd-26096f530faa",
+  "status": "P_released_three_B_dispatched_and_active",
+  "new_B_threads": [
+    "01a11a48-c1a8-7c22-a651-aa3e545ca499",
+    "01a11a48-c47c-7eb3-8021-e089b2447a10"
+  ],
+  "B_handoff": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/reports/P_HANDOFF.md",
+    "sha256": "e2a0b0a5810d384f18db43b4bdd403e7c83b59ca1cad39ab1bc359d657660ea6"
+  },
+  "scope": "立即切换，保留旧内容；未派新B不称已并行",
+  "transition_control": "config/blender_workflow_control.json",
+  "planner_coordination_ref": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/data/coordination.json",
+  "planning_contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/data/plan_release.json",
+    "sha256": "2c03f716255f221db9eb3017105012beaeb1287c03e0f9c3f1e7c504f72e38ab"
+  },
+  "B_modules": {
+    "B_SURFACE": {
+      "thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+      "status": "active_reading_published_plan",
+      "assignment": "P01_B_SURFACE_DIAG",
+      "output_root": "outputs/art/assets/mantis_lux/2026-10-07_2351_surface_propulsion_v17"
+    },
+    "B_WEAPONS": {
+      "thread_id": "01a11a48-c1a8-7c22-a651-aa3e545ca499",
+      "status": "accepted_preparing_readonly_inspect",
+      "assignment": "P01_B_WEAPONS_DIAG",
+      "output_root": "outputs/art/assets/mantis_lux/2026-10-07_2351_weapons_module_v15"
+    },
+    "B_CORE": {
+      "thread_id": "01a11a48-c47c-7eb3-8021-e089b2447a10",
+      "status": "accepted_preparing_readonly_inspect",
+      "assignment": "P01_B_CORE_DIAG",
+      "output_root": "outputs/art/assets/mantis_lux/2026-10-07_2351_core_module_v16"
+    }
+  },
+  "parallel_evidence": {
+    "tool": "mcp__codex_app__wait_threads",
+    "observed": "all three active in same snapshot",
+    "cursors": {
+      "B_SURFACE": "e7607489-0d78-4300-87df-0fa71c237810:8",
+      "B_WEAPONS": "68306cbf-a47f-4c8e-8219-c8ba4601d2e2:1",
+      "B_CORE": "6642de61-8bbf-4479-8c89-f24f7bc9de69:1"
+    },
+    "phase": "fixed R3 diagnosis and local method preparation; no model acceptance claimed"
+  }
+}

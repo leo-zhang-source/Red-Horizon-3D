@@ -1,0 +1,18 @@
+{
+  "packet_sha256": "13a948c1c1084a119514032e8055b0ab934d604668bc3ed27acd929fd9261514",
+  "images": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37/previews/overview.png",
+      "sha256": "97166ad07d10e0297ebebe86ff5f3457a90314de46f5196baf83e4f7fbb5fbd5",
+      "actually_opened_by": "P",
+      "observation": "Actual constraint lines extend across titles/legend; readable locator but cluttered. Failure cell displays as line at ordinary float/pixel scale; positive exact width/area cannot be visually certified. Preserve original images; rational data required."
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37/previews/failure_cell.png",
+      "sha256": "3177ba8afbf8e66390e5e8b9ce752d028611c23375e5de04be361418c2391892",
+      "actually_opened_by": "P",
+      "observation": "Actual constraint lines extend across titles/legend; readable locator but cluttered. Failure cell displays as line at ordinary float/pixel scale; positive exact width/area cannot be visually certified. Preserve original images; rational data required."
+    }
+  ],
+  "report_read": "FAILURE_HANDOFF plus REFERENCE_COUNT_CLARIFICATION; runtime57 and separatelyverified registration1 remain distinct"
+}

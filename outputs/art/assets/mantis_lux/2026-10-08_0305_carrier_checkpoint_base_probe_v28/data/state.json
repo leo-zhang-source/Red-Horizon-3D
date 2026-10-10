@@ -1,0 +1,35 @@
+{
+  "assignment": "P09_CORE_CHECKPOINT_BASE_PROBE",
+  "status": "checkpoint_archived_readonly_diagnosis_complete_pending_C_boundary_review",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_0305_core_base_diagnosis_plan_v09/reports/TASK_CONTRACT.md",
+    "sha256": "ba945cf643b9b7289837a3fcd97a260ae22d207e34b877b16c2db8c27017eaab"
+  },
+  "spec_path": "reports/SPEC.md",
+  "plan_path": "reports/PLAN.md",
+  "manifest_path": "data/scene_manifest.json",
+  "checkpoint": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/models/checkpoints/carrier05_context_technical_checkpoint.blend",
+    "sha256": "ddfff263629ee9fe39ca54d20e36f2cba6ef2679ed7bd4404ea68233d5ba3df4"
+  },
+  "accepted_scope": "carrier05 only structural/contact/no new visible protrusion; hidden top/whole context excluded",
+  "diagnosis": "actual_R3_a4_t0_inspected_numeric_and_original_image_review_complete",
+  "model_repair_authorized": false,
+  "model_attempts": 0,
+  "historical_P01_corrections": 3,
+  "P06_corrections": 0,
+  "next_action": "P\u2192C diagnostic/protection review\u2192A protection-scope decision; separately register shoe read-only full topology extraction before P freezes any repair contract",
+  "program_checks": "readonly exact source hashes and snapshots; numeric geometry/contact preflight complete",
+  "visual_review": "original three renders and actual-data diagrams viewed; proposed repair visual effect untested",
+  "user_acceptance": "no new acceptance; existing C carrier05 limited technical scope only",
+  "blocker": "outer shoe contact needs explicit additional scope; no repair authorization",
+  "evidence": [
+    "data/base_summary.json",
+    "data/diagnostic_analysis.json",
+    "reports/DIAGNOSIS.md",
+    "logs/03_inspect_base.log",
+    "logs/08_diagram_labels.log"
+  ],
+  "missing_before_construction": "outer.1 complete top/sidewall face and vertex IDs not in P09 extractor; exact downward164 triangles and34perimeter edges are archived",
+  "journal": "sync completed; error8b80152a5352 and lesson989eca705b80 appended"
+}

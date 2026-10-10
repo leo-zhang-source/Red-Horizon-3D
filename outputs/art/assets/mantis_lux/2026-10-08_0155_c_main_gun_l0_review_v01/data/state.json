@@ -1,0 +1,14 @@
+{
+  "task_id": "C_P02_MAIN_GUN_L0_REVIEW",
+  "status": "visual_failed",
+  "candidate": "outputs/art/assets/mantis_lux/2026-10-08_0056_main_gun_seating_v21/workfiles/main_seating_l0.blend",
+  "candidate_sha256": "40f4ce91f48f5b07a39a784b07d960b57772ec3f443fe56a5d37567bd4b87de6",
+  "last_accepted_checkpoint": null,
+  "handoff_check": "data/handoff_check.json",
+  "visual_review": "reports/MAIN_GUN_L0_REVIEW.md",
+  "visual_status": "failed_side_pedestal",
+  "independent_blender_status": "not_run_visual_gate_failed",
+  "author_checks": "18+3 scoped passed per fixed B package; not C verified",
+  "attempt_count_c": 1,
+  "next_step": "P/A review design failure; B changes only after new dispatch; C reviews new fixed candidate"
+}

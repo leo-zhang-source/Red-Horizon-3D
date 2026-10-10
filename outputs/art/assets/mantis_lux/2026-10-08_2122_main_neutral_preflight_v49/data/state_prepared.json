@@ -1,0 +1,16 @@
+{
+  "assignment": "P30_MAIN_NEUTRAL_PREFLIGHT",
+  "status": "prepared_pending_P_registration",
+  "production_runs": 0,
+  "Blender_runs": 0,
+  "model_writes": 0,
+  "fixture_result": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_2122_main_neutral_preflight_v49/data/synthetic_result.json",
+    "sha256": "2c4f6558923b70a7f65ca808469ca6258ec87f7fb73b6aeb56c74f74557820f8"
+  },
+  "scope": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_2122_main_neutral_preflight_v49/data/scene_manifest.json",
+    "sha256": "81bd76936b416541d50ed57670a624feba9b299f443b1e4cd0b20eb3324258fe"
+  },
+  "next": "P read/register exact code, independent arithmetic audit, inputs and resource limits before one true preflight"
+}

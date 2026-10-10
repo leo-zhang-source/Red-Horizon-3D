@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "timezone": "America/Los_Angeles",
+  "scan_roots": [
+    "outputs"
+  ],
+  "quarantine_dir": ".cleanup_quarantine",
+  "quarantine_retention_days": 30,
+  "automatic_rules": {
+    "metadata_junk": {
+      "enabled": true,
+      "file_names": [
+        ".DS_Store"
+      ],
+      "file_suffixes": [
+        ".pyc",
+        ".pyo"
+      ],
+      "directory_names": [
+        "__pycache__"
+      ],
+      "minimum_age_days": 0
+    },
+    "historical_engine_cache": {
+      "enabled": true,
+      "directory_names": [
+        ".godot"
+      ],
+      "minimum_age_days": 7,
+      "only_below_scan_roots": true
+    },
+    "run_temp": {
+      "enabled": true,
+      "directory_names": [
+        "temp"
+      ],
+      "minimum_age_days": 30,
+      "only_inside_registered_run": true
+    },
+    "superseded_previews": {
+      "enabled": true,
+      "path_segment": "previews",
+      "minimum_age_days": 120,
+      "status_contains_any": [
+        "superseded",
+        "failed",
+        "abandoned"
+      ],
+      "file_suffixes": [
+        ".avi",
+        ".jpeg",
+        ".jpg",
+        ".mov",
+        ".mp4",
+        ".png",
+        ".webm"
+      ]
+    },
+    "old_non_current_previews": {
+      "enabled": true,
+      "path_segment": "previews",
+      "minimum_age_days": 180,
+      "file_suffixes": [
+        ".avi",
+        ".jpeg",
+        ".jpg",
+        ".mov",
+        ".mp4",
+        ".png",
+        ".webm"
+      ]
+    }
+  },
+  "review_only": {
+    "large_file_threshold_mib": 100,
+    "duplicate_file_threshold_mib": 20
+  },
+  "protected": {
+    "roots": [
+      "current",
+      "docs",
+      "godot_project",
+      "tools",
+      "config",
+      "AGENTS.md",
+      "README.md"
+    ],
+    "protect_current_targets": true,
+    "protect_registry_primary_outputs": true,
+    "never_automatic_path_segments": [
+      "backups",
+      "data",
+      "exports",
+      "logs",
+      "models",
+      "reports",
+      "scripts",
+      "textures"
+    ],
+    "never_automatic_relative_paths": [
+      "renders/final"
+    ]
+  }
+}

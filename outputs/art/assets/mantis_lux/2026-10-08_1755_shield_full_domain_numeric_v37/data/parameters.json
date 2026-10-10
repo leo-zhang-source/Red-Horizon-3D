@@ -1,0 +1,25 @@
+{
+  "assignment": "P18_SHIELD_FULL_DOMAIN_NUMERIC",
+  "representation": "exact rational coordinates of immutable binary64 inputs, then a single direct IEEE754 binary32 mapping; no grid search",
+  "position_tolerance_m": 0.0001,
+  "bearing_gap_max_m": 0.02,
+  "watchdog_stop_seconds": 1740,
+  "worker_stop_seconds": 1680,
+  "watchdog_stop_rss_bytes": 6442450944,
+  "rss_poll_seconds": 0.1,
+  "graph_limits": {
+    "max_segments": 12000,
+    "max_intersection_pairs": 1000000,
+    "max_intersection_events": 60000,
+    "max_edges": 60000,
+    "max_nodes": 50000,
+    "max_cycles": 30000,
+    "max_rational_bits": 1024
+  },
+  "max_raw_source_count": 3863,
+  "max_source_records_in_memory": 20000,
+  "max_graph_file_bytes": 536870912,
+  "one_execution": true,
+  "model_budget": 0,
+  "max_source_points_per_call": 100000
+}

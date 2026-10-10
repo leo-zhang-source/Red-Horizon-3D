@@ -1,0 +1,27 @@
+{
+  "status": "static_proposal_checks_passed",
+  "input_hashes": 10,
+  "schema_tables": 11,
+  "required_reports": [
+    "TARGET_COHERENCE_PROPOSAL.md",
+    "CONSTRAINT_TRACEABILITY.md",
+    "EVIDENCE_AND_PSEUDOCODE.md",
+    "DIRECTION_RECEIVED.md",
+    "SPEC.md",
+    "PLAN.md"
+  ],
+  "script_imports": [
+    "ast",
+    "hashlib",
+    "json",
+    "pathlib",
+    "sys"
+  ],
+  "saved_fields_only": true,
+  "no_new_target_or_geometry": true,
+  "numeric_executions": 0,
+  "model_executions": 0,
+  "C_rule_review": "pending",
+  "A_rule_budget_decision": "pending",
+  "limit": "file/structure completeness only, not full bridge feasibility"
+}

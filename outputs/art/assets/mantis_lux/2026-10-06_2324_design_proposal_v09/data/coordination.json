@@ -1,0 +1,27 @@
+{
+  "project_stage": "proposal",
+  "A": {
+    "thread_id": "01a1149d-1e3e-70b0-958c-31c56f941ff9",
+    "task": "设计方案与v08撤回",
+    "status": "proposal_ready"
+  },
+  "B": [],
+  "C": null,
+  "mother_scene_writer": null,
+  "design_approval": null,
+  "model_tasks_dispatched": false,
+  "independent_check": "not_started",
+  "user_acceptance": "pending",
+  "handoff": "用户审阅A方案；未向B/C交接",
+  "process_check": {
+    "opening": "A/proposal/no design approval/no B or C/design-only deliverable stated",
+    "delivery": "design candidate only, current scene writer null; withdrawal independently hash-checked by package verification"
+  },
+  "proposal_sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798",
+  "evidence": {
+    "package": "data/package_check.json",
+    "withdrawal": "data/withdrawal.json",
+    "visual": "reports/VISUAL_REVIEW.md",
+    "browser": "data/browser_review.json"
+  }
+}

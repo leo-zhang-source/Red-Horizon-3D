@@ -1,0 +1,19 @@
+{
+  "mode": "built-in image_gen",
+  "use_case": "stylized-concept",
+  "model_geometry_edited": false,
+  "reference_images": [
+    "references/original_top.png",
+    "references/original_stern.png"
+  ],
+  "prompts": [
+    "data/concept_prompt.txt",
+    "data/concept_revision_prompt.txt"
+  ],
+  "selected": "renders/concept/exterior_proposal.png",
+  "selected_sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a",
+  "source_generated_image": "/Users/leozhang/.codex/generated_images/01a1149d-1e3e-70b0-958c-31c56f941ff9/exec-1ccde0fe-07cf-49fc-877d-914146c969d0.png",
+  "discarded_draft": "renders/concept/proposal_r0_not_approved.png",
+  "discard_reason": "总览误生出第三座炮塔；未用作方案主图。",
+  "review_limit": "概念图用于材料、部件外观与关系讨论。外轮廓、尺度及挂点以原模型为准，图中简化、偏差及装饰字样不是新的设计约束。"
+}

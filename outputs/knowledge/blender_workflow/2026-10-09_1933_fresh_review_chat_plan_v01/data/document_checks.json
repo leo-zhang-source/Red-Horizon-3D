@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "scope": "Document integrity and unchanged source controls only; not independent content review or capability test",
+  "checks": [
+    "unchanged: AGENTS.md",
+    "unchanged: docs/BLENDER_MODELING_PLAN.md",
+    "unchanged: docs/MODELING_GOVERNANCE.md",
+    "unchanged: docs/C_MODEL_REVIEW_GUIDANCE.md",
+    "unchanged: config/blender_workflow_control.json",
+    "unchanged: tools/project_journal.py",
+    "unchanged: tools/blender_workflow_guard.py",
+    "registry previous entries and current preserved",
+    "document exists, version matches, scope and local links: reports/给你看的简明计划.md",
+    "document exists, version matches, scope and local links: reports/给AI的执行Prompt与详细计划.md",
+    "pause retained and bounded trial remains closed"
+  ],
+  "unverified": [
+    "strict file isolation",
+    "fresh chat context isolation",
+    "actual handoff and cleanup",
+    "production efficiency",
+    "website live update",
+    "user plan acceptance"
+  ]
+}

@@ -1,0 +1,1587 @@
+{
+  "method": "independent Decimal80 predicates on all AABB pairs for three flagged neighbors; no normal/tolerance weakening",
+  "parameters_sha256": "e2d42dde7768c9a28967006ab72a1a31dfe10202c463e4ede8c8cf25a0337763",
+  "objects": [
+    {
+      "neighbor": "B14.spine.stern",
+      "AABB_pairs": 634,
+      "exact_intersecting_pairs": 62,
+      "intersection_bounds": [
+        [
+          -30.35718055138221,
+          -679.7475345584595,
+          110.97346625996003
+        ],
+        [
+          30.35718055138221,
+          -668.0,
+          117.12388628485735
+        ]
+      ],
+      "numerical_degenerate_pairs": [],
+      "intersections": [
+        {
+          "proposed_triangle": 1454,
+          "neighbor_triangle": 394,
+          "points": [
+            [
+              10.456139179477114,
+              -676.142823083116,
+              112.24946948204044
+            ],
+            [
+              29.513879213202237,
+              -668.0781294501569,
+              115.10422812046892
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1454,
+          "neighbor_triangle": 395,
+          "points": [
+            [
+              29.699349319193963,
+              -668.0,
+              115.13188456135833
+            ],
+            [
+              29.513879213202237,
+              -668.0781294501569,
+              115.10422812046892
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1464,
+          "neighbor_triangle": 394,
+          "points": [
+            [
+              4.101939937696459,
+              -678.8317395064199,
+              111.29764071621256
+            ],
+            [
+              7.122209954007686,
+              -677.5536471236264,
+              111.75006277172349
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1465,
+          "neighbor_triangle": 394,
+          "points": [
+            [
+              7.122209954007686,
+              -677.5536471236264,
+              111.75006277172349
+            ],
+            [
+              10.456139179477114,
+              -676.142823083116,
+              112.24946948204044
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1466,
+          "neighbor_triangle": 5,
+          "points": [
+            [
+              7.969127434102884,
+              -668.0,
+              117.12388456135835
+            ],
+            [
+              6.480633278450195,
+              -668.5280330940282,
+              116.9369702029018
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1470,
+          "neighbor_triangle": 394,
+          "points": [
+            [
+              2.8138584136257414,
+              -679.3768191208064,
+              111.10469249500412
+            ],
+            [
+              3.2862536324104754,
+              -679.1769148454315,
+              111.17545495488619
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1471,
+          "neighbor_triangle": 394,
+          "points": [
+            [
+              3.2862536324104754,
+              -679.1769148454315,
+              111.17545495488619
+            ],
+            [
+              4.101939937696439,
+              -678.8317395064199,
+              111.29764071621254
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1472,
+          "neighbor_triangle": 5,
+          "points": [
+            [
+              4.469751185585351,
+              -669.2413765687445,
+              116.68445973533568
+            ],
+            [
+              6.441771966241296,
+              -668.5418188170107,
+              116.93209031056465
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1473,
+          "neighbor_triangle": 5,
+          "points": [
+            [
+              6.441771966241296,
+              -668.5418188170107,
+              116.93209031056465
+            ],
+            [
+              6.480633278450238,
+              -668.528033094028,
+              116.9369702029019
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1476,
+          "neighbor_triangle": 196,
+          "points": [
+            [
+              3.348712664490842,
+              -668.0,
+              115.1318854107228
+            ],
+            [
+              0.0,
+              -669.1896903202413,
+              114.71075692129799
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1476,
+          "neighbor_triangle": 390,
+          "points": [
+            [
+              0.0,
+              -679.7474972404027,
+              110.97347972132198
+            ],
+            [
+              0.8804270930823997,
+              -679.7475313516525,
+              110.97346741671883
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1477,
+          "neighbor_triangle": 390,
+          "points": [
+            [
+              0.8804270930823997,
+              -679.7475313516525,
+              110.97346741671883
+            ],
+            [
+              0.963196263443698,
+              -679.7475345584595,
+              110.97346625996003
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1477,
+          "neighbor_triangle": 391,
+          "points": [
+            [
+              0.963196263443698,
+              -679.7475345584595,
+              110.97346625996003
+            ],
+            [
+              1.3121261660645187,
+              -679.7454623534986,
+              110.97419969283798
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1477,
+          "neighbor_triangle": 392,
+          "points": [
+            [
+              1.3121261660645187,
+              -679.7454623534986,
+              110.97419969283798
+            ],
+            [
+              1.786194957436444,
+              -679.7454245924339,
+              110.97421293583905
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1477,
+          "neighbor_triangle": 393,
+          "points": [
+            [
+              1.786194957436444,
+              -679.7454245924339,
+              110.97421293583905
+            ],
+            [
+              1.963835678871447,
+              -679.7365246641444,
+              110.97736330691107
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1477,
+          "neighbor_triangle": 394,
+          "points": [
+            [
+              2.813858413625741,
+              -679.3768191208064,
+              111.10469249500412
+            ],
+            [
+              1.963835678871447,
+              -679.7365246641444,
+              110.97736330691107
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1478,
+          "neighbor_triangle": 2,
+          "points": [
+            [
+              0.0,
+              -670.8269831307385,
+              116.12318418080103
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1478,
+          "neighbor_triangle": 5,
+          "points": [
+            [
+              0.0,
+              -670.8269831307385,
+              116.12318418080103
+            ],
+            [
+              4.246249570098187,
+              -669.3206618831655,
+              116.65639419254293
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1479,
+          "neighbor_triangle": 5,
+          "points": [
+            [
+              4.246249570098187,
+              -669.3206618831655,
+              116.65639419254293
+            ],
+            [
+              4.469751185585351,
+              -669.2413765687445,
+              116.68445973533568
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1482,
+          "neighbor_triangle": 194,
+          "points": [
+            [
+              -3.756715876607088,
+              -668.0,
+              115.13188628485733
+            ],
+            [
+              -0.48390774487066995,
+              -669.196374937474,
+              114.70839068484723
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1482,
+          "neighbor_triangle": 195,
+          "points": [
+            [
+              -0.1900866755936678,
+              -669.192316790564,
+              114.70982719718697
+            ],
+            [
+              -0.48390774487066995,
+              -669.196374937474,
+              114.70839068484723
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1482,
+          "neighbor_triangle": 385,
+          "points": [
+            [
+              -2.813561474544314,
+              -679.3786366352327,
+              111.10404986151264
+            ],
+            [
+              -1.9638432713617908,
+              -679.7365782615267,
+              110.97734484701607
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1482,
+          "neighbor_triangle": 386,
+          "points": [
+            [
+              -1.871119456032597,
+              -679.7365782615267,
+              110.97734484701607
+            ],
+            [
+              -1.9638432713617908,
+              -679.7365782615267,
+              110.97734484701607
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1483,
+          "neighbor_triangle": 195,
+          "points": [
+            [
+              -0.1900866755936678,
+              -669.192316790564,
+              114.70982719718697
+            ],
+            [
+              -3.1164255930458714e-06,
+              -669.1896914274129,
+              114.71075652937883
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1483,
+          "neighbor_triangle": 196,
+          "points": [
+            [
+              0.0,
+              -669.1896903202413,
+              114.71075692129799
+            ],
+            [
+              -3.1164255930458714e-06,
+              -669.1896914274129,
+              114.71075652937883
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1483,
+          "neighbor_triangle": 386,
+          "points": [
+            [
+              -1.871119456032597,
+              -679.7365782615267,
+              110.97734484701607
+            ],
+            [
+              -1.4903241570885322,
+              -679.7365782615267,
+              110.97734484701607
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1483,
+          "neighbor_triangle": 387,
+          "points": [
+            [
+              -1.4903241570885322,
+              -679.7365782615267,
+              110.97734484701607
+            ],
+            [
+              -1.3121277603216959,
+              -679.7454625007965,
+              110.9741999832093
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1483,
+          "neighbor_triangle": 388,
+          "points": [
+            [
+              -1.3121277603216959,
+              -679.7454625007965,
+              110.9741999832093
+            ],
+            [
+              -0.3496115620181687,
+              -679.7454247929385,
+              110.97421333112511
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1483,
+          "neighbor_triangle": 389,
+          "points": [
+            [
+              -0.3496115620181687,
+              -679.7454247929385,
+              110.97421333112511
+            ],
+            [
+              -1.0629339720302738e-06,
+              -679.7474972403614,
+              110.9734797213366
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1483,
+          "neighbor_triangle": 390,
+          "points": [
+            [
+              0.0,
+              -679.7474972404027,
+              110.97347972132198
+            ],
+            [
+              -1.0629339720302738e-06,
+              -679.7474972403614,
+              110.9734797213366
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1484,
+          "neighbor_triangle": 2,
+          "points": [
+            [
+              -0.4506526274954356,
+              -670.8267141439369,
+              116.12327939737854
+            ],
+            [
+              -0.5835502088952562,
+              -670.8266348196565,
+              116.12330747677292
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1484,
+          "neighbor_triangle": 3,
+          "points": [
+            [
+              -4.441029654766246,
+              -669.4171762524885,
+              116.62223091866018
+            ],
+            [
+              -0.5835502088952562,
+              -670.8266348196565,
+              116.12330747677292
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1485,
+          "neighbor_triangle": 2,
+          "points": [
+            [
+              -0.4506526274954356,
+              -670.8267141439369,
+              116.12327939737854
+            ],
+            [
+              0.0,
+              -670.8269831307385,
+              116.12318418080103
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1485,
+          "neighbor_triangle": 5,
+          "points": [
+            [
+              0.0,
+              -670.8269831307385,
+              116.12318418080103
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1488,
+          "neighbor_triangle": 385,
+          "points": [
+            [
+              -5.750287828292628,
+              -678.1415481474211,
+              111.54195733934523
+            ],
+            [
+              -4.4716851143869185,
+              -678.680156280194,
+              111.35129957210664
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1489,
+          "neighbor_triangle": 385,
+          "points": [
+            [
+              -4.4716851143869185,
+              -678.680156280194,
+              111.35129957210664
+            ],
+            [
+              -2.813561474544311,
+              -679.3786366352327,
+              111.10404986151264
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1490,
+          "neighbor_triangle": 3,
+          "points": [
+            [
+              -8.319631262853674,
+              -668.0,
+              117.12388628485735
+            ],
+            [
+              -4.647325663241406,
+              -669.3417991362658,
+              116.64891308665105
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1491,
+          "neighbor_triangle": 3,
+          "points": [
+            [
+              -4.647325663241406,
+              -669.3417991362658,
+              116.64891308665105
+            ],
+            [
+              -4.441029654766246,
+              -669.4171762524885,
+              116.62223091866018
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1510,
+          "neighbor_triangle": 384,
+          "points": [
+            [
+              -29.747541121929128,
+              -668.0,
+              115.13188628485733
+            ],
+            [
+              -15.917224706403125,
+              -673.8526556638944,
+              113.06014953712292
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1511,
+          "neighbor_triangle": 384,
+          "points": [
+            [
+              -15.917224706403125,
+              -673.8526556638944,
+              113.06014953712292
+            ],
+            [
+              -12.755896907141432,
+              -675.1904531873846,
+              112.58659283917115
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1511,
+          "neighbor_triangle": 385,
+          "points": [
+            [
+              -5.750287828292632,
+              -678.141548147421,
+              111.54195733934523
+            ],
+            [
+              -12.755896907141432,
+              -675.1904531873846,
+              112.58659283917115
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1956,
+          "neighbor_triangle": 4,
+          "points": [
+            [
+              20.33931230214926,
+              -668.0,
+              116.47308666522686
+            ],
+            [
+              19.988850754957934,
+              -668.0,
+              116.47311859130859
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1956,
+          "neighbor_triangle": 5,
+          "points": [
+            [
+              14.6181305168,
+              -668.0,
+              116.76389749464545
+            ],
+            [
+              19.988850754957934,
+              -668.0,
+              116.47311859130859
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1956,
+          "neighbor_triangle": 7,
+          "points": [
+            [
+              23.183453320630772,
+              -668.0,
+              116.25661533966941
+            ],
+            [
+              20.33931230214926,
+              -668.0,
+              116.47308666522686
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1956,
+          "neighbor_triangle": 394,
+          "points": [
+            [
+              30.163623372051394,
+              -668.0,
+              115.54984843941381
+            ],
+            [
+              29.710396873333217,
+              -668.0,
+              115.14256860750778
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1956,
+          "neighbor_triangle": 395,
+          "points": [
+            [
+              29.699349319193963,
+              -668.0,
+              115.13188456135833
+            ],
+            [
+              29.710396873333217,
+              -668.0,
+              115.14256860750778
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1957,
+          "neighbor_triangle": 6,
+          "points": [
+            [
+              30.35718055138221,
+              -668.0,
+              115.72378340501052
+            ],
+            [
+              30.184565175496616,
+              -668.0,
+              115.72375147892879
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1957,
+          "neighbor_triangle": 7,
+          "points": [
+            [
+              23.183453320630772,
+              -668.0,
+              116.25661533966941
+            ],
+            [
+              30.184565175496616,
+              -668.0,
+              115.72375147892879
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1957,
+          "neighbor_triangle": 394,
+          "points": [
+            [
+              30.163623372051394,
+              -668.0,
+              115.54984843941381
+            ],
+            [
+              30.35718055138221,
+              -668.0,
+              115.72378340501052
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1959,
+          "neighbor_triangle": 5,
+          "points": [
+            [
+              7.969127434102884,
+              -668.0,
+              117.12388456135835
+            ],
+            [
+              14.6181305168,
+              -668.0,
+              116.76389749464545
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1962,
+          "neighbor_triangle": 196,
+          "points": [
+            [
+              3.348712664490819,
+              -668.0,
+              115.1318854107228
+            ],
+            [
+              0.0,
+              -668.0,
+              115.31347313858628
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1964,
+          "neighbor_triangle": 194,
+          "points": [
+            [
+              -3.756715876607088,
+              -668.0,
+              115.13188628485733
+            ],
+            [
+              -0.4238801420682255,
+              -668.0,
+              115.31259423031887
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1965,
+          "neighbor_triangle": 194,
+          "points": [
+            [
+              -0.4238801420682255,
+              -668.0,
+              115.31259423031887
+            ],
+            [
+              -0.3924102181053775,
+              -668.0,
+              115.3143005446278
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1965,
+          "neighbor_triangle": 195,
+          "points": [
+            [
+              -0.3924102181053775,
+              -668.0,
+              115.3143005446278
+            ],
+            [
+              -3.036845232403936e-06,
+              -668.0,
+              115.31347330326264
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1965,
+          "neighbor_triangle": 196,
+          "points": [
+            [
+              0.0,
+              -668.0,
+              115.31347313858628
+            ],
+            [
+              -3.036845232403936e-06,
+              -668.0,
+              115.31347330326264
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1966,
+          "neighbor_triangle": 3,
+          "points": [
+            [
+              -8.909648020800006,
+              -668.0,
+              117.09194454748635
+            ],
+            [
+              -8.848722077288935,
+              -668.0,
+              117.09524289530529
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1967,
+          "neighbor_triangle": 3,
+          "points": [
+            [
+              -8.848722077288935,
+              -668.0,
+              117.09524289530529
+            ],
+            [
+              -8.319631262853674,
+              -668.0,
+              117.12388628485735
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1968,
+          "neighbor_triangle": 1,
+          "points": [
+            [
+              -24.09565691805298,
+              -668.0,
+              116.20044726154889
+            ],
+            [
+              -30.35718055138221,
+              -668.0,
+              115.72393176739033
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1968,
+          "neighbor_triangle": 384,
+          "points": [
+            [
+              -29.747541121929128,
+              -668.0,
+              115.13188628485733
+            ],
+            [
+              -30.35718055138221,
+              -668.0,
+              115.72393176739033
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1969,
+          "neighbor_triangle": 0,
+          "points": [
+            [
+              -20.33931230214926,
+              -668.0,
+              116.47317680945763
+            ],
+            [
+              -20.511927678034855,
+              -668.0,
+              116.47317680945763
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1969,
+          "neighbor_triangle": 1,
+          "points": [
+            [
+              -24.09565691805298,
+              -668.0,
+              116.20044726154889
+            ],
+            [
+              -20.511927678034855,
+              -668.0,
+              116.47317680945763
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1969,
+          "neighbor_triangle": 3,
+          "points": [
+            [
+              -8.909648020800006,
+              -668.0,
+              117.09194454748635
+            ],
+            [
+              -20.33931230214926,
+              -668.0,
+              116.47317680945763
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        }
+      ],
+      "protected_vertices_strictly_inside_seat": [
+        {
+          "vertex": 0,
+          "point": [
+            -2.0,
+            -680.0,
+            111.4759750366211
+          ],
+          "vertical_depth_below_top": 1.4001231669756748,
+          "above_lower": 0.5918768330243438
+        },
+        {
+          "vertex": 1,
+          "point": [
+            -1.340000033378601,
+            -680.0,
+            111.4759750366211
+          ],
+          "vertical_depth_below_top": 1.4001231669756748,
+          "above_lower": 0.5918768330243438
+        },
+        {
+          "vertex": 2,
+          "point": [
+            0.0,
+            -680.0,
+            111.4760971069336
+          ],
+          "vertical_depth_below_top": 1.4000010966631748,
+          "above_lower": 0.5919989033368438
+        },
+        {
+          "vertex": 3,
+          "point": [
+            1.340000033378601,
+            -680.0,
+            111.4759750366211
+          ],
+          "vertical_depth_below_top": 1.4001228171874516,
+          "above_lower": 0.5918771828125671
+        },
+        {
+          "vertex": 4,
+          "point": [
+            2.0,
+            -680.0,
+            111.4760971069336
+          ],
+          "vertical_depth_below_top": 1.4000005745911892,
+          "above_lower": 0.5919994254088294
+        }
+      ],
+      "maximum_vertex_depth_below_top": 1.4001231669756748
+    },
+    {
+      "neighbor": "B14.spine.inlay.stern",
+      "AABB_pairs": 80,
+      "exact_intersecting_pairs": 12,
+      "intersection_bounds": [
+        [
+          -1.5,
+          -672.4650231397875,
+          115.54334655365821
+        ],
+        [
+          1.5,
+          -670.6288218937904,
+          116.19332975917405
+        ]
+      ],
+      "numerical_degenerate_pairs": [],
+      "intersections": [
+        {
+          "proposed_triangle": 1478,
+          "neighbor_triangle": 0,
+          "points": [
+            [
+              0.0,
+              -672.4650205742671,
+              115.5433478533611
+            ],
+            [
+              1.5,
+              -672.4650231397875,
+              115.54334655365821
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1478,
+          "neighbor_triangle": 48,
+          "points": [
+            [
+              0.0,
+              -670.6288218937904,
+              116.19332975917405
+            ],
+            [
+              0.2092321424862491,
+              -670.6288222516486,
+              116.19332957788144
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1478,
+          "neighbor_triangle": 49,
+          "points": [
+            [
+              0.2092321424862491,
+              -670.6288222516486,
+              116.19332957788144
+            ],
+            [
+              1.5,
+              -670.6288244593012,
+              116.19332845947454
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1478,
+          "neighbor_triangle": 100,
+          "points": [
+            [
+              1.5,
+              -672.4650231397875,
+              115.54334655365821
+            ],
+            [
+              1.5,
+              -671.5746550467335,
+              115.85852113479234
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1478,
+          "neighbor_triangle": 101,
+          "points": [
+            [
+              1.5,
+              -671.5746550467335,
+              115.85852113479234
+            ],
+            [
+              1.5,
+              -670.6288244593012,
+              116.19332845947454
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1484,
+          "neighbor_triangle": 1,
+          "points": [
+            [
+              -0.7118417891425737,
+              -672.4650205742671,
+              115.5433478533611
+            ],
+            [
+              -1.5,
+              -672.4650205742671,
+              115.5433478533611
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1484,
+          "neighbor_triangle": 48,
+          "points": [
+            [
+              -0.4191033947296117,
+              -670.6288218937904,
+              116.19332975917405
+            ],
+            [
+              -1.5,
+              -670.6288218937904,
+              116.19332975917405
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1484,
+          "neighbor_triangle": 96,
+          "points": [
+            [
+              -1.5,
+              -672.4650205742671,
+              115.5433478533611
+            ],
+            [
+              -1.5,
+              -671.5125911189416,
+              115.8804910607422
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1484,
+          "neighbor_triangle": 97,
+          "points": [
+            [
+              -1.5,
+              -671.5125911189416,
+              115.8804910607422
+            ],
+            [
+              -1.5,
+              -670.6288218937904,
+              116.19332975917405
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1485,
+          "neighbor_triangle": 0,
+          "points": [
+            [
+              0.0,
+              -672.4650205742671,
+              115.5433478533611
+            ],
+            [
+              -0.10892687524931083,
+              -672.4650205742671,
+              115.5433478533611
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1485,
+          "neighbor_triangle": 1,
+          "points": [
+            [
+              -0.7118417891425737,
+              -672.4650205742671,
+              115.5433478533611
+            ],
+            [
+              -0.10892687524931083,
+              -672.4650205742671,
+              115.5433478533611
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1485,
+          "neighbor_triangle": 48,
+          "points": [
+            [
+              -0.4191033947296117,
+              -670.6288218937904,
+              116.19332975917405
+            ],
+            [
+              0.0,
+              -670.6288218937904,
+              116.19332975917405
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        }
+      ],
+      "protected_vertices_strictly_inside_seat": [
+        {
+          "vertex": 0,
+          "point": [
+            -1.5,
+            -680.0,
+            111.7260971069336
+          ],
+          "vertical_depth_below_top": 1.1500010966631748,
+          "above_lower": 0.8419989033368438
+        },
+        {
+          "vertex": 1,
+          "point": [
+            1.5,
+            -680.0,
+            111.7260971069336
+          ],
+          "vertical_depth_below_top": 1.1500007051091927,
+          "above_lower": 0.8419992948908259
+        },
+        {
+          "vertex": 50,
+          "point": [
+            -1.5,
+            -679.8870239257812,
+            111.50308227539062
+          ],
+          "vertical_depth_below_top": 1.4130074633339973,
+          "above_lower": 0.5789925366660214
+        },
+        {
+          "vertex": 51,
+          "point": [
+            1.5,
+            -679.8870239257812,
+            111.50308227539062
+          ],
+          "vertical_depth_below_top": 1.4130070717800152,
+          "above_lower": 0.5789929282200035
+        }
+      ],
+      "maximum_vertex_depth_below_top": 1.4130074633339973
+    },
+    {
+      "neighbor": "hull.upper",
+      "AABB_pairs": 10337,
+      "exact_intersecting_pairs": 2,
+      "intersection_bounds": [
+        [
+          43.0662435208,
+          -668.0,
+          115.12388531441529
+        ],
+        [
+          43.0662449488,
+          -668.0,
+          115.12388531441529
+        ]
+      ],
+      "numerical_degenerate_pairs": [
+        [
+          550,
+          1565
+        ],
+        [
+          550,
+          1566
+        ],
+        [
+          550,
+          1569
+        ],
+        [
+          550,
+          1570
+        ],
+        [
+          550,
+          1572
+        ],
+        [
+          550,
+          1573
+        ],
+        [
+          550,
+          1576
+        ],
+        [
+          550,
+          1577
+        ],
+        [
+          552,
+          1565
+        ],
+        [
+          552,
+          1566
+        ],
+        [
+          552,
+          1569
+        ],
+        [
+          552,
+          1570
+        ],
+        [
+          552,
+          1572
+        ],
+        [
+          552,
+          1573
+        ],
+        [
+          552,
+          1576
+        ],
+        [
+          552,
+          1577
+        ]
+      ],
+      "intersections": [
+        {
+          "proposed_triangle": 1948,
+          "neighbor_triangle": 1250,
+          "points": [
+            [
+              43.0662435208,
+              -668.0,
+              115.12388531441529
+            ],
+            [
+              43.06624425393725,
+              -668.0,
+              115.12388531441529
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        },
+        {
+          "proposed_triangle": 1949,
+          "neighbor_triangle": 1250,
+          "points": [
+            [
+              43.06624425393725,
+              -668.0,
+              115.12388531441529
+            ],
+            [
+              43.0662449488,
+              -668.0,
+              115.12388531441529
+            ]
+          ],
+          "coplanar": false,
+          "coplanar_area": 0.0
+        }
+      ]
+    }
+  ],
+  "conclusion": "single proposed fixed seat conflicts with protected stern spine; no model release",
+  "scope": "actual data + analytical planes only; numerical sliver flags distinguished; not actual Blender topology verification"
+}

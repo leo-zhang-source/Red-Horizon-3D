@@ -1,0 +1,23 @@
+{
+  "reviewer_role": "C read-only independent review",
+  "reviewer_thread": "01a119ef-aef0-74e0-8cdd-26096f530faa",
+  "candidate_sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+  "handoff_sha256": "57f1d497d07f60c0942d6a88349f8bcd4c57c67da1875609e666aa0826189758",
+  "personally_viewed": [
+    "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+    "outputs/art/assets/mantis_lux/2026-10-07_2351_weapons_module_v15/renders/preview/r3_diagnosis/main_front.png",
+    "outputs/art/assets/mantis_lux/2026-10-07_2351_weapons_module_v15/renders/preview/r3_diagnosis/main_side.png",
+    "outputs/art/assets/mantis_lux/2026-10-07_2351_weapons_module_v15/renders/preview/r3_diagnosis/main_rear.png",
+    "outputs/art/assets/mantis_lux/2026-10-07_2351_weapons_module_v15/renders/preview/r3_diagnosis/turret_front.png",
+    "outputs/art/assets/mantis_lux/2026-10-07_2351_weapons_module_v15/renders/preview/r3_diagnosis/turret_side.png"
+  ],
+  "observations": {
+    "main_body": "The main gun has a broad faceted housing, recessed red octagonal optical mouth and layered front/rear volumes. Its gross heavy optical identity is present, though the top and rear surfaces remain plain at this rough stage.",
+    "main_mount": "In the side/front views, the yaw ring sits on a tall wedge-shaped plinth with a protruding lower flank; the U yoke and side trunnion are visible, but the fixed seat to hull does not read as a low stable supported transition.",
+    "twin_body": "Two short thick muzzles and an angular shared shroud are visible, sharing the main gun's purple/dark/red material language. The top red disk reads as a separate raised wafer rather than an integrated optical feature.",
+    "twin_mount": "The side view shows a tall cylindrical pedestal below the turret and a narrow dark seam under the yaw ring, unlike the low stable turntable in the approved concept."
+  },
+  "visual_design_result": "failed_for_fixed_R3_stage_candidate_due_to_mounts",
+  "C_Blender_geometry_measurement": "not_run",
+  "B_geometry_results": "Read as author diagnostics only, requiring independent check on a newly fixed sample."
+}

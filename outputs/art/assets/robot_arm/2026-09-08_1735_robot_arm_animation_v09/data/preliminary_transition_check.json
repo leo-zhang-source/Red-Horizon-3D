@@ -1,0 +1,3211 @@
+[
+  {
+    "angles": [
+      40.0,
+      -20.0,
+      -30.0,
+      -70.0
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      5.2413649559021,
+      3.549999952316284,
+      2.0305373668670654
+    ],
+    "tool_horizontal_distance_from_base": 1.5658362669816983,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.462793575839834,
+        "ratio": 0.9067501973381437,
+        "overlap": 0.5376074600421261,
+        "closed_end_clearance": 0.3641962586436454
+      },
+      "Elbow": {
+        "distance": 1.001829923251696,
+        "ratio": 0.8196865930086998,
+        "overlap": 0.5137116452303423,
+        "closed_end_clearance": 0.15739281074095018
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_Base_SlewRing"
+      ],
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 0
+  },
+  {
+    "angles": [
+      39.44444444444444,
+      -19.72222222222222,
+      -29.583333333333336,
+      -69.02777777777779
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      5.205833435058594,
+      3.549999952316284,
+      2.033984422683716
+    ],
+    "tool_horizontal_distance_from_base": 1.6012079974451163,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.4651961771086184,
+        "ratio": 0.9082395114905827,
+        "overlap": 0.5352048587733418,
+        "closed_end_clearance": 0.36659885991242974
+      },
+      "Elbow": {
+        "distance": 1.0053664202312858,
+        "ratio": 0.8225801172418118,
+        "overlap": 0.5101751482507526,
+        "closed_end_clearance": 0.16092930772053987
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_Base_SlewRing"
+      ],
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 1
+  },
+  {
+    "angles": [
+      38.888888888888886,
+      -19.444444444444443,
+      -29.166666666666668,
+      -68.05555555555556
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      5.170185089111328,
+      3.549999952316284,
+      2.0375587940216064
+    ],
+    "tool_horizontal_distance_from_base": 1.636702984068938,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.4675898749655594,
+        "ratio": 0.909723306634339,
+        "overlap": 0.5328111609164008,
+        "closed_end_clearance": 0.36899255776937073
+      },
+      "Elbow": {
+        "distance": 1.00889140318649,
+        "ratio": 0.8254642208225741,
+        "overlap": 0.5066501652955484,
+        "closed_end_clearance": 0.16445429067574407
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_Base_SlewRing"
+      ],
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 2
+  },
+  {
+    "angles": [
+      38.333333333333336,
+      -19.166666666666668,
+      -28.75,
+      -67.08333333333334
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      5.134428977966309,
+      3.549999952316284,
+      2.041262149810791
+    ],
+    "tool_horizontal_distance_from_base": 1.6723118261088366,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.4699756828614035,
+        "ratio": 0.9112022109829074,
+        "overlap": 0.5304253530205567,
+        "closed_end_clearance": 0.3713783656652148
+      },
+      "Elbow": {
+        "distance": 1.0124037118685676,
+        "ratio": 0.8283379544478012,
+        "overlap": 0.5031378566134708,
+        "closed_end_clearance": 0.1679665993578217
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_Base_SlewRing"
+      ],
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 3
+  },
+  {
+    "angles": [
+      37.77777777777778,
+      -18.88888888888889,
+      -28.333333333333332,
+      -66.11111111111111
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      5.098569869995117,
+      3.549999952316284,
+      2.0450940132141113
+    ],
+    "tool_horizontal_distance_from_base": 1.7080294205878155,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.4723523520302941,
+        "ratio": 0.9126754504566738,
+        "overlap": 0.528048683851666,
+        "closed_end_clearance": 0.3737550348341055
+      },
+      "Elbow": {
+        "distance": 1.0159042221299597,
+        "ratio": 0.8312020347306494,
+        "overlap": 0.4996373463520787,
+        "closed_end_clearance": 0.1714671096192138
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_Base_SlewRing"
+      ],
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 4
+  },
+  {
+    "angles": [
+      37.22222222222222,
+      -18.61111111111111,
+      -27.916666666666668,
+      -65.13888888888889
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      5.062615394592285,
+      3.549999952316284,
+      2.049055576324463
+    ],
+    "tool_horizontal_distance_from_base": 1.7438478378037567,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.4747205341833176,
+        "ratio": 0.9141434290355064,
+        "overlap": 0.5256805016986426,
+        "closed_end_clearance": 0.37612321698712897
+      },
+      "Elbow": {
+        "distance": 1.0193921492184899,
+        "ratio": 0.8340558195952303,
+        "overlap": 0.4961494192635485,
+        "closed_end_clearance": 0.17495503670774398
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_Base_SlewRing"
+      ],
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 5
+  },
+  {
+    "angles": [
+      36.666666666666664,
+      -18.333333333333332,
+      -27.5,
+      -64.16666666666666
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      5.026571750640869,
+      3.549999952316284,
+      2.0531463623046875
+    ],
+    "tool_horizontal_distance_from_base": 1.7797605934310683,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.4770804663898722,
+        "ratio": 0.9156062936729652,
+        "overlap": 0.5233205694920879,
+        "closed_end_clearance": 0.3784831491936836
+      },
+      "Elbow": {
+        "distance": 1.0228675672280279,
+        "ratio": 0.8368993696643607,
+        "overlap": 0.4926740012540105,
+        "closed_end_clearance": 0.17843045471728197
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_Base_SlewRing"
+      ],
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 6
+  },
+  {
+    "angles": [
+      36.111111111111114,
+      -18.055555555555557,
+      -27.083333333333332,
+      -63.19444444444444
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.990446090698242,
+      3.549999952316284,
+      2.0573675632476807
+    ],
+    "tool_horizontal_distance_from_base": 1.8157602718900947,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.4794315686098025,
+        "ratio": 0.9170636848162507,
+        "overlap": 0.5209694672721576,
+        "closed_end_clearance": 0.3808342514136139
+      },
+      "Elbow": {
+        "distance": 1.026330748424103,
+        "ratio": 0.8397329077028024,
+        "overlap": 0.48921082005793526,
+        "closed_end_clearance": 0.18189363591335722
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_Base_SlewRing"
+      ],
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 7
+  },
+  {
+    "angles": [
+      35.55555555555556,
+      -17.77777777777778,
+      -26.666666666666664,
+      -62.22222222222222
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.954243183135986,
+      3.549999952316284,
+      2.0617189407348633
+    ],
+    "tool_horizontal_distance_from_base": 1.8518418510512966,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.481773948083033,
+        "ratio": 0.9185156689407866,
+        "overlap": 0.5186270877989272,
+        "closed_end_clearance": 0.38317663088684434
+      },
+      "Elbow": {
+        "distance": 1.0297816570924787,
+        "ratio": 0.8425564044895463,
+        "overlap": 0.48575991138955965,
+        "closed_end_clearance": 0.18534454458173283
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_Base_SlewRing"
+      ],
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 8
+  },
+  {
+    "angles": [
+      35.0,
+      -17.5,
+      -26.25,
+      -61.25
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.917972564697266,
+      3.549999952316284,
+      2.0662009716033936
+    ],
+    "tool_horizontal_distance_from_base": 1.887995572435832,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.4841082566980104,
+        "ratio": 0.9199626501363826,
+        "overlap": 0.5162927791839498,
+        "closed_end_clearance": 0.38551093950182175
+      },
+      "Elbow": {
+        "distance": 1.033219626594409,
+        "ratio": 0.8453693145878574,
+        "overlap": 0.48232194188762945,
+        "closed_end_clearance": 0.18878251408366303
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_Base_SlewRing"
+      ],
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 9
+  },
+  {
+    "angles": [
+      34.44444444444444,
+      -17.22222222222222,
+      -25.833333333333336,
+      -60.27777777777778
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.881638526916504,
+      3.549999952316284,
+      2.0708134174346924
+    ],
+    "tool_horizontal_distance_from_base": 1.9242169201304196,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.4864339842487588,
+        "ratio": 0.9214043121387503,
+        "overlap": 0.5139670516332013,
+        "closed_end_clearance": 0.3878366670525702
+      },
+      "Elbow": {
+        "distance": 1.0366443041228046,
+        "ratio": 0.8481713493347262,
+        "overlap": 0.47889726435923374,
+        "closed_end_clearance": 0.19220719161205874
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_Base_SlewRing"
+      ],
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 10
+  },
+  {
+    "angles": [
+      33.888888888888886,
+      -16.944444444444443,
+      -25.416666666666668,
+      -59.30555555555556
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.845250129699707,
+      3.549999952316284,
+      2.0755555629730225
+    ],
+    "tool_horizontal_distance_from_base": 1.9604966385444604,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.4887503780372817,
+        "ratio": 0.9228401883686894,
+        "overlap": 0.5116506578446784,
+        "closed_end_clearance": 0.3901530608410931
+      },
+      "Elbow": {
+        "distance": 1.0400575903968197,
+        "ratio": 0.8509640638783582,
+        "overlap": 0.4754839780852187,
+        "closed_end_clearance": 0.19562047788607378
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_Base_SlewRing"
+      ],
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 11
+  },
+  {
+    "angles": [
+      33.333333333333336,
+      -16.666666666666668,
+      -25.0,
+      -58.333333333333336
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.808812141418457,
+      3.549999952316284,
+      2.080427885055542
+    ],
+    "tool_horizontal_distance_from_base": 1.9968297630162835,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.4910584272165504,
+        "ratio": 0.9242708919780941,
+        "overlap": 0.5093426086654098,
+        "closed_end_clearance": 0.3924611100203617
+      },
+      "Elbow": {
+        "distance": 1.0434572623330263,
+        "ratio": 0.8537456393155258,
+        "overlap": 0.4720843061490121,
+        "closed_end_clearance": 0.1990201498222804
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_Base_SlewRing"
+      ],
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 12
+  },
+  {
+    "angles": [
+      32.77777777777778,
+      -16.38888888888889,
+      -24.583333333333332,
+      -57.36111111111111
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.772332191467285,
+      3.549999952316284,
+      2.0854296684265137
+    ],
+    "tool_horizontal_distance_from_base": 2.0332084880958416,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.493357908859102,
+        "ratio": 0.9256962847796464,
+        "overlap": 0.5070431270228581,
+        "closed_end_clearance": 0.3947605916629134
+      },
+      "Elbow": {
+        "distance": 1.0468441144691654,
+        "ratio": 0.8565167257285623,
+        "overlap": 0.468697454012873,
+        "closed_end_clearance": 0.20240700195841949
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_Base_SlewRing"
+      ],
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 13
+  },
+  {
+    "angles": [
+      32.22222222222222,
+      -16.11111111111111,
+      -24.166666666666668,
+      -56.38888888888889
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.73581600189209,
+      3.549999952316284,
+      2.0905609130859375
+    ],
+    "tool_horizontal_distance_from_base": 2.0696269210536165,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.495648729848805,
+        "ratio": 0.9271163090529189,
+        "overlap": 0.5047523060331551,
+        "closed_end_clearance": 0.3970514126526164
+      },
+      "Elbow": {
+        "distance": 1.0502183630591904,
+        "ratio": 0.8592775000541532,
+        "overlap": 0.465323205422848,
+        "closed_end_clearance": 0.20578125054844448
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_Base_SlewRing"
+      ],
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 14
+  },
+  {
+    "angles": [
+      31.666666666666664,
+      -15.833333333333332,
+      -23.75,
+      -55.416666666666664
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.699272155761719,
+      3.549999952316284,
+      2.095820665359497
+    ],
+    "tool_horizontal_distance_from_base": 2.106076325744899,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.4979308926161197,
+        "ratio": 0.9285309663044946,
+        "overlap": 0.5024701432658405,
+        "closed_end_clearance": 0.39933357541993103
+      },
+      "Elbow": {
+        "distance": 1.0535789659054986,
+        "ratio": 0.8620271095772994,
+        "overlap": 0.46196260257653976,
+        "closed_end_clearance": 0.20914185339475272
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 15
+  },
+  {
+    "angles": [
+      31.11111111111111,
+      -15.555555555555555,
+      -23.333333333333332,
+      -54.44444444444444
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.662705421447754,
+      3.549999952316284,
+      2.1012091636657715
+    ],
+    "tool_horizontal_distance_from_base": 2.1425517799609746,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5002044242586645,
+        "ratio": 0.9299402733315292,
+        "overlap": 0.5001966116232957,
+        "closed_end_clearance": 0.4016071070624759
+      },
+      "Elbow": {
+        "distance": 1.0569277344270043,
+        "ratio": 0.8647670363816998,
+        "overlap": 0.4586138340550341,
+        "closed_end_clearance": 0.2124906219162584
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 16
+  },
+  {
+    "angles": [
+      30.555555555555554,
+      -15.277777777777777,
+      -22.916666666666664,
+      -53.47222222222222
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.626123905181885,
+      3.549999952316284,
+      2.106724739074707
+    ],
+    "tool_horizontal_distance_from_base": 2.1790450408210416,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5024692275887215,
+        "ratio": 0.9313441698897174,
+        "overlap": 0.4979318082932387,
+        "closed_end_clearance": 0.40387191039253284
+      },
+      "Elbow": {
+        "distance": 1.060263090739727,
+        "ratio": 0.8674959894594558,
+        "overlap": 0.45527847774231134,
+        "closed_end_clearance": 0.21582597822898114
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 17
+  },
+  {
+    "angles": [
+      30.0,
+      -15.0,
+      -22.5,
+      -52.5
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.589534282684326,
+      3.549999952316284,
+      2.112367630004883
+    ],
+    "tool_horizontal_distance_from_base": 2.215549300226247,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5047249440446677,
+        "ratio": 0.9327424337154208,
+        "overlap": 0.49567609183729244,
+        "closed_end_clearance": 0.4061276268484791
+      },
+      "Elbow": {
+        "distance": 1.0635852520909976,
+        "ratio": 0.8702141465600239,
+        "overlap": 0.4519563163910407,
+        "closed_end_clearance": 0.21914813958025176
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 18
+  },
+  {
+    "angles": [
+      29.444444444444446,
+      -14.722222222222223,
+      -22.083333333333336,
+      -51.52777777777778
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.552943229675293,
+      3.549999952316284,
+      2.118136167526245
+    ],
+    "tool_horizontal_distance_from_base": 2.252057757555791,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5069724635763067,
+        "ratio": 0.9341356164669001,
+        "overlap": 0.4934285723056535,
+        "closed_end_clearance": 0.408375146380118
+      },
+      "Elbow": {
+        "distance": 1.066894243974669,
+        "ratio": 0.8729215285422035,
+        "overlap": 0.44864732450736944,
+        "closed_end_clearance": 0.22245713146392304
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 19
+  },
+  {
+    "angles": [
+      28.88888888888889,
+      -14.444444444444445,
+      -21.666666666666668,
+      -50.55555555555556
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.516356945037842,
+      3.549999952316284,
+      2.1240296363830566
+    ],
+    "tool_horizontal_distance_from_base": 2.288564094969161,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5092109082735863,
+        "ratio": 0.9355231739490442,
+        "overlap": 0.4911901276083739,
+        "closed_end_clearance": 0.41061359107739764
+      },
+      "Elbow": {
+        "distance": 1.070190313863982,
+        "ratio": 0.8756183378859694,
+        "overlap": 0.44535125461805647,
+        "closed_end_clearance": 0.225753201353236
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 20
+  },
+  {
+    "angles": [
+      28.33333333333333,
+      -14.166666666666664,
+      -21.249999999999996,
+      -49.58333333333333
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.479782581329346,
+      3.549999952316284,
+      2.1300477981567383
+    ],
+    "tool_horizontal_distance_from_base": 2.3250610495657593,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5114407276009294,
+        "ratio": 0.9369053847739283,
+        "overlap": 0.48896030828103076,
+        "closed_end_clearance": 0.41284341040474076
+      },
+      "Elbow": {
+        "distance": 1.0734729596024148,
+        "ratio": 0.8783041637321941,
+        "overlap": 0.4420686088796235,
+        "closed_end_clearance": 0.22903584709166896
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 21
+  },
+  {
+    "angles": [
+      27.77777777777778,
+      -13.88888888888889,
+      -20.833333333333332,
+      -48.61111111111111
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.443227291107178,
+      3.549999952316284,
+      2.13618803024292
+    ],
+    "tool_horizontal_distance_from_base": 2.361541364381985,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5136612742575792,
+        "ratio": 0.9382818476955403,
+        "overlap": 0.48673976162438093,
+        "closed_end_clearance": 0.4150639570613906
+      },
+      "Elbow": {
+        "distance": 1.0767420963811545,
+        "ratio": 0.8809789366912079,
+        "overlap": 0.4387994721008839,
+        "closed_end_clearance": 0.2323049838704086
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 22
+  },
+  {
+    "angles": [
+      27.22222222222222,
+      -13.61111111111111,
+      -20.416666666666668,
+      -47.63888888888889
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.406696796417236,
+      3.549999952316284,
+      2.1424503326416016
+    ],
+    "tool_horizontal_distance_from_base": 2.397999215718103,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5158734577269233,
+        "ratio": 0.9396531264805351,
+        "overlap": 0.4845275781550369,
+        "closed_end_clearance": 0.41727614053073464
+      },
+      "Elbow": {
+        "distance": 1.079998695414148,
+        "ratio": 0.8836434513999378,
+        "overlap": 0.4355428730678903,
+        "closed_end_clearance": 0.23556158290340218
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 23
+  },
+  {
+    "angles": [
+      26.66666666666667,
+      -13.333333333333336,
+      -20.000000000000004,
+      -46.66666666666667
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.370200157165527,
+      3.549999952316284,
+      2.1488332748413086
+    ],
+    "tool_horizontal_distance_from_base": 2.434425453889181,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.518076741572032,
+        "ratio": 0.9410188886046935,
+        "overlap": 0.4823242943099282,
+        "closed_end_clearance": 0.41947942437584335
+      },
+      "Elbow": {
+        "distance": 1.083241053977344,
+        "ratio": 0.8862963147076661,
+        "overlap": 0.4323005145046943,
+        "closed_end_clearance": 0.23880394146659817
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 24
+  },
+  {
+    "angles": [
+      26.11111111111111,
+      -13.055555555555555,
+      -19.583333333333332,
+      -45.69444444444444
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.333742141723633,
+      3.549999952316284,
+      2.155334234237671
+    ],
+    "tool_horizontal_distance_from_base": 2.470815217254226,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5202710615694925,
+        "ratio": 0.9423790942574822,
+        "overlap": 0.4801299743124676,
+        "closed_end_clearance": 0.4216737443733039
+      },
+      "Elbow": {
+        "distance": 1.0864694024286918,
+        "ratio": 0.8889377150908182,
+        "overlap": 0.4290721660533465,
+        "closed_end_clearance": 0.24203228991794595
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 25
+  },
+  {
+    "angles": [
+      25.555555555555554,
+      -12.777777777777777,
+      -19.166666666666664,
+      -44.72222222222222
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.297328472137451,
+      3.549999952316284,
+      2.1619527339935303
+    ],
+    "tool_horizontal_distance_from_base": 2.5071626972893046,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.522457016816881,
+        "ratio": 0.943734114804933,
+        "overlap": 0.4779440190650792,
+        "closed_end_clearance": 0.4238596996206923
+      },
+      "Elbow": {
+        "distance": 1.0896853934421726,
+        "ratio": 0.8915690047496762,
+        "overlap": 0.4258561750398657,
+        "closed_end_clearance": 0.24524828093142675
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 26
+  },
+  {
+    "angles": [
+      25.0,
+      -12.5,
+      -18.75,
+      -43.75
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.2609686851501465,
+      3.549999952316284,
+      2.1686878204345703
+    ],
+    "tool_horizontal_distance_from_base": 2.543458281964399,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.524633602405049,
+        "ratio": 0.94508332732828,
+        "overlap": 0.4757674334769111,
+        "closed_end_clearance": 0.42603628520886044
+      },
+      "Elbow": {
+        "distance": 1.0928865830174106,
+        "ratio": 0.8941881840291142,
+        "overlap": 0.42265498546462776,
+        "closed_end_clearance": 0.24844947050666472
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 27
+  },
+  {
+    "angles": [
+      24.444444444444446,
+      -12.222222222222223,
+      -18.333333333333336,
+      -42.77777777777778
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.224666118621826,
+      3.549999952316284,
+      2.175536632537842
+    ],
+    "tool_horizontal_distance_from_base": 2.5796985511643578,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5268016123445638,
+        "ratio": 0.9464272240153826,
+        "overlap": 0.47359942353739637,
+        "closed_end_clearance": 0.42820429514837516
+      },
+      "Elbow": {
+        "distance": 1.0960758300431248,
+        "ratio": 0.8967975920414899,
+        "overlap": 0.41946573843891355,
+        "closed_end_clearance": 0.25163871753237893
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 28
+  },
+  {
+    "angles": [
+      23.88888888888889,
+      -11.944444444444445,
+      -17.916666666666668,
+      -41.80555555555556
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.1884307861328125,
+      3.549999952316284,
+      2.1824986934661865
+    ],
+    "tool_horizontal_distance_from_base": 2.6158734245226767,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.528960756626292,
+        "ratio": 0.947765625096625,
+        "overlap": 0.4714402792556682,
+        "closed_end_clearance": 0.4303634394301033
+      },
+      "Elbow": {
+        "distance": 1.0992513474419805,
+        "ratio": 0.8993957666191262,
+        "overlap": 0.41629022104005786,
+        "closed_end_clearance": 0.2548142349312346
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 29
+  },
+  {
+    "angles": [
+      23.33333333333333,
+      -11.666666666666664,
+      -17.499999999999996,
+      -40.83333333333333
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.152266025543213,
+      3.549999952316284,
+      2.189570188522339
+    ],
+    "tool_horizontal_distance_from_base": 2.6519794897015796,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5311110289616483,
+        "ratio": 0.9490985266738662,
+        "overlap": 0.46929000692031186,
+        "closed_end_clearance": 0.43251371176545966
+      },
+      "Elbow": {
+        "distance": 1.1024121927854476,
+        "ratio": 0.9019819366770183,
+        "overlap": 0.4131293756965908,
+        "closed_end_clearance": 0.2579750802747017
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 30
+  },
+  {
+    "angles": [
+      22.77777777777778,
+      -11.38888888888889,
+      -17.083333333333332,
+      -39.86111111111111
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.116181373596191,
+      3.549999952316284,
+      2.1967506408691406
+    ],
+    "tool_horizontal_distance_from_base": 2.6880071491231456,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5332519200025765,
+        "ratio": 0.9504256130146211,
+        "overlap": 0.4671491158793837,
+        "closed_end_clearance": 0.43465460280638785
+      },
+      "Elbow": {
+        "distance": 1.1055597352997222,
+        "ratio": 0.9045572225014842,
+        "overlap": 0.4099818331823162,
+        "closed_end_clearance": 0.2611226227889763
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 31
+  },
+  {
+    "angles": [
+      22.22222222222222,
+      -11.11111111111111,
+      -16.666666666666668,
+      -38.88888888888889
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.0801825523376465,
+      3.549999952316284,
+      2.204038381576538
+    ],
+    "tool_horizontal_distance_from_base": 2.723950616827272,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5353844783296273,
+        "ratio": 0.9517475341084968,
+        "overlap": 0.46501655755233284,
+        "closed_end_clearance": 0.4367871611334387
+      },
+      "Elbow": {
+        "distance": 1.1086930466612228,
+        "ratio": 0.9071208645480381,
+        "overlap": 0.40684852182081555,
+        "closed_end_clearance": 0.26425593415047693
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 32
+  },
+  {
+    "angles": [
+      21.66666666666667,
+      -10.833333333333336,
+      -16.250000000000004,
+      -37.91666666666667
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.044274806976318,
+      3.549999952316284,
+      2.211430311203003
+    ],
+    "tool_horizontal_distance_from_base": 2.7598045861565135,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5375079850814741,
+        "ratio": 0.9530638443508223,
+        "overlap": 0.46289305080048604,
+        "closed_end_clearance": 0.4389106678852855
+      },
+      "Elbow": {
+        "distance": 1.1118133059926674,
+        "ratio": 0.9096738275623528,
+        "overlap": 0.403728262489371,
+        "closed_end_clearance": 0.2673761934819215
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 33
+  },
+  {
+    "angles": [
+      21.11111111111111,
+      -10.555555555555555,
+      -15.833333333333334,
+      -36.94444444444444
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      4.008465766906738,
+      3.549999952316284,
+      2.2189245223999023
+    ],
+    "tool_horizontal_distance_from_base": 2.795561372754442,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5396225043267044,
+        "ratio": 0.9543745834561584,
+        "overlap": 0.4607785315552557,
+        "closed_end_clearance": 0.4410251871305158
+      },
+      "Elbow": {
+        "distance": 1.114919216187326,
+        "ratio": 0.9122150502654914,
+        "overlap": 0.4006223522947123,
+        "closed_end_clearance": 0.27048210367658015
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 34
+  },
+  {
+    "angles": [
+      20.555555555555554,
+      -10.277777777777777,
+      -15.416666666666664,
+      -35.97222222222222
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.972761869430542,
+      3.549999952316284,
+      2.2265188694000244
+    ],
+    "tool_horizontal_distance_from_base": 2.831214485207894,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5417280585472501,
+        "ratio": 0.9556797653605088,
+        "overlap": 0.45867297733471,
+        "closed_end_clearance": 0.4431307413510615
+      },
+      "Elbow": {
+        "distance": 1.1180112133804168,
+        "ratio": 0.9147448894986526,
+        "overlap": 0.3975303551016216,
+        "closed_end_clearance": 0.2735741008696709
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 35
+  },
+  {
+    "angles": [
+      20.0,
+      -10.0,
+      -15.0,
+      -35.0
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.937169075012207,
+      3.549999952316284,
+      2.234210968017578
+    ],
+    "tool_horizontal_distance_from_base": 2.8667579108413705,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5438246409896312,
+        "ratio": 0.9569793858775549,
+        "overlap": 0.45657639489232893,
+        "closed_end_clearance": 0.4452273237934426
+      },
+      "Elbow": {
+        "distance": 1.121089123595267,
+        "ratio": 0.9172632029159724,
+        "overlap": 0.39445244488677145,
+        "closed_end_clearance": 0.27665201108452103
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 36
+  },
+  {
+    "angles": [
+      19.444444444444446,
+      -9.722222222222223,
+      -14.583333333333336,
+      -34.02777777777778
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.9016942977905273,
+      3.549999952316284,
+      2.2419981956481934
+    ],
+    "tool_horizontal_distance_from_base": 2.9021846870530243,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5459122447808786,
+        "ratio": 0.9582734407469103,
+        "overlap": 0.45448879110108154,
+        "closed_end_clearance": 0.44731492758469
+      },
+      "Elbow": {
+        "distance": 1.1241529333008358,
+        "ratio": 0.9197699794464971,
+        "overlap": 0.3913886351812026,
+        "closed_end_clearance": 0.2797158207900899
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 37
+  },
+  {
+    "angles": [
+      18.88888888888889,
+      -9.444444444444445,
+      -14.166666666666666,
+      -33.05555555555556
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.8663432598114014,
+      3.549999952316284,
+      2.249877691268921
+    ],
+    "tool_horizontal_distance_from_base": 2.93748904398963,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.547990449005301,
+        "ratio": 0.9595616690531648,
+        "overlap": 0.45241058687665925,
+        "closed_end_clearance": 0.4493931318091123
+      },
+      "Elbow": {
+        "distance": 1.1272035010772434,
+        "ratio": 0.9222659215713537,
+        "overlap": 0.38833806740479493,
+        "closed_end_clearance": 0.28276638856649755
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 38
+  },
+  {
+    "angles": [
+      18.333333333333336,
+      -9.166666666666668,
+      -13.750000000000002,
+      -32.083333333333336
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.831122875213623,
+      3.549999952316284,
+      2.2578482627868652
+    ],
+    "tool_horizontal_distance_from_base": 2.9726640234619417,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5500599595927587,
+        "ratio": 0.9608445083850871,
+        "overlap": 0.4503410762892015,
+        "closed_end_clearance": 0.45146264239657
+      },
+      "Elbow": {
+        "distance": 1.1302394311625379,
+        "ratio": 0.9247498872929509,
+        "overlap": 0.38530213731950047,
+        "closed_end_clearance": 0.285802318651792
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 39
+  },
+  {
+    "angles": [
+      17.77777777777778,
+      -8.88888888888889,
+      -13.333333333333332,
+      -31.11111111111111
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.796039342880249,
+      3.549999952316284,
+      2.2659051418304443
+    ],
+    "tool_horizontal_distance_from_base": 3.007703383618212,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.552120662510061,
+        "ratio": 0.962121888056273,
+        "overlap": 0.4482803733718992,
+        "closed_end_clearance": 0.45352334531387234
+      },
+      "Elbow": {
+        "distance": 1.1332610318563037,
+        "ratio": 0.9272221288587315,
+        "overlap": 0.3822805366257347,
+        "closed_end_clearance": 0.2888239193455578
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 40
+  },
+  {
+    "angles": [
+      17.22222222222222,
+      -8.61111111111111,
+      -12.916666666666668,
+      -30.13888888888889
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.7610983848571777,
+      3.549999952316284,
+      2.2740478515625
+    ],
+    "tool_horizontal_distance_from_base": 3.042601360813271,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5541728372818624,
+        "ratio": 0.9633939813372644,
+        "overlap": 0.44622819860009777,
+        "closed_end_clearance": 0.45557552008567376
+      },
+      "Elbow": {
+        "distance": 1.1362683125610813,
+        "ratio": 0.9296826539617541,
+        "overlap": 0.37927325592095706,
+        "closed_end_clearance": 0.2918312000503354
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 41
+  },
+  {
+    "angles": [
+      16.666666666666664,
+      -8.333333333333332,
+      -12.499999999999998,
+      -29.166666666666664
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.7263073921203613,
+      3.549999952316284,
+      2.28227162361145
+    ],
+    "tool_horizontal_distance_from_base": 3.0773505263520193,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5562148036756516,
+        "ratio": 0.9646597466927509,
+        "overlap": 0.4441862322063086,
+        "closed_end_clearance": 0.45761748647946293
+      },
+      "Elbow": {
+        "distance": 1.1392613768675095,
+        "ratio": 0.932131547358778,
+        "overlap": 0.37628019161452886,
+        "closed_end_clearance": 0.2948242643567636
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 42
+  },
+  {
+    "angles": [
+      16.11111111111111,
+      -8.055555555555555,
+      -12.083333333333334,
+      -28.194444444444446
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.6916704177856445,
+      3.549999952316284,
+      2.290574550628662
+    ],
+    "tool_horizontal_distance_from_base": 3.1119467871372715,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5582482992149782,
+        "ratio": 0.9659202611713655,
+        "overlap": 0.44215273666698196,
+        "closed_end_clearance": 0.45965098201878957
+      },
+      "Elbow": {
+        "distance": 1.1422402484737078,
+        "ratio": 0.9345688284393527,
+        "overlap": 0.3733013200083306,
+        "closed_end_clearance": 0.2978031359629619
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 43
+  },
+  {
+    "angles": [
+      15.555555555555554,
+      -7.777777777777777,
+      -11.666666666666664,
+      -27.222222222222218
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.657195568084717,
+      3.549999952316284,
+      2.298953056335449
+    ],
+    "tool_horizontal_distance_from_base": 3.1463820034400563,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.560272664619155,
+        "ratio": 0.9671751161010284,
+        "overlap": 0.44012837126280524,
+        "closed_end_clearance": 0.4616753474229663
+      },
+      "Elbow": {
+        "distance": 1.1452048462086706,
+        "ratio": 0.9369944307902245,
+        "overlap": 0.3703367222733678,
+        "closed_end_clearance": 0.3007677336979247
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 44
+  },
+  {
+    "angles": [
+      15.0,
+      -7.5,
+      -11.25,
+      -26.25
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.6228864192962646,
+      3.549999952316284,
+      2.3074045181274414
+    ],
+    "tool_horizontal_distance_from_base": 3.1806525618176575,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5622880402982509,
+        "ratio": 0.9684243985185298,
+        "overlap": 0.4381129955837093,
+        "closed_end_clearance": 0.4636907231020622
+      },
+      "Elbow": {
+        "distance": 1.1481551216552774,
+        "ratio": 0.9394083147970199,
+        "overlap": 0.3673864468267609,
+        "closed_end_clearance": 0.30371800914453156
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 45
+  },
+  {
+    "angles": [
+      14.444444444444446,
+      -7.222222222222223,
+      -10.833333333333336,
+      -25.277777777777782
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.588751792907715,
+      3.549999952316284,
+      2.3159258365631104
+    ],
+    "tool_horizontal_distance_from_base": 3.2147496110674827,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5642945372047192,
+        "ratio": 0.9696681772005998,
+        "overlap": 0.43610649867724094,
+        "closed_end_clearance": 0.4656972200085306
+      },
+      "Elbow": {
+        "distance": 1.1510909583968145,
+        "ratio": 0.9418103852088214,
+        "overlap": 0.36445061008522384,
+        "closed_end_clearance": 0.30665384588606864
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 46
+  },
+  {
+    "angles": [
+      13.88888888888889,
+      -6.944444444444445,
+      -10.416666666666666,
+      -24.305555555555554
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.5547969341278076,
+      3.549999952316284,
+      2.3245131969451904
+    ],
+    "tool_horizontal_distance_from_base": 3.2486678736139516,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5662914902072964,
+        "ratio": 0.9709060398485283,
+        "overlap": 0.43410954567466375,
+        "closed_end_clearance": 0.46769417301110777
+      },
+      "Elbow": {
+        "distance": 1.1540121212217211,
+        "ratio": 0.9442004495780306,
+        "overlap": 0.3615294472603172,
+        "closed_end_clearance": 0.30957500871097526
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 47
+  },
+  {
+    "angles": [
+      13.333333333333336,
+      -6.666666666666668,
+      -10.000000000000002,
+      -23.333333333333336
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.521026134490967,
+      3.549999952316284,
+      2.3331642150878906
+    ],
+    "tool_horizontal_distance_from_base": 3.2824030259851344,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5682796388822393,
+        "ratio": 0.972138444907668,
+        "overlap": 0.43212139699972085,
+        "closed_end_clearance": 0.4696823216860507
+      },
+      "Elbow": {
+        "distance": 1.1569185474021804,
+        "ratio": 0.9465784565814143,
+        "overlap": 0.358623021079858,
+        "closed_end_clearance": 0.3124814348914345
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 48
+  },
+  {
+    "angles": [
+      12.777777777777777,
+      -6.388888888888888,
+      -9.583333333333332,
+      -22.36111111111111
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.4874463081359863,
+      3.549999952316284,
+      2.341874361038208
+    ],
+    "tool_horizontal_distance_from_base": 3.315948126220768,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5702583523982285,
+        "ratio": 0.9733650013410108,
+        "overlap": 0.43014268348373164,
+        "closed_end_clearance": 0.4716610352020399
+      },
+      "Elbow": {
+        "distance": 1.1598111186015527,
+        "ratio": 0.9489451275865615,
+        "overlap": 0.35573044988048563,
+        "closed_end_clearance": 0.31537400609080685
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 49
+  },
+  {
+    "angles": [
+      12.222222222222223,
+      -6.111111111111112,
+      -9.166666666666668,
+      -21.38888888888889
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.4540631771087646,
+      3.549999952316284,
+      2.3506410121917725
+    ],
+    "tool_horizontal_distance_from_base": 3.3492974243988263,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5722282066098252,
+        "ratio": 0.9745860661068081,
+        "overlap": 0.42817282927213496,
+        "closed_end_clearance": 0.47363088941363657
+      },
+      "Elbow": {
+        "distance": 1.1626885508815759,
+        "ratio": 0.9512994120888351,
+        "overlap": 0.3528530176004625,
+        "closed_end_clearance": 0.31825143837083
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 50
+  },
+  {
+    "angles": [
+      11.666666666666664,
+      -5.833333333333332,
+      -8.749999999999998,
+      -20.416666666666664
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.420882225036621,
+      3.549999952316284,
+      2.3594605922698975
+    ],
+    "tool_horizontal_distance_from_base": 3.3824454099628234,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.574188534296383,
+        "ratio": 0.9758012256111922,
+        "overlap": 0.4262125015855771,
+        "closed_end_clearance": 0.4755912171001944
+      },
+      "Elbow": {
+        "distance": 1.1655513047456973,
+        "ratio": 0.9536416868672605,
+        "overlap": 0.349990263736341,
+        "closed_end_clearance": 0.32111419223495147
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ArmSegment_0",
+        "Robot_RotaryBase"
+      ],
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 51
+  },
+  {
+    "angles": [
+      11.11111111111111,
+      -5.555555555555555,
+      -8.333333333333334,
+      -19.444444444444446
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.3879082202911377,
+      3.549999952316284,
+      2.368328809738159
+    ],
+    "tool_horizontal_distance_from_base": 3.4153872880629375,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.576140250245619,
+        "ratio": 0.9770110469088429,
+        "overlap": 0.4242607856363412,
+        "closed_end_clearance": 0.47754293304943035
+      },
+      "Elbow": {
+        "distance": 1.168399739968111,
+        "ratio": 0.9559722462852582,
+        "overlap": 0.3471418285139274,
+        "closed_end_clearance": 0.3239626274573651
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 52
+  },
+  {
+    "angles": [
+      10.555555555555554,
+      -5.277777777777777,
+      -7.916666666666665,
+      -18.472222222222218
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.35514760017395,
+      3.549999952316284,
+      2.3772432804107666
+    ],
+    "tool_horizontal_distance_from_base": 3.4481165976359343,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5780822438583237,
+        "ratio": 0.9782148415662938,
+        "overlap": 0.4223187920236364,
+        "closed_end_clearance": 0.4794849266621351
+      },
+      "Elbow": {
+        "distance": 1.171232796897378,
+        "ratio": 0.958290223347286,
+        "overlap": 0.34430877158466044,
+        "closed_end_clearance": 0.32679568438663203
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 53
+  },
+  {
+    "angles": [
+      10.0,
+      -5.0,
+      -7.5,
+      -17.5
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.3226065635681152,
+      3.549999952316284,
+      2.3861992359161377
+    ],
+    "tool_horizontal_distance_from_base": 3.4806271167771863,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5800155129481728,
+        "ratio": 0.9794132281039991,
+        "overlap": 0.4203855229337874,
+        "closed_end_clearance": 0.48141819575198413
+      },
+      "Elbow": {
+        "distance": 1.1740515292474822,
+        "ratio": 0.9605964801909238,
+        "overlap": 0.3414900392345561,
+        "closed_end_clearance": 0.32961441673673636
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 54
+  },
+  {
+    "angles": [
+      9.444444444444446,
+      -4.722222222222223,
+      -7.083333333333335,
+      -16.527777777777782
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.2902884483337402,
+      3.549999952316284,
+      2.395193338394165
+    ],
+    "tool_horizontal_distance_from_base": 3.512915482929343,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.581939025092231,
+        "ratio": 0.9806055665480654,
+        "overlap": 0.4184620107897292,
+        "closed_end_clearance": 0.4833417078960423
+      },
+      "Elbow": {
+        "distance": 1.1768556949112983,
+        "ratio": 0.9628908187266954,
+        "overlap": 0.3386858735707401,
+        "closed_end_clearance": 0.3324185824005524
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 55
+  },
+  {
+    "angles": [
+      8.88888888888889,
+      -4.444444444444445,
+      -6.666666666666666,
+      -15.555555555555555
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.2582006454467773,
+      3.549999952316284,
+      2.404222011566162
+    ],
+    "tool_horizontal_distance_from_base": 3.5449742851279953,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5838535120431503,
+        "ratio": 0.9817923104941829,
+        "overlap": 0.4165475238388099,
+        "closed_end_clearance": 0.48525619484696164
+      },
+      "Elbow": {
+        "distance": 1.1796443777431107,
+        "ratio": 0.9651724893739154,
+        "overlap": 0.33589719073892765,
+        "closed_end_clearance": 0.3352072652323648
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 56
+  },
+  {
+    "angles": [
+      8.333333333333336,
+      -4.166666666666668,
+      -6.250000000000001,
+      -14.583333333333336
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.226346492767334,
+      3.549999952316284,
+      2.413280963897705
+    ],
+    "tool_horizontal_distance_from_base": 3.576800162723863,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.585759523316697,
+        "ratio": 0.9829738005738238,
+        "overlap": 0.41464151256526316,
+        "closed_end_clearance": 0.48716220612050837
+      },
+      "Elbow": {
+        "distance": 1.1824186419122464,
+        "ratio": 0.9674423628246146,
+        "overlap": 0.3331229265697919,
+        "closed_end_clearance": 0.33798152940150056
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 57
+  },
+  {
+    "angles": [
+      7.777777777777777,
+      -3.8888888888888884,
+      -5.833333333333332,
+      -13.611111111111109
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.194733142852783,
+      3.549999952316284,
+      2.4223663806915283
+    ],
+    "tool_horizontal_distance_from_base": 3.6083859446502236,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5876555501945053,
+        "ratio": 0.9841491015691294,
+        "overlap": 0.41274548568745484,
+        "closed_end_clearance": 0.4890582329983167
+      },
+      "Elbow": {
+        "distance": 1.1851776739916309,
+        "ratio": 0.9696997735414077,
+        "overlap": 0.3303638944904075,
+        "closed_end_clearance": 0.340740561480885
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 58
+  },
+  {
+    "angles": [
+      7.222222222222223,
+      -3.6111111111111116,
+      -5.416666666666668,
+      -12.638888888888891
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.1633639335632324,
+      3.549999952316284,
+      2.431473731994629
+    ],
+    "tool_horizontal_distance_from_base": 3.639728272002431,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5895422002496644,
+        "ratio": 0.9853185900998958,
+        "overlap": 0.41085883563229575,
+        "closed_end_clearance": 0.4909448830534758
+      },
+      "Elbow": {
+        "distance": 1.1879208776558776,
+        "ratio": 0.9719442336172028,
+        "overlap": 0.32762069082616074,
+        "closed_end_clearance": 0.34348376514513174
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 59
+  },
+  {
+    "angles": [
+      6.666666666666665,
+      -3.3333333333333326,
+      -4.999999999999999,
+      -11.666666666666664
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.132244110107422,
+      3.549999952316284,
+      2.4406001567840576
+    ],
+    "tool_horizontal_distance_from_base": 3.670821881016132,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.591420134181599,
+        "ratio": 0.986482675717644,
+        "overlap": 0.40898090170036117,
+        "closed_end_clearance": 0.49282281698541036
+      },
+      "Elbow": {
+        "distance": 1.190650561847285,
+        "ratio": 0.9741776322040429,
+        "overlap": 0.32489100663475345,
+        "closed_end_clearance": 0.346213449336539
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 60
+  },
+  {
+    "angles": [
+      6.111111111111112,
+      -3.055555555555556,
+      -4.583333333333334,
+      -10.694444444444445
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.101379871368408,
+      3.549999952316284,
+      2.449740171432495
+    ],
+    "tool_horizontal_distance_from_base": 3.701660555780863,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5932884382122903,
+        "ratio": 0.9876407919935816,
+        "overlap": 0.4071125976696699,
+        "closed_end_clearance": 0.49469112101610163
+      },
+      "Elbow": {
+        "distance": 1.193364262692803,
+        "ratio": 0.976397953387191,
+        "overlap": 0.3221773057892354,
+        "closed_end_clearance": 0.34892715018205706
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 61
+  },
+  {
+    "angles": [
+      5.555555555555554,
+      -2.777777777777777,
+      -4.166666666666665,
+      -9.722222222222218
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.070774555206299,
+      3.549999952316284,
+      2.4588911533355713
+    ],
+    "tool_horizontal_distance_from_base": 3.732240939757493,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5951481083588737,
+        "ratio": 0.9887935563345311,
+        "overlap": 0.4052529275230865,
+        "closed_end_clearance": 0.496550791162685
+      },
+      "Elbow": {
+        "distance": 1.1960631822189605,
+        "ratio": 0.9786061806519749,
+        "overlap": 0.3194783862630779,
+        "closed_end_clearance": 0.3516260697082146
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 62
+  },
+  {
+    "angles": [
+      5.0,
+      -2.5,
+      -3.75,
+      -8.75
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.040433645248413,
+      3.549999952316284,
+      2.4680469036102295
+    ],
+    "tool_horizontal_distance_from_base": 3.7625575331262713,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5969980177728471,
+        "ratio": 0.9899402702344846,
+        "overlap": 0.40340301810911305,
+        "closed_end_clearance": 0.4984007005766585
+      },
+      "Elbow": {
+        "distance": 1.1987471188216323,
+        "ratio": 0.9808021490480424,
+        "overlap": 0.31679444966040604,
+        "closed_end_clearance": 0.35431000631088644
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 63
+  },
+  {
+    "angles": [
+      4.444444444444446,
+      -2.222222222222223,
+      -3.333333333333335,
+      -7.777777777777781
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      3.0103626251220703,
+      3.549999952316284,
+      2.477205753326416
+    ],
+    "tool_horizontal_distance_from_base": 3.7926048367021843,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.5988380698547853,
+        "ratio": 0.991080873813805,
+        "overlap": 0.4015629660271749,
+        "closed_end_clearance": 0.5002407526585966
+      },
+      "Elbow": {
+        "distance": 1.2014148737007222,
+        "ratio": 0.9829848777298988,
+        "overlap": 0.31412669478131616,
+        "closed_end_clearance": 0.3569777611899763
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 64
+  },
+  {
+    "angles": [
+      3.8888888888888884,
+      -1.9444444444444442,
+      -2.916666666666666,
+      -6.8055555555555545
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      2.980563163757324,
+      3.549999952316284,
+      2.486360788345337
+    ],
+    "tool_horizontal_distance_from_base": 3.822381163666514,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.600669667071255,
+        "ratio": 0.9922162364274427,
+        "overlap": 0.39973136881070515,
+        "closed_end_clearance": 0.5020723498750663
+      },
+      "Elbow": {
+        "distance": 1.2040681385019225,
+        "ratio": 0.9851557507840664,
+        "overlap": 0.31147342998011585,
+        "closed_end_clearance": 0.35963102599117663
+      }
+    },
+    "aircraft_intersections": [],
+    "new_self_intersections": [],
+    "pass": true,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 65
+  },
+  {
+    "angles": [
+      3.333333333333335,
+      -1.6666666666666674,
+      -2.500000000000001,
+      -5.833333333333336
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      2.9510436058044434,
+      3.549999952316284,
+      2.4955086708068848
+    ],
+    "tool_horizontal_distance_from_base": 3.8518781573050798,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.6024915458880498,
+        "ratio": 0.9933455748412421,
+        "overlap": 0.3979094899939104,
+        "closed_end_clearance": 0.5038942286918611
+      },
+      "Elbow": {
+        "distance": 1.206706511774166,
+        "ratio": 0.9873144397475493,
+        "overlap": 0.30883505670787237,
+        "closed_end_clearance": 0.3622693992634201
+      }
+    },
+    "aircraft_intersections": [
+      [
+        "Robot_ToolJaw",
+        "Aircraft_EngineCore.001"
+      ],
+      [
+        "Robot_ToolJaw",
+        "Aircraft_ExposedEngineRib.002"
+      ],
+      [
+        "Robot_ToolJaw.001",
+        "Aircraft_EngineCore.001"
+      ],
+      [
+        "Robot_ToolJaw.001",
+        "Aircraft_ExposedEngineRib.003"
+      ]
+    ],
+    "new_self_intersections": [],
+    "pass": false,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 66
+  },
+  {
+    "angles": [
+      2.777777777777777,
+      -1.3888888888888884,
+      -2.0833333333333326,
+      -4.861111111111109
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      2.9218051433563232,
+      3.549999952316284,
+      2.504645347595215
+    ],
+    "tool_horizontal_distance_from_base": 3.8810946085354043,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.6043040180616186,
+        "ratio": 0.9944690823054514,
+        "overlap": 0.39609701782034157,
+        "closed_end_clearance": 0.5057067008654299
+      },
+      "Elbow": {
+        "distance": 1.209329237696075,
+        "ratio": 0.9894603262153315,
+        "overlap": 0.30621233078596344,
+        "closed_end_clearance": 0.36489212518532904
+      }
+    },
+    "aircraft_intersections": [
+      [
+        "Robot_ToolJaw",
+        "Aircraft_EngineCore.001"
+      ],
+      [
+        "Robot_ToolJaw",
+        "Aircraft_ExposedEngineRib.002"
+      ],
+      [
+        "Robot_ToolJaw.001",
+        "Aircraft_EngineCore.001"
+      ],
+      [
+        "Robot_ToolJaw.001",
+        "Aircraft_ExposedEngineRib.003"
+      ]
+    ],
+    "new_self_intersections": [],
+    "pass": false,
+    "enclosed_mating_intersections": [
+      [
+        "Robot_ElbowHydraulic_Rod",
+        "Robot_ElbowHydraulic_RodPin.001"
+      ]
+    ],
+    "sample": 67
+  },
+  {
+    "angles": [
+      2.222222222222223,
+      -1.1111111111111116,
+      -1.6666666666666674,
+      -3.8888888888888906
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      2.892855167388916,
+      3.549999952316284,
+      2.5137665271759033
+    ],
+    "tool_horizontal_distance_from_base": 3.910023114676512,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.6061072267715562,
+        "ratio": 0.9955868475736226,
+        "overlap": 0.394293809110404,
+        "closed_end_clearance": 0.5075099095753675
+      },
+      "Elbow": {
+        "distance": 1.2119357815703287,
+        "ratio": 0.9915929727037495,
+        "overlap": 0.3036057869117097,
+        "closed_end_clearance": 0.3674986690595828
+      }
+    },
+    "aircraft_intersections": [
+      [
+        "Robot_ToolJaw",
+        "Aircraft_EngineCore.001"
+      ],
+      [
+        "Robot_ToolJaw",
+        "Aircraft_ExposedEngineRib.002"
+      ],
+      [
+        "Robot_ToolJaw.001",
+        "Aircraft_EngineCore.001"
+      ],
+      [
+        "Robot_ToolJaw.001",
+        "Aircraft_ExposedEngineRib.003"
+      ]
+    ],
+    "new_self_intersections": [],
+    "pass": false,
+    "enclosed_mating_intersections": [],
+    "sample": 68
+  },
+  {
+    "angles": [
+      1.6666666666666652,
+      -0.8333333333333326,
+      -1.249999999999999,
+      -2.9166666666666643
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      2.864193916320801,
+      3.549999952316284,
+      2.5228664875030518
+    ],
+    "tool_horizontal_distance_from_base": 3.938663420835971,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.6079012402537216,
+        "ratio": 0.996698912943507,
+        "overlap": 0.39249979562823856,
+        "closed_end_clearance": 0.5093039230575329
+      },
+      "Elbow": {
+        "distance": 1.2145288900413616,
+        "ratio": 0.9937146264880805,
+        "overlap": 0.3010126784406768,
+        "closed_end_clearance": 0.3700917775306157
+      }
+    },
+    "aircraft_intersections": [
+      [
+        "Robot_ToolJaw",
+        "Aircraft_EngineCore.001"
+      ],
+      [
+        "Robot_ToolJaw",
+        "Aircraft_ExposedEngineRib.002"
+      ],
+      [
+        "Robot_ToolJaw.001",
+        "Aircraft_EngineCore.001"
+      ],
+      [
+        "Robot_ToolJaw.001",
+        "Aircraft_ExposedEngineRib.003"
+      ]
+    ],
+    "new_self_intersections": [],
+    "pass": false,
+    "enclosed_mating_intersections": [],
+    "sample": 69
+  },
+  {
+    "angles": [
+      1.1111111111111116,
+      -0.5555555555555558,
+      -0.8333333333333337,
+      -1.9444444444444453
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      2.8358287811279297,
+      3.549999952316284,
+      2.531942367553711
+    ],
+    "tool_horizontal_distance_from_base": 3.9670081253809895,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.6096856263933792,
+        "ratio": 0.9978050105576786,
+        "overlap": 0.39071540948858097,
+        "closed_end_clearance": 0.5110883091971905
+      },
+      "Elbow": {
+        "distance": 1.2171044327647693,
+        "ratio": 0.9958219081644415,
+        "overlap": 0.29843713571726904,
+        "closed_end_clearance": 0.37266732025402344
+      }
+    },
+    "aircraft_intersections": [
+      [
+        "Robot_ToolJaw",
+        "Aircraft_EngineCore.001"
+      ],
+      [
+        "Robot_ToolJaw",
+        "Aircraft_ExposedEngineRib.002"
+      ],
+      [
+        "Robot_ToolJaw.001",
+        "Aircraft_EngineCore.001"
+      ],
+      [
+        "Robot_ToolJaw.001",
+        "Aircraft_ExposedEngineRib.003"
+      ]
+    ],
+    "new_self_intersections": [],
+    "pass": false,
+    "enclosed_mating_intersections": [],
+    "sample": 70
+  },
+  {
+    "angles": [
+      0.5555555555555536,
+      -0.2777777777777768,
+      -0.4166666666666652,
+      -0.9722222222222188
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      2.807762861251831,
+      3.549999952316284,
+      2.540987968444824
+    ],
+    "tool_horizontal_distance_from_base": 3.995054115566557,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.6114611754250312,
+        "ratio": 0.9989056302633056,
+        "overlap": 0.38893986045692897,
+        "closed_end_clearance": 0.5128638582288425
+      },
+      "Elbow": {
+        "distance": 1.2196657387861607,
+        "ratio": 0.9979175415225594,
+        "overlap": 0.29587582969587767,
+        "closed_end_clearance": 0.3752286262754148
+      }
+    },
+    "aircraft_intersections": [
+      [
+        "Robot_ToolJaw",
+        "Aircraft_EngineCore.001"
+      ],
+      [
+        "Robot_ToolJaw",
+        "Aircraft_ExposedEngineRib.002"
+      ],
+      [
+        "Robot_ToolJaw.001",
+        "Aircraft_EngineCore.001"
+      ],
+      [
+        "Robot_ToolJaw.001",
+        "Aircraft_ExposedEngineRib.003"
+      ]
+    ],
+    "new_self_intersections": [],
+    "pass": false,
+    "enclosed_mating_intersections": [],
+    "sample": 71
+  },
+  {
+    "angles": [
+      0.0,
+      -0.0,
+      -0.0,
+      -0.0
+    ],
+    "min_z": 0.0,
+    "tool_position": [
+      2.7799999713897705,
+      3.549999952316284,
+      2.549999952316284
+    ],
+    "tool_horizontal_distance_from_base": 4.022797564423465,
+    "hydraulics": {
+      "Shoulder": {
+        "distance": 1.6132266418402903,
+        "ratio": 1.0,
+        "overlap": 0.38717439404166987,
+        "closed_end_clearance": 0.5146293246441016
+      },
+      "Elbow": {
+        "distance": 1.2222109423242244,
+        "ratio": 1.0,
+        "overlap": 0.2933306261578139,
+        "closed_end_clearance": 0.37777382981347857
+      }
+    },
+    "aircraft_intersections": [
+      [
+        "Robot_ToolJaw",
+        "Aircraft_EngineCore.001"
+      ],
+      [
+        "Robot_ToolJaw",
+        "Aircraft_ExposedEngineRib.002"
+      ],
+      [
+        "Robot_ToolJaw.001",
+        "Aircraft_EngineCore.001"
+      ],
+      [
+        "Robot_ToolJaw.001",
+        "Aircraft_ExposedEngineRib.003"
+      ]
+    ],
+    "new_self_intersections": [],
+    "pass": false,
+    "enclosed_mating_intersections": [],
+    "sample": 72
+  }
+]

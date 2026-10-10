@@ -1,0 +1,28 @@
+{
+  "source": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/workfiles/registration_r2/data/registration_request.json",
+    "sha256": "605884723e3f7ad99f191d8acd9b9bfc1f631c9810686f3e187ea39237da533f"
+  },
+  "limits": {
+    "proof_triangles": 100000,
+    "events": 200000,
+    "mapping_records": 200000,
+    "edge_segments": 200000,
+    "finite_triangles": 20000,
+    "finite_vertices": 15000,
+    "fraction_bits": 2048,
+    "pair_limit": 2000000,
+    "bernstein_levels": 8,
+    "file_bytes": 268435456,
+    "total_bytes": 2147483648,
+    "worker_seconds": 1680,
+    "supervisor_seconds": 1740,
+    "early_rss_bytes": 6442450944,
+    "overall_seconds": 1800,
+    "overall_rss_bytes": 8589934592,
+    "rss_poll_seconds": 0.1
+  },
+  "record_bytes": 4194304,
+  "metadata_reserve_bytes": 4194304,
+  "future_production_authorized": false
+}

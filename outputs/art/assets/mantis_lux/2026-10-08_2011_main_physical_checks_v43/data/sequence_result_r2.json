@@ -1,0 +1,48 @@
+{
+  "results": [
+    {
+      "stage": 1,
+      "script": "check_exact_source_coverage.py",
+      "exit_code": 0,
+      "resource_stop": null,
+      "exception": null,
+      "cleanup_actions": [],
+      "seconds": 2.1971003329963423,
+      "sampled_peak_process_group_RSS_bytes": 203653120,
+      "RSS_samples": 8,
+      "log": "outputs/art/assets/mantis_lux/2026-10-08_2011_main_physical_checks_v43/logs/stage_r2_00_check_exact_source_coverage.log"
+    },
+    {
+      "stage": 2,
+      "script": "check_interfaces.py",
+      "exit_code": 0,
+      "resource_stop": null,
+      "exception": null,
+      "cleanup_actions": [],
+      "seconds": 2.474647874943912,
+      "sampled_peak_process_group_RSS_bytes": 193724416,
+      "RSS_samples": 9,
+      "log": "outputs/art/assets/mantis_lux/2026-10-08_2011_main_physical_checks_v43/logs/stage_r2_01_check_interfaces.log"
+    },
+    {
+      "stage": 3,
+      "script": "check_external_samples.py",
+      "exit_code": 0,
+      "resource_stop": null,
+      "exception": null,
+      "cleanup_actions": [],
+      "seconds": 59.96571729198331,
+      "sampled_peak_process_group_RSS_bytes": 218071040,
+      "RSS_samples": 220,
+      "log": "outputs/art/assets/mantis_lux/2026-10-08_2011_main_physical_checks_v43/logs/stage_r2_02_check_external_samples.log"
+    }
+  ],
+  "seconds": 64.76401083398378,
+  "front3_complete": true,
+  "sequence_exception": null,
+  "first_failure": null,
+  "input_hashes_before_after_equal": true,
+  "remaining5": "not_run; continuous_certificate_pending",
+  "model_writes": false,
+  "no_automatic_retries": true
+}

@@ -1,0 +1,15 @@
+from pathlib import Path
+r=Path(__file__).resolve().parents[1];s=(r/'scripts/extract_check.py').read_text();s=s.replace('Independent actual saved-scene extraction, source comparison and pose matrices.','P-requested read-only scope repair; preserve all first extraction evidence.')
+s=s.replace('eo=o.evaluated_get(dg);m=eo.to_mesh();m.calc_loop_triangles();d.update(vertices=[list(o.matrix_world@v.co)',"eo=o.evaluated_get(dg);m=eo.to_mesh();m.calc_loop_triangles();d['evaluated_matrix']=[list(row) for row in eo.matrix_world];d['object_evaluated_matrix_maxdiff']=max(abs(o.matrix_world[i][j]-eo.matrix_world[i][j]) for i in range(4) for j in range(4));d.update(vertices=[list(eo.matrix_world@v.co)")
+s=s.replace("'matrices':{n:[list(r) for r in bpy.data.objects[n].matrix_world] for n in owned}","'matrices':{n:[list(r) for r in bpy.data.objects[n].evaluated_get(bpy.context.evaluated_depsgraph_get()).matrix_world] for n in owned},'object_matrices':{n:[list(r) for r in bpy.data.objects[n].matrix_world] for n in owned}")
+old="missing=[n for n in orig if n not in sg];restored={n:orig[n] for n in missing};ck('22 original restoration refs',len(restored)==22,sorted(restored))"
+new="""refpath=ROOT/'outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json';assert hashlib.sha256(refpath.read_bytes()).hexdigest()=='701acfb9aca85d98f97c46b30d1bf1853be7e849df6d4220de02133d6b81cf68';frozen=json.loads(refpath.read_text())['restored'];missing=sorted(frozen);assert all(n in orig for n in missing);restored={n:orig[n] for n in missing};identity=[]
+for n in missing:
+ mismatches=[k for k in ['type','parent','matrix','materials','vertices','triangles'] if orig[n][k]!=frozen[n][k]];identity.append({'id':n,'mismatch_fields':mismatches,'in_current_candidate':n in cg});ck('restored reference identity '+n,not mismatches and n not in cg,identity[-1])
+ck('22 original restoration refs',set(restored)==set(frozen) and len(restored)==22,identity)
+for label,g in [('candidate',cg),('source',sg),('original_v06',orig)]:
+ diffs={n:d['object_evaluated_matrix_maxdiff'] for n,d in g.items() if d['type']=='MESH' and d['object_evaluated_matrix_maxdiff']!=0};ck(label+' actual evaluated world equality',not diffs,{'mesh_count':sum(d['type']=='MESH' for d in g.values()),'differences':diffs,'extraction_uses':'evaluated object world matrix regardless of equality'})
+pose_diff=max(abs(r['matrices'][n][i][j]-r['object_matrices'][n][i][j]) for r in pose_rows for n in owned for i in range(4) for j in range(4));ck('all117poses evaluated world equality',pose_diff==0,pose_diff)"""
+assert old in s;s=s.replace(old,new)
+for name in ['actual_geometry','actual_pose_matrices','reopened_snapshot','support_topology','reopen_check']:s=s.replace('data/'+name+'.json','data/'+name+'_r2.json')
+assert 'data/actual_geometry_r2.json' in s;assert not (r/'scripts/extract_check_r2.py').exists();(r/'scripts/extract_check_r2.py').write_text(s);print('Prepared new R2 script; original unchanged')

@@ -1,0 +1,25 @@
+{
+  "mode": "read_only_source_and_image_inspection",
+  "game_run": false,
+  "source_project": "一号游戏",
+  "source_main": "Mantis-Lux母舰/mantis_lux.gd",
+  "references": [
+    {
+      "lines": "37-42",
+      "fact": "环形弹参数默认10颗、1秒、20度、1000像素/秒"
+    },
+    {
+      "lines": "159-190",
+      "fact": "就位后调用环形攻击，RingCore发射，下一圈起始角递增"
+    },
+    {
+      "lines": "385-424",
+      "fact": "炮台后核心可攻击；核心毁后停止环形弹和激光"
+    }
+  ],
+  "semantics": "每弹直线飞行；环间错位，不是追踪或飞行中旋转",
+  "parameter_override_search": "gd/tscn中同名参数检索只找到母舰脚本声明与使用",
+  "core_muzzle_distinction": true,
+  "gameplay_changes": false,
+  "current_3d_mode_note": "当前Red Horizon第二测试场v05为正面三维桥接；本图说明旧2D环形规律，不承诺现3D发射面／高度已适配"
+}

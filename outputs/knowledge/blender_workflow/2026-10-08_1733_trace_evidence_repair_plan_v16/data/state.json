@@ -1,0 +1,23 @@
+{
+  "role": "P",
+  "assignment": "P16_SHIELD_TRACE_EVIDENCE_REPAIR",
+  "status": "completed_trace_C_review_wait_A_numeric_budget",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_1733_trace_evidence_repair_plan_v16/reports/TASK_CONTRACT.md",
+    "sha256": "34b5e31784f3772995bc0bf44b279774badfc8a7ce9727ebb9b2f62928265a9d"
+  },
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_1733_trace_evidence_repair_v35",
+  "prior_diagnostic_executions": 1,
+  "additional_diagnostic_budget": 1,
+  "automatic_further_retries": 0,
+  "model_budget": 0,
+  "candidate": null,
+  "next_action": "A review P_NEXT_BUDGET_REQUEST; no new execution/model authorized",
+  "diagnostic_executions_total": 2,
+  "additional_diagnostic_executions_used": 1,
+  "C_review": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_1746_c_shield_trace_review_v02/reports/INDEPENDENT_REVIEW.md",
+    "sha256": "e559dc277eff17753d37ebc313acbeb9675e92ac4c4552f89a781c541019470b"
+  },
+  "updated_at": "2026-10-09T00:53:23.352422+00:00"
+}

@@ -1,0 +1,1070 @@
+{
+  "props": {
+    "pegboard_tools": 20,
+    "placeholders_removed": 14,
+    "bench_items": 11,
+    "crate_parts_removed": 42,
+    "crate_bays_cleared": 6,
+    "rack_stock": 17,
+    "carts": 2
+  },
+  "aging": {
+    "dust_drifts": 27,
+    "rubble": 119,
+    "broken_panels": 5,
+    "floor_stains": 5,
+    "barrels": 4,
+    "loose_conduit": 7,
+    "aircraft_damage_slots_softened": 13,
+    "aircraft_damage_materials": [
+      "Damage | localized fracture rust \u2014 aircraft",
+      "Damage | rusted copper \u2014 aircraft"
+    ],
+    "dead_light_fixtures": 9
+  },
+  "materials": {
+    "Aircraft | cockpit interior": {
+      "class": "rubber",
+      "tile": 0.7,
+      "base": [
+        0.12,
+        0.135,
+        0.13
+      ],
+      "aged": [
+        0.1194,
+        0.1319,
+        0.1262
+      ],
+      "factor": [
+        0.1194,
+        0.1319,
+        0.1262
+      ]
+    },
+    "Aircraft | dark engine gunmetal \u2014 v08 aircraft": {
+      "class": "baremetal_clean",
+      "tile": 1.0,
+      "base": [
+        0.042,
+        0.052,
+        0.06
+      ],
+      "aged": [
+        0.042,
+        0.0508,
+        0.0579
+      ],
+      "factor": [
+        0.042,
+        0.0508,
+        0.0579
+      ]
+    },
+    "Aircraft | dim cockpit display": {
+      "class": "baremetal_clean",
+      "tile": 1.0,
+      "base": [
+        0.045,
+        0.19,
+        0.2
+      ],
+      "aged": [
+        0.0511,
+        0.1845,
+        0.1926
+      ],
+      "factor": [
+        0.0511,
+        0.1845,
+        0.1926
+      ],
+      "emission": [
+        0.035,
+        0.18,
+        0.2,
+        0.5
+      ]
+    },
+    "Aircraft | load-bearing gunmetal": {
+      "class": "baremetal_clean",
+      "tile": 1.0,
+      "base": [
+        0.105,
+        0.132,
+        0.139
+      ],
+      "aged": [
+        0.1051,
+        0.1289,
+        0.1344
+      ],
+      "factor": [
+        0.1051,
+        0.1289,
+        0.1344
+      ]
+    },
+    "Aircraft | load-bearing gunmetal \u2014 v08 aircraft": {
+      "class": "baremetal_clean",
+      "tile": 1.0,
+      "base": [
+        0.105,
+        0.132,
+        0.139
+      ],
+      "aged": [
+        0.1051,
+        0.1289,
+        0.1344
+      ],
+      "factor": [
+        0.1051,
+        0.1289,
+        0.1344
+      ]
+    },
+    "Aircraft | main oxblood armor \u2014 v08 aircraft": {
+      "class": "paintedmetal_clean",
+      "tile": 1.3,
+      "base": [
+        0.27,
+        0.065,
+        0.037
+      ],
+      "aged": [
+        0.2487,
+        0.0625,
+        0.0364
+      ],
+      "factor": [
+        0.2487,
+        0.0625,
+        0.0364
+      ]
+    },
+    "Aircraft | removable muted copper panels \u2014 v08 aircraft": {
+      "class": "paintedmetal_clean",
+      "tile": 1.0,
+      "base": [
+        0.29,
+        0.1,
+        0.058
+      ],
+      "aged": [
+        0.2781,
+        0.0996,
+        0.0594
+      ],
+      "factor": [
+        0.2781,
+        0.0996,
+        0.0594
+      ]
+    },
+    "Aircraft | rubber seals and recesses": {
+      "class": "rubber",
+      "tile": 0.5,
+      "base": [
+        0.014,
+        0.021,
+        0.024
+      ],
+      "aged": [
+        0.0142,
+        0.0205,
+        0.0231
+      ],
+      "factor": [
+        0.0142,
+        0.0205,
+        0.0231
+      ]
+    },
+    "Aircraft | secondary burnt umber armor \u2014 v08 aircraft": {
+      "class": "paintedmetal_clean",
+      "tile": 1.3,
+      "base": [
+        0.145,
+        0.042,
+        0.026
+      ],
+      "aged": [
+        0.1338,
+        0.0401,
+        0.0252
+      ],
+      "factor": [
+        0.1338,
+        0.0401,
+        0.0252
+      ]
+    },
+    "Aircraft | worn machined rims": {
+      "class": "baremetal_clean",
+      "tile": 1.0,
+      "base": [
+        0.24,
+        0.28,
+        0.285
+      ],
+      "aged": [
+        0.2392,
+        0.2735,
+        0.2761
+      ],
+      "factor": [
+        0.2392,
+        0.2735,
+        0.2761
+      ]
+    },
+    "Aircraft | worn machined rims \u2014 v08 aircraft": {
+      "class": "baremetal_clean",
+      "tile": 1.0,
+      "base": [
+        0.24,
+        0.28,
+        0.285
+      ],
+      "aged": [
+        0.2392,
+        0.2735,
+        0.2761
+      ],
+      "factor": [
+        0.2392,
+        0.2735,
+        0.2761
+      ]
+    },
+    "Armor | oxidised oxblood": {
+      "class": "paintedmetal",
+      "tile": 3.2,
+      "base": [
+        0.2228,
+        0.0536,
+        0.0305
+      ],
+      "aged": [
+        0.1874,
+        0.0517,
+        0.0317
+      ],
+      "factor": [
+        0.1874,
+        0.0517,
+        0.0317
+      ]
+    },
+    "Damage | light contact oxidation": {
+      "class": "baremetal",
+      "tile": 3.0,
+      "base": [
+        0.195,
+        0.115,
+        0.0755
+      ],
+      "aged": [
+        0.1929,
+        0.1139,
+        0.0746
+      ],
+      "factor": [
+        0.1929,
+        0.1139,
+        0.0746
+      ]
+    },
+    "Damage | localized fracture rust": {
+      "class": "rustymetal",
+      "tile": 2.0,
+      "base": [
+        0.185,
+        0.105,
+        0.068
+      ],
+      "aged": [
+        0.183,
+        0.104,
+        0.0672
+      ],
+      "factor": [
+        0.183,
+        0.104,
+        0.0672
+      ]
+    },
+    "Damage | localized fracture rust \u2014 aircraft": {
+      "class": "paintedmetal_clean",
+      "tile": 0.9,
+      "base": [
+        0.185,
+        0.105,
+        0.068
+      ],
+      "aged": [
+        0.183,
+        0.104,
+        0.0672
+      ],
+      "factor": [
+        0.183,
+        0.104,
+        0.0672
+      ]
+    },
+    "Damage | rusted copper": {
+      "class": "rustymetal",
+      "tile": 2.2,
+      "base": [
+        0.1898,
+        0.0825,
+        0.0388
+      ],
+      "aged": [
+        0.1871,
+        0.0819,
+        0.0387
+      ],
+      "factor": [
+        0.1871,
+        0.0819,
+        0.0387
+      ]
+    },
+    "Damage | rusted copper \u2014 aircraft": {
+      "class": "paintedmetal_clean",
+      "tile": 0.9,
+      "base": [
+        0.1898,
+        0.0825,
+        0.0388
+      ],
+      "aged": [
+        0.1871,
+        0.0819,
+        0.0387
+      ],
+      "factor": [
+        0.1871,
+        0.0819,
+        0.0387
+      ]
+    },
+    "Door | oxidised oxblood": {
+      "class": "paintedmetal",
+      "tile": 4.5,
+      "base": [
+        0.27,
+        0.065,
+        0.037
+      ],
+      "aged": [
+        0.219,
+        0.0621,
+        0.0384
+      ],
+      "factor": [
+        0.219,
+        0.0621,
+        0.0384
+      ]
+    },
+    "Floor | dried hydraulic oil": {
+      "class": "concrete",
+      "tile": 2.0,
+      "base": [
+        0.0325,
+        0.023,
+        0.0165
+      ],
+      "aged": [
+        0.031,
+        0.0221,
+        0.016
+      ],
+      "factor": [
+        0.031,
+        0.0221,
+        0.016
+      ]
+    },
+    "Floor | old spill": {
+      "class": "concrete",
+      "tile": 2.5,
+      "base": [
+        0.062,
+        0.056,
+        0.05
+      ],
+      "aged": [
+        0.0605,
+        0.0535,
+        0.0471
+      ],
+      "factor": [
+        0.0605,
+        0.0535,
+        0.0471
+      ]
+    },
+    "Floor | stained concrete": {
+      "class": "concrete",
+      "tile": 6.5,
+      "base": [
+        0.103,
+        0.114,
+        0.1055
+      ],
+      "aged": [
+        0.1132,
+        0.1035,
+        0.0871
+      ],
+      "factor": [
+        0.1132,
+        0.1035,
+        0.0871
+      ]
+    },
+    "Glass | cockpit blue black": {
+      "class": "glassgrime",
+      "tile": 1.5,
+      "base": [
+        0.42,
+        0.64,
+        0.7
+      ],
+      "aged": [
+        0.4163,
+        0.6189,
+        0.6715
+      ],
+      "factor": [
+        0.4163,
+        0.6189,
+        0.6715
+      ],
+      "alpha": 0.42
+    },
+    "Glass | control room": {
+      "class": "glassgrime",
+      "tile": 1.5,
+      "base": [
+        0.16,
+        0.26,
+        0.27
+      ],
+      "aged": [
+        0.1589,
+        0.2514,
+        0.2591
+      ],
+      "factor": [
+        0.1589,
+        0.2514,
+        0.2591
+      ],
+      "alpha": 0.42
+    },
+    "Light | dead tube": {
+      "class": null,
+      "tile": 0.0,
+      "base": [
+        0.085,
+        0.088,
+        0.082
+      ],
+      "aged": [
+        0.085,
+        0.088,
+        0.082
+      ]
+    },
+    "Light | emergency cyan": {
+      "class": null,
+      "tile": 0.0,
+      "base": [
+        0.15,
+        0.8,
+        0.9
+      ],
+      "aged": [
+        0.15,
+        0.8,
+        0.9
+      ],
+      "emission": [
+        0.15,
+        0.8,
+        0.9,
+        3.0
+      ]
+    },
+    "Light | service sodium": {
+      "class": null,
+      "tile": 0.0,
+      "base": [
+        1.0,
+        0.53,
+        0.19
+      ],
+      "aged": [
+        1.0,
+        0.53,
+        0.19
+      ],
+      "emission": [
+        1.0,
+        0.53,
+        0.19,
+        4.0
+      ]
+    },
+    "Markings | aged ivory": {
+      "class": "concrete",
+      "tile": 2.8,
+      "base": [
+        0.63,
+        0.65,
+        0.56
+      ],
+      "aged": [
+        0.3272,
+        0.2902,
+        0.235
+      ],
+      "factor": [
+        0.3272,
+        0.2902,
+        0.235
+      ]
+    },
+    "Markings | faded safety ochre": {
+      "class": "paintedmetal",
+      "tile": 0.7,
+      "base": [
+        0.5775,
+        0.3548,
+        0.0784
+      ],
+      "aged": [
+        0.253,
+        0.1638,
+        0.0672
+      ],
+      "factor": [
+        0.253,
+        0.1638,
+        0.0672
+      ]
+    },
+    "Markings | safety ochre floor": {
+      "class": "concrete",
+      "tile": 3.0,
+      "base": [
+        0.7,
+        0.43,
+        0.095
+      ],
+      "aged": [
+        0.3067,
+        0.1985,
+        0.0814
+      ],
+      "factor": [
+        0.3067,
+        0.1985,
+        0.0814
+      ]
+    },
+    "Mars | basalt outcrop": {
+      "class": "marsdust",
+      "tile": 6.0,
+      "base": [
+        0.132,
+        0.061,
+        0.0355
+      ],
+      "aged": [
+        0.132,
+        0.061,
+        0.0355
+      ],
+      "factor": [
+        0.132,
+        0.061,
+        0.0355
+      ]
+    },
+    "Mars | iron oxide dust": {
+      "class": "marsdust",
+      "tile": 6.0,
+      "base": [
+        0.2475,
+        0.0866,
+        0.0404
+      ],
+      "aged": [
+        0.2475,
+        0.0866,
+        0.0404
+      ],
+      "factor": [
+        0.2475,
+        0.0866,
+        0.0404
+      ]
+    },
+    "Mechanisms | carbon black": {
+      "class": "rubber",
+      "tile": 1.6,
+      "base": [
+        0.027,
+        0.036,
+        0.042
+      ],
+      "aged": [
+        0.0276,
+        0.0355,
+        0.0407
+      ],
+      "factor": [
+        0.0276,
+        0.0355,
+        0.0407
+      ]
+    },
+    "Metal | aged graphite": {
+      "class": "baremetal",
+      "tile": 4.0,
+      "base": [
+        0.0949,
+        0.1196,
+        0.132
+      ],
+      "aged": [
+        0.098,
+        0.1148,
+        0.1224
+      ],
+      "factor": [
+        0.098,
+        0.1148,
+        0.1224
+      ]
+    },
+    "Metal | exposed edges": {
+      "class": "baremetal",
+      "tile": 3.0,
+      "base": [
+        0.26,
+        0.29,
+        0.29
+      ],
+      "aged": [
+        0.2639,
+        0.2788,
+        0.2714
+      ],
+      "factor": [
+        0.2639,
+        0.2788,
+        0.2714
+      ]
+    },
+    "Metal | exposed edges \u2014 v08 aircraft": {
+      "class": "baremetal_clean",
+      "tile": 1.0,
+      "base": [
+        0.26,
+        0.29,
+        0.29
+      ],
+      "aged": [
+        0.2639,
+        0.2788,
+        0.2714
+      ],
+      "factor": [
+        0.2639,
+        0.2788,
+        0.2714
+      ]
+    },
+    "Paint | safety ochre metal": {
+      "class": "paintedmetal",
+      "tile": 3.4,
+      "base": [
+        0.7,
+        0.43,
+        0.095
+      ],
+      "aged": [
+        0.5648,
+        0.3635,
+        0.1256
+      ],
+      "factor": [
+        0.5648,
+        0.3635,
+        0.1256
+      ]
+    },
+    "Robot | cast bearing housings": {
+      "class": "baremetal_clean",
+      "tile": 0.8,
+      "base": [
+        0.105,
+        0.132,
+        0.139
+      ],
+      "aged": [
+        0.105,
+        0.1274,
+        0.1323
+      ],
+      "factor": [
+        0.105,
+        0.1274,
+        0.1323
+      ]
+    },
+    "Robot | enamel over industrial steel": {
+      "class": "paintedmetal_clean",
+      "tile": 0.9,
+      "base": [
+        0.7,
+        0.43,
+        0.095
+      ],
+      "aged": [
+        0.6695,
+        0.4181,
+        0.1103
+      ],
+      "factor": [
+        0.6695,
+        0.4181,
+        0.1103
+      ]
+    },
+    "Robot | hydraulic rod steel": {
+      "class": "baremetal_clean",
+      "tile": 0.8,
+      "base": [
+        0.26,
+        0.29,
+        0.29
+      ],
+      "aged": [
+        0.2576,
+        0.2801,
+        0.2769
+      ],
+      "factor": [
+        0.2576,
+        0.2801,
+        0.2769
+      ]
+    },
+    "Robot | machined steel": {
+      "class": "baremetal_clean",
+      "tile": 0.8,
+      "base": [
+        0.24,
+        0.28,
+        0.285
+      ],
+      "aged": [
+        0.2386,
+        0.2703,
+        0.2718
+      ],
+      "factor": [
+        0.2386,
+        0.2703,
+        0.2718
+      ]
+    },
+    "Rubber | cracked tyre": {
+      "class": "rubber",
+      "tile": 0.5,
+      "base": [
+        0.018,
+        0.022,
+        0.024
+      ],
+      "aged": [
+        0.0182,
+        0.0209,
+        0.0222
+      ],
+      "factor": [
+        0.0182,
+        0.0209,
+        0.0222
+      ]
+    },
+    "Screen | standby phosphor": {
+      "class": null,
+      "tile": 0.0,
+      "base": [
+        0.1,
+        0.6,
+        0.57
+      ],
+      "aged": [
+        0.1,
+        0.6,
+        0.57
+      ],
+      "emission": [
+        0.1,
+        0.6,
+        0.57,
+        1.8
+      ]
+    },
+    "Tool | black grip": {
+      "class": "rubber",
+      "tile": 0.25,
+      "base": [
+        0.032,
+        0.032,
+        0.036
+      ],
+      "aged": [
+        0.0315,
+        0.031,
+        0.0342
+      ],
+      "factor": [
+        0.0315,
+        0.031,
+        0.0342
+      ]
+    },
+    "Tool | blue enamel": {
+      "class": "paintedmetal",
+      "tile": 0.45,
+      "base": [
+        0.035,
+        0.075,
+        0.15
+      ],
+      "aged": [
+        0.0374,
+        0.0724,
+        0.1393
+      ],
+      "factor": [
+        0.0374,
+        0.0724,
+        0.1393
+      ]
+    },
+    "Tool | blued steel": {
+      "class": "baremetal",
+      "tile": 0.35,
+      "base": [
+        0.055,
+        0.058,
+        0.065
+      ],
+      "aged": [
+        0.0543,
+        0.0561,
+        0.0618
+      ],
+      "factor": [
+        0.0543,
+        0.0561,
+        0.0618
+      ]
+    },
+    "Tool | brass fitting": {
+      "class": "baremetal",
+      "tile": 0.35,
+      "base": [
+        0.29,
+        0.196,
+        0.07
+      ],
+      "aged": [
+        0.2786,
+        0.1903,
+        0.0742
+      ],
+      "factor": [
+        0.2786,
+        0.1903,
+        0.0742
+      ]
+    },
+    "Tool | canvas glove": {
+      "class": "rubber",
+      "tile": 0.25,
+      "base": [
+        0.175,
+        0.14,
+        0.088
+      ],
+      "aged": [
+        0.1696,
+        0.1357,
+        0.0871
+      ],
+      "factor": [
+        0.1696,
+        0.1357,
+        0.0871
+      ]
+    },
+    "Tool | hardwood handle": {
+      "class": "rubber",
+      "tile": 0.3,
+      "base": [
+        0.15,
+        0.082,
+        0.036
+      ],
+      "aged": [
+        0.143,
+        0.08,
+        0.0374
+      ],
+      "factor": [
+        0.143,
+        0.08,
+        0.0374
+      ]
+    },
+    "Tool | oily rag": {
+      "class": "rubber",
+      "tile": 0.25,
+      "base": [
+        0.088,
+        0.082,
+        0.07
+      ],
+      "aged": [
+        0.0861,
+        0.0793,
+        0.0676
+      ],
+      "factor": [
+        0.0861,
+        0.0793,
+        0.0676
+      ]
+    },
+    "Tool | olive drab": {
+      "class": "paintedmetal",
+      "tile": 0.55,
+      "base": [
+        0.062,
+        0.072,
+        0.045
+      ],
+      "aged": [
+        0.0615,
+        0.0694,
+        0.0442
+      ],
+      "factor": [
+        0.0615,
+        0.0694,
+        0.0442
+      ]
+    },
+    "Tool | red enamel": {
+      "class": "paintedmetal",
+      "tile": 0.45,
+      "base": [
+        0.235,
+        0.048,
+        0.032
+      ],
+      "aged": [
+        0.2192,
+        0.0489,
+        0.0335
+      ],
+      "factor": [
+        0.2192,
+        0.0489,
+        0.0335
+      ]
+    },
+    "Tool | rubber hose": {
+      "class": "rubber",
+      "tile": 0.35,
+      "base": [
+        0.022,
+        0.022,
+        0.025
+      ],
+      "aged": [
+        0.0217,
+        0.0213,
+        0.0238
+      ],
+      "factor": [
+        0.0217,
+        0.0213,
+        0.0238
+      ]
+    },
+    "Tool | worn steel": {
+      "class": "baremetal",
+      "tile": 0.35,
+      "base": [
+        0.33,
+        0.34,
+        0.355
+      ],
+      "aged": [
+        0.3253,
+        0.3288,
+        0.3386
+      ],
+      "factor": [
+        0.3253,
+        0.3288,
+        0.3386
+      ]
+    },
+    "Wall | dusty grey alloy": {
+      "class": "wallpanel",
+      "tile": 8.0,
+      "base": [
+        0.1939,
+        0.2021,
+        0.1898
+      ],
+      "aged": [
+        0.1928,
+        0.1877,
+        0.1701
+      ],
+      "factor": [
+        0.1928,
+        0.1877,
+        0.1701
+      ]
+    }
+  },
+  "input_tris": 43428,
+  "input_objects": 2259,
+  "surface_pass": {
+    "objects": 2425,
+    "loops": 118296,
+    "unshared": 818,
+    "skipped": 0
+  },
+  "output_tris": 62074,
+  "output_objects": 2425,
+  "material_count": 54
+}

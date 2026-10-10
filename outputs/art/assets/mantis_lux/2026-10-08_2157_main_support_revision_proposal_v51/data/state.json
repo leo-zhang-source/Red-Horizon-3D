@@ -1,0 +1,36 @@
+{
+  "assignment": "P32_MAIN_SUPPORT_REVISION_PROPOSAL",
+  "role": "B_WEAPONS",
+  "stage": "proposal_only_pending_P_C_A",
+  "candidate": null,
+  "source_candidate": "B38 unaccepted; no new model",
+  "last_accepted_checkpoint": "unchanged; no promotion",
+  "SPEC": "reports/SPEC.md",
+  "PLAN": "reports/PLAN.md",
+  "manifest": "data/scene_manifest.json",
+  "attempts": {
+    "model_this_task": 0,
+    "Blender": 0,
+    "actual_geometry_validation": 0,
+    "model_render": 0,
+    "correction_used": 2,
+    "remaining_reserved_not_authorized": 1
+  },
+  "programmatic_status": "document/schema and 26 input SHA audit passed; no actual geometry validation",
+  "visual_status": "B viewed both final 2D diagrams; B38 V1 fail still effective; B51 design acceptance pending",
+  "user_acceptance": "not requested anew; existing design authorization inherited, correction3 not released",
+  "unknown": [
+    "cross-object Mask",
+    "copper slot",
+    "containment",
+    "continuous E1",
+    "entry",
+    "revised shape visual success"
+  ],
+  "next": "P register/freeze handoff then C technical consistency and A design/budget review",
+  "scope_decisions_pending": [
+    "partial old air occupation",
+    "frame contact target old actual to full nominal 64-gon",
+    "nonhorizontal foundation/seat area metric, original acceptance band not relaxed"
+  ]
+}

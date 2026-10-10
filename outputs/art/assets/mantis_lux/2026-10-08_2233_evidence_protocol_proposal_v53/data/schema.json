@@ -1,0 +1,97 @@
+{
+  "version": "EP1_proposal",
+  "normative_reports": [
+    "reports/SCHEMA.md",
+    "reports/BUDGET.md",
+    "reports/STATE_PROTOCOL.md"
+  ],
+  "production_implementation": false,
+  "canonical_json": {
+    "ensure_ascii": true,
+    "sort_keys": true,
+    "separators": [
+      ",",
+      ":"
+    ],
+    "allow_nan": false,
+    "line_terminator": "LF",
+    "duplicate_keys": "reject"
+  },
+  "descriptor_keys": [
+    "version",
+    "logical_table",
+    "registration_sha256",
+    "schema_sha256",
+    "binding"
+  ],
+  "binding_keys": [
+    "authoritative_inputs",
+    "input_path",
+    "input_sha256",
+    "json_pointer",
+    "status"
+  ],
+  "row_keys": [
+    "seq",
+    "scope",
+    "meta",
+    "previous",
+    "payload",
+    "sha256"
+  ],
+  "row_sha_excludes": [
+    "sha256"
+  ],
+  "seq": "1-based strictly increasing per logical table",
+  "scope": "SHA256 of complete immutable scope descriptor; fixture uses symbolic scope.1 only",
+  "payload": "All old fields except exactly five lifted constants, unchanged decoded values and array order",
+  "rational": {
+    "tag": "$q",
+    "values": [
+      "signed numerator decimal",
+      "positive denominator decimal"
+    ],
+    "each_bits": 2048,
+    "reduced": true
+  },
+  "float64": {
+    "tag": "$f64",
+    "value": "float.hex preserving binary64 and negative zero"
+  },
+  "tree_fields_preserved": [
+    "id",
+    "left",
+    "right",
+    "kind",
+    "children",
+    "axis",
+    "left_box",
+    "right_box",
+    "evidence"
+  ],
+  "tree_classes": [
+    "split_left",
+    "split_right",
+    "self_diagonal_or_reversed",
+    "excluded",
+    "tested"
+  ],
+  "table_seal_required": [
+    "descriptor_sha256",
+    "scope_catalog_sha256",
+    "file_sha256",
+    "complete_rows",
+    "committed_bytes",
+    "last_row_sha256",
+    "scope_completion",
+    "frontier_status"
+  ],
+  "bans": [
+    "truncation",
+    "sampling",
+    "drop_derivation",
+    "hash_only_left_right",
+    "shard_budget_reset",
+    "automatic_retry"
+  ]
+}

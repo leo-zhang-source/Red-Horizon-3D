@@ -1,0 +1,3304 @@
+{
+  "capture_kind": "E0 neutral-only provenance, no numeric accuracy claims",
+  "errors": [],
+  "unknowns": [],
+  "neutral_snapshot_matches_B38_R3": true,
+  "blender_build": {
+    "version": {
+      "status": "matched_runtime_attribute",
+      "value": [
+        5,
+        2,
+        1
+      ]
+    },
+    "version_string": {
+      "status": "matched_runtime_attribute",
+      "value": "5.2.1 LTS"
+    },
+    "version_cycle": {
+      "status": "matched_runtime_attribute",
+      "value": "release"
+    },
+    "build_hash": {
+      "status": "matched_runtime_attribute",
+      "value": "9e2066aef7ef"
+    },
+    "build_branch": {
+      "status": "matched_runtime_attribute",
+      "value": "blender-v5.2-release"
+    },
+    "build_commit_date": {
+      "status": "matched_runtime_attribute",
+      "value": "2026-08-24"
+    },
+    "build_commit_time": {
+      "status": "matched_runtime_attribute",
+      "value": "16:50"
+    },
+    "build_date": {
+      "status": "matched_runtime_attribute",
+      "value": "2026-08-25"
+    },
+    "build_time": {
+      "status": "matched_runtime_attribute",
+      "value": "01:35:57"
+    },
+    "build_type": {
+      "status": "matched_runtime_attribute",
+      "value": "Release"
+    },
+    "build_cflags": {
+      "status": "matched_runtime_attribute",
+      "value": " -Wall -Werror=implicit-function-declaration -Werror=return-type -Wno-tautological-compare -Wno-unknown-pragmas -Wno-char-subscripts -Wstrict-prototypes -Wmissing-prototypes -Wunused-parameter -Wundef -Wundef-prefix -Werror=unguarded-availability-new  -mmacosx-version-min=11.2  -std=gnu11  -pipe -funsigned-char -fno-strict-aliasing -ffp-contract=off  "
+    },
+    "build_cxxflags": {
+      "status": "matched_runtime_attribute",
+      "value": " -Wall -Wno-tautological-compare -Wno-unknown-pragmas -Wno-char-subscripts -Wno-overloaded-virtual -Wno-sign-compare -Wno-invalid-offsetof -Wno-suggest-override -Wundef -Wundef-prefix -Wunused-parameter -Wmismatched-tags -Werror=unguarded-availability-new  -mmacosx-version-min=11.2 -ftemplate-depth=1024   -pipe -funsigned-char -fno-strict-aliasing -ffp-contract=off  "
+    },
+    "build_linkflags": {
+      "status": "matched_runtime_attribute",
+      "value": "-fexceptions -framework CoreServices -framework Foundation -framework IOKit -framework AppKit -framework Cocoa -framework Carbon -framework AudioUnit -framework AudioToolbox -framework CoreAudio -framework Metal -framework QuartzCore -framework CoreImage -framework OpenGL -framework Accelerate -liconv -Xlinker -no_warn_duplicate_libraries"
+    },
+    "build_platform": {
+      "status": "matched_runtime_attribute",
+      "value": "Darwin"
+    },
+    "binary_path": {
+      "status": "matched_runtime_attribute",
+      "value": "/Applications/Blender.app/Contents/MacOS/Blender"
+    }
+  },
+  "runtime": {
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+    "uname": [
+      "Darwin",
+      "Leos-MacCook-Air.local",
+      "27.0.0",
+      "Darwin Kernel Version 27.0.0: Tue Aug 11 21:02:57 PDT 2026; root:xnu-13432.1.9~1/RELEASE_ARM64_T8132",
+      "arm64",
+      "arm"
+    ],
+    "python": "3.13.13 (main, Apr 25 2025, 12:39:20) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "python_executable": "/Applications/Blender.app/Contents/Resources/5.2/python/bin/python3.13",
+    "float_info": [
+      1.7976931348623157e+308,
+      1024,
+      308,
+      2.2250738585072014e-308,
+      -1021,
+      -307,
+      15,
+      53,
+      2.220446049250313e-16,
+      2,
+      1
+    ],
+    "ctypes_float_bytes": 4,
+    "ctypes_double_bytes": 8,
+    "byteorder": "little",
+    "binary_sha256": "ea651e507c6b197df0e234bfa04e5ed43e7f4d498267a7df93fcb38f21928a5c",
+    "environment_precision_claim": "Identity only; no libm ULP/FMA/denormal bound established"
+  },
+  "build_options": {
+    "alembic": true,
+    "audaspace": true,
+    "bullet": true,
+    "codec_avi": false,
+    "codec_ffmpeg": true,
+    "codec_sndfile": true,
+    "compositor_cpu": true,
+    "coreaudio": true,
+    "cycles": true,
+    "cycles_osl": true,
+    "experimental_features": false,
+    "fluid": true,
+    "freestyle": true,
+    "haru": true,
+    "image_cineon": true,
+    "image_dds": true,
+    "image_hdr": true,
+    "image_openexr": true,
+    "image_openjpeg": true,
+    "image_tiff": true,
+    "image_webp": true,
+    "input_ndof": true,
+    "international": true,
+    "io_fbx": true,
+    "io_gpencil": true,
+    "io_ply": true,
+    "io_stl": true,
+    "io_wavefront_obj": true,
+    "jack": false,
+    "libmv": true,
+    "mod_oceansim": true,
+    "mod_remesh": true,
+    "n_fields": 44,
+    "n_sequence_fields": 44,
+    "n_unnamed_fields": 0,
+    "openal": true,
+    "opencolorio": true,
+    "openmp": false,
+    "opensubdiv": true,
+    "openvdb": true,
+    "potrace": true,
+    "pugixml": true,
+    "pulseaudio": false,
+    "sdl": false,
+    "usd": true,
+    "wasapi": false,
+    "xr_openxr": true
+  },
+  "owned_channels": {
+    "B14.laser.platform": {
+      "parent": "laser.mount",
+      "rotation_mode": "XYZ",
+      "location": [
+        0.0,
+        -789.0,
+        62.76020431518555
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -789.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          62.76020431518555
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        [
+          -0.0,
+          1.0,
+          -0.0,
+          650.0
+        ],
+        [
+          0.0,
+          -0.0,
+          1.0,
+          -30.0
+        ],
+        [
+          -0.0,
+          0.0,
+          -0.0,
+          1.0
+        ]
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -789.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          62.76020431518555
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "constraints": [],
+      "animation_data_present": false
+    },
+    "B14.laser.yaw": {
+      "parent": "B14.laser.platform",
+      "rotation_mode": "XYZ",
+      "location": [
+        0.0,
+        0.0,
+        21.739795684814453
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          21.739795684814453
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -789.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          84.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "constraints": [],
+      "animation_data_present": false
+    },
+    "B14.laser.pitch": {
+      "parent": "B14.laser.yaw",
+      "rotation_mode": "XYZ",
+      "location": [
+        0.0,
+        37.0,
+        31.5
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          37.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          31.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -752.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          116.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "constraints": [],
+      "animation_data_present": false
+    },
+    "B14.laser.fitted_plinth": {
+      "parent": "B14.laser.platform",
+      "rotation_mode": "XYZ",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -789.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          62.76020431518555
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "constraints": [],
+      "animation_data_present": false
+    },
+    "B14.laser.foundation": {
+      "parent": "B14.laser.platform",
+      "rotation_mode": "XYZ",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -789.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          62.76020431518555
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "constraints": [],
+      "animation_data_present": false
+    },
+    "B14.laser.bearing": {
+      "parent": "B14.laser.platform",
+      "rotation_mode": "XYZ",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -789.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          62.76020431518555
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "constraints": [],
+      "animation_data_present": false
+    },
+    "B14.laser.bearing_inlay": {
+      "parent": "B14.laser.platform",
+      "rotation_mode": "XYZ",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -789.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          62.76020431518555
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "constraints": [],
+      "animation_data_present": false
+    },
+    "B14.laser.yoke.-1": {
+      "parent": "B14.laser.yaw",
+      "rotation_mode": "XYZ",
+      "location": [
+        -47.0,
+        2.0,
+        1.5
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -47.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          2.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -47.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -787.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          86.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "constraints": [],
+      "animation_data_present": false
+    },
+    "B14.laser.yoke.1": {
+      "parent": "B14.laser.yaw",
+      "rotation_mode": "XYZ",
+      "location": [
+        47.0,
+        2.0,
+        1.5
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          47.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          2.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          47.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -787.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          86.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "constraints": [],
+      "animation_data_present": false
+    },
+    "B14.laser.yoke_trim.-1": {
+      "parent": "B14.laser.yaw",
+      "rotation_mode": "XYZ",
+      "location": [
+        -54.0,
+        -13.0,
+        -17.5
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -54.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -13.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -17.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -54.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -802.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          67.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "constraints": [],
+      "animation_data_present": false
+    },
+    "B14.laser.yoke_trim.1": {
+      "parent": "B14.laser.yaw",
+      "rotation_mode": "XYZ",
+      "location": [
+        54.0,
+        -13.0,
+        -17.5
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          54.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -13.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -17.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          54.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -802.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          67.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "constraints": [],
+      "animation_data_present": false
+    },
+    "B14.laser.trunnion.-1": {
+      "parent": "B14.laser.pitch",
+      "rotation_mode": "XYZ",
+      "location": [
+        -48.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        -0.0,
+        1.570796251296997,
+        0.0
+      ],
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_basis": [
+        [
+          7.549790126404332e-08,
+          0.0,
+          1.0,
+          -48.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          7.549790126404332e-08,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_world": [
+        [
+          7.549790126404332e-08,
+          0.0,
+          1.0,
+          -48.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -752.0
+        ],
+        [
+          -1.0,
+          0.0,
+          7.549790126404332e-08,
+          116.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "constraints": [],
+      "animation_data_present": false
+    },
+    "B14.laser.trunnion.1": {
+      "parent": "B14.laser.pitch",
+      "rotation_mode": "XYZ",
+      "location": [
+        48.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        -0.0,
+        1.570796251296997,
+        0.0
+      ],
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_basis": [
+        [
+          7.549790126404332e-08,
+          0.0,
+          1.0,
+          48.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          7.549790126404332e-08,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_world": [
+        [
+          7.549790126404332e-08,
+          0.0,
+          1.0,
+          48.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -752.0
+        ],
+        [
+          -1.0,
+          0.0,
+          7.549790126404332e-08,
+          116.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "constraints": [],
+      "animation_data_present": false
+    },
+    "B14.laser.axle_cap.-1": {
+      "parent": "B14.laser.pitch",
+      "rotation_mode": "XYZ",
+      "location": [
+        -55.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        -0.0,
+        1.570796251296997,
+        0.0
+      ],
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_basis": [
+        [
+          7.549790126404332e-08,
+          0.0,
+          1.0,
+          -55.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          7.549790126404332e-08,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_world": [
+        [
+          7.549790126404332e-08,
+          0.0,
+          1.0,
+          -55.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -752.0
+        ],
+        [
+          -1.0,
+          0.0,
+          7.549790126404332e-08,
+          116.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "constraints": [],
+      "animation_data_present": false
+    },
+    "B14.laser.axle_cap.1": {
+      "parent": "B14.laser.pitch",
+      "rotation_mode": "XYZ",
+      "location": [
+        55.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        -0.0,
+        1.570796251296997,
+        0.0
+      ],
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_basis": [
+        [
+          7.549790126404332e-08,
+          0.0,
+          1.0,
+          55.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          7.549790126404332e-08,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_world": [
+        [
+          7.549790126404332e-08,
+          0.0,
+          1.0,
+          55.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -752.0
+        ],
+        [
+          -1.0,
+          0.0,
+          7.549790126404332e-08,
+          116.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "constraints": [],
+      "animation_data_present": false
+    },
+    "B21.laser.support.yaw_bridge": {
+      "parent": "B14.laser.yaw",
+      "rotation_mode": "XYZ",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -789.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          84.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "constraints": [],
+      "animation_data_present": false
+    },
+    "B14.laser.optical_hull": {
+      "parent": "B14.laser.pitch",
+      "rotation_mode": "XYZ",
+      "location": [
+        0.0,
+        -42.0,
+        14.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -42.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          14.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -794.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          130.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "constraints": [],
+      "animation_data_present": false
+    },
+    "B14.laser.rear_collar": {
+      "parent": "B14.laser.pitch",
+      "rotation_mode": "XYZ",
+      "location": [
+        0.0,
+        -42.0,
+        14.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -42.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          14.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -794.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          130.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "constraints": [],
+      "animation_data_present": false
+    },
+    "B14.laser.muzzle_armor": {
+      "parent": "B14.laser.pitch",
+      "rotation_mode": "XYZ",
+      "location": [
+        0.0,
+        -42.0,
+        14.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -42.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          14.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -794.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          130.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "constraints": [],
+      "animation_data_present": false
+    },
+    "B14.laser.focus_bezel": {
+      "parent": "B14.laser.pitch",
+      "rotation_mode": "XYZ",
+      "location": [
+        0.0,
+        -42.0,
+        14.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -42.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          14.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -794.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          130.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "constraints": [],
+      "animation_data_present": false
+    },
+    "B14.laser.focus_outer": {
+      "parent": "B14.laser.pitch",
+      "rotation_mode": "XYZ",
+      "location": [
+        0.0,
+        -42.0,
+        14.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -42.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          14.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -794.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          130.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "constraints": [],
+      "animation_data_present": false
+    },
+    "B14.laser.focus_red": {
+      "parent": "B14.laser.pitch",
+      "rotation_mode": "XYZ",
+      "location": [
+        0.0,
+        -42.0,
+        14.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -42.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          14.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -794.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          130.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "constraints": [],
+      "animation_data_present": false
+    },
+    "B14.laser.recessed_lens": {
+      "parent": "B14.laser.pitch",
+      "rotation_mode": "XYZ",
+      "location": [
+        0.0,
+        -42.0,
+        14.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -42.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          14.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -794.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          130.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "constraints": [],
+      "animation_data_present": false
+    },
+    "B14.laser.inner_optic": {
+      "parent": "B14.laser.pitch",
+      "rotation_mode": "XYZ",
+      "location": [
+        0.0,
+        -42.0,
+        14.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -42.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          14.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -794.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          130.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "constraints": [],
+      "animation_data_present": false
+    },
+    "B14.laser.dorsal_cap": {
+      "parent": "B14.laser.pitch",
+      "rotation_mode": "XYZ",
+      "location": [
+        0.0,
+        -42.0,
+        14.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_basis": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -42.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          14.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -794.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          130.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "constraints": [],
+      "animation_data_present": false
+    }
+  },
+  "object_count": 1938,
+  "RNA_rotation_euler": {
+    "identifier": "rotation_euler",
+    "type": "FLOAT",
+    "subtype": "EULER",
+    "array_length": 3,
+    "description": "Rotation in Eulers",
+    "RNA_metadata_is_not_storage_or_roundoff_proof": true
+  },
+  "symbol_origins": {
+    "sin": {
+      "resolved": true,
+      "image": "/usr/lib/system/libsystem_m.dylib",
+      "symbol": "sin",
+      "not_proof_of_Blender_callsite_or_error": true
+    },
+    "cos": {
+      "resolved": true,
+      "image": "/usr/lib/system/libsystem_m.dylib",
+      "symbol": "cos",
+      "not_proof_of_Blender_callsite_or_error": true
+    },
+    "sinf": {
+      "resolved": true,
+      "image": "/usr/lib/system/libsystem_m.dylib",
+      "symbol": "sinf",
+      "not_proof_of_Blender_callsite_or_error": true
+    },
+    "cosf": {
+      "resolved": true,
+      "image": "/usr/lib/system/libsystem_m.dylib",
+      "symbol": "cosf",
+      "not_proof_of_Blender_callsite_or_error": true
+    },
+    "fegetround": {
+      "resolved": true,
+      "image": "/usr/lib/system/libsystem_m.dylib",
+      "symbol": "fegetround",
+      "not_proof_of_Blender_callsite_or_error": true
+    }
+  },
+  "loaded_image_count": 636,
+  "relevant_loaded_images": [
+    {
+      "dyld_index": 0,
+      "path": "/Applications/Blender.app/Contents/MacOS/Blender",
+      "identity": {
+        "status": "matched_loaded_image_UUID",
+        "uuid_hex": "1a6d3b46a2e5394e926f1a36f94c273a",
+        "cpu_type": 16777228,
+        "cpu_subtype": 0
+      },
+      "on_disk_sha256": "ea651e507c6b197df0e234bfa04e5ed43e7f4d498267a7df93fcb38f21928a5c"
+    },
+    {
+      "dyld_index": 24,
+      "path": "/usr/lib/libSystem.B.dylib",
+      "identity": {
+        "status": "matched_loaded_image_UUID",
+        "uuid_hex": "4fdc9aa6b34437feb8c6a4c94a038f57",
+        "cpu_type": 16777228,
+        "cpu_subtype": 2147483650
+      },
+      "on_disk_sha256": null,
+      "disk_identity_note": "No standalone path; loaded UUID/path retained, possibly shared cache. No substitute library assumed."
+    },
+    {
+      "dyld_index": 31,
+      "path": "/usr/lib/system/libdyld.dylib",
+      "identity": {
+        "status": "matched_loaded_image_UUID",
+        "uuid_hex": "62863bcadd603d32a9db89099ba6f3d7",
+        "cpu_type": 16777228,
+        "cpu_subtype": 2147483650
+      },
+      "on_disk_sha256": null,
+      "disk_identity_note": "No standalone path; loaded UUID/path retained, possibly shared cache. No substitute library assumed."
+    },
+    {
+      "dyld_index": 38,
+      "path": "/usr/lib/system/libsystem_c.dylib",
+      "identity": {
+        "status": "matched_loaded_image_UUID",
+        "uuid_hex": "fba7b23eaa603a909aa4a7a2e0ad63ee",
+        "cpu_type": 16777228,
+        "cpu_subtype": 2147483650
+      },
+      "on_disk_sha256": null,
+      "disk_identity_note": "No standalone path; loaded UUID/path retained, possibly shared cache. No substitute library assumed."
+    },
+    {
+      "dyld_index": 49,
+      "path": "/usr/lib/system/libsystem_m.dylib",
+      "identity": {
+        "status": "matched_loaded_image_UUID",
+        "uuid_hex": "a3fb340f3ed530f48b649d5860f64d35",
+        "cpu_type": 16777228,
+        "cpu_subtype": 2147483650
+      },
+      "on_disk_sha256": null,
+      "disk_identity_note": "No standalone path; loaded UUID/path retained, possibly shared cache. No substitute library assumed."
+    },
+    {
+      "dyld_index": 50,
+      "path": "/usr/lib/system/libsystem_malloc.dylib",
+      "identity": {
+        "status": "matched_loaded_image_UUID",
+        "uuid_hex": "2339cb57fe5a3154a206a76059c749eb",
+        "cpu_type": 16777228,
+        "cpu_subtype": 2147483650
+      },
+      "on_disk_sha256": null,
+      "disk_identity_note": "No standalone path; loaded UUID/path retained, possibly shared cache. No substitute library assumed."
+    },
+    {
+      "dyld_index": 57,
+      "path": "/usr/lib/system/libsystem_platform.dylib",
+      "identity": {
+        "status": "matched_loaded_image_UUID",
+        "uuid_hex": "080e4444a0fb391397564e470015f32f",
+        "cpu_type": 16777228,
+        "cpu_subtype": 2147483650
+      },
+      "on_disk_sha256": "022722ccb69ef29a3f97bedf8e4c0581ddf22601e8b2cda9aeb725953b053484"
+    }
+  ],
+  "floating_environment": {
+    "fegetround_raw": 0,
+    "mapping_to_FE_constant": "requires matching header/ABI evidence; no constant assumed here",
+    "FMA_contract": "unknown",
+    "flush_to_zero_denormals": "unknown",
+    "trig_error_contract": "unknown"
+  },
+  "bundled_source_inventory": {
+    "root": "/Applications/Blender.app/Contents/Resources",
+    "entries_examined": 6352,
+    "cap_reached": false,
+    "matches": [],
+    "scope": "Only four entry classes and direct matrix helper source names in app Resources; no exhaustive/global search"
+  },
+  "protection": {
+    "full_snapshot_unchanged": true,
+    "candidate_sha256_after": "fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a",
+    "scene_saved": false,
+    "root_setter_calls": 0
+  },
+  "script_seconds": 3.8460157500230707,
+  "rss_bytes": 389349376,
+  "capture_completed": true,
+  "continuous_error_proven": false
+}

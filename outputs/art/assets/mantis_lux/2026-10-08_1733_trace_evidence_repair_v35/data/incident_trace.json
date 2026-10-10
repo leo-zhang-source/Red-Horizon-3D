@@ -1,0 +1,2352 @@
+{
+  "status": "expected_failed_assertion_reproduced_and_stopped",
+  "part_id": "B26.root.1",
+  "world_xy": [
+    572.4270629882812,
+    -155.94488525390625
+  ],
+  "integer_xy": [
+    9378645,
+    -2555001
+  ],
+  "spread_m": 0.07573994237563397,
+  "unchanged_threshold_m": 0.0001,
+  "incident_source_indices_with_duplicates": [
+    48,
+    49
+  ],
+  "incident_source_indices_unique": [
+    48,
+    49
+  ],
+  "incident_heights": {
+    "48": 141.39123622306855,
+    "49": 141.3154962806929
+  },
+  "incident_cells": [
+    {
+      "cell_id": "root.cell.0020",
+      "polygon": {
+        "representation_status": "represented",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                588.4232177734375,
+                -148.87677001953125
+              ],
+              [
+                572.4270629882812,
+                -155.94488525390625
+              ],
+              [
+                572.427001953125,
+                -155.94482421875
+              ],
+              [
+                576.0774536132812,
+                -154.33184814453125
+              ],
+              [
+                588.4232177734375,
+                -148.87677001953125
+              ]
+            ]
+          ]
+        },
+        "wkb_sha256": "bd98ea60f3d46d8445b749eed428eb493146edc568c7ad053d9ac2c63d8ba7b9",
+        "area": 0.0006654709577560425,
+        "length": 34.97640778169729,
+        "bounds": [
+          572.427001953125,
+          -155.94488525390625,
+          588.4232177734375,
+          -148.87677001953125
+        ],
+        "valid": true
+      },
+      "raw_integer_ring": [
+        [
+          9640726,
+          -2439197
+        ],
+        [
+          9378645,
+          -2555001
+        ],
+        [
+          9378644,
+          -2555000
+        ],
+        [
+          9438453,
+          -2528573
+        ]
+      ],
+      "dense_integer_ring": [
+        [
+          9640726,
+          -2439197
+        ],
+        [
+          9378645,
+          -2555001
+        ],
+        [
+          9378644,
+          -2555000
+        ],
+        [
+          9438453,
+          -2528573
+        ]
+      ],
+      "dense_world_ring": [
+        [
+          588.4232177734375,
+          -148.87677001953125
+        ],
+        [
+          572.4270629882812,
+          -155.94488525390625
+        ],
+        [
+          572.427001953125,
+          -155.94482421875
+        ],
+        [
+          576.0774536132812,
+          -154.33184814453125
+        ]
+      ],
+      "representative_xy": [
+        582.2503714061254,
+        -151.60430908203125
+      ],
+      "representative_inside_cell": true,
+      "selection_branch": "nearest",
+      "tree_hits": [
+        48
+      ],
+      "cover_indices": [],
+      "selected_source_index": 48,
+      "foot_code": 0,
+      "source_memberships": [
+        {
+          "index": 48,
+          "source": {
+            "source_object": "hull.upper",
+            "triangle_index": 1093,
+            "polygon_index": 550,
+            "normal": [
+              -0.3534720346481018,
+              -0.33884560562818034,
+              -0.8719181018124368
+            ]
+          },
+          "bottom_plane": [
+            -0.4053959126589382,
+            -0.3886209093764994,
+            312.84738473389143
+          ],
+          "approved_domain": {
+            "representation_status": "represented",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    386.693907160669,
+                    -42.75230796491945
+                  ],
+                  [
+                    534.8059163323275,
+                    -108.7591768676437
+                  ],
+                  [
+                    588.5220300000001,
+                    -148.8331
+                  ],
+                  [
+                    576.0774378455244,
+                    -154.33187379905846
+                  ],
+                  [
+                    445.5,
+                    -131.25
+                  ],
+                  [
+                    355.65798912332974,
+                    -37.5299167790775
+                  ],
+                  [
+                    386.693907160669,
+                    -42.75230796491945
+                  ]
+                ]
+              ]
+            },
+            "wkb_sha256": "369e8d058a7fc0b2649306e299fe63fc80894e2a6a6ccc29b2de896fed1367b1",
+            "area": 8728.840973503424,
+            "length": 536.6782557551518,
+            "bounds": [
+              355.65798912332974,
+              -154.33187379905846,
+              588.5220300000001,
+              -37.5299167790775
+            ],
+            "valid": true
+          },
+          "representative": {
+            "covers": false,
+            "distance_m": 9.911427707163005e-06,
+            "plane_bottom_z": 135.72206848255436
+          },
+          "failed_node": {
+            "covers": false,
+            "distance_m": 2.2238036829686716,
+            "plane_bottom_z": 141.39123622306855
+          },
+          "raw_triangle_vertices": [
+            [
+              341.25,
+              -22.5,
+              183.0
+            ],
+            [
+              677.1600341796875,
+              -172.20001220703125,
+              105.0
+            ],
+            [
+              445.5,
+              -131.25,
+              183.0
+            ]
+          ],
+          "raw_domain_representative": {
+            "covers": true,
+            "distance_m": 0.0
+          },
+          "raw_domain_node": {
+            "covers": false,
+            "distance_m": 2.223803680830201
+          }
+        },
+        {
+          "index": 49,
+          "source": {
+            "source_object": "hull.upper",
+            "triangle_index": 1096,
+            "polygon_index": 552,
+            "normal": [
+              -0.3523048629684177,
+              -0.3131599247676545,
+              -0.8819365878839143
+            ]
+          },
+          "bottom_plane": [
+            -0.3994673401788725,
+            -0.3550821329672224,
+            314.60817009773973
+          ],
+          "approved_domain": {
+            "representation_status": "represented",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    528.7186000634406,
+                    -175.25787387342194
+                  ],
+                  [
+                    445.5,
+                    -131.25
+                  ],
+                  [
+                    576.0774378455244,
+                    -154.33187379905846
+                  ],
+                  [
+                    528.7186000634406,
+                    -175.25787387342194
+                  ]
+                ]
+              ]
+            },
+            "wkb_sha256": "b174e016aed5c989e91b4bb31cf605247e6c5c6c2a1ea63f6937fb0f546e1deb",
+            "area": 1912.7970955108885,
+            "length": 278.51618472945404,
+            "bounds": [
+              445.5,
+              -175.25787387342194,
+              576.0774378455244,
+              -131.25
+            ],
+            "valid": true
+          },
+          "representative": {
+            "covers": false,
+            "distance_m": 6.74868268843378,
+            "plane_bottom_z": 135.8501443498439
+          },
+          "failed_node": {
+            "covers": false,
+            "distance_m": 5.027996148835903e-05,
+            "plane_bottom_z": 141.3154962806929
+          },
+          "raw_triangle_vertices": [
+            [
+              445.5,
+              -131.25,
+              183.0
+            ],
+            [
+              677.1600341796875,
+              -172.20001220703125,
+              105.0
+            ],
+            [
+              813.9600219726562,
+              -326.0999755859375,
+              105.0
+            ]
+          ],
+          "raw_domain_representative": {
+            "covers": false,
+            "distance_m": 3.7604410060356193
+          },
+          "raw_domain_node": {
+            "covers": true,
+            "distance_m": 0.0
+          }
+        }
+      ],
+      "cell_area_outside_chosen_approved_domain": 0.0005870430970276175,
+      "cell_area_outside_approved_root": 0.0004926398068079152,
+      "cell_area_outside_snapped_root": 0.00010605181412617706,
+      "incident_edges": [
+        {
+          "world_endpoints": [
+            [
+              588.4232177734375,
+              -148.87677001953125
+            ],
+            [
+              572.4270629882812,
+              -155.94488525390625
+            ]
+          ],
+          "length_m": 17.488145152562097,
+          "network_exact_overlap_length": 17.488145152562097,
+          "provenance_candidates": [
+            {
+              "kind": "source_piece_boundary",
+              "source_index": 5,
+              "source": {
+                "source_object": "hull.upper",
+                "triangle_index": 158,
+                "polygon_index": 79,
+                "normal": [
+                  0.0,
+                  0.0,
+                  -1.0
+                ]
+              },
+              "line_index": 6,
+              "pre_union": {
+                "representation_status": "missing_none",
+                "geometry": null,
+                "reason": "pre_union boundary is None; no exact spatial ancestry can be inferred from this entry"
+              },
+              "exact_overlap_length": null,
+              "edge_length_not_within_1_5_grid_buffer": null,
+              "min_distance": null,
+              "original": {
+                "representation_status": "represented",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        274.91228,
+                        -184.38345
+                      ],
+                      [
+                        240.24737000000002,
+                        -167.64866
+                      ],
+                      [
+                        240.3189504094044,
+                        -167.00841437955782
+                      ],
+                      [
+                        277.3598224448671,
+                        -184.6578382225318
+                      ],
+                      [
+                        274.91228,
+                        -184.38345
+                      ]
+                    ]
+                  ]
+                },
+                "wkb_sha256": "5139caab2391b4d9fbedf8fda5a3031dcc83d59fc2b0ec2aea521317dca5f4d8",
+                "area": 28.21303743715458,
+                "length": 82.6309073767223,
+                "bounds": [
+                  240.24737000000002,
+                  -184.6578382225318,
+                  277.3598224448671,
+                  -167.00841437955782
+                ],
+                "valid": true
+              },
+              "provenance_status": "unmatched_missing_empty_or_unsupported_metadata",
+              "limitation": "Entry preserved in original lines/network; serializer skips spatial comparison only. Inclusion here does not establish ancestry of this edge."
+            },
+            {
+              "kind": "source_piece_boundary",
+              "source_index": 32,
+              "source": {
+                "source_object": "hull.upper",
+                "triangle_index": 668,
+                "polygon_index": 334,
+                "normal": [
+                  -0.13593326502680236,
+                  -0.08812225456909947,
+                  -0.9867910699377108
+                ]
+              },
+              "line_index": 31,
+              "pre_union": {
+                "representation_status": "missing_none",
+                "geometry": null,
+                "reason": "pre_union boundary is None; no exact spatial ancestry can be inferred from this entry"
+              },
+              "exact_overlap_length": null,
+              "edge_length_not_within_1_5_grid_buffer": null,
+              "min_distance": null,
+              "original": {
+                "representation_status": "represented",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        376.33747972000106,
+                        -195.75399040859082
+                      ],
+                      [
+                        320.0,
+                        -160.06301879999998
+                      ],
+                      [
+                        451.1231712166015,
+                        -204.13803825364337
+                      ],
+                      [
+                        376.33747972000106,
+                        -195.75399040859082
+                      ]
+                    ]
+                  ]
+                },
+                "wkb_sha256": "74be7fdb81cdb324d184c42bdcdaa43b049caf18bd54a7939c1f39740a66546d",
+                "area": 1098.418933245917,
+                "length": 280.27823510240387,
+                "bounds": [
+                  320.0,
+                  -204.13803825364337,
+                  451.1231712166015,
+                  -160.06301879999998
+                ],
+                "valid": true
+              },
+              "provenance_status": "unmatched_missing_empty_or_unsupported_metadata",
+              "limitation": "Entry preserved in original lines/network; serializer skips spatial comparison only. Inclusion here does not establish ancestry of this edge."
+            },
+            {
+              "kind": "source_piece_boundary",
+              "source_index": 38,
+              "source": {
+                "source_object": "hull.upper",
+                "triangle_index": 689,
+                "polygon_index": 344,
+                "normal": [
+                  0.12334529291546782,
+                  0.07425900452693898,
+                  0.9895814968774757
+                ]
+              },
+              "line_index": 37,
+              "pre_union": {
+                "representation_status": "missing_none",
+                "geometry": null,
+                "reason": "pre_union boundary is None; no exact spatial ancestry can be inferred from this entry"
+              },
+              "exact_overlap_length": null,
+              "edge_length_not_within_1_5_grid_buffer": null,
+              "min_distance": null,
+              "original": {
+                "representation_status": "represented",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        320.0,
+                        -189.43812816288786
+                      ],
+                      [
+                        320.0,
+                        -179.5530243
+                      ],
+                      [
+                        354.69272658752897,
+                        -193.3274480817709
+                      ],
+                      [
+                        320.0,
+                        -189.43812816288786
+                      ]
+                    ]
+                  ]
+                },
+                "wkb_sha256": "ee6904582f1b4395582bb5480441a6146fd55dd4cace77d11ba39e7b9e6bdf93",
+                "area": 171.47060280224747,
+                "length": 82.122363234613,
+                "bounds": [
+                  320.0,
+                  -193.3274480817709,
+                  354.69272658752897,
+                  -179.5530243
+                ],
+                "valid": true
+              },
+              "provenance_status": "unmatched_missing_empty_or_unsupported_metadata",
+              "limitation": "Entry preserved in original lines/network; serializer skips spatial comparison only. Inclusion here does not establish ancestry of this edge."
+            },
+            {
+              "kind": "source_piece_boundary",
+              "source_index": 47,
+              "source": {
+                "source_object": "hull.upper",
+                "triangle_index": 1092,
+                "polygon_index": 550,
+                "normal": [
+                  -0.35347210620804626,
+                  -0.3388458259232445,
+                  -0.8719179871910213
+                ]
+              },
+              "line_index": 46,
+              "pre_union": {
+                "representation_status": "missing_none",
+                "geometry": null,
+                "reason": "pre_union boundary is None; no exact spatial ancestry can be inferred from this entry"
+              },
+              "exact_overlap_length": null,
+              "edge_length_not_within_1_5_grid_buffer": null,
+              "min_distance": null,
+              "original": {
+                "representation_status": "represented",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        463.69681,
+                        -55.70953000000001
+                      ],
+                      [
+                        534.8059163323275,
+                        -108.7591768676437
+                      ],
+                      [
+                        386.693907160669,
+                        -42.75230796491945
+                      ],
+                      [
+                        463.69681,
+                        -55.70953000000001
+                      ]
+                    ]
+                  ]
+                },
+                "wkb_sha256": "b5420ce1f3286a1354a1719b67507b1c6ecf86795d9437f085e0c691111871e5",
+                "area": 1581.8001619729341,
+                "length": 328.9572806781809,
+                "bounds": [
+                  386.693907160669,
+                  -108.7591768676437,
+                  534.8059163323275,
+                  -42.75230796491945
+                ],
+                "valid": true
+              },
+              "provenance_status": "unmatched_missing_empty_or_unsupported_metadata",
+              "limitation": "Entry preserved in original lines/network; serializer skips spatial comparison only. Inclusion here does not establish ancestry of this edge."
+            },
+            {
+              "kind": "source_piece_boundary",
+              "source_index": 48,
+              "source": {
+                "source_object": "hull.upper",
+                "triangle_index": 1093,
+                "polygon_index": 550,
+                "normal": [
+                  -0.3534720346481018,
+                  -0.33884560562818034,
+                  -0.8719181018124368
+                ]
+              },
+              "line_index": 47,
+              "pre_union": {
+                "representation_status": "represented",
+                "geometry": {
+                  "type": "LineString",
+                  "coordinates": [
+                    [
+                      588.5220336914062,
+                      -148.8331298828125
+                    ],
+                    [
+                      576.0774536132812,
+                      -154.33184814453125
+                    ],
+                    [
+                      445.5,
+                      -131.25
+                    ],
+                    [
+                      355.657958984375,
+                      -37.5299072265625
+                    ],
+                    [
+                      374.8763427734375,
+                      -40.7637939453125
+                    ],
+                    [
+                      386.69390869140625,
+                      -42.7523193359375
+                    ],
+                    [
+                      534.8058471679688,
+                      -108.75909423828125
+                    ],
+                    [
+                      534.805908203125,
+                      -108.7591552734375
+                    ],
+                    [
+                      588.5220336914062,
+                      -148.8331298828125
+                    ]
+                  ]
+                },
+                "wkb_sha256": "9c63c7b6a1e80df708da6efd57b71589e056bde4ab0e75f70c03ad7fc1133fe3",
+                "area": 0.0,
+                "length": 536.6783195150458,
+                "bounds": [
+                  355.657958984375,
+                  -154.33184814453125,
+                  588.5220336914062,
+                  -37.5299072265625
+                ],
+                "valid": true
+              },
+              "exact_overlap_length": 0.0,
+              "edge_length_not_within_1_5_grid_buffer": 3.9908743389413113,
+              "min_distance": 0.0,
+              "original": {
+                "representation_status": "represented",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        386.693907160669,
+                        -42.75230796491945
+                      ],
+                      [
+                        534.8059163323275,
+                        -108.7591768676437
+                      ],
+                      [
+                        588.5220300000001,
+                        -148.8331
+                      ],
+                      [
+                        576.0774378455244,
+                        -154.33187379905846
+                      ],
+                      [
+                        445.5,
+                        -131.25
+                      ],
+                      [
+                        355.65798912332974,
+                        -37.5299167790775
+                      ],
+                      [
+                        386.693907160669,
+                        -42.75230796491945
+                      ]
+                    ]
+                  ]
+                },
+                "wkb_sha256": "369e8d058a7fc0b2649306e299fe63fc80894e2a6a6ccc29b2de896fed1367b1",
+                "area": 8728.840973503424,
+                "length": 536.6782557551518,
+                "bounds": [
+                  355.65798912332974,
+                  -154.33187379905846,
+                  588.5220300000001,
+                  -37.5299167790775
+                ],
+                "valid": true
+              }
+            }
+          ],
+          "provenance_note": "exact_overlap is observed; 1.5grid proximity is candidate provenance, not proof of unique ancestry"
+        },
+        {
+          "world_endpoints": [
+            [
+              572.4270629882812,
+              -155.94488525390625
+            ],
+            [
+              572.427001953125,
+              -155.94482421875
+            ]
+          ],
+          "length_m": 8.631674575031098e-05,
+          "network_exact_overlap_length": 8.631674575031098e-05,
+          "provenance_candidates": [
+            {
+              "kind": "source_piece_boundary",
+              "source_index": 5,
+              "source": {
+                "source_object": "hull.upper",
+                "triangle_index": 158,
+                "polygon_index": 79,
+                "normal": [
+                  0.0,
+                  0.0,
+                  -1.0
+                ]
+              },
+              "line_index": 6,
+              "pre_union": {
+                "representation_status": "missing_none",
+                "geometry": null,
+                "reason": "pre_union boundary is None; no exact spatial ancestry can be inferred from this entry"
+              },
+              "exact_overlap_length": null,
+              "edge_length_not_within_1_5_grid_buffer": null,
+              "min_distance": null,
+              "original": {
+                "representation_status": "represented",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        274.91228,
+                        -184.38345
+                      ],
+                      [
+                        240.24737000000002,
+                        -167.64866
+                      ],
+                      [
+                        240.3189504094044,
+                        -167.00841437955782
+                      ],
+                      [
+                        277.3598224448671,
+                        -184.6578382225318
+                      ],
+                      [
+                        274.91228,
+                        -184.38345
+                      ]
+                    ]
+                  ]
+                },
+                "wkb_sha256": "5139caab2391b4d9fbedf8fda5a3031dcc83d59fc2b0ec2aea521317dca5f4d8",
+                "area": 28.21303743715458,
+                "length": 82.6309073767223,
+                "bounds": [
+                  240.24737000000002,
+                  -184.6578382225318,
+                  277.3598224448671,
+                  -167.00841437955782
+                ],
+                "valid": true
+              },
+              "provenance_status": "unmatched_missing_empty_or_unsupported_metadata",
+              "limitation": "Entry preserved in original lines/network; serializer skips spatial comparison only. Inclusion here does not establish ancestry of this edge."
+            },
+            {
+              "kind": "source_piece_boundary",
+              "source_index": 32,
+              "source": {
+                "source_object": "hull.upper",
+                "triangle_index": 668,
+                "polygon_index": 334,
+                "normal": [
+                  -0.13593326502680236,
+                  -0.08812225456909947,
+                  -0.9867910699377108
+                ]
+              },
+              "line_index": 31,
+              "pre_union": {
+                "representation_status": "missing_none",
+                "geometry": null,
+                "reason": "pre_union boundary is None; no exact spatial ancestry can be inferred from this entry"
+              },
+              "exact_overlap_length": null,
+              "edge_length_not_within_1_5_grid_buffer": null,
+              "min_distance": null,
+              "original": {
+                "representation_status": "represented",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        376.33747972000106,
+                        -195.75399040859082
+                      ],
+                      [
+                        320.0,
+                        -160.06301879999998
+                      ],
+                      [
+                        451.1231712166015,
+                        -204.13803825364337
+                      ],
+                      [
+                        376.33747972000106,
+                        -195.75399040859082
+                      ]
+                    ]
+                  ]
+                },
+                "wkb_sha256": "74be7fdb81cdb324d184c42bdcdaa43b049caf18bd54a7939c1f39740a66546d",
+                "area": 1098.418933245917,
+                "length": 280.27823510240387,
+                "bounds": [
+                  320.0,
+                  -204.13803825364337,
+                  451.1231712166015,
+                  -160.06301879999998
+                ],
+                "valid": true
+              },
+              "provenance_status": "unmatched_missing_empty_or_unsupported_metadata",
+              "limitation": "Entry preserved in original lines/network; serializer skips spatial comparison only. Inclusion here does not establish ancestry of this edge."
+            },
+            {
+              "kind": "source_piece_boundary",
+              "source_index": 38,
+              "source": {
+                "source_object": "hull.upper",
+                "triangle_index": 689,
+                "polygon_index": 344,
+                "normal": [
+                  0.12334529291546782,
+                  0.07425900452693898,
+                  0.9895814968774757
+                ]
+              },
+              "line_index": 37,
+              "pre_union": {
+                "representation_status": "missing_none",
+                "geometry": null,
+                "reason": "pre_union boundary is None; no exact spatial ancestry can be inferred from this entry"
+              },
+              "exact_overlap_length": null,
+              "edge_length_not_within_1_5_grid_buffer": null,
+              "min_distance": null,
+              "original": {
+                "representation_status": "represented",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        320.0,
+                        -189.43812816288786
+                      ],
+                      [
+                        320.0,
+                        -179.5530243
+                      ],
+                      [
+                        354.69272658752897,
+                        -193.3274480817709
+                      ],
+                      [
+                        320.0,
+                        -189.43812816288786
+                      ]
+                    ]
+                  ]
+                },
+                "wkb_sha256": "ee6904582f1b4395582bb5480441a6146fd55dd4cace77d11ba39e7b9e6bdf93",
+                "area": 171.47060280224747,
+                "length": 82.122363234613,
+                "bounds": [
+                  320.0,
+                  -193.3274480817709,
+                  354.69272658752897,
+                  -179.5530243
+                ],
+                "valid": true
+              },
+              "provenance_status": "unmatched_missing_empty_or_unsupported_metadata",
+              "limitation": "Entry preserved in original lines/network; serializer skips spatial comparison only. Inclusion here does not establish ancestry of this edge."
+            },
+            {
+              "kind": "source_piece_boundary",
+              "source_index": 47,
+              "source": {
+                "source_object": "hull.upper",
+                "triangle_index": 1092,
+                "polygon_index": 550,
+                "normal": [
+                  -0.35347210620804626,
+                  -0.3388458259232445,
+                  -0.8719179871910213
+                ]
+              },
+              "line_index": 46,
+              "pre_union": {
+                "representation_status": "missing_none",
+                "geometry": null,
+                "reason": "pre_union boundary is None; no exact spatial ancestry can be inferred from this entry"
+              },
+              "exact_overlap_length": null,
+              "edge_length_not_within_1_5_grid_buffer": null,
+              "min_distance": null,
+              "original": {
+                "representation_status": "represented",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        463.69681,
+                        -55.70953000000001
+                      ],
+                      [
+                        534.8059163323275,
+                        -108.7591768676437
+                      ],
+                      [
+                        386.693907160669,
+                        -42.75230796491945
+                      ],
+                      [
+                        463.69681,
+                        -55.70953000000001
+                      ]
+                    ]
+                  ]
+                },
+                "wkb_sha256": "b5420ce1f3286a1354a1719b67507b1c6ecf86795d9437f085e0c691111871e5",
+                "area": 1581.8001619729341,
+                "length": 328.9572806781809,
+                "bounds": [
+                  386.693907160669,
+                  -108.7591768676437,
+                  534.8059163323275,
+                  -42.75230796491945
+                ],
+                "valid": true
+              },
+              "provenance_status": "unmatched_missing_empty_or_unsupported_metadata",
+              "limitation": "Entry preserved in original lines/network; serializer skips spatial comparison only. Inclusion here does not establish ancestry of this edge."
+            },
+            {
+              "kind": "extended_foot_edge",
+              "foot_index": 2,
+              "original_edge": [
+                [
+                  351.411403014884,
+                  -52.88357241866849
+                ],
+                [
+                  329.6600161260044,
+                  -42.7407341368917
+                ]
+              ],
+              "line_index": 60,
+              "pre_union": {
+                "representation_status": "represented",
+                "geometry": {
+                  "type": "LineString",
+                  "coordinates": [
+                    [
+                      572.4270629882812,
+                      -155.94488525390625
+                    ],
+                    [
+                      297.4981689453125,
+                      -27.743408203125
+                    ]
+                  ]
+                },
+                "wkb_sha256": "ed8c228c0d901a6fe9654a2aabc5be091947be4a966b5f2a815e6e48766a9c0e",
+                "area": 0.0,
+                "length": 303.35048293630905,
+                "bounds": [
+                  297.4981689453125,
+                  -155.94488525390625,
+                  572.4270629882812,
+                  -27.743408203125
+                ],
+                "valid": true
+              },
+              "exact_overlap_length": 0.0,
+              "edge_length_not_within_1_5_grid_buffer": 0.0,
+              "min_distance": 0.0,
+              "original": [
+                [
+                  351.411403014884,
+                  -52.88357241866849
+                ],
+                [
+                  329.6600161260044,
+                  -42.7407341368917
+                ]
+              ],
+              "unrounded_extended_line": {
+                "representation_status": "represented",
+                "geometry": {
+                  "type": "LineString",
+                  "coordinates": [
+                    [
+                      572.4270550749618,
+                      -155.94486354640333
+                    ],
+                    [
+                      297.4981642080835,
+                      -27.74341628711814
+                    ]
+                  ]
+                },
+                "wkb_sha256": "8271caed3cdb5bb0eecf67de0a413b927f258f6763321520763436e8521723de",
+                "area": 0.0,
+                "length": 303.35046746736214,
+                "bounds": [
+                  297.4981642080835,
+                  -155.94486354640333,
+                  572.4270550749618,
+                  -27.74341628711814
+                ],
+                "valid": true
+              }
+            }
+          ],
+          "provenance_note": "exact_overlap is observed; 1.5grid proximity is candidate provenance, not proof of unique ancestry"
+        }
+      ]
+    },
+    {
+      "cell_id": "root.cell.0021",
+      "polygon": {
+        "representation_status": "represented",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                572.4270629882812,
+                -155.94488525390625
+              ],
+              [
+                559.2644653320312,
+                -161.76092529296875
+              ],
+              [
+                559.264404296875,
+                -161.76092529296875
+              ],
+              [
+                559.264404296875,
+                -161.7608642578125
+              ],
+              [
+                572.427001953125,
+                -155.94482421875
+              ],
+              [
+                572.4270629882812,
+                -155.94488525390625
+              ]
+            ]
+          ]
+        },
+        "wkb_sha256": "3ab1381092066cf24827616145c9fba588881e702b53ffe9b42fed34331226c9",
+        "area": 0.0011583659797906876,
+        "length": 28.780778137936785,
+        "bounds": [
+          559.264404296875,
+          -161.76092529296875,
+          572.4270629882812,
+          -155.94482421875
+        ],
+        "valid": true
+      },
+      "raw_integer_ring": [
+        [
+          9378645,
+          -2555001
+        ],
+        [
+          9162989,
+          -2650291
+        ],
+        [
+          9162988,
+          -2650291
+        ],
+        [
+          9162988,
+          -2650290
+        ],
+        [
+          9378644,
+          -2555000
+        ]
+      ],
+      "dense_integer_ring": [
+        [
+          9378645,
+          -2555001
+        ],
+        [
+          9162989,
+          -2650291
+        ],
+        [
+          9162988,
+          -2650291
+        ],
+        [
+          9162988,
+          -2650290
+        ],
+        [
+          9378644,
+          -2555000
+        ]
+      ],
+      "dense_world_ring": [
+        [
+          572.4270629882812,
+          -155.94488525390625
+        ],
+        [
+          559.2644653320312,
+          -161.76092529296875
+        ],
+        [
+          559.264404296875,
+          -161.76092529296875
+        ],
+        [
+          559.264404296875,
+          -161.7608642578125
+        ],
+        [
+          572.427001953125,
+          -155.94482421875
+        ]
+      ],
+      "representative_xy": [
+        565.8457336425781,
+        -158.85287475585938
+      ],
+      "representative_inside_cell": true,
+      "selection_branch": "nearest",
+      "tree_hits": [
+        49
+      ],
+      "cover_indices": [],
+      "selected_source_index": 49,
+      "foot_code": 0,
+      "source_memberships": [
+        {
+          "index": 48,
+          "source": {
+            "source_object": "hull.upper",
+            "triangle_index": 1093,
+            "polygon_index": 550,
+            "normal": [
+              -0.3534720346481018,
+              -0.33884560562818034,
+              -0.8719181018124368
+            ]
+          },
+          "bottom_plane": [
+            -0.4053959126589382,
+            -0.3886209093764994,
+            312.84738473389143
+          ],
+          "approved_domain": {
+            "representation_status": "represented",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    386.693907160669,
+                    -42.75230796491945
+                  ],
+                  [
+                    534.8059163323275,
+                    -108.7591768676437
+                  ],
+                  [
+                    588.5220300000001,
+                    -148.8331
+                  ],
+                  [
+                    576.0774378455244,
+                    -154.33187379905846
+                  ],
+                  [
+                    445.5,
+                    -131.25
+                  ],
+                  [
+                    355.65798912332974,
+                    -37.5299167790775
+                  ],
+                  [
+                    386.693907160669,
+                    -42.75230796491945
+                  ]
+                ]
+              ]
+            },
+            "wkb_sha256": "369e8d058a7fc0b2649306e299fe63fc80894e2a6a6ccc29b2de896fed1367b1",
+            "area": 8728.840973503424,
+            "length": 536.6782557551518,
+            "bounds": [
+              355.65798912332974,
+              -154.33187379905846,
+              588.5220300000001,
+              -37.5299167790775
+            ],
+            "valid": true
+          },
+          "representative": {
+            "covers": false,
+            "distance_m": 6.233004081208413,
+            "plane_bottom_z": 145.18938576438524
+          },
+          "failed_node": {
+            "covers": false,
+            "distance_m": 2.2238036829686716,
+            "plane_bottom_z": 141.39123622306855
+          },
+          "raw_triangle_vertices": [
+            [
+              341.25,
+              -22.5,
+              183.0
+            ],
+            [
+              677.1600341796875,
+              -172.20001220703125,
+              105.0
+            ],
+            [
+              445.5,
+              -131.25,
+              183.0
+            ]
+          ],
+          "raw_domain_representative": {
+            "covers": false,
+            "distance_m": 6.233004079168766
+          },
+          "raw_domain_node": {
+            "covers": false,
+            "distance_m": 2.223803680830201
+          }
+        },
+        {
+          "index": 49,
+          "source": {
+            "source_object": "hull.upper",
+            "triangle_index": 1096,
+            "polygon_index": 552,
+            "normal": [
+              -0.3523048629684177,
+              -0.3131599247676545,
+              -0.8819365878839143
+            ]
+          },
+          "bottom_plane": [
+            -0.3994673401788725,
+            -0.3550821329672224,
+            314.60817009773973
+          ],
+          "approved_domain": {
+            "representation_status": "represented",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    528.7186000634406,
+                    -175.25787387342194
+                  ],
+                  [
+                    445.5,
+                    -131.25
+                  ],
+                  [
+                    576.0774378455244,
+                    -154.33187379905846
+                  ],
+                  [
+                    528.7186000634406,
+                    -175.25787387342194
+                  ]
+                ]
+              ]
+            },
+            "wkb_sha256": "b174e016aed5c989e91b4bb31cf605247e6c5c6c2a1ea63f6937fb0f546e1deb",
+            "area": 1912.7970955108885,
+            "length": 278.51618472945404,
+            "bounds": [
+              445.5,
+              -175.25787387342194,
+              576.0774378455244,
+              -131.25
+            ],
+            "valid": true
+          },
+          "representative": {
+            "covers": false,
+            "distance_m": 1.3674553637940443e-05,
+            "plane_bottom_z": 144.97709752426192
+          },
+          "failed_node": {
+            "covers": false,
+            "distance_m": 5.027996148835903e-05,
+            "plane_bottom_z": 141.3154962806929
+          },
+          "raw_triangle_vertices": [
+            [
+              445.5,
+              -131.25,
+              183.0
+            ],
+            [
+              677.1600341796875,
+              -172.20001220703125,
+              105.0
+            ],
+            [
+              813.9600219726562,
+              -326.0999755859375,
+              105.0
+            ]
+          ],
+          "raw_domain_representative": {
+            "covers": true,
+            "distance_m": 0.0
+          },
+          "raw_domain_node": {
+            "covers": true,
+            "distance_m": 0.0
+          }
+        }
+      ],
+      "cell_area_outside_chosen_approved_domain": 0.0007759644641325281,
+      "cell_area_outside_approved_root": 0.0007759644643172692,
+      "cell_area_outside_snapped_root": 0.0003935821824825325,
+      "incident_edges": [
+        {
+          "world_endpoints": [
+            [
+              572.427001953125,
+              -155.94482421875
+            ],
+            [
+              572.4270629882812,
+              -155.94488525390625
+            ]
+          ],
+          "length_m": 8.631674575031098e-05,
+          "network_exact_overlap_length": 8.631674575031098e-05,
+          "provenance_candidates": [
+            {
+              "kind": "source_piece_boundary",
+              "source_index": 5,
+              "source": {
+                "source_object": "hull.upper",
+                "triangle_index": 158,
+                "polygon_index": 79,
+                "normal": [
+                  0.0,
+                  0.0,
+                  -1.0
+                ]
+              },
+              "line_index": 6,
+              "pre_union": {
+                "representation_status": "missing_none",
+                "geometry": null,
+                "reason": "pre_union boundary is None; no exact spatial ancestry can be inferred from this entry"
+              },
+              "exact_overlap_length": null,
+              "edge_length_not_within_1_5_grid_buffer": null,
+              "min_distance": null,
+              "original": {
+                "representation_status": "represented",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        274.91228,
+                        -184.38345
+                      ],
+                      [
+                        240.24737000000002,
+                        -167.64866
+                      ],
+                      [
+                        240.3189504094044,
+                        -167.00841437955782
+                      ],
+                      [
+                        277.3598224448671,
+                        -184.6578382225318
+                      ],
+                      [
+                        274.91228,
+                        -184.38345
+                      ]
+                    ]
+                  ]
+                },
+                "wkb_sha256": "5139caab2391b4d9fbedf8fda5a3031dcc83d59fc2b0ec2aea521317dca5f4d8",
+                "area": 28.21303743715458,
+                "length": 82.6309073767223,
+                "bounds": [
+                  240.24737000000002,
+                  -184.6578382225318,
+                  277.3598224448671,
+                  -167.00841437955782
+                ],
+                "valid": true
+              },
+              "provenance_status": "unmatched_missing_empty_or_unsupported_metadata",
+              "limitation": "Entry preserved in original lines/network; serializer skips spatial comparison only. Inclusion here does not establish ancestry of this edge."
+            },
+            {
+              "kind": "source_piece_boundary",
+              "source_index": 32,
+              "source": {
+                "source_object": "hull.upper",
+                "triangle_index": 668,
+                "polygon_index": 334,
+                "normal": [
+                  -0.13593326502680236,
+                  -0.08812225456909947,
+                  -0.9867910699377108
+                ]
+              },
+              "line_index": 31,
+              "pre_union": {
+                "representation_status": "missing_none",
+                "geometry": null,
+                "reason": "pre_union boundary is None; no exact spatial ancestry can be inferred from this entry"
+              },
+              "exact_overlap_length": null,
+              "edge_length_not_within_1_5_grid_buffer": null,
+              "min_distance": null,
+              "original": {
+                "representation_status": "represented",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        376.33747972000106,
+                        -195.75399040859082
+                      ],
+                      [
+                        320.0,
+                        -160.06301879999998
+                      ],
+                      [
+                        451.1231712166015,
+                        -204.13803825364337
+                      ],
+                      [
+                        376.33747972000106,
+                        -195.75399040859082
+                      ]
+                    ]
+                  ]
+                },
+                "wkb_sha256": "74be7fdb81cdb324d184c42bdcdaa43b049caf18bd54a7939c1f39740a66546d",
+                "area": 1098.418933245917,
+                "length": 280.27823510240387,
+                "bounds": [
+                  320.0,
+                  -204.13803825364337,
+                  451.1231712166015,
+                  -160.06301879999998
+                ],
+                "valid": true
+              },
+              "provenance_status": "unmatched_missing_empty_or_unsupported_metadata",
+              "limitation": "Entry preserved in original lines/network; serializer skips spatial comparison only. Inclusion here does not establish ancestry of this edge."
+            },
+            {
+              "kind": "source_piece_boundary",
+              "source_index": 38,
+              "source": {
+                "source_object": "hull.upper",
+                "triangle_index": 689,
+                "polygon_index": 344,
+                "normal": [
+                  0.12334529291546782,
+                  0.07425900452693898,
+                  0.9895814968774757
+                ]
+              },
+              "line_index": 37,
+              "pre_union": {
+                "representation_status": "missing_none",
+                "geometry": null,
+                "reason": "pre_union boundary is None; no exact spatial ancestry can be inferred from this entry"
+              },
+              "exact_overlap_length": null,
+              "edge_length_not_within_1_5_grid_buffer": null,
+              "min_distance": null,
+              "original": {
+                "representation_status": "represented",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        320.0,
+                        -189.43812816288786
+                      ],
+                      [
+                        320.0,
+                        -179.5530243
+                      ],
+                      [
+                        354.69272658752897,
+                        -193.3274480817709
+                      ],
+                      [
+                        320.0,
+                        -189.43812816288786
+                      ]
+                    ]
+                  ]
+                },
+                "wkb_sha256": "ee6904582f1b4395582bb5480441a6146fd55dd4cace77d11ba39e7b9e6bdf93",
+                "area": 171.47060280224747,
+                "length": 82.122363234613,
+                "bounds": [
+                  320.0,
+                  -193.3274480817709,
+                  354.69272658752897,
+                  -179.5530243
+                ],
+                "valid": true
+              },
+              "provenance_status": "unmatched_missing_empty_or_unsupported_metadata",
+              "limitation": "Entry preserved in original lines/network; serializer skips spatial comparison only. Inclusion here does not establish ancestry of this edge."
+            },
+            {
+              "kind": "source_piece_boundary",
+              "source_index": 47,
+              "source": {
+                "source_object": "hull.upper",
+                "triangle_index": 1092,
+                "polygon_index": 550,
+                "normal": [
+                  -0.35347210620804626,
+                  -0.3388458259232445,
+                  -0.8719179871910213
+                ]
+              },
+              "line_index": 46,
+              "pre_union": {
+                "representation_status": "missing_none",
+                "geometry": null,
+                "reason": "pre_union boundary is None; no exact spatial ancestry can be inferred from this entry"
+              },
+              "exact_overlap_length": null,
+              "edge_length_not_within_1_5_grid_buffer": null,
+              "min_distance": null,
+              "original": {
+                "representation_status": "represented",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        463.69681,
+                        -55.70953000000001
+                      ],
+                      [
+                        534.8059163323275,
+                        -108.7591768676437
+                      ],
+                      [
+                        386.693907160669,
+                        -42.75230796491945
+                      ],
+                      [
+                        463.69681,
+                        -55.70953000000001
+                      ]
+                    ]
+                  ]
+                },
+                "wkb_sha256": "b5420ce1f3286a1354a1719b67507b1c6ecf86795d9437f085e0c691111871e5",
+                "area": 1581.8001619729341,
+                "length": 328.9572806781809,
+                "bounds": [
+                  386.693907160669,
+                  -108.7591768676437,
+                  534.8059163323275,
+                  -42.75230796491945
+                ],
+                "valid": true
+              },
+              "provenance_status": "unmatched_missing_empty_or_unsupported_metadata",
+              "limitation": "Entry preserved in original lines/network; serializer skips spatial comparison only. Inclusion here does not establish ancestry of this edge."
+            },
+            {
+              "kind": "extended_foot_edge",
+              "foot_index": 2,
+              "original_edge": [
+                [
+                  351.411403014884,
+                  -52.88357241866849
+                ],
+                [
+                  329.6600161260044,
+                  -42.7407341368917
+                ]
+              ],
+              "line_index": 60,
+              "pre_union": {
+                "representation_status": "represented",
+                "geometry": {
+                  "type": "LineString",
+                  "coordinates": [
+                    [
+                      572.4270629882812,
+                      -155.94488525390625
+                    ],
+                    [
+                      297.4981689453125,
+                      -27.743408203125
+                    ]
+                  ]
+                },
+                "wkb_sha256": "ed8c228c0d901a6fe9654a2aabc5be091947be4a966b5f2a815e6e48766a9c0e",
+                "area": 0.0,
+                "length": 303.35048293630905,
+                "bounds": [
+                  297.4981689453125,
+                  -155.94488525390625,
+                  572.4270629882812,
+                  -27.743408203125
+                ],
+                "valid": true
+              },
+              "exact_overlap_length": 0.0,
+              "edge_length_not_within_1_5_grid_buffer": 0.0,
+              "min_distance": 0.0,
+              "original": [
+                [
+                  351.411403014884,
+                  -52.88357241866849
+                ],
+                [
+                  329.6600161260044,
+                  -42.7407341368917
+                ]
+              ],
+              "unrounded_extended_line": {
+                "representation_status": "represented",
+                "geometry": {
+                  "type": "LineString",
+                  "coordinates": [
+                    [
+                      572.4270550749618,
+                      -155.94486354640333
+                    ],
+                    [
+                      297.4981642080835,
+                      -27.74341628711814
+                    ]
+                  ]
+                },
+                "wkb_sha256": "8271caed3cdb5bb0eecf67de0a413b927f258f6763321520763436e8521723de",
+                "area": 0.0,
+                "length": 303.35046746736214,
+                "bounds": [
+                  297.4981642080835,
+                  -155.94486354640333,
+                  572.4270550749618,
+                  -27.74341628711814
+                ],
+                "valid": true
+              }
+            }
+          ],
+          "provenance_note": "exact_overlap is observed; 1.5grid proximity is candidate provenance, not proof of unique ancestry"
+        },
+        {
+          "world_endpoints": [
+            [
+              572.4270629882812,
+              -155.94488525390625
+            ],
+            [
+              559.2644653320312,
+              -161.76092529296875
+            ]
+          ],
+          "length_m": 14.390284875439267,
+          "network_exact_overlap_length": 14.390284875439267,
+          "provenance_candidates": [
+            {
+              "kind": "source_piece_boundary",
+              "source_index": 5,
+              "source": {
+                "source_object": "hull.upper",
+                "triangle_index": 158,
+                "polygon_index": 79,
+                "normal": [
+                  0.0,
+                  0.0,
+                  -1.0
+                ]
+              },
+              "line_index": 6,
+              "pre_union": {
+                "representation_status": "missing_none",
+                "geometry": null,
+                "reason": "pre_union boundary is None; no exact spatial ancestry can be inferred from this entry"
+              },
+              "exact_overlap_length": null,
+              "edge_length_not_within_1_5_grid_buffer": null,
+              "min_distance": null,
+              "original": {
+                "representation_status": "represented",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        274.91228,
+                        -184.38345
+                      ],
+                      [
+                        240.24737000000002,
+                        -167.64866
+                      ],
+                      [
+                        240.3189504094044,
+                        -167.00841437955782
+                      ],
+                      [
+                        277.3598224448671,
+                        -184.6578382225318
+                      ],
+                      [
+                        274.91228,
+                        -184.38345
+                      ]
+                    ]
+                  ]
+                },
+                "wkb_sha256": "5139caab2391b4d9fbedf8fda5a3031dcc83d59fc2b0ec2aea521317dca5f4d8",
+                "area": 28.21303743715458,
+                "length": 82.6309073767223,
+                "bounds": [
+                  240.24737000000002,
+                  -184.6578382225318,
+                  277.3598224448671,
+                  -167.00841437955782
+                ],
+                "valid": true
+              },
+              "provenance_status": "unmatched_missing_empty_or_unsupported_metadata",
+              "limitation": "Entry preserved in original lines/network; serializer skips spatial comparison only. Inclusion here does not establish ancestry of this edge."
+            },
+            {
+              "kind": "source_piece_boundary",
+              "source_index": 32,
+              "source": {
+                "source_object": "hull.upper",
+                "triangle_index": 668,
+                "polygon_index": 334,
+                "normal": [
+                  -0.13593326502680236,
+                  -0.08812225456909947,
+                  -0.9867910699377108
+                ]
+              },
+              "line_index": 31,
+              "pre_union": {
+                "representation_status": "missing_none",
+                "geometry": null,
+                "reason": "pre_union boundary is None; no exact spatial ancestry can be inferred from this entry"
+              },
+              "exact_overlap_length": null,
+              "edge_length_not_within_1_5_grid_buffer": null,
+              "min_distance": null,
+              "original": {
+                "representation_status": "represented",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        376.33747972000106,
+                        -195.75399040859082
+                      ],
+                      [
+                        320.0,
+                        -160.06301879999998
+                      ],
+                      [
+                        451.1231712166015,
+                        -204.13803825364337
+                      ],
+                      [
+                        376.33747972000106,
+                        -195.75399040859082
+                      ]
+                    ]
+                  ]
+                },
+                "wkb_sha256": "74be7fdb81cdb324d184c42bdcdaa43b049caf18bd54a7939c1f39740a66546d",
+                "area": 1098.418933245917,
+                "length": 280.27823510240387,
+                "bounds": [
+                  320.0,
+                  -204.13803825364337,
+                  451.1231712166015,
+                  -160.06301879999998
+                ],
+                "valid": true
+              },
+              "provenance_status": "unmatched_missing_empty_or_unsupported_metadata",
+              "limitation": "Entry preserved in original lines/network; serializer skips spatial comparison only. Inclusion here does not establish ancestry of this edge."
+            },
+            {
+              "kind": "source_piece_boundary",
+              "source_index": 38,
+              "source": {
+                "source_object": "hull.upper",
+                "triangle_index": 689,
+                "polygon_index": 344,
+                "normal": [
+                  0.12334529291546782,
+                  0.07425900452693898,
+                  0.9895814968774757
+                ]
+              },
+              "line_index": 37,
+              "pre_union": {
+                "representation_status": "missing_none",
+                "geometry": null,
+                "reason": "pre_union boundary is None; no exact spatial ancestry can be inferred from this entry"
+              },
+              "exact_overlap_length": null,
+              "edge_length_not_within_1_5_grid_buffer": null,
+              "min_distance": null,
+              "original": {
+                "representation_status": "represented",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        320.0,
+                        -189.43812816288786
+                      ],
+                      [
+                        320.0,
+                        -179.5530243
+                      ],
+                      [
+                        354.69272658752897,
+                        -193.3274480817709
+                      ],
+                      [
+                        320.0,
+                        -189.43812816288786
+                      ]
+                    ]
+                  ]
+                },
+                "wkb_sha256": "ee6904582f1b4395582bb5480441a6146fd55dd4cace77d11ba39e7b9e6bdf93",
+                "area": 171.47060280224747,
+                "length": 82.122363234613,
+                "bounds": [
+                  320.0,
+                  -193.3274480817709,
+                  354.69272658752897,
+                  -179.5530243
+                ],
+                "valid": true
+              },
+              "provenance_status": "unmatched_missing_empty_or_unsupported_metadata",
+              "limitation": "Entry preserved in original lines/network; serializer skips spatial comparison only. Inclusion here does not establish ancestry of this edge."
+            },
+            {
+              "kind": "source_piece_boundary",
+              "source_index": 47,
+              "source": {
+                "source_object": "hull.upper",
+                "triangle_index": 1092,
+                "polygon_index": 550,
+                "normal": [
+                  -0.35347210620804626,
+                  -0.3388458259232445,
+                  -0.8719179871910213
+                ]
+              },
+              "line_index": 46,
+              "pre_union": {
+                "representation_status": "missing_none",
+                "geometry": null,
+                "reason": "pre_union boundary is None; no exact spatial ancestry can be inferred from this entry"
+              },
+              "exact_overlap_length": null,
+              "edge_length_not_within_1_5_grid_buffer": null,
+              "min_distance": null,
+              "original": {
+                "representation_status": "represented",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        463.69681,
+                        -55.70953000000001
+                      ],
+                      [
+                        534.8059163323275,
+                        -108.7591768676437
+                      ],
+                      [
+                        386.693907160669,
+                        -42.75230796491945
+                      ],
+                      [
+                        463.69681,
+                        -55.70953000000001
+                      ]
+                    ]
+                  ]
+                },
+                "wkb_sha256": "b5420ce1f3286a1354a1719b67507b1c6ecf86795d9437f085e0c691111871e5",
+                "area": 1581.8001619729341,
+                "length": 328.9572806781809,
+                "bounds": [
+                  386.693907160669,
+                  -108.7591768676437,
+                  534.8059163323275,
+                  -42.75230796491945
+                ],
+                "valid": true
+              },
+              "provenance_status": "unmatched_missing_empty_or_unsupported_metadata",
+              "limitation": "Entry preserved in original lines/network; serializer skips spatial comparison only. Inclusion here does not establish ancestry of this edge."
+            }
+          ],
+          "provenance_note": "exact_overlap is observed; 1.5grid proximity is candidate provenance, not proof of unique ancestry"
+        }
+      ]
+    }
+  ],
+  "root_domain": {
+    "representation_status": "represented",
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            243.19781000000003,
+            -141.25867000000002
+          ],
+          [
+            256.65728,
+            -20.87114
+          ],
+          [
+            463.69681,
+            -55.70953000000001
+          ],
+          [
+            588.5220300000001,
+            -148.8331
+          ],
+          [
+            460.8822,
+            -205.2321
+          ],
+          [
+            274.91228,
+            -184.38345
+          ],
+          [
+            240.24737000000002,
+            -167.64866
+          ],
+          [
+            243.19781000000003,
+            -141.25867000000002
+          ]
+        ]
+      ]
+    },
+    "wkb_sha256": "df73daa0bbd9e9d4695d1c324a40b2042c7372a9233717bce45ea126155c814d",
+    "area": 42685.928720946264,
+    "length": 878.5497759434953,
+    "bounds": [
+      240.24737000000002,
+      -205.2321,
+      588.5220300000001,
+      -20.87114
+    ],
+    "valid": true
+  },
+  "snapped_root_domain": {
+    "representation_status": "represented",
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            256.65728759765625,
+            -20.87115478515625
+          ],
+          [
+            463.69683837890625,
+            -55.70953369140625
+          ],
+          [
+            588.5220336914062,
+            -148.8331298828125
+          ],
+          [
+            460.8822021484375,
+            -205.23211669921875
+          ],
+          [
+            274.91229248046875,
+            -184.3834228515625
+          ],
+          [
+            240.24737548828125,
+            -167.648681640625
+          ],
+          [
+            243.19781494140625,
+            -141.2586669921875
+          ],
+          [
+            256.65728759765625,
+            -20.87115478515625
+          ]
+        ]
+      ]
+    },
+    "wkb_sha256": "96799939d30b96b4c24fb6cc41d122b263b891449388ca733e565f1c7f8829db",
+    "area": 42685.92760120705,
+    "length": 878.5497733032313,
+    "bounds": [
+      240.24737548828125,
+      -205.23211669921875,
+      588.5220336914062,
+      -20.87115478515625
+    ],
+    "valid": true
+  },
+  "failed_node_root_membership": {
+    "original_covers": false,
+    "original_distance": 5.0279961498985334e-05,
+    "snapped_covers": false,
+    "snapped_distance": 2.3053839874724802e-05
+  },
+  "unrepresented_line_metadata": [
+    {
+      "kind": "source_piece_boundary",
+      "source_index": 5,
+      "source": {
+        "source_object": "hull.upper",
+        "triangle_index": 158,
+        "polygon_index": 79,
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "line_index": 6,
+      "pre_union": {
+        "representation_status": "missing_none",
+        "geometry": null,
+        "reason": "pre_union boundary is None; no exact spatial ancestry can be inferred from this entry"
+      },
+      "original": {
+        "representation_status": "represented",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                274.91228,
+                -184.38345
+              ],
+              [
+                240.24737000000002,
+                -167.64866
+              ],
+              [
+                240.3189504094044,
+                -167.00841437955782
+              ],
+              [
+                277.3598224448671,
+                -184.6578382225318
+              ],
+              [
+                274.91228,
+                -184.38345
+              ]
+            ]
+          ]
+        },
+        "wkb_sha256": "5139caab2391b4d9fbedf8fda5a3031dcc83d59fc2b0ec2aea521317dca5f4d8",
+        "area": 28.21303743715458,
+        "length": 82.6309073767223,
+        "bounds": [
+          240.24737000000002,
+          -184.6578382225318,
+          277.3598224448671,
+          -167.00841437955782
+        ],
+        "valid": true
+      }
+    },
+    {
+      "kind": "source_piece_boundary",
+      "source_index": 32,
+      "source": {
+        "source_object": "hull.upper",
+        "triangle_index": 668,
+        "polygon_index": 334,
+        "normal": [
+          -0.13593326502680236,
+          -0.08812225456909947,
+          -0.9867910699377108
+        ]
+      },
+      "line_index": 31,
+      "pre_union": {
+        "representation_status": "missing_none",
+        "geometry": null,
+        "reason": "pre_union boundary is None; no exact spatial ancestry can be inferred from this entry"
+      },
+      "original": {
+        "representation_status": "represented",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                376.33747972000106,
+                -195.75399040859082
+              ],
+              [
+                320.0,
+                -160.06301879999998
+              ],
+              [
+                451.1231712166015,
+                -204.13803825364337
+              ],
+              [
+                376.33747972000106,
+                -195.75399040859082
+              ]
+            ]
+          ]
+        },
+        "wkb_sha256": "74be7fdb81cdb324d184c42bdcdaa43b049caf18bd54a7939c1f39740a66546d",
+        "area": 1098.418933245917,
+        "length": 280.27823510240387,
+        "bounds": [
+          320.0,
+          -204.13803825364337,
+          451.1231712166015,
+          -160.06301879999998
+        ],
+        "valid": true
+      }
+    },
+    {
+      "kind": "source_piece_boundary",
+      "source_index": 38,
+      "source": {
+        "source_object": "hull.upper",
+        "triangle_index": 689,
+        "polygon_index": 344,
+        "normal": [
+          0.12334529291546782,
+          0.07425900452693898,
+          0.9895814968774757
+        ]
+      },
+      "line_index": 37,
+      "pre_union": {
+        "representation_status": "missing_none",
+        "geometry": null,
+        "reason": "pre_union boundary is None; no exact spatial ancestry can be inferred from this entry"
+      },
+      "original": {
+        "representation_status": "represented",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                320.0,
+                -189.43812816288786
+              ],
+              [
+                320.0,
+                -179.5530243
+              ],
+              [
+                354.69272658752897,
+                -193.3274480817709
+              ],
+              [
+                320.0,
+                -189.43812816288786
+              ]
+            ]
+          ]
+        },
+        "wkb_sha256": "ee6904582f1b4395582bb5480441a6146fd55dd4cace77d11ba39e7b9e6bdf93",
+        "area": 171.47060280224747,
+        "length": 82.122363234613,
+        "bounds": [
+          320.0,
+          -193.3274480817709,
+          354.69272658752897,
+          -179.5530243
+        ],
+        "valid": true
+      }
+    },
+    {
+      "kind": "source_piece_boundary",
+      "source_index": 47,
+      "source": {
+        "source_object": "hull.upper",
+        "triangle_index": 1092,
+        "polygon_index": 550,
+        "normal": [
+          -0.35347210620804626,
+          -0.3388458259232445,
+          -0.8719179871910213
+        ]
+      },
+      "line_index": 46,
+      "pre_union": {
+        "representation_status": "missing_none",
+        "geometry": null,
+        "reason": "pre_union boundary is None; no exact spatial ancestry can be inferred from this entry"
+      },
+      "original": {
+        "representation_status": "represented",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                463.69681,
+                -55.70953000000001
+              ],
+              [
+                534.8059163323275,
+                -108.7591768676437
+              ],
+              [
+                386.693907160669,
+                -42.75230796491945
+              ],
+              [
+                463.69681,
+                -55.70953000000001
+              ]
+            ]
+          ]
+        },
+        "wkb_sha256": "b5420ce1f3286a1354a1719b67507b1c6ecf86795d9437f085e0c691111871e5",
+        "area": 1581.8001619729341,
+        "length": 328.9572806781809,
+        "bounds": [
+          386.693907160669,
+          -108.7591768676437,
+          534.8059163323275,
+          -42.75230796491945
+        ],
+        "valid": true
+      }
+    }
+  ],
+  "provenance_limitation": "Missing/empty/unsupported pre_union entries remain unchanged in the mathematical network. Their IDs and available original metadata are recorded, but exact edge ancestry is not inferred from absence or proximity.",
+  "cell_count": 239,
+  "source_count": 51,
+  "grid_m": 6.103515625e-05,
+  "B27_bridge_distance_m": 270.4524753112185,
+  "environment": {
+    "python": "3.9.6 (default, Apr 30 2025, 02:07:17) \n[Clang 17.0.0 (clang-1700.0.13.5)]",
+    "executable": "/Library/Developer/CommandLineTools/usr/bin/python3",
+    "shapely": "2.0.7",
+    "geos": "3.11.4",
+    "platform": "macOS-27.0.1-arm64-arm-64bit"
+  },
+  "model_created": false,
+  "compiler_advanced_past_assertion": false,
+  "alternative_algorithm_executed": false,
+  "input_hash_mismatches_after": []
+}

@@ -1,0 +1,75 @@
+{
+  "task": "P22_SHIELD_FINITE_EXECUTION",
+  "role": "B_SURFACE",
+  "status": "stopped_pending_C",
+  "numeric_execution_budget": 1,
+  "numeric_executions": 1,
+  "model_budget": 0,
+  "model_executions": 0,
+  "prior_B37_failure": "unchanged",
+  "spec": "reports/SPEC.md",
+  "plan": "reports/PLAN.md",
+  "expected_M": "reports/EXPECTED_M_DERIVATION.md",
+  "inputs": "data/inputs.json",
+  "manifest": "data/reference_manifest.json",
+  "new_geometry_executed": true,
+  "C": "pending",
+  "A": "finite numeric approved; model not approved",
+  "next": "P verifies fixed packet, C independently reviews, A decides any next stage; no rerun",
+  "registration_sha256": "0a9b84e6036b7b8729cfaf15af5c6bdcd29cba233d797b7ac5f0b46c503d0c1d",
+  "static_controls": "21 known algebra/schema/AST controls passed; no production geometry",
+  "numeric_execution_budget_remaining": 0,
+  "first_failure": {
+    "category": "DESIGN_CONFLICT",
+    "code": "bridge_target_uncovered",
+    "phase": "B26.inner.1.source_qualification",
+    "witness": {
+      "cell": "B26.inner.1.atlas.000210",
+      "domain": [
+        [
+          [
+            "1442170287781636504782912292150485386646019",
+            "3174034646104891490043076497935926558720"
+          ],
+          [
+            "-1304547353687359049933536264671358662785059",
+            "3174034646104891490043076497935926558720"
+          ]
+        ],
+        [
+          [
+            "240361710605386042598306323692245123875721",
+            "529005765492547979720121185932691898368"
+          ],
+          [
+            "-54356138826772995553453356860711299718793",
+            "132251441373136994930030296483172974592"
+          ]
+        ],
+        [
+          [
+            "720656287791908607842160875765818509116483",
+            "1587017296477616062800236448520846966784"
+          ],
+          [
+            "-652819718261794911026599916905741554309977",
+            "1587017296477616062800236448520846966784"
+          ]
+        ],
+        [
+          [
+            "960875066479183578223968810816627120523559",
+            "2116023097403223824881259128569611681792"
+          ],
+          [
+            "-1740852611182245871541635352772211765748167",
+            "4232046194806447649762518257139223363584"
+          ]
+        ]
+      ]
+    }
+  },
+  "actual_evaluated": "unverified",
+  "reopened": "unverified",
+  "visual": "unverified"
+}

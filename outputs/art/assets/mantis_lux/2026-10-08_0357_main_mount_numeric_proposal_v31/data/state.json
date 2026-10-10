@@ -1,0 +1,27 @@
+{
+  "role": "B_WEAPONS",
+  "assignment": "P12_MAIN_MOUNT_NUMERIC_PROPOSAL",
+  "status": "single_numeric_proposal_rejected_ready_for_P_A_disposition",
+  "model_write_authorized": false,
+  "candidate": "none; only frozen B24 read",
+  "input_candidate": "B24 correction1 frozen",
+  "model_attempts_consumed": 0,
+  "P02_used": 1,
+  "P02_remaining": 2,
+  "program": "full source-domain numerical proposal complete; exact protected-spine conflict confirmed; microscopic hull-boundary flags retained; no model approval",
+  "visual": "B and P viewed all3 full same-scale diagrams; enlarged wedge/high platform does not meet A0353",
+  "known_risks": [
+    "62 spine and12 bronze-inlay exact intersecting triangle pairs",
+    "fixed seat up to46.4964m thickness and56.6048deg aft ramp",
+    "two microscopic source-boundary reference intersections, no built topology proof",
+    "continuous sweep/solid containment/joint full region not proven"
+  ],
+  "next": "freeze evidence and send P for A effect judgment; no automatic second proposal or model",
+  "running_processes": [],
+  "full_context_extraction": {
+    "objects": 1938,
+    "restored": 22,
+    "blender": "5.2.1 LTS"
+  },
+  "last_accepted_baseline": "v06 remains; B24 is failed input, not checkpoint"
+}

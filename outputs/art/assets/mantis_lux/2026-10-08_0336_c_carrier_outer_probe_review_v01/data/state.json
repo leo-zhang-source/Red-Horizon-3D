@@ -1,0 +1,19 @@
+{
+  "task": "C_P09_CORE_OUTER_DIAGNOSIS_REVIEW",
+  "status": "diagnostic_and_B29_scope_review_complete_model_contract_boundary_supported",
+  "b28_handoff_sha256": "3a13b35b68bb5f7308b267007609256a5524e9760d647b57396bd037f55751ae",
+  "model_changed": false,
+  "report": "reports/DIAGNOSTIC_REVIEW.md",
+  "audit": "data/audit.json",
+  "independent_numeric_result": "outer_faceting_and_method_specific_shoe_contact_conflict_supported",
+  "b29_handoff_sha256": "249bc720f66b3f03caa4df197cc21c0d5d35eb70a1417f2b05643e9e0e16107f",
+  "b29_report": "reports/B29_SCOPE_REVIEW.md",
+  "b29_audit": "data/b29_audit.json",
+  "b29_attempts": [
+    "logs/16_audit_b29.log: failed because audit geometry helper omitted Point intersections; original error retained",
+    "logs/17_audit_b29_fixed_geometry_type.log: passed after empty polygon handling for non-area intersections",
+    "logs/18_scope_report_check.log: passed report/state cross-check"
+  ],
+  "remaining": ["P exact model contract under A v14 scope decision", "Later actual model/render/independent C acceptance"],
+  "next_action": "Send B29 exact shoe boundary to P; this supports contract freezing but is not model authorization by C or model acceptance"
+}

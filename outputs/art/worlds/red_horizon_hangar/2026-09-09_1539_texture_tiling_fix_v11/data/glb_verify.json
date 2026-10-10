@@ -1,0 +1,43 @@
+{
+  "bytes": 39467928,
+  "dropped_hidden": [
+    {
+      "name": "Route_Aircraft_circulation",
+      "type": "CURVE"
+    },
+    {
+      "name": "Route_Catwalk_to_control",
+      "type": "CURVE"
+    },
+    {
+      "name": "Route_Entry_to_aircraft",
+      "type": "CURVE"
+    },
+    {
+      "name": "Route_To_stair",
+      "type": "CURVE"
+    },
+    {
+      "name": "Route_To_stores",
+      "type": "CURVE"
+    },
+    {
+      "name": "Route_West_narrow_service",
+      "type": "CURVE"
+    }
+  ],
+  "meshes": 2451,
+  "primitives": 2530,
+  "materials": 54,
+  "images": 29,
+  "attributes": [
+    "COLOR_0",
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0"
+  ],
+  "materials_with_basecolor_texture": 50,
+  "materials_with_mr_texture": 50,
+  "materials_with_normal_texture": 48,
+  "nodes": 2524
+}

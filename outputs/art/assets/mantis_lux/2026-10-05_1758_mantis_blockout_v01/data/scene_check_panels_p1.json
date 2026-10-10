@@ -1,0 +1,134 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "hull_length_1200m",
+      "passed": true,
+      "detail": 1200.0
+    },
+    {
+      "name": "player_length_12m",
+      "passed": true,
+      "detail": 12.0
+    },
+    {
+      "name": "length_ratio_100",
+      "passed": true,
+      "detail": 100.0
+    },
+    {
+      "name": "triangle_budget",
+      "passed": true,
+      "detail": 19428
+    },
+    {
+      "name": "object_budget",
+      "passed": true,
+      "detail": 287
+    },
+    {
+      "name": "unique_stable_ids",
+      "passed": true,
+      "detail": 331
+    },
+    {
+      "name": "weapon_0_hierarchy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "weapon_1_hierarchy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "weapon_2_hierarchy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "weapon_3_hierarchy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "door_leaf_outside_opening_-1",
+      "passed": true,
+      "detail": [
+        [
+          159.0,
+          -363.0,
+          -12.0
+        ],
+        [
+          229.0,
+          -359.0,
+          68.0
+        ]
+      ]
+    },
+    {
+      "name": "door_leaf_outside_opening_1",
+      "passed": true,
+      "detail": [
+        [
+          371.0,
+          -363.0,
+          -12.0
+        ],
+        [
+          441.0,
+          -359.0,
+          68.0
+        ]
+      ]
+    },
+    {
+      "name": "entry_clear_140x80_sampled",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "continuous_flight_and_walk_paths",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "arena_80m_clear_height_sampled",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "walk_floor_continuity",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "human_headroom_4m",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "protected_originals_unchanged",
+      "passed": true,
+      "detail": {
+        "count": 555,
+        "changed": []
+      }
+    },
+    {
+      "name": "external_dependencies_present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "scene_reopened",
+      "passed": true,
+      "detail": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-05_1758_mantis_blockout_v01/workfiles/mantis_blockout_panels_p1.blend"
+    }
+  ],
+  "triangles": 19428,
+  "asset_meshes": 287,
+  "seconds": 3.7722416250035167,
+  "limits": "Geometric samples only; no Godot physics, frame-rate or human playtest claim."
+}

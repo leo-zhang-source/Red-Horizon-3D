@@ -1,0 +1,17 @@
+{
+  "status": "proposal_manifest_not_new_scene",
+  "actual_manifest_input": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json",
+  "actual_manifest_sha256": "da7ddf54c108601b9a30eaf2664846253203ba5b1e1493a6db661e36a36cf750",
+  "modified_ids": [
+    "B14.laser.fitted_plinth",
+    "B14.laser.foundation",
+    "B21.laser.support.yaw_bridge",
+    "B14.laser.yoke.-1",
+    "B14.laser.yoke.1"
+  ],
+  "new_ids": [],
+  "deleted_ids": [],
+  "assembly_writer": "P-assigned B_ASSEMBLY only; B51 has no assembly authorization",
+  "protected": "17 other meshes, original 3 roots and 3 mount anchors, all 1913 non-target objects and presentation",
+  "interfaces": "reports/PROPOSAL.md; existing internal_joint_scope.json unchanged"
+}

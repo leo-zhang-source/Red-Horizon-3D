@@ -1,0 +1,25 @@
+{
+  "task": "C_P18_B37_FIRST_ATOMIC_FAILURE_REVIEW",
+  "role": "C",
+  "status": "independent_first_failure_review_complete",
+  "B37_final_handoff": "outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37/data/final_handoff.json",
+  "B37_final_handoff_sha256": "13a948c1c1084a119514032e8055b0ab934d604668bc3ed27acd929fd9261514",
+  "model_changed": false,
+  "blender_commands_run": 0,
+  "B_worker_replayed": false,
+  "validation": {
+    "packet": "47_local_and_45_input_hashes_passed_runtime_57_plus_separate_request_1",
+    "exact_cell": "positive_exact_area_recomputed_whole_cell_in_root",
+    "source_ownership": "zero_intersection_all_51_declared_pieces_but_full_original_raw_source_projection",
+    "provenance": "three_failure_edges_and_three_vertices_bound_to_frozen_input",
+    "failure_scope": "one_numeric_execution_failed_at_root_owner_check_downstream_unperformed",
+    "visual_diagrams": "overview_and_failure_cell_opened_location_only"
+  },
+  "primary_report": "reports/INDEPENDENT_FAILURE_REVIEW.md",
+  "evidence": [
+    "data/packet_audit.json",
+    "data/atomic_cell_audit.json",
+    "data/execution_audit.json"
+  ],
+  "next_action": "P/A decide any separate next task; preserve B37 failure and do not replay its exhausted numerical execution"
+}

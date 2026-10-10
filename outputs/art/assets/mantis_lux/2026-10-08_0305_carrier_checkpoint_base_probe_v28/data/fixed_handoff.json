@@ -1,0 +1,204 @@
+{
+  "assignment": "P09_CORE_CHECKPOINT_BASE_PROBE",
+  "files": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/data/actual_base_geometry.json",
+      "sha256": "44063d52fe4c26619f3109ba297f6e3cb767dcb2130fffadb9aae5e2b19de68f",
+      "bytes": 25059553
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/data/base_summary.json",
+      "sha256": "36d2b0ab14e0d99c9ae0a8642b82e77cd6d4e5c86f30a1d6ada3c7c6d93ee0f5",
+      "bytes": 298293
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/data/checkpoint_copy.json",
+      "sha256": "91a18fe6d143a37b87b645ed6ec0ee56025300268bec2718c94c7a02eabc2faa",
+      "bytes": 1157
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/data/diagnostic_analysis.json",
+      "sha256": "53d2c8925a7d7ed2d2f4097ddb9b0c8bd2482c0130c7ca3b8e44f4559a78781b",
+      "bytes": 552400
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/data/dispatch.json",
+      "sha256": "ae845d9e5aefc3b93581be8ac3f6d3203bcd5611358002830a12694fe2d42a31",
+      "bytes": 555
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/data/inputs.json",
+      "sha256": "e59c3a49df1324fcc8c1cbb2ad78817086f0c415221168ad597a30b643ce414b",
+      "bytes": 1640
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/data/outer_shoe_scope.json",
+      "sha256": "e3f5246e5aaa787024ac939ce8508e4b46357eaaf9b41d7b2a87fb6176cdbf05",
+      "bytes": 71079
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/data/protected_context_ids.json",
+      "sha256": "3ccc3bc1a47b481b772aa7dde86d241fd9da04d5a0b83464104cf3aa011bfea1",
+      "bytes": 56601
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/data/registration_inspect.json",
+      "sha256": "e4a22e03a11fd3307f6bf2995afd268856f71f6c1d24a228a1d56fb529102a25",
+      "bytes": 5577
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/data/scene_manifest.json",
+      "sha256": "56fda87eeafe5814a1da480cc140348183cb6e37c53860de39d4d87340c23bfb",
+      "bytes": 3492
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/data/state.json",
+      "sha256": "bd5387b05e05955e501dd11624bcc3e4ac91692b6bf70b0388abc91fceebd4d2",
+      "bytes": 2099
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/data/visual_evidence.json",
+      "sha256": "34ac06491941c67088ecd1b815ac59f7bd87fffe4d7667c89ed59935946cb96d",
+      "bytes": 1460
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/logs/01_exact_checkpoint_copy.log",
+      "sha256": "1bf9b7e9eb92b2645e552752828dfca58402a89df5603493d70b89088c0a3cef",
+      "bytes": 111
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/logs/02_static_inspection.log",
+      "sha256": "2370eee4499bde579d793cbd802afabf095b344ca176a41d5be023371695fbda",
+      "bytes": 40
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/logs/03_inspect_base.log",
+      "sha256": "d5c668cbd97530eddce29a551b35f5b52f1d66ca718c1b37fd54199957265096",
+      "bytes": 113402
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/logs/04_summary_read.log",
+      "sha256": "db5d3209856c58ec2dc6073593628613332573f2906f2fde256136da0bd0616b",
+      "bytes": 7408
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/logs/05_contact_schema.log",
+      "sha256": "9776c52b0568f526404c6b1ecc8d71ecacf919a24be292ba24fb826999483abf",
+      "bytes": 5717
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/logs/06_evidence_analysis.log",
+      "sha256": "4af3be22b32bc6211ed2931431feed32b09407f41e131d69d0eb91e3f7fc6819",
+      "bytes": 1751
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/logs/07_evidence_analysis_jsonfix.log",
+      "sha256": "c5e2ac2652791f93f93cf5999dc959c28da0447297e1ef1f0703143001d6e2a5",
+      "bytes": 815
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/logs/08_diagram_labels.log",
+      "sha256": "c5e2ac2652791f93f93cf5999dc959c28da0447297e1ef1f0703143001d6e2a5",
+      "bytes": 815
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/logs/09_foot_boundary.log",
+      "sha256": "92e13c5ec5b920736d23344e37067634912cc7371c1f07f575ac8c5548d7ca15",
+      "bytes": 2569
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/logs/10_foot_scope.log",
+      "sha256": "914ba80989ba39ccd47c841d8e7f45b198d451b8e2796f8f727f921ef514bdbc",
+      "bytes": 287
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/models/checkpoints/README.md",
+      "sha256": "132ac201f8a38fd037775c0c1a48674a5a1cb90c50d5e654c5845af1173a4b37",
+      "bytes": 1246
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/models/checkpoints/carrier05_context_technical_checkpoint.blend",
+      "sha256": "ddfff263629ee9fe39ca54d20e36f2cba6ef2679ed7bd4404ea68233d5ba3df4",
+      "bytes": 781425
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/renders/preview/actual_low_camera_normals.png",
+      "sha256": "20445753a6020ba4f3123d2d739df810a946480f262f9d523f935b64dec6c260",
+      "bytes": 54336
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/renders/preview/actual_low_camera_normals_v2.png",
+      "sha256": "980201d1a2edbb764ca732e3a5d5abaafd8854d1fba7ba39594fcb66f2e823a1",
+      "bytes": 46367
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/renders/preview/actual_upper_source_maps.png",
+      "sha256": "6db4833018071b1aed5c8798c8dd7153ed683b31febebdae8cd9b7a2bc4dfd0d",
+      "bytes": 37326
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/renders/preview/actual_upper_source_maps_v2.png",
+      "sha256": "6db4833018071b1aed5c8798c8dd7153ed683b31febebdae8cd9b7a2bc4dfd0d",
+      "bytes": 37326
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/reports/CHECKPOINT_SCOPE.md",
+      "sha256": "d29630a6b14a5067eea630a7e8e1dc87812ca4f190cad2ed8cbaed47474c30a5",
+      "bytes": 1697
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/reports/DIAGNOSIS.md",
+      "sha256": "eefec4f44028751d0103b10d7c2da56a7d91db8f7a7af8bb1a3765b75b93f8a6",
+      "bytes": 11890
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/reports/PLAN.md",
+      "sha256": "0c15783b90496c5e9c66e4a1b7cd3d52245e86de1132cb5e6fe88ff6ada699f5",
+      "bytes": 1957
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/reports/SPEC.md",
+      "sha256": "6933359d05ef117431ac4d86739867dffc8a3aa4ef85799bb8bdd242eabbedcc",
+      "bytes": 1797
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/scripts/analyze_evidence.py",
+      "sha256": "19e47fcba1f87e2fdbc420cde6180ef4c6fd9afe0adeb3379acf59ae7b3a751b",
+      "bytes": 7862
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/scripts/analyze_evidence_failed_json.py",
+      "sha256": "168e6b889f32a237bf335e138fbd8c8d46909d554d8add8dd9ed0b85cfc15845",
+      "bytes": 7792
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/scripts/foot_scope.py",
+      "sha256": "dc4706782d065dd38707cd718d176896336ab2f72aa61e28ec201327f2292f3b",
+      "bytes": 2382
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/scripts/freeze_packet.py",
+      "sha256": "2514b3dac9694a8e7f7bd93b5003c7242b3f2943634259d723bf9066e2f71e5e",
+      "bytes": 1546
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/scripts/inspect_base.py",
+      "sha256": "df1e1bf9ca0ec8fdfe3d1d405ca86eb438c710e2f0ef96e9abdcb1ccc229b4c8",
+      "bytes": 9411
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/scripts/read_utils.py",
+      "sha256": "61db908dfc488dc6616af221dc49ada6809b1d569d52e06b40fd31dff08d23e1",
+      "bytes": 5407
+    }
+  ],
+  "model_repair_authorized": false,
+  "new_model_count": 0,
+  "checkpoint_scope": "carrier05 only; contextual file other1942 objects remain unaccepted",
+  "diagnosis_report": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/reports/DIAGNOSIS.md",
+  "next": "C diagnostic boundary review, A scope decision, complete registered shoe topology extraction; P freezes subsequent contract only afterward",
+  "excluded_self_and_live_log": [
+    "data/fixed_handoff.json",
+    "logs/11_freeze_packet.log"
+  ]
+}

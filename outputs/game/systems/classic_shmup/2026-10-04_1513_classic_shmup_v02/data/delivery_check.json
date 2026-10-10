@@ -1,0 +1,25 @@
+{
+  "checks": {
+    "all_preexisting_runtime_files_unchanged": true,
+    "all_runtime_sources_equal_test_copy": true,
+    "all_resource_references_resolve": true,
+    "no_cross_project_runtime_paths": true,
+    "main_scene_still_hangar": true,
+    "no_stretch_settings": true,
+    "runtime_checks": true,
+    "integration_checks": true,
+    "storage_checks": true,
+    "clean_16_runtime_delivery.log": true,
+    "clean_09_integration_checks.log": true,
+    "clean_17_storage.log": true
+  },
+  "all_pass": true,
+  "runtime_check_count": 86,
+  "protected_files": 767,
+  "new_source_files": 9,
+  "changed_protected_files": [],
+  "missing_references": [],
+  "copy_mismatches": [],
+  "graphics_tested": false,
+  "real_fps_tested": false
+}

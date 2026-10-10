@@ -1,0 +1,22 @@
+{
+  "run_id": "2026-10-08_1821_main_mount_correction2_v38",
+  "title": "B weapons P19 correction2 actual candidate failed motion representation check",
+  "status": "fixed_failed_candidate_motion_gate_C_review_pending",
+  "source_run": "2026-10-08_0201_main_seat_repair_v24",
+  "main_artifacts": [
+    "reports/FAILURE_HANDOFF.md",
+    "data/fixed_handoff.json",
+    "workfiles/main_mount_correction2.blend",
+    "data/motion_internal_actual_schema2.json",
+    "data/state.json"
+  ],
+  "tags": [
+    "mantis_lux",
+    "B_WEAPONS",
+    "P19",
+    "correction2",
+    "failed_candidate",
+    "C_review_pending"
+  ],
+  "note": "P serial registration only.86 reopen checks/13 support self checks pass;100 motion comparisons fail;remaining8 checks/render not run;correction3 not authorized."
+}

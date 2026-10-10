@@ -1,0 +1,159 @@
+{
+  "mesh_quality": {
+    "Aircraft_BellyKeel": {
+      "nonmanifold_edges": 0,
+      "volume": 5.380080299758342,
+      "degenerate_faces": 0,
+      "triangles": 284
+    },
+    "Aircraft_Main": {
+      "nonmanifold_edges": 0,
+      "volume": 26.04429988538529,
+      "degenerate_faces": 0,
+      "triangles": 760
+    },
+    "Aircraft_NoseAccessRearSeam": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0008012599606905708,
+      "degenerate_faces": 0,
+      "triangles": 108
+    },
+    "Aircraft_NoseDorsalAccess": {
+      "nonmanifold_edges": 0,
+      "volume": 0.020201606440926917,
+      "degenerate_faces": 0,
+      "triangles": 132
+    },
+    "Aircraft_Port_TailRootBridge_0": {
+      "nonmanifold_edges": 0,
+      "volume": 0.01272575516074383,
+      "degenerate_faces": 0,
+      "triangles": 108
+    },
+    "Aircraft_Port_TailRootBridge_1": {
+      "nonmanifold_edges": 0,
+      "volume": 0.021517261885119772,
+      "degenerate_faces": 0,
+      "triangles": 108
+    },
+    "Aircraft_Port_TailRootBridge_2": {
+      "nonmanifold_edges": 0,
+      "volume": 0.02875092067626846,
+      "degenerate_faces": 0,
+      "triangles": 108
+    },
+    "Aircraft_Starboard_TailRootBridge_0": {
+      "nonmanifold_edges": 0,
+      "volume": 0.01272575516074383,
+      "degenerate_faces": 0,
+      "triangles": 108
+    },
+    "Aircraft_Starboard_TailRootBridge_1": {
+      "nonmanifold_edges": 0,
+      "volume": 0.021517261885119772,
+      "degenerate_faces": 0,
+      "triangles": 108
+    },
+    "Aircraft_Starboard_TailRootBridge_2": {
+      "nonmanifold_edges": 0,
+      "volume": 0.02875092067626846,
+      "degenerate_faces": 0,
+      "triangles": 108
+    },
+    "Aircraft_Nose_RadomeJoint": {
+      "nonmanifold_edges": 0,
+      "volume": 0.03084542213667274,
+      "degenerate_faces": 0,
+      "triangles": 220
+    },
+    "Aircraft_Port_NoseShoulderChine": {
+      "nonmanifold_edges": 0,
+      "volume": 0.005644209924582574,
+      "degenerate_faces": 0,
+      "triangles": 132
+    },
+    "Aircraft_Port_TailRootFairing": {
+      "nonmanifold_edges": 0,
+      "volume": 0.15647682854019337,
+      "degenerate_faces": 0,
+      "triangles": 156
+    },
+    "Aircraft_Starboard_NoseShoulderChine": {
+      "nonmanifold_edges": 0,
+      "volume": 0.005644151060713434,
+      "degenerate_faces": 0,
+      "triangles": 132
+    },
+    "Aircraft_Starboard_TailRootFairing": {
+      "nonmanifold_edges": 0,
+      "volume": 0.15647668208319757,
+      "degenerate_faces": 0,
+      "triangles": 156
+    },
+    "Aircraft_Tail_DorsalServiceSkin": {
+      "nonmanifold_edges": 0,
+      "volume": 0.050370599808249206,
+      "degenerate_faces": 0,
+      "triangles": 180
+    },
+    "Aircraft_Tail_TerminalBulkhead": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0005953540119165018,
+      "degenerate_faces": 0,
+      "triangles": 188
+    }
+  },
+  "mirror_errors": {
+    "Aircraft_Main": 0.0030844956636428833,
+    "Aircraft_BellyKeel": 4.805480102731963e-07,
+    "Aircraft_NoseDorsalAccess": 4.76837158203125e-07,
+    "Aircraft_Tail_DorsalServiceSkin": 4.777675712830387e-07,
+    "NoseShoulderChine": 6.419616624953051e-07,
+    "TailRootFairing": 4.129530850605079e-07
+  },
+  "clearance_intrusions": [],
+  "protected_violations": [],
+  "source_unchanged": true,
+  "aircraft_bounds": {
+    "min": [
+      -5.390298843383789,
+      -6.199999809265137,
+      -3.846602147916656e-09
+    ],
+    "max": [
+      5.390298843383789,
+      5.300000190734863,
+      4.645392894744873
+    ],
+    "dimensions": [
+      10.780597686767578,
+      11.5,
+      4.645392898591475
+    ]
+  },
+  "cockpit_floor_z": 2.180000066757202,
+  "source_aircraft_bounds": {
+    "min": [
+      -5.390298843383789,
+      -6.199999809265137,
+      -3.846602147916656e-09
+    ],
+    "max": [
+      5.390298843383789,
+      5.300000190734863,
+      4.645392894744873
+    ],
+    "dimensions": [
+      10.780597686767578,
+      11.5,
+      4.645392898591475
+    ]
+  },
+  "envelope_delta": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "envelope_preserved": true,
+  "passed": true
+}

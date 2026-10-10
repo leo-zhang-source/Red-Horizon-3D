@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "all_four_root_source_piece_arrays_equal": true,
+    "all_four_approved_root_outlines_equal": true,
+    "source0004_saved_extract_matches_final": true,
+    "raw131_saved_extract_matches_source": true,
+    "B37_source0004_constraint_matches_final_float_bits": true
+  },
+  "passed": true,
+  "scope": "Static JSON/float-bit equality only; no geometric area, height, nearest-source, or causal replay was performed.",
+  "version_names": [
+    "B26_working_alias",
+    "B26_v2",
+    "B27_v3",
+    "B27_final"
+  ]
+}

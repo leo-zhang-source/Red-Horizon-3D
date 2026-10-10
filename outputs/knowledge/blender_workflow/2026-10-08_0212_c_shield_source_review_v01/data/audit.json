@@ -1,0 +1,174 @@
+{
+  "handoff_sha256": "b1e4dd1f4033a3d333c0e6fde39540d73a3f3a822ec3e761fdd8521d6f26daa2",
+  "listed_files": 44,
+  "listed_files_matching": 44,
+  "source_bindings": 11,
+  "source_bindings_matching": 11,
+  "v20_metadata_revision_matches": true,
+  "model_created_or_modified": false,
+  "plates": {
+    "B14.shield.root.1": {
+      "nominal_area": 43587.0,
+      "nominal_area_matches_report": true,
+      "rounded_visible_pieces": 55,
+      "rounded_visible_missing_area": 1.4751960376518836e-05,
+      "rounded_visible_outside_area": 6.302527559513653e-06,
+      "rounded_visible_piece_sum_minus_union_area": 1.0623407433740795e-06,
+      "snapped_visible_missing_area": 1.1250633563243898e-07,
+      "snapped_visible_outside_area": 0.0,
+      "raw_probe_samples": 1946,
+      "raw_probe_sample_hits": 1946,
+      "edge_actual_source_highest": [
+        202.43017336475887,
+        "hull.upper",
+        725,
+        362
+      ],
+      "witness_actual_source_highest": [
+        213.0,
+        "hull.upper",
+        186,
+        93
+      ],
+      "witness_claimed_source_triangle_contains_point": true,
+      "witness_claimed_source_triangle_height": 213.0,
+      "witness_claimed_source_polygon_matches_raw": true,
+      "witness_distance": 1.0853194182672394,
+      "required_bottom_from_witness": 212.5445423781263,
+      "minimum_edge_gap_from_witness": 10.114369013367423,
+      "author_reported_edge_gap": 10.114369028894089,
+      "edge_in_nominal": true,
+      "witness_in_nominal": true,
+      "foot_checks": [
+        {
+          "id": "front_inner",
+          "area": 1440.0000000000005,
+          "outside_nominal_area": 0.0,
+          "outside_claimed_source_triangle_area": 0.0,
+          "claimed_source_triangle_margin": 0.13619130427899043,
+          "other_upper_triangles_intersected": 2,
+          "max_other_source_above_claimed_plane": 0.0,
+          "claimed_source_polygon_matches_raw": true,
+          "claimed_source_raw_normal_z_sign": -1
+        },
+        {
+          "id": "front_outer",
+          "area": 1440.0000000000005,
+          "outside_nominal_area": 0.0,
+          "outside_claimed_source_triangle_area": 0.0,
+          "claimed_source_triangle_margin": 4.157318879423511,
+          "other_upper_triangles_intersected": 3,
+          "max_other_source_above_claimed_plane": 0.0,
+          "claimed_source_polygon_matches_raw": true,
+          "claimed_source_raw_normal_z_sign": -1
+        },
+        {
+          "id": "rear_inner",
+          "area": 1440.0000000000005,
+          "outside_nominal_area": 0.0,
+          "outside_claimed_source_triangle_area": 0.0,
+          "claimed_source_triangle_margin": 0.6791094281594363,
+          "other_upper_triangles_intersected": 3,
+          "max_other_source_above_claimed_plane": 0.0,
+          "claimed_source_polygon_matches_raw": true,
+          "claimed_source_raw_normal_z_sign": -1
+        },
+        {
+          "id": "rear_outer",
+          "area": 1440.0000000000005,
+          "outside_nominal_area": 0.0,
+          "outside_claimed_source_triangle_area": 0.0,
+          "claimed_source_triangle_margin": 0.18592702945247386,
+          "other_upper_triangles_intersected": 2,
+          "max_other_source_above_claimed_plane": 0.0,
+          "claimed_source_polygon_matches_raw": true,
+          "claimed_source_raw_normal_z_sign": -1
+        }
+      ],
+      "two_path_second_support_distance_m": 137.93191151936233,
+      "span_status": "Unbuilt interfaces only; 2D convex-domain paths to two supports exist, but structural load capacity/actual upper joints/maximum full-domain span not certified. Not ready to freeze."
+    },
+    "B14.shield.inner.1": {
+      "nominal_area": 46546.5,
+      "nominal_area_matches_report": true,
+      "rounded_visible_pieces": 43,
+      "rounded_visible_missing_area": 8.843912242539886e-06,
+      "rounded_visible_outside_area": 7.528924938596259e-06,
+      "rounded_visible_piece_sum_minus_union_area": 4.881658242084086e-06,
+      "snapped_visible_missing_area": 0.0,
+      "snapped_visible_outside_area": 0.0,
+      "raw_probe_samples": 2067,
+      "raw_probe_sample_hits": 2067,
+      "edge_actual_source_highest": [
+        139.3241475080042,
+        "hull.upper",
+        1120,
+        564
+      ],
+      "witness_actual_source_highest": [
+        193.68188955074072,
+        "hull.upper",
+        688,
+        344
+      ],
+      "witness_claimed_source_triangle_contains_point": true,
+      "witness_claimed_source_triangle_height": 193.68188955074072,
+      "witness_claimed_source_polygon_matches_raw": true,
+      "witness_distance": 0.3079105414070966,
+      "required_bottom_from_witness": 193.7317476988261,
+      "minimum_edge_gap_from_witness": 54.40760019082191,
+      "author_reported_edge_gap": 54.407600206026046,
+      "edge_in_nominal": true,
+      "witness_in_nominal": true,
+      "foot_checks": [
+        {
+          "id": "front_inner",
+          "area": 479.9999999999996,
+          "outside_nominal_area": 0.0,
+          "outside_claimed_source_triangle_area": 0.0,
+          "claimed_source_triangle_margin": 0.7630282700770229,
+          "other_upper_triangles_intersected": 3,
+          "max_other_source_above_claimed_plane": 0.0,
+          "claimed_source_polygon_matches_raw": true,
+          "claimed_source_raw_normal_z_sign": -1
+        },
+        {
+          "id": "front_outer",
+          "area": 479.9999999999996,
+          "outside_nominal_area": 0.0,
+          "outside_claimed_source_triangle_area": 0.0,
+          "claimed_source_triangle_margin": 0.6340391597474255,
+          "other_upper_triangles_intersected": 13,
+          "max_other_source_above_claimed_plane": 0.0,
+          "claimed_source_polygon_matches_raw": true,
+          "claimed_source_raw_normal_z_sign": 1
+        },
+        {
+          "id": "rear_inner",
+          "area": 1440.0000000000005,
+          "outside_nominal_area": 0.0,
+          "outside_claimed_source_triangle_area": 0.0,
+          "claimed_source_triangle_margin": 0.9950121428721831,
+          "other_upper_triangles_intersected": 2,
+          "max_other_source_above_claimed_plane": 0.0,
+          "claimed_source_polygon_matches_raw": true,
+          "claimed_source_raw_normal_z_sign": -1
+        },
+        {
+          "id": "rear_outer",
+          "area": 648.0000000000002,
+          "outside_nominal_area": 0.0,
+          "outside_claimed_source_triangle_area": 0.0,
+          "claimed_source_triangle_margin": 4.746311597420593,
+          "other_upper_triangles_intersected": 3,
+          "max_other_source_above_claimed_plane": 0.0,
+          "claimed_source_polygon_matches_raw": true,
+          "claimed_source_raw_normal_z_sign": -1
+        }
+      ],
+      "two_path_second_support_distance_m": 162.2871735238837,
+      "span_status": "Unbuilt interfaces only; 2D convex-domain paths to two supports exist, but structural load capacity/actual upper joints/maximum full-domain span not certified. Not ready to freeze."
+    }
+  },
+  "scope": "Frozen JSON/raw source geometry audit; no C Blender reopen, no new model or visual acceptance"
+}

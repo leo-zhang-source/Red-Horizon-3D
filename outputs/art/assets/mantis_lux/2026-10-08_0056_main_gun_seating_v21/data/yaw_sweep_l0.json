@@ -1,0 +1,102 @@
+{
+  "candidate": "outputs/art/assets/mantis_lux/2026-10-08_0056_main_gun_seating_v21/workfiles/main_seating_l0.blend",
+  "sha256": "40f4ce91f48f5b07a39a784b07d960b57772ec3f443fe56a5d37567bd4b87de6",
+  "checks": {
+    "yaw_group_neighbor_surface_clear": true,
+    "nine_optical_local_meshes_exact": true,
+    "nine_optical_no_modifiers": true
+  },
+  "passed": true,
+  "yaw_group_objects": [
+    "B14.laser.yoke.-1",
+    "B14.laser.yoke.1",
+    "B14.laser.yoke_trim.-1",
+    "B14.laser.yoke_trim.1",
+    "B21.laser.support.yaw_bridge"
+  ],
+  "neighbor_object_count": 1857,
+  "poses": [
+    {
+      "yaw": -25,
+      "triangle_surface_pairs": 0,
+      "object_pairs": []
+    },
+    {
+      "yaw": -20,
+      "triangle_surface_pairs": 0,
+      "object_pairs": []
+    },
+    {
+      "yaw": -15,
+      "triangle_surface_pairs": 0,
+      "object_pairs": []
+    },
+    {
+      "yaw": -12.5,
+      "triangle_surface_pairs": 0,
+      "object_pairs": []
+    },
+    {
+      "yaw": -10,
+      "triangle_surface_pairs": 0,
+      "object_pairs": []
+    },
+    {
+      "yaw": -5,
+      "triangle_surface_pairs": 0,
+      "object_pairs": []
+    },
+    {
+      "yaw": 0,
+      "triangle_surface_pairs": 0,
+      "object_pairs": []
+    },
+    {
+      "yaw": 5,
+      "triangle_surface_pairs": 0,
+      "object_pairs": []
+    },
+    {
+      "yaw": 10,
+      "triangle_surface_pairs": 0,
+      "object_pairs": []
+    },
+    {
+      "yaw": 12.5,
+      "triangle_surface_pairs": 0,
+      "object_pairs": []
+    },
+    {
+      "yaw": 15,
+      "triangle_surface_pairs": 0,
+      "object_pairs": []
+    },
+    {
+      "yaw": 20,
+      "triangle_surface_pairs": 0,
+      "object_pairs": []
+    },
+    {
+      "yaw": 25,
+      "triangle_surface_pairs": 0,
+      "object_pairs": []
+    }
+  ],
+  "optical_modifier_counts": {
+    "B14.laser.optical_hull": 0,
+    "B14.laser.rear_collar": 0,
+    "B14.laser.muzzle_armor": 0,
+    "B14.laser.focus_bezel": 0,
+    "B14.laser.focus_outer": 0,
+    "B14.laser.focus_red": 0,
+    "B14.laser.recessed_lens": 0,
+    "B14.laser.inner_optic": 0,
+    "B14.laser.dorsal_cap": 0
+  },
+  "seconds": 0.2939780410088133,
+  "limits": [
+    "Discrete 13 yaw poses, not continuous sweep",
+    "Triangle surface intersections do not prove absence of full solid containment",
+    "Reserved supply bores only; full conduit functional routing not built or verified"
+  ]
+}

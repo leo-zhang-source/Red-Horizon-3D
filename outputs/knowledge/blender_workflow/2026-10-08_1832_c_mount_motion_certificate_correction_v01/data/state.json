@@ -1,0 +1,14 @@
+{
+  "task": "C_B34_EXTERNAL_CONTINUOUS_CERTIFICATE_ERRATUM",
+  "role": "C",
+  "status": "erratum_complete_prior_full_motion_claim_withdrawn",
+  "previous_review": "outputs/knowledge/blender_workflow/2026-10-08_1806_c_low_mount_numeric_review_v01/reports/INDEPENDENT_REVIEW.md",
+  "previous_review_sha256": "47d292650012978a9367d70439bcb7a91bde70e3f438b506815fc7a77d03a2bd",
+  "model_changed": false,
+  "blender_commands_run": 0,
+  "producer_replayed": false,
+  "primary_report": "reports/ERRATUM.md",
+  "evidence": ["data/motion_coverage_audit.json", "logs/02_motion_coverage_audit.log"],
+  "corrected_scope": "four_pitch_children_have_only_pitch_zero_old_records_280_expected_intervals_missing",
+  "next_action": "P binds this erratum into B38 actual-model review; C inspects fixed actual model after handoff"
+}

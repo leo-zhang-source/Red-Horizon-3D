@@ -1,0 +1,5070 @@
+{
+  "schema_version": 1,
+  "current": {
+    "world": "2026-09-09_1539_texture_tiling_fix_v11",
+    "robot_arm": "2026-09-08_1735_robot_arm_animation_v09",
+    "robot_integration": "2026-09-09_1648_robot_autoplay_sparks_v02",
+    "animation_guide": "2026-09-09_1532_animation_workflow_lessons_v01",
+    "godot_project": "godot_project",
+    "hangar_intro": "2026-09-13_1459_distance_limit_off_v12",
+    "mars_terrain": "2026-09-12_1824_infinite_terrain_v01",
+    "hangar_exterior": "2026-09-13_1341_exterior_v01",
+    "frontal_combat": "2026-09-15_1546_arc_dogfight_v03",
+    "classic_shmup": "2026-10-07_2215_arc_handling_v06",
+    "mantis_lux": "2026-10-06_2021_orientation_fix_v06"
+  },
+  "runs": {
+    "2026-09-06_2009_base_build_v01": {
+      "title": "基础机库与 ARES-07 初始构建",
+      "status": "superseded",
+      "version": "v01",
+      "source_runs": [],
+      "primary_outputs": [
+        "models/Red_Horizon_ARES07_01.blend"
+      ],
+      "tags": [
+        "blender",
+        "world",
+        "hangar",
+        "aircraft"
+      ]
+    },
+    "2026-09-07_0219_aircraft_refinement_v02": {
+      "title": "飞机座舱、装甲、线缆与细节精修",
+      "status": "superseded",
+      "version": "v02",
+      "source_runs": [
+        "2026-09-06_2009_base_build_v01"
+      ],
+      "primary_outputs": [
+        "models/Red_Horizon_ARES07_Aircraft_v02.blend",
+        "reports/修改说明.md"
+      ],
+      "tags": [
+        "blender",
+        "world",
+        "aircraft",
+        "cockpit",
+        "armor"
+      ]
+    },
+    "2026-09-07_1217_door_stair_refinement_v03": {
+      "title": "机库门失效开启与维修楼梯修正",
+      "status": "superseded",
+      "version": "v03",
+      "source_runs": [
+        "2026-09-07_0219_aircraft_refinement_v02"
+      ],
+      "primary_outputs": [
+        "models/Red_Horizon_ARES07_Aircraft_v03.blend",
+        "reports/v03_修改与检查报告.md"
+      ],
+      "tags": [
+        "blender",
+        "world",
+        "hangar_door",
+        "stairs"
+      ]
+    },
+    "2026-09-07_1342_local_connections_v04": {
+      "title": "机身与机库局部连接及接缝修正",
+      "status": "superseded",
+      "version": "v04",
+      "source_runs": [
+        "2026-09-07_1217_door_stair_refinement_v03"
+      ],
+      "primary_outputs": [
+        "models/Red_Horizon_ARES07_Aircraft_v04.blend",
+        "reports/v04_检查报告.md"
+      ],
+      "tags": [
+        "blender",
+        "world",
+        "aircraft",
+        "connections"
+      ]
+    },
+    "2026-09-07_1826_exhaust_cannon_detail_v05": {
+      "title": "尾喷口与机炮细节",
+      "status": "superseded",
+      "version": "v05",
+      "source_runs": [
+        "2026-09-07_1342_local_connections_v04"
+      ],
+      "primary_outputs": [
+        "models/Red_Horizon_ARES07_Aircraft_v05.blend",
+        "reports/Revision_v05.md"
+      ],
+      "tags": [
+        "blender",
+        "world",
+        "aircraft",
+        "exhaust",
+        "cannon"
+      ]
+    },
+    "2026-09-07_2223_airframe_shape_v06": {
+      "title": "飞机机体外形调整",
+      "status": "superseded",
+      "version": "v06",
+      "source_runs": [
+        "2026-09-07_1826_exhaust_cannon_detail_v05"
+      ],
+      "primary_outputs": [
+        "models/Red_Horizon_ARES07_Aircraft_v06.blend",
+        "reports/Revision_v06.md"
+      ],
+      "tags": [
+        "blender",
+        "world",
+        "aircraft",
+        "airframe"
+      ]
+    },
+    "2026-09-08_0759_material_surface_refinement_v07": {
+      "title": "材质与表面精修",
+      "status": "superseded",
+      "version": "v07",
+      "source_runs": [
+        "2026-09-07_2223_airframe_shape_v06"
+      ],
+      "primary_outputs": [
+        "models/Red_Horizon_ARES07_Aircraft_v07.blend",
+        "reports/material_surface_refinement_v07.md"
+      ],
+      "tags": [
+        "blender",
+        "world",
+        "materials",
+        "surface"
+      ]
+    },
+    "2026-09-08_1612_mechanical_articulation_v08": {
+      "title": "机械运动件与关节结构",
+      "status": "superseded",
+      "version": "v08",
+      "source_runs": [
+        "2026-09-08_0759_material_surface_refinement_v07"
+      ],
+      "primary_outputs": [
+        "models/Red_Horizon_ARES07_Aircraft_v08.blend",
+        "reports/mechanical_articulation_v08.md"
+      ],
+      "tags": [
+        "blender",
+        "world",
+        "mechanical",
+        "articulation",
+        "robot_arm"
+      ]
+    },
+    "2026-09-08_1713_robot_arm_animation_plan_v09": {
+      "title": "ARES-07 机械臂骨架与动画计划",
+      "status": "reference",
+      "version": "v09",
+      "source_runs": [
+        "2026-09-08_1612_mechanical_articulation_v08"
+      ],
+      "primary_outputs": [
+        "reports/robot_arm_animation_plan_v09.md"
+      ],
+      "tags": [
+        "planning",
+        "animation",
+        "robot_arm",
+        "godot"
+      ]
+    },
+    "2026-09-08_1732_godot_lighting_v01": {
+      "title": "Godot 灯光首次实验",
+      "status": "superseded",
+      "version": "v01",
+      "source_runs": [
+        "2026-09-08_1612_mechanical_articulation_v08"
+      ],
+      "primary_outputs": [
+        "godot_project/main.tscn"
+      ],
+      "tags": [
+        "godot",
+        "level",
+        "lighting",
+        "experiment"
+      ]
+    },
+    "2026-09-08_1735_robot_arm_animation_v09": {
+      "title": "机械臂骨架、四段动画与 Godot 验证",
+      "status": "current",
+      "version": "v09",
+      "source_runs": [
+        "2026-09-08_1612_mechanical_articulation_v08",
+        "2026-09-08_1713_robot_arm_animation_plan_v09"
+      ],
+      "primary_outputs": [
+        "models/Red_Horizon_ARES07_Aircraft_v09.blend",
+        "exports/RobotArm_ARES_Service_v09.glb",
+        "reports/robot_arm_animation_v09_delivery.md"
+      ],
+      "tags": [
+        "blender",
+        "godot",
+        "asset",
+        "animation",
+        "robot_arm",
+        "rig"
+      ]
+    },
+    "2026-09-08_2037_godot_scene_lighting_v02": {
+      "title": "Godot 场景导出与灯光重建",
+      "status": "integrated",
+      "version": "v02",
+      "source_runs": [
+        "2026-09-08_1612_mechanical_articulation_v08",
+        "2026-09-08_1732_godot_lighting_v01"
+      ],
+      "primary_outputs": [
+        "godot_project/main.tscn",
+        "reports/godot_scene_lighting_v02.md"
+      ],
+      "tags": [
+        "godot",
+        "level",
+        "lighting",
+        "export"
+      ]
+    },
+    "2026-09-08_2210_player_controller_v01": {
+      "title": "第一人称玩家控制器与碰撞烘焙",
+      "status": "integrated",
+      "version": "v01",
+      "source_runs": [
+        "2026-09-08_2037_godot_scene_lighting_v02"
+      ],
+      "primary_outputs": [
+        "scripts/player.gd",
+        "scripts/player.tscn",
+        "reports/player_controller_v01.md"
+      ],
+      "tags": [
+        "godot",
+        "system",
+        "player",
+        "first_person",
+        "collision"
+      ]
+    },
+    "2026-09-08_2308_hangar_detail_aging_v10": {
+      "title": "机库细节、程序化贴图与做旧",
+      "status": "superseded",
+      "version": "v10",
+      "source_runs": [
+        "2026-09-08_1612_mechanical_articulation_v08",
+        "2026-09-08_2037_godot_scene_lighting_v02",
+        "2026-09-08_2210_player_controller_v01"
+      ],
+      "primary_outputs": [
+        "models/Red_Horizon_ARES07_v10.blend",
+        "reports/hangar_detail_aging_v10.md"
+      ],
+      "tags": [
+        "blender",
+        "godot",
+        "world",
+        "hangar",
+        "textures",
+        "aging"
+      ]
+    },
+    "2026-09-09_1539_texture_tiling_fix_v11": {
+      "title": "贴图平铺、墙纸感与麻点修正",
+      "status": "current",
+      "version": "v11",
+      "source_runs": [
+        "2026-09-08_2308_hangar_detail_aging_v10"
+      ],
+      "primary_outputs": [
+        "models/Red_Horizon_ARES07_v11.blend",
+        "reports/texture_tiling_fix_v11.md"
+      ],
+      "tags": [
+        "blender",
+        "godot",
+        "world",
+        "hangar",
+        "textures",
+        "tiling"
+      ]
+    },
+    "2026-09-09_1541_robot_godot_integration_v01": {
+      "title": "机械臂正式接入 Godot 主场景",
+      "status": "integrated",
+      "version": "v01",
+      "source_runs": [
+        "2026-09-09_1539_texture_tiling_fix_v11",
+        "2026-09-08_1735_robot_arm_animation_v09"
+      ],
+      "primary_outputs": [
+        "reports/godot_robot_integration.md",
+        "scripts/robot_arm.gd",
+        "scripts/robot_arm.tscn"
+      ],
+      "tags": [
+        "godot",
+        "level",
+        "integration",
+        "robot_arm",
+        "animation"
+      ]
+    },
+    "2026-09-09_1532_animation_workflow_lessons_v01": {
+      "title": "机械动画制作流程、排错经验与交付清单",
+      "status": "current",
+      "version": "v01",
+      "source_runs": [
+        "2026-09-08_1735_robot_arm_animation_v09"
+      ],
+      "primary_outputs": [
+        "reports/animation_workflow_lessons.md"
+      ],
+      "tags": [
+        "knowledge",
+        "workflow",
+        "animation",
+        "debugging",
+        "delivery"
+      ]
+    },
+    "2026-09-09_1648_robot_autoplay_sparks_v02": {
+      "title": "机械臂主场景自动重播与接触火花",
+      "status": "current",
+      "version": "v02",
+      "source_runs": [
+        "2026-09-09_1541_robot_godot_integration_v01",
+        "2026-09-09_1642_robot_mac_controls_v01"
+      ],
+      "primary_outputs": [
+        "reports/autoplay_sparks.md",
+        "scripts/robot_arm.gd",
+        "scripts/hangar_with_robot.tscn",
+        "renders/preview/contact_sparks.png"
+      ],
+      "tags": [
+        "godot",
+        "robot_arm",
+        "animation",
+        "autoplay",
+        "sparks"
+      ]
+    },
+    "2026-09-09_1642_robot_mac_controls_v01": {
+      "title": "机械臂 Mac 数字键控制",
+      "status": "integrated",
+      "version": "v01",
+      "source_runs": [
+        "2026-09-09_1541_robot_godot_integration_v01"
+      ],
+      "primary_outputs": [
+        "reports/mac_controls.md",
+        "scripts/robot_arm.gd"
+      ],
+      "tags": [
+        "godot",
+        "robot_arm",
+        "mac",
+        "controls"
+      ]
+    },
+    "2026-09-09_2139_hangar_intro_stage1_v01": {
+      "title": "v06 独立 3D 机库开场：第一阶段基础",
+      "status": "stage1_complete",
+      "version": "v01",
+      "source_runs": [
+        "2026-09-07_2223_airframe_shape_v06"
+      ],
+      "primary_outputs": [
+        "reports/stage1_delivery.md",
+        "models/Red_Horizon_ARES07_Aircraft_v06_gameplay.blend",
+        "exports/Red_Horizon_ARES07_v06_gameplay.glb",
+        "scripts/hangar_intro_3d.tscn"
+      ],
+      "tags": [
+        "godot",
+        "v06",
+        "hangar_intro",
+        "stage1",
+        "isolated_3d",
+        "awaiting_continue"
+      ]
+    },
+    "2026-09-10_1553_hangar_intro_stage2_v02": {
+      "title": "v06 独立机库开场第二阶段：上楼与登机交互",
+      "status": "stage2_complete",
+      "version": "v02",
+      "source_runs": [
+        "2026-09-09_2139_hangar_intro_stage1_v01"
+      ],
+      "primary_outputs": [
+        "reports/stage2_delivery.md",
+        "scripts/hangar_intro_3d.tscn",
+        "scripts/ground_player_3d.gd",
+        "scripts/boarding_interaction_3d.gd"
+      ],
+      "tags": [
+        "godot",
+        "v06",
+        "hangar_intro",
+        "stage2",
+        "boarding",
+        "collision",
+        "awaiting_continue"
+      ]
+    },
+    "2026-09-10_1655_hangar_latest_main_v03": {
+      "title": "v11 机库模型同步到一号游戏主入口",
+      "status": "complete_stage2",
+      "version": "v03",
+      "source_runs": [
+        "2026-09-09_1539_texture_tiling_fix_v11",
+        "2026-09-10_1553_hangar_intro_stage2_v02"
+      ],
+      "primary_outputs": [
+        "reports/latest_main_delivery.md",
+        "exports/Red_Horizon_ARES07_v11_gameplay.glb",
+        "scripts/hangar_intro_3d.tscn"
+      ],
+      "tags": [
+        "godot",
+        "v11",
+        "hangar_intro",
+        "main_entry",
+        "stage2",
+        "boarding"
+      ]
+    },
+    "2026-09-10_2138_project_separation_v04": {
+      "title": "Red Horizon 3D 与旧 2D 游戏工程分离",
+      "status": "complete_stage2",
+      "version": "v04",
+      "source_runs": [
+        "2026-09-10_1655_hangar_latest_main_v03"
+      ],
+      "primary_outputs": [
+        "reports/project_separation.md",
+        "reports/PROJECT_BOUNDARIES.md",
+        "scripts/hangar_intro_3d.tscn"
+      ],
+      "tags": [
+        "godot",
+        "red_horizon_3d",
+        "project_separation",
+        "stage2",
+        "v11"
+      ]
+    },
+    "2026-09-10_2149_regression_audit_v05": {
+      "title": "灯光、跳跃与登机退化原因排查",
+      "status": "audit_complete_issues_confirmed",
+      "version": "v05",
+      "source_runs": [
+        "2026-09-10_2138_project_separation_v04",
+        "2026-09-10_1655_hangar_latest_main_v03"
+      ],
+      "primary_outputs": [
+        "reports/regression_causes.md",
+        "data/runtime_audit.json",
+        "data/model_audit.json"
+      ],
+      "tags": [
+        "godot",
+        "audit",
+        "lighting",
+        "jump",
+        "boarding",
+        "v11"
+      ]
+    },
+    "2026-09-10_2306_restore_boarding_view_v06": {
+      "title": "恢复原灯光、跳跃、机械臂；登机切换后上方视角",
+      "status": "complete_camera_boarding",
+      "version": "v06",
+      "source_runs": [
+        "2026-09-10_2138_project_separation_v04",
+        "2026-09-10_2149_regression_audit_v05"
+      ],
+      "primary_outputs": [
+        "reports/restore_delivery.md",
+        "scripts/hangar_intro_3d.tscn",
+        "data/validation.json"
+      ],
+      "tags": [
+        "godot",
+        "v11",
+        "restoration",
+        "lighting",
+        "jump",
+        "boarding_camera"
+      ]
+    },
+    "2026-09-10_2357_hub_improvement_analysis_v01": {
+      "title": "机库作为主场景/枢纽的多角度提升分析",
+      "status": "analysis_complete",
+      "version": "v01",
+      "source_runs": [
+        "2026-09-10_2306_restore_boarding_view_v06",
+        "2026-09-09_1539_texture_tiling_fix_v11"
+      ],
+      "primary_outputs": [
+        "reports/hub_improvement_analysis.md",
+        "previews/hub_analysis.html",
+        "data/hub_capture_metrics.json"
+      ],
+      "tags": [
+        "godot",
+        "v11",
+        "hub",
+        "analysis",
+        "performance",
+        "level_design"
+      ]
+    },
+    "2026-09-11_1644_preflight_stage3_v07": {
+      "title": "阶段3起飞准备候选（顺序收臂穿模，未完成验收）",
+      "status": "superseded_pending",
+      "version": "v07",
+      "source_runs": [
+        "2026-09-10_2306_restore_boarding_view_v06"
+      ],
+      "primary_outputs": [
+        "data/geometry_sequential_review.json",
+        "data/preflight_validation_final.json"
+      ],
+      "tags": [
+        "hangar",
+        "preflight",
+        "incomplete",
+        "geometry_failure"
+      ]
+    },
+    "2026-09-10_2334_automatic_learning_v01": {
+      "title": "自动学习与日志归档 v01（补登记历史实现）",
+      "status": "implemented_pending_delivery",
+      "version": "v01",
+      "source_runs": [],
+      "primary_outputs": [
+        "data/journal_test.json"
+      ],
+      "tags": [
+        "learning",
+        "journal",
+        "historical_registration"
+      ]
+    },
+    "2026-09-11_1644_automatic_learning_v02": {
+      "title": "自动学习与日志归档 v02（补登记历史实现）",
+      "status": "implemented_pending_delivery",
+      "version": "v02",
+      "source_runs": [
+        "2026-09-10_2334_automatic_learning_v01"
+      ],
+      "primary_outputs": [
+        "data/journal_test.json"
+      ],
+      "tags": [
+        "learning",
+        "journal",
+        "historical_registration"
+      ]
+    },
+    "2026-09-12_1355_preflight_repair_v08": {
+      "title": "阶段3收臂与插头净距修复；当前P触发版本验收",
+      "status": "completed",
+      "version": "v08",
+      "source_runs": [
+        "2026-09-11_1644_preflight_stage3_v07",
+        "2026-09-10_2306_restore_boarding_view_v06"
+      ],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "reports/test_report.md",
+        "previews/stage3_continuous.mp4",
+        "data/arm_sweep_review.json",
+        "data/geometry_sequential_review.json"
+      ],
+      "tags": [
+        "hangar",
+        "preflight",
+        "repair",
+        "stage3",
+        "verified",
+        "no_flight"
+      ]
+    },
+    "2026-09-12_1409_boarding_cinematic_v09": {
+      "title": "阶段3自动登机运镜与起飞准备串联",
+      "status": "completed",
+      "version": "v09",
+      "source_runs": [
+        "2026-09-12_1355_preflight_repair_v08"
+      ],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "reports/test_report.md",
+        "previews/automatic_boarding.mp4",
+        "data/camera_validation.json",
+        "data/camera_start_grid.json",
+        "data/interruptions.json"
+      ],
+      "tags": [
+        "hangar",
+        "boarding",
+        "cinematic",
+        "stage3",
+        "verified",
+        "no_flight"
+      ]
+    },
+    "2026-09-12_1426_infinite_terrain_plan_v01": {
+      "title": "火星无限地表：技术计划与用户说明（用户已拍板：替换旧沙地、固定种子、不做测试场景、平滑风格）",
+      "status": "plan_approved_with_changes",
+      "version": "v01",
+      "source_runs": [],
+      "primary_outputs": [
+        "reports/technical_plan.md",
+        "previews/plan_explained.html",
+        "data/feasibility_bench.json"
+      ],
+      "tags": [
+        "mars_terrain",
+        "procedural",
+        "infinite",
+        "plan",
+        "no_game_change"
+      ]
+    },
+    "2026-09-12_1824_infinite_terrain_v01": {
+      "title": "火星无限地表 v01：按种子分块生成，接入 F5 机库并替换旧沙地",
+      "status": "completed",
+      "version": "v01",
+      "source_runs": [
+        "2026-09-12_1426_infinite_terrain_plan_v01",
+        "2026-09-12_1409_boarding_cinematic_v09"
+      ],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "reports/test_report.md",
+        "data/final/unit_results.json",
+        "data/final/stream_results.json",
+        "data/final/hangar_terrain.json",
+        "data/capture_after.json",
+        "renders/comparison/01_door_eye_after.png"
+      ],
+      "tags": [
+        "mars_terrain",
+        "procedural",
+        "infinite",
+        "hangar",
+        "godot",
+        "verified"
+      ]
+    },
+    "2026-09-12_2330_launch_assist_v10": {
+      "title": "阶段4玩家推进与中央引导出库（门外停止）",
+      "status": "completed",
+      "version": "v10",
+      "source_runs": [
+        "2026-09-12_1409_boarding_cinematic_v09"
+      ],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "reports/test_report.md",
+        "previews/hangar_launch.mp4",
+        "data/launch_validation.json",
+        "data/route_final_geometry.json"
+      ],
+      "tags": [
+        "hangar",
+        "launch_assist",
+        "stage4",
+        "verified",
+        "free_flight_pending"
+      ]
+    },
+    "2026-09-13_0020_exterior_plan_v01": {
+      "title": "07 号机库外观：拱顶方案技术计划与用户说明（用户已拍板：A 拱顶、破口改为临时修补、车间与气闸、门前全套、大字全套）",
+      "status": "plan_approved_with_changes",
+      "version": "v01",
+      "source_runs": [
+        "2026-09-09_1539_texture_tiling_fix_v11",
+        "2026-09-12_1824_infinite_terrain_v01",
+        "2026-09-12_2330_launch_assist_v10"
+      ],
+      "primary_outputs": [
+        "reports/technical_plan.md",
+        "previews/plan_explained.html",
+        "data/compare_before2_before2b_before3_vs_concept_a_concept_a4_concept_a6.json",
+        "scripts/concept_arch_a.gd"
+      ],
+      "tags": [
+        "hangar",
+        "exterior",
+        "plan",
+        "concept",
+        "no_game_change"
+      ]
+    },
+    "2026-09-13_1341_exterior_v01": {
+      "title": "07 号机库外观 v01：拱顶、墙板、门框、车间与气闸、门前停机坪、07 大字、风暴破口临时修补（已接入 F5）",
+      "status": "completed",
+      "version": "v01",
+      "source_runs": [
+        "2026-09-13_0020_exterior_plan_v01",
+        "2026-09-09_1539_texture_tiling_fix_v11",
+        "2026-09-12_1824_infinite_terrain_v01"
+      ],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "reports/test_report.md",
+        "data/check_r2/exterior_validation.json",
+        "data/compare_before_impl_vs_after2_impl.json",
+        "renders/comparison/e1_front_approach_after2_impl.png"
+      ],
+      "tags": [
+        "hangar",
+        "exterior",
+        "godot",
+        "verified",
+        "f5_integrated"
+      ]
+    },
+    "2026-09-12_2356_free_flight_v11": {
+      "title": "阶段5街机自由飞行、地形保护与平滑追尾",
+      "status": "completed",
+      "version": "v11",
+      "source_runs": [
+        "2026-09-12_2330_launch_assist_v10",
+        "2026-09-12_1824_infinite_terrain_v01",
+        "2026-09-13_1341_exterior_v01"
+      ],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "reports/test_report.md",
+        "previews/hangar_free_flight_current.mp4",
+        "data/flight_validation_current.json",
+        "data/current/flight_input.json",
+        "data/capture_framing_current.json",
+        "data/delivery_verification.json"
+      ],
+      "tags": [
+        "hangar",
+        "free_flight",
+        "stage5",
+        "chase_camera",
+        "verified",
+        "user_playtest_pending"
+      ]
+    },
+    "2026-09-13_1459_distance_limit_off_v12": {
+      "title": "暂时关闭飞行距离限制，保留高度保护",
+      "status": "completed",
+      "version": "v12",
+      "source_runs": [
+        "2026-09-12_2356_free_flight_v11"
+      ],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "reports/test_report.md",
+        "data/runtime.json",
+        "data/change_verification.json"
+      ],
+      "tags": [
+        "flight",
+        "settings",
+        "distance_limit_disabled",
+        "verified"
+      ]
+    },
+    "2026-09-13_1504_safe_cleanup_v01": {
+      "title": "项目自动安全清理 v01：分级保留、可恢复隔离与每周维护",
+      "status": "completed",
+      "version": "v01",
+      "source_runs": [],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "data/baseline_scan.json",
+        "data/initial_collection.json",
+        "data/post_collection_scan.json",
+        "data/final_scan.json",
+        "data/automation.json",
+        "logs/06_reversible_cleanup_test.log"
+      ],
+      "tags": [
+        "project_maintenance",
+        "cleanup",
+        "reversible",
+        "quarantine",
+        "automation",
+        "verified",
+        "no_game_change"
+      ]
+    },
+    "2026-09-13_1637_zion_restyle_plan_v01": {
+      "title": "火星地表 Zion 风格改造：计划、副本原型与测量（待用户确认，未改游戏）",
+      "status": "plan_approved",
+      "version": "v01",
+      "source_runs": [
+        "2026-09-12_1824_infinite_terrain_v01"
+      ],
+      "primary_outputs": [
+        "reports/technical_plan.md",
+        "previews/zion_restyle_plan.html",
+        "data/probe_r4.json",
+        "data/spectral_repetition_r4.json",
+        "data/palette_summary.json",
+        "data/palette_Rp.json",
+        "renders/comparison/heightmap_repetition_r4.png",
+        "data/protected_files_after.json"
+      ],
+      "tags": [
+        "mars_terrain",
+        "zion",
+        "plan",
+        "prototype",
+        "godot"
+      ]
+    },
+    "2026-09-13_1804_zion_restyle_v02": {
+      "title": "火星地表 v02：Zion / Bryce 风格（R+ 配色、只留层理细纹），接入 F5",
+      "status": "completed",
+      "version": "v02",
+      "source_runs": [
+        "2026-09-13_1637_zion_restyle_plan_v01",
+        "2026-09-12_1824_infinite_terrain_v01"
+      ],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "reports/test_report.md",
+        "data/unit_r1.json",
+        "data/stream_r1.json",
+        "data/compare_r1.json",
+        "data/spectral_repetition_v02.json",
+        "data/protected_files_after.json",
+        "previews/before_after_v02.jpg"
+      ],
+      "tags": [
+        "mars_terrain",
+        "zion",
+        "procedural",
+        "godot",
+        "verified"
+      ]
+    },
+    "2026-09-13_2208_combat_direction_v01": {
+      "title": "3D 弹幕空战可行性、操作取舍与分阶段建议（设计稿）",
+      "status": "superseded_design",
+      "version": "v01",
+      "source_runs": [
+        "2026-09-13_1459_distance_limit_off_v12"
+      ],
+      "primary_outputs": [
+        "reports/design_advice.md",
+        "data/input_manifest.json"
+      ],
+      "tags": [
+        "knowledge",
+        "game_design",
+        "bullet_hell",
+        "combat",
+        "planning"
+      ]
+    },
+    "2026-09-13_2222_frontal_combat_v02": {
+      "title": "正面有限3D弹幕战斗方向：借鉴战斗动作，取消环绕与肉鸽成长建议",
+      "status": "analysis_complete",
+      "version": "v02",
+      "source_runs": [
+        "2026-09-13_2208_combat_direction_v01"
+      ],
+      "primary_outputs": [
+        "reports/design_advice.md",
+        "data/input_manifest.json"
+      ],
+      "tags": [
+        "knowledge",
+        "game_design",
+        "bullet_hell",
+        "frontal_combat",
+        "planning"
+      ]
+    },
+    "2026-09-13_2225_read_dodge_aim_v03": {
+      "title": "正面3D弹幕的看弹、躲弹与独立瞄准：设计说明及可切换标注示意",
+      "status": "analysis_complete",
+      "version": "v03",
+      "source_runs": [
+        "2026-09-13_2222_frontal_combat_v02"
+      ],
+      "primary_outputs": [
+        "reports/design_advice.md",
+        "previews/combat_view.html",
+        "data/document_check.json"
+      ],
+      "tags": [
+        "knowledge",
+        "game_design",
+        "bullet_hell",
+        "camera",
+        "aiming",
+        "visualization"
+      ]
+    },
+    "2026-09-13_2243_stage6_plan_v04": {
+      "title": "阶段6开发计划：正面弹幕战斗原型、里程碑与验收矩阵",
+      "status": "planning_complete",
+      "version": "v04",
+      "source_runs": [
+        "2026-09-13_2222_frontal_combat_v02",
+        "2026-09-13_2225_read_dodge_aim_v03"
+      ],
+      "primary_outputs": [
+        "reports/plan.md",
+        "data/tasks.json",
+        "data/input_manifest.json"
+      ],
+      "tags": [
+        "knowledge",
+        "game_design",
+        "stage6",
+        "implementation_plan",
+        "frontal_combat"
+      ]
+    },
+    "2026-09-13_2251_frontal_combat_v01": {
+      "title": "阶段6 v01：正面弹幕测试场（M0–M4 实装，M5 待用户试玩）",
+      "status": "completed_pending_playtest",
+      "version": "v01",
+      "source_runs": [
+        "2026-09-13_2243_stage6_plan_v04",
+        "2026-09-13_2225_read_dodge_aim_v03",
+        "2026-09-13_2222_frontal_combat_v02"
+      ],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "reports/mac_run_guide.md",
+        "reports/parameters.md",
+        "data/milestones.json",
+        "data/logic_r7.json",
+        "data/match_r5.json",
+        "data/bot_r3.json",
+        "data/framing_r3.json",
+        "data/baseline_compare.json",
+        "data/changed_files.json"
+      ],
+      "tags": [
+        "stage6",
+        "frontal_combat",
+        "bullet_hell",
+        "godot",
+        "combat_test_scene",
+        "playtest_pending"
+      ]
+    },
+    "2026-09-14_0903_learning_workflow_review_v03": {
+      "title": "自动记录流程续接核对与调度说明纠正",
+      "status": "completed_documentation_review",
+      "version": "v03",
+      "source_runs": [
+        "2026-09-11_1644_automatic_learning_v02"
+      ],
+      "primary_outputs": [
+        "reports/review.md",
+        "data/input_manifest.json",
+        "data/check.json"
+      ],
+      "tags": [
+        "knowledge",
+        "project_learning",
+        "documentation",
+        "automation"
+      ]
+    },
+    "2026-09-14_0859_gpu_streaming_setup_v01": {
+      "title": "GPU 服务器远程运行与串流 v01：Godot 4.6.3 + Sunshine/Moonlight，工程镜像与 GPU 渲染验证",
+      "status": "completed_pending_user_pairing",
+      "version": "v01",
+      "source_runs": [],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "data/verification_summary.json",
+        "data/sync_manifest_r1.json",
+        "data/verify_hashes_r1.json",
+        "renders/preview/movie_f5_r1/frame00000045.png",
+        "renders/preview/movie_f6_r1/frame00000045.png",
+        "logs/movie_f5_r1.log",
+        "logs/movie_f6_r1.log"
+      ],
+      "tags": [
+        "remote_rendering",
+        "gpu_streaming",
+        "gpu_server",
+        "streaming",
+        "sunshine",
+        "moonlight",
+        "godot",
+        "movie_maker",
+        "no_game_change",
+        "pending_user_pairing"
+      ]
+    },
+    "2026-09-14_0926_gpu_streaming_pairing_v02": {
+      "title": "Moonlight 配对与串流验证 v02：CSRF 放行、重复配对 bug 清理、用户串流游玩验证、无窗口启动",
+      "status": "completed",
+      "version": "v02",
+      "source_runs": [
+        "2026-09-14_0859_gpu_streaming_setup_v01"
+      ],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "data/verification_summary.json",
+        "logs/pairing_diagnosis_r1.txt",
+        "logs/allow_lan_origin_r1.log",
+        "logs/clear_pairings_r1.log",
+        "logs/check_pairings_r2.log",
+        "logs/setup_r3.log"
+      ],
+      "tags": [
+        "remote_rendering",
+        "gpu_server",
+        "sunshine",
+        "moonlight",
+        "pairing",
+        "csrf",
+        "streaming_verified",
+        "no_game_change"
+      ]
+    },
+    "2026-09-14_2115_m5_validation_v02": {
+      "title": "阶段6 M5验证续接：暂停重开与可靠试玩记录",
+      "status": "implemented_pending_user_validation",
+      "version": "v02",
+      "source_runs": [
+        "2026-09-13_2251_frontal_combat_v01"
+      ],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "reports/mac_run_guide.md",
+        "reports/parameters.md",
+        "data/milestones.json",
+        "data/m5_checks.json",
+        "data/match.json",
+        "data/logic.json",
+        "data/bot.json",
+        "data/delivery_check.json"
+      ],
+      "tags": [
+        "game",
+        "combat",
+        "stage6",
+        "validation"
+      ]
+    },
+    "2026-09-15_1546_arc_dogfight_v03": {
+      "title": "半圆弧四向空战：常规敌弹与平滑冲刺 v03",
+      "status": "completed_pending_playtest",
+      "version": "v03",
+      "source_runs": [
+        "2026-09-14_2115_m5_validation_v02"
+      ],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "reports/mac_run_guide.md",
+        "reports/parameters.md",
+        "data/arc_checks_r1.json",
+        "data/m5_checks.json",
+        "data/delivery_check.json"
+      ],
+      "tags": [
+        "combat",
+        "arc",
+        "dogfight",
+        "feel"
+      ]
+    },
+    "2026-09-20_0401_safe_cleanup_weekly_v02": {
+      "title": "每周自动安全清理 v02：历史 Godot 缓存与元数据垃圾隔离",
+      "status": "completed",
+      "version": "v02",
+      "source_runs": [
+        "2026-09-13_1504_safe_cleanup_v01"
+      ],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "data/policy_validation.json",
+        "data/scan.json",
+        "data/collection.json",
+        "data/trash_expired.json",
+        "data/post_scan.json"
+      ],
+      "tags": [
+        "project_maintenance",
+        "cleanup",
+        "weekly",
+        "quarantine",
+        "historical_cache",
+        "verified",
+        "no_game_change"
+      ]
+    },
+    "2026-10-04_1500_classic_shmup_plan_v01": {
+      "title": "第二战斗测试场：传统俯视弹幕3D双份计划（已批准）",
+      "status": "approved",
+      "version": "v01",
+      "source_runs": [
+        "2026-09-15_1546_arc_dogfight_v03"
+      ],
+      "primary_outputs": [
+        "reports/01_给你看的大白话计划.md",
+        "reports/02_执行步骤与资金流程计划.md"
+      ],
+      "tags": [
+        "combat",
+        "classic_shmup",
+        "fixed_top_down",
+        "planning_only",
+        "budget",
+        "pending_review"
+      ]
+    },
+    "2026-09-27_0437_safe_cleanup_weekly_v03": {
+      "title": "每周自动安全清理 v03：已有策略检查与扫描记录（执行状态待核实）",
+      "status": "pending_verification",
+      "version": "v03",
+      "source_runs": [
+        "2026-09-20_0401_safe_cleanup_weekly_v02"
+      ],
+      "primary_outputs": [
+        "data/policy_validation.json",
+        "data/scan.json"
+      ],
+      "tags": [
+        "project_maintenance",
+        "cleanup",
+        "weekly",
+        "scan",
+        "pending_verification"
+      ]
+    },
+    "2026-10-04_1513_classic_shmup_v02": {
+      "title": "传统俯视弹幕3D第二测试场：三波、正式接入准备与86项自检",
+      "status": "implemented_pending_playtest",
+      "version": "v02",
+      "source_runs": [
+        "2026-10-04_1500_classic_shmup_plan_v01",
+        "2026-09-15_1546_arc_dogfight_v03"
+      ],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "reports/mac_run_guide.md",
+        "reports/integration_contract.md",
+        "reports/parameters.md",
+        "data/runtime_checks.json",
+        "data/integration_checks.json",
+        "data/storage_checks.json",
+        "data/delivery_check.json"
+      ],
+      "tags": [
+        "classic_shmup",
+        "fixed_top_down",
+        "three_waves",
+        "integration_preparation",
+        "headless_validated",
+        "pending_playtest"
+      ]
+    },
+    "2026-10-04_1605_angled_depth_v03": {
+      "title": "传统弹幕v03：透视斜俯视、敌机子弹立体表现及默认无敌",
+      "status": "implemented_pending_playtest",
+      "version": "v03",
+      "source_runs": [
+        "2026-10-04_1513_classic_shmup_v02"
+      ],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "reports/mac_run_guide.md",
+        "reports/parameters.md",
+        "reports/integration_contract.md",
+        "data/depth_checks.json",
+        "data/runtime_checks.json",
+        "data/delivery_check.json"
+      ],
+      "tags": [
+        "classic_shmup",
+        "perspective",
+        "angled_camera",
+        "invincible_test",
+        "pending_visual_acceptance"
+      ]
+    },
+    "2026-10-04_1628_legacy_parity_v04": {
+      "title": "传统弹幕v04：更近镜头、旧版完整逻辑与资源独立移植、79项检查及同输入回放对照",
+      "status": "implemented_pending_playtest",
+      "version": "v04",
+      "source_runs": [
+        "2026-10-04_1605_angled_depth_v03"
+      ],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "reports/mac_run_guide.md",
+        "reports/parameters.md",
+        "reports/integration_contract.md",
+        "reports/port_boundary.diff",
+        "data/legacy_manifest.json",
+        "data/parity_checks.json",
+        "data/edge_checks.json",
+        "data/storage_checks.json",
+        "data/replay_comparison.json",
+        "data/delivery_check.json"
+      ],
+      "tags": [
+        "classic_shmup",
+        "legacy_parity",
+        "closer_camera",
+        "original_audio",
+        "invincible_test",
+        "headless_validated",
+        "pending_playtest"
+      ]
+    },
+    "2026-10-05_1735_blender_workflow_v01": {
+      "title": "Blender 大型复杂建模：模块化工作流与验收恢复规范写入 AGENTS.md",
+      "status": "completed_documentation",
+      "version": "v01",
+      "source_runs": [],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "reports/AGENTS.diff",
+        "data/document_check.json",
+        "data/input_manifest.json"
+      ],
+      "tags": [
+        "blender",
+        "workflow",
+        "agents",
+        "modular_modeling",
+        "documentation"
+      ]
+    },
+    "2026-10-05_1739_blender_skill_v02": {
+      "title": "Blender 模块化工作流本地技能：安装、工程记录与格式验证",
+      "status": "completed_skill_package",
+      "version": "v02",
+      "source_runs": [
+        "2026-10-05_1735_blender_workflow_v01"
+      ],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "exports/blender-modular-workflow/SKILL.md",
+        "exports/blender-modular-workflow/references/project-records.md",
+        "exports/blender-modular-workflow/agents/openai.yaml",
+        "data/skill_check.json"
+      ],
+      "tags": [
+        "blender",
+        "local_skill",
+        "modular_modeling",
+        "workflow",
+        "validated_format"
+      ]
+    },
+    "2026-10-05_1758_mantis_blockout_v01": {
+      "title": "MANTIS-LUX 母舰粗模：百倍体量、舰内空战与降落后人物任务路线",
+      "status": "validated_blockout_user_review_pending",
+      "version": "v01",
+      "source_runs": [],
+      "primary_outputs": [
+        "previews/index.html",
+        "models/checkpoints/mantis_lux_blockout_review.blend",
+        "exports/mantis_lux_blockout.glb",
+        "reports/delivery.md",
+        "data/state.json",
+        "data/delivery_check.json"
+      ],
+      "tags": [
+        "blender",
+        "mothership",
+        "mantis_lux",
+        "blockout",
+        "legacy_game_reference",
+        "interior_mission",
+        "user_review_pending"
+      ]
+    },
+    "2026-10-05_1829_front_layout_v02": {
+      "title": "MANTIS-LUX v02: 150x scale, narrow front portal, nine interior zones and main laser",
+      "status": "validated_blockout_user_review_pending",
+      "version": "v02",
+      "source_runs": [
+        "2026-10-05_1758_mantis_blockout_v01"
+      ],
+      "primary_outputs": [
+        "previews/index.html",
+        "models/checkpoints/mantis_lux_v02_review.blend",
+        "exports/mantis_lux_blockout.glb",
+        "reports/delivery.md",
+        "data/state.json",
+        "data/delivery_check.json"
+      ],
+      "tags": [
+        "blender",
+        "mothership",
+        "mantis_lux",
+        "blockout",
+        "front_entry",
+        "150x_scale",
+        "interior_mission",
+        "main_laser",
+        "user_review_pending"
+      ]
+    },
+    "2026-10-05_2004_alien_decks_v03": {
+      "title": "MANTIS-LUX v03: three-deck alien interior, structural hull and connected stairs",
+      "status": "validated_architecture_user_review_pending",
+      "version": "v03",
+      "source_runs": [
+        "2026-10-05_1829_front_layout_v02"
+      ],
+      "primary_outputs": [
+        "previews/index.html",
+        "models/checkpoints/mantis_lux_v03_review.blend",
+        "models/vertical_hub_v03.blend",
+        "exports/mantis_lux_blockout.glb",
+        "reports/delivery.md",
+        "data/state.json",
+        "data/delivery_check.json"
+      ],
+      "tags": [
+        "blender",
+        "mantis_lux",
+        "mothership",
+        "interior_architecture",
+        "three_decks",
+        "stairs",
+        "pressure_compartments",
+        "user_review_pending"
+      ]
+    },
+    "2026-10-05_2125_viewport_v01": {
+      "title": "Mantis viewport recording: helper outlines and suspected depth precision artifacts",
+      "status": "diagnosis_complete_fix_unverified",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-05_2004_alien_decks_v03"
+      ],
+      "primary_outputs": [
+        "reports/diagnosis.md",
+        "data/inspection.json",
+        "renders/preview/contact.png"
+      ],
+      "tags": [
+        "knowledge",
+        "mantis_lux",
+        "blender",
+        "viewport"
+      ]
+    },
+    "2026-10-05_2236_combat_exploration_v01": {
+      "title": "MANTIS-LUX combat exploration discussion handoff",
+      "status": "handoff_ready",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-05_2004_alien_decks_v03",
+        "2026-10-05_2125_viewport_v01"
+      ],
+      "primary_outputs": [
+        "reports/HANDOFF.md",
+        "data/sources.json",
+        "data/verification.json"
+      ],
+      "tags": [
+        "knowledge",
+        "mantis_lux",
+        "handoff",
+        "level_design"
+      ]
+    },
+    "2026-10-06_1734_room_design_v01": {
+      "title": "MANTIS-LUX 已确认的第三人称房间设计：核心夺取、摧毁与可选下层",
+      "status": "design_approved_documentation_complete",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-05_2236_combat_exploration_v01",
+        "2026-10-05_2004_alien_decks_v03"
+      ],
+      "primary_outputs": [
+        "reports/ROOM_DESIGN.md",
+        "data/state.json",
+        "data/sources.json",
+        "data/verification.json"
+      ],
+      "tags": [
+        "knowledge",
+        "mantis_lux",
+        "level_design",
+        "third_person",
+        "user_approved_design",
+        "optional_lower_deck"
+      ]
+    },
+    "2026-10-06_1734_exterior_detail_v04": {
+      "title": "MANTIS-LUX v04：外部装甲、散热组件、炮塔与大激光炮细化",
+      "status": "validated_exterior_detail_user_review_pending",
+      "version": "v04",
+      "source_runs": [
+        "2026-10-05_2004_alien_decks_v03"
+      ],
+      "primary_outputs": [
+        "previews/index.html",
+        "models/checkpoints/mantis_lux_exterior_v04.blend",
+        "models/turret_detail_v04.blend",
+        "exports/mantis_lux_exterior_v04.glb",
+        "reports/delivery.md",
+        "data/state.json",
+        "data/delivery_check.json"
+      ],
+      "tags": [
+        "blender",
+        "mantis_lux",
+        "mothership",
+        "exterior_detail",
+        "articulation_ready",
+        "user_review_pending"
+      ]
+    },
+    "2026-10-06_2009_bow_propulsion_v05": {
+      "title": "MANTIS-LUX v05：误判舰首的炮组移除及推进器（已被v06纠正）",
+      "status": "superseded_user_rejected_orientation",
+      "version": "v05",
+      "source_runs": [
+        "2026-10-06_1734_exterior_detail_v04"
+      ],
+      "primary_outputs": [
+        "previews/index.html",
+        "models/checkpoints/mantis_lux_exterior_v05.blend",
+        "models/propulsion_assembly_v05.blend",
+        "exports/mantis_lux_exterior_v05.glb",
+        "reports/delivery.md",
+        "data/state.json",
+        "data/delivery_check.json"
+      ],
+      "tags": [
+        "blender",
+        "mantis_lux",
+        "mothership",
+        "exterior_detail",
+        "front_gun_removal",
+        "propulsion",
+        "user_review_pending"
+      ]
+    },
+    "2026-10-06_2021_orientation_fix_v06": {
+      "title": "MANTIS-LUX v06：尖端舰首方向纠正、炮组恢复与推进器换向移位",
+      "status": "orientation_corrected_user_review_pending",
+      "version": "v06",
+      "source_runs": [
+        "2026-10-06_1734_exterior_detail_v04",
+        "2026-10-06_2009_bow_propulsion_v05"
+      ],
+      "primary_outputs": [
+        "previews/index.html",
+        "models/checkpoints/mantis_lux_exterior_v06.blend",
+        "models/propulsion_assembly_v06.blend",
+        "exports/mantis_lux_exterior_v06.glb",
+        "reports/delivery.md",
+        "data/state.json",
+        "data/delivery_check.json"
+      ],
+      "tags": [
+        "blender",
+        "mantis_lux",
+        "orientation_correction",
+        "pointed_bow",
+        "propulsion",
+        "user_review_pending"
+      ]
+    },
+    "2026-10-06_2054_multi_chat_workflow_v03": {
+      "title": "Blender多聊天建模：总设计、模块制作、独立装配检查与用户验收",
+      "status": "completed_documentation_and_skill",
+      "version": "v03",
+      "source_runs": [
+        "2026-10-05_1735_blender_workflow_v01",
+        "2026-10-05_1739_blender_skill_v02"
+      ],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "reports/MODELING_PLAN_snapshot.md",
+        "reports/AGENTS.md.diff",
+        "reports/v06_PLAN.md.diff",
+        "exports/blender-modular-workflow/SKILL.md",
+        "exports/blender-modular-workflow/references/multi-chat-production.md",
+        "data/package_check.json",
+        "data/independent_review.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "blender",
+        "workflow",
+        "multi_chat",
+        "independent_review",
+        "assembly",
+        "skill",
+        "documentation_only"
+      ]
+    },
+    "2026-10-06_2127_motion_design_v07": {
+      "title": "MANTIS-LUX v07：四类外部机械结构设计粗模与动作范围审阅",
+      "status": "design_blockout_validated_user_review_pending",
+      "version": "v07",
+      "source_runs": [
+        "2026-10-06_2021_orientation_fix_v06"
+      ],
+      "primary_outputs": [
+        "previews/index.html",
+        "models/checkpoints/mantis_lux_mechanical_design_v07.blend",
+        "reports/delivery.md",
+        "reports/SPEC.md",
+        "reports/CONTRACTS.md",
+        "data/state.json",
+        "data/check_reopen.json",
+        "data/visual_review.json",
+        "data/module_contracts_draft.json"
+      ],
+      "tags": [
+        "blender",
+        "mantis_lux",
+        "mechanical_design",
+        "blockout",
+        "exterior",
+        "user_design_review_pending",
+        "no_animation"
+      ]
+    },
+    "2026-10-06_2207_workflow_guard_v04": {
+      "title": "Blender多聊天流程防遗漏：开工定位、交接核实与交付核对",
+      "status": "completed_documentation_and_skill",
+      "version": "v04",
+      "source_runs": [
+        "2026-10-06_2054_multi_chat_workflow_v03",
+        "2026-10-06_2127_motion_design_v07"
+      ],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "reports/scenario_review.md",
+        "reports/MODELING_PLAN_snapshot.md",
+        "exports/blender-modular-workflow/SKILL.md",
+        "exports/blender-modular-workflow/references/multi-chat-production.md",
+        "exports/blender-modular-workflow/references/project-records.md",
+        "data/v07_process_replay.json",
+        "data/package_check.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "blender",
+        "workflow",
+        "multi_chat",
+        "process_correction",
+        "skill",
+        "documentation_only"
+      ]
+    },
+    "2026-10-06_2216_propulsion_rework_v08": {
+      "title": "MANTIS v08：越阶段改模产物已按用户要求撤回隔离",
+      "status": "withdrawn_user_requested",
+      "version": "v08",
+      "source_runs": [
+        "2026-10-06_2127_motion_design_v07"
+      ],
+      "primary_outputs": [
+        "reports/STATUS.md",
+        "reports/USER_REVIEW.md",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "unapproved",
+        "withdrawn",
+        "workflow_correction"
+      ],
+      "withdrawal_receipt": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/data/withdrawal.json",
+      "note": "workfiles/renders/scripts已撤回统一隔离区；原报告与state仅作历史证据，不是续作入口。"
+    },
+    "2026-10-06_2257_proposal_boundary_v05": {
+      "title": "Blender流程分层修正：项目派工与建模方法分离，方案阶段执行检查",
+      "status": "validated_workflow_repair",
+      "version": "v05",
+      "source_runs": [
+        "2026-10-06_2207_workflow_guard_v04",
+        "2026-10-06_2216_propulsion_rework_v08"
+      ],
+      "primary_outputs": [
+        "reports/diagnosis.md",
+        "reports/scenario_review.md",
+        "data/package_check.json",
+        "data/state.json",
+        "exports/blender-modular-workflow/SKILL.md"
+      ],
+      "tags": [
+        "workflow",
+        "skill",
+        "outer_project",
+        "modeling_method",
+        "stage_guard"
+      ]
+    },
+    "2026-10-06_2315_frontal_bridge_v05": {
+      "title": "第二测试场正面弧线战斗与红色荒漠背景",
+      "status": "implemented_pending_user_playtest",
+      "version": "v05",
+      "source_runs": [
+        "2026-10-04_1628_legacy_parity_v04",
+        "2026-09-15_1546_arc_dogfight_v03"
+      ],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "reports/mac_run_guide.md",
+        "data/delivery_checks.json",
+        "data/state.json",
+        "backups/delivered_source/战斗/传统弹幕/classic_arc_bridge.gd"
+      ],
+      "tags": [
+        "godot",
+        "classic_shmup",
+        "frontal_arc",
+        "legacy_rules",
+        "3d_collision"
+      ]
+    },
+    "2026-10-06_2324_design_proposal_v09": {
+      "title": "母舰外观v09：A设计方案与概念示意，v08改模产物撤回",
+      "status": "design_proposal_ready_user_review_pending",
+      "version": "v09",
+      "source_runs": [
+        "2026-10-06_2021_orientation_fix_v06",
+        "2026-10-06_2127_motion_design_v07",
+        "2026-10-06_2257_proposal_boundary_v05"
+      ],
+      "primary_outputs": [
+        "previews/index.html",
+        "reports/DESIGN_PROPOSAL.md",
+        "renders/concept/exterior_proposal.png",
+        "reports/WITHDRAWAL.md",
+        "data/state.json",
+        "data/withdrawal.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "design_proposal",
+        "no_modeling",
+        "user_review_pending",
+        "withdrawal"
+      ]
+    },
+    "2026-10-07_2141_core_design_v10": {
+      "title": "母舰v10中央能量核心：立体化与错位环形弹幕设计方案",
+      "status": "design_proposal_ready_user_review_pending",
+      "version": "v10",
+      "source_runs": [
+        "2026-10-06_2324_design_proposal_v09",
+        "2026-10-06_2127_motion_design_v07"
+      ],
+      "primary_outputs": [
+        "previews/index.html",
+        "reports/DESIGN_PROPOSAL.md",
+        "renders/concept/energy_core_proposal.png",
+        "data/state.json",
+        "data/legacy_reference.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "energy_core",
+        "design_proposal",
+        "no_modeling",
+        "user_review_pending"
+      ]
+    },
+    "2026-10-07_2202_approved_blockout_v11": {
+      "title": "母舰v11：已确认v09/v10的整体粗模",
+      "status": "changes_requested",
+      "version": "v11",
+      "source_runs": [
+        "2026-10-06_2021_orientation_fix_v06",
+        "2026-10-06_2324_design_proposal_v09",
+        "2026-10-07_2141_core_design_v10"
+      ],
+      "primary_outputs": [
+        "reports/DESIGN_DEVIATIONS.md",
+        "workfiles/blockout_surface_v2.blend",
+        "reports/DELIVERY.md",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "authorized_blockout",
+        "multi_chat"
+      ]
+    },
+    "2026-10-07_2217_c_review_prep_v12": {
+      "title": "母舰v11粗模的C独立复核准备",
+      "status": "inspection_prepared_model_pending",
+      "version": "v12",
+      "source_runs": [
+        "2026-10-06_2021_orientation_fix_v06",
+        "2026-10-06_2324_design_proposal_v09",
+        "2026-10-07_2141_core_design_v10",
+        "2026-10-07_2202_approved_blockout_v11"
+      ],
+      "primary_outputs": [
+        "reports/CHECKLIST.md",
+        "scripts/check_contract.py",
+        "scripts/check_scene_readonly.py",
+        "data/state.json",
+        "logs/01_contract_audit.log"
+      ],
+      "tags": [
+        "mantis_lux",
+        "independent_c_review",
+        "blockout",
+        "read_only_preparation"
+      ]
+    },
+    "2026-10-07_2227_folder_organization_v01": {
+      "title": "项目文件夹零散批次归档",
+      "status": "complete",
+      "version": "v01",
+      "source_runs": [
+        "2026-09-09_1642_robot_mac_controls_v01"
+      ],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "data/move_manifest.json"
+      ],
+      "tags": [
+        "project_maintenance",
+        "folder_organization",
+        "robot_arm"
+      ]
+    },
+    "2026-10-07_2215_arc_handling_v06": {
+      "title": "第二测试场弧形手感优化与不限射界瞄准",
+      "status": "implemented_pending_user_playtest",
+      "version": "v06",
+      "source_runs": [
+        "2026-10-06_2315_frontal_bridge_v05"
+      ],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "reports/mac_run_guide.md",
+        "data/handling_measurements.json",
+        "data/delivery_checks.json"
+      ],
+      "tags": [
+        "godot",
+        "classic_shmup",
+        "arc_handling",
+        "mouse_aim"
+      ]
+    },
+    "2026-10-07_2240_c_blockout_review_v13": {
+      "title": "MANTIS-LUX v11 固定粗模的 C 独立复核",
+      "status": "C_design_conformance_failed_return_A",
+      "version": "v13",
+      "source_runs": [
+        "2026-10-06_2021_orientation_fix_v06",
+        "2026-10-07_2202_approved_blockout_v11",
+        "2026-10-07_2217_c_review_prep_v12"
+      ],
+      "primary_outputs": [
+        "reports/INDEPENDENT_REVIEW.md",
+        "reports/DESIGN_CONFORMANCE_REVIEW.md",
+        "data/visual_review.json",
+        "data/state.json",
+        "logs/01_verify_handoff.log",
+        "logs/02_c_scene_check.log"
+      ],
+      "tags": [
+        "mantis_lux",
+        "independent_c_review",
+        "blockout",
+        "fixed_candidate",
+        "design_conformance_failed",
+        "return_to_A"
+      ]
+    },
+    "2026-10-07_2255_designer_modeler_roles_v06": {
+      "title": "建模角色纠正：A设计派工、B全部制作、C只读核对",
+      "status": "complete",
+      "version": "v06",
+      "source_runs": [
+        "2026-10-06_2324_design_proposal_v09",
+        "2026-10-07_2141_core_design_v10",
+        "2026-10-07_2202_approved_blockout_v11",
+        "2026-10-07_2240_c_blockout_review_v13"
+      ],
+      "primary_outputs": [
+        "reports/DELIVERY.md",
+        "reports/B_DESIGN_BRIEF.md",
+        "data/coordination.json",
+        "data/rules_audit.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "role_policy",
+        "design_conformance",
+        "B_modeling",
+        "C_review"
+      ]
+    },
+    "2026-10-07_2319_b_design_blockout_v14": {
+      "title": "MANTIS B design blockout: frozen unaccepted handoff to P",
+      "status": "frozen_for_P_handoff_unaccepted",
+      "version": "v14",
+      "source_runs": [
+        "2026-10-06_2021_orientation_fix_v06",
+        "2026-10-06_2324_design_proposal_v09",
+        "2026-10-07_2141_core_design_v10"
+      ],
+      "primary_outputs": [
+        "reports/P_HANDOFF.md",
+        "data/frozen_handoff.json",
+        "data/state.json",
+        "workfiles/candidate_r3.blend"
+      ],
+      "tags": [
+        "blender",
+        "mantis_lux",
+        "blockout",
+        "B",
+        "P_handoff",
+        "unaccepted"
+      ]
+    },
+    "2026-10-07_2339_planner_parallel_v07": {
+      "title": "立即接入P计划师与多个B并行建模",
+      "status": "complete",
+      "version": "v07",
+      "source_runs": [
+        "2026-10-07_2255_designer_modeler_roles_v06",
+        "2026-10-07_2319_b_design_blockout_v14"
+      ],
+      "primary_outputs": [
+        "reports/DELIVERY.md",
+        "reports/A_PLAN_REVIEW.md",
+        "data/coordination.json",
+        "data/transition_audit.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "planner",
+        "parallel_modules",
+        "preserve_previous_work"
+      ]
+    },
+    "2026-10-07_2341_p_module_plan_v01": {
+      "title": "P并行模块计划：表面推进、武器、核心与独立核对",
+      "status": "in_progress",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-07_2255_designer_modeler_roles_v06",
+        "2026-10-07_2319_b_design_blockout_v14"
+      ],
+      "primary_outputs": [
+        "reports/PLAN.md",
+        "reports/TASKS.md",
+        "reports/INTERFACE_CONTRACT.md",
+        "reports/C_REVIEW_BASIS.md",
+        "data/plan_release.json"
+      ],
+      "tags": [
+        "blender",
+        "mantis_lux",
+        "planner",
+        "parallel",
+        "workflow"
+      ]
+    },
+    "2026-10-07_2348_c_plan_coverage_v01": {
+      "title": "C核对P01-r1并行粗模计划覆盖与交接风险",
+      "status": "released_plan_rechecked_model_pending",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-07_2341_p_module_plan_v01",
+        "2026-10-07_2319_b_design_blockout_v14"
+      ],
+      "primary_outputs": [
+        "reports/C_PLAN_COVERAGE.md",
+        "reports/RELEASE_RECHECK.md",
+        "data/state.json",
+        "logs/01_plan_consistency.log",
+        "logs/03_legacy_partition.log",
+        "logs/10_plan_consistency_corrected.log"
+      ],
+      "tags": [
+        "blender_workflow",
+        "mantis_lux",
+        "C_readonly_review",
+        "plan_coverage",
+        "release_rechecked",
+        "model_review_pending"
+      ]
+    },
+    "2026-10-07_2351_weapons_module_v15": {
+      "title": "B武器模块：R3只读诊断与局部方法",
+      "status": "diagnosis_complete_model_not_accepted",
+      "version": "v15",
+      "source_runs": [
+        "2026-10-07_2319_b_design_blockout_v14",
+        "2026-10-07_2341_p_module_plan_v01"
+      ],
+      "primary_outputs": [
+        "reports/HANDOFF.md",
+        "reports/METHOD_REVIEW.md",
+        "data/fixed_handoff.json"
+      ],
+      "tags": [
+        "blender",
+        "mantis_lux",
+        "module",
+        "diagnosis"
+      ]
+    },
+    "2026-10-07_2351_core_module_v16": {
+      "title": "B核心模块：R3只读诊断与局部方法",
+      "status": "diagnosis_complete_pending_C",
+      "version": "v16",
+      "source_runs": [
+        "2026-10-07_2319_b_design_blockout_v14",
+        "2026-10-07_2341_p_module_plan_v01"
+      ],
+      "primary_outputs": [
+        "reports/DIAGNOSIS.md",
+        "data/diagnostic_handoff.json",
+        "data/interfaces_diagnostic.json"
+      ],
+      "tags": [
+        "blender",
+        "mantis_lux",
+        "module",
+        "diagnosis"
+      ]
+    },
+    "2026-10-07_2351_surface_propulsion_v17": {
+      "title": "B表面推进模块：R3只读诊断与局部方法",
+      "status": "diagnosis_complete_model_not_accepted",
+      "version": "v17",
+      "source_runs": [
+        "2026-10-07_2319_b_design_blockout_v14",
+        "2026-10-07_2341_p_module_plan_v01"
+      ],
+      "primary_outputs": [
+        "reports/METHOD_REVIEW.md",
+        "reports/VISUAL_REVIEW.md",
+        "data/diagnostic_handoff.json"
+      ],
+      "tags": [
+        "blender",
+        "mantis_lux",
+        "module",
+        "diagnosis"
+      ]
+    },
+    "2026-10-08_0008_c_core_stage_review_v01": {
+      "title": "C独立复核固定R3核心阶段的设计视觉",
+      "status": "core_stage_design_visual_failed",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-07_2319_b_design_blockout_v14",
+        "2026-10-07_2351_core_module_v16",
+        "2026-10-07_2341_p_module_plan_v01"
+      ],
+      "primary_outputs": [
+        "reports/CORE_STAGE_REVIEW.md",
+        "data/visual_review.json",
+        "data/handoff_check.json",
+        "data/state.json",
+        "logs/01_verify_handoff.log"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B_CORE",
+        "C_independent_review",
+        "read_only",
+        "design_visual_failed"
+      ]
+    },
+    "2026-10-08_0012_core_contact_sample_v18": {
+      "title": "核心单扇区承力首件：P局部方法派发",
+      "status": "failed_method_stopped_after_3_corrections",
+      "version": "v18",
+      "source_runs": [
+        "2026-10-07_2351_core_module_v16",
+        "2026-10-07_2341_p_module_plan_v01"
+      ],
+      "primary_outputs": [
+        "reports/A4_REVIEW.md",
+        "reports/METHOD_REVIEW.md",
+        "data/a4_fixed_failure.json",
+        "workfiles/core_contact_a4.blend"
+      ],
+      "tags": [
+        "mantis_lux",
+        "core",
+        "contact_sample",
+        "blockout"
+      ]
+    },
+    "2026-10-08_0017_c_weapons_stage_review_v01": {
+      "title": "C独立复核固定R3武器阶段的设计视觉",
+      "status": "weapons_stage_design_visual_failed",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-07_2319_b_design_blockout_v14",
+        "2026-10-07_2351_weapons_module_v15",
+        "2026-10-07_2341_p_module_plan_v01"
+      ],
+      "primary_outputs": [
+        "reports/WEAPONS_STAGE_REVIEW.md",
+        "data/visual_review.json",
+        "data/handoff_check.json",
+        "data/state.json",
+        "logs/01_verify_handoff.log"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B_WEAPONS",
+        "C_independent_review",
+        "read_only",
+        "design_visual_failed"
+      ]
+    },
+    "2026-10-08_0012_weapon_support_sample_v19": {
+      "title": "主炮支承首件：真实承力与U架避让",
+      "status": "technical_complete_visual_failed_superseded_by_P02",
+      "version": "v19",
+      "source_runs": [
+        "2026-10-07_2351_weapons_module_v15",
+        "2026-10-07_2341_p_module_plan_v01"
+      ],
+      "primary_outputs": [
+        "reports/TECHNICAL_HANDOFF.md",
+        "data/fixed_handoff.json",
+        "data/scene_manifest_a1.json",
+        "workfiles/main_support_a1.blend"
+      ],
+      "tags": [
+        "mantis_lux",
+        "weapon",
+        "support_sample",
+        "blockout"
+      ]
+    },
+    "2026-10-08_0027_c_surface_stage_review_v01": {
+      "title": "C独立复核固定R3表面与推进阶段的设计视觉",
+      "status": "surface_stage_design_visual_failed",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-07_2319_b_design_blockout_v14",
+        "2026-10-07_2351_surface_propulsion_v17",
+        "2026-10-07_2341_p_module_plan_v01"
+      ],
+      "primary_outputs": [
+        "reports/SURFACE_STAGE_REVIEW.md",
+        "data/visual_review.json",
+        "data/handoff_check.json",
+        "data/state.json",
+        "logs/01_verify_handoff.log"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B_SURFACE",
+        "C_independent_review",
+        "read_only",
+        "design_visual_failed"
+      ]
+    },
+    "2026-10-08_0012_surface_contact_sample_v20": {
+      "title": "表面首件：恢复22保护对象与右翼盾板",
+      "status": "failed_sample_method_review",
+      "version": "v20",
+      "source_runs": [
+        "2026-10-07_2351_surface_propulsion_v17",
+        "2026-10-07_2341_p_module_plan_v01"
+      ],
+      "primary_outputs": [
+        "reports/DELIVERY.md",
+        "reports/ALTERNATIVE_SUPPORT_METHOD.md",
+        "data/fixed_handoff_r2.json",
+        "data/restore_manifest_a4.json",
+        "workfiles/candidate_a4.blend"
+      ],
+      "tags": [
+        "mantis_lux",
+        "surface",
+        "contact_sample",
+        "blockout"
+      ],
+      "handoff_history": "Original fixed_handoff.json retained with known running-log self-reference mismatch; r2 binds completed log and leaves model/image evidence unchanged."
+    },
+    "2026-10-08_0049_c_core_a1_review_v01": {
+      "title": "C定向复核核心a1失败首件的视觉与范围",
+      "status": "core_a1_targeted_visual_failed",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_0012_core_contact_sample_v18",
+        "2026-10-07_2319_b_design_blockout_v14",
+        "2026-10-07_2341_p_module_plan_v01"
+      ],
+      "primary_outputs": [
+        "reports/CORE_A1_REVIEW.md",
+        "data/visual_review.json",
+        "data/handoff_check.json",
+        "data/state.json",
+        "logs/01_verify_handoff.log"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B_CORE",
+        "C_independent_review",
+        "read_only",
+        "first_piece_failed"
+      ]
+    },
+    "2026-10-08_0051_main_gun_boundary_v08": {
+      "title": "A确认主炮候选支承与轴位调整边界",
+      "status": "complete",
+      "version": "v08",
+      "source_runs": [
+        "2026-10-06_2324_design_proposal_v09",
+        "2026-10-08_0012_weapon_support_sample_v19"
+      ],
+      "primary_outputs": [
+        "reports/DECISION.md",
+        "data/state.json",
+        "data/inputs.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "design_boundary",
+        "main_laser",
+        "P_handoff"
+      ]
+    },
+    "2026-10-08_0056_main_gun_layout_plan_v02": {
+      "title": "P02主炮布局：依据A实图决定细分变换和几何保护",
+      "status": "released_in_progress",
+      "version": "v02",
+      "source_runs": [
+        "2026-10-07_2341_p_module_plan_v01",
+        "2026-10-08_0051_main_gun_boundary_v08"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/inputs.json",
+        "data/release.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "planner",
+        "main_gun",
+        "interface_revision"
+      ]
+    },
+    "2026-10-08_0056_main_gun_seating_v21": {
+      "title": "P02 main gun low seating l0 technical sample",
+      "status": "technical_checks_passed_B_visual_not_passed_C_pending",
+      "version": "v21",
+      "source_runs": [
+        "2026-10-08_0012_weapon_support_sample_v19",
+        "2026-10-08_0056_main_gun_layout_plan_v02"
+      ],
+      "primary_outputs": [
+        "reports/L0_HANDOFF.md",
+        "reports/L0_VISUAL_REVIEW.md",
+        "data/scene_manifest_l0.json",
+        "workfiles/main_seating_l0.blend"
+      ],
+      "tags": [
+        "mantis_lux",
+        "main_gun",
+        "layout",
+        "blockout"
+      ]
+    },
+    "2026-10-08_0119_c_core_a3_review_v02": {
+      "title": "C定向复核核心a3失败首件的外脚视觉",
+      "status": "core_a3_visual_failed",
+      "version": "v02",
+      "source_runs": [
+        "2026-10-08_0012_core_contact_sample_v18",
+        "2026-10-08_0049_c_core_a1_review_v01",
+        "2026-10-07_2341_p_module_plan_v01"
+      ],
+      "primary_outputs": [
+        "reports/CORE_A3_REVIEW.md",
+        "data/visual_review.json",
+        "data/handoff_check.json",
+        "data/state.json",
+        "logs/01_verify_handoff.log"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B_CORE",
+        "C_independent_review",
+        "read_only",
+        "first_piece_failed"
+      ]
+    },
+    "2026-10-08_0128_c_core_a4_review_v03": {
+      "title": "C独立复核核心终轮a4视觉与方法停止",
+      "status": "core_a4_visual_failed_method_review_needed",
+      "version": "v03",
+      "source_runs": [
+        "2026-10-08_0012_core_contact_sample_v18",
+        "2026-10-08_0119_c_core_a3_review_v02",
+        "2026-10-07_2341_p_module_plan_v01"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B_CORE",
+        "C_independent_review",
+        "read_only",
+        "first_piece_failed"
+      ],
+      "primary_outputs": [
+        "reports/CORE_A4_REVIEW.md",
+        "data/visual_review.json",
+        "data/handoff_check.json",
+        "data/state.json",
+        "logs/01_verify_handoff.log"
+      ]
+    },
+    "2026-10-08_0132_carrier_method_plan_v03": {
+      "title": "P03 one-carrier read-only prerequisite plan",
+      "status": "released_inspection_only",
+      "version": "v03",
+      "source_runs": [
+        "2026-10-07_2341_p_module_plan_v01",
+        "2026-10-08_0012_core_contact_sample_v18"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/inputs.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "P",
+        "method_review",
+        "read_only"
+      ]
+    },
+    "2026-10-08_0132_carrier_source_probe_v22": {
+      "title": "One carrier actual source feasibility probe",
+      "status": "readonly_probe_complete_C_method_review_pending",
+      "version": "v22",
+      "source_runs": [
+        "2026-10-08_0132_carrier_method_plan_v03",
+        "2026-10-08_0012_core_contact_sample_v18"
+      ],
+      "primary_outputs": [
+        "reports/PROBE_REPORT.md",
+        "data/fixed_handoff.json",
+        "data/probe_result.json",
+        "data/precision_result.json",
+        "data/footprint_difference.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "core",
+        "read_only",
+        "prerequisite"
+      ]
+    },
+    "2026-10-08_0133_shield_support_boundary_v09": {
+      "title": "A确认两块翼盾局部支座的设计边界",
+      "status": "complete",
+      "version": "v09",
+      "source_runs": [
+        "2026-10-06_2324_design_proposal_v09",
+        "2026-10-08_0012_surface_contact_sample_v20",
+        "2026-10-08_0027_c_surface_stage_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/DECISION.md",
+        "data/state.json",
+        "data/inputs.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "design_boundary",
+        "shield_support",
+        "P_handoff"
+      ]
+    },
+    "2026-10-08_0134_c_surface_a4_review_v02": {
+      "title": "C独立复核表面a4失败视觉与替代承托方法",
+      "status": "surface_a4_visual_failed_method_precision_pending",
+      "version": "v02",
+      "source_runs": [
+        "2026-10-08_0012_surface_contact_sample_v20",
+        "2026-10-08_0027_c_surface_stage_review_v01",
+        "2026-10-07_2341_p_module_plan_v01"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B_SURFACE",
+        "C_independent_review",
+        "read_only",
+        "method_review"
+      ],
+      "primary_outputs": [
+        "reports/SURFACE_A4_REVIEW.md",
+        "data/visual_review.json",
+        "data/handoff_check.json",
+        "data/state.json",
+        "logs/02_verify_handoff_r2.log"
+      ]
+    },
+    "2026-10-08_0135_shield_method_plan_v04": {
+      "title": "P04 shield source and support prerequisite plan",
+      "status": "released_inspection_only",
+      "version": "v04",
+      "source_runs": [
+        "2026-10-07_2341_p_module_plan_v01",
+        "2026-10-08_0012_surface_contact_sample_v20",
+        "2026-10-08_0133_shield_support_boundary_v09"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/inputs.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "P",
+        "read_only",
+        "method_review"
+      ]
+    },
+    "2026-10-08_0135_shield_source_probe_v23": {
+      "title": "Shield actual source and proposed bearing probe",
+      "status": "readonly_complete_proposed_envelope_conflict",
+      "version": "v23",
+      "source_runs": [
+        "2026-10-08_0135_shield_method_plan_v04",
+        "2026-10-08_0012_surface_contact_sample_v20"
+      ],
+      "primary_outputs": [
+        "reports/METHOD_PROPOSAL.md",
+        "data/fixed_handoff.json",
+        "data/numeric_support_proposal_v4.json",
+        "data/precision_assessment.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "surface",
+        "read_only",
+        "prerequisite"
+      ]
+    },
+    "2026-10-08_0155_c_main_gun_l0_review_v01": {
+      "title": "C主炮低座l0独立视觉复核",
+      "status": "main_gun_l0_visual_failed",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_0056_main_gun_seating_v21",
+        "2026-10-08_0056_main_gun_layout_plan_v02"
+      ],
+      "tags": [
+        "mantis_lux",
+        "independent_review",
+        "main_gun",
+        "visual_failed"
+      ],
+      "primary_outputs": [
+        "reports/MAIN_GUN_L0_REVIEW.md"
+      ]
+    },
+    "2026-10-08_0158_main_gun_effect_brief_v10": {
+      "title": "A主炮l0低稳落座效果返工要求",
+      "status": "complete",
+      "version": "v10",
+      "source_runs": [
+        "2026-10-08_0056_main_gun_seating_v21",
+        "2026-10-08_0051_main_gun_boundary_v08"
+      ],
+      "primary_outputs": [
+        "reports/DESIGN_FEEDBACK.md",
+        "data/state.json",
+        "data/inputs.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "A_design",
+        "main_gun",
+        "P_handoff"
+      ]
+    },
+    "2026-10-08_0201_main_seat_repair_plan_v05": {
+      "title": "P05 main seat bounded correction plan",
+      "status": "released_for_B_technical_preparation",
+      "version": "v05",
+      "source_runs": [
+        "2026-10-08_0056_main_gun_layout_plan_v02",
+        "2026-10-08_0158_main_gun_effect_brief_v10"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/inputs.json",
+        "data/target_groups.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "P",
+        "main_gun",
+        "repair"
+      ]
+    },
+    "2026-10-08_0201_main_seat_repair_v24": {
+      "title": "P05主炮correction1固定诊断：座体全量精确复核、七图与未通过项",
+      "status": "fixed_diagnostic_visual_and_coplanar_failed",
+      "version": "v24",
+      "source_runs": [
+        "2026-10-08_0201_main_seat_repair_plan_v05",
+        "2026-10-08_0056_main_gun_seating_v21"
+      ],
+      "primary_outputs": [
+        "reports/CORRECTION1_HANDOFF.md",
+        "reports/CORRECTION1_VISUAL_REVIEW.md",
+        "reports/INSET_REPAIR_PROPOSAL.md",
+        "data/fixed_handoff.json",
+        "workfiles/main_seat_correction1.blend"
+      ],
+      "tags": [
+        "mantis_lux",
+        "weapons",
+        "P05",
+        "diagnostic",
+        "candidate_not_accepted"
+      ]
+    },
+    "2026-10-08_0159_main_gun_height_note_v01": {
+      "title": "B主炮l0已有高度测量与低稳修正约束",
+      "status": "read_only_note_complete",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_0056_main_gun_seating_v21"
+      ],
+      "primary_outputs": [
+        "reports/HEIGHT_NOTE.md",
+        "data/existing_measurements.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "weapons",
+        "P02",
+        "read_only"
+      ]
+    },
+    "2026-10-08_0200_c_carrier_source_review_v01": {
+      "title": "C核心单承托环源面前置复核",
+      "status": "read_only_preflight_sufficient_for_bounded_trial",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_0132_carrier_source_probe_v22"
+      ],
+      "tags": [
+        "mantis_lux",
+        "independent_review",
+        "carrier",
+        "read_only"
+      ],
+      "primary_outputs": [
+        "reports/CARRIER_SOURCE_REVIEW.md",
+        "data/audit.json"
+      ]
+    },
+    "2026-10-08_0207_single_carrier_trial_plan_v06": {
+      "title": "P06 single carrier constrained-method trial plan",
+      "status": "C_single_target_technical_pass_checkpoint_handoff_pending",
+      "version": "v06",
+      "source_runs": [
+        "2026-10-08_0132_carrier_method_plan_v03",
+        "2026-10-08_0200_c_carrier_source_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/inputs.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "P",
+        "single_carrier",
+        "method_trial"
+      ]
+    },
+    "2026-10-08_0207_single_carrier_trial_v25": {
+      "title": "Single carrier05 constrained method trial",
+      "status": "author_initial_single_target_passed_pending_C_actual_reopen",
+      "version": "v25",
+      "source_runs": [
+        "2026-10-08_0207_single_carrier_trial_plan_v06",
+        "2026-10-08_0012_core_contact_sample_v18",
+        "2026-10-08_0132_carrier_source_probe_v22"
+      ],
+      "primary_outputs": [
+        "reports/DELIVERY.md",
+        "reports/VISUAL_REVIEW_T0.md",
+        "data/fixed_handoff.json",
+        "workfiles/carrier05_t0.blend"
+      ],
+      "tags": [
+        "mantis_lux",
+        "core",
+        "single_carrier",
+        "method_trial"
+      ]
+    },
+    "2026-10-08_0212_c_shield_source_review_v01": {
+      "title": "C翼盾源面与支座提案前置复核",
+      "status": "read_only_local_feet_supported_continuous_method_conflict",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_0135_shield_source_probe_v23"
+      ],
+      "tags": [
+        "mantis_lux",
+        "independent_review",
+        "shield",
+        "read_only"
+      ],
+      "primary_outputs": [
+        "reports/SHIELD_SOURCE_REVIEW.md",
+        "data/audit.json"
+      ]
+    },
+    "2026-10-08_0214_shield_partition_boundary_v11": {
+      "title": "A翼盾局部边线与叠接设计边界修订",
+      "status": "complete",
+      "version": "v11",
+      "source_runs": [
+        "2026-10-08_0135_shield_source_probe_v23",
+        "2026-10-08_0133_shield_support_boundary_v09",
+        "2026-10-06_2324_design_proposal_v09"
+      ],
+      "primary_outputs": [
+        "reports/DECISION.md",
+        "data/state.json",
+        "data/inputs.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "A_design",
+        "shield_partition",
+        "P_handoff"
+      ]
+    },
+    "2026-10-08_0225_shield_partition_plan_v07": {
+      "title": "P07 bounded shield partition proposal plan",
+      "status": "fixed_proposal_A_review_and_C_data_review_pending",
+      "version": "v07",
+      "source_runs": [
+        "2026-10-08_0214_shield_partition_boundary_v11",
+        "2026-10-08_0212_c_shield_source_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/inputs.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "P",
+        "shield",
+        "read_only"
+      ]
+    },
+    "2026-10-08_0225_shield_partition_proposal_v26": {
+      "title": "B26 shield partition numeric proposal",
+      "status": "fixed_numeric_proposal_open_slot_A_review_pending",
+      "version": "v26",
+      "source_runs": [
+        "2026-10-08_0135_shield_source_probe_v23",
+        "2026-10-08_0225_shield_partition_plan_v07"
+      ],
+      "primary_outputs": [
+        "reports/PROPOSAL.md",
+        "reports/VISUAL_REVIEW.md",
+        "data/fixed_handoff.json",
+        "previews/final/proposed_plan_root.png",
+        "previews/final/proposed_plan_inner.png"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B",
+        "shield",
+        "proposal"
+      ]
+    },
+    "2026-10-08_0237_c_single_carrier_t0_review_v01": {
+      "title": "C core carrier05 t0 independent review",
+      "status": "single_target_technical_pass_with_visual_scope_limit",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_0207_single_carrier_trial_v25"
+      ],
+      "primary_outputs": [
+        "reports/CORE_CARRIER_T0_REVIEW.md",
+        "data/actual_audit.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "independent_review",
+        "carrier",
+        "blender"
+      ]
+    },
+    "2026-10-08_0245_main_seat_trial_decision_v12": {
+      "title": "A允许主炮宽座v2一次受限候选",
+      "status": "complete",
+      "version": "v12",
+      "source_runs": [
+        "2026-10-08_0201_main_seat_repair_v24",
+        "2026-10-08_0158_main_gun_effect_brief_v10"
+      ],
+      "primary_outputs": [
+        "reports/DECISION.md",
+        "data/state.json",
+        "data/inputs.json"
+      ],
+      "tags": [
+        "A_design",
+        "main_gun",
+        "bounded_trial",
+        "P_handoff"
+      ]
+    },
+    "2026-10-08_0256_shield_partition_review_v13": {
+      "title": "A接受翼盾具体分区并退回主面长槽",
+      "status": "complete",
+      "version": "v13",
+      "source_runs": [
+        "2026-10-08_0225_shield_partition_proposal_v26",
+        "2026-10-08_0214_shield_partition_boundary_v11"
+      ],
+      "primary_outputs": [
+        "reports/DECISION.md",
+        "data/inputs.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "A_design",
+        "shield_partition",
+        "P_handoff"
+      ]
+    },
+    "2026-10-08_0259_shield_bridge_plan_v08": {
+      "title": "P08 bounded local shield bridge proposal plan",
+      "status": "released_bounded_local_numeric_proposal",
+      "version": "v08",
+      "source_runs": [
+        "2026-10-08_0256_shield_partition_review_v13",
+        "2026-10-08_0225_shield_partition_proposal_v26"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/inputs.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "P",
+        "local_bridge",
+        "read_only"
+      ]
+    },
+    "2026-10-08_0259_shield_local_bridge_proposal_v27": {
+      "title": "B27 local main shield bridge proposal",
+      "status": "fixed_v3_C_numeric_supported_P11_successor",
+      "version": "v27",
+      "source_runs": [
+        "2026-10-08_0259_shield_bridge_plan_v08",
+        "2026-10-08_0225_shield_partition_proposal_v26"
+      ],
+      "primary_outputs": [
+        "reports/PROPOSAL.md",
+        "reports/IMPLEMENTATION_PLAN.md",
+        "data/fixed_handoff.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B",
+        "local_bridge",
+        "proposal"
+      ]
+    },
+    "2026-10-08_0302_c_shield_partition_review_v01": {
+      "title": "C shield partition and local bridge read-only review",
+      "status": "fixed_B26_B27_numeric_proposal_supported_no_model_acceptance",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_0225_shield_partition_proposal_v26"
+      ],
+      "primary_outputs": [
+        "reports/B26_REVIEW.md",
+        "reports/B27_REVIEW.md",
+        "data/b26_audit.json",
+        "data/b27_audit.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "independent_review",
+        "shield",
+        "read_only",
+        "partition"
+      ]
+    },
+    "2026-10-08_0305_core_base_diagnosis_plan_v09": {
+      "title": "P09 scoped carrier checkpoint and base05 diagnosis plan",
+      "status": "released_B_exact_checkpoint_and_readonly_base_diagnosis",
+      "version": "v09",
+      "source_runs": [
+        "2026-10-08_0237_c_single_carrier_t0_review_v01",
+        "2026-10-08_0207_single_carrier_trial_plan_v06"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/inputs.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "P",
+        "checkpoint",
+        "read_only"
+      ]
+    },
+    "2026-10-08_0305_carrier_checkpoint_base_probe_v28": {
+      "title": "B28 carrier05 scoped checkpoint and base05 probe",
+      "status": "scoped_checkpoint_delivered_diagnosis_fixed_C_pending",
+      "version": "v28",
+      "source_runs": [
+        "2026-10-08_0305_core_base_diagnosis_plan_v09",
+        "2026-10-08_0207_single_carrier_trial_v25"
+      ],
+      "primary_outputs": [
+        "models/checkpoints/carrier05_context_technical_checkpoint.blend",
+        "reports/CHECKPOINT_SCOPE.md",
+        "reports/DIAGNOSIS.md",
+        "data/fixed_handoff.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B",
+        "checkpoint",
+        "base_diagnosis"
+      ]
+    },
+    "2026-10-08_0336_outer_shoe_scope_plan_v10": {
+      "title": "P10 complete outer shoe interface evidence plan",
+      "status": "released_readonly",
+      "version": "v10",
+      "source_runs": [
+        "2026-10-08_0305_carrier_checkpoint_base_probe_v28"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "P",
+        "planning",
+        "readonly"
+      ]
+    },
+    "2026-10-08_0336_outer_shoe_scope_probe_v29": {
+      "title": "B29 outer shoe complete topology probe",
+      "status": "fixed_readonly_scope_C_supported_P13_successor",
+      "version": "v29",
+      "source_runs": [
+        "2026-10-08_0336_outer_shoe_scope_plan_v10"
+      ],
+      "primary_outputs": [
+        "reports/DELIVERY.md",
+        "data/fixed_handoff.json",
+        "data/protected_upper_records.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B",
+        "readonly",
+        "interface"
+      ]
+    },
+    "2026-10-08_0336_c_carrier_outer_probe_review_v01": {
+      "title": "C independent carrier outer base diagnosis review",
+      "status": "diagnosis_and_exact_shoe_scope_supported_no_model_acceptance",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_0305_carrier_checkpoint_base_probe_v28"
+      ],
+      "primary_outputs": [
+        "reports/DIAGNOSTIC_REVIEW.md",
+        "reports/B29_SCOPE_REVIEW.md",
+        "data/audit.json",
+        "data/b29_audit.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "C",
+        "independent_review",
+        "readonly"
+      ]
+    },
+    "2026-10-08_0345_core_outer_scope_v14": {
+      "title": "A核心外圈与相邻支座底部局部适配范围",
+      "status": "complete",
+      "version": "v14",
+      "source_runs": [
+        "2026-10-08_0305_carrier_checkpoint_base_probe_v28",
+        "2026-10-08_0336_c_carrier_outer_probe_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/DECISION.md",
+        "data/inputs.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "A_design",
+        "core",
+        "scope_decision",
+        "P_handoff"
+      ]
+    },
+    "2026-10-08_0346_c_main_seat_v2_visual_review_v01": {
+      "title": "C main gun correction1 independent visual review",
+      "status": "visual_failed_no_geometry_signoff",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_0201_main_seat_repair_v24"
+      ],
+      "primary_outputs": [
+        "reports/VISUAL_REVIEW.md",
+        "data/packet_check.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "C",
+        "visual_review",
+        "readonly"
+      ]
+    },
+    "2026-10-08_0347_surface_object_mapping_v01": {
+      "title": "B surface exact physical and logical mapping proposal",
+      "status": "readonly_mapping_submitted",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_0259_shield_local_bridge_proposal_v27"
+      ],
+      "primary_outputs": [
+        "reports/MAPPING_DRAFT.md",
+        "data/mapping.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B",
+        "mapping",
+        "readonly"
+      ]
+    },
+    "2026-10-08_0353_main_gun_mount_direction_v15": {
+      "title": "A主炮低宽一体炮座下一有限方向",
+      "status": "complete",
+      "version": "v15",
+      "source_runs": [
+        "2026-10-08_0201_main_seat_repair_v24",
+        "2026-10-08_0346_c_main_seat_v2_visual_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/DESIGN_FEEDBACK.md",
+        "data/inputs.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "A_design",
+        "main_gun",
+        "P_handoff"
+      ]
+    },
+    "2026-10-08_0354_shield_final_correction_plan_v11": {
+      "title": "P11 final right shield correction contract",
+      "status": "final_attempt_failed_no_candidate_C_method_review",
+      "version": "v11",
+      "source_runs": [
+        "2026-10-08_0259_shield_local_bridge_proposal_v27",
+        "2026-10-08_0347_surface_object_mapping_v01",
+        "2026-10-08_0302_c_shield_partition_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/state.json",
+        "data/scene_manifest.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "P",
+        "planning",
+        "final_correction"
+      ]
+    },
+    "2026-10-08_0354_shield_final_correction_v30": {
+      "title": "B30 final bounded right shield correction",
+      "status": "failed_compiler_no_candidate_final_attempt_consumed",
+      "version": "v30",
+      "source_runs": [
+        "2026-10-08_0354_shield_final_correction_plan_v11"
+      ],
+      "primary_outputs": [
+        "reports/FAILURE_HANDOFF.md",
+        "data/fixed_handoff.json",
+        "data/state.json",
+        "logs/05_build_final.log"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B",
+        "surface",
+        "candidate"
+      ]
+    },
+    "2026-10-08_0357_main_mount_proposal_plan_v12": {
+      "title": "P12 main mount numeric redesign plan",
+      "status": "failed_numeric_layout_no_model_A_effect_review",
+      "version": "v12",
+      "source_runs": [
+        "2026-10-08_0353_main_gun_mount_direction_v15",
+        "2026-10-08_0346_c_main_seat_v2_visual_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "P",
+        "planning",
+        "main_gun"
+      ]
+    },
+    "2026-10-08_0357_main_mount_numeric_proposal_v31": {
+      "title": "P12主炮宽环纵向座唯一数值提案：脊线冲突与高台风险已量化",
+      "status": "failed_numeric_proposal_fixed_no_model",
+      "version": "v31",
+      "source_runs": [
+        "2026-10-08_0357_main_mount_proposal_plan_v12"
+      ],
+      "primary_outputs": [
+        "reports/PROPOSAL.md",
+        "reports/FIGURE_REVIEW.md",
+        "reports/CHECK_PLAN.md",
+        "data/fixed_handoff.json",
+        "renders/preview/side_comparison.png",
+        "renders/preview/front_comparison.png",
+        "renders/preview/low_aft_comparison.png"
+      ],
+      "tags": [
+        "mantis_lux",
+        "weapons",
+        "P12",
+        "numeric_proposal",
+        "not_accepted"
+      ]
+    },
+    "2026-10-08_0400_core_outer_repair_plan_v13": {
+      "title": "P13 bounded core outer cap and lower shoe repair contract",
+      "status": "C_technical_pass_A_local_effect_decision_pending",
+      "version": "v13",
+      "source_runs": [
+        "2026-10-08_0345_core_outer_scope_v14",
+        "2026-10-08_0336_c_carrier_outer_probe_review_v01",
+        "2026-10-08_0336_outer_shoe_scope_probe_v29"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "P",
+        "planning",
+        "core"
+      ]
+    },
+    "2026-10-08_0400_core_outer_local_repair_v32": {
+      "title": "B32 local core outer cap and lower shoe candidate",
+      "status": "A_C_bounded_local_blockout_accepted_not_whole_core",
+      "version": "v32",
+      "source_runs": [
+        "2026-10-08_0400_core_outer_repair_plan_v13"
+      ],
+      "primary_outputs": [
+        "reports/DELIVERY.md",
+        "reports/VISUAL_REVIEW.md",
+        "data/fixed_handoff.json",
+        "workfiles/outer_local_initial.blend"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B",
+        "core",
+        "candidate"
+      ]
+    },
+    "2026-10-08_0808_c_shield_compiler_failure_review_v01": {
+      "title": "C independent shield compiler failure method audit",
+      "status": "completed_failure_method_audit_no_candidate_or_repair_authorization",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_0354_shield_final_correction_v30",
+        "2026-10-08_0354_shield_final_correction_plan_v11"
+      ],
+      "primary_outputs": [
+        "reports/FAILURE_METHOD_REVIEW.md",
+        "data/audit.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "C",
+        "failure_review",
+        "readonly"
+      ]
+    },
+    "2026-10-08_1723_shield_domain_diagnosis_plan_v14": {
+      "title": "P14 finite shield domain trace and method proposal plan",
+      "status": "trace_attempt_failed_evidence_output_no_retry",
+      "version": "v14",
+      "source_runs": [
+        "2026-10-08_0354_shield_final_correction_v30",
+        "2026-10-08_0808_c_shield_compiler_failure_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "reports/A_DIRECTION_RECEIVED.md",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "P",
+        "readonly",
+        "diagnosis"
+      ]
+    },
+    "2026-10-08_1723_shield_domain_diagnosis_v33": {
+      "title": "B33 shield failed-node domain diagnosis",
+      "status": "frozen_instrumentation_failure_original_event_reproduced_no_trace",
+      "version": "v33",
+      "source_runs": [
+        "2026-10-08_1723_shield_domain_diagnosis_plan_v14"
+      ],
+      "primary_outputs": [
+        "reports/DIAGNOSTIC_FAILURE.md",
+        "data/fixed_handoff.json",
+        "logs/04_trace_failed_node.log"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B",
+        "surface",
+        "diagnosis"
+      ]
+    },
+    "2026-10-08_1723_main_mount_layout_limits_v16": {
+      "title": "A主炮下一低座布局高度与保护边界",
+      "status": "complete",
+      "version": "v16",
+      "source_runs": [
+        "2026-10-08_0357_main_mount_numeric_proposal_v31",
+        "2026-10-08_0353_main_gun_mount_direction_v15"
+      ],
+      "primary_outputs": [
+        "reports/DECISION.md",
+        "data/inputs.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "A_design",
+        "main_gun",
+        "layout_boundary",
+        "P_handoff"
+      ]
+    },
+    "2026-10-08_1722_c_core_outer_initial_review_v01": {
+      "title": "C independent actual core outer candidate review",
+      "status": "completed_C_technical_and_A_local_blockout_scope_accepted",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_0400_core_outer_local_repair_v32",
+        "2026-10-08_0400_core_outer_repair_plan_v13"
+      ],
+      "primary_outputs": [
+        "reports/INDEPENDENT_REVIEW.md",
+        "reports/VISUAL_REVIEW.md",
+        "data/structure_audit.json",
+        "data/contact_audit.json",
+        "data/pair_audit.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "C",
+        "core",
+        "candidate_review"
+      ]
+    },
+    "2026-10-08_1727_low_main_mount_plan_v15": {
+      "title": "P15 low main mount feasibility contract",
+      "status": "C_review_complete_A_bounded_moving_frame_decision_pending",
+      "version": "v15",
+      "source_runs": [
+        "2026-10-08_1723_main_mount_layout_limits_v16",
+        "2026-10-08_0357_main_mount_numeric_proposal_v31"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/state.json",
+        "data/inputs.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "P",
+        "weapons",
+        "planning"
+      ]
+    },
+    "2026-10-08_1727_low_main_mount_proposal_v34": {
+      "title": "P15主炮低侧唯一数值布局与3.632924m连续上托架外伸问题",
+      "status": "fixed_numeric_proposal_A_scope_C_review_pending",
+      "version": "v34",
+      "source_runs": [
+        "2026-10-08_1727_low_main_mount_plan_v15"
+      ],
+      "primary_outputs": [
+        "reports/HANDOFF.md",
+        "reports/PROPOSAL.md",
+        "reports/VISUAL_REVIEW.md",
+        "reports/CHECK_PLAN.md",
+        "data/fixed_handoff.json",
+        "renders/preview/side_comparison.png",
+        "renders/preview/front_comparison.png",
+        "renders/preview/low_aft_comparison.png"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B_WEAPONS",
+        "P15",
+        "numeric_proposal",
+        "design_scope_pending"
+      ]
+    },
+    "2026-10-08_1727_c_actionable_review_format_v17": {
+      "title": "C质量检查参考（按用户澄清撤回强制格式）",
+      "status": "complete",
+      "version": "v17",
+      "source_runs": [],
+      "primary_outputs": [
+        "reports/CHANGE_REPORT.md",
+        "data/edited_files.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "C_review_guidance",
+        "user_clarification"
+      ]
+    },
+    "2026-10-08_1733_trace_evidence_repair_plan_v16": {
+      "title": "P16 one frozen-trace evidence serialization repair",
+      "status": "completed_C_review_A_next_numeric_budget_pending",
+      "version": "v16",
+      "source_runs": [
+        "2026-10-08_1723_shield_domain_diagnosis_v33"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "reports/P_NEXT_BUDGET_REQUEST.md",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "P",
+        "diagnosis",
+        "instrumentation"
+      ]
+    },
+    "2026-10-08_1733_trace_evidence_repair_v35": {
+      "title": "B35 finite diagnostic evidence repair",
+      "status": "completed_frozen_trace_C_review_no_model",
+      "version": "v35",
+      "source_runs": [
+        "2026-10-08_1733_trace_evidence_repair_plan_v16"
+      ],
+      "primary_outputs": [
+        "reports/TRACE_FINDINGS.md",
+        "reports/METHOD_PROPOSAL.md",
+        "data/fixed_handoff.json",
+        "data/incident_trace.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B",
+        "diagnosis"
+      ]
+    },
+    "2026-10-08_1739_core_outer_stage_acceptance_v18": {
+      "title": "A接受核心外圈局部粗模修复效果",
+      "status": "complete",
+      "version": "v18",
+      "source_runs": [
+        "2026-10-08_0400_core_outer_local_repair_v32",
+        "2026-10-08_1722_c_core_outer_initial_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/DECISION.md",
+        "data/inputs.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "A_design",
+        "core",
+        "scoped_stage_acceptance"
+      ]
+    },
+    "2026-10-08_1741_core_checkpoint_sector06_plan_v17": {
+      "title": "P17 scoped core checkpoint and sector06 source diagnosis",
+      "status": "environment_blocked_actual_readonly_files_preserved",
+      "version": "v17",
+      "source_runs": [
+        "2026-10-08_1739_core_outer_stage_acceptance_v18",
+        "2026-10-08_0400_core_outer_local_repair_v32",
+        "2026-10-08_1722_c_core_outer_initial_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "P",
+        "core",
+        "checkpoint",
+        "diagnosis"
+      ]
+    },
+    "2026-10-08_1741_core_checkpoint_sector06_probe_v36": {
+      "title": "B36 scoped core05 checkpoint and read-only sector06 probe",
+      "status": "checkpoint_archived_sector06_diagnosis_interrupted_not_fixed",
+      "version": "v36",
+      "source_runs": [
+        "2026-10-08_1741_core_checkpoint_sector06_plan_v17"
+      ],
+      "primary_outputs": [
+        "models/checkpoints/core05_outer_context_stage_checkpoint.blend",
+        "reports/CHECKPOINT_SCOPE.md",
+        "data/checkpoint_copy.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B",
+        "core",
+        "checkpoint",
+        "diagnosis"
+      ]
+    },
+    "2026-10-08_1753_shield_numeric_method_gate_v19": {
+      "title": "A批准护盾一次无模型全域数值验证",
+      "status": "complete",
+      "version": "v19",
+      "source_runs": [
+        "2026-10-08_1746_c_shield_trace_review_v02"
+      ],
+      "primary_outputs": [
+        "reports/DECISION.md",
+        "data/inputs.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "A_scope",
+        "shield",
+        "numeric_only",
+        "finite_budget"
+      ]
+    },
+    "2026-10-08_1746_c_shield_trace_review_v02": {
+      "title": "C independent shield failed-event trace and method review",
+      "status": "completed_local_cause_verified_method_untested_A_budget_pending",
+      "version": "v02",
+      "source_runs": [
+        "2026-10-08_1733_trace_evidence_repair_v35"
+      ],
+      "primary_outputs": [
+        "reports/INDEPENDENT_REVIEW.md",
+        "data/state.json",
+        "data/packet_audit.json",
+        "data/trace_audit.json",
+        "data/instrumentation_audit.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "C",
+        "shield",
+        "numerical_diagnosis"
+      ]
+    },
+    "2026-10-08_1755_shield_full_domain_plan_v18": {
+      "title": "P18 one full-domain shield numeric feasibility task",
+      "status": "completed_failed_numeric_C_verified_A_direction_pending",
+      "version": "v18",
+      "source_runs": [
+        "2026-10-08_1753_shield_numeric_method_gate_v19",
+        "2026-10-08_1733_trace_evidence_repair_v35",
+        "2026-10-08_1746_c_shield_trace_review_v02"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "P",
+        "shield",
+        "numerical_feasibility"
+      ]
+    },
+    "2026-10-08_1755_shield_full_domain_numeric_v37": {
+      "title": "B37 single shield full-domain numeric proof",
+      "status": "failed_numeric_C_exact_failure_verified_no_model",
+      "version": "v37",
+      "source_runs": [
+        "2026-10-08_1755_shield_full_domain_plan_v18"
+      ],
+      "primary_outputs": [
+        "reports/FAILURE_HANDOFF.md",
+        "reports/REFERENCE_COUNT_CLARIFICATION.md",
+        "data/final_handoff.json",
+        "data/first_failure.json",
+        "data/watchdog_result.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B",
+        "shield",
+        "no_model"
+      ]
+    },
+    "2026-10-08_1806_c_low_mount_numeric_review_v01": {
+      "title": "C independent low main-mount numeric and design-boundary review",
+      "status": "completed_key_numeric_verified_full_SAT_internal_unverified_A_scope_pending",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_1727_low_main_mount_proposal_v34",
+        "2026-10-08_1727_low_main_mount_plan_v15"
+      ],
+      "primary_outputs": [
+        "reports/INDEPENDENT_REVIEW.md",
+        "data/packet_audit.json",
+        "data/geometry_audit.json",
+        "data/interface_audit.json",
+        "data/continuous_audit.json",
+        "data/stern_audit.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "C",
+        "main_mount",
+        "numeric_review"
+      ]
+    },
+    "2026-10-08_1819_main_frame_overhang_boundary_v20": {
+      "title": "A主炮上托架限定外伸与第二候选范围",
+      "status": "complete",
+      "version": "v20",
+      "source_runs": [
+        "2026-10-08_1727_low_main_mount_proposal_v34",
+        "2026-10-08_1806_c_low_mount_numeric_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/DECISION.md",
+        "data/inputs.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "A_design",
+        "main_gun",
+        "bounded_overhang",
+        "P_handoff"
+      ]
+    },
+    "2026-10-08_1821_main_mount_correction2_plan_v19": {
+      "title": "P19 bounded main-mount correction2 candidate contract",
+      "status": "released_preparation_no_model_execution",
+      "version": "v19",
+      "source_runs": [
+        "2026-10-08_1819_main_frame_overhang_boundary_v20",
+        "2026-10-08_1727_low_main_mount_proposal_v34",
+        "2026-10-08_1806_c_low_mount_numeric_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/state.json",
+        "data/module_manifest.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "P",
+        "main_mount",
+        "correction2"
+      ]
+    },
+    "2026-10-08_1821_main_mount_correction2_v38": {
+      "title": "B38 low main-mount correction2 candidate",
+      "status": "fixed_failed_candidate_motion_gate_C_diagnosis_pending",
+      "version": "v38",
+      "source_runs": [
+        "2026-10-08_1821_main_mount_correction2_plan_v19",
+        "2026-10-08_1727_low_main_mount_proposal_v34"
+      ],
+      "primary_outputs": [
+        "reports/FAILURE_HANDOFF.md",
+        "data/fixed_handoff.json",
+        "workfiles/main_mount_correction2.blend",
+        "data/motion_internal_actual_schema2.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B",
+        "main_mount",
+        "blockout"
+      ]
+    },
+    "2026-10-08_1822_c_shield_atomic_failure_review_v01": {
+      "title": "C independent exact shield atomic-cell failure review",
+      "status": "completed_exact_atomic_domain_failure_verified_no_retry",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_1755_shield_full_domain_numeric_v37",
+        "2026-10-08_1755_shield_full_domain_plan_v18"
+      ],
+      "primary_outputs": [
+        "reports/INDEPENDENT_FAILURE_REVIEW.md",
+        "data/packet_audit.json",
+        "data/atomic_cell_audit.json",
+        "data/execution_audit.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "C",
+        "shield",
+        "failure_diagnosis"
+      ]
+    },
+    "2026-10-08_1830_shield_representation_proposal_plan_v20": {
+      "title": "P20 shield source-authority and finite representation proposal plan",
+      "status": "released_method_spec_proposal_only",
+      "version": "v20",
+      "source_runs": [
+        "2026-10-08_1755_shield_full_domain_plan_v18",
+        "2026-10-08_1822_c_shield_atomic_failure_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "reports/A_DIRECTION_RECEIVED.md",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "P",
+        "shield",
+        "method_proposal"
+      ]
+    },
+    "2026-10-08_1830_shield_representation_proposal_v39": {
+      "title": "B39 shield representation method and rule-change proposal",
+      "status": "C_reviewed_requires_specification_completion_pending_A",
+      "version": "v39",
+      "source_runs": [
+        "2026-10-08_1830_shield_representation_proposal_plan_v20",
+        "2026-10-08_1755_shield_full_domain_numeric_v37"
+      ],
+      "primary_outputs": [
+        "data/fixed_handoff.json",
+        "reports/SOURCE_LINEAGE.md",
+        "reports/METHOD_PROPOSAL.md",
+        "reports/RULE_CHANGE_PROPOSAL.md",
+        "reports/VALIDATION_PLAN.md"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B",
+        "proposal_only"
+      ]
+    },
+    "2026-10-08_1832_c_mount_motion_certificate_correction_v01": {
+      "title": "C correction of four pitch-child omissions in prior main-mount motion review",
+      "status": "completed_erratum_full_motion_unverified_prior_reports_preserved",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_1806_c_low_mount_numeric_review_v01",
+        "2026-10-08_1727_low_main_mount_proposal_v34"
+      ],
+      "primary_outputs": [
+        "reports/ERRATUM.md",
+        "data/motion_coverage_audit.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "C",
+        "main_mount",
+        "erratum",
+        "motion_coverage"
+      ]
+    },
+    "2026-10-08_1843_c_shield_representation_method_review_v01": {
+      "title": "C independent readonly critique of shield source authority and finite representation proposal",
+      "status": "completed_specification_gaps_no_execution_release",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_1830_shield_representation_proposal_v39",
+        "2026-10-08_1830_shield_representation_proposal_plan_v20",
+        "2026-10-08_1822_c_shield_atomic_failure_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/INDEPENDENT_METHOD_REVIEW.md",
+        "data/packet_audit.json",
+        "data/static_lineage_audit.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "C",
+        "shield",
+        "method_review",
+        "proposal_only"
+      ]
+    },
+    "2026-10-08_1852_shield_contract_completion_plan_v21": {
+      "title": "P21 shield specification completion under A direction and C critique",
+      "status": "released_specification_only_no_execution",
+      "version": "v21",
+      "source_runs": [
+        "2026-10-08_1830_shield_representation_proposal_v39",
+        "2026-10-08_1843_c_shield_representation_method_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "reports/A_DIRECTION_RECEIVED.md",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "P",
+        "shield",
+        "contract_draft"
+      ]
+    },
+    "2026-10-08_1852_shield_contract_completion_v40": {
+      "title": "B40 complete shield representation contract draft",
+      "status": "fixed_C_conditionally_reviewed_A_decision_pending_no_execution",
+      "version": "v40",
+      "source_runs": [
+        "2026-10-08_1830_shield_representation_proposal_v39",
+        "2026-10-08_1852_shield_contract_completion_plan_v21"
+      ],
+      "primary_outputs": [
+        "data/fixed_handoff.json",
+        "reports/IMPLEMENTATION_CONTRACT_DRAFT.md",
+        "reports/EVIDENCE_SCHEMA_DRAFT.md",
+        "reports/C_RESPONSE.md",
+        "data/evidence_schema_draft.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B",
+        "shield",
+        "contract_draft"
+      ]
+    },
+    "2026-10-08_1913_c_shield_contract_testability_review_v01": {
+      "title": "C independent testability review of fixed shield implementation contract draft",
+      "status": "completed_conditional_testability_review_pending_A",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_1852_shield_contract_completion_v40",
+        "2026-10-08_1852_shield_contract_completion_plan_v21",
+        "2026-10-08_1843_c_shield_representation_method_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/INDEPENDENT_TESTABILITY_REVIEW.md",
+        "data/packet_audit.json",
+        "data/schema_link_audit.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "C",
+        "shield",
+        "contract_testability"
+      ]
+    },
+    "2026-10-08_1918_shield_finite_execution_decision_v21": {
+      "title": "A护盾有限表示规则及一次有界数值执行决定",
+      "status": "completed",
+      "version": "v21",
+      "source_runs": [
+        "2026-10-08_1852_shield_contract_completion_v40",
+        "2026-10-08_1913_c_shield_contract_testability_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/DECISION.md",
+        "data/inputs.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "mantis_lux",
+        "A_design_boundary",
+        "finite_numeric_execution"
+      ]
+    },
+    "2026-10-08_1921_shield_finite_execution_plan_v22": {
+      "title": "P22 A-approved one bounded shield finite numeric execution plan",
+      "status": "released_preparation_pending_registration",
+      "version": "v22",
+      "source_runs": [
+        "2026-10-08_1918_shield_finite_execution_decision_v21",
+        "2026-10-08_1852_shield_contract_completion_v40",
+        "2026-10-08_1913_c_shield_contract_testability_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/state.json",
+        "data/inputs.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "P",
+        "shield",
+        "finite_numeric"
+      ]
+    },
+    "2026-10-08_1921_shield_finite_execution_v41": {
+      "title": "B41 one bounded shield finite numeric implementation and evidence",
+      "status": "fixed_single_numeric_stopped_bridge_target_uncovered_pending_C",
+      "version": "v41",
+      "source_runs": [
+        "2026-10-08_1921_shield_finite_execution_plan_v22",
+        "2026-10-08_1852_shield_contract_completion_v40",
+        "2026-10-08_1918_shield_finite_execution_decision_v21"
+      ],
+      "primary_outputs": [
+        "reports/RESULT.md",
+        "data/final_handoff.json",
+        "data/first_failure.json",
+        "data/numeric_result.json",
+        "data/supervisor_result.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B",
+        "shield",
+        "finite_numeric"
+      ]
+    },
+    "2026-10-08_1928_c_mount_motion_actual_diagnosis_v01": {
+      "title": "C independent diagnosis of B38 actual motion comparison failure",
+      "status": "complete_diagnosis_B38_remains_failed",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_1821_main_mount_correction2_v38",
+        "2026-10-08_1821_main_mount_correction2_plan_v19"
+      ],
+      "primary_outputs": [
+        "reports/INDEPENDENT_MOTION_DIAGNOSIS.md",
+        "data/independent_motion_decomposition.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "C",
+        "motion_diagnosis",
+        "readonly",
+        "failed_candidate"
+      ]
+    },
+    "2026-10-08_1935_main_pose_validation_plan_v23": {
+      "title": "P23 same frozen main mount candidate readonly pose method plan",
+      "status": "released_method_preparation",
+      "version": "v23",
+      "source_runs": [
+        "2026-10-08_1821_main_mount_correction2_v38",
+        "2026-10-08_1928_c_mount_motion_actual_diagnosis_v01"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "readonly",
+        "motion_method",
+        "no_model"
+      ]
+    },
+    "2026-10-08_1935_main_pose_validation_v42": {
+      "title": "B weapons same B38 candidate readonly pose method validation",
+      "status": "fixed_readonly_pose_validation_pass_C_review_pending",
+      "version": "v42",
+      "source_runs": [
+        "2026-10-08_1821_main_mount_correction2_v38",
+        "2026-10-08_1928_c_mount_motion_actual_diagnosis_v01"
+      ],
+      "primary_outputs": [
+        "reports/HANDOFF.md",
+        "reports/METHOD.md",
+        "data/fixed_handoff.json",
+        "data/pose_result.json",
+        "data/pose_index.json",
+        "data/restoration.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "readonly",
+        "motion_method",
+        "no_model"
+      ]
+    },
+    "2026-10-08_1934_main_motion_correction3_scope_v22": {
+      "title": "A未派发主炮修模草稿撤回：先核只读姿态设置",
+      "status": "withdrawn_unissued_draft",
+      "version": "v22",
+      "source_runs": [
+        "2026-10-08_1928_c_mount_motion_actual_diagnosis_v01",
+        "2026-10-08_1821_main_mount_correction2_v38"
+      ],
+      "primary_outputs": [
+        "reports/WITHDRAWN.md",
+        "logs/01_verify_refs.log",
+        "data/state.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "mantis_lux",
+        "A_design_boundary",
+        "correction3"
+      ]
+    },
+    "2026-10-08_1937_main_readonly_pose_decision_v23": {
+      "title": "A主炮只读姿态设置复核：不消耗修模次数",
+      "status": "completed",
+      "version": "v23",
+      "source_runs": [
+        "2026-10-08_1928_c_mount_motion_actual_diagnosis_v01",
+        "2026-10-08_1935_main_pose_validation_plan_v23",
+        "2026-10-08_1934_main_motion_correction3_scope_v22"
+      ],
+      "primary_outputs": [
+        "reports/DECISION.md",
+        "data/inputs.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "mantis_lux",
+        "readonly_pose_validation",
+        "no_model_budget"
+      ]
+    },
+    "2026-10-08_1948_c_main_pose_independent_review_v01": {
+      "title": "C independent B42 pose method and protection review",
+      "status": "complete_pose_method_review_physical_geometry_unrun",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_1935_main_pose_validation_v42",
+        "2026-10-08_1935_main_pose_validation_plan_v23",
+        "2026-10-08_1821_main_mount_correction2_v38"
+      ],
+      "primary_outputs": [
+        "reports/INDEPENDENT_B42_POSE_REVIEW.md",
+        "data/independent_pose_results.json",
+        "data/independent_supplement_audit.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "C",
+        "pose_method",
+        "readonly",
+        "independent_review"
+      ]
+    },
+    "2026-10-08_2006_c_bridge_target_failure_review_v01": {
+      "title": "C independent B41 bridge target first-failure diagnosis",
+      "status": "complete_diagnosis_B41_stopped_unverified_later_stages",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_1921_shield_finite_execution_v41",
+        "2026-10-08_1921_shield_finite_execution_plan_v22",
+        "2026-10-08_0259_shield_local_bridge_proposal_v27"
+      ],
+      "primary_outputs": [
+        "reports/INDEPENDENT_BRIDGE_TARGET_DIAGNOSIS.md",
+        "data/independent_witness_geometry_v2.json",
+        "data/edge_coordinate_coherence.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "C",
+        "shield",
+        "bridge",
+        "numeric_failure",
+        "readonly"
+      ]
+    },
+    "2026-10-08_2011_main_physical_checks_plan_v24": {
+      "title": "P24 main remaining actual physical checks plan",
+      "status": "in_progress",
+      "version": "v24",
+      "source_runs": [
+        "2026-10-08_1935_main_pose_validation_v42",
+        "2026-10-08_1948_c_main_pose_independent_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/inputs.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "readonly",
+        "physical_checks"
+      ]
+    },
+    "2026-10-08_2011_main_physical_checks_v43": {
+      "title": "B weapons P24 actual source interface-area and sampled external front checks",
+      "status": "C_front3_scoped_pass_remaining_geometry_unknown",
+      "version": "v43",
+      "source_runs": [
+        "2026-10-08_1935_main_pose_validation_v42"
+      ],
+      "primary_outputs": [
+        "reports/HANDOFF.md",
+        "reports/SPEC_R2.md",
+        "data/fixed_handoff.json",
+        "data/exact_source_coverage.json",
+        "data/interfaces.json",
+        "data/external_samples.json",
+        "data/input_integrity_r2.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B_WEAPONS",
+        "P24",
+        "first3_subchecks",
+        "continuous_unknown",
+        "C_review_pending"
+      ]
+    },
+    "2026-10-08_2015_bridge_target_coherence_plan_v25": {
+      "title": "P25 bridge target coherence proposal plan",
+      "status": "in_progress",
+      "version": "v25",
+      "source_runs": [
+        "2026-10-08_2006_c_bridge_target_failure_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/inputs.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "shield",
+        "proposal_only"
+      ]
+    },
+    "2026-10-08_2015_bridge_target_coherence_proposal_v44": {
+      "title": "B44 bridge target coherence rule proposal",
+      "status": "fixed_rule_proposal_pending_C_A",
+      "version": "v44",
+      "source_runs": [
+        "2026-10-08_2006_c_bridge_target_failure_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/TARGET_COHERENCE_PROPOSAL.md",
+        "reports/CONSTRAINT_TRACEABILITY.md",
+        "reports/EVIDENCE_AND_PSEUDOCODE.md",
+        "data/fixed_handoff.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "shield",
+        "proposal_only"
+      ]
+    },
+    "2026-10-08_2029_c_main_front3_independent_review_v01": {
+      "title": "C independent B43 front-three physical review",
+      "status": "complete_front3_bounded_review_remaining_checks_unknown",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_2011_main_physical_checks_v43",
+        "2026-10-08_2011_main_physical_checks_plan_v24",
+        "2026-10-08_1935_main_pose_validation_v42"
+      ],
+      "primary_outputs": [
+        "reports/INDEPENDENT_FRONT3_REVIEW.md",
+        "data/source_audit.json",
+        "data/interface_audit.json",
+        "data/external_audit.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "C",
+        "main_mount",
+        "readonly",
+        "physical_check"
+      ]
+    },
+    "2026-10-08_2031_continuous_method_plan_v26": {
+      "title": "P26 continuous motion and internal geometry method preparation",
+      "status": "in_progress",
+      "version": "v26",
+      "source_runs": [
+        "2026-10-08_2011_main_physical_checks_v43"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/inputs.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "proposal_only",
+        "continuous_unknown"
+      ]
+    },
+    "2026-10-08_2030_continuous_method_v45": {
+      "title": "B weapons P26 actual continuous Euler and finite-contact proof method proposal",
+      "status": "fixed_method_proposal_actual_continuous_bound_unknown_P_C_review_pending",
+      "version": "v45",
+      "source_runs": [
+        "2026-10-08_2011_main_physical_checks_v43"
+      ],
+      "primary_outputs": [
+        "reports/HANDOFF_C2029_ADDENDUM.md",
+        "reports/METHOD_PROPOSAL.md",
+        "reports/ASSUMPTIONS_AND_EVIDENCE.md",
+        "data/evidence_index.json",
+        "data/fixed_handoff_v2.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B_WEAPONS",
+        "P26",
+        "method_only",
+        "continuous_unknown",
+        "model0"
+      ]
+    },
+    "2026-10-08_2041_c_bridge_rule_review_v01": {
+      "title": "C independent B44 full-bridge target-rule review",
+      "status": "complete_conditional_rule_review_production_unapproved",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_2015_bridge_target_coherence_proposal_v44",
+        "2026-10-08_2015_bridge_target_coherence_plan_v25",
+        "2026-10-08_2006_c_bridge_target_failure_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/INDEPENDENT_RULE_REVIEW.md",
+        "data/static_binding_audit.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "C",
+        "shield",
+        "bridge",
+        "proposal_review",
+        "readonly"
+      ]
+    },
+    "2026-10-08_2048_bridge_rule_precision_plan_v27": {
+      "title": "P27 bridge rule precision revision plan",
+      "status": "in_progress",
+      "version": "v27",
+      "source_runs": [
+        "2026-10-08_2041_c_bridge_rule_review_v01",
+        "2026-10-08_2015_bridge_target_coherence_proposal_v44"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/inputs.json",
+        "data/state.json",
+        "reports/C_FOUR_DEFINITION_REVIEW_TASK.md"
+      ],
+      "tags": [
+        "mantis_lux",
+        "shield",
+        "proposal_only",
+        "C_revision"
+      ]
+    },
+    "2026-10-08_2048_bridge_rule_precision_v46": {
+      "title": "B46 bridge rule precision revision proposal",
+      "status": "pending_review",
+      "version": "v46",
+      "source_runs": [
+        "2026-10-08_2041_c_bridge_rule_review_v01",
+        "2026-10-08_2015_bridge_target_coherence_proposal_v44"
+      ],
+      "primary_outputs": [
+        "data/fixed_handoff.json",
+        "reports/FULL_RULE_SPEC.md",
+        "reports/C_RESPONSE.md",
+        "reports/ROLE_AND_ERROR_LEDGER.md",
+        "data/evidence_schema.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "shield",
+        "proposal_only",
+        "C_revision"
+      ]
+    },
+    "2026-10-08_2048_bridge_common_representation_decision_v24": {
+      "title": "A批准全桥共同表示规则及一次有条件数值执行",
+      "status": "completed",
+      "version": "v24",
+      "source_runs": [
+        "2026-10-08_2015_bridge_target_coherence_proposal_v44",
+        "2026-10-08_2041_c_bridge_rule_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/DECISION.md",
+        "data/inputs.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "mantis_lux",
+        "bridge_representation",
+        "A_rule_decision"
+      ]
+    },
+    "2026-10-08_2050_c_continuous_method_review_v01": {
+      "title": "C independent B45 continuous and solid-method review",
+      "status": "complete_method_review_actual_continuous_and_volume_unknown",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_2030_continuous_method_v45",
+        "2026-10-08_2031_continuous_method_plan_v26",
+        "2026-10-08_2029_c_main_front3_independent_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/INDEPENDENT_METHOD_REVIEW.md",
+        "data/static_method_audit.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "C",
+        "main_mount",
+        "continuous_motion",
+        "method_review",
+        "readonly"
+      ]
+    },
+    "2026-10-08_2055_main_evidence_audit_plan_v28": {
+      "title": "P28 bounded main implementation evidence and neutral preflight plan",
+      "status": "in_progress",
+      "version": "v28",
+      "source_runs": [
+        "2026-10-08_2050_c_continuous_method_review_v01",
+        "2026-10-08_2030_continuous_method_v45"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/inputs.json",
+        "data/state.json",
+        "reports/C_E0_G0_MAPPING_REVIEW_TASK.md"
+      ],
+      "tags": [
+        "mantis_lux",
+        "readonly",
+        "implementation_evidence",
+        "neutral_preflight"
+      ]
+    },
+    "2026-10-08_2055_main_evidence_audit_v47": {
+      "title": "B weapons P28 neutral provenance capture and bounded four-entry source audit",
+      "status": "pending_review",
+      "version": "v47",
+      "source_runs": [
+        "2026-10-08_2030_continuous_method_v45"
+      ],
+      "primary_outputs": [
+        "reports/E0_REVIEW.md",
+        "data/e0_node_audit.json",
+        "data/state_e0_complete.json",
+        "data/fixed_handoff.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B_WEAPONS",
+        "P28",
+        "E0",
+        "G0_preparation_only",
+        "continuous_unknown",
+        "model0"
+      ]
+    },
+    "2026-10-08_2114_c_bridge_four_definitions_review_v01": {
+      "title": "C independent B46 four-definition bridge-rule review",
+      "status": "complete_definition_review",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_2048_bridge_rule_precision_v46",
+        "2026-10-08_2048_bridge_rule_precision_plan_v27",
+        "2026-10-08_2048_bridge_common_representation_decision_v24",
+        "2026-10-08_2041_c_bridge_rule_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/INDEPENDENT_FOUR_DEFINITION_REVIEW.md",
+        "data/static_definition_audit.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "C",
+        "shield",
+        "bridge",
+        "rule_review",
+        "readonly"
+      ]
+    },
+    "2026-10-08_2118_bridge_coherent_numeric_plan_v29": {
+      "title": "P29 coherent bridge one numeric implementation plan",
+      "status": "complete",
+      "version": "v29",
+      "source_runs": [
+        "2026-10-08_2048_bridge_rule_precision_v46",
+        "2026-10-08_2114_c_bridge_four_definitions_review_v01",
+        "2026-10-08_2048_bridge_common_representation_decision_v24"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/inputs.json",
+        "data/state.json",
+        "reports/P_C_TO_A_RESOURCE_STOP_HANDOFF.md",
+        "data/C_fixed_review.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "shield",
+        "numeric_only",
+        "P_plan"
+      ]
+    },
+    "2026-10-08_2118_bridge_coherent_numeric_v48": {
+      "title": "B48 coherent bridge finite numeric implementation",
+      "status": "resource_stopped",
+      "version": "v48",
+      "source_runs": [
+        "2026-10-08_2048_bridge_rule_precision_v46",
+        "2026-10-08_2114_c_bridge_four_definitions_review_v01",
+        "2026-10-08_2048_bridge_common_representation_decision_v24"
+      ],
+      "primary_outputs": [
+        "reports/RESULT_R2.md",
+        "data/final_handoff_r2.json",
+        "data/result_integrity_r2.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "shield",
+        "numeric_only",
+        "model0"
+      ]
+    },
+    "2026-10-08_2117_c_e0_g0_mapping_review_v01": {
+      "title": "C independent B47 E0 and G0 mapping review",
+      "status": "complete_static_review",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_2055_main_evidence_audit_v47",
+        "2026-10-08_2055_main_evidence_audit_plan_v28",
+        "2026-10-08_2050_c_continuous_method_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/INDEPENDENT_E0_G0_REVIEW.md",
+        "data/static_e0_g0_audit.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "C",
+        "weapon_mount",
+        "E0",
+        "G0",
+        "readonly"
+      ]
+    },
+    "2026-10-08_2122_main_neutral_preflight_plan_v30": {
+      "title": "P30 main neutral coordinate and topology preflight plan",
+      "status": "complete",
+      "version": "v30",
+      "source_runs": [
+        "2026-10-08_2117_c_e0_g0_mapping_review_v01",
+        "2026-10-08_2055_main_evidence_audit_v47",
+        "2026-10-08_1821_main_mount_correction2_v38"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/state.json",
+        "data/inputs.json",
+        "reports/C_NEUTRAL_PREFLIGHT_REVIEW_TASK.md"
+      ],
+      "tags": [
+        "mantis_lux",
+        "P",
+        "G0",
+        "numeric_only"
+      ]
+    },
+    "2026-10-08_2122_main_neutral_preflight_v49": {
+      "title": "B weapons P30 exact neutral representation and closed-component preflight",
+      "status": "complete",
+      "version": "v49",
+      "source_runs": [
+        "2026-10-08_2055_main_evidence_audit_v47",
+        "2026-10-08_1821_main_mount_correction2_v38"
+      ],
+      "primary_outputs": [
+        "reports/NEUTRAL_RESULT.md",
+        "data/state_final.json",
+        "data/supervisor_result.json",
+        "data/fixed_handoff.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B_WEAPONS",
+        "P30",
+        "neutral_preflight",
+        "model0",
+        "continuous_unknown"
+      ]
+    },
+    "2026-10-08_2124_main_visual_diagnostic_plan_v31": {
+      "title": "P31 frozen main candidate original-light diagnostic preview plan",
+      "status": "in_progress",
+      "version": "v31",
+      "source_runs": [
+        "2026-10-08_1821_main_mount_correction2_v38",
+        "2026-10-08_1819_main_frame_overhang_boundary_v20",
+        "2026-10-08_1727_low_main_mount_proposal_v34"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "reports/A_PREVIEW_DIRECTION.md",
+        "data/state.json",
+        "data/inputs.json",
+        "reports/C_VISUAL_DIAGNOSTIC_REVIEW_TASK.md",
+        "reports/P_VISUAL_OBSERVATIONS.md"
+      ],
+      "tags": [
+        "mantis_lux",
+        "P",
+        "diagnostic_preview",
+        "readonly"
+      ]
+    },
+    "2026-10-08_2124_main_visual_diagnostic_v50": {
+      "title": "B weapons P31 frozen B38 original-light three-view diagnostic",
+      "status": "pending_review",
+      "version": "v50",
+      "source_runs": [
+        "2026-10-08_1821_main_mount_correction2_v38"
+      ],
+      "primary_outputs": [
+        "reports/PREVIEW_INDEX.md",
+        "reports/VISUAL_REVIEW.md",
+        "renders/preview/main_side.png",
+        "renders/preview/low_aft.png",
+        "renders/preview/context.png",
+        "data/fixed_handoff.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "B_WEAPONS",
+        "P31",
+        "visual_diagnostic",
+        "model0",
+        "not_accepted"
+      ]
+    },
+    "2026-10-08_2136_c_main_visual_diagnostic_review_v01": {
+      "title": "C independent B50 three-view visual diagnostic review",
+      "status": "complete_independent_visual_diagnostic",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_2124_main_visual_diagnostic_v50",
+        "2026-10-08_2124_main_visual_diagnostic_plan_v31",
+        "2026-10-08_1821_main_mount_correction2_v38",
+        "2026-10-06_2324_design_proposal_v09"
+      ],
+      "primary_outputs": [
+        "reports/INDEPENDENT_VISUAL_REVIEW.md",
+        "data/static_preview_audit.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "C",
+        "main_mount",
+        "visual_diagnostic",
+        "readonly"
+      ]
+    },
+    "2026-10-08_2135_main_mount_visual_return_v25": {
+      "title": "A实看主炮三图：悬盘楔台视觉退回",
+      "status": "completed",
+      "version": "v25",
+      "source_runs": [
+        "2026-10-08_2124_main_visual_diagnostic_v50",
+        "2026-10-08_1819_main_frame_overhang_boundary_v20"
+      ],
+      "primary_outputs": [
+        "reports/DESIGN_FEEDBACK.md",
+        "data/inputs.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "mantis_lux",
+        "A_visual_review",
+        "support_visual_failed"
+      ]
+    },
+    "2026-10-08_2146_c_neutral_preflight_independent_review_v01": {
+      "title": "C independent B49 neutral geometry preflight review",
+      "status": "complete",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_2122_main_neutral_preflight_v49",
+        "2026-10-08_2122_main_neutral_preflight_plan_v30",
+        "2026-10-08_2117_c_e0_g0_mapping_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/INDEPENDENT_NEUTRAL_REVIEW.md"
+      ],
+      "tags": [
+        "mantis_lux",
+        "C",
+        "main_mount",
+        "neutral_preflight",
+        "geometry",
+        "readonly"
+      ]
+    },
+    "2026-10-08_2157_main_support_revision_plan_v32": {
+      "title": "P32 combined main support revision proposal plan",
+      "status": "complete",
+      "version": "v32",
+      "source_runs": [
+        "2026-10-08_2146_c_neutral_preflight_independent_review_v01",
+        "2026-10-08_2135_main_mount_visual_return_v25",
+        "2026-10-08_2136_c_main_visual_diagnostic_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/dispatch.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "main_mount",
+        "support",
+        "proposal_only"
+      ]
+    },
+    "2026-10-08_2157_main_support_revision_proposal_v51": {
+      "title": "B51 combined main support revision proposal",
+      "status": "design_rejected",
+      "version": "v51",
+      "source_runs": [
+        "2026-10-08_2146_c_neutral_preflight_independent_review_v01",
+        "2026-10-08_2135_main_mount_visual_return_v25",
+        "2026-10-08_2136_c_main_visual_diagnostic_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/PROPOSAL.md",
+        "reports/SPEC.md",
+        "reports/PLAN.md",
+        "reports/DIAGRAM_REVIEW.md",
+        "data/proposed_changes.json",
+        "data/state.json",
+        "renders/preview/side_plan.png",
+        "renders/preview/low_aft_plan.png"
+      ],
+      "tags": [
+        "mantis_lux",
+        "main_mount",
+        "support",
+        "proposal_only"
+      ]
+    },
+    "2026-10-08_2214_c_b51_support_proposal_review_v01": {
+      "title": "C independent static review of B51 support revision proposal",
+      "status": "complete",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_2157_main_support_revision_proposal_v51",
+        "2026-10-08_2157_main_support_revision_plan_v32",
+        "2026-10-08_2146_c_neutral_preflight_independent_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/B51_STATIC_REVIEW.md"
+      ],
+      "tags": [
+        "mantis_lux",
+        "C",
+        "main_mount",
+        "support_proposal",
+        "static_review",
+        "readonly"
+      ]
+    },
+    "2026-10-08_2221_c_b48_r2_resource_stop_review_v01": {
+      "title": "C independent read-only review of B48 R2 resource stop",
+      "status": "complete",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_2118_bridge_coherent_numeric_v48",
+        "2026-10-08_2118_bridge_coherent_numeric_plan_v29"
+      ],
+      "primary_outputs": [
+        "reports/B48_R2_RESOURCE_STOP_REVIEW.md"
+      ],
+      "tags": [
+        "mantis_lux",
+        "C",
+        "bridge_coherent",
+        "resource_stop",
+        "readonly"
+      ]
+    },
+    "2026-10-08_2221_b51_design_return_v26": {
+      "title": "A退回B51三角楔台方案并明确一体支承方向",
+      "status": "completed",
+      "version": "v26",
+      "source_runs": [
+        "2026-10-08_2157_main_support_revision_proposal_v51",
+        "2026-10-08_2214_c_b51_support_proposal_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/DECISION.md",
+        "data/inputs.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "mantis_lux",
+        "A_design_return",
+        "no_model_authorization"
+      ]
+    },
+    "2026-10-08_2223_integrated_support_revision_plan_v33": {
+      "title": "P33 low-shoulder integrated support revision plan",
+      "status": "complete",
+      "version": "v33",
+      "source_runs": [
+        "2026-10-08_2221_b51_design_return_v26",
+        "2026-10-08_2157_main_support_revision_proposal_v51",
+        "2026-10-08_2214_c_b51_support_proposal_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/dispatch.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "main_mount",
+        "support",
+        "proposal_only"
+      ]
+    },
+    "2026-10-08_2223_integrated_support_proposal_v52": {
+      "title": "B52 integrated support revision proposal",
+      "status": "direction_approved_numeric_gate_pending",
+      "version": "v52",
+      "source_runs": [
+        "2026-10-08_2221_b51_design_return_v26",
+        "2026-10-08_2157_main_support_revision_proposal_v51",
+        "2026-10-08_2214_c_b51_support_proposal_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/PROPOSAL.md",
+        "data/fixed_handoff.json",
+        "data/proposed_parameters.json",
+        "data/interface_targets.json",
+        "data/evidence_invalidation.json",
+        "renders/preview/side_integrated_plan.png",
+        "renders/preview/low_aft_integrated_plan.png"
+      ],
+      "tags": [
+        "mantis_lux",
+        "main_mount",
+        "support",
+        "proposal_only"
+      ]
+    },
+    "2026-10-08_2233_evidence_protocol_revision_plan_v34": {
+      "title": "P34 evidence representation and supervision proposal plan",
+      "status": "complete",
+      "version": "v34",
+      "source_runs": [
+        "2026-10-08_2118_bridge_coherent_numeric_v48",
+        "2026-10-08_2221_c_b48_r2_resource_stop_review_v01",
+        "2026-10-08_2118_bridge_coherent_numeric_plan_v29"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/dispatch.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "proposal_only",
+        "evidence_protocol",
+        "no_production"
+      ]
+    },
+    "2026-10-08_2233_evidence_protocol_proposal_v53": {
+      "title": "B53 evidence and supervision protocol proposal with isolated synthetic controls",
+      "status": "definition_revision_required",
+      "version": "v53",
+      "source_runs": [
+        "2026-10-08_2118_bridge_coherent_numeric_v48",
+        "2026-10-08_2233_evidence_protocol_revision_plan_v34"
+      ],
+      "primary_outputs": [
+        "reports/PROPOSAL.md",
+        "reports/SCHEMA.md",
+        "reports/BUDGET.md",
+        "reports/STATE_PROTOCOL.md",
+        "reports/VALIDATION.md",
+        "data/fixed_handoff.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "protocol_proposal",
+        "static",
+        "synthetic_only",
+        "no_production",
+        "pending_C"
+      ]
+    },
+    "2026-10-08_2244_c_b52_integrated_support_static_review_v01": {
+      "title": "C independent static review of B52 integrated low-shoulder support proposal",
+      "status": "complete",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_2223_integrated_support_proposal_v52",
+        "2026-10-08_2223_integrated_support_revision_plan_v33",
+        "2026-10-08_2214_c_b51_support_proposal_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/B52_STATIC_REVIEW.md",
+        "data/static_audit.json",
+        "data/definition_conditions.json",
+        "data/visual_receipt.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "C",
+        "main_mount",
+        "B52",
+        "P33",
+        "static_review",
+        "readonly"
+      ]
+    },
+    "2026-10-08_2251_c_b53_evidence_protocol_review_v01": {
+      "title": "C independent review of B53 evidence representation and supervisor protocol",
+      "status": "complete",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_2233_evidence_protocol_proposal_v53",
+        "2026-10-08_2233_evidence_protocol_revision_plan_v34",
+        "2026-10-08_2221_c_b48_r2_resource_stop_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/B53_PROTOCOL_REVIEW.md",
+        "data/static_audit.json",
+        "data/literal_counterexamples.json",
+        "data/assessment.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "C",
+        "B53",
+        "P34",
+        "evidence_protocol",
+        "static_review",
+        "readonly"
+      ]
+    },
+    "2026-10-08_2253_b52_direction_numeric_gate_v27": {
+      "title": "A认可B52低肩方向及一次源资格/面积数值核验",
+      "status": "completed",
+      "version": "v27",
+      "source_runs": [
+        "2026-10-08_2223_integrated_support_proposal_v52",
+        "2026-10-08_2244_c_b52_integrated_support_static_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/DECISION.md",
+        "data/inputs.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "mantis_lux",
+        "A_design_direction",
+        "numeric_gate_only"
+      ]
+    },
+    "2026-10-08_2255_support_target_freeze_plan_v35": {
+      "title": "P35 one full-source qualification and independent support target freeze",
+      "status": "in_progress",
+      "version": "v35",
+      "source_runs": [
+        "2026-10-08_2253_b52_direction_numeric_gate_v27",
+        "2026-10-08_2223_integrated_support_proposal_v52",
+        "2026-10-08_2244_c_b52_integrated_support_static_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/state.json",
+        "data/dispatch.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "main_support",
+        "numeric_only",
+        "model0"
+      ]
+    },
+    "2026-10-08_2255_support_target_freeze_v54": {
+      "title": "B54 bounded source qualification and support target numerical freeze",
+      "status": "in_progress",
+      "version": "v54",
+      "source_runs": [
+        "2026-10-08_2253_b52_direction_numeric_gate_v27",
+        "2026-10-08_2223_integrated_support_proposal_v52",
+        "2026-10-08_2244_c_b52_integrated_support_static_review_v01"
+      ],
+      "primary_outputs": [
+        "data/dispatch.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "main_support",
+        "numeric_only",
+        "model0"
+      ]
+    },
+    "2026-10-08_2301_protocol_definition_completion_plan_v36": {
+      "title": "P36 narrow protocol definition completion and technical review loop",
+      "status": "complete_scoped_C_review_returned_to_P37",
+      "version": "v36",
+      "source_runs": [
+        "2026-10-08_2233_evidence_protocol_proposal_v53",
+        "2026-10-08_2251_c_b53_evidence_protocol_review_v01",
+        "2026-10-08_2233_evidence_protocol_revision_plan_v34"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/dispatch.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "protocol_definitions",
+        "synthetic_only",
+        "no_production"
+      ]
+    },
+    "2026-10-08_2301_protocol_definition_completion_v55": {
+      "title": "B55 EP1 definition completion: independent scopes, 66-table references and legacy value equivalence",
+      "status": "pending_review",
+      "version": "v55",
+      "source_runs": [
+        "2026-10-08_2233_evidence_protocol_proposal_v53",
+        "2026-10-08_2301_protocol_definition_completion_plan_v36"
+      ],
+      "primary_outputs": [
+        "reports/PROPOSAL.md",
+        "reports/SCOPES_AND_COMPLETENESS.md",
+        "reports/REFERENCES.md",
+        "reports/EQUIVALENCE_AND_HASH.md",
+        "reports/STREAM_AND_MARKER.md",
+        "data/reference_map_66.json",
+        "data/fixed_handoff.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "protocol_definition",
+        "static",
+        "synthetic_only",
+        "no_production",
+        "pending_C"
+      ]
+    },
+    "2026-10-08_2326_c_b55_definition_review_v01": {
+      "title": "C independent EP1.1 definition closure review of B55",
+      "status": "complete",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-08_2301_protocol_definition_completion_v55",
+        "2026-10-08_2301_protocol_definition_completion_plan_v36",
+        "2026-10-08_2251_c_b53_evidence_protocol_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/B55_DEFINITION_REVIEW.md",
+        "data/static_audit.json",
+        "data/literal_audit.json",
+        "data/assessment.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "C",
+        "B55",
+        "P36",
+        "evidence_protocol",
+        "definition_review",
+        "readonly"
+      ]
+    },
+    "2026-10-08_2339_event_recipe_completion_plan_v37": {
+      "title": "P37 non-tree event recipe definition completion",
+      "status": "in_progress",
+      "version": "v37",
+      "source_runs": [
+        "2026-10-08_2301_protocol_definition_completion_plan_v36",
+        "2026-10-08_2326_c_b55_definition_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/dispatch.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "protocol",
+        "definition_only",
+        "no_production"
+      ]
+    },
+    "2026-10-08_2339_event_recipe_completion_v56": {
+      "title": "B56 event recipe and origin definition completion",
+      "status": "in_progress",
+      "version": "v56",
+      "source_runs": [
+        "2026-10-08_2301_protocol_definition_completion_plan_v36",
+        "2026-10-08_2326_c_b55_definition_review_v01"
+      ],
+      "primary_outputs": [
+        "data/dispatch.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "protocol",
+        "definition_only",
+        "no_production"
+      ]
+    },
+    "2026-10-09_0023_d_role_guardrails_v01": {
+      "title": "A/P/B/C/D与模块硬规则、D自约束及节点报告",
+      "status": "completed",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-07_2339_planner_parallel_v07",
+        "2026-10-08_2221_c_b48_r2_resource_stop_review_v01",
+        "2026-10-08_2135_main_mount_visual_return_v25"
+      ],
+      "primary_outputs": [
+        "reports/DELIVERY.md",
+        "reports/RULES_SNAPSHOT.md",
+        "data/state.json",
+        "data/automation_receipt.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "D_role",
+        "hard_rules",
+        "node_reporting",
+        "production_paused"
+      ]
+    },
+    "2026-10-09_0031_professional_workflow_review_v01": {
+      "title": "专业制作流程与本项目A/P/B/C/D流程对照调研",
+      "status": "completed",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-09_0023_d_role_guardrails_v01",
+        "2026-10-08_2221_c_b48_r2_resource_stop_review_v01",
+        "2026-10-08_2135_main_mount_visual_return_v25"
+      ],
+      "primary_outputs": [
+        "reports/专业建模流程对照报告.md",
+        "data/sources.json",
+        "data/local_inputs.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "workflow_research",
+        "professional_comparison",
+        "primary_sources",
+        "D_role",
+        "no_production"
+      ]
+    },
+    "2026-10-09_0044_professional_workflow_revision_v01": {
+      "title": "专业调研落实：短循环建模、阶段发布与制作研究预算",
+      "status": "completed",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-09_0031_professional_workflow_review_v01",
+        "2026-10-09_0023_d_role_guardrails_v01"
+      ],
+      "primary_outputs": [
+        "reports/DELIVERY.md",
+        "reports/workflow_changes.diff",
+        "data/inputs.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "professional_practice",
+        "short_feedback_loop",
+        "production_paused"
+      ]
+    },
+    "2026-10-09_0053_bounded_workflow_trial_v01": {
+      "title": "新建模流程一次有界阶段试运行",
+      "status": "completed",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-09_0044_professional_workflow_revision_v01"
+      ],
+      "primary_outputs": [
+        "reports/TRIAL_BOUNDARY.md",
+        "data/user_authorization.json",
+        "data/state.json",
+        "reports/EVALUATION.md",
+        "data/evaluation_record_checks.json",
+        "data/P_receipt.json"
+      ],
+      "tags": [
+        "bounded_trial",
+        "workflow_evaluation",
+        "stage_stop"
+      ]
+    },
+    "2026-10-09_0053_carrier06_bounded_trial_plan_v38": {
+      "title": "P38 one-module carrier06 bounded workflow trial",
+      "status": "completed_bounded_trial_stage_failed_user_paused",
+      "version": "v38",
+      "source_runs": [
+        "2026-10-09_0053_bounded_workflow_trial_v01",
+        "2026-10-08_1741_core_checkpoint_sector06_probe_v36"
+      ],
+      "primary_outputs": [
+        "reports/TRIAL_RESULT.md",
+        "reports/A_STAGE_CONCLUSION.md",
+        "data/state.json",
+        "data/timing.json",
+        "data/fixed_evidence.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "bounded_trial",
+        "carrier06"
+      ]
+    },
+    "2026-10-09_0100_carrier06_design_alignment_v28": {
+      "title": "A carrier06 bounded trial design alignment",
+      "version": "v28",
+      "status": "design_aligned_pending_first_image",
+      "source_runs": [
+        "2026-10-09_0053_carrier06_bounded_trial_plan_v38"
+      ],
+      "primary_outputs": [
+        "reports/DESIGN_BRIEF.md",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "carrier06",
+        "bounded_trial"
+      ]
+    },
+    "2026-10-09_0053_carrier06_trial_v57": {
+      "title": "B57 carrier06 isolated repair trial",
+      "version": "v57",
+      "status": "stopped_failed_C_structure_initial1_correction1_exhausted",
+      "source_runs": [
+        "2026-10-09_0053_carrier06_bounded_trial_plan_v38"
+      ],
+      "primary_outputs": [
+        "reports/DELIVERY.md",
+        "data/state.json",
+        "workfiles/carrier06_correction1.blend",
+        "renders/preview/full_core.png"
+      ],
+      "tags": [
+        "mantis_lux",
+        "carrier06",
+        "bounded_trial"
+      ]
+    },
+    "2026-10-09_0053_carrier06_context_trial_v58": {
+      "title": "B58 carrier06 diagnostic context — stopped, source candidate failed C",
+      "version": "v58",
+      "status": "stopped_unaccepted_context_reopen_not_run",
+      "source_runs": [
+        "2026-10-09_0053_carrier06_trial_v57",
+        "2026-10-08_1741_core_checkpoint_sector06_probe_v36"
+      ],
+      "primary_outputs": [
+        "reports/DELIVERY.md",
+        "data/fixed_handoff.json",
+        "workfiles/carrier06_context_diagnostic.blend"
+      ],
+      "tags": [
+        "mantis_lux",
+        "carrier06",
+        "diagnostic_context",
+        "stopped",
+        "not_accepted"
+      ]
+    },
+    "2026-10-09_0100_c_carrier06_trial_review_v01": {
+      "title": "C independent carrier06 bounded-trial review",
+      "status": "complete_review_stage_failed",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-09_0053_carrier06_bounded_trial_plan_v38",
+        "2026-10-09_0100_carrier06_design_alignment_v28",
+        "2026-10-08_1741_core_checkpoint_sector06_probe_v36"
+      ],
+      "primary_outputs": [
+        "reports/INDEPENDENT_REVIEW.md",
+        "data/reopen_checks.json",
+        "data/structure_audit.json",
+        "data/contact_audit.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "carrier06",
+        "C",
+        "P38",
+        "bounded_trial",
+        "readonly"
+      ]
+    },
+    "2026-10-09_0116_carrier06_early_visual_v29": {
+      "title": "A carrier06 early original-light visual review",
+      "status": "early_visual_review_complete_stage_pending",
+      "version": "v29",
+      "source_runs": [
+        "2026-10-09_0053_carrier06_bounded_trial_plan_v38",
+        "2026-10-09_0053_carrier06_trial_v57"
+      ],
+      "primary_outputs": [
+        "reports/EARLY_VISUAL.md",
+        "data/state.json"
+      ],
+      "tags": [
+        "mantis_lux",
+        "A",
+        "carrier06",
+        "bounded_trial"
+      ]
+    },
+    "2026-10-09_1933_fresh_review_chat_plan_v01": {
+      "title": "独立检查与聊天轮换双份计划（详细Prompt＋大白话，网站最后）",
+      "status": "completed_plan_documents_not_implemented",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-09_0044_professional_workflow_revision_v01",
+        "2026-10-09_0053_bounded_workflow_trial_v01"
+      ],
+      "primary_outputs": [
+        "reports/给你看的简明计划.md",
+        "reports/给AI的执行Prompt与详细计划.md",
+        "data/state.json"
+      ],
+      "tags": [
+        "knowledge",
+        "blender_workflow",
+        "proposal_only",
+        "fresh_review_chats",
+        "chat_handoff",
+        "website_deferred"
+      ]
+    },
+    "2026-10-09_1945_github_initial_upload_v01": {
+      "title": "Red Horizon 3D GitHub initial public repository upload",
+      "status": "publication_prepared",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-07_2215_arc_handling_v06",
+        "2026-09-15_1546_arc_dogfight_v03",
+        "2026-09-09_1539_texture_tiling_fix_v11"
+      ],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "data/upload_audit.json",
+        "data/source_baseline.json"
+      ],
+      "tags": [
+        "github",
+        "publication",
+        "repository",
+        "maintenance"
+      ]
+    },
+    "2026-10-09_1943_ai_automation_research_v01": {
+      "title": "AI automation research (working snapshot discovered during repository inventory)",
+      "status": "in_progress_unverified_snapshot",
+      "version": "v01",
+      "source_runs": [],
+      "primary_outputs": [
+        "data/input_manifest.json",
+        "data/sources.json"
+      ],
+      "tags": [
+        "research",
+        "workflow",
+        "working_snapshot"
+      ]
+    }
+  }
+}

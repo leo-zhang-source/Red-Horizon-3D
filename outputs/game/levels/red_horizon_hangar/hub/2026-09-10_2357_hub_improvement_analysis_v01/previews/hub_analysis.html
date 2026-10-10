@@ -1,0 +1,847 @@
+<title>ARES-07 机库枢纽评估</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&display=swap">
+<style>
+:root{
+  color-scheme:light;
+  --ground:#E7E8E3; --panel:#F3F3EF; --panel-2:#ECEDE8;
+  --ink:#1B1F23; --ink-2:#454B50; --muted:#6B7176; --rule:#C9CBC4; --rule-soft:#DADBD5;
+  --ochre:#D29B21; --ochre-ink:#7A5400; --oxide:#B4452C; --cyan:#1B7C85;
+  --series-main:#3F7FB5; --series-shadow:#B4452C; --series-rest:#A9AEB1; --series-hi:#454B50; --on-shadow:#FFFFFF;
+  --grid:#DCDDD6; --axis:#B0B3AB;
+  --tip-bg:#1B1F23; --tip-ink:#F3F3EF;
+  --f-sans:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  --f-mono:"Martian Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --f-stencil:"Big Shoulders Stencil Display","Saira Stencil One","Arial Narrow",sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --ground:#121518; --panel:#1A1E22; --panel-2:#20252A;
+    --ink:#E8EBE7; --ink-2:#B8BEC2; --muted:#8A9196; --rule:#30373C; --rule-soft:#262C31;
+    --ochre:#E3B040; --ochre-ink:#EBC262; --oxide:#E36B45; --cyan:#56C2CB;
+    --series-main:#4A8BC6; --series-shadow:#E36B45; --series-rest:#4F585E; --series-hi:#C9CFD2; --on-shadow:#121518;
+    --grid:#262C31; --axis:#3B4349;
+    --tip-bg:#E8EBE7; --tip-ink:#121518;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --ground:#121518; --panel:#1A1E22; --panel-2:#20252A;
+  --ink:#E8EBE7; --ink-2:#B8BEC2; --muted:#8A9196; --rule:#30373C; --rule-soft:#262C31;
+  --ochre:#E3B040; --ochre-ink:#EBC262; --oxide:#E36B45; --cyan:#56C2CB;
+  --series-main:#4A8BC6; --series-shadow:#E36B45; --series-rest:#4F585E; --series-hi:#C9CFD2; --on-shadow:#121518;
+  --grid:#262C31; --axis:#3B4349;
+  --tip-bg:#E8EBE7; --tip-ink:#121518;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--f-sans);font-size:16px;line-height:1.75}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ochre);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:40px 32px 88px}
+@media (max-width:720px){.wrap{padding:24px 18px 64px}}
+
+/* masthead */
+.meta{display:flex;flex-wrap:wrap;gap:4px 18px;margin:0 0 18px;font-family:var(--f-mono);font-size:11.5px;letter-spacing:.06em;color:var(--muted)}
+.meta span:first-child{color:var(--ink);font-weight:600}
+h1{margin:0;font-weight:900;font-size:clamp(30px,4.4vw,46px);line-height:1.15;letter-spacing:.01em;text-wrap:balance}
+h1 .code{font-family:var(--f-stencil);font-weight:800;font-size:1.2em;letter-spacing:.03em;margin-right:.26em;vertical-align:-.03em}
+.lede{max-width:44em;margin:16px 0 0;font-size:17px;color:var(--ink-2)}
+.hazard{height:8px;margin-top:28px;background:repeating-linear-gradient(135deg,var(--ochre) 0 12px,#1B1F23 12px 24px)}
+.toc{display:flex;flex-wrap:wrap;gap:6px 16px;margin:16px 0 0;padding:0;list-style:none;font-size:13px}
+.toc a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--rule)}
+.toc a:hover{color:var(--ink);border-color:var(--ochre)}
+
+section{margin-top:68px}
+h2{font-size:26px;font-weight:800;line-height:1.3;margin:0 0 8px;text-wrap:balance}
+.thesis{margin:0 0 22px;font-size:17px;font-weight:500;max-width:44em}
+p{max-width:44em}
+code{font-family:var(--f-mono);font-size:.8em;background:var(--panel-2);padding:.08em .35em;border-radius:2px;overflow-wrap:anywhere}
+
+/* findings board */
+.board{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.board li{display:grid;grid-template-columns:13rem 1fr;gap:6px 28px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.board .fig{font-weight:800;font-size:34px;line-height:1.1;letter-spacing:-.01em}
+.board .fig small{display:block;margin-top:6px;font-size:12.5px;font-weight:500;color:var(--muted);letter-spacing:0;line-height:1.5}
+.board h3{margin:0 0 4px;font-size:17px;font-weight:700;line-height:1.5}
+.board p{margin:0;color:var(--ink-2)}
+.chip{display:inline-block;margin-left:8px;padding:0 6px;border:1px solid var(--ochre);color:var(--ochre-ink);font-size:11.5px;font-weight:500;line-height:1.6;border-radius:2px;vertical-align:2px;white-space:nowrap}
+@media (max-width:720px){.board li{grid-template-columns:1fr}}
+
+/* figures */
+figure{margin:0}
+figcaption{margin-top:10px;font-size:13.5px;line-height:1.65;color:var(--muted);max-width:62em}
+.plan-scroll{overflow-x:auto}
+.plan-frame{position:relative;min-width:760px;background:#2B2622;border-radius:3px;overflow:hidden}
+.plan-frame img{display:block;width:100%;height:auto}
+.plan-frame svg{position:absolute;inset:0;width:100%;height:100%}
+
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:22px 18px}
+@media (max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.gallery{grid-template-columns:1fr}}
+.gallery img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:2px;background:var(--panel-2)}
+.gallery figcaption{margin-top:8px;color:var(--ink-2)}
+.gallery figcaption b{display:block;color:var(--ink);font-weight:700;font-size:14px}
+.vid{font-family:var(--f-mono);font-size:11px;font-weight:400;color:var(--muted);margin-right:6px;letter-spacing:.04em}
+
+/* tables */
+.tbl-wrap{overflow-x:auto;margin-top:18px}
+table{border-collapse:collapse;font-size:14px;width:100%;min-width:560px}
+th,td{padding:7px 14px 7px 0;border-bottom:1px solid var(--rule-soft);text-align:left;vertical-align:top}
+th{font-weight:600;color:var(--muted);font-size:12.5px;line-height:1.5}
+.num{text-align:right;font-family:var(--f-mono);font-size:12.5px;font-variant-numeric:tabular-nums;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+
+/* lenses */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px 44px}
+@media (max-width:820px){.cols{grid-template-columns:1fr}}
+.col h3{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--muted)}
+.col h3::before{content:"";width:8px;height:8px;background:var(--rule)}
+.col.do h3::before{background:var(--ochre)}
+.col ul,.col ol{margin:0;padding-left:1.15em}
+.col li{margin:0 0 10px;color:var(--ink-2)}
+.col li b{color:var(--ink);font-weight:700}
+.flow{display:block;width:100%;height:auto;color:var(--ink-2);margin:4px 0 26px}
+.flow .node{fill:var(--panel);stroke:var(--rule);stroke-width:1.5}
+.flow .node.hub{stroke:var(--ochre);stroke-width:2}
+.flow .node.gpt{stroke:var(--cyan);stroke-width:2}
+.flow text{font-family:var(--f-sans)}
+.flow .lbl{fill:var(--ink);font-size:15px;font-weight:700}
+.flow .sub{fill:var(--muted);font-size:12px}
+.flow .edge{stroke:var(--ink-2);stroke-width:1.5;fill:none}
+.flow .br-hub{stroke:var(--ochre);stroke-width:2;fill:none}
+.flow .br-gpt{stroke:var(--cyan);stroke-width:2;fill:none}
+.flow .t-hub{fill:var(--ochre-ink);font-size:12.5px;font-weight:700}
+.flow .t-gpt{fill:var(--cyan);font-size:12.5px;font-weight:700}
+.flow .t-back{fill:var(--muted);font-size:12.5px}
+.scroll-x{overflow-x:auto}
+.scroll-x .flow{min-width:720px}
+
+/* charts */
+.chart{margin:10px 0 0;padding:20px 22px 16px;background:var(--panel);border-radius:3px}
+.chart + .chart{margin-top:22px}
+.chart-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px;margin-bottom:12px}
+.chart-title{margin:0;font-size:15px;font-weight:700}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--ink-2)}
+.key{display:inline-flex;align-items:center;gap:7px}
+.sw{width:12px;height:12px;border-radius:2px;display:inline-block}
+.sw-main{background:var(--series-main)}
+.sw-shadow{background:var(--series-shadow)}
+.seg-ctl{display:inline-flex;border:1px solid var(--rule);border-radius:3px;overflow:hidden}
+.seg-ctl button{font:inherit;font-size:13px;line-height:1.5;padding:5px 12px;background:transparent;color:var(--ink-2);border:0;cursor:pointer}
+.seg-ctl button + button{border-left:1px solid var(--rule)}
+.seg-ctl button[aria-pressed="true"]{background:var(--ink);color:var(--panel)}
+.bars{--lw:11.5rem}
+.zone-bars{--lw:13.5rem}
+@media (max-width:640px){.bars{--lw:7.2rem}.zone-bars{--lw:8.5rem}}
+.bar-row{display:grid;grid-template-columns:var(--lw) 1fr;align-items:center;height:38px}
+.bar-label{font-size:13.5px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:12px}
+.bar-track{position:relative;height:100%;display:flex;align-items:center;background-image:linear-gradient(to right,var(--grid) 1px,transparent 1px);background-size:25% 100%;box-shadow:inset 1px 0 0 var(--axis)}
+.seg{display:block;height:20px;flex:none;transition:width .35s ease}
+.seg-main{background:var(--series-main)}
+.seg-shadow{margin-left:2px;background:var(--series-shadow);border-radius:0 4px 4px 0;position:relative}
+.seg-one{background:var(--series-rest);border-radius:0 4px 4px 0}
+.seg-one.hi{background:var(--series-hi)}
+.seg-in{position:absolute;right:8px;top:50%;transform:translateY(-50%);font-family:var(--f-mono);font-size:11px;color:var(--on-shadow);white-space:nowrap}
+.tipval{margin-left:8px;font-family:var(--f-mono);font-size:12px;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.tipval em{font-style:normal;color:var(--muted);margin-left:6px;font-family:var(--f-sans);font-size:12px}
+.axis{display:grid;grid-template-columns:var(--lw) 1fr;margin-top:4px;font-family:var(--f-mono);font-size:11px;color:var(--muted)}
+.axis .ticks{position:relative;height:16px}
+.axis .ticks span{position:absolute;top:0;transform:translateX(-50%)}
+.axis .ticks span:first-child{transform:none}
+.axis .ticks span:last-child{transform:translateX(-100%)}
+details{margin-top:12px;font-size:14px}
+summary{cursor:pointer;color:var(--ink-2);font-size:13px}
+.tip{position:fixed;z-index:10;max-width:280px;padding:7px 10px;background:var(--tip-bg);color:var(--tip-ink);font-size:12.5px;line-height:1.55;border-radius:3px;pointer-events:none;white-space:pre-line}
+@media (prefers-reduced-motion:reduce){.seg{transition:none}}
+@media (max-width:640px){.tipval em{display:none}}
+
+/* station table, roadmap, decisions */
+.roadmap{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 28px;border-top:1px solid var(--rule);padding-top:20px}
+@media (max-width:860px){.roadmap{grid-template-columns:1fr}}
+.phase-code{font-family:var(--f-stencil);font-weight:800;font-size:34px;line-height:1;letter-spacing:.04em}
+.p0 .phase-code{color:var(--ochre-ink)}
+.phase h3{margin:8px 0 2px;font-size:17px}
+.phase .note{margin:0 0 10px;font-size:13px;color:var(--muted)}
+.phase ol{margin:0;padding-left:1.4em}
+.phase li{margin:0 0 9px;color:var(--ink-2);font-size:15px}
+.phase li b{color:var(--ink)}
+.decide{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.decide > li{padding:16px 0;border-bottom:1px solid var(--rule)}
+.decide h3{margin:0 0 6px;font-size:16px}
+.decide ul{margin:0;padding-left:1.15em;color:var(--ink-2)}
+.decide li li{margin:2px 0}
+.rec{display:inline-block;margin-right:6px;padding:0 5px;background:var(--ochre);color:#1B1F23;font-size:11.5px;font-weight:700;border-radius:2px;vertical-align:1px}
+.evidence{columns:2 22rem;column-gap:36px;margin:0;padding:0;list-style:none;font-size:13px;color:var(--ink-2)}
+.evidence li{break-inside:avoid;margin:0 0 10px}
+.evidence code{font-size:.85em}
+footer{margin-top:72px;padding-top:16px;border-top:1px solid var(--rule);font-family:var(--f-mono);font-size:11.5px;color:var(--muted);letter-spacing:.04em}
+</style>
+
+<div class="wrap">
+<header>
+  <p class="meta"><span>RED HORIZON 3D</span><span>机库 · 主场景评估</span><span>批次 2026-09-10_2357 · v01</span><span>2026-09-11</span></p>
+  <h1><span class="code">ARES-07</span>机库枢纽评估</h1>
+  <p class="lede">GPT 在做起飞的同时，这份评估回答一个问题：现在的 v11 机库要成为反复回来的主场景——控制室电脑选关、工具桌升级，以此类推——还差什么，先做什么。依据是当前 F5 场景的 14 张引擎截图、6 个机位的渲染计数、场景文件的静态统计，以及历次批次报告。没有改动 <code>godot_project</code>。</p>
+  <div class="hazard" aria-hidden="true"></div>
+  <ul class="toc">
+    <li><a href="#findings">五条判断</a></li>
+    <li><a href="#plan">平面与动线</a></li>
+    <li><a href="#views">九个机位</a></li>
+    <li><a href="#loop">出击循环</a></li>
+    <li><a href="#ux">交互与界面</a></li>
+    <li><a href="#look">画面与声音</a></li>
+    <li><a href="#story">叙事与进度</a></li>
+    <li><a href="#perf">性能实测</a></li>
+    <li><a href="#eng">工程结构</a></li>
+    <li><a href="#gpt">与起飞衔接</a></li>
+    <li><a href="#stations">物件 → 站点</a></li>
+    <li><a href="#roadmap">路线图</a></li>
+    <li><a href="#decide">需要你决定</a></li>
+  </ul>
+</header>
+
+<section id="findings" aria-labelledby="h-findings">
+  <h2 id="h-findings">五条判断</h2>
+  <ol class="board">
+    <li>
+      <div class="fig">0<small>音频文件 · 存档 · 暂停菜单</small></div>
+      <div><h3>骨架够用，缺的是“枢纽层”<span class="chip">功能</span></h3>
+      <p>地标清楚（ARES / 07、OPS / 07、07 // DEPLOYMENT、SERVICE 07），有地面、1.65 m 平台、5.2 m 走廊三层高度，飞机居中，出击方向明确。缺的是站点交互框架、存档与进度、场景切换、菜单和声音。先搭框架，再做具体站点。</p></div>
+    </li>
+    <li>
+      <div class="fig">61 m<small>控制室电脑 → 登机位 · 步行 18 s</small></div>
+      <div><h3>选关的控制室离出击点太远<span class="chip">动线</span></h3>
+      <p>工具桌离登机位约 4 m，控制室却在 5.2 m 高的角落。每次出击都专门跑一趟，来回约 36 s。建议返航后让玩家从控制室出发，走一条单向路线，途经所有准备站点再登机。</p></div>
+    </li>
+    <li>
+      <div class="fig">76–91%<small>每帧绘制调用花在阴影 pass</small></div>
+      <div><h3>性能的大头是阴影，不是贴图<span class="chip">性能</span></h3>
+      <p>2,546 个网格全部投射阴影，包括 399 个小于 0.35 m 的小件和地板、地面标线。先关掉这些投影、收紧方向光阴影距离，再按“区域 × 材质”合并静态网格。</p></div>
+    </li>
+    <li>
+      <div class="fig">0.87 s<small>每次启动多实例化一份 main.tscn</small></div>
+      <div><h3>为了 17 盏灯加载一整份场景<span class="chip">工程</span></h3>
+      <p>枢纽启动时把 <code>main.tscn</code> 整个实例化（2,453 个网格节点），取走灯光和环境后丢弃，按 R 重开再来一次。把灯光、环境、画质拆成独立子场景，灯光仍只有一个来源。</p></div>
+    </li>
+    <li>
+      <div class="fig">24<small>个网格撑起整个门外远景</small></div>
+      <div><h3>门外最弱，又最重要<span class="chip">画面</span></h3>
+      <p>纯色背景加 20 个低模三角山。这里是起飞出口，也是枢纽里最常被看到的远景。先换天空（火星低太阳时太阳周围泛蓝）、分层远山、门外跑道和扬尘。</p></div>
+    </li>
+  </ol>
+</section>
+
+<section id="plan" aria-labelledby="h-plan">
+  <h2 id="h-plan">平面与动线：站点在哪、走多远</h2>
+  <p class="thesis">活动集中在飞机周围 15 m 内，唯独选关的控制室在高处角落。</p>
+  <figure>
+    <div class="plan-scroll">
+      <div class="plan-frame">
+        <img src="img/14_topdown_roofless.jpg" width="1280" height="720" alt="去掉屋顶后的机库引擎正交俯视图">
+        <svg viewBox="0 0 1280 720" role="img" aria-label="机库俯视图上的站点与建议路线：工具桌、登机位、机械臂都在飞机周围 15 米内；控制室电脑在东北角 5.2 米高处，从控制室经东侧走廊和楼梯到登机位约 60 米，步行约 18 秒。">
+          <defs>
+            <marker id="plan-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M0,0 L10,5 L0,10 z" fill="#F2C14E"/>
+            </marker>
+          </defs>
+          <circle cx="640" cy="360" r="270" fill="#F2C14E" fill-opacity="0.06" stroke="#F2C14E" stroke-opacity="0.55" stroke-width="1.5"/>
+          <polyline points="499,190 455,136 455,110 874,110 874,288 755,482 691,482 618,470" fill="none" stroke="#0E1012" stroke-opacity="0.6" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+          <polyline points="499,190 455,136 455,110 874,110 874,288 755,482 691,482 618,470" fill="none" stroke="#F2C14E" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#plan-arrow)"/>
+          <g stroke="#0E1012" stroke-width="3">
+            <circle cx="505" cy="198" r="8" fill="#F2C14E"/>
+            <circle cx="578" cy="540" r="8" fill="#F2C14E"/>
+            <circle cx="606" cy="468" r="8" fill="#F2C14E"/>
+            <circle cx="573" cy="238" r="7" fill="#F5F1E6"/>
+            <circle cx="874" cy="110" r="7" fill="#F5F1E6"/>
+            <circle cx="759" cy="482" r="7" fill="#F5F1E6"/>
+            <circle cx="766" cy="619" r="7" fill="#F5F1E6"/>
+            <circle cx="199" cy="594" r="7" fill="#F5F1E6"/>
+            <circle cx="334" cy="603" r="7" fill="#F5F1E6"/>
+            <circle cx="102" cy="216" r="7" fill="#F5F1E6"/>
+            <circle cx="1162" cy="360" r="7" fill="#F5F1E6"/>
+          </g>
+          <g font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="15" fill="#F5F1E6" stroke="#0E1012" stroke-opacity="0.85" stroke-width="5" stroke-linejoin="round" paint-order="stroke">
+            <text x="664" y="76" text-anchor="middle" fill="#F2C14E" font-weight="700">建议的单向出击路线：控制室 → 登机，约 60 m · 步行 18 s</text>
+            <text x="452" y="270" text-anchor="middle">控制室电脑（选关）· 高 5.2 m</text>
+            <text x="588" y="243">机械臂</text>
+            <text x="890" y="115">东侧楼梯 → 走廊（高 5.2 m）</text>
+            <text x="772" y="503">出生点（F5）</text>
+            <text x="592" y="455" text-anchor="end">登机位（出击）· 平台 1.65 m</text>
+            <text x="564" y="562" text-anchor="end">工具桌（升级）· 离登机位约 4 m</text>
+            <text x="199" y="530" text-anchor="middle">储物区（挂载）</text>
+            <text x="334" y="654" text-anchor="middle">损坏区（修复进度）</text>
+            <text x="766" y="662" text-anchor="middle">电柜 PWR · COOL · HYD</text>
+            <text x="116" y="221">后门</text>
+            <text x="1146" y="331" text-anchor="end">大门 · 起飞出口</text>
+            <text x="842" y="570">飞机周围 15 m</text>
+            <text x="290" y="405" text-anchor="middle" fill="#D9D2C2" font-size="14">后部空地 约 15 × 22 m</text>
+            <text x="100" y="19" font-size="13">↑ 东 · 控制室一侧</text>
+            <text x="298" y="712" font-size="13">10 m</text>
+          </g>
+          <g stroke="#F5F1E6" stroke-width="2">
+            <line x1="110" y1="707" x2="290" y2="707"/>
+            <line x1="110" y1="701" x2="110" y2="713"/>
+            <line x1="290" y1="701" x2="290" y2="713"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+    <figcaption>去掉屋顶后的引擎正交俯视（当前 F5 场景）。上方是东侧，右侧是大门（+Z，起飞方向）。黄点是出击循环里必经的三个站点，白点是其他地标；黄线是建议的单向出击路线。距离是平面折线估算，不含爬楼额外时间。</figcaption>
+  </figure>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>路线</th><th class="num">距离</th><th class="num">步行 3.4 m/s</th><th class="num">快走 6.2 m/s</th></tr></thead>
+      <tbody>
+        <tr><td>出生点 → 登机位（经左侧维修梯）</td><td class="num">8.6 m</td><td class="num">2.5 s</td><td class="num">1.4 s</td></tr>
+        <tr><td>出生点 → 工具桌</td><td class="num">11.0 m</td><td class="num">3.2 s</td><td class="num">1.8 s</td></tr>
+        <tr><td>出生点 → 门口</td><td class="num">24.0 m</td><td class="num">7.1 s</td><td class="num">3.9 s</td></tr>
+        <tr><td>出生点 → 控制室电脑（东侧楼梯 + 走廊，爬升 5.2 m）</td><td class="num">52.3 m</td><td class="num">15.4 s</td><td class="num">8.4 s</td></tr>
+        <tr><td>控制室电脑 → 登机位</td><td class="num">60.8 m</td><td class="num">17.9 s</td><td class="num">9.8 s</td></tr>
+        <tr><td>工具桌 → 控制室电脑</td><td class="num">62.8 m</td><td class="num">18.5 s</td><td class="num">10.1 s</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="views" aria-labelledby="h-views">
+  <h2 id="h-views">从九个机位看</h2>
+  <p class="thesis">全部是当前 F5 场景的引擎截图（1280×720，机位固定、可复测）。编号和数据文件里的机位 id 一致。</p>
+  <div class="gallery">
+    <figure><img src="img/01_spawn_forward.jpg" width="960" height="540" alt="出生点第一眼：正对维修梯栏杆，左上角是开发说明" loading="lazy"><figcaption><b><span class="vid">01</span>出生点，F5 第一眼</b>正对维修梯栏杆，飞机挤在画面右缘；左上角是开发说明和帧率读数。</figcaption></figure>
+    <figure><img src="img/05_boarding_spot.jpg" width="960" height="540" alt="从维修平台看向东侧：机翼、机械臂、控制室与走廊" loading="lazy"><figcaption><b><span class="vid">05</span>登机平台，高 1.65 m</b>机翼、机械臂、控制室、东侧走廊一眼全收——这是现成的“枢纽总览”机位。</figcaption></figure>
+    <figure><img src="img/13_overview_high.jpg" width="960" height="540" alt="从高处俯瞰整个机库" loading="lazy"><figcaption><b><span class="vid">13</span>高处总览</b>活动都挤在飞机周围；前部停机坪和后部空地大面积空着。</figcaption></figure>
+    <figure><img src="img/07_controlroom_console.jpg" width="960" height="540" alt="控制室内三台控制台和三块相同的占位屏幕" loading="lazy"><figcaption><b><span class="vid">07</span>控制室电脑</b>三块一模一样的占位屏、三把一样的椅子；左侧内墙近乎纯白。前窗正对大门，适合选关。</figcaption></figure>
+    <figure><img src="img/08_controlroom_entry.jpg" width="960" height="540" alt="东侧走廊通向 OPS / 07 控制室" loading="lazy"><figcaption><b><span class="vid">08</span>走廊到控制室</b>很有仪式感的通道，但整条 19 m 走廊上什么都没有。</figcaption></figure>
+    <figure><img src="img/06_toolbench_crop.jpg" width="960" height="382" alt="工具桌与工具墙，旁边是维修平台" loading="lazy"><figcaption><b><span class="vid">06</span>工具桌（升级站）</b>缩在维修平台后面，只吃到大面光，远处不显眼。桌上已有工作灯模型，可以真的点亮。</figcaption></figure>
+    <figure><img src="img/04_spawn_left.jpg" width="960" height="540" alt="西墙三台电柜 PWR/01、COOL/02、HYD/03" loading="lazy"><figcaption><b><span class="vid">04</span>出生点左转</b>PWR/01 · COOL/02 · HYD/03 三台电柜，现成的“飞机系统”站点。</figcaption></figure>
+    <figure><img src="img/10_door_vista.jpg" width="960" height="540" alt="从机库内看向大门外：纯色天空和低模三角山" loading="lazy"><figcaption><b><span class="vid">10</span>门口外望</b>纯色天空加低模三角山，地平线生硬。这里是起飞出口。</figcaption></figure>
+    <figure><img src="img/11_return_from_door.jpg" width="960" height="540" alt="从大门口看回机库，飞机位于正中" loading="lazy"><figcaption><b><span class="vid">11</span>从门口看回机库</b>对称构图、飞机居中，正好做返航时的“回家”镜头。</figcaption></figure>
+  </div>
+</section>
+
+<section id="loop" aria-labelledby="h-loop">
+  <h2 id="h-loop">出击循环与站点</h2>
+  <p class="thesis">现在是一次性的开场，还不是可以反复回来的地方。每个站点都应该挂在同一个出击循环上。</p>
+  <div class="scroll-x">
+    <svg class="flow" viewBox="0 0 1040 190" role="img" aria-label="出击循环：进入或返航、结算、选关、准备在枢纽内完成；登机已有，起飞由 GPT 在做；随后进入任务关卡，再返航回到枢纽。">
+      <defs>
+        <marker id="flow-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+          <path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+        </marker>
+      </defs>
+      <path class="br-hub" d="M20,34 V26 H578 V34"/>
+      <text class="t-hub" x="299" y="18" text-anchor="middle">枢纽：本次评估的范围</text>
+      <path class="br-gpt" d="M604,34 V26 H870 V34"/>
+      <text class="t-gpt" x="737" y="18" text-anchor="middle">登机已有 · 起飞 GPT 在做</text>
+      <rect class="node hub" x="20" y="40" width="120" height="56" rx="3"/>
+      <rect class="node hub" x="166" y="40" width="120" height="56" rx="3"/>
+      <rect class="node hub" x="312" y="40" width="120" height="56" rx="3"/>
+      <rect class="node hub" x="458" y="40" width="120" height="56" rx="3"/>
+      <rect class="node gpt" x="604" y="40" width="120" height="56" rx="3"/>
+      <rect class="node gpt" x="750" y="40" width="120" height="56" rx="3"/>
+      <rect class="node" x="896" y="40" width="120" height="56" rx="3"/>
+      <text class="lbl" x="80" y="74" text-anchor="middle">进入 / 返航</text>
+      <text class="lbl" x="226" y="74" text-anchor="middle">结算</text>
+      <text class="lbl" x="372" y="74" text-anchor="middle">选关</text>
+      <text class="lbl" x="518" y="74" text-anchor="middle">准备</text>
+      <text class="lbl" x="664" y="74" text-anchor="middle">登机</text>
+      <text class="lbl" x="810" y="74" text-anchor="middle">起飞</text>
+      <text class="lbl" x="956" y="74" text-anchor="middle">任务</text>
+      <text class="sub" x="80" y="116" text-anchor="middle">控制室（建议出现点）</text>
+      <text class="sub" x="226" y="116" text-anchor="middle">控制室屏幕</text>
+      <text class="sub" x="372" y="116" text-anchor="middle">控制室电脑</text>
+      <text class="sub" x="518" y="116" text-anchor="middle">工具桌 · 储物 · 电柜</text>
+      <text class="sub" x="664" y="116" text-anchor="middle">维修平台</text>
+      <text class="sub" x="810" y="116" text-anchor="middle">大门 → 停机坪</text>
+      <text class="sub" x="956" y="116" text-anchor="middle">关卡场景</text>
+      <g class="edge" marker-end="url(#flow-arrow)">
+        <line x1="140" y1="68" x2="164" y2="68"/>
+        <line x1="286" y1="68" x2="310" y2="68"/>
+        <line x1="432" y1="68" x2="456" y2="68"/>
+        <line x1="578" y1="68" x2="602" y2="68"/>
+        <line x1="724" y1="68" x2="748" y2="68"/>
+        <line x1="870" y1="68" x2="894" y2="68"/>
+        <path d="M956,124 V156 H80 V127"/>
+      </g>
+      <text class="t-back" x="518" y="178" text-anchor="middle">返航（以后做降落 / 滑行进门演出）</text>
+    </svg>
+  </div>
+  <div class="cols">
+    <div class="col now"><h3>现在</h3>
+      <ul>
+        <li>流程是线性的：出生 → 上梯 → 登机 → 切视角。没有“回来”的入口，也不保存任何进度。</li>
+        <li>你已经定了两个站点：<b>控制室电脑选关、工具桌升级</b>。场景里还有很多现成物件能承担“以此类推”的功能（见<a href="#stations">对照表</a>）。</li>
+        <li>登机交互是专门写的一段脚本；再加站点时，每个都这样写一遍会很难维护。</li>
+      </ul>
+    </div>
+    <div class="col do"><h3>建议</h3>
+      <ul>
+        <li><b>所有站点用同一个交互模式</b>：进入范围出现提示 → 按 E → 镜头平滑移到站点机位（控制室是坐姿看屏幕，工具桌是俯视蓝图或部件）→ 操作界面 → Esc 回到步行。学一次就会用所有站点。</li>
+        <li><b>控制室电脑做成屏幕里的界面</b>：用 SubViewport 把选关界面贴到 <code>ControlConsole_StandbyScreen</code> 上；选中的任务同步显示到三块屏幕和大门上方的指示灯，机库里任何位置都看得到“当前任务”。</li>
+        <li><b>升级要有看得见的结果</b>：机械臂已有展开 / 工作 / 收回动画和接触火花（<code>play_sequence()</code>、<code>contact_sparks_emitted</code>），直接当“正在改装”的演出；大件交给 12 t 行车吊吊装。</li>
+        <li><b>进度放进 GameState 自动加载</b>：已解锁任务、选中的任务、资源、升级、机库修复度，存到 <code>user://</code>。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="route" aria-labelledby="h-route">
+  <h2 id="h-route">空间与动线</h2>
+  <p class="thesis">把控制室当成“进入枢纽的起点”，而不是每次都要专门跑去的地方。</p>
+  <div class="cols">
+    <div class="col now"><h3>现在</h3>
+      <ul>
+        <li>工具桌、登机位、机械臂都在飞机周围；电柜稍远（约 16 m）。控制室在东北角 5.2 m 高处，要绕到东侧楼梯、再走 19 m 走廊。</li>
+        <li>后部约 15 × 22 m 的空地几乎没有功能，前部停机坪也大面积空着（截图 13）。</li>
+        <li>从出生点看不出怎么上控制室。东侧楼梯本身很清楚（截图 09），但没有任何指引。</li>
+        <li>出生朝向正对维修梯栏杆，飞机在画面右缘（截图 01）。</li>
+      </ul>
+    </div>
+    <div class="col do"><h3>建议</h3>
+      <ul>
+        <li><b>单向出击路线</b>：返航或再次进入枢纽时，玩家出现在控制室 → 结算、选关 → 沿走廊出来（俯瞰飞机的最好机位）→ 东侧楼梯下到门前 → 经过工具桌、储物区 → 维修梯登机。一趟约 60 m、步行 18 s，路上经过所有准备站点。第一次开场仍保留现在的“楼梯脚出生 → 登机”。</li>
+        <li>玩家熟悉以后再加“快速出击”捷径，比如在维修平台放第二块终端。</li>
+        <li><b>地面引导</b>：和现有标线同风格的地面标识（例如“04 / FLIGHT OPS ↑”），东侧楼梯口加一盏灯。</li>
+        <li><b>后部空地作为扩展储备</b>（第二架飞机、模拟器、修复后解锁的新区域）。在它有功能之前用灯光压暗，别让玩家走进“空房间”。</li>
+        <li><b>进入枢纽的第一眼给飞机</b>：飞机 3/4 前视，或从走廊俯瞰（截图 05、13 的构图）。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="ux" aria-labelledby="h-ux">
+  <h2 id="h-ux">第一印象、交互与界面</h2>
+  <p class="thesis">现在的屏幕信息是给开发者看的，还不是给玩家的。</p>
+  <div class="cols">
+    <div class="col now"><h3>现在</h3>
+      <ul>
+        <li>左上角是开发说明（“Red Horizon · v11 机库 / 沿左侧楼梯上平台… / WASD 移动…”）和帧率读数；准星是文字“+”；登机提示是 3D 文字标签。</li>
+        <li>调试键混在正式场景里：机库默认打开了机械臂的 1–7 / F5–F11 快捷键（<code>hangar_intro_3d.gd:126</code>、<code>robot_arm.gd:211</code>）；R 直接重载整个场景；Esc 只释放鼠标，没有暂停菜单。</li>
+        <li>没有设置：鼠标灵敏度固定 0.0022、FOV 固定 75°，也没有音量和按键设置。Mac 上 F1/F2 默认是屏幕亮度键，要按 fn 才能切画质。</li>
+        <li>没有打包字体：中文靠 macOS 系统字体回退，导出到其他平台会显示不一致。</li>
+      </ul>
+    </div>
+    <div class="col do"><h3>建议</h3>
+      <ul>
+        <li><b>统一的交互提示组件</b>：屏幕下方“[E] 任务终端”，被注视的物件轻微描边或发光；登机和所有站点共用。沿用 v06 的经验：平视即可触发、有可见标记、保留距离和遮挡检查。</li>
+        <li><b>调试键收进调试开关</b>（<code>OS.is_debug_build()</code> 或开发者菜单）；R 挪进暂停菜单的“重新开始”。</li>
+        <li><b>Esc 打开暂停菜单</b>：继续 / 设置（灵敏度、反转、FOV、画质、音量）/ 返回标题。画质档位从 F1 挪进设置。</li>
+        <li><b>定一套字体</b>：界面用思源黑体 / Noto Sans SC；场景里的英文模板字标识（ARES / 07 等）保留，当作“世界里的字”。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="look" aria-labelledby="h-look">
+  <h2 id="h-look">画面、灯光与声音</h2>
+  <p class="thesis">室内的光已经调得很扎实；门外、站点重点和声音是三个明显的缺口。</p>
+  <div class="cols">
+    <div class="col now"><h3>现在</h3>
+      <ul>
+        <li><b>优点</b>：17 盏灯按 Cycles 验收图调过，门口暖光和室内冷光对比清楚，v11 已去掉墙纸感；飞机和机械臂在光下读得很清楚（截图 05、13）。</li>
+        <li>门外是纯色背景（<code>background_mode = 1</code>），山是 20 个低模三角锥，外景共 24 个网格、1,272 三角面（截图 10）。</li>
+        <li>室内灯是均匀网格，后部空地和前部活动区一样亮；工具桌没有自己的光（截图 06）。</li>
+        <li>控制室内部三块占位屏、三把相同的椅子，东侧内墙近乎纯白（截图 07）。</li>
+        <li>会动的只有机械臂，每 22 s 一次。工程里 0 个音频文件。</li>
+      </ul>
+    </div>
+    <div class="col do"><h3>建议</h3>
+      <ol>
+        <li><b>门外远景（最高优先）</b>：换成 Sky（程序化或自定义天空着色器）——白天黄褐色天空，低太阳时太阳周围泛蓝，正好配合现有的 <code>Mars_LowSun</code>。远山做 2–3 层剪影加高度雾；门外延伸出滑行道和导航灯（也就是起飞路线）；门口吹进扬尘。</li>
+        <li><b>站点光签名，用光做导航</b>：点亮工具桌上现成的 <code>BenchTop_WorkLamp</code>（暖色小聚光）；控制室屏幕加青色补光；登机平台在“可出击”时亮琥珀色信标。</li>
+        <li><b>用光圈出活动区</b>：后部调暗、活动区调亮，空间更紧凑，也更好找路。</li>
+        <li><b>体积雾</b>：火星尘、门口低太阳和屋顶破口天然适合光柱；Forward+ 支持，只在“高 / 原始”档打开。</li>
+        <li><b>控制室内饰</b>：任务地图屏、状态灯、墙面资料板，并修正那面白墙的材质或受光。</li>
+        <li><b>细节按 v11 的结论加</b>：用几何或 Decal（标识、告示、局部锈迹、渗漏痕），不要把中频斑纹放回平铺贴图。</li>
+        <li><b>生命感</b>：闪烁的坏灯（v10 放了 9 根熄灭的灯管）、电柜指示灯、偶尔移动的行车吊、门口吹进来的沙、控制室屏幕滚动。</li>
+        <li><b>声音</b>：门口风声、金属应力声、电柜低频嗡鸣、按材质区分的脚步（混凝土 / 钢梯 / 格栅）、机械臂伺服和焊接火花（信号可直接接）、终端界面音、枢纽背景音乐。这是氛围提升里成本最低的一项。</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="story" aria-labelledby="h-story">
+  <h2 id="h-story">叙事与进度</h2>
+  <p class="thesis">“刚重新启用的废弃机库”这个设定，本身就是现成的进度系统。</p>
+  <div class="cols">
+    <div class="col now"><h3>现在</h3>
+      <ul>
+        <li>破损已经做得很细：塌落的屋面板、倾倒的工具柜、倾斜的升降台、9 根熄灭的灯管、卡在开启位置的大门、119 块碎石。</li>
+        <li>这些破损是静态的，玩家做什么都不会改变它们。</li>
+      </ul>
+    </div>
+    <div class="col do"><h3>建议</h3>
+      <ul>
+        <li><b>把破损做成“修复前 / 修复后”两种状态</b>，随战役推进逐步修好；每解锁一个站点就亮一盏灯。玩家每次回枢纽都能看到变化。</li>
+        <li>后墙 ARES / 07 大字旁边做战绩墙 / 任务记录。</li>
+        <li>“修好大门”作为中期里程碑；门外天空颜色随下一个任务的目的地或天气变化。</li>
+        <li>后墙人员门预留成通往宿舍、资料室等新场景的扩展口。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="perf" aria-labelledby="h-perf">
+  <h2 id="h-perf">性能（实测）</h2>
+  <p class="thesis">瓶颈在阴影，其次是网格数量；贴图和显存不是问题（显存 301 MB，其中贴图 79 MB）。</p>
+
+  <figure class="chart" id="drawChart">
+    <div class="chart-head">
+      <div>
+        <p class="chart-title">每帧绘制调用，按机位</p>
+        <div class="legend"><span class="key"><i class="sw sw-main"></i>主画面 pass</span><span class="key"><i class="sw sw-shadow"></i>阴影 pass</span></div>
+      </div>
+      <div class="seg-ctl" role="group" aria-label="画质档">
+        <button type="button" data-preset="mid" aria-pressed="true">中档 · 默认 · 3 盏灯投影</button>
+        <button type="button" data-preset="max" aria-pressed="false">原始档 · 6 盏灯投影</button>
+      </div>
+    </div>
+    <div class="bars" id="drawBars"></div>
+    <div class="axis bars" aria-hidden="true"><span></span><div class="ticks"><span style="left:0">0</span><span style="left:25%">6,000</span><span style="left:50%">12,000</span><span style="left:75%">18,000</span><span style="left:100%">24,000</span></div></div>
+    <figcaption>Apple M4 · Metal · Forward+ · 1280×720，每个机位取 10 个已绘制帧的平均值；两档共用 0–24,000 的横轴。条末是该帧合计，阴影段内是阴影占比。阴影 pass 每帧还要画 0.9–2.1 M 个图元，主画面只有 0.04–0.25 M。</figcaption>
+    <details>
+      <summary>查看数据表</summary>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>机位</th><th class="num">主画面</th><th class="num">阴影 · 中</th><th class="num">占比 · 中</th><th class="num">阴影 · 原始</th><th class="num">占比 · 原始</th><th class="num">渲染 CPU ms（中 / 原始）</th></tr></thead>
+          <tbody>
+            <tr><td>13 高处总览</td><td class="num">2,036</td><td class="num">13,024</td><td class="num">86%</td><td class="num">17,757</td><td class="num">90%</td><td class="num">5.6 / 8.1</td></tr>
+            <tr><td>05 登机平台</td><td class="num">1,106</td><td class="num">8,500</td><td class="num">88%</td><td class="num">11,102</td><td class="num">91%</td><td class="num">3.7 / 4.7</td></tr>
+            <tr><td>02 出生点右转看飞机</td><td class="num">1,161</td><td class="num">8,137</td><td class="num">88%</td><td class="num">10,715</td><td class="num">90%</td><td class="num">3.4 / 4.8</td></tr>
+            <tr><td>01 出生点正前</td><td class="num">1,246</td><td class="num">7,226</td><td class="num">85%</td><td class="num">10,565</td><td class="num">89%</td><td class="num">4.3 / 5.3</td></tr>
+            <tr><td>07 控制室电脑</td><td class="num">1,574</td><td class="num">6,826</td><td class="num">81%</td><td class="num">9,999</td><td class="num">86%</td><td class="num">3.4 / 5.3</td></tr>
+            <tr><td>10 门口外望</td><td class="num">428</td><td class="num">1,388</td><td class="num">76%</td><td class="num">2,466</td><td class="num">85%</td><td class="num">1.1 / 2.1</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+  </figure>
+
+  <figure class="chart" id="zoneChart">
+    <div class="chart-head">
+      <p class="chart-title">网格数量，按区域（每个网格至少一次绘制，每开一盏投影灯再多画一遍）</p>
+    </div>
+    <div class="zone-bars" id="zoneBars"></div>
+    <div class="axis zone-bars" aria-hidden="true"><span></span><div class="ticks"><span style="left:0">0</span><span style="left:25%">100</span><span style="left:50%">200</span><span style="left:75%">300</span><span style="left:100%">400</span></div></div>
+    <figcaption>v11 gameplay GLB 共 2,451 个网格、0 个共享。一扇大门的网格数和整架飞机差不多；三台电柜用了 120 个。运行时隐藏的静态机械臂（95 个）不参与绘制，未列入。</figcaption>
+    <details>
+      <summary>查看数据表</summary>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>区域</th><th class="num">网格</th><th class="num">三角面</th><th class="num">&lt;0.35 m 小件</th></tr></thead>
+          <tbody id="zoneTable"></tbody>
+        </table>
+      </div>
+    </details>
+  </figure>
+
+  <div class="cols" style="margin-top:30px">
+    <div class="col now"><h3>原因</h3>
+      <ul>
+        <li>2,546 个网格<b>全部投射阴影</b>，包括地板、地面标线、399 个小件和 167 个做旧散布物。</li>
+        <li>方向光 <code>Mars_LowSun</code> 阴影最大距离 260 m（<code>main.tscn:155</code>），整个机库反复进阴影图；入口主光 <code>Mars_Entrance_Key</code> 范围 110 m 并开阴影，覆盖全场。</li>
+        <li>网格多且 0 共享，每开一盏投影灯，几乎所有网格都要再画一遍。</li>
+      </ul>
+    </div>
+    <div class="col do"><h3>建议（按性价比）</h3>
+      <ol>
+        <li><b>关掉不需要的投影</b>：地板、地面标线、小于 0.35 m 的小件、碎石。屋顶、墙、柱、飞机和大件保留（屋顶必须投影，否则阳光会照进室内）。</li>
+        <li><b>收紧方向光阴影</b>：260 m 按枢纽需要缩短（例如 60–100 m）、减少分段；起飞需要远距离阴影时由起飞流程临时调高。</li>
+        <li><b>合并静态网格</b>：导出时按“区域 × 材质”合并墙、柱、屋顶、桁架、大门、电柜；会动或要交互的保持独立。v10 起已 0 共享，合并不损失实例化。</li>
+        <li>小件设 <code>visibility_range_end</code>（例如 25 m）。</li>
+        <li>低 / 中档把双线性放大换成 FSR 2 试试；导出时打开着色器预编译（Godot 4.5 起的 Shader Baker），缓解首次加载约 3.5 s 的卡顿。</li>
+        <li>每一步都用本批次脚本在同机位复测，比较主画面 / 阴影绘制调用，不靠肉眼。</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="eng" aria-labelledby="h-eng">
+  <h2 id="h-eng">工程结构与可维护性</h2>
+  <p class="thesis">枢纽要长期迭代，站点得是你能在 Godot 编辑器里直接拖动的节点，而不是运行时用代码拼出来的。</p>
+  <div class="cols">
+    <div class="col now"><h3>现在</h3>
+      <ul>
+        <li><code>_build_lighting()</code>（<code>hangar_intro_3d.gd:103</code>）运行时实例化整份 <code>main.tscn</code>，取走 WorldEnvironment、17 盏灯和 Quality 后释放其余；单测 0.87 s、2,453 个网格节点。两边的 GLB 内容相同（v05 审计 SHA 一致）但路径不同，资源缓存不能共用。</li>
+        <li><code>assets/</code> 里还有 v02、v10、v09 GLB 和 v10 贴图，场景目录里还有 v06 gameplay GLB，都会被导入，默认也会进导出包；工程共 336 MB。</li>
+        <li>碰撞、登机区域、提示文字都在 <code>_ready</code> 里用代码创建，编辑器里看不到、Inspector 调不了。</li>
+        <li>同一个脚本管开场和登机，接下来还要管起飞。</li>
+        <li>行走碰撞是三角网格（机库静态部分 236,580 面）。</li>
+      </ul>
+    </div>
+    <div class="col do"><h3>建议</h3>
+      <ul>
+        <li><b>灯光子场景</b>：让 <code>build_godot_scene.py</code> 额外生成 <code>hangar_lighting.tscn</code>（环境 + 17 盏灯 + Quality），<code>main.tscn</code> 和枢纽都实例化它。灯光仍只有一个来源，符合 AGENTS.md“保留正式灯光”。</li>
+        <li><b>归档重复资源</b>：移到归档批次（移动，不删除），并在导出预设里排除。</li>
+        <li><b>站点做成预制件</b>（.tscn 里真实存在的节点），位置和范围在编辑器里调。</li>
+        <li><b>分层</b>：<code>HangarHub</code>（站点注册、玩家、界面）、<code>LaunchSequence</code>（GPT）、<code>Station</code> 组件，用信号 <code>mission_selected(id)</code>、<code>boarding_started</code>、<code>launch_finished</code> 衔接。</li>
+        <li><b>存档与场景路由</b>：<code>GameState</code> + <code>SceneRouter</code>（<code>ResourceLoader.load_threaded_request</code>）。</li>
+        <li><b>碰撞</b>：以后加导航网格或 NPC 时，墙和地面换简单盒体、道具用凸包。</li>
+        <li><b>验证</b>：沿用 v06 的 30 项回归，补上“自然游玩”检查——每个站点的可达路径、平视提示、朝向容差、遮挡拒绝。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="gpt" aria-labelledby="h-gpt">
+  <h2 id="h-gpt">与 GPT 起飞工作的衔接</h2>
+  <p class="thesis">两边改不同的文件，只共享信号接口；起飞演出顺便遮住任务场景的加载时间。</p>
+  <div class="cols">
+    <div class="col now"><h3>分工</h3>
+      <ul>
+        <li><b>GPT</b>：<code>boarding_interaction_3d.gd</code>、<code>hangar_intro_3d.gd</code> 里登机之后的状态、飞机运动和追尾镜头。</li>
+        <li><b>枢纽</b>：新目录（例如 <code>场景/机库枢纽/</code>），不改 GPT 正在改的文件。</li>
+        <li>飞机起飞时它的 61,688 面碰撞要跟着动，这点需要 GPT 那边留意。</li>
+      </ul>
+    </div>
+    <div class="col do"><h3>接口</h3>
+      <ul>
+        <li>枢纽提供给起飞：选中的任务 id、升级后的飞机外观和参数、门外天气。</li>
+        <li><b>起飞就是加载遮罩</b>：起飞开始时，SceneRouter 已经在后台加载任务场景。</li>
+        <li>返航的“降落 / 滑行进门”演出可以用截图 11 的对称构图做“回家”镜头。</li>
+        <li>门外远景升级会直接改善起飞画面；门外跑道方向要和飞机朝向（+Z）对齐。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="stations" aria-labelledby="h-stations">
+  <h2 id="h-stations">“以此类推”：现有物件 → 未来站点</h2>
+  <p class="thesis">大部分站点不需要新建模，场景里已经有对应的物件。</p>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>现有物件（已在场景里）</th><th>位置</th><th>建议功能</th></tr></thead>
+      <tbody>
+        <tr><td>控制室 OPS / 07 三台控制台</td><td>东北角，高 5.2 m</td><td>选关、任务简报、战后结算（已定）</td></tr>
+        <tr><td>工具桌 + 工具墙（20 件工具）</td><td>维修平台后方</td><td>飞机升级 / 改装（已定）</td></tr>
+        <tr><td>机械臂（v09 动画 + 火花）</td><td>飞机右侧</td><td>升级、维修的执行演出</td></tr>
+        <tr><td>12 t 行车吊</td><td>横跨机库，高 12 m</td><td>大件换装演出</td></tr>
+        <tr><td>02 / STORES 弹药架</td><td>西北角</td><td>武器挂载 / 弹药</td></tr>
+        <tr><td>PWR/01 · COOL/02 · HYD/03 电柜</td><td>西墙</td><td>飞机系统状态；也可对应三条升级分支（能源 / 散热 / 液压）</td></tr>
+        <tr><td>损坏区（屋面板、工具柜、升降台）</td><td>西北</td><td>机库修复进度</td></tr>
+        <tr><td>9 根熄灭的灯管</td><td>屋架</td><td>每解锁一个站点亮一盏</td></tr>
+        <tr><td>后墙人员门</td><td>后墙东侧</td><td>通往新场景的扩展口</td></tr>
+        <tr><td>ARES / 07 后墙大字</td><td>后墙</td><td>战绩墙</td></tr>
+        <tr><td>卡在开启位置的大门</td><td>前墙</td><td>出击通道；修好是中期里程碑</td></tr>
+        <tr><td>门外停机坪</td><td>门外</td><td>起飞 / 返航跑道（GPT）</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="roadmap" aria-labelledby="h-roadmap">
+  <h2 id="h-roadmap">路线图</h2>
+  <p class="thesis">先打地基，再做你已经定下的两个站点，最后铺氛围和扩展。</p>
+  <div class="roadmap">
+    <div class="phase p0">
+      <div class="phase-code">P0</div>
+      <h3>地基</h3>
+      <p class="note">先做，风险低，后面都要用</p>
+      <ol>
+        <li><b>和 GPT 约定</b>文件归属和信号接口</li>
+        <li><b>灯光子场景</b>，去掉运行时实例化 main.tscn</li>
+        <li><b>阴影投射清理</b> + 方向光阴影距离，复测</li>
+        <li><b>调试键</b>收进开关；暂停 / 设置菜单雏形</li>
+        <li><b>GameState</b> + 存档雏形；交互与站点镜头组件</li>
+      </ol>
+    </div>
+    <div class="phase p1">
+      <div class="phase-code">P1</div>
+      <h3>两个站点 + 最显眼的画面</h3>
+      <p class="note">玩家能感受到的第一批变化</p>
+      <ol start="6">
+        <li><b>控制室选关终端</b> + 单向出击路线</li>
+        <li><b>工具桌升级站</b> + 机械臂演出 + 工作灯</li>
+        <li><b>门外远景</b>：天空、远山、跑道、扬尘</li>
+        <li><b>基础声音</b></li>
+      </ol>
+    </div>
+    <div class="phase p2">
+      <div class="phase-code">P2</div>
+      <h3>氛围与扩展</h3>
+      <p class="note">工作量大或需要改导出流程</p>
+      <ol start="10">
+        <li><b>静态网格合并</b>（重跑 Blender → GLB → 碰撞）</li>
+        <li><b>体积雾</b>、站点光签名、Decal 标识、控制室内饰</li>
+        <li><b>机库修复度</b>、储物区挂载、电柜系统状态</li>
+        <li><b>试验 LightmapGI</b>：导入设置 <code>meshes/light_baking</code> 要从 1 改成“静态光照贴图”才会生成 UV2；与 Cycles 的匹配先量化再定</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="decide" aria-labelledby="h-decide">
+  <h2 id="h-decide">需要你决定</h2>
+  <p class="thesis">这四件事会改变接下来做什么，其余的都可以按上面的默认推进。</p>
+  <ol class="decide">
+    <li><h3>选关放在哪里</h3>
+      <ul>
+        <li><span class="rec">建议</span>返航后从控制室出发的单向路线：选关后顺路经过所有准备站点再登机</li>
+        <li>每次都专门走去控制室</li>
+        <li>登机后在座舱里选关，控制室只做剧情简报</li>
+      </ul>
+    </li>
+    <li><h3>升级怎么呈现</h3>
+      <ul>
+        <li>全屏菜单：做得快，信息密度高</li>
+        <li>镜头移到工具桌 / 飞机上的场景内界面：更沉浸，工作量更大</li>
+      </ul>
+    </li>
+    <li><h3>机库修复度要不要做成进度系统</h3>
+      <ul><li>会影响美术工作量：每个破损区域都要做“修复后”的版本</li></ul>
+    </li>
+    <li><h3>大门的设定</h3>
+      <ul>
+        <li>一直“卡在开启”</li>
+        <li>作为中期可以修复的里程碑</li>
+      </ul>
+    </li>
+  </ol>
+</section>
+
+<section id="evidence" aria-labelledby="h-evidence">
+  <h2 id="h-evidence">证据与限制</h2>
+  <ul class="evidence">
+    <li>报告（同内容 Markdown）<br><code>reports/hub_improvement_analysis.md</code></li>
+    <li>渲染计数与加载耗时<br><code>data/hub_capture_metrics.json</code></li>
+    <li>区域分解、步行路线<br><code>data/zone_breakdown.json</code> · <code>data/walk_routes.json</code></li>
+    <li>截图脚本（在工程临时副本里运行）<br><code>scripts/hub_capture_attempt3.gd</code></li>
+    <li>运行日志：前两次因窗口未绘制而超时，已登记 ERROR_LOG；第三次 11.5 s 完成<br><code>logs/hub_capture_attempt3.log</code></li>
+    <li>输入文件 SHA-256<br><code>data/inputs.json</code></li>
+    <li>限制：距离是平面折线估算，没做导航寻路；性能只在 Apple M4、1280×720 下测过，Metal 下没有 GPU 耗时读数；机位是固定视角，没有人工试玩。</li>
+    <li>工具桌截图（06）的机位落在电源柜里，下半部分是柜顶；本页已裁掉，原图保留在 <code>renders/preview/</code>。</li>
+  </ul>
+</section>
+
+<footer>只读分析 · 未修改 godot_project · outputs/game/levels/red_horizon_hangar/hub/2026-09-10_2357_hub_improvement_analysis_v01</footer>
+</div>
+
+<div class="tip" id="tip" role="tooltip" hidden></div>
+
+<script>
+(function () {
+  var fmt = function (n) { return Math.round(n).toLocaleString('en-US'); };
+  var tip = document.getElementById('tip');
+
+  function showTip(el, x, y) {
+    tip.textContent = el.getAttribute('data-tip');
+    tip.hidden = false;
+    var w = tip.offsetWidth, h = tip.offsetHeight;
+    var left = Math.min(x + 14, window.innerWidth - w - 8);
+    var top = y + 16 + h > window.innerHeight ? y - h - 12 : y + 16;
+    tip.style.left = Math.max(8, left) + 'px';
+    tip.style.top = Math.max(8, top) + 'px';
+  }
+  function hideTip() { tip.hidden = true; }
+  function bindTip(el) {
+    el.addEventListener('pointermove', function (e) { showTip(el, e.clientX, e.clientY); });
+    el.addEventListener('pointerleave', hideTip);
+    el.addEventListener('focus', function () {
+      var r = el.getBoundingClientRect();
+      showTip(el, r.left + r.width / 2, r.top + r.height / 2);
+    });
+    el.addEventListener('blur', hideTip);
+  }
+
+  // Draw calls per frame (data/hub_capture_metrics.json, 10 drawn frames per preset).
+  var DRAW = [
+    { id: '13', name: '高处总览', main: 2036, mid: 13024, max: 17757 },
+    { id: '05', name: '登机平台', main: 1106, mid: 8500, max: 11102 },
+    { id: '02', name: '出生点右转看飞机', main: 1161, mid: 8137, max: 10715 },
+    { id: '01', name: '出生点正前', main: 1246, mid: 7226, max: 10565 },
+    { id: '07', name: '控制室电脑', main: 1574, mid: 6826, max: 9999 },
+    { id: '10', name: '门口外望', main: 428, mid: 1388, max: 2466 }
+  ];
+  var AXIS = 24000;
+  var preset = 'mid';
+  var host = document.getElementById('drawBars');
+  DRAW.forEach(function (d) {
+    var row = document.createElement('div');
+    row.className = 'bar-row';
+    row.innerHTML = '<div class="bar-label"><span class="vid">' + d.id + '</span>' + d.name + '</div>' +
+      '<div class="bar-track"><span class="seg seg-main" tabindex="0"></span>' +
+      '<span class="seg seg-shadow" tabindex="0"><span class="seg-in"></span></span>' +
+      '<span class="tipval"></span></div>';
+    host.appendChild(row);
+    d.row = row;
+    bindTip(row.querySelector('.seg-main'));
+    bindTip(row.querySelector('.seg-shadow'));
+  });
+  function renderDraw() {
+    var presetName = preset === 'mid' ? '中档' : '原始档';
+    DRAW.forEach(function (d) {
+      var sh = d[preset], total = d.main + sh, share = Math.round(sh / total * 100) + '%';
+      var track = d.row.querySelector('.bar-track');
+      var m = d.row.querySelector('.seg-main'), s = d.row.querySelector('.seg-shadow');
+      m.style.width = (d.main / AXIS * 100) + '%';
+      s.style.width = (sh / AXIS * 100) + '%';
+      s.querySelector('.seg-in').textContent = sh / AXIS * track.clientWidth > 52 ? share : '';
+      d.row.querySelector('.tipval').textContent = fmt(total);
+      var tipMain = d.id + ' ' + d.name + ' · ' + presetName + '\n主画面 pass：' + fmt(d.main) + ' 次绘制调用';
+      var tipShadow = d.id + ' ' + d.name + ' · ' + presetName + '\n阴影 pass：' + fmt(sh) + ' 次绘制调用，占该帧 ' + share;
+      m.setAttribute('data-tip', tipMain);
+      s.setAttribute('data-tip', tipShadow);
+      m.setAttribute('aria-label', tipMain.replace('\n', '，'));
+      s.setAttribute('aria-label', tipShadow.replace('\n', '，'));
+    });
+  }
+  var buttons = document.querySelectorAll('#drawChart .seg-ctl button');
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      preset = b.getAttribute('data-preset');
+      buttons.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      renderDraw();
+    });
+  });
+
+  // Mesh count per zone (data/zone_breakdown.json); hidden static robot arm excluded.
+  var ZONES = [
+    { name: '飞机 ARES-07', meshes: 343, tris: 62496, tiny: 102, hi: true },
+    { name: '机库大门（失效开启）', meshes: 336, tris: 43006, tiny: 87, hi: true },
+    { name: '墙体', meshes: 222, tris: 35248, tiny: 0 },
+    { name: '屋顶桁架 / 屋面', meshes: 213, tris: 23004, tiny: 0 },
+    { name: '柱子 / 连接件', meshes: 176, tris: 19008, tiny: 0 },
+    { name: '做旧散布物', meshes: 167, tris: 7310, tiny: 66 },
+    { name: '东侧走廊 + 楼梯', meshes: 158, tris: 23112, tiny: 0 },
+    { name: '地面 / 标线', meshes: 126, tris: 18436, tiny: 0 },
+    { name: '电柜（3 台）', meshes: 120, tris: 13880, tiny: 53 },
+    { name: '储物区', meshes: 119, tris: 18000, tiny: 3 },
+    { name: '控制室', meshes: 80, tris: 10280, tiny: 0 },
+    { name: '其余 8 类', meshes: 296, tris: 50942, tiny: 40 }
+  ];
+  var ZAXIS = 400;
+  var zhost = document.getElementById('zoneBars');
+  var ztable = document.getElementById('zoneTable');
+  ZONES.forEach(function (z) {
+    var row = document.createElement('div');
+    row.className = 'bar-row';
+    var t = z.name + '\n' + fmt(z.meshes) + ' 个网格 · ' + fmt(z.tris) + ' 三角面 · 小于 0.35 m 的小件 ' + z.tiny + ' 个';
+    row.innerHTML = '<div class="bar-label">' + z.name + '</div>' +
+      '<div class="bar-track"><span class="seg seg-one' + (z.hi ? ' hi' : '') + '" tabindex="0" style="width:' +
+      (z.meshes / ZAXIS * 100) + '%"></span><span class="tipval">' + fmt(z.meshes) +
+      (z.name === '机库大门（失效开启）' ? '<em>≈ 整架飞机</em>' : '') + '</span></div>';
+    var seg = row.querySelector('.seg');
+    seg.setAttribute('data-tip', t);
+    seg.setAttribute('aria-label', t.replace('\n', '，'));
+    bindTip(seg);
+    zhost.appendChild(row);
+    var tr = document.createElement('tr');
+    tr.innerHTML = '<td>' + z.name + '</td><td class="num">' + fmt(z.meshes) + '</td><td class="num">' + fmt(z.tris) + '</td><td class="num">' + z.tiny + '</td>';
+    ztable.appendChild(tr);
+  });
+
+  renderDraw();
+  var resizeTimer;
+  window.addEventListener('resize', function () {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(renderDraw, 120);
+  });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(renderDraw);
+})();
+</script>

@@ -1,0 +1,75 @@
+{
+	"all_pass": true,
+	"checks": [
+		{
+			"name": "pre-tree begin supported",
+			"pass": true
+		},
+		{
+			"name": "production ARES subtree instanced",
+			"pass": true
+		},
+		{
+			"name": "boss warning cannot deal laser damage",
+			"pass": true
+		},
+		{
+			"name": "boss sweep enables same-path damage",
+			"pass": true
+		},
+		{
+			"name": "beam width matches collision width",
+			"pass": true
+		},
+		{
+			"name": "beam center matches collision line",
+			"pass": true
+		},
+		{
+			"name": "boss banks with laser",
+			"pass": true
+		},
+		{
+			"name": "hit marker independent of roll",
+			"pass": true
+		},
+		{
+			"name": "field fits viewport (1280, 720)",
+			"pass": true
+		},
+		{
+			"name": "field fits viewport (1920, 1080)",
+			"pass": true
+		},
+		{
+			"name": "field fits viewport (1440, 900)",
+			"pass": true
+		},
+		{
+			"name": "field fits viewport (800, 600)",
+			"pass": true
+		},
+		{
+			"name": "reaper aim is non-damaging",
+			"pass": true
+		},
+		{
+			"name": "reaper fire is damaging",
+			"pass": true
+		},
+		{
+			"name": "existing F6 instantiates after classic exit",
+			"pass": true
+		},
+		{
+			"name": "existing combat input remains independent",
+			"pass": true
+		},
+		{
+			"name": "F5 hangar instantiates after both tests",
+			"pass": true
+		}
+	],
+	"real_fps_tested": false,
+	"visual_review": false
+}

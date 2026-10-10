@@ -1,0 +1,585 @@
+{
+  "mesh_quality": {
+    "Aircraft_EngineBand.003": {
+      "nonmanifold_edges": 0,
+      "volume": 0.053848579782903944
+    },
+    "Aircraft_EngineBand.004": {
+      "nonmanifold_edges": 0,
+      "volume": 0.05384838219724831
+    },
+    "Aircraft_EngineBand.008": {
+      "nonmanifold_edges": 0,
+      "volume": 0.053848579803997994
+    },
+    "Aircraft_EngineBand.009": {
+      "nonmanifold_edges": 0,
+      "volume": 0.05384838221834373
+    },
+    "Aircraft_EngineCore": {
+      "nonmanifold_edges": 0,
+      "volume": 6.677716074379136
+    },
+    "Aircraft_EngineCore.001": {
+      "nonmanifold_edges": 0,
+      "volume": 6.677716594525992
+    },
+    "Aircraft_ExhaustInner": {
+      "nonmanifold_edges": 0,
+      "volume": 0.02984355736592304
+    },
+    "Aircraft_ExhaustInner.001": {
+      "nonmanifold_edges": 0,
+      "volume": 0.029843557364547933
+    },
+    "Aircraft_ExhaustRecess": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0636899272780304
+    },
+    "Aircraft_ExhaustRecess.001": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0636899272780304
+    },
+    "Aircraft_GunBarrel": {
+      "nonmanifold_edges": 0,
+      "volume": 0.028907370558065377
+    },
+    "Aircraft_GunBarrel.001": {
+      "nonmanifold_edges": 0,
+      "volume": 0.02890737055806543
+    },
+    "Aircraft_Port_Cannon_BoreBack": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0001430523093940885
+    },
+    "Aircraft_Port_Cannon_CoolingSleeve_01": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0005087324030546379
+    },
+    "Aircraft_Port_Cannon_CoolingSleeve_02": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0005087335366191614
+    },
+    "Aircraft_Port_Cannon_CoolingSleeve_03": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0005087329130869014
+    },
+    "Aircraft_Port_Cannon_CoolingSleeve_04": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0005087325643651446
+    },
+    "Aircraft_Port_Cannon_CoolingSleeve_05": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0005087326041744405
+    },
+    "Aircraft_Port_Cannon_CoolingSleeve_06": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0005087329015811164
+    },
+    "Aircraft_Port_Cannon_CoolingSleeve_07": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0005087333880364051
+    },
+    "Aircraft_Port_Cannon_CoolingSleeve_08": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0005087324926277976
+    },
+    "Aircraft_Port_Cannon_MuzzleWearRing": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0013320902333189162
+    },
+    "Aircraft_Port_Cannon_ReceiverAccess": {
+      "nonmanifold_edges": 0,
+      "volume": 0.002699037217440757
+    },
+    "Aircraft_Port_Cannon_ReceiverLockRing": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0005491284499400504
+    },
+    "Aircraft_Port_Cannon_ReceiverScrew_0": {
+      "nonmanifold_edges": 0,
+      "volume": 2.9270115071908202e-05
+    },
+    "Aircraft_Port_Cannon_ReceiverScrew_1": {
+      "nonmanifold_edges": 0,
+      "volume": 2.9270115071908202e-05
+    },
+    "Aircraft_Port_Cannon_ReceiverSocket": {
+      "nonmanifold_edges": 0,
+      "volume": 0.005063641495244452
+    },
+    "Aircraft_Port_Cannon_ServiceWitnessMark_0": {
+      "nonmanifold_edges": 0,
+      "volume": 2.0012222208881054e-05
+    },
+    "Aircraft_Port_Cannon_ServiceWitnessMark_1": {
+      "nonmanifold_edges": 0,
+      "volume": 2.0012222208881054e-05
+    },
+    "Aircraft_Port_Cannon_ServiceWitnessMark_2": {
+      "nonmanifold_edges": 0,
+      "volume": 2.0012222208881054e-05
+    },
+    "Aircraft_Port_Cannon_SleeveCollar_-3.04": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0008371981904478852
+    },
+    "Aircraft_Port_Cannon_SleeveCollar_-3.88": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0008371981904478403
+    },
+    "Aircraft_Port_Exhaust_HeatPetal_01": {
+      "nonmanifold_edges": 0,
+      "volume": 0.001524190198723148
+    },
+    "Aircraft_Port_Exhaust_HeatPetal_02": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0015241857208609503
+    },
+    "Aircraft_Port_Exhaust_HeatPetal_03": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0015241877857848484
+    },
+    "Aircraft_Port_Exhaust_HeatPetal_04": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0015241876199914499
+    },
+    "Aircraft_Port_Exhaust_HeatPetal_05": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0015241906632384968
+    },
+    "Aircraft_Port_Exhaust_HeatPetal_06": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0015241995790472409
+    },
+    "Aircraft_Port_Exhaust_HeatPetal_07": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0015241974215575158
+    },
+    "Aircraft_Port_Exhaust_HeatPetal_08": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0015241928263369242
+    },
+    "Aircraft_Port_Exhaust_HeatPetal_09": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0015241907256772907
+    },
+    "Aircraft_Port_Exhaust_HeatPetal_10": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0015241914112670593
+    },
+    "Aircraft_Port_Exhaust_HeatPetal_11": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0015241898538851683
+    },
+    "Aircraft_Port_Exhaust_HeatPetal_12": {
+      "nonmanifold_edges": 0,
+      "volume": 0.001524187706927413
+    },
+    "Aircraft_Port_Exhaust_HubRetainer": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0011404997117660663
+    },
+    "Aircraft_Port_Exhaust_HubSupport_01": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0003751909138121396
+    },
+    "Aircraft_Port_Exhaust_HubSupport_02": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0003751908476442386
+    },
+    "Aircraft_Port_Exhaust_HubSupport_03": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0003751909138121396
+    },
+    "Aircraft_Port_Exhaust_HubSupport_04": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0003751909138121396
+    },
+    "Aircraft_Port_Exhaust_HubSupport_05": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0003751909138121396
+    },
+    "Aircraft_Port_Exhaust_HubSupport_06": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0003751909653452512
+    },
+    "Aircraft_Port_Exhaust_HubSupport_07": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0003751909653452512
+    },
+    "Aircraft_Port_Exhaust_HubSupport_08": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0003751908807281891
+    },
+    "Aircraft_Port_Exhaust_RimFastener_01": {
+      "nonmanifold_edges": 0,
+      "volume": 3.49544558387575e-05
+    },
+    "Aircraft_Port_Exhaust_RimFastener_02": {
+      "nonmanifold_edges": 0,
+      "volume": 3.49544558387575e-05
+    },
+    "Aircraft_Port_Exhaust_RimFastener_03": {
+      "nonmanifold_edges": 0,
+      "volume": 3.49544558387575e-05
+    },
+    "Aircraft_Port_Exhaust_RimFastener_04": {
+      "nonmanifold_edges": 0,
+      "volume": 3.49544558387575e-05
+    },
+    "Aircraft_Port_Exhaust_RimFastener_05": {
+      "nonmanifold_edges": 0,
+      "volume": 3.49544558387575e-05
+    },
+    "Aircraft_Port_Exhaust_RimFastener_06": {
+      "nonmanifold_edges": 0,
+      "volume": 3.49544558387575e-05
+    },
+    "Aircraft_Port_Exhaust_RimFastener_07": {
+      "nonmanifold_edges": 0,
+      "volume": 3.49544558387575e-05
+    },
+    "Aircraft_Port_Exhaust_RimFastener_08": {
+      "nonmanifold_edges": 0,
+      "volume": 3.49544558387575e-05
+    },
+    "Aircraft_Port_Exhaust_RimFastener_09": {
+      "nonmanifold_edges": 0,
+      "volume": 3.49544558387575e-05
+    },
+    "Aircraft_Port_Exhaust_RimFastener_10": {
+      "nonmanifold_edges": 0,
+      "volume": 3.49544558387575e-05
+    },
+    "Aircraft_Port_Exhaust_RimFastener_11": {
+      "nonmanifold_edges": 0,
+      "volume": 3.49544558387575e-05
+    },
+    "Aircraft_Port_Exhaust_RimFastener_12": {
+      "nonmanifold_edges": 0,
+      "volume": 3.49544558387575e-05
+    },
+    "Aircraft_Port_Exhaust_ThroatBand": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0015257882705020927
+    },
+    "Aircraft_Port_Exhaust_ThroatLiner": {
+      "nonmanifold_edges": 0,
+      "volume": 0.2778211442052276
+    },
+    "Aircraft_Starboard_Cannon_BoreBack": {
+      "nonmanifold_edges": 0,
+      "volume": 0.00014292546281662911
+    },
+    "Aircraft_Starboard_Cannon_CoolingSleeve_01": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0005087323931927481
+    },
+    "Aircraft_Starboard_Cannon_CoolingSleeve_02": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0005087334988829057
+    },
+    "Aircraft_Starboard_Cannon_CoolingSleeve_03": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0005087330065065474
+    },
+    "Aircraft_Starboard_Cannon_CoolingSleeve_04": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0005087325545031491
+    },
+    "Aircraft_Starboard_Cannon_CoolingSleeve_05": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0005087326941114764
+    },
+    "Aircraft_Starboard_Cannon_CoolingSleeve_06": {
+      "nonmanifold_edges": 0,
+      "volume": 0.000508732638371207
+    },
+    "Aircraft_Starboard_Cannon_CoolingSleeve_07": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0005087332462713457
+    },
+    "Aircraft_Starboard_Cannon_CoolingSleeve_08": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0005087326056223581
+    },
+    "Aircraft_Starboard_Cannon_MuzzleWearRing": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0013320902333189258
+    },
+    "Aircraft_Starboard_Cannon_ReceiverAccess": {
+      "nonmanifold_edges": 0,
+      "volume": 0.002699018832079833
+    },
+    "Aircraft_Starboard_Cannon_ReceiverLockRing": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0005491284499400318
+    },
+    "Aircraft_Starboard_Cannon_ReceiverScrew_0": {
+      "nonmanifold_edges": 0,
+      "volume": 2.9095534226560374e-05
+    },
+    "Aircraft_Starboard_Cannon_ReceiverScrew_1": {
+      "nonmanifold_edges": 0,
+      "volume": 2.9095519054208013e-05
+    },
+    "Aircraft_Starboard_Cannon_ReceiverSocket": {
+      "nonmanifold_edges": 0,
+      "volume": 0.005063641495244489
+    },
+    "Aircraft_Starboard_Cannon_ServiceWitnessMark_0": {
+      "nonmanifold_edges": 0,
+      "volume": 2.001235659886201e-05
+    },
+    "Aircraft_Starboard_Cannon_ServiceWitnessMark_1": {
+      "nonmanifold_edges": 0,
+      "volume": 2.0012366639014312e-05
+    },
+    "Aircraft_Starboard_Cannon_ServiceWitnessMark_2": {
+      "nonmanifold_edges": 0,
+      "volume": 2.0012342147690846e-05
+    },
+    "Aircraft_Starboard_Cannon_SleeveCollar_-3.04": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0008371981904478599
+    },
+    "Aircraft_Starboard_Cannon_SleeveCollar_-3.88": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0008371981904478361
+    },
+    "Aircraft_Starboard_Exhaust_HeatPetal_01": {
+      "nonmanifold_edges": 0,
+      "volume": 0.001524190745598316
+    },
+    "Aircraft_Starboard_Exhaust_HeatPetal_02": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0015241874841677783
+    },
+    "Aircraft_Starboard_Exhaust_HeatPetal_03": {
+      "nonmanifold_edges": 0,
+      "volume": 0.001524187539563677
+    },
+    "Aircraft_Starboard_Exhaust_HeatPetal_04": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0015241879850578196
+    },
+    "Aircraft_Starboard_Exhaust_HeatPetal_05": {
+      "nonmanifold_edges": 0,
+      "volume": 0.001524192894842786
+    },
+    "Aircraft_Starboard_Exhaust_HeatPetal_06": {
+      "nonmanifold_edges": 0,
+      "volume": 0.001524199226723403
+    },
+    "Aircraft_Starboard_Exhaust_HeatPetal_07": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0015241979833871353
+    },
+    "Aircraft_Starboard_Exhaust_HeatPetal_08": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0015241885132791376
+    },
+    "Aircraft_Starboard_Exhaust_HeatPetal_09": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0015241905024682629
+    },
+    "Aircraft_Starboard_Exhaust_HeatPetal_10": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0015241877399333906
+    },
+    "Aircraft_Starboard_Exhaust_HeatPetal_11": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0015241892205120598
+    },
+    "Aircraft_Starboard_Exhaust_HeatPetal_12": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0015241914111920026
+    },
+    "Aircraft_Starboard_Exhaust_HubRetainer": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0011404997117660824
+    },
+    "Aircraft_Starboard_Exhaust_HubSupport_01": {
+      "nonmanifold_edges": 0,
+      "volume": 0.00037518885439313115
+    },
+    "Aircraft_Starboard_Exhaust_HubSupport_02": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0003751906905179597
+    },
+    "Aircraft_Starboard_Exhaust_HubSupport_03": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0003751921945640297
+    },
+    "Aircraft_Starboard_Exhaust_HubSupport_04": {
+      "nonmanifold_edges": 0,
+      "volume": 0.00037519230195835057
+    },
+    "Aircraft_Starboard_Exhaust_HubSupport_05": {
+      "nonmanifold_edges": 0,
+      "volume": 0.00037518762586168965
+    },
+    "Aircraft_Starboard_Exhaust_HubSupport_06": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0003751902580714124
+    },
+    "Aircraft_Starboard_Exhaust_HubSupport_07": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0003751926475675238
+    },
+    "Aircraft_Starboard_Exhaust_HubSupport_08": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0003751932395526063
+    },
+    "Aircraft_Starboard_Exhaust_RimFastener_01": {
+      "nonmanifold_edges": 0,
+      "volume": 3.4720248731075036e-05
+    },
+    "Aircraft_Starboard_Exhaust_RimFastener_02": {
+      "nonmanifold_edges": 0,
+      "volume": 3.472026020857931e-05
+    },
+    "Aircraft_Starboard_Exhaust_RimFastener_03": {
+      "nonmanifold_edges": 0,
+      "volume": 3.4720262600714414e-05
+    },
+    "Aircraft_Starboard_Exhaust_RimFastener_04": {
+      "nonmanifold_edges": 0,
+      "volume": 3.4642571210061115e-05
+    },
+    "Aircraft_Starboard_Exhaust_RimFastener_05": {
+      "nonmanifold_edges": 0,
+      "volume": 3.4642342090914716e-05
+    },
+    "Aircraft_Starboard_Exhaust_RimFastener_06": {
+      "nonmanifold_edges": 0,
+      "volume": 3.464234479614702e-05
+    },
+    "Aircraft_Starboard_Exhaust_RimFastener_07": {
+      "nonmanifold_edges": 0,
+      "volume": 3.4720249857025064e-05
+    },
+    "Aircraft_Starboard_Exhaust_RimFastener_08": {
+      "nonmanifold_edges": 0,
+      "volume": 3.4720248532969615e-05
+    },
+    "Aircraft_Starboard_Exhaust_RimFastener_09": {
+      "nonmanifold_edges": 0,
+      "volume": 3.472025872326657e-05
+    },
+    "Aircraft_Starboard_Exhaust_RimFastener_10": {
+      "nonmanifold_edges": 0,
+      "volume": 3.4798154815965984e-05
+    },
+    "Aircraft_Starboard_Exhaust_RimFastener_11": {
+      "nonmanifold_edges": 0,
+      "volume": 3.479815240625423e-05
+    },
+    "Aircraft_Starboard_Exhaust_RimFastener_12": {
+      "nonmanifold_edges": 0,
+      "volume": 3.479820199696034e-05
+    },
+    "Aircraft_Starboard_Exhaust_ThroatBand": {
+      "nonmanifold_edges": 0,
+      "volume": 0.0015257882721690036
+    },
+    "Aircraft_Starboard_Exhaust_ThroatLiner": {
+      "nonmanifold_edges": 0,
+      "volume": 0.2778211442038876
+    }
+  },
+  "depth_rays": {
+    "Port_Exhaust_Centre": {
+      "first_hit": "Aircraft_ExhaustInner",
+      "world_y": 4.769999980926514,
+      "distance": 0.5799999248570361
+    },
+    "Port_Exhaust_Depth": {
+      "first_hit": "Aircraft_ExhaustRecess",
+      "world_y": 4.304999828338623,
+      "distance": 1.045000076932774
+    },
+    "Port_Cannon_Bore": {
+      "first_hit": "Aircraft_Port_Cannon_BoreBack",
+      "world_y": -3.699000120162964,
+      "distance": 0.5009997029751098
+    },
+    "Starboard_Exhaust_Centre": {
+      "first_hit": "Aircraft_ExhaustInner.001",
+      "world_y": 4.769999980926514,
+      "distance": 0.5799999248570361
+    },
+    "Starboard_Exhaust_Depth": {
+      "first_hit": "Aircraft_ExhaustRecess.001",
+      "world_y": 4.304999828338623,
+      "distance": 1.0450000769327945
+    },
+    "Starboard_Cannon_Bore": {
+      "first_hit": "Aircraft_Starboard_Cannon_BoreBack",
+      "world_y": -3.699000120162964,
+      "distance": 0.5009997029750957
+    }
+  },
+  "mirror_errors": {
+    "Aircraft_Port_Cannon_BoreBack": 0.000606536865234375,
+    "Aircraft_Port_Cannon_CoolingSleeve_01": 4.76837158203125e-07,
+    "Aircraft_Port_Cannon_CoolingSleeve_02": 5.331201577973843e-07,
+    "Aircraft_Port_Cannon_CoolingSleeve_03": 4.76837158203125e-07,
+    "Aircraft_Port_Cannon_CoolingSleeve_04": 5.057621592641226e-07,
+    "Aircraft_Port_Cannon_CoolingSleeve_05": 5.057621592641226e-07,
+    "Aircraft_Port_Cannon_CoolingSleeve_06": 5.840038852511498e-07,
+    "Aircraft_Port_Cannon_CoolingSleeve_07": 5.840038852511498e-07,
+    "Aircraft_Port_Cannon_CoolingSleeve_08": 4.76837158203125e-07,
+    "Aircraft_Port_Cannon_MuzzleWearRing": 0.0,
+    "Aircraft_Port_Cannon_ReceiverAccess": 2.920019426255749e-07,
+    "Aircraft_Port_Cannon_ReceiverLockRing": 0.0,
+    "Aircraft_Port_Cannon_ReceiverScrew_0": 0.000606536865234375,
+    "Aircraft_Port_Cannon_ReceiverScrew_1": 0.000606536865234375,
+    "Aircraft_Port_Cannon_ReceiverSocket": 0.0,
+    "Aircraft_Port_Cannon_ServiceWitnessMark_0": 2.384185791015625e-07,
+    "Aircraft_Port_Cannon_ServiceWitnessMark_1": 2.384185791015625e-07,
+    "Aircraft_Port_Cannon_ServiceWitnessMark_2": 3.3717478231665154e-07,
+    "Aircraft_Port_Cannon_SleeveCollar_-3.04": 0.0,
+    "Aircraft_Port_Cannon_SleeveCollar_-3.88": 0.0,
+    "Aircraft_Port_Exhaust_HeatPetal_01": 4.76837158203125e-07,
+    "Aircraft_Port_Exhaust_HeatPetal_02": 3.3717478231665154e-07,
+    "Aircraft_Port_Exhaust_HeatPetal_03": 2.384185791015625e-07,
+    "Aircraft_Port_Exhaust_HeatPetal_04": 4.76837158203125e-07,
+    "Aircraft_Port_Exhaust_HeatPetal_05": 2.384185791015625e-07,
+    "Aircraft_Port_Exhaust_HeatPetal_06": 4.76837158203125e-07,
+    "Aircraft_Port_Exhaust_HeatPetal_07": 2.384185791015625e-07,
+    "Aircraft_Port_Exhaust_HeatPetal_08": 1.1920928955078125e-07,
+    "Aircraft_Port_Exhaust_HeatPetal_09": 4.76837158203125e-07,
+    "Aircraft_Port_Exhaust_HeatPetal_10": 3.3717478231665154e-07,
+    "Aircraft_Port_Exhaust_HeatPetal_11": 1.6858739115832577e-07,
+    "Aircraft_Port_Exhaust_HeatPetal_12": 2.384185791015625e-07,
+    "Aircraft_Port_Exhaust_HubRetainer": 0.0,
+    "Aircraft_Port_Exhaust_HubSupport_01": 5.960464477539062e-07,
+    "Aircraft_Port_Exhaust_HubSupport_02": 4.76837158203125e-07,
+    "Aircraft_Port_Exhaust_HubSupport_03": 5.331201577973843e-07,
+    "Aircraft_Port_Exhaust_HubSupport_04": 5.331201577973843e-07,
+    "Aircraft_Port_Exhaust_HubSupport_05": 5.840038852511498e-07,
+    "Aircraft_Port_Exhaust_HubSupport_06": 5.462856051963172e-07,
+    "Aircraft_Port_Exhaust_HubSupport_07": 5.331201577973843e-07,
+    "Aircraft_Port_Exhaust_HubSupport_08": 4.915124804938387e-07,
+    "Aircraft_Port_Exhaust_RimFastener_01": 0.0006066213245503604,
+    "Aircraft_Port_Exhaust_RimFastener_02": 0.000606536865234375,
+    "Aircraft_Port_Exhaust_RimFastener_03": 0.000606536865234375,
+    "Aircraft_Port_Exhaust_RimFastener_04": 0.0006061763851903379,
+    "Aircraft_Port_Exhaust_RimFastener_05": 0.000606589368544519,
+    "Aircraft_Port_Exhaust_RimFastener_06": 0.0006067959475331008,
+    "Aircraft_Port_Exhaust_RimFastener_07": 0.000606536865234375,
+    "Aircraft_Port_Exhaust_RimFastener_08": 0.0006066213245503604,
+    "Aircraft_Port_Exhaust_RimFastener_09": 0.000606536865234375,
+    "Aircraft_Port_Exhaust_RimFastener_10": 0.000606536865234375,
+    "Aircraft_Port_Exhaust_RimFastener_11": 0.000606536865234375,
+    "Aircraft_Port_Exhaust_RimFastener_12": 0.000606536865234375,
+    "Aircraft_Port_Exhaust_ThroatBand": 0.0,
+    "Aircraft_Port_Exhaust_ThroatLiner": 1.1920928955078125e-07
+  },
+  "clearance_intrusions": [],
+  "source_unchanged": true,
+  "depth_verified": true,
+  "passed": true
+}

@@ -1,0 +1,136 @@
+{
+  "mapping_ref": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_0347_surface_object_mapping_v01/data/mapping.json",
+    "sha256": "1268ea59d8ccaa4368e323ff9dc5f3637fb0869a2a497fd4c25346a7fc1b32bf"
+  },
+  "object_policy": {
+    "retain_target_names_and_asset_ids": [
+      "B14.shield.root.1",
+      "B14.shield.inner.1"
+    ],
+    "target_parent": null,
+    "target_matrix_basis": "retain R3 identity",
+    "target_material_slots": [
+      "B14.ceramic_violet"
+    ],
+    "target_module_property": "armor",
+    "new_model_objects": [],
+    "restore_only_new_objects": [
+      "ext.rcs.-1.0.body",
+      "ext.rcs.-1.0.flange",
+      "ext.rcs.-1.0.mount",
+      "ext.rcs.-1.0.nozzle",
+      "ext.rcs.-1.0.throat",
+      "ext.rcs.-1.1.body",
+      "ext.rcs.-1.1.flange",
+      "ext.rcs.-1.1.mount",
+      "ext.rcs.-1.1.nozzle",
+      "ext.rcs.-1.1.throat",
+      "ext.rcs.1.0.body",
+      "ext.rcs.1.0.flange",
+      "ext.rcs.1.0.mount",
+      "ext.rcs.1.0.nozzle",
+      "ext.rcs.1.0.throat",
+      "ext.rcs.1.1.body",
+      "ext.rcs.1.1.flange",
+      "ext.rcs.1.1.mount",
+      "ext.rcs.1.1.nozzle",
+      "ext.rcs.1.1.throat",
+      "ext.repair_skin.lower",
+      "ext.repair_skin.upper"
+    ],
+    "expected_object_count": 1959,
+    "count_formula": "1935 unchanged R3 + 2 retained edited targets + 22 restored source = 1959",
+    "physical_components": "root object: one connected plate with four integrated feet. inner object: three intentional disconnected plate solids separated by the two approved seams; each plate connected to its own feet. Main bridge belongs to the continuous main solid, never a separate object or overlapping cover."
+  },
+  "mapping": [
+    {
+      "physical_object_name": "B14.shield.root.1",
+      "object_asset_id": "B14.shield.root.1",
+      "logical_part_id": "B26.root.1",
+      "part_code": 1,
+      "feet": [
+        {
+          "logical_id": "B26.root.1.foot.1",
+          "foot_code": 1
+        },
+        {
+          "logical_id": "B26.root.1.foot.2",
+          "foot_code": 2
+        },
+        {
+          "logical_id": "B26.root.1.foot.3",
+          "foot_code": 3
+        },
+        {
+          "logical_id": "B26.root.1.foot.4",
+          "foot_code": 4
+        }
+      ],
+      "bridge_domain": null
+    },
+    {
+      "physical_object_name": "B14.shield.inner.1",
+      "object_asset_id": "B14.shield.inner.1",
+      "logical_part_id": "B26.inner.1",
+      "part_code": 1,
+      "feet": [
+        {
+          "logical_id": "B26.inner.1.foot.1",
+          "foot_code": 1
+        },
+        {
+          "logical_id": "B26.inner.1.foot.2",
+          "foot_code": 2
+        },
+        {
+          "logical_id": "B26.inner.1.foot.3",
+          "foot_code": 3
+        },
+        {
+          "logical_id": "B26.inner.1.foot.4",
+          "foot_code": 4
+        }
+      ],
+      "bridge_domain": {
+        "id": "B27.inner1.bridge",
+        "attribute_value": 1
+      }
+    },
+    {
+      "physical_object_name": "B14.shield.inner.1",
+      "object_asset_id": "B14.shield.inner.1",
+      "logical_part_id": "B26.inner.2",
+      "part_code": 2,
+      "feet": [
+        {
+          "logical_id": "B26.inner.2.foot.1",
+          "foot_code": 1
+        },
+        {
+          "logical_id": "B26.inner.2.foot.2",
+          "foot_code": 2
+        }
+      ],
+      "bridge_domain": null
+    },
+    {
+      "physical_object_name": "B14.shield.inner.1",
+      "object_asset_id": "B14.shield.inner.1",
+      "logical_part_id": "B26.inner.3",
+      "part_code": 3,
+      "feet": [
+        {
+          "logical_id": "B26.inner.3.foot.1",
+          "foot_code": 1
+        },
+        {
+          "logical_id": "B26.inner.3.foot.2",
+          "foot_code": 2
+        }
+      ],
+      "bridge_domain": null
+    }
+  ],
+  "protected_lists_ref": "outputs/knowledge/blender_workflow/2026-10-08_0347_surface_object_mapping_v01/data/mapping.json#protection"
+}

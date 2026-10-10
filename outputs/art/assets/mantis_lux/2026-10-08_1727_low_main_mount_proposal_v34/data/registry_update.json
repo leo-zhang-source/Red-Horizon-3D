@@ -1,0 +1,24 @@
+{
+  "run_id": "2026-10-08_1727_low_main_mount_proposal_v34",
+  "title": "P15主炮低侧唯一数值布局与3.632924m连续上托架外伸问题",
+  "status": "fixed_numeric_proposal_A_scope_C_review_pending",
+  "source_run": "2026-10-08_0357_main_mount_numeric_proposal_v31",
+  "main_artifacts": [
+    "reports/HANDOFF.md",
+    "reports/PROPOSAL.md",
+    "reports/VISUAL_REVIEW.md",
+    "reports/CHECK_PLAN.md",
+    "data/fixed_handoff.json",
+    "renders/preview/side_comparison.png",
+    "renders/preview/front_comparison.png",
+    "renders/preview/low_aft_comparison.png"
+  ],
+  "tags": [
+    "mantis_lux",
+    "B_WEAPONS",
+    "P15",
+    "numeric_proposal",
+    "design_scope_pending"
+  ],
+  "note": "P serial registration only; zero model attempts, P02used1 remaining2; no automatic overhang exemption or modeling release"
+}

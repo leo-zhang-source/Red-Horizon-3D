@@ -1,0 +1,22 @@
+{
+  "run_id": "2026-10-08_2055_main_evidence_audit_v47",
+  "title": "B weapons P28 neutral provenance capture and bounded four-entry source audit",
+  "status": "E0_capture_complete_precision_unknown_pending_C",
+  "source_run": "2026-10-08_2030_continuous_method_v45",
+  "main_artifacts": [
+    "reports/E0_REVIEW.md",
+    "data/e0_node_audit.json",
+    "data/state_e0_complete.json",
+    "data/fixed_handoff.json"
+  ],
+  "tags": [
+    "mantis_lux",
+    "B_WEAPONS",
+    "P28",
+    "E0",
+    "G0_preparation_only",
+    "continuous_unknown",
+    "model0"
+  ],
+  "note": "P serial registry only. One readonly neutral Blender capture; unchanged model. G0 symbolic map only, no geometry solver or run; E1 unknown."
+}

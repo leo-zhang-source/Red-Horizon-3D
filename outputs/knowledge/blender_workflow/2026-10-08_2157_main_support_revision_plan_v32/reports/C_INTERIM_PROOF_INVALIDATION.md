@@ -1,0 +1,7 @@
+# C静态审查中间发现：旧配对证明的适用边界
+
+来源C聊天01a119ef-aef0-74e0-8cdd-26096f530faa本轮回传，正式固定报告尚待。
+
+C已核59绑定、五个B34改前字段及5改件/17不变网格/3根/1913保护声明。C指出B38 internal_joint_scope.json内231条旧pair_proofs中95条涉及五个拟改网格，包含Z80.5 actual plateau、rotated ellipse等旧几何特定依据。B51仍写existing internal_joint_scope.json unchanged，须明确区分：原十licenses与reference保持；95条旧几何proofs及对应interfaces不能作为新几何证据沿用，必须失效并重建。
+
+P要求C在固定审计中列95条ID/定位和依据。本中间报告不代最终独检，不派B提前改第二版；待C完整报告后与frame面积目标、非水平实际面积/XY比例口径及空气重分配一并交A决定。当前模型预算0，correction3未释放。

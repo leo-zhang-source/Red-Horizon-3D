@@ -1,0 +1,171 @@
+{
+  "nodes": [
+    {
+      "id": "python_angle",
+      "locators": [
+        "validate_local_pose.py:75"
+      ],
+      "evidence": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-08_2055_main_evidence_audit_v47/data/e0_capture.json",
+          "sha256": "1c1d9d46a0842f1e2be9869d73bfb637cbb21866e2b420e5cd8d930789f9a17d"
+        }
+      ],
+      "runtime_identity": "matched_capture_attributes_only",
+      "source_identity": "see_runtime_and_original_script",
+      "operation": "B42 original radians and Euler tuple call matched",
+      "actual_binary_operation_equivalence": "unknown",
+      "accuracy": "unknown",
+      "missing": "Bundled CPython radians implementation/constants/build not bound"
+    },
+    {
+      "id": "rna_storage",
+      "locators": [
+        "rna_object.cc:3181",
+        "DNA_object_types.h:542",
+        "bpy_rna.cc:1666"
+      ],
+      "evidence": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-08_2055_main_evidence_audit_v47/data/e0_capture.json",
+          "sha256": "1c1d9d46a0842f1e2be9869d73bfb637cbb21866e2b420e5cd8d930789f9a17d"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-08_2055_main_evidence_audit_v47/data/source_archive/rna_object.cc",
+          "sha256": "de0c7ab9abe8127dd0c534e94fec469d21fdca7d33d6991c61c1c7667eee9886",
+          "url": "https://raw.githubusercontent.com/blender/blender/9e2066aef7ef/source/blender/makesrna/intern/rna_object.cc"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-08_2055_main_evidence_audit_v47/data/source_archive/DNA_object_types.h",
+          "sha256": "2f5ac201f03efe8abca4b8e9f340a97ac114370e1373ba760ea597956bae54b2",
+          "url": "https://raw.githubusercontent.com/blender/blender/9e2066aef7ef/source/blender/makesdna/DNA_object_types.h"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-08_2055_main_evidence_audit_v47/data/source_archive/bpy_rna.cc",
+          "sha256": "20b612b147faeb7173b7bd44201dcfb265670473b7d749e6809667beeeebce82",
+          "url": "https://raw.githubusercontent.com/blender/blender/9e2066aef7ef/source/blender/python/intern/bpy_rna.cc"
+        }
+      ],
+      "runtime_identity": "matched_capture_attributes_only",
+      "source_identity": "reported_revision_URL; binary_equivalence_unknown",
+      "operation": "Source declaration and array dispatch located",
+      "actual_binary_operation_equivalence": "unknown",
+      "accuracy": "unknown",
+      "missing": "pyrna_py_to_array helper, generated RNA write code, actual binary conversion/rounding unbound; scalar branch is not tuple proof"
+    },
+    {
+      "id": "XYZ_matrix",
+      "locators": [
+        "math_rotation_c.cc:1638",
+        "math_rotation_c.cc:1710"
+      ],
+      "evidence": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-08_2055_main_evidence_audit_v47/data/e0_capture.json",
+          "sha256": "1c1d9d46a0842f1e2be9869d73bfb637cbb21866e2b420e5cd8d930789f9a17d"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-08_2055_main_evidence_audit_v47/data/source_archive/math_rotation_c.cc",
+          "sha256": "58fa312f5765ae55a84f9f68d8f809bf7e7ac61e220adb9d93ac7ce16f300260",
+          "url": "https://raw.githubusercontent.com/blender/blender/9e2066aef7ef/source/blender/blenlib/intern/math_rotation_c.cc"
+        }
+      ],
+      "runtime_identity": "matched_capture_attributes_only",
+      "source_identity": "reported_revision_URL; binary_equivalence_unknown",
+      "operation": "Source XYZ order, double trig/intermediates and float outputs located",
+      "actual_binary_operation_equivalence": "unknown",
+      "accuracy": "unknown",
+      "missing": "Actual callsite, libm error contract, complete compiled arithmetic DAG unknown"
+    },
+    {
+      "id": "parent_chain",
+      "locators": [
+        "object.cc:2902",
+        "object.cc:3108",
+        "object.cc:3386",
+        "object_update.cc:54",
+        "object_update.cc:62",
+        "math_matrix_c.cc:217"
+      ],
+      "evidence": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-08_2055_main_evidence_audit_v47/data/e0_capture.json",
+          "sha256": "1c1d9d46a0842f1e2be9869d73bfb637cbb21866e2b420e5cd8d930789f9a17d"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-08_2055_main_evidence_audit_v47/data/source_archive/object.cc",
+          "sha256": "a0e3d890c650aab94f74204a66cae12a75f85e011e1ae550597b1bc10a8fe1f5",
+          "url": "https://raw.githubusercontent.com/blender/blender/9e2066aef7ef/source/blender/blenkernel/intern/object.cc"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-08_2055_main_evidence_audit_v47/data/source_archive/object_update.cc",
+          "sha256": "97450819813757f7457e72248190e68faf15c6954a585223b12e23cb4d57831a",
+          "url": "https://raw.githubusercontent.com/blender/blender/9e2066aef7ef/source/blender/blenkernel/intern/object_update.cc"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-08_2055_main_evidence_audit_v47/data/source_archive/math_matrix_c.cc",
+          "sha256": "ef68e49a889b67e8628fb8a731ab15cc16b6bb0ecd978d99cfdf179fdfdb4c79",
+          "url": "https://raw.githubusercontent.com/blender/blender/9e2066aef7ef/source/blender/blenlib/intern/math_matrix_c.cc"
+        }
+      ],
+      "runtime_identity": "matched_capture_attributes_only",
+      "source_identity": "reported_revision_URL; binary_equivalence_unknown",
+      "operation": "Source local basis and parent * parentinv * local order located",
+      "actual_binary_operation_equivalence": "unknown",
+      "accuracy": "unknown",
+      "missing": "Actual compile branch/SIMD implementation, each parent type branch binding, complete roundoff chain unknown"
+    },
+    {
+      "id": "world_vertex",
+      "locators": [
+        "validate_local_pose.py:25",
+        "mathutils_Matrix.cc:3031",
+        "mathutils_Matrix.cc:3076"
+      ],
+      "evidence": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-08_2055_main_evidence_audit_v47/data/e0_capture.json",
+          "sha256": "1c1d9d46a0842f1e2be9869d73bfb637cbb21866e2b420e5cd8d930789f9a17d"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-08_2055_main_evidence_audit_v47/data/source_archive/mathutils_Matrix.cc",
+          "sha256": "221e84672da3ad26bf7dd9127ce3ee2e22e799cce982517f515699c8e8c19c3b",
+          "url": "https://raw.githubusercontent.com/blender/blender/9e2066aef7ef/source/blender/python/mathutils/mathutils_Matrix.cc"
+        }
+      ],
+      "runtime_identity": "matched_capture_attributes_only",
+      "source_identity": "reported_revision_URL; binary_equivalence_unknown",
+      "operation": "B42 evaluated matrix @ local vector call matched; source vector dispatch located",
+      "actual_binary_operation_equivalence": "unknown",
+      "accuracy": "unknown",
+      "missing": "column_vector_multiplication and callbacks/evaluated mesh provenance not fully bound; Matrix*Matrix is not Matrix*Vector"
+    },
+    {
+      "id": "libm_environment",
+      "locators": [
+        "e0_capture.json#/symbol_origins",
+        "e0_capture.json#/floating_environment"
+      ],
+      "evidence": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-08_2055_main_evidence_audit_v47/data/e0_capture.json",
+          "sha256": "1c1d9d46a0842f1e2be9869d73bfb637cbb21866e2b420e5cd8d930789f9a17d"
+        }
+      ],
+      "runtime_identity": "matched_capture_attributes_only",
+      "source_identity": "see_runtime_and_original_script",
+      "operation": "Loaded UUID and symbol origins matched; fegetround raw0 recorded",
+      "actual_binary_operation_equivalence": "unknown",
+      "accuracy": "unknown",
+      "missing": "Precision contract, true callsite, matching FE ABI, FMA/FTZ unknown"
+    }
+  ],
+  "original_setter_and_world_extraction": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1935_main_pose_validation_v42/scripts/validate_local_pose.py",
+    "sha256": "57aa06ef6177e8348e8564bb050f6f06c3e1228d72afb6d6be9550de76a06c0f"
+  },
+  "continuous_error_proven": false,
+  "source_search_stopped": true,
+  "stop_reason": "No linked-library accuracy contract or complete actual compiled DAG; do not expand audit or sample angles",
+  "no_geometry_computation": true
+}

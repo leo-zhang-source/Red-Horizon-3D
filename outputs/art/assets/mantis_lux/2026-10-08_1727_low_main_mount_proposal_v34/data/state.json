@@ -1,0 +1,30 @@
+{
+  "role": "B_WEAPONS",
+  "assignment": "P15_LOW_MAIN_MOUNT_PROPOSAL",
+  "status": "single_low_layout_fixed_with_quantified_upper_frame_boundary_issue",
+  "model_authorized": false,
+  "model_attempts_consumed": 0,
+  "P02_used": 1,
+  "P02_remaining": 2,
+  "program": "height/source/interface and whole-interval external surface evidence complete; open-source containment limits explicit; full internal joint verification remains a future gate",
+  "visual": "B viewed final3 complete diagrams; P observed compact improvement; no final effect acceptance",
+  "next": "P fixed packet -> C independent coverage -> P with C result to A for upper-frame overhang boundary; no model or second layout",
+  "running_processes": [],
+  "model_created": false,
+  "layout_variants_tested": 1,
+  "actual_boundary_issue": {
+    "upper_frame_max_overhang_m": 3.63292350451286,
+    "yaw_degrees": [
+      -25,
+      25
+    ],
+    "part": "B21.laser.support.yaw_bridge",
+    "fixed_seat_and_foundation_source_missing": 0
+  },
+  "candidate": "none",
+  "comparison_bounds": {
+    "neutral_nine_maxZ": 182.5,
+    "plinth_max_thickness": 21.12379276045118
+  },
+  "service_event": "P-reported capacity issue logged, no budget change"
+}

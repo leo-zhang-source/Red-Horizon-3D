@@ -1,0 +1,25 @@
+{
+  "blender_version": "5.2.1 LTS",
+  "binary": "/Applications/Blender.app/Contents/MacOS/Blender",
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "cpu_count": 10,
+  "hardware": {
+    "hw.model": "Mac16,12",
+    "hw.memsize": "17179869184",
+    "machdep.cpu.brand_string": "Apple M4"
+  },
+  "addons": [
+    "io_anim_bvh",
+    "io_curve_svg",
+    "io_mesh_uv_layout",
+    "io_scene_fbx",
+    "io_scene_gltf2",
+    "cycles",
+    "pose_library",
+    "bl_pkg"
+  ],
+  "source_renderer": "CYCLES",
+  "task_renderer": "CYCLES CPU 12 samples planned for blockout",
+  "dependencies": "bundled bpy/mathutils/bmesh and Python standard library only; no new install"
+}

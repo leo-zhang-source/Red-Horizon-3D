@@ -1,0 +1,22 @@
+{
+  "run_id": "2026-10-08_1935_main_pose_validation_v42",
+  "title": "B weapons P23 same-candidate readonly local pose validation",
+  "status": "fixed_readonly_pose_validation_pass_C_review_pending",
+  "source_run": "2026-10-08_1821_main_mount_correction2_v38",
+  "main_artifacts": [
+    "reports/HANDOFF.md",
+    "reports/METHOD.md",
+    "data/fixed_handoff.json",
+    "data/pose_result.json",
+    "data/pose_index.json",
+    "data/restoration.json"
+  ],
+  "tags": [
+    "mantis_lux",
+    "B_WEAPONS",
+    "P23",
+    "readonly_pose",
+    "C_review_pending"
+  ],
+  "note": "P serial registration only; one method/one execution, model0,117poses pass; old100fail reproduced; physical8stages/render not run"
+}

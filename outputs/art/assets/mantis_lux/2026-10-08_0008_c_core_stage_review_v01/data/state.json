@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-10-08_0008_c_core_stage_review_v01",
+  "role": "C independent read-only inspection",
+  "project_stage": "first overall blockout / fixed core diagnostic stage",
+  "status": "core_R3_stage_design_visual_failed_return_A_P",
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+    "sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+    "accepted": false
+  },
+  "B_handoff": "outputs/art/assets/mantis_lux/2026-10-07_2351_core_module_v16/data/diagnostic_handoff.json",
+  "handoff_check": "data/handoff_check.json",
+  "report": "reports/CORE_STAGE_REVIEW.md",
+  "visual_evidence": "data/visual_review.json",
+  "validation": {
+    "fixed_package_hashes": "passed_43_of_43",
+    "approved_concepts_personally_viewed": 2,
+    "candidate_views_personally_viewed": 5,
+    "design_visual": "failed",
+    "C_Blender_geometry_check": "not_run",
+    "whole_ship_assembly": "not_reviewed",
+    "user_acceptance": "not_run"
+  },
+  "issues": ["CORE-C01", "CORE-C02", "CORE-C03", "CORE-C04", "CORE-C05"],
+  "next_action": "Send the fixed-stage independent issue list to A and P. P assigns bounded local correction to B_CORE; C checks a newly frozen candidate, including registered geometry measurement if needed."
+}

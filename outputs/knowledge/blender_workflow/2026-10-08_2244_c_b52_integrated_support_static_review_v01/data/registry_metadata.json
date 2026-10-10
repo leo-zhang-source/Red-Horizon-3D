@@ -1,0 +1,9 @@
+{
+  "run_id": "2026-10-08_2244_c_b52_integrated_support_static_review_v01",
+  "title": "C independent static review of B52 integrated low-shoulder support proposal",
+  "status": "complete",
+  "version": "v01",
+  "source_runs": ["2026-10-08_2223_integrated_support_proposal_v52", "2026-10-08_2223_integrated_support_revision_plan_v33", "2026-10-08_2214_c_b51_support_proposal_review_v01"],
+  "primary_outputs": ["reports/B52_STATIC_REVIEW.md", "data/static_audit.json", "data/definition_conditions.json", "data/visual_receipt.json"],
+  "tags": ["mantis_lux", "C", "main_mount", "B52", "P33", "static_review", "readonly"]
+}

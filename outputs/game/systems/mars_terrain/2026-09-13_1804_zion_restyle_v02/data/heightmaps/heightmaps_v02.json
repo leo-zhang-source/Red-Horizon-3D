@@ -1,0 +1,38 @@
+{
+  "new_badland_v02": {
+    "ms": 984,
+    "n": 512,
+    "step": 2.0,
+    "x0": 2338.0,
+    "z0": -3612.0
+  },
+  "new_dune_site_v02": {
+    "ms": 1070,
+    "n": 512,
+    "step": 2.0,
+    "x0": -14912.0,
+    "z0": -16512.0
+  },
+  "new_slickrock_v02": {
+    "ms": 836,
+    "n": 512,
+    "step": 2.0,
+    "x0": 6388.0,
+    "z0": -4512.0
+  },
+  "old_badland_site": {
+    "n": 512,
+    "source": "plan batch v01 map",
+    "step": 2.0,
+    "x0": 2338.0,
+    "z0": -3612.0
+  },
+  "old_dune_site": {
+    "n": 512,
+    "source": "plan batch v01 map",
+    "step": 2.0,
+    "x0": -14912.0,
+    "z0": -16512.0
+  },
+  "tag": "v02"
+}

@@ -1,0 +1,83 @@
+{
+  "candidate_sha256": "0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f",
+  "views": {
+    "local_top": {
+      "seconds": 11.124051040969789,
+      "location": [
+        25,
+        87,
+        350
+      ],
+      "target": [
+        25,
+        87,
+        238
+      ],
+      "scale": 55,
+      "disclosure": "Original all materials/lights/world, no hidden neighbors. Temporary diagnostic cameras only; occluded surfaces are not accepted by image."
+    },
+    "local_low_oblique": {
+      "seconds": 12.216209915990476,
+      "location": [
+        70,
+        220,
+        237
+      ],
+      "target": [
+        25,
+        87,
+        238.4
+      ],
+      "scale": 55,
+      "disclosure": "Original all materials/lights/world, no hidden neighbors. Temporary diagnostic cameras only; occluded surfaces are not accepted by image."
+    },
+    "side_back_interface": {
+      "seconds": 14.219213125004899,
+      "location": [
+        115,
+        87,
+        242
+      ],
+      "target": [
+        25,
+        87,
+        238
+      ],
+      "scale": 52,
+      "disclosure": "Original all materials/lights/world, no hidden neighbors. Temporary diagnostic cameras only; occluded surfaces are not accepted by image."
+    },
+    "full_core_context": {
+      "seconds": 7.735386083950289,
+      "location": [
+        280,
+        570,
+        375
+      ],
+      "target": [
+        0,
+        -30,
+        247
+      ],
+      "scale": 530,
+      "disclosure": "Original all materials/lights/world, no hidden neighbors. Temporary diagnostic cameras only; occluded surfaces are not accepted by image."
+    },
+    "foot_interface": {
+      "seconds": 10.892866250011139,
+      "location": [
+        25,
+        170,
+        227
+      ],
+      "target": [
+        7,
+        122,
+        226
+      ],
+      "scale": 28,
+      "disclosure": "Original all materials/lights/world, no hidden neighbors. Temporary diagnostic cameras only; occluded surfaces are not accepted by image."
+    }
+  },
+  "settings": "Cycles CPU24 samples1200x900 denoising;4matched B25 views+readable foot attempt",
+  "peak_rss_bytes_macos": 2070315008,
+  "blender": "5.2.1 LTS"
+}

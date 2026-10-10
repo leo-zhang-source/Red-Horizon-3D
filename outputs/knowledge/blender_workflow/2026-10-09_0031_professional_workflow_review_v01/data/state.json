@@ -1,0 +1,14 @@
+{
+  "status": "completed_research_report",
+  "scope": "web research and comparison report only",
+  "production": "user_paused",
+  "rules_changed": false,
+  "modeling_executed": false,
+  "next_step": "User reviews report; no rule changes or modeling resumption authorized by this research",
+  "source_count": 14,
+  "report": "reports/专业建模流程对照报告.md",
+  "source_catalog": "data/sources.json",
+  "validation": "data/report_checks.json",
+  "source_limits": "Two Blender pages use official search-index relevant text after direct402; no full GDC video watched",
+  "empirical_effectiveness": "not_tested"
+}

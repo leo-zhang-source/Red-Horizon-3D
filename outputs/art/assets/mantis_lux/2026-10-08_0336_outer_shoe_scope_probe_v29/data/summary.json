@@ -1,0 +1,42 @@
+{
+  "checks": {
+    "all1943objects_scene_exact": true,
+    "source_bytes_exact": true,
+    "lower164_exact": true,
+    "perimeter34_exact": true,
+    "raw_eval_vertices_exact": true,
+    "raw_eval_polygons_exact": true,
+    "closed_triangle_topology": true,
+    "top_bottom_vertex_sets_disjoint": true,
+    "thickness_covers_top": true,
+    "positive_vertical_thickness": true
+  },
+  "all_passed": true,
+  "counts": {
+    "upper": 164,
+    "lower": 164,
+    "vertical": 68
+  },
+  "vertices": 200,
+  "polygons": 362,
+  "triangles": 396,
+  "thickness_range": [
+    0.7949981689453125,
+    5.355987548828125
+  ],
+  "top_projected_area": 123.62865640651762,
+  "contact_union_area": 70.85023089889658,
+  "contact_gap_extrema": [
+    0.0049896240234375,
+    0.02000000000015234
+  ],
+  "contact_shoe_faces": 131,
+  "contact_brace_faces": 11,
+  "contact_overlap_pairs": 0,
+  "input_sha256": "ddfff263629ee9fe39ca54d20e36f2cba6ef2679ed7bd4404ea68233d5ba3df4",
+  "blender": "5.2.1 LTS",
+  "executable": "/Applications/Blender.app/Contents/MacOS/Blender",
+  "seconds": 0.8887046669842675,
+  "peak_rss_bytes_macos": 357122048,
+  "model_changes": 0
+}

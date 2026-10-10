@@ -1,0 +1,21 @@
+{
+  "status": "completed_trial_and_evaluation_model_failed",
+  "production_at_record": "user_paused",
+  "P_thread": "01a11a3c-0039-74d2-bbd6-3ea560c215ce",
+  "trial_boundary": "reports/TRIAL_BOUNDARY.md",
+  "stop_after": "one_local_stage_result_or_budget_or_blocker",
+  "D_created": false,
+  "P_plan_path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38",
+  "received_at": "2026-10-09T00:53:48-07:00",
+  "hard_stop_at": "2026-10-09T01:53:48-07:00",
+  "selected_module": "B16.core.contact.carrier.06",
+  "next_action": "等待用户决定是否另行授权；不自行继续模型或流程改造。",
+  "observed_P_status": "released_B_preparation_C_early_review",
+  "production_outcome": "candidate_failed_C_structure_checks",
+  "trial_stopped": true,
+  "production_phase": "user_paused",
+  "elapsed_to_stop_seconds": 1583.063723,
+  "context_assembly": "saved_diagnostic_only_reopen_render_C_acceptance_not_executed",
+  "evaluation": "reports/EVALUATION.md",
+  "evidence_check": "data/evaluation_record_checks.json"
+}

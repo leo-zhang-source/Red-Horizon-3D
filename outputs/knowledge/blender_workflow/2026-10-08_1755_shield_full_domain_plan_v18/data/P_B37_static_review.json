@@ -1,0 +1,54 @@
+{
+  "task_id": "B37_FULL_DOMAIN_NUMERIC_ONCE",
+  "time_utc": "2026-10-09T01:18:07.824657+00:00",
+  "B_request_sha256": "fa8b92ce04afbbe70ac2d9c9efc01da9e64fae76d0467e8d65da55f5ec66ea00",
+  "normalized_registration_sha256": "f4881bc339e4ad81db9281e830954a49f694b5acb6413ef5e01aa31dffe15972",
+  "scope_review": "accepted_for_single_bounded_numerical_execution_not_method_pass",
+  "scripts_read_full": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37/scripts/draw_evidence.py",
+      "sha256": "9f1d74c9fcf2f341ad6d260455fdc9342b05e4b7a6752c8aa9e8f28bf0ee97ca",
+      "bytes": 2632
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37/scripts/exact_graph.py",
+      "sha256": "36487458b82fca31e16f14f635bf50b14b3305f73450766226b6fd4b9a7a4663",
+      "bytes": 7101
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37/scripts/prepare_registration.py",
+      "sha256": "708cadd5ea76d67936733964f8cd1680e2c18e4de3a4468691fae3948c268a44",
+      "bytes": 5162
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37/scripts/run_bounded.py",
+      "sha256": "1700649acf946ac817897a8a98e8702876a80f54d0c47c50b3e0f14fb1714a2a",
+      "bytes": 5709
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37/scripts/validate_domains.py",
+      "sha256": "5e887a0d9228d9c39a5eb330bb3cd19dbe97cefa25516a05d69277e32a74548b",
+      "bytes": 27257
+    }
+  ],
+  "findings": [
+    "Read all570 lines across5scripts plus SPEC/PLAN/RESOURCE_PLAN/parameters. Only data/previews/log outputs in assigned B37. No bpy/Blender/model creation/save/export or old-batch writes.",
+    "Exclusive start marker before worker; fixed inputs/scripts/scope/parameters before-after checks; one worker and no retry/alternate representation. Complete typed inventory precedes per-part graph, earliest failure stops and later checks remain unperformed.",
+    "Actual source identities and entire-boundary/coverage checks included; no nearest fill or positive-area deletion threshold. Final method correctness/results require actual evidence and independent C, not this P static scope review.",
+    "Immutable directfloat32 representation; original bounds/tolerances maintained; numeric outputs do not claim actual solid topology/visual/protected-scene validation.",
+    "Resource sizes fixed:12000segments/60000events/60000edges/50000nodes/30000cycles, no dense N² arrays; limited per-primitive allocation supports conservative sampled RSS margin. Estimated5–20min/0.4–2GiB unmeasured.",
+    "Worker1680s, watchdog1740s/6GiB sampled stop, journal1775s. Process exit races handled; finally records partials/exceptions/unknown peak. 8GiB is operational ceiling with2GiB margin, not kernel hard guarantee. Measurement failure stops. No installation."
+  ],
+  "not_authorized": [
+    "second_execution",
+    "model",
+    "Blender",
+    "design_change",
+    "current",
+    "assembly",
+    "export",
+    "Godot"
+  ],
+  "execution_budget": 1,
+  "used_before_registration": 0
+}

@@ -1,0 +1,23 @@
+{
+  "assignment": "P31_MAIN_VISUAL_DIAGNOSTIC",
+  "role": "B_WEAPONS",
+  "status": "diagnostic_render_complete_visual_concerns_pending_C_A",
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/workfiles/main_mount_correction2.blend",
+    "sha256": "fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a"
+  },
+  "Blender_runs": 1,
+  "views_rendered": 3,
+  "views_actually_opened_by_B": 3,
+  "model_writes": 0,
+  "root_setters": 0,
+  "model_saves": 0,
+  "P02_used": 2,
+  "reserved_not_authorized": 1,
+  "program_protection": "passed",
+  "B_visual": "silhouette concerns and dark interface readability; not accepted",
+  "C_review": "pending",
+  "A_review": "pending",
+  "user_acceptance": "not_claimed",
+  "next": "P sends fixed images and B findings to C/A. No retry or model change."
+}

@@ -1,0 +1,39 @@
+{
+  "role": "P",
+  "status": "completed_single_target_technical_checkpoint",
+  "assignment": "P06_SINGLE_CARRIER_TRIAL",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_0207_single_carrier_trial_plan_v06/reports/TASK_CONTRACT.md",
+    "sha256": "019697cd09a364b9bf62abc01394e1ca5ad1d2452fa38a407143b5aff0900a6d"
+  },
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/workfiles/carrier05_t0.blend",
+    "sha256": "ddfff263629ee9fe39ca54d20e36f2cba6ef2679ed7bd4404ea68233d5ba3df4"
+  },
+  "model_command_registered": true,
+  "budget": {
+    "initial": 1,
+    "max_corrections": 2
+  },
+  "historical_P01_corrections": 3,
+  "C_preflight_basis": "independent fixed data audit, not C Blender extraction",
+  "next_action": "P09 separately scoped base diagnosis; no full core acceptance",
+  "model_task": "B25_BUILD_CARRIER_T0",
+  "fixed_handoff": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/data/fixed_handoff.json",
+    "sha256": "b789ecee149c75f3f5bf94f988fe517b9fd9854c6f63ce2597b478d412fc07b3"
+  },
+  "corrections_used": 0,
+  "C_review": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0237_c_single_carrier_t0_review_v01/reports/CORE_CARRIER_T0_REVIEW.md",
+    "sha256": "0aff8b92a351aa0a86c491db985f202b5600d395bbceb9fa03a1a80e238b1a80"
+  },
+  "C_actual_reopen": "completed",
+  "accepted_scope": "carrier05 structural/contact technical only; whole core remains failed",
+  "checkpoint_created": true,
+  "checkpoint": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/models/checkpoints/carrier05_context_technical_checkpoint.blend",
+    "sha256": "ddfff263629ee9fe39ca54d20e36f2cba6ef2679ed7bd4404ea68233d5ba3df4"
+  },
+  "checkpoint_verification": "P09/logs/04_checkpoint_bytes.log actual exit0; B byte copy, no resave"
+}

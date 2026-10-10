@@ -1,0 +1,88 @@
+{
+  "assignment": "P15_LOW_MAIN_MOUNT_PROPOSAL",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_1727_low_main_mount_plan_v15/reports/TASK_CONTRACT.md",
+    "sha256": "96fada5e7c1f9879619bce21cee3894ea1c969c8e1e957d5fe9e05996ece946e"
+  },
+  "inputs": [
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_1723_main_mount_layout_limits_v16/reports/DECISION.md",
+      "sha256": "b28d7288e3e36b4cd89bbbc7ec2e51c50ac7bad3b1815213065a2c030142b037"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_0357_main_mount_proposal_plan_v12/reports/TASK_CONTRACT.md",
+      "sha256": "613e6fb2b86a8f49b1f9b2278e87c8c219b7ab2d40f5524487a786a25b31e4ab"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/fixed_handoff.json",
+      "sha256": "fbfffa48e89afd2aaa3344f0269dd0a59fbab76b49d443a00553cb0f353bf8bd"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/reports/PROPOSAL.md",
+      "sha256": "6f4958db275d9a217f1875653bc44e14b1205478bf0e736270b621973b6d6b2e"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/reports/FIGURE_REVIEW.md",
+      "sha256": "7a764308b28b11155fc009ef023141bc23496973a31708b22a35b4daa34f5423"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/reports/CHECK_PLAN.md",
+      "sha256": "dc78586cc01fc44832d483f1399fd9613d17f729e3896412a674d5b65e8d5440"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+      "sha256": "701acfb9aca85d98f97c46b30d1bf1853be7e849df6d4220de02133d6b81cf68"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_0353_main_gun_mount_direction_v15/reports/DESIGN_FEEDBACK.md",
+      "sha256": "6881e0a56b70fbc9b0164fbb24b7030b7b17d6d15f92505c34ee6197e050c7ca"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0346_c_main_seat_v2_visual_review_v01/reports/VISUAL_REVIEW.md",
+      "sha256": "ce8cbfd8f2982f21d784753b58f4129c09954374f43541f42727d1ca48336c05"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/fixed_handoff.json",
+      "sha256": "84aacf840bcd1b32a4b45fb395cee0f4ed9ecf8cbae927b7b9e71cfea1c9cf6f"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/workfiles/main_seat_correction1.blend",
+      "sha256": "fded2c7295acfe6b67723269365182b27255028e0e3f0d3a0785e71d24c3d2f6"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/scene_manifest_correction1.json",
+      "sha256": "37bc23fa50257551597d5ac36dd47a99a79218ae8c4387a4efd0b9ccaaf000e5"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/actual_geometry.json",
+      "sha256": "b526f16971ed6a7f3d118ad5c431f3e9f644355e744c68211be3b4eeca3f236d"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/deck_domains.json",
+      "sha256": "ede509735aeb8f54a5e1ee2107eb079ef311f41531be0430f0d99145b53d23e3"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/reports/INSET_REPAIR_PROPOSAL.md",
+      "sha256": "48ee2124158633e6bf33a0064e5a4f5294ada74f7dfc4d0387bb3b8634ff237b"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_0201_main_seat_repair_plan_v05/data/target_groups.json",
+      "sha256": "e8750de9cfc495a5969e3a48ea73c73c67fc972659315a09cfca805a2d723ca9"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+      "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+      "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+      "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+    }
+  ],
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_1727_low_main_mount_proposal_v34",
+  "model_budget": 0,
+  "next_action": "B one low numeric proposal under A1723 limits"
+}

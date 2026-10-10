@@ -1,0 +1,14 @@
+{
+  "role": "A",
+  "status": "design_boundary_decided_send_P",
+  "decision": "reports/DECISION.md",
+  "project_stage_ref": "config/blender_workflow_control.json",
+  "candidate_verified": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_weapon_support_sample_v19/workfiles/main_support_a0.blend",
+    "sha256": "bac771bab4303c49d2a4c140bff93e3da53b7e8fa418ab6f5d7015c9bbca711a"
+  },
+  "visual_evidence": "A viewed 3 actual a0 images plus approved v09 concept",
+  "decision_scope": "candidate local support/axis arrangement may change; original mounts and approved effects remain protected",
+  "model_operations": false,
+  "next_action": "P updates precise task/interfaces, B implements, C reviews new fixed version; no user reapproval of existing design"
+}

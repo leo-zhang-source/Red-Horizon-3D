@@ -1,0 +1,9 @@
+{
+  "run_id": "2026-10-08_2029_c_main_front3_independent_review_v01",
+  "title": "C independent B43 front-three physical review",
+  "status": "complete_front3_bounded_review_remaining_checks_unknown",
+  "version": "v01",
+  "source_runs": ["2026-10-08_2011_main_physical_checks_v43", "2026-10-08_2011_main_physical_checks_plan_v24", "2026-10-08_1935_main_pose_validation_v42"],
+  "primary_outputs": ["reports/INDEPENDENT_FRONT3_REVIEW.md", "data/source_audit.json", "data/interface_audit.json", "data/external_audit.json"],
+  "tags": ["mantis_lux", "C", "main_mount", "readonly", "physical_check"]
+}

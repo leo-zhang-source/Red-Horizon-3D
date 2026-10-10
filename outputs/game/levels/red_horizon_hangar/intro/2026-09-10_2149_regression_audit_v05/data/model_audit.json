@@ -1,0 +1,35 @@
+{
+  "models": [
+    {
+      "path": "/Users/leozhang/Desktop/red horizon 3D/godot_project/assets/Red_Horizon_ARES07_Godot_v11.glb",
+      "sha256": "585d50c835c01a24425e25c08218dd36cd3376159ff2e5716f30f04bf9f98de4",
+      "binary_sha256": "40fba07f8f649d2d37fcf6881445e8aa79be132330a11d220d62ff517ff8d060",
+      "meshes": 2451,
+      "images": 29,
+      "animations": 0,
+      "asset": {
+        "generator": "Khronos glTF Blender I/O v5.2.40",
+        "version": "2.0"
+      }
+    },
+    {
+      "path": "/Users/leozhang/Desktop/red horizon 3D/godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay.glb",
+      "sha256": "f87e119bdf6ce2b86a670bab7c1f0f45893245a01c487d3a982ffaf75b9bb7f2",
+      "binary_sha256": "40fba07f8f649d2d37fcf6881445e8aa79be132330a11d220d62ff517ff8d060",
+      "meshes": 2451,
+      "images": 29,
+      "animations": 0,
+      "asset": {
+        "generator": "Khronos glTF Blender I/O v5.2.40",
+        "version": "2.0",
+        "extras": {
+          "source_version": "v11",
+          "source_sha256": "585d50c835c01a24425e25c08218dd36cd3376159ff2e5716f30f04bf9f98de4",
+          "purpose": "main hangar stage 2 gameplay"
+        }
+      }
+    }
+  ],
+  "same_mesh_material_image_data": true,
+  "same_binary_data": true
+}

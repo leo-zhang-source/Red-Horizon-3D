@@ -1,0 +1,35 @@
+{
+  "build_ms_median": {
+    "lod0_ms": 20.232,
+    "lod1_ms": 5.813,
+    "lod2_ms": 1.61,
+    "lod3_ms": 0.537
+  },
+  "checks": 22,
+  "coverage": {
+    "above_60m": 0.117,
+    "badland": 0.578583333333333,
+    "craters_per_100km2": 179.25,
+    "height_range_m": [
+      -63.0649147033691,
+      165.895141601562
+    ],
+    "mesa": 0.289833333333333,
+    "slickrock": 0.421416666666667
+  },
+  "failures": [],
+  "flat_zone_max_dev_m": 0.0000000029802322276673,
+  "height_at_us": 12.61575,
+  "height_at_vs_vertex_max_m": 0.0,
+  "max_abs_height_150_400m_from_hangar": 37.6723136901855,
+  "min_pairwise_rms_m_of_240_patches": 1.34216485824609,
+  "multimesh_layout": "skipped in headless; verified in the windowed capture run",
+  "rocks_per_lod0_chunk_mean": 25.7333333333333,
+  "seed_mean_abs_diff_m": 29.0554191110136,
+  "transect_max_autocorr_lag_2_to_131km": 0.186242384720699,
+  "worst_cross_lod_gap_m": {
+    "lod0_1": 1.16164684295654,
+    "lod1_2": 3.10338592529297,
+    "lod2_3": 8.40351486206055
+  }
+}

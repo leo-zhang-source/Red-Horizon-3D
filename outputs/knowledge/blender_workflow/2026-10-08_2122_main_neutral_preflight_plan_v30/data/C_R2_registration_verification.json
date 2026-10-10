@@ -1,0 +1,15 @@
+{
+  "registration_path": "outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/data/registration_request_r2.json",
+  "registration_sha256": "0ad99ac2ab0e093cb5431831527dee98367452e1c8024dbb6bb0e6d8a16799eb",
+  "verified_bindings": 14,
+  "argv": [
+    "/usr/bin/python3",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/scripts/run_supervised_r2.py",
+    "--registration",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/data/registration_request_r2.json"
+  ],
+  "scope": "C independent 26 single meshes plus four ordered reference coordinates only",
+  "code_review": "all R1 geometry and supervisor plus complete R2 diff and terminal controls read; requested completion fixes resolved",
+  "actual_execution": false,
+  "ready_for_single_heavy_registration": true
+}

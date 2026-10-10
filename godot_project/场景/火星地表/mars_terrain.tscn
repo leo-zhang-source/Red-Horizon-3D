@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://场景/火星地表/mars_terrain_streamer.gd" id="1"]
+[ext_resource type="Resource" path="res://场景/火星地表/default_mars_terrain.tres" id="2"]
+
+[node name="MarsTerrain" type="Node3D"]
+script = ExtResource("1")
+settings = ExtResource("2")

@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-10-06T23:26:43-07:00",
+  "mode": "dry_run",
+  "candidate_count": 13,
+  "candidate_bytes": 369110389,
+  "candidates": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-05_1758_mantis_blockout_v01/scripts/__pycache__",
+      "rule": "metadata_junk",
+      "kind": "directory",
+      "age_days": 1.22,
+      "size_bytes": 14240
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-05_1829_front_layout_v02/scripts/__pycache__",
+      "rule": "metadata_junk",
+      "kind": "directory",
+      "age_days": 1.2,
+      "size_bytes": 19233
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-05_2004_alien_decks_v03/models/.DS_Store",
+      "rule": "metadata_junk",
+      "kind": "file",
+      "age_days": 1.08,
+      "size_bytes": 6148
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-05_2004_alien_decks_v03/scripts/__pycache__",
+      "rule": "metadata_junk",
+      "kind": "directory",
+      "age_days": 1.14,
+      "size_bytes": 19231
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_1734_exterior_detail_v04/scripts/__pycache__",
+      "rule": "metadata_junk",
+      "kind": "directory",
+      "age_days": 0.24,
+      "size_bytes": 23689
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2009_bow_propulsion_v05/scripts/__pycache__",
+      "rule": "metadata_junk",
+      "kind": "directory",
+      "age_days": 0.14,
+      "size_bytes": 18798
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/scripts/__pycache__",
+      "rule": "metadata_junk",
+      "kind": "directory",
+      "age_days": 0.13,
+      "size_bytes": 18800
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2127_motion_design_v07/scripts/__pycache__",
+      "rule": "metadata_junk",
+      "kind": "directory",
+      "age_days": 0.08,
+      "size_bytes": 18796
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2216_propulsion_rework_v08/scripts/__pycache__",
+      "rule": "metadata_junk",
+      "kind": "directory",
+      "age_days": 0.05,
+      "size_bytes": 18804
+    },
+    {
+      "path": "outputs/game/systems/frontal_combat/2026-09-13_2251_frontal_combat_v01/temp/godot_copy/.godot",
+      "rule": "historical_engine_cache",
+      "kind": "directory",
+      "age_days": 22.94,
+      "size_bytes": 122995147
+    },
+    {
+      "path": "outputs/game/systems/frontal_combat/2026-09-14_2115_m5_validation_v02/temp/godot_copy/.godot",
+      "rule": "historical_engine_cache",
+      "kind": "directory",
+      "age_days": 22.09,
+      "size_bytes": 122995150
+    },
+    {
+      "path": "outputs/game/systems/mars_terrain/2026-09-13_1637_zion_restyle_plan_v01/temp/godot_copy/.godot",
+      "rule": "historical_engine_cache",
+      "kind": "directory",
+      "age_days": 23.3,
+      "size_bytes": 122956205
+    },
+    {
+      "path": "outputs/knowledge/mantis_handoff/2026-10-05_2236_combat_exploration_v01/.DS_Store",
+      "rule": "metadata_junk",
+      "kind": "file",
+      "age_days": 1.03,
+      "size_bytes": 6148
+    }
+  ],
+  "protected_current_targets": [
+    "godot_project",
+    "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06",
+    "outputs/art/assets/robot_arm/2026-09-08_1735_robot_arm_animation_v09",
+    "outputs/art/worlds/red_horizon_hangar/2026-09-09_1539_texture_tiling_fix_v11",
+    "outputs/game/levels/red_horizon_hangar/exterior/2026-09-13_1341_exterior_v01",
+    "outputs/game/levels/red_horizon_hangar/intro/2026-09-13_1459_distance_limit_off_v12",
+    "outputs/game/levels/red_horizon_hangar/robot_arm/2026-09-09_1648_robot_autoplay_sparks_v02",
+    "outputs/game/systems/classic_shmup/2026-10-04_1628_legacy_parity_v04",
+    "outputs/game/systems/frontal_combat/2026-09-15_1546_arc_dogfight_v03",
+    "outputs/game/systems/mars_terrain/2026-09-12_1824_infinite_terrain_v01",
+    "outputs/game/systems/mars_terrain/2026-09-13_1804_zion_restyle_v02",
+    "outputs/knowledge/animation_workflows/2026-09-09_1532_animation_workflow_lessons_v01",
+    "outputs/knowledge/animation_workflows/2026-09-09_1532_animation_workflow_lessons_v01/reports/animation_workflow_lessons.md"
+  ]
+}

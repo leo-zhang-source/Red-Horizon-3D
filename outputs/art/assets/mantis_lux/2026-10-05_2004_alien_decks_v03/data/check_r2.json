@@ -1,0 +1,207 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "name": "322 original exterior flight core mechanism objects protected",
+      "passed": true,
+      "detail": {
+        "max_error": 0,
+        "bad": []
+      }
+    },
+    {
+      "name": "sampled route floors continuous on flat and stairs",
+      "passed": true,
+      "detail": {
+        "samples": 17169,
+        "failures": []
+      }
+    },
+    {
+      "name": "2.1m headroom above actual sampled ground",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "0.8m-wide body route sweeps clear",
+      "passed": false,
+      "detail": [
+        {
+          "route": "core.lower_destination",
+          "object": "core.wall.v02.26",
+          "at": [
+            -79.5999984741211,
+            -17.948026657104492,
+            -17.200000762939453
+          ]
+        },
+        {
+          "route": "core.lower_destination",
+          "object": "core.wall.v02.26",
+          "at": [
+            -79.5999984741211,
+            -17.948026657104492,
+            -15.899999618530273
+          ]
+        },
+        {
+          "route": "core.lower_destination",
+          "object": "core.wall.v02.26",
+          "at": [
+            -80.0,
+            -18.615388870239258,
+            -17.200000762939453
+          ]
+        },
+        {
+          "route": "core.lower_destination",
+          "object": "core.wall.v02.26",
+          "at": [
+            -80.0,
+            -18.615388870239258,
+            -15.899999618530273
+          ]
+        },
+        {
+          "route": "core.lower_destination",
+          "object": "core.wall.v02.26",
+          "at": [
+            -80.4000015258789,
+            -19.282751083374023,
+            -17.200000762939453
+          ]
+        },
+        {
+          "route": "core.lower_destination",
+          "object": "core.wall.v02.26",
+          "at": [
+            -80.4000015258789,
+            -19.282751083374023,
+            -15.899999618530273
+          ]
+        },
+        {
+          "route": "core.lower_destination",
+          "object": "core.wall.v02.26",
+          "at": [
+            -79.27152252197266,
+            -17.399999618530273,
+            -17.200000762939453
+          ]
+        },
+        {
+          "route": "core.lower_destination",
+          "object": "core.wall.v02.26",
+          "at": [
+            -79.27152252197266,
+            -17.399999618530273,
+            -15.899999618530273
+          ]
+        },
+        {
+          "route": "core.lower_destination",
+          "object": "core.wall.v02.26",
+          "at": [
+            -79.03176879882812,
+            -17.0,
+            -17.200000762939453
+          ]
+        },
+        {
+          "route": "core.lower_destination",
+          "object": "core.wall.v02.26",
+          "at": [
+            -79.03176879882812,
+            -17.0,
+            -15.899999618530273
+          ]
+        },
+        {
+          "route": "core.lower_destination",
+          "object": "core.wall.v02.26",
+          "at": [
+            -78.79202270507812,
+            -16.600000381469727,
+            -17.200000762939453
+          ]
+        },
+        {
+          "route": "core.lower_destination",
+          "object": "core.wall.v02.26",
+          "at": [
+            -78.79202270507812,
+            -16.600000381469727,
+            -15.899999618530273
+          ]
+        }
+      ]
+    },
+    {
+      "name": "six actual stair flights: 0.2m risers / 0.4m treads / >=6m width",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "three 16m-separated functional decks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "nine rooms retain distinct missions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "keel supports terminate at measured inner hull",
+      "passed": true,
+      "detail": {
+        "count": 23,
+        "bad": []
+      }
+    },
+    {
+      "name": "original fly-in and landing route preserved",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "40m inlet still permits three span envelopes",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "lift independent parked platform and closed remote gates",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "airlock has four independently sliding leaves",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coolant supply return and laser power trunk modeled",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous source and 555 runtime files unchanged",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "IDs unique and asset budget respected",
+      "passed": true,
+      "detail": {
+        "objects": 1806,
+        "triangles": 73625
+      }
+    },
+    {
+      "name": "no external texture dependencies",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "triangles": 73625
+}

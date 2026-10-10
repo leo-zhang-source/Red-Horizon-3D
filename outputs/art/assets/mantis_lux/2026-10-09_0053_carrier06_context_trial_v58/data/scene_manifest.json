@@ -1,0 +1,33 @@
+{
+  "source_manifest": "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36/data/scene_manifest.json",
+  "source_sha256": "4b995ca0d2f99216d3dce35e7055da5690cef47fec10811ab7f20bf00ebbc18a",
+  "target": "B16.core.contact.carrier.06",
+  "target_allowed": "fixed donor mesh only; raw mesh assets retained; no geometry reconstruction",
+  "protected_objects": 1942,
+  "protected_target": [
+    "world",
+    "basis",
+    "parent",
+    "materials",
+    "collections",
+    "visibility",
+    "custom",
+    "modifiers"
+  ],
+  "protected_presentation": [
+    "materials",
+    "world",
+    "lights",
+    "cameras"
+  ],
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/workfiles/carrier06_context_diagnostic.blend",
+    "sha256": "aa325e1a086d31728cd472a10da5ac92fcf7abc6210e9e5d173ba9e0479898f3"
+  },
+  "C_status": "P reported failed4degenerate triangles and duplicate coverage; original candidate not accepted",
+  "donor": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/workfiles/carrier06_correction1.blend",
+    "sha256": "5d8cf2eb4ac3872e927a6e2437762a8efe3032258555d078fde61650aeda34a0"
+  },
+  "context_validation": "not_run_after_P_stop"
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "task": "P01_WEAPONS_MAIN_SUPPORT_SAMPLE",
+  "role": "B_WEAPONS",
+  "thread_id": "01a11a48-c1a8-7c22-a651-aa3e545ca499",
+  "project_stage_ref": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/LOCAL_WEAPONS_MAIN_SUPPORT_SAMPLE.md",
+    "sha256": "032faa87f0153158fbef8fe88969aa6625ff4f21066ddf23688b4343b6624bda"
+  },
+  "method_stage": "M2/M3 authorized difficult support sample",
+  "status": "technical_sample_fixed_visual_layout_failed",
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_weapon_support_sample_v19/workfiles/main_support_a1.blend",
+    "sha256": "dc89c71110b9367c0d0b3674d60e108cf1ebc1c3e9129c8d2a7761f0ecd7693b"
+  },
+  "source_candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+    "sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+    "status": "candidate_not_accepted"
+  },
+  "historical_visual_repairs": 3,
+  "new_method_attempt": 1,
+  "repair_limit_after_first": 3,
+  "validation": {
+    "program": "13 checks passed on reopened a1",
+    "visual": "a0 six views failed elevated stance; a1 same form not rendered by P instruction",
+    "C": "new layout review pending",
+    "user": "not_accepted"
+  },
+  "next_action": "P02 contract release then new batch with permitted layout changes",
+  "known_issues": [
+    "Visual elevated stance remains",
+    "Only sampled poses, no continuous motion certification",
+    "Full supply conduit not completed",
+    "22 context omissions assigned surface B"
+  ],
+  "accepted_checkpoint": null,
+  "manifest_path": "data/scene_manifest_a1.json",
+  "updated_at": "2026-10-08T08:03:35.856486+00:00"
+}

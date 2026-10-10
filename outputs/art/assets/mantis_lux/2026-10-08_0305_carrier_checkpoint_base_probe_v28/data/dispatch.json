@@ -1,0 +1,12 @@
+{
+  "role": "P",
+  "status": "released_B_exact_checkpoint_and_readonly_base_diagnosis",
+  "assignment": "P09_CORE_CHECKPOINT_BASE_PROBE",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_0305_core_base_diagnosis_plan_v09/reports/TASK_CONTRACT.md",
+    "sha256": "ba945cf643b9b7289837a3fcd97a260ae22d207e34b877b16c2db8c27017eaab"
+  },
+  "modeling_authorized": false,
+  "checkpoint_copy_authorized": "exact byte copy only by B; only carrier05 accepted",
+  "next_action": "B scoped checkpoint and bounded base05 method diagnosis"
+}

@@ -1,0 +1,387 @@
+{
+  "source": "outputs/art/assets/mantis_lux/2026-10-06_2127_motion_design_v07/data/scene_manifest.json",
+  "scope": "只读设计定位；内部core.*与外部dorsal_core.*明确区分，尚未派发任务",
+  "exterior_reference": [
+    {
+      "id": "dorsal_core.base",
+      "name": "dorsal_core.base",
+      "module": "hull_armor",
+      "parent": null,
+      "type": "MESH",
+      "bounds_world": [
+        [
+          -187.5,
+          -255.0,
+          211.5
+        ],
+        [
+          187.5,
+          120.0,
+          229.5
+        ]
+      ],
+      "protected": true
+    },
+    {
+      "id": "dorsal_core.center",
+      "name": "dorsal_core.center",
+      "module": "hull_armor",
+      "parent": null,
+      "type": "MESH",
+      "bounds_world": [
+        [
+          -85.5,
+          -153.0,
+          225.0
+        ],
+        [
+          85.5,
+          18.0,
+          252.0
+        ]
+      ],
+      "protected": true
+    },
+    {
+      "id": "dorsal_core.clamp.00",
+      "name": "dorsal_core.clamp.00",
+      "module": "hull_armor",
+      "parent": null,
+      "type": "MESH",
+      "bounds_world": [
+        [
+          153.75,
+          -76.5,
+          224.25
+        ],
+        [
+          188.25,
+          -58.5,
+          246.75
+        ]
+      ],
+      "protected": true
+    },
+    {
+      "id": "dorsal_core.clamp.01",
+      "name": "dorsal_core.clamp.01",
+      "module": "hull_armor",
+      "parent": null,
+      "type": "MESH",
+      "bounds_world": [
+        [
+          128.6514129638672,
+          1.5807714462280273,
+          224.25
+        ],
+        [
+          167.52928161621094,
+          34.419227600097656,
+          246.75
+        ]
+      ],
+      "protected": true
+    },
+    {
+      "id": "dorsal_core.clamp.02",
+      "name": "dorsal_core.clamp.02",
+      "module": "hull_armor",
+      "parent": null,
+      "type": "MESH",
+      "bounds_world": [
+        [
+          69.08077239990234,
+          61.15140151977539,
+          224.25
+        ],
+        [
+          101.91922760009766,
+          100.02928161621094,
+          246.75
+        ]
+      ],
+      "protected": true
+    },
+    {
+      "id": "dorsal_core.clamp.03",
+      "name": "dorsal_core.clamp.03",
+      "module": "hull_armor",
+      "parent": null,
+      "type": "MESH",
+      "bounds_world": [
+        [
+          -9.000000953674316,
+          86.25,
+          224.25
+        ],
+        [
+          9.000000953674316,
+          120.75,
+          246.75
+        ]
+      ],
+      "protected": true
+    },
+    {
+      "id": "dorsal_core.clamp.04",
+      "name": "dorsal_core.clamp.04",
+      "module": "hull_armor",
+      "parent": null,
+      "type": "MESH",
+      "bounds_world": [
+        [
+          -101.91922760009766,
+          61.15140151977539,
+          224.25
+        ],
+        [
+          -69.08077239990234,
+          100.02928161621094,
+          246.75
+        ]
+      ],
+      "protected": true
+    },
+    {
+      "id": "dorsal_core.clamp.05",
+      "name": "dorsal_core.clamp.05",
+      "module": "hull_armor",
+      "parent": null,
+      "type": "MESH",
+      "bounds_world": [
+        [
+          -167.52928161621094,
+          1.580770492553711,
+          224.25
+        ],
+        [
+          -128.6514129638672,
+          34.419227600097656,
+          246.75
+        ]
+      ],
+      "protected": true
+    },
+    {
+      "id": "dorsal_core.clamp.06",
+      "name": "dorsal_core.clamp.06",
+      "module": "hull_armor",
+      "parent": null,
+      "type": "MESH",
+      "bounds_world": [
+        [
+          -188.25,
+          -76.5,
+          224.25
+        ],
+        [
+          -153.75,
+          -58.5,
+          246.75
+        ]
+      ],
+      "protected": true
+    },
+    {
+      "id": "dorsal_core.clamp.07",
+      "name": "dorsal_core.clamp.07",
+      "module": "hull_armor",
+      "parent": null,
+      "type": "MESH",
+      "bounds_world": [
+        [
+          -167.52928161621094,
+          -169.41921997070312,
+          224.25
+        ],
+        [
+          -128.6514129638672,
+          -136.58078002929688,
+          246.75
+        ]
+      ],
+      "protected": true
+    },
+    {
+      "id": "dorsal_core.clamp.08",
+      "name": "dorsal_core.clamp.08",
+      "module": "hull_armor",
+      "parent": null,
+      "type": "MESH",
+      "bounds_world": [
+        [
+          -101.91922760009766,
+          -235.02928161621094,
+          224.25
+        ],
+        [
+          -69.08077239990234,
+          -196.1514129638672,
+          246.75
+        ]
+      ],
+      "protected": true
+    },
+    {
+      "id": "dorsal_core.clamp.09",
+      "name": "dorsal_core.clamp.09",
+      "module": "hull_armor",
+      "parent": null,
+      "type": "MESH",
+      "bounds_world": [
+        [
+          -9.0,
+          -255.75,
+          224.25
+        ],
+        [
+          9.0,
+          -221.25,
+          246.75
+        ]
+      ],
+      "protected": true
+    },
+    {
+      "id": "dorsal_core.clamp.10",
+      "name": "dorsal_core.clamp.10",
+      "module": "hull_armor",
+      "parent": null,
+      "type": "MESH",
+      "bounds_world": [
+        [
+          69.08077239990234,
+          -235.02928161621094,
+          224.25
+        ],
+        [
+          101.91922760009766,
+          -196.1514129638672,
+          246.75
+        ]
+      ],
+      "protected": true
+    },
+    {
+      "id": "dorsal_core.clamp.11",
+      "name": "dorsal_core.clamp.11",
+      "module": "hull_armor",
+      "parent": null,
+      "type": "MESH",
+      "bounds_world": [
+        [
+          128.6514129638672,
+          -169.4192352294922,
+          224.25
+        ],
+        [
+          167.52928161621094,
+          -136.5807647705078,
+          246.75
+        ]
+      ],
+      "protected": true
+    },
+    {
+      "id": "dorsal_core.eye",
+      "name": "dorsal_core.eye",
+      "module": "hull_armor",
+      "parent": null,
+      "type": "MESH",
+      "bounds_world": [
+        [
+          -28.5,
+          -96.0,
+          252.75
+        ],
+        [
+          28.5,
+          -39.0,
+          260.25
+        ]
+      ],
+      "protected": true
+    },
+    {
+      "id": "dorsal_core.housing",
+      "name": "dorsal_core.housing",
+      "module": "hull_armor",
+      "parent": null,
+      "type": "MESH",
+      "bounds_world": [
+        [
+          -162.0,
+          -229.5,
+          226.5
+        ],
+        [
+          162.0,
+          94.5,
+          244.5
+        ]
+      ],
+      "protected": true
+    },
+    {
+      "id": "dorsal_core.inner_red",
+      "name": "dorsal_core.inner_red",
+      "module": "hull_armor",
+      "parent": null,
+      "type": "MESH",
+      "bounds_world": [
+        [
+          -99.0,
+          -166.5,
+          250.5
+        ],
+        [
+          99.0,
+          31.5,
+          256.5
+        ]
+      ],
+      "protected": true
+    },
+    {
+      "id": "dorsal_core.iris",
+      "name": "dorsal_core.iris",
+      "module": "hull_armor",
+      "parent": null,
+      "type": "MESH",
+      "bounds_world": [
+        [
+          -123.0,
+          -190.5,
+          244.5
+        ],
+        [
+          123.0,
+          55.5,
+          250.5
+        ]
+      ],
+      "protected": true
+    },
+    {
+      "id": "dorsal_core.outer_red",
+      "name": "dorsal_core.outer_red",
+      "module": "hull_armor",
+      "parent": null,
+      "type": "MESH",
+      "bounds_world": [
+        [
+          -139.5,
+          -207.0,
+          242.25
+        ],
+        [
+          139.5,
+          72.0,
+          249.75
+        ]
+      ],
+      "protected": true
+    }
+  ],
+  "interior_protection": "core.*和内部通路保持只读；同名语义不能扩大范围"
+}

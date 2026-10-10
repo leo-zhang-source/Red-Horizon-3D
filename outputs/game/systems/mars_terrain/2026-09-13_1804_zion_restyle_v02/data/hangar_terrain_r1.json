@@ -1,0 +1,97 @@
+{
+  "checks": 14,
+  "failures": [
+    "former 11 m ridge 18 no longer blocks: ground at -0.2 m",
+    "flat takeoff corridor in front of the door at -0.2 m"
+  ],
+  "rays_near_spawn": {
+    "apron": 0.0,
+    "corridor_z95": 0.0,
+    "former_ridge18": 0.0
+  },
+  "rays_old_patch_area": {
+    "old_slab_edge": {
+      "height_at": 7.50687026977539,
+      "ray": 7.50686645507812
+    },
+    "ridge12": {
+      "height_at": 1.05391097068787,
+      "ray": 1.05715179443359
+    },
+    "ridge13": {
+      "height_at": 1.03725481033325,
+      "ray": 1.03530120849609
+    },
+    "ridge17": {
+      "height_at": 0.905940592288971,
+      "ray": 0.906455993652344
+    }
+  },
+  "settle_s": 1.074,
+  "stats_at_spawn": {
+    "applied": 208,
+    "by_lod": [
+      16,
+      36,
+      96,
+      60
+    ],
+    "chunks": 208,
+    "collision_chunks": 12,
+    "in_flight": 0,
+    "job_ms_total": 1602.398,
+    "jobs_done": 208,
+    "last_apply_ms": 0.043,
+    "max_apply_ms": 3.745,
+    "max_plan_ms": 1.142,
+    "max_process_ms": 361.277,
+    "patch_apply_ms": 361.233,
+    "patch_faces_removed": 1064,
+    "patch_meshes_hidden": 21,
+    "patch_replaced": true,
+    "queued": 0,
+    "ready": 0,
+    "seed": 20260912,
+    "slow_frames": 1,
+    "view_distance": 964.0
+  },
+  "stats_end": {
+    "applied": 505,
+    "by_lod": [
+      15,
+      37,
+      102,
+      80
+    ],
+    "chunks": 234,
+    "collision_chunks": 10,
+    "in_flight": 0,
+    "job_ms_total": 3826.122,
+    "jobs_done": 506,
+    "last_apply_ms": 0.052,
+    "max_apply_ms": 3.745,
+    "max_plan_ms": 5.008,
+    "max_process_ms": 361.277,
+    "patch_apply_ms": 361.233,
+    "patch_faces_removed": 1064,
+    "patch_meshes_hidden": 21,
+    "patch_replaced": true,
+    "queued": 0,
+    "ready": 0,
+    "seed": 20260912,
+    "slow_frames": 1,
+    "view_distance": 964.0
+  },
+  "walker": {
+    "corridor": {
+      "ground": -0.200000002980232,
+      "on_floor": true,
+      "y": -0.199714928865433
+    },
+    "hill": {
+      "ground": 2.60733103752136,
+      "on_floor": true,
+      "y": 2.61565518379211
+    }
+  }
+}

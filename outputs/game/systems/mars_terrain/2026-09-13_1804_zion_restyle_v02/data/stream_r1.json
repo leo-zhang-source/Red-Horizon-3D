@@ -1,0 +1,122 @@
+{
+  "checks": 17,
+  "collision_rays_after_shift": {
+    "max_error_m": 0.0178526639938354,
+    "misses": 0,
+    "points": 21
+  },
+  "collision_rays_initial": {
+    "max_error_m": 0.0330820083618164,
+    "misses": 0,
+    "points": 49
+  },
+  "failures": [],
+  "fly_150": {
+    "coverage_radius_m": 600.0,
+    "distance_km": 1.8,
+    "frames": 1715,
+    "lod0_under_camera": 48,
+    "lod0_under_camera_fraction": 1.0,
+    "max_apply_ms": 2.981,
+    "max_holes": 0,
+    "max_process_ms": 25.634,
+    "samples": 48,
+    "samples_with_holes": 0,
+    "seconds": 12.0,
+    "speed_m_s": 150.0,
+    "streamer_max_plan_ms": 4.569,
+    "streamer_max_process_ms": 4.69,
+    "streamer_slow_frames_over_8ms": 0
+  },
+  "fly_600": {
+    "coverage_radius_m": 400.0,
+    "distance_km": 6.0,
+    "frames": 1449,
+    "lod0_under_camera": 40,
+    "lod0_under_camera_fraction": 1.0,
+    "max_apply_ms": 1.843,
+    "max_holes": 0,
+    "max_process_ms": 4.625,
+    "samples": 40,
+    "samples_with_holes": 0,
+    "seconds": 10.0,
+    "speed_m_s": 600.0,
+    "streamer_max_plan_ms": 4.363,
+    "streamer_max_process_ms": 4.588,
+    "streamer_slow_frames_over_8ms": 0
+  },
+  "freed_with_jobs_in_flight": 8,
+  "initial_load_s": 0.638,
+  "initial_stats": {
+    "applied": 211,
+    "by_lod": [
+      14,
+      42,
+      95,
+      60
+    ],
+    "chunks": 211,
+    "collision_chunks": 11,
+    "in_flight": 0,
+    "job_ms_total": 1716.845,
+    "jobs_done": 211,
+    "last_apply_ms": 0.073,
+    "max_apply_ms": 3.197,
+    "max_plan_ms": 1.16,
+    "max_process_ms": 3.242,
+    "patch_apply_ms": 0.0,
+    "patch_faces_removed": 0,
+    "patch_replaced": false,
+    "queued": 0,
+    "ready": 0,
+    "seed": 20260912,
+    "slow_frames": 0,
+    "view_distance": 964.0
+  },
+  "jump_1000km": {
+    "first_ground_under_camera_ms": 349,
+    "full_view_s": 0.32,
+    "heights": [
+      4.17368316650391,
+      4.86296892166138,
+      8.38590812683105,
+      0.65071427822113,
+      11.5441741943359,
+      16.3378524780273,
+      23.2488555908203,
+      26.5110683441162
+    ],
+    "stats": {
+      "applied": 4557,
+      "by_lod": [
+        14,
+        42,
+        96,
+        59
+      ],
+      "chunks": 211,
+      "collision_chunks": 10,
+      "in_flight": 0,
+      "job_ms_total": 28819.648,
+      "jobs_done": 4557,
+      "last_apply_ms": 0.025,
+      "max_apply_ms": 3.624,
+      "max_plan_ms": 4.701,
+      "max_process_ms": 4.801,
+      "patch_apply_ms": 0.0,
+      "patch_faces_removed": 0,
+      "patch_replaced": false,
+      "queued": 0,
+      "ready": 0,
+      "seed": 20260912,
+      "slow_frames": 0,
+      "view_distance": 964.0
+    },
+    "world_x_km": 1008.09862060547
+  },
+  "origin_shift": {
+    "h_after": -0.572299718856812,
+    "h_before": -0.572299718856812,
+    "jobs_after_shift": 0
+  }
+}

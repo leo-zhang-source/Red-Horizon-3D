@@ -1,0 +1,31 @@
+{
+  "references": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1722_c_core_outer_initial_review_v01/reports/INDEPENDENT_REVIEW.md",
+      "sha256": "6edc7ba0bb61b20321db4a7bca8c61f8db01e7aaa982907cd3d3665d4e10b253"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1722_c_core_outer_initial_review_v01/reports/VISUAL_REVIEW.md",
+      "sha256": "ca16bd63fa8bfedcc05061b2087ca0aee3e7a145ddcee9c2ec9963fdadba598e"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1722_c_core_outer_initial_review_v01/data/structure_audit.json",
+      "sha256": "4d4fecb911ce324929d6f3b37deaa5ba588b9cfc0fa33eabec6d86e57f5713f1"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1722_c_core_outer_initial_review_v01/data/contact_audit.json",
+      "sha256": "b8c106ba55906ac22b295719ee98aa51564c66dc425f208d38d07aa8244908ef"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1722_c_core_outer_initial_review_v01/data/thickness_audit.json",
+      "sha256": "3b7e8a912d985795fc986ccab527f1e37e86302fcb9700b1305b63a08706df7c"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1722_c_core_outer_initial_review_v01/data/pair_audit.json",
+      "sha256": "fc32d39b01c7c3e991272fc1559cf58ce477619ca85be9e0b397a57cf1f8c7ce"
+    }
+  ],
+  "P_read_reports": true,
+  "status": "C_bounded_technical_pass_A_effect_decision_pending",
+  "candidate_sha256": "0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f"
+}

@@ -1,0 +1,47 @@
+{
+  "source_json": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+  "actual_json": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/actual_geometry_r3.json",
+  "source_coordinates": "frozen WORLD binary64 exact rational; matrices not reapplied",
+  "S_object_ids": [
+    "ext.repair_skin.upper",
+    "hull.upper"
+  ],
+  "original_shell_object_ids": [
+    "ext.repair_skin.lower",
+    "ext.repair_skin.upper",
+    "hull.lower",
+    "hull.upper"
+  ],
+  "identity": "original object name and zero-based stored triangle index; all original valid triangles and zero-XY fibres",
+  "static_schema_counts_only": {
+    "hull.upper": {
+      "vertices": 3827,
+      "triangles": 1909
+    },
+    "ext.repair_skin.upper": {
+      "vertices": 44,
+      "triangles": 22
+    },
+    "complete_original_shell_triangles": 3863,
+    "foundation_stored_vertices": 256,
+    "foundation_stored_triangles": 512
+  },
+  "A38": {
+    "object": "B14.laser.foundation",
+    "expected_bottom_Z": "80.5",
+    "expected_bottom_triangles": 128,
+    "expected_bottom_vertices": 128,
+    "inner_outer_edges_each": 64,
+    "validation": "actual extraction/orientation/manifold/hole/partition only during authorized production"
+  },
+  "protected_roots": [
+    "B14.laser.platform",
+    "B14.laser.yaw",
+    "B14.laser.pitch"
+  ],
+  "matrices_and_all_other_protected_properties": "preserved by read-only JSON computation; no model opened or written",
+  "S_domain_policy": "missing valid source in a required closed domain is UNPROVED; no extrapolation",
+  "definition_number_policy": "world floats preserved as exact binary64 rationals; textual design decimal constants including yc expression interpreted as exact decimal rationals; no rounded yc or matrix reapplication",
+  "actual_source_qualification": "not run",
+  "actual_target_values": "not computed"
+}

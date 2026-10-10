@@ -1,0 +1,69 @@
+[
+  {
+    "label": "原机库、巡航、半圆弧和其他既有运行文件未改",
+    "pass": true,
+    "detail": {
+      "count": 327,
+      "changed": []
+    }
+  },
+  {
+    "label": "旧2D工程保持只读",
+    "pass": true,
+    "detail": []
+  },
+  {
+    "label": "全部旧版导出参数和场景有效配置按原样复制",
+    "pass": true,
+    "detail": {
+      "export_declarations": 176,
+      "scenes": 16,
+      "identical_binary_assets": 168
+    }
+  },
+  {
+    "label": "运行不依赖旧工程或测试金标准目录",
+    "pass": true,
+    "detail": {
+      "external": [],
+      "missing": []
+    }
+  },
+  {
+    "label": "parity_checks",
+    "pass": true,
+    "detail": {
+      "count": 47
+    }
+  },
+  {
+    "label": "edge_checks",
+    "pass": true,
+    "detail": {
+      "count": 22
+    }
+  },
+  {
+    "label": "storage_checks",
+    "pass": true,
+    "detail": {
+      "count": 10
+    }
+  },
+  {
+    "label": "旧版与移植版同种子回放一致",
+    "pass": true,
+    "detail": {
+      "samples": 48,
+      "scalar_values": 3392,
+      "max_absolute_error": 0,
+      "difference_count": 0,
+      "first_differences": []
+    }
+  },
+  {
+    "label": "最终验证日志无引擎错误/警告/失败",
+    "pass": true,
+    "detail": []
+  }
+]

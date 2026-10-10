@@ -1,0 +1,25 @@
+{
+  "candidate": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/workfiles/main_seat_correction1.blend",
+  "sha256": "fded2c7295acfe6b67723269365182b27255028e0e3f0d3a0785e71d24c3d2f6",
+  "source": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0056_main_gun_seating_v21/workfiles/main_seating_l0.blend",
+    "sha256": "40f4ce91f48f5b07a39a784b07d960b57772ec3f443fe56a5d37567bd4b87de6"
+  },
+  "attempt": "P02 correction1",
+  "deleted_owned": [
+    "B15.laser.support.fore_web.-1",
+    "B15.laser.support.fore_web.1",
+    "B15.laser.support.aft_web.-1",
+    "B15.laser.support.aft_web.1"
+  ],
+  "non_target_differences": [],
+  "objects": 1938,
+  "seat_source_cells": 13,
+  "seat_planar_polygons": 522,
+  "seat_lower_triangles": 2026,
+  "seat_boundary_edges": 88,
+  "seconds": 0.9534695000038482,
+  "rss_bytes": 368328704,
+  "technical_status": "saved only; independent checks not run",
+  "visual_status": "not_rendered"
+}

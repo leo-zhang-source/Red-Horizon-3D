@@ -1,0 +1,590 @@
+{
+  "schema_version": 1,
+  "role": "B_WEAPONS",
+  "assignment": "P05_MAIN_SEAT_REPAIR",
+  "candidate_sha256": "fded2c7295acfe6b67723269365182b27255028e0e3f0d3a0785e71d24c3d2f6",
+  "status": "diagnostic_handoff_visual_and_coplanar_failed_not_checkpoint",
+  "files": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/reports/AXIS_SEMANTICS.md",
+      "sha256": "70d6672d9368c251c80ebe19f2b3eb55d871ba8076696686333f5141d25ab8b3",
+      "bytes": 1819
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/reports/CORRECTION1_HANDOFF.md",
+      "sha256": "deb66ebe27f2eafd2a7f5ccfe27d6f196708e08d472c7acb2034b900f32acf5f",
+      "bytes": 2491
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/reports/CORRECTION1_VISUAL_REVIEW.md",
+      "sha256": "d70583c9defb37aeff22da7f07a3b4ad169c994547c12ca48bda9797c15a5676",
+      "bytes": 2653
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/reports/INSET_REPAIR_PROPOSAL.md",
+      "sha256": "48ee2124158633e6bf33a0064e5a4f5294ada74f7dfc4d0387bb3b8634ff237b",
+      "bytes": 1686
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/reports/PLAN.md",
+      "sha256": "f0ffaf90301d8255ee6479b5a6a1068bba662b8cfaa4c33a5aade85e7e82282e",
+      "bytes": 1096
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/reports/PROBE_SCOPE.md",
+      "sha256": "de466ecc03fb9ac411656a21b3d78fe4a72014989d5e773c02e24b26dd5a4e31",
+      "bytes": 1462
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/reports/SECTION_FIGURE.md",
+      "sha256": "99dae785142c4d64030d9456987a628853f37c66caf2763c1be94e85b557b52a",
+      "bytes": 1369
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/reports/SELF_PAIR_DIAGNOSIS.md",
+      "sha256": "7b7f2f58d7d546af280a22a31138becf2256eac1265f531d50208a7d8fb64df0",
+      "bytes": 2074
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/reports/SPEC.md",
+      "sha256": "106dc51beb617fdf303e6dc2b2a2d7e01e7f197cdc03571189b43bd4cee32050",
+      "bytes": 761
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/reports/SPEC_PROPOSAL_V2.md",
+      "sha256": "eefc7f688df2fabd66fe06390c6f67c61fd75f9fd894b746791cb5bef0b97d6b",
+      "bytes": 7909
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/actual_geometry.json",
+      "sha256": "b526f16971ed6a7f3d118ad5c431f3e9f644355e744c68211be3b4eeca3f236d",
+      "bytes": 1009061
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/all_seat_decimal_check.json",
+      "sha256": "9a7d18db7375a7edcd6cff7def39a4a65471944b81fb38800d4699d0e7dc7b74",
+      "bytes": 694
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/axis_semantics.json",
+      "sha256": "b2d01a261a6a8422adca1473005ecc177368fca79d1e97338149af1a4174fde6",
+      "bytes": 48136
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/build_correction1.json",
+      "sha256": "bcb59a7be732b152fee5b403126b93307977cbe57d5939699f968e806898f802",
+      "bytes": 948
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/check_correction1_v2.json",
+      "sha256": "608f39d53dbc8d0f1a179ae3a4da75e736cfadce34e668bb206e35b628f05b4e",
+      "bytes": 514490
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/deck_domains.json",
+      "sha256": "ede509735aeb8f54a5e1ee2107eb079ef311f41531be0430f0d99145b53d23e3",
+      "bytes": 98120
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/entry_figure_context.json",
+      "sha256": "b4fb3a1143118226655627659233577f258f433003241ae14ff9e793fe77c79e",
+      "bytes": 4024
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/figure_render.json",
+      "sha256": "bf32c5981d8fb0ba37cfccb4017eacc0584af912669da176bbb9809c9627abe6",
+      "bytes": 474
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/footprint_comparison.json",
+      "sha256": "a91cfdcde3549826a47e15beebbf49206178dbb98d14b1e7227715bbb93346bd",
+      "bytes": 240250
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/inputs.json",
+      "sha256": "3794ca730055ea0a13c3e4c897e6ad96d3c4ae954910bab1138a46f0ee6b354c",
+      "bytes": 2206
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/inset_repair_proposal.json",
+      "sha256": "f203d972eb9c5ad76e34bd923266a6fade14156754d10235ad185a40157a4322",
+      "bytes": 2655
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/parameters_v2.json",
+      "sha256": "2f0e8587163d612c2ba3686b6404c9598aeb76d03402d4b0ce2c048467eddfb6",
+      "bytes": 4811
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/proposed_parameters.json",
+      "sha256": "010f33569c5185573d252307ad9841aae0a0f247aae826e2a7848cdd06c22eba",
+      "bytes": 5718
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/registration_build_correction1.json",
+      "sha256": "0bcba9dc41f8e56e02b4356065d86d8248af1e2613870d2cfc02530a65a1dbaa",
+      "bytes": 5713
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/registration_check_correction1.json",
+      "sha256": "86e1b3156bb283fc98db251065338cf17f32b2b52e984aa92656b9d033e5dda2",
+      "bytes": 6149
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/registration_check_correction1_v2.json",
+      "sha256": "f461be84d60ec4ea79c7cda64a77a1c2d0fdd53c5317d85a2d565d11cfadeae7",
+      "bytes": 6380
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/registration_probe.json",
+      "sha256": "6ff955b81d4279f3756bf960993cad8294c7682b4a45df52d5b998e6ee959cb1",
+      "bytes": 3451
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/registration_probe_self_pairs.json",
+      "sha256": "eee135edeb4705df9517ef47ddedc870ff60cc0cc65c421776ff08544a0faaa1",
+      "bytes": 6368
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/registration_render_correction1.json",
+      "sha256": "ca26c7579a5de66af6ff6c0ca1688cf8e41ee3ed7e5813c91472704a9a44fd75",
+      "bytes": 6153
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/registry_update.json",
+      "sha256": "b8ccb0d86a12bfda989c15bb106503c6c78629ba5c9ee83a6bb50ea52bafdba6",
+      "bytes": 714
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/scene_manifest.json",
+      "sha256": "f7d4a8660d73701ec759b0f7e25d9461ddee525b3001602a4ba6f1e38e3ad454",
+      "bytes": 10330
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/scene_manifest_correction1.json",
+      "sha256": "37bc23fa50257551597d5ac36dd47a99a79218ae8c4387a4efd0b9ccaaf000e5",
+      "bytes": 12577
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/seat_sections_v2.json",
+      "sha256": "e41d31fba2adfc5f82e0661d39d17eb44b43fa9afdcb0faf29424a50ee90b0a4",
+      "bytes": 9751
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/section_figure_provenance.json",
+      "sha256": "bd83ea8ec1c2d10d7bfa27910ee0a8370ae5683691a0f9d0e49ffc37aae031ae",
+      "bytes": 982
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/section_figure_provenance_r2.json",
+      "sha256": "bd83ea8ec1c2d10d7bfa27910ee0a8370ae5683691a0f9d0e49ffc37aae031ae",
+      "bytes": 982
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/self_pair_decimal_analysis.json",
+      "sha256": "d202b0db9b62bb9882b993a78d039120692c7272f4cfd3d3f9d35e9ff249e468",
+      "bytes": 15394
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/self_pair_geometry.json",
+      "sha256": "5f2e48b05b6b5b13a2683e3744e95c078d1aaf1939cef30f4ad819d16421b8c8",
+      "bytes": 636570
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/state.json",
+      "sha256": "cbb622a8dc6141283f5099d63a48a4f33de9ca7cf71ce0b65fa9d8ac3263b6e9",
+      "bytes": 2608
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/target_groups.json",
+      "sha256": "e8750de9cfc495a5969e3a48ea73c73c67fc972659315a09cfca805a2d723ca9",
+      "bytes": 934
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/vertical_axis_candidate.json",
+      "sha256": "ed05088310df3fc3dfdf2eb4519f7c0e9bfed52f9948de3b0ef5245827949410",
+      "bytes": 268572
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/vertical_axis_candidate_v2.json",
+      "sha256": "0ff8bb0d538702802e811cc9943156c47a960762597d44340c519781568a97a5",
+      "bytes": 279660
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/analyze_deck.py",
+      "sha256": "2ea0ad2e4648e19e9ecd64cd5ed226a5eeb7bec295fe65599ee9dc38d9feb388",
+      "bytes": 5354
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/analyze_self_decimal.py",
+      "sha256": "c28776a6ad5700c86de21efb72bb6f8560677540061a74336cbcd473b2a81690",
+      "bytes": 6724
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/axis_semantics.py",
+      "sha256": "8ce7ae86909d2072841f3551d32e46deb5bd6f502ca5c46ebbf90376ada5c7b8",
+      "bytes": 3169
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/build_v2_candidate.py",
+      "sha256": "c66696f261e12ea1ad87b65ead651f70f83dc29467fe8077478d3e993259f58c",
+      "bytes": 8509
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/check_all_seat_decimal.py",
+      "sha256": "229ff46cd45c9292cd27e6f00f98f61f0efcbe7ca47b2c378bc9fe6452eb721c",
+      "bytes": 2427
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/check_correction1.py",
+      "sha256": "e51ad119b16fbf8b382a2fb2a05a52d461567508b41c3ec8cc5456c5d1fecd6a",
+      "bytes": 15420
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/check_correction1_v2.py",
+      "sha256": "62ed0f00bcb51998bf1c42e445f58e8e55bf202ad6c2d170fd7202a2ece94a97",
+      "bytes": 18037
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/check_geometry_math.py",
+      "sha256": "c97e6854fd003f855f68f2105c4f9b8f1a34a7604a532ac376e95ae1b9b1a006",
+      "bytes": 3107
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/check_geometry_math_v2.py",
+      "sha256": "2010d793075c1faf34b3cb9af3e1918244472f2e07faebe6a12ca9cf7f2b3056",
+      "bytes": 5195
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/compare_footprints.py",
+      "sha256": "c54801b978a457c60fd6f589b4bf117b7eaa1e6ce46371ff15a9101f07977c36",
+      "bytes": 1287
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/decimal_triangle_math.py",
+      "sha256": "30a7e07e2b31ab81591f8481cb7b0da3dd120d97166f46fb48972f9598fabdae",
+      "bytes": 2663
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/deck_math.py",
+      "sha256": "86bd8bc03934fb7bc863892aa33b16ef9926b4a9d744f82ce3303bedb4fe10e2",
+      "bytes": 4135
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/draw_section.py",
+      "sha256": "6b9e30bfc3f618071954f60b1d7250e1f5186df221818a2b846e1c1b46af3487",
+      "bytes": 6704
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/draw_section_r2.py",
+      "sha256": "5ff26173d993470d1073e604b2f9d6d7513e64194f6457c18e74eee1952b101d",
+      "bytes": 7496
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/entry_figure_context.py",
+      "sha256": "9ac30a2a4b99e00392ab5cf56128a063ebd92d2f5b7105229931a26153069b6a",
+      "bytes": 531
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/finish_diagnostic_handoff.py",
+      "sha256": "b9528adc5bee59dbcad07c4313044c601115c0e980136d397ba34a490bf0683a",
+      "bytes": 7827
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/freeze_handoff.py",
+      "sha256": "070a7b049e2b7c81a379689226c6362bae44288d7cfffc807e8cd242c59fe605",
+      "bytes": 1490
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/package_spec_v2.py",
+      "sha256": "4fa799fbe8cd95599aa2a78d7dbaaa3ca2d7f12a103d8fa3dab5d634483d0368",
+      "bytes": 11549
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/prepare_candidate_tasks.py",
+      "sha256": "7f838a7137ccbf441324beadfb7b6659ffde85041d1e65d5ef6c67bab01cef8d",
+      "bytes": 2692
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/prepare_candidate_tasks_v2.py",
+      "sha256": "8724e570e723f6bf07256e35e6aecdc83f52915fb8fb3219f1bed848ad4b87ea",
+      "bytes": 2806
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/prepare_numeric_spec.py",
+      "sha256": "033fefe1067d5d3be9805e7f04fd16696e2df381e2390f5048deddb010d04e71",
+      "bytes": 3205
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/prepare_probe.py",
+      "sha256": "83641c80ea705982ea3c9466b56bc99ae6acdfce0f5a7d82a2850759e15b04b4",
+      "bytes": 1782
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/probe_seat.py",
+      "sha256": "c652de6ce774fd875cf911ea06f9d2bc6ef1121e3464efd90f7cbdf33b8655dd",
+      "bytes": 4071
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/probe_self_pairs.py",
+      "sha256": "91962ff3b7d82f3d448176890011f0fd6f598ec77c0f93b21d2a3b472b2369b2",
+      "bytes": 2693
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/render_correction1.py",
+      "sha256": "ffd5b296ca5b84402487c0bee99e1e8434f0e4429cbdb69c3433c2ce5f009f08",
+      "bytes": 2762
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/render_svg.cjs",
+      "sha256": "a7b12b1cfb5daeae3a623f14dc7ec42d525f0405d11f84f3bd800f0aa8cd611e",
+      "bytes": 820
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/scene_records.py",
+      "sha256": "8472fd5ac734cbc801cfcb308bb2b9b76b041f69f5dc30dc95d08699b3c6ce44",
+      "bytes": 2173
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/seat_sections_v2.py",
+      "sha256": "9fbc7465ae5a242dc42388cca6b78bfa829577131c6a87190584b570872c33ce",
+      "bytes": 2738
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/vertical_axis_candidate.py",
+      "sha256": "3ee358ec9c5cc1a8f66dfda563def3f21a18d945a8f8cb1289cbfb91d2868133",
+      "bytes": 3629
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/vertical_axis_candidate_v2.py",
+      "sha256": "acb5e3fff1241f48d5d0c47d46b36c09ccca528cd8068ab74f34e4b91adc15e1",
+      "bytes": 3826
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/write_inset_proposal.py",
+      "sha256": "47f8b5d7f060587a6c9605088ea005d055d5b822791a0202c66ce5678264783d",
+      "bytes": 4401
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/workfiles/main_seat_correction1.blend",
+      "sha256": "fded2c7295acfe6b67723269365182b27255028e0e3f0d3a0785e71d24c3d2f6",
+      "bytes": 817506
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/renders/preview/correction1/context.png",
+      "sha256": "2ad45f529a747e59a5fff7a8a11392fc7ae76149e51dcbe9979d668b999b95fd",
+      "bytes": 999188
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/renders/preview/correction1/extreme_pose.png",
+      "sha256": "b2e2311aecdef03fd2033fe64292364cb825fe55226d5ba2c16b7ddc575293ea",
+      "bytes": 947096
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/renders/preview/correction1/interface_actual.png",
+      "sha256": "695f13e8fab12bf855c07a6a95bb32b484fcb369ce3792f75a0b0c1c41c3853c",
+      "bytes": 807438
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/renders/preview/correction1/low_aft.png",
+      "sha256": "18decfd48af4920254ce3d6d4d34a46e228a9161db77049abb5cd1a0b5f1d471",
+      "bytes": 865016
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/renders/preview/correction1/main_front.png",
+      "sha256": "f52c448d4c205986d4165674ada00481dbb01b9aea5d238c1758d194aa92d551",
+      "bytes": 943057
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/renders/preview/correction1/main_rear.png",
+      "sha256": "214b2172839d7b029babf5a87ba7d307b5a8ee6e4ffcd56e35963c0625bd6377",
+      "bytes": 851540
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/renders/preview/correction1/main_side.png",
+      "sha256": "eeb2bb8318a10ba7d574a177c5bca7269568c7128d843a54186452503106fac6",
+      "bytes": 848940
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/renders/preview/correction1/metrics.json",
+      "sha256": "1650ddacff0013c8da10e893fbc3707f5f9cd4696b07c76fdf9812bfaa20123e",
+      "bytes": 2060
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/renders/preview/l0_vs_proposed_v2_section.svg",
+      "sha256": "2b8eaec8b60209d7b1b348502d57e80f6cd19b3ca89df146fb7f49b55b8ef4af",
+      "bytes": 65084
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/renders/preview/l0_vs_proposed_v2_section_r2.svg",
+      "sha256": "1058869ee7618b000a892101e953fc03074be85e06e51ede7ca48d76f8d3404d",
+      "bytes": 65638
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/renders/preview/l0_vs_proposed_v2_section_r2.svg.png",
+      "sha256": "48a7f9c2df7e78df81ea80412a42b0cec31129b453396a959f87a536e55f9936",
+      "bytes": 460685
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/renders/preview/l0_vs_proposed_v2_section_r2_full.png",
+      "sha256": "1da9b0ad75488a829c04861204376b05dd1ca0e5184a0a923bff13ca2f65b33f",
+      "bytes": 192934
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/01_prepare_probe.log",
+      "sha256": "e0c6fe7f4fd4776cecc625f3de25e831495896d17d5abdfa1f6395211facc3e5",
+      "bytes": 69
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/02_probe_seat.log",
+      "sha256": "6fe1b01da9c33f9b0aeba2ff90f69c213e1182e661dace885f119215ad64ca91",
+      "bytes": 4973
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/03_analyze_deck.log",
+      "sha256": "8dd0ff2ae99acb0d8a524b5ef3e1ff191104b73a2d89e05fc50852e1a8a1cca9",
+      "bytes": 3869
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/04_compare_footprints.log",
+      "sha256": "a2335256423de9264d332f709dc724183319889251ee899552ae4d9d2ef1242a",
+      "bytes": 11991
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/05_axis_semantics.log",
+      "sha256": "fe92f1985431fe2e19c7fbe9677f30b848101a564a478a8c551dc3631dc788f3",
+      "bytes": 752
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/06_vertical_candidate.log",
+      "sha256": "803752d5fb959d8ed920b3afbb67ce71f6620ccabd73b42dab78b70ad497fa13",
+      "bytes": 357
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/07_prepare_numeric_spec.log",
+      "sha256": "e17ff2257941510b381061b04796abaededfa22b27768919907c571ac99238a8",
+      "bytes": 641
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/08_vertical_candidate_v2.log",
+      "sha256": "2245db4ac5ad6dbd5f1c563163ff88e5c32ad5961c3c0fd749fc378472e2f35a",
+      "bytes": 357
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/09_seat_sections_v2.log",
+      "sha256": "d4a1632d42d7dd83c5c523a3f9d3623d6b09a89ac795cfee34001b0f8b21c0af",
+      "bytes": 4164
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/10_package_spec_v2.log",
+      "sha256": "431c642aa7d14103c11b8709dfa6a2fc3135bd236efb4643acf99e4414c0528d",
+      "bytes": 703
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/11_draw_section.log",
+      "sha256": "1595f80293361c03c085058b715143877eb1f896b7719c9ad136b83772716a5a",
+      "bytes": 61
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/12_entry_figure_context.log",
+      "sha256": "c1905f24b9fbc3b31c51af7f787e4247874df91d4f0dd5a37d4f40a523285e60",
+      "bytes": 3386
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/13_draw_section_r2.log",
+      "sha256": "a22a70b0cdf20ff897d271e610aa9012e5d650eaea9ad2c4470910353f9ed196",
+      "bytes": 61
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/14_preview_section_r2.log",
+      "sha256": "d2b131afb6c04ffe47f6219f4794398b83b2d7256262140602b84da0bf39f9e6",
+      "bytes": 365
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/15_render_full_svg.log",
+      "sha256": "201ef8d0f6080982d210844e730ee180a277a55f6aa21e3c5261fcfe973b874d",
+      "bytes": 124
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/16_prepare_build_correction1.log",
+      "sha256": "7c0b033fc3e72ea20ae2b2964609a27c711dbc0d8aad17b2c08e63dadbcabca6",
+      "bytes": 83
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/17_build_correction1.log",
+      "sha256": "8094324182dee94ad751d51571b2a338349654debbf81d1c8ebe44f9c322098c",
+      "bytes": 1254
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/18_prepare_check_correction1.log",
+      "sha256": "b396afb90fb13ce926d3bd7a3b9503fd4bcbe9eafa70ae2fd1e3039341b04d1e",
+      "bytes": 83
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/19_prepare_render_correction1.log",
+      "sha256": "7418e750e0d6dadd72e23a949e1bdbd90e437859aad76a7ca556d2d6275b7515",
+      "bytes": 84
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/20_prepare_check_correction1_v2.log",
+      "sha256": "ccd6a5420c29e8f6aa8fc8cbd74ed2d018472618919b1e5543086ba7f99a3c28",
+      "bytes": 86
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/21_prepare_check_controls_v2.log",
+      "sha256": "ccd6a5420c29e8f6aa8fc8cbd74ed2d018472618919b1e5543086ba7f99a3c28",
+      "bytes": 86
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/22_check_correction1_v2.log",
+      "sha256": "719e32f8ccbcf3c2983111074644e1d1ca77913209fcfe86bd59b704eeca48d0",
+      "bytes": 16441
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/23_prepare_self_probe.log",
+      "sha256": "ccbec630d68dc78d467721c59db78cd54cf9ca1e4451790daca5a86d3ae02598",
+      "bytes": 82
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/24_probe_self_pairs.log",
+      "sha256": "a84ebad9da4d454d181b5ed915fafc6b1196ca07a00716bf350c910fe924b4a7",
+      "bytes": 11481
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/25_self_decimal_analysis.log",
+      "sha256": "41f6ed01c40a3d0a6c1eec782645b9b55b419a0a15a1cc5f99943f673676c8cb",
+      "bytes": 2109
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/26_render_correction1_diagnostic.log",
+      "sha256": "09e7f9200110e80c695fae7c388e7165b2e2c1edebc96e26443be61bd72520f8",
+      "bytes": 1691
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/27_all_seat_decimal.log",
+      "sha256": "ece2ee2609fecb47f191ac8a694c883bcb9d50021358b316f2beaf491d845892",
+      "bytes": 695
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/28_inset_proposal.log",
+      "sha256": "4c2f09c7acf9ec1411951d4e6be40663aa1e875748dfde3872e12a8e3beb4020",
+      "bytes": 502
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/logs/29_diagnostic_handoff.log",
+      "sha256": "567b044c0d8901ef8094bc9c1c32890f8d0dcfa9d4af7b5f20a23a597862dc0e",
+      "bytes": 92
+    }
+  ],
+  "excluded": [
+    "cache/temporary/backup files",
+    "logs30+ created during or after freeze to avoid hashing live/self-referential logs"
+  ],
+  "primary_report": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/reports/CORRECTION1_HANDOFF.md",
+  "original_failures_preserved": true,
+  "C_independent_review": "pending",
+  "A_design_acceptance": "pending",
+  "next_model_authorized": false,
+  "processes_running": false,
+  "heavy_slot_released": true
+}

@@ -1,0 +1,22 @@
+{
+  "role": "P",
+  "assignment": "P22_SHIELD_FINITE_EXECUTION",
+  "status": "fixed_failure_C_diagnosis_complete",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_1921_shield_finite_execution_plan_v22/reports/TASK_CONTRACT.md",
+    "sha256": "472e6346cb76d84124ab0da44002a39de313ccbc930f977acfc07222644c05e7"
+  },
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_1921_shield_finite_execution_v41",
+  "numeric_budget": 1,
+  "numeric_used": 1,
+  "model_budget": 0,
+  "historical_B37": "failed_used1_unchanged",
+  "next_action": "P25 proposal only; no B41 retry",
+  "registered_task_id": "B41_FINITE_NUMERIC_ONCE",
+  "B_registration_sha256": "0a9b84e6036b7b8729cfaf15af5c6bdcd29cba233d797b7ac5f0b46c503d0c1d",
+  "numeric_remaining": 0,
+  "C_final_report": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_2006_c_bridge_target_failure_review_v01/reports/INDEPENDENT_BRIDGE_TARGET_DIAGNOSIS.md",
+    "sha256": "6e235602599f4c502e67c2a6cde71ed06bc740b1b605fcca80472b96326cda8d"
+  }
+}

@@ -1,0 +1,474 @@
+[
+  {
+    "task_id": "B15_WEAPONS_INSPECT_R3",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-07_2351_weapons_module_v15/data/command_registration.json",
+    "registration_sha256": "bb09b9150701df79833c706d9dd254dfb65ffb94a0585dcecb005c287e1bfbbb",
+    "review": "P read complete script; reads evaluated/copy geometry, writes only own data; no model save/create/render",
+    "guard_preflight": true,
+    "time": "2026-10-08T06:57:11.794042+00:00"
+  },
+  {
+    "task_id": "B16_core_inspect_r3",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-07_2351_core_module_v16/data/inspect_registration.json",
+    "registration_sha256": "35bc13dd30d27652393644102ec2dd1be63ad74e6682dfe3ba5a939463815a07",
+    "review": "P read complete script; reads evaluated/copy geometry, writes only own data; no model save/create/render",
+    "guard_preflight": true,
+    "time": "2026-10-08T06:58:36.857266+00:00"
+  },
+  {
+    "task_id": "B16_core_render_r3_readonly",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-07_2351_core_module_v16/data/render_registration.json",
+    "registration_sha256": "18309ffdd6a2c49a00bc6662e1a0ea8a3bcd832d8afb370760f0695efad0d448",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T07:01:58.422424+00:00"
+  },
+  {
+    "task_id": "P01_B_SURFACE_INSPECT_R3",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-07_2351_surface_propulsion_v17/data/inspect_task.json",
+    "registration_sha256": "3b0253fa161d39bc45e7f24144abc76beb3015eef0eadf2e700e650ab514ac63",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T07:03:29.461815+00:00"
+  },
+  {
+    "task_id": "B16_core_interfaces_r3",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-07_2351_core_module_v16/data/supplement_registration.json",
+    "registration_sha256": "0558ce693dc3a34c645d6e0a94ed626874e8eee48a2a2c945fb2e422aeb23f78",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T07:05:06.156278+00:00"
+  },
+  {
+    "task_id": "B15_WEAPONS_RENDER_R3",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-07_2351_weapons_module_v15/data/render_registration.json",
+    "registration_sha256": "b426d9ba87280f61f70679241d5f9ee4aaf6c1b3b8a008b601b2c50e1de5d149",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T07:08:24.074965+00:00"
+  },
+  {
+    "task_id": "P01_B_SURFACE_RENDER_R3",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-07_2351_surface_propulsion_v17/data/render_task.json",
+    "registration_sha256": "bf492fbda1ab6b87e61dd46115b68ee21fb2c46dbd68d16731f3f26fcea74c98",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T07:09:17.212219+00:00"
+  },
+  {
+    "task_id": "B18_core_contact_check_a1",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/data/check_registration_a1.json",
+    "registration_sha256": "83fccaa955b14e43a79b76843fada33a8dc45a2e3ece855748d0005a93027d80",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T07:36:34.663013+00:00"
+  },
+  {
+    "task_id": "B18_core_contact_render_a1",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/data/render_registration_a1.json",
+    "registration_sha256": "ca966e183380819f91fac759b2178829e737c10ae38062cc6541465f8e292666",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T07:36:34.776332+00:00"
+  },
+  {
+    "task_id": "B18_core_contact_check_a1_extended",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/data/check_registration_a1_extended.json",
+    "registration_sha256": "9fe1203fd7ff7f5f851e8ad725a78b6de7bafa4d26f211c300e6fc03ce521345",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T07:39:40.358440+00:00"
+  },
+  {
+    "task_id": "B19_CHECK_A0",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0012_weapon_support_sample_v19/data/registration_check_a0.json",
+    "registration_sha256": "db41eb4511625f5f6dd8a50a1da36940548305056268cef248bca88573bc0c5d",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T07:40:11.164570+00:00"
+  },
+  {
+    "task_id": "B19_RENDER_A0",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0012_weapon_support_sample_v19/data/registration_render_a0.json",
+    "registration_sha256": "18bad0cffada28f0d2d50a8b9c67fde756bdd6e421601e651ddac20c5829fc7e",
+    "review": "P read entire render: temporary camera/settings and explicit yaw25/elev20 pose changes in memory, no model save; section disclosed X0, original materials/light/world retained.",
+    "guard_preflight": true,
+    "time": "2026-10-08T07:40:11.278464+00:00"
+  },
+  {
+    "task_id": "B19_CHECK_DIAG_A0",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0012_weapon_support_sample_v19/data/registration_check_diag_a0.json",
+    "registration_sha256": "0b0a367753a7a7f1ec31788d1e49df08281bb284101ee74a268a6cc661bce946",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T07:43:19.802882+00:00"
+  },
+  {
+    "task_id": "B18_inspect_a1_material_difference",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/data/material_inspection_registration.json",
+    "registration_sha256": "6a256c755cc40247348f62dde0177b6f619781dab8a6cf949fd244705407c1c2",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T07:43:46.206574+00:00"
+  },
+  {
+    "task_id": "B20_CHECK_SAMPLE_A2",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0012_surface_contact_sample_v20/data/check_registration_a2.json",
+    "registration_sha256": "63fe978355616e8236bf856468d801dba401a72f6cc72e5a6320adc0f6988af5",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T07:45:46.847364+00:00"
+  },
+  {
+    "task_id": "B20_CHECK_DETAIL_A2",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0012_surface_contact_sample_v20/data/check_registration_detail.json",
+    "registration_sha256": "b8a09938ff888d7362a5eb17f45d1789d7847e6589d02df39ca984c8c5b0441b",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T07:50:48.727016+00:00"
+  },
+  {
+    "task_id": "B19_CHECK_A1",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0012_weapon_support_sample_v19/data/registration_check_a1.json",
+    "registration_sha256": "d0a44d41510edb28260fb83d876b4c4378273c80146ed97d6e160a523909099c",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T07:53:48.050916+00:00"
+  },
+  {
+    "task_id": "B19_RENDER_A1",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0012_weapon_support_sample_v19/data/registration_render_a1.json",
+    "registration_sha256": "ea6dd8e6d9e07da40eeea34c833da9f141c29064f1e40155f148a3a962b82766",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T07:53:48.164628+00:00"
+  },
+  {
+    "task_id": "B18_core_contact_check_a2",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/data/check_registration_a2.json",
+    "registration_sha256": "74843621eadd6be5debfd26b27ac94456b835a4e058828421ac8997f3510d323",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T07:55:13.999520+00:00"
+  },
+  {
+    "task_id": "B18_core_contact_render_a2",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/data/render_registration_a2.json",
+    "registration_sha256": "b9d8f370515b05c8be097966424d5339667b7e371057fe0e3bf61f54dd0afbc0",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T07:55:14.113647+00:00"
+  },
+  {
+    "task_id": "B19_INSPECT_DELIVERY_A1",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0012_weapon_support_sample_v19/data/registration_inspect_delivery_a1.json",
+    "registration_sha256": "b416cd0b5bb516fb86bc2b8a46ea7028996179b05a87563f347f6dbf248821d3",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T07:56:40.679572+00:00"
+  },
+  {
+    "task_id": "B18_core_contact_check_a3",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/data/check_registration_a3.json",
+    "registration_sha256": "b33129baa00694dfe302ef3c0b4ea6c1c883d396a716faf10cc045f38e7c5b9a",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T08:08:09.810895+00:00"
+  },
+  {
+    "task_id": "B18_core_contact_render_a3",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/data/render_registration_a3.json",
+    "registration_sha256": "1f38d11e42d7c24a6f759567fc8090f2b318b014fe7703f86c69b712414db36c",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T08:08:09.927776+00:00"
+  },
+  {
+    "task_id": "B20_CHECK_SAMPLE_A4",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0012_surface_contact_sample_v20/data/check_registration_a4.json",
+    "registration_sha256": "109c677de30aa0f8480eb6a8a5aa1ea5b9e784e1db370c52d0e5d09f848f8b58",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T08:14:19.052909+00:00"
+  },
+  {
+    "task_id": "B20_RENDER_SAMPLE_A4",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0012_surface_contact_sample_v20/data/render_registration_a4.json",
+    "registration_sha256": "483d526a2c3ef774b2d1f2c35a3ff8f19366b95a3cbd317fd4e75104526d57c4",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T08:15:09.574820+00:00"
+  },
+  {
+    "task_id": "B18_core_contact_check_a4",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/data/check_registration_a4.json",
+    "registration_sha256": "364441379f61023e76a4065fbb0ae8ac84cd388e662f365d2a5129f0e7027b42",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T08:20:24.191244+00:00"
+  },
+  {
+    "task_id": "B18_core_contact_render_a4",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/data/render_registration_a4.json",
+    "registration_sha256": "6f7f501922b49188c696135b96c767b0e6e42872d06495883125770f93ddad74",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T08:20:24.297565+00:00"
+  },
+  {
+    "task_id": "B21_CHECK_L0",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0056_main_gun_seating_v21/data/registration_check_l0.json",
+    "registration_sha256": "626188a97ba19f693ac9519afbe0ce5e9e649a4eccc0346a9c131e05248a09ea",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T08:22:07.145321+00:00"
+  },
+  {
+    "task_id": "B21_RENDER_L0",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0056_main_gun_seating_v21/data/registration_render_l0.json",
+    "registration_sha256": "0b825275b0bd2cd7ffb984893f1f9fdb2618654811d096101ea31392fc3bf466",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T08:22:07.221795+00:00"
+  },
+  {
+    "task_id": "B21_CHECK_YAW_L0",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0056_main_gun_seating_v21/data/registration_check_yaw_l0.json",
+    "registration_sha256": "574b46e10c25ff7c4ca156f4df8a0b8d4ad965a504a4611dedbaff311e75f865",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T08:23:08.908997+00:00"
+  },
+  {
+    "task_id": "B22_CARRIER_SOURCE_PROBE",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0132_carrier_source_probe_v22/data/registration_probe.json",
+    "registration_sha256": "1cd2cb7ac6c4d241884b44409fca72be279f84c193fa73a517def04acf4fcc68",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T08:43:10.166820+00:00"
+  },
+  {
+    "task_id": "B23_INSPECT_SOURCE",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0135_shield_source_probe_v23/data/inspect_registration.json",
+    "registration_sha256": "b16d38885e05142644f8b80922457a353e5233c839657383f3a46ca9ba756666",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T08:50:20.382513+00:00"
+  },
+  {
+    "task_id": "B22_CARRIER_PRECISION_PROBE",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0132_carrier_source_probe_v22/data/registration_precision.json",
+    "registration_sha256": "cde3198f284d202fe6e855458b964f5e89e76a2d9005baf3ff6553388c68bdcb",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T08:51:19.364609+00:00"
+  },
+  {
+    "task_id": "B24_PROBE_SEAT",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/registration_probe.json",
+    "registration_sha256": "6ff955b81d4279f3756bf960993cad8294c7682b4a45df52d5b998e6ee959cb1",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T09:10:39.198599+00:00"
+  },
+  {
+    "task_id": "B25_CHECK_CARRIER_T0",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/data/registration_check_t0.json",
+    "registration_sha256": "850d770460482576b3e657147889ee5387dbe7642676f7754b8e06fe3d137569",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T09:25:37.590464+00:00"
+  },
+  {
+    "task_id": "B25_RENDER_CARRIER_T0",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/data/registration_render_t0.json",
+    "registration_sha256": "a1422f998d0186f8fcbe1b7a8c5affd755a2eb5e07fc8719bb2dd87146e95e79",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T09:27:29.548031+00:00"
+  },
+  {
+    "task_id": "B24_CHECK_CORRECTION1_V2",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/registration_check_correction1_v2.json",
+    "registration_sha256": "f461be84d60ec4ea79c7cda64a77a1c2d0fdd53c5317d85a2d565d11cfadeae7",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T10:18:11.193471+00:00"
+  },
+  {
+    "task_id": "B28_INSPECT_BASE05_CAUSE",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/data/registration_inspect.json",
+    "registration_sha256": "e4a22e03a11fd3307f6bf2995afd268856f71f6c1d24a228a1d56fb529102a25",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T10:18:24.617891+00:00"
+  },
+  {
+    "task_id": "B24_PROBE_SELF_PAIRS",
+    "registration_path": "outputs/knowledge/blender_workflow/2026-10-08_0201_main_seat_repair_plan_v05/data/registration_probe_self_pairs_p.json",
+    "registration_sha256": "41eb7cf22efc2fddc292975bb278ade5a90a1ff55435ed72e13feb39411359ea",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T10:23:54.982556+00:00"
+  },
+  {
+    "task_id": "B24_RENDER_CORRECTION1",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/registration_render_correction1.json",
+    "registration_sha256": "ca26c7579a5de66af6ff6c0ca1688cf8e41ee3ed7e5813c91472704a9a44fd75",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T10:30:16.719048+00:00"
+  },
+  {
+    "task_id": "B29_INSPECT_OUTER_SHOE_SCOPE",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0336_outer_shoe_scope_probe_v29/data/registration_inspect.json",
+    "registration_sha256": "355ca69447f9ec5ae9bb16ba1be89a54cd9262a228ad8ba87e9a7fa4ed88bf9d",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T10:42:19.179343+00:00"
+  },
+  {
+    "task_id": "B31_FULL_CONTEXT_PROBE",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/registration_probe.json",
+    "registration_sha256": "e2a1bd3991c4c6532309b0196ebed5104571f06d031c999d5870a6e217adab2f",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T11:11:01.561191+00:00"
+  },
+  {
+    "task_id": "B32_CHECK_CORE_OUTER_INITIAL",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/data/registration_check.json",
+    "registration_sha256": "90534d9fa85693cb9a22f5540390121fdbf2875696ea02784eaa9fe11c027616",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T11:16:23.185772+00:00"
+  },
+  {
+    "task_id": "B32_RENDER_CORE_OUTER_INITIAL",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/data/registration_render.json",
+    "registration_sha256": "09a44c36dc78b2181945e11f5ace686108c62326429ee66fab499dddbe5ab569",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-08T11:17:26.945388+00:00"
+  },
+  {
+    "task_id": "B33_TRACE_FAILED_NODE",
+    "registration_path": "outputs/knowledge/blender_workflow/2026-10-08_1723_shield_domain_diagnosis_plan_v14/data/B33_normalized_registration.json",
+    "registration_sha256": "5be6ffdeb83b4ba61224507f57b00384b3c64487593ef27ca0728492cfffa851",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-09T00:30:26.984163+00:00"
+  },
+  {
+    "task_id": "B35_TRACE_EVIDENCE_REPAIR",
+    "registration_path": "outputs/knowledge/blender_workflow/2026-10-08_1733_trace_evidence_repair_plan_v16/data/B35_normalized_registration.json",
+    "registration_sha256": "c56052fa91bfe5413f8e0108eb5828cec6102963fe7eef95234d8bb72c1d13a1",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-09T00:38:17.048801+00:00"
+  },
+  {
+    "task_id": "B36_INSPECT_SECTOR06",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36/data/registration_extract.json",
+    "registration_sha256": "72ba85297236cac225fef5e0c1b1e8b69c6122587d018bb4fbf6b88ae7b88079",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-09T00:53:53.357762+00:00"
+  },
+  {
+    "task_id": "B37_FULL_DOMAIN_NUMERIC_ONCE",
+    "registration_path": "outputs/knowledge/blender_workflow/2026-10-08_1755_shield_full_domain_plan_v18/data/B37_normalized_registration.json",
+    "registration_sha256": "f4881bc339e4ad81db9281e830954a49f694b5acb6413ef5e01aa31dffe15972",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-09T01:18:07.901514+00:00"
+  },
+  {
+    "task_id": "B38_REOPEN_EXTRACT",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/registration_extract.json",
+    "registration_sha256": "8d7f2b73797bf9f2ec02513f788f92e6e7c5919989506e53149b8d483e7a25b6",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-09T01:41:11.823020+00:00"
+  },
+  {
+    "task_id": "B38_REOPEN_EXTRACT_R2",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/registration_extract_r2.json",
+    "registration_sha256": "959b7e8466ad197b3f2db0116618e5316364d869916e003add6d4a63bf3f4781",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-09T01:45:44.787485+00:00"
+  },
+  {
+    "task_id": "B38_REOPEN_EXTRACT_R3",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/registration_extract_r3.json",
+    "registration_sha256": "06673fbf64f9a61fb8607ba269fdbba08ac4fefc507f2b4880d9fbdef51c7d8e",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-09T01:50:09.110812+00:00"
+  },
+  {
+    "task_id": "B38_ACTUAL_NUMERIC_CHECKS",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/registration_actual_checks.json",
+    "registration_sha256": "bb55c6af41c70151fd966daaeb3288451d3fd4b7ee905354976d15c25b5f4d1b",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-09T02:08:44.168501+00:00"
+  },
+  {
+    "task_id": "B38_ACTUAL_NUMERIC_SCHEMA2",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/registration_actual_checks_schema2.json",
+    "registration_sha256": "f792a3b57dca2d70323e2aa8589ea27715e246930a4e28013e178d2b8bbe15b7",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-09T02:15:52.398880+00:00"
+  },
+  {
+    "task_id": "B42_READONLY_LOCAL_POSE",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_1935_main_pose_validation_v42/data/registration_pose.json",
+    "registration_sha256": "ea688bade5adeb33c98280068370c053bf364119d3d78d547350b0869c680f7a",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-09T02:43:13.754368+00:00"
+  },
+  {
+    "task_id": "B41_FINITE_NUMERIC_ONCE",
+    "registration_path": "outputs/knowledge/blender_workflow/2026-10-08_1921_shield_finite_execution_plan_v22/data/B41_normalized_registration_v2.json",
+    "registration_sha256": "961ec188fc58cdf89212242eb1248c9ddac79500d69e6c2f9915da5dd56b13a1",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-09T02:46:22.504436+00:00"
+  },
+  {
+    "task_id": "B43_FRONT_PHYSICAL_CHECKS_R3",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_2011_main_physical_checks_v43/data/registration_front_checks_r3.json",
+    "registration_sha256": "fc52a0ec81ee56d3873ab1ae7796ce2f9166ae99aad3fc1005c9b86b7c9a3ced",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-09T03:24:45.792660+00:00"
+  },
+  {
+    "task_id": "B47_E0_PROVENANCE_CAPTURE",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_2055_main_evidence_audit_v47/data/registration_e0.json",
+    "registration_sha256": "fdb07cd47c089c38176f9f48cde171299859e93d14b7afdc6437d5075d9645b4",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-09T04:05:30.234799+00:00"
+  },
+  {
+    "task_id": "B50_READONLY_DIAGNOSTIC_RENDER",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_2124_main_visual_diagnostic_v50/data/registration_preview.json",
+    "registration_sha256": "aaf0687b34c3268550a58cb89c1dc092572e540383313eea2d78c504d51dee71",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-09T04:29:56.937011+00:00"
+  },
+  {
+    "task_id": "B49_JSON_NEUTRAL_PREFLIGHT_R2",
+    "registration_path": "outputs/art/assets/mantis_lux/2026-10-08_2122_main_neutral_preflight_v49/data/registration_neutral_r2.json",
+    "registration_sha256": "7fc775e6b2a10bffc993eaff4126419bcc80959c1fe9a9227cf6dec8fc67f6b2",
+    "review": "P read complete script; inspect uses evaluated/copy geometry; diagnostic render only temporary camera/settings; no model save, geometry/material/light changes",
+    "guard_preflight": true,
+    "time": "2026-10-09T04:40:20.058411+00:00"
+  }
+]

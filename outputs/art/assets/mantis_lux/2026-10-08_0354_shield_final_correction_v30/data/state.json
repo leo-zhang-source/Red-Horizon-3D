@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "role": "B_SURFACE",
+  "assignment": "P11_SHIELD_FINAL_CORRECTION",
+  "status": "final_build_failed_before_model_mutation_no_candidate",
+  "method_stage": "M4_failed",
+  "build_command_started": true,
+  "remaining_final_correction": 0,
+  "history": "v14 three visual repairs; v20 initial+two geometry corrections; B23/B26/B27 numeric only",
+  "candidate": null,
+  "accepted_checkpoint": null,
+  "validation": {
+    "structural": "not_run_no_candidate",
+    "visual": "not_run_no_candidate",
+    "C": "pending_failure_evidence_review",
+    "user_acceptance": "not_accepted"
+  },
+  "next_action": "P/C read-only failure review; await outer decision, no retry.",
+  "known_issues": [
+    "Shared numeric graph interface plane spread0.07573994237563397m exceeded0.0001m at root XY572.4270629882812,-155.94488525390625. Exact selected incident cells not emitted."
+  ],
+  "blocked_reason": "Final allowed build command stopped; no automatic geometry attempt remains.",
+  "execution": {
+    "registered_command": "B30_BUILD_FINAL",
+    "exit_code": 1,
+    "blender_opened": "v06 input only",
+    "R3_opened": false,
+    "objects_mutated": false,
+    "candidate_saved": false,
+    "authoritative_report": "reports/FAILURE_HANDOFF.md"
+  }
+}

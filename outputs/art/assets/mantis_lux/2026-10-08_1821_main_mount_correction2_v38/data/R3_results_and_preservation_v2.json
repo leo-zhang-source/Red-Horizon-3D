@@ -1,0 +1,21 @@
+{
+  "R3_checks": 86,
+  "failed": [],
+  "hashes": {
+    "workfiles/main_mount_correction2.blend": "fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a",
+    "scripts/extract_check.py": "1b0f60700ef6e66e97a0beea5b3debf3fc9d93b1de4e7d1c4000b0155d9c0ace",
+    "scripts/extract_check_r2.py": "40f59a7ab16e44d47f59aa6db1bf8144a9107788b2bfda60d057811bf81cc919",
+    "logs/08_registered_reopen_extract.log": "ba23124f6f6d6c249f4fa439cd5f1740cddafcdcd04109560beab78ed92f5007",
+    "logs/12_registered_reopen_r2.log": "5fb683a83646b528805fd86b0b90f2d7e62a65b3cb7ee3939f7bca2adedd0746",
+    "data/actual_geometry_r3.json": "a4d0b8637c25bbeae89926ba633decd1ef5b4c7c05e3c6ec8100bc360181d911",
+    "data/actual_pose_matrices_r3.json": "c980e911dce33638f63fcf250a614a383737422953fc3231874c83d9e0a8d08f",
+    "data/reopen_check_r3.json": "03dc7295268bf4ac430c3b250f340ec4416d47e083b47d8613ad873e4e57fc80"
+  },
+  "old_failed_input_hashes_still_valid": true,
+  "R3_seconds": 2.4619522080174647,
+  "R3_rss_bytes": 661749760,
+  "next_request": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/registration_actual_checks.json",
+    "sha256": "bb55c6af41c70151fd966daaeb3288451d3fd4b7ee905354976d15c25b5f4d1b"
+  }
+}

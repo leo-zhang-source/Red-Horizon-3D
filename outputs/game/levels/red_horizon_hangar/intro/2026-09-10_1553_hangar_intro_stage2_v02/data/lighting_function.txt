@@ -1,0 +1,20 @@
+func _build_lighting() -> void:
+	var environment := Environment.new()
+	environment.background_mode = Environment.BG_COLOR
+	environment.background_color = Color(0.12, 0.075, 0.055)
+	environment.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
+	environment.ambient_light_color = Color(0.75, 0.8, 0.9)
+	environment.ambient_light_energy = ambient_energy
+	environment.tonemap_mode = Environment.TONE_MAPPER_FILMIC
+	$WorldEnvironment.environment = environment
+	# Source lamp positions are measured in v06; these are restrained preview lights.
+	for item in references.inspection_lights:
+		var lamp := OmniLight3D.new()
+		lamp.name = item.name
+		lamp.position = vector(item.position)
+		lamp.light_color = Color(item.color[0], item.color[1], item.color[2])
+		lamp.light_energy = inspection_light_energy
+		lamp.omni_range = 24.0
+		lamp.shadow_enabled = false
+		$InspectionLights.add_child(lamp)
+

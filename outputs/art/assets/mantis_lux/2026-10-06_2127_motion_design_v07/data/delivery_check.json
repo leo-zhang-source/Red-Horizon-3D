@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "checkpoint exists and recorded hash matches",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual reopened scene passes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "13 observed image files retained byte for byte",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all static preview links resolve",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "review is offline self contained except relative local images and documents",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "state distinguishes review from production acceptance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "concrete module object lists resolve to manifest",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "source v06 still frozen",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "saved reproduction scripts parse",
+      "passed": true,
+      "detail": null
+    }
+  ]
+}

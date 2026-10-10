@@ -1,0 +1,30 @@
+{
+  "role": "P",
+  "status": "C_visual_failed_A_effect_return_pending",
+  "A_decision": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_0051_main_gun_boundary_v08/reports/DECISION.md",
+    "sha256": "1a1924329ac0f204c373560fa2b634d8770131479667ec976902868cfb432b6f"
+  },
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0056_main_gun_seating_v21/workfiles/main_seating_l0.blend",
+    "sha256": "40f4ce91f48f5b07a39a784b07d960b57772ec3f443fe56a5d37567bd4b87de6"
+  },
+  "model_writes_by_P": false,
+  "next_action": "A effect return then P bounded repair dispatch; preserve l0",
+  "validation": {
+    "A_effect_boundary": "received",
+    "plan_checks": "input hashes and28 disjoint grouped IDs verified",
+    "C": "pending",
+    "user_blockout": "pending",
+    "author": "18 initial plus3 supplemental passed",
+    "B_visual": "not_passed",
+    "P_visual": "3 actual views and v09 compared; pedestal concern",
+    "C_visual": "failed; formal report being fixed"
+  },
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_0056_main_gun_layout_plan_v02/reports/TASK_CONTRACT.md",
+    "sha256": "8bcef3d5966a6f9a3ff0ecc813f4bccee813aeb7c45263c8969b93ab006ca276"
+  },
+  "technical_task": "B21_MODULE_L0",
+  "technical_registration": "guard_passed_B_execute"
+}

@@ -1,0 +1,208 @@
+{
+  "kind": "saved metadata only; no new measurements",
+  "target_records": {
+    "B14.shield.root.1": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": null,
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "B14.shield.root.1",
+        "module": "armor"
+      },
+      "materials": [
+        "B14.ceramic_violet"
+      ],
+      "geometry": "0b143e5d7d0af6f071428de5865f5562606f547d44d14ada8aad94b4c47e60c2"
+    },
+    "B14.shield.inner.1": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": null,
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "B14.shield.inner.1",
+        "module": "armor"
+      },
+      "materials": [
+        "B14.ceramic_violet"
+      ],
+      "geometry": "70a0cc9f79200de727af6a67a075a6692e88ec8a613f0d0a810ce0a2f91a7e89"
+    }
+  },
+  "modifier_pipeline_source": "B30 build_final.py planned replacement; B30 stopped before this code, not an executed shield pipeline success",
+  "object_policy": {
+    "retain_target_names_and_asset_ids": [
+      "B14.shield.root.1",
+      "B14.shield.inner.1"
+    ],
+    "target_parent": null,
+    "target_matrix_basis": "retain R3 identity",
+    "target_material_slots": [
+      "B14.ceramic_violet"
+    ],
+    "target_module_property": "armor",
+    "new_model_objects": [],
+    "restore_only_new_objects": [
+      "ext.rcs.-1.0.body",
+      "ext.rcs.-1.0.flange",
+      "ext.rcs.-1.0.mount",
+      "ext.rcs.-1.0.nozzle",
+      "ext.rcs.-1.0.throat",
+      "ext.rcs.-1.1.body",
+      "ext.rcs.-1.1.flange",
+      "ext.rcs.-1.1.mount",
+      "ext.rcs.-1.1.nozzle",
+      "ext.rcs.-1.1.throat",
+      "ext.rcs.1.0.body",
+      "ext.rcs.1.0.flange",
+      "ext.rcs.1.0.mount",
+      "ext.rcs.1.0.nozzle",
+      "ext.rcs.1.0.throat",
+      "ext.rcs.1.1.body",
+      "ext.rcs.1.1.flange",
+      "ext.rcs.1.1.mount",
+      "ext.rcs.1.1.nozzle",
+      "ext.rcs.1.1.throat",
+      "ext.repair_skin.lower",
+      "ext.repair_skin.upper"
+    ],
+    "expected_object_count": 1959,
+    "count_formula": "1935 unchanged R3 + 2 retained edited targets + 22 restored source = 1959",
+    "physical_components": "root object: one connected plate with four integrated feet. inner object: three intentional disconnected plate solids separated by the two approved seams; each plate connected to its own feet. Main bridge belongs to the continuous main solid, never a separate object or overlapping cover."
+  },
+  "parts": [
+    {
+      "id": "B26.root.1",
+      "holes_count": 0,
+      "source_piece_count": 51,
+      "foot_ids": [
+        "B26.root.1.foot.1",
+        "B26.root.1.foot.2",
+        "B26.root.1.foot.3",
+        "B26.root.1.foot.4"
+      ],
+      "outline_coordinate_count": 8
+    },
+    {
+      "id": "B26.inner.1",
+      "holes_count": 0,
+      "source_piece_count": 31,
+      "foot_ids": [
+        "B26.inner.1.foot.1",
+        "B26.inner.1.foot.2",
+        "B26.inner.1.foot.3",
+        "B26.inner.1.foot.4"
+      ],
+      "outline_coordinate_count": 10
+    },
+    {
+      "id": "B26.inner.2",
+      "holes_count": 0,
+      "source_piece_count": 3,
+      "foot_ids": [
+        "B26.inner.2.foot.1",
+        "B26.inner.2.foot.2"
+      ],
+      "outline_coordinate_count": 6
+    },
+    {
+      "id": "B26.inner.3",
+      "holes_count": 0,
+      "source_piece_count": 2,
+      "foot_ids": [
+        "B26.inner.3.foot.1",
+        "B26.inner.3.foot.2"
+      ],
+      "outline_coordinate_count": 4
+    }
+  ],
+  "bridge_surface_count": 1840,
+  "bridge_boundary_segments": {
+    "left": 8,
+    "right": 6,
+    "start": 2,
+    "end": 2
+  },
+  "restoration_records_include_mesh_and_empty": "preserve typed identities; do not assume every restored ID has mesh materials/vertices",
+  "current_numeric_budget": 0,
+  "current_model_budget": 0
+}

@@ -1,0 +1,9 @@
+{
+  "comparison_bound_applies_to": "fitted_plinth only, matching actual22.141567 B24 baseline and P15 explicit same-basis comparison",
+  "B24_fitted_plinth_max": 22.141567230224837,
+  "B34_fitted_plinth_max": 21.12379276045118,
+  "B24_connected_plinth_plus_foundation_max": 24.141567230224666,
+  "B34_connected_plinth_plus_foundation_max": 23.62379276045118,
+  "B24_actual_overlay_pairs": 669,
+  "interpretation": "No fixed-solid contribution hidden: the existing separate foundation adds to connected stack. Both combined values exceed22.142, and B34 combined remains lower than B24. Do not compare a combined future stack to a plinth-only historical number silently; design/height comparison here uses identical object/domain basis."
+}

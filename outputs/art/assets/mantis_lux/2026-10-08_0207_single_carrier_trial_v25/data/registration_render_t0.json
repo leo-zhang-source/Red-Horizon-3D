@@ -1,0 +1,125 @@
+{
+  "task_id": "B25_RENDER_CARRIER_T0",
+  "task": {
+    "operation": "render",
+    "role": "B",
+    "thread_id": "01a11a48-c47c-7eb3-8021-e089b2447a10",
+    "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+    "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+    "writes_model": false,
+    "write_scope": null,
+    "planning_assignment_id": "P06_SINGLE_CARRIER_TRIAL",
+    "planning_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_0207_single_carrier_trial_plan_v06/reports/TASK_CONTRACT.md",
+      "sha256": "019697cd09a364b9bf62abc01394e1ca5ad1d2452fa38a407143b5aff0900a6d"
+    },
+    "design_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+      "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+    },
+    "design_references": [
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+        "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+        "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+        "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+        "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+      }
+    ],
+    "task_evidence": {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/reports/SPEC.md",
+      "sha256": "bc3f49259692fa3dfe387af275083ca940734844a8823a499b51d0abb65939c0"
+    },
+    "inputs": [
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/workfiles/core_contact_a4.blend",
+        "sha256": "44cdea121e1513a8f996003796221b91357bc4a8217681fe622a25edf7307dfb"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/data/a4_fixed_failure.json",
+        "sha256": "17a694e0437da928adebc8020855784dec6ff29bafb683a4bf89a11afdbde364"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/reports/NEXT_METHOD_PROPOSAL.md",
+        "sha256": "acdae06008ddec901073885060b76fff53c99b27a7ae39359a58cd76e383a25e"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0132_carrier_source_probe_v22/data/fixed_handoff.json",
+        "sha256": "926181d3fb6ae2c8b3ec3d76e5a24f49154e7c4b9ab018fc9575305cacc5bf7e"
+      },
+      {
+        "path": "outputs/knowledge/blender_workflow/2026-10-08_0200_c_carrier_source_review_v01/reports/CARRIER_SOURCE_REVIEW.md",
+        "sha256": "bffb4b3da9e04599a3c74e0e6e5ef5b315daae7094b0b0e736c520c840667548"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0128_c_core_a4_review_v03/reports/CORE_A4_REVIEW.md",
+        "sha256": "a7df21ae1e7a0397968b5a39c715edd4e48263afe80a3fec61441fed4e186fd8"
+      },
+      {
+        "path": "outputs/knowledge/blender_workflow/2026-10-08_0132_carrier_method_plan_v03/reports/DRAFT_SINGLE_CARRIER_TASK.md",
+        "sha256": "0d0ffb63cb6d221dc14d0461290241c0b6571d70094a162c5362e66272e545ee"
+      },
+      {
+        "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+        "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+        "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/data/inputs.json",
+        "sha256": "fc99628c94d18bd0e8d32c5629db91a81f69aae7d9e2b4c2cb3654552052542d"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/data/parameters.json",
+        "sha256": "de86fe3a57d5485798e55b1435a8f7a8639622021e6cdebd700dd3ebbd44ec80"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/scripts/numeric_utils.py",
+        "sha256": "61db908dfc488dc6616af221dc49ada6809b1d569d52e06b40fd31dff08d23e1"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0132_carrier_source_probe_v22/data/probe_result.json",
+        "sha256": "1dfcb99f18da079800302530cefdc2f7140dc5900116f4d2e1c80c6c41c08556"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/scripts/render_t0.py",
+        "sha256": "aa3b217be34bf04f1e361e6d80e007e18f6dea3247f044699ac0069c88370675"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/workfiles/carrier05_t0.blend",
+        "sha256": "ddfff263629ee9fe39ca54d20e36f2cba6ef2679ed7bd4404ea68233d5ba3df4"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/data/provenance_t0.json",
+        "sha256": "31f5ef6bc2798eed205cb379f990a9fb07d89a66a369441df9c114b92eb11b6a"
+      }
+    ],
+    "commands_sha256": [
+      "22190214918e05dbb51c40edfc342f50d72db58c1f4d38c1c7ba0bf95f932f15"
+    ],
+    "visual_acceptance": [
+      "One carrier05 coherent actual contact, original lights and protected reference context",
+      "Scoped single-target result only; C actual reopen required before any checkpoint"
+    ]
+  },
+  "argv": [
+    "/Applications/Blender.app/Contents/MacOS/Blender",
+    "-b",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/scripts/render_t0.py"
+  ],
+  "review_note": "Four original-light views, all geometry visible; temporary cameras only, no save. Two extra separately disclosed numeric wire/normal plots use actual reopened check JSON and no Blender edits."
+}

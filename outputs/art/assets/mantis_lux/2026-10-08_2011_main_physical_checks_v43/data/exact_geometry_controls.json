@@ -1,0 +1,49 @@
+{
+  "scope": "Synthetic fixtures only; no actual model/poses computed",
+  "tests": [
+    {
+      "test": "transverse crossing",
+      "passed": true
+    },
+    {
+      "test": "parallel separated",
+      "passed": true
+    },
+    {
+      "test": "coplanar overlap",
+      "passed": true
+    },
+    {
+      "test": "coplanar disjoint",
+      "passed": true
+    },
+    {
+      "test": "point touch",
+      "passed": true
+    },
+    {
+      "test": "tiny positive separation",
+      "passed": true
+    },
+    {
+      "test": "degenerate unknown",
+      "passed": true
+    },
+    {
+      "test": "exact full unit contact",
+      "passed": true
+    },
+    {
+      "test": "positive Z gap never turned into contact",
+      "passed": true
+    },
+    {
+      "test": "wrong face orientation rejected",
+      "passed": true
+    },
+    {
+      "test": "thin contact area retained",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json",
+    "sha256": "da7ddf54c108601b9a30eaf2664846253203ba5b1e1493a6db661e36a36cf750"
+  },
+  "planning_manifest": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_1821_main_mount_correction2_plan_v19/data/module_manifest.json",
+    "sha256": "542027b57258f3fb0a3229c82036e7d4cabd7f293c023e595478a2a21d3d6c05"
+  },
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/workfiles/main_mount_correction2.blend",
+    "sha256": "fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a"
+  },
+  "owned_count": 25,
+  "group_counts": {
+    "pitch_mesh": 13,
+    "yaw_mesh": 5,
+    "fixed_mesh": 4,
+    "roots": 3
+  },
+  "protected_count": 1913,
+  "allowed_transient_changes": [
+    "B14.laser.yaw.rotation_euler",
+    "B14.laser.pitch.rotation_euler"
+  ],
+  "saved_changes": []
+}

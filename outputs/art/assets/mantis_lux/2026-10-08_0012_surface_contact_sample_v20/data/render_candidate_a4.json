@@ -1,0 +1,98 @@
+{
+  "candidate": "outputs/art/assets/mantis_lux/2026-10-08_0012_surface_contact_sample_v20/workfiles/candidate_a4.blend",
+  "sha256_before": "2f7f39dfab9de26d6f7d0e58e000984502f9eca17b523c33c6ec8fe081cf88cc",
+  "sha256_after": "2f7f39dfab9de26d6f7d0e58e000984502f9eca17b523c33c6ec8fe081cf88cc",
+  "views": {
+    "hero": {
+      "seconds": 3.956234166980721,
+      "rss_bytes": 2420146176,
+      "camera": [
+        1700,
+        -2300,
+        2300
+      ],
+      "target": [
+        0,
+        -60,
+        45
+      ],
+      "scale": 2900
+    },
+    "top": {
+      "seconds": 3.844662707997486,
+      "rss_bytes": 2420146176,
+      "camera": [
+        0,
+        0,
+        3600
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "scale": 2900
+    },
+    "repair_zone": {
+      "seconds": 7.214421000011498,
+      "rss_bytes": 2420146176,
+      "camera": [
+        720,
+        -860,
+        700
+      ],
+      "target": [
+        220,
+        -390,
+        120
+      ],
+      "scale": 580
+    },
+    "shield_detail": {
+      "seconds": 7.6776723750226665,
+      "rss_bytes": 2420146176,
+      "camera": [
+        780,
+        -650,
+        750
+      ],
+      "target": [
+        415,
+        -217,
+        180
+      ],
+      "scale": 520
+    },
+    "shield_edge": {
+      "seconds": 9.42490833401098,
+      "rss_bytes": 2420146176,
+      "camera": [
+        650,
+        -490,
+        218
+      ],
+      "target": [
+        405,
+        -290,
+        181
+      ],
+      "scale": 370
+    },
+    "root_edge": {
+      "seconds": 9.528980999981286,
+      "rss_bytes": 2420146176,
+      "camera": [
+        730,
+        -340,
+        248
+      ],
+      "target": [
+        400,
+        -135,
+        196
+      ],
+      "scale": 330
+    }
+  },
+  "settings": "Cycles CPU16 samples1320x990; original material/light/world; transient cameras; no save"
+}

@@ -1,0 +1,10 @@
+{
+  "task": "B14_check_r2",
+  "argv": [
+    "/Applications/Blender.app/Contents/MacOS/Blender",
+    "-b",
+    "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r2.blend",
+    "--python",
+    "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/check.py"
+  ]
+}

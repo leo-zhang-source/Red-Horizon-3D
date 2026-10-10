@@ -1,0 +1,44 @@
+{
+  "source_check_sha256": "0faf8bbe56e87b27c0fb87405650731673190d851b95065a07d03c08186485b0",
+  "original_check_preserved_failed": true,
+  "candidate_sha256": "0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f",
+  "only_name_set_failure": true,
+  "targets": {
+    "B14.core.base.05": {
+      "added": [
+        "material_index"
+      ],
+      "removed": [],
+      "original_per_polygon_material_values": [
+        0
+      ],
+      "candidate_explicit_material_values": [
+        0
+      ],
+      "domain": "FACE",
+      "type": "INT",
+      "actual_polygon_count": 337,
+      "exact_expected_values": true,
+      "passed": true
+    },
+    "B16.core.contact.outer.1": {
+      "added": [
+        "material_index"
+      ],
+      "removed": [],
+      "original_per_polygon_material_values": [
+        0
+      ],
+      "candidate_explicit_material_values": [
+        0
+      ],
+      "domain": "FACE",
+      "type": "INT",
+      "actual_polygon_count": 362,
+      "exact_expected_values": true,
+      "passed": true
+    }
+  },
+  "passed": true,
+  "interpretation": "Blender native material_index absent storage represents implicit0. Explicit per-face0 was materialized by assigning unchanged material indices. Existing protected attributes, UV/custom normals and every protected material assignment remain equal; schema-only check was overstrict for this native default storage. No custom layer exception, numerical tolerance relaxation or geometry repair is made."
+}

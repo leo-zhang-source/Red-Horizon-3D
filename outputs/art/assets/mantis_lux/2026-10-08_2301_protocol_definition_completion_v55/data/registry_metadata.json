@@ -1,0 +1,27 @@
+{
+  "run_id": "2026-10-08_2301_protocol_definition_completion_v55",
+  "title": "B55 EP1 definition completion: independent scopes, 66-table references and legacy value equivalence",
+  "status": "pending_review",
+  "version": "v55",
+  "source_runs": [
+    "2026-10-08_2233_evidence_protocol_proposal_v53",
+    "2026-10-08_2301_protocol_definition_completion_plan_v36"
+  ],
+  "primary_outputs": [
+    "reports/PROPOSAL.md",
+    "reports/SCOPES_AND_COMPLETENESS.md",
+    "reports/REFERENCES.md",
+    "reports/EQUIVALENCE_AND_HASH.md",
+    "reports/STREAM_AND_MARKER.md",
+    "data/reference_map_66.json",
+    "data/fixed_handoff.json"
+  ],
+  "tags": [
+    "mantis_lux",
+    "protocol_definition",
+    "static",
+    "synthetic_only",
+    "no_production",
+    "pending_C"
+  ]
+}

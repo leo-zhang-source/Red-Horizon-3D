@@ -1,0 +1,51 @@
+{
+  "scope": "stream-hash documents, AST source text, arithmetic and tiny literal only; no production import or geometry",
+  "counts": {
+    "bound_files": 46,
+    "external_inputs": 36,
+    "scanned_python_files": 20,
+    "tables": 66,
+    "emit_sites": 79,
+    "dynamic_emit_sites": 0,
+    "pair_tree_calls": 6,
+    "synthetic_checks_claimed": 69
+  },
+  "checks": {
+    "fixed_self_sha": true,
+    "46_plus_36_bound": true,
+    "all_82_hashes": true,
+    "66_tables_independent_AST": true,
+    "6_pair_tree_calls_independent_AST": true,
+    "all_emit_locations_match_B_static": true,
+    "old_count_rule_not_relaxed": true,
+    "budget_table_rows_and_sum": true,
+    "budget_reserve_and_remaining": true,
+    "original_limits_retained": true,
+    "geometry_budget_retained": true,
+    "schema_five_fields_and_row_exclusion": true,
+    "69_synthetic_claim_internal_consistency": true,
+    "legacy_fraction_projection_example": true
+  },
+  "binding_mismatches": [],
+  "unbound_scanned_files": [
+    "prepare_metadata.py",
+    "prepare_r2_metadata.py",
+    "prepare_registration.py",
+    "revision_controls.py",
+    "set_containment.py",
+    "synthetic_controls.py",
+    "verify_registration.py"
+  ],
+  "old_fraction_literal": {
+    "old_json_decoded": {
+      "v": [
+        "1",
+        "2"
+      ]
+    },
+    "EP1_untyped_repr": "{'v': Fraction(1, 2)}",
+    "legacy_projection_equal": true,
+    "direct_untyped_equal": false
+  },
+  "peak_rss_bytes_macos": 19595264
+}

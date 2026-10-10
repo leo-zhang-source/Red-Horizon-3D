@@ -1,0 +1,49 @@
+{
+  "status": "resource_stop_with_cross_process_worker_clock_limitation",
+  "registered_runtime": {
+    "python_version": "3.9.6 (default, Apr 30 2025, 02:07:17) \n[Clang 17.0.0 (clang-1700.0.13.5)]",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "executable": "/Library/Developer/CommandLineTools/usr/bin/python3"
+  },
+  "file_limit_bytes": 268435456,
+  "worker_limit_seconds": 1680,
+  "overall_limit_seconds": 1800,
+  "worker_receipt_cross_process_subtraction_seconds": 18.414110625,
+  "worker_receipt_accepted_as_independent_clock": false,
+  "worker_launch_to_observed_exit_same_supervisor_clock_upper_seconds": 18.593763125,
+  "supervisor_post_result_save_same_clock_seconds": 18.85891675,
+  "supervisor_after_all_saves_same_clock_seconds": 18.859170583,
+  "sampled_supervisor_process_tree_peak_rss_bytes": 92946432,
+  "rss_samples": 151,
+  "sample_interval_seconds": 0.1,
+  "intersample_peak_unknown": true,
+  "worker_exit_code": 1,
+  "supervisor_gate_reasons": [
+    "worker_exit_not_zero",
+    "worker_final_artifacts_invalid"
+  ],
+  "worker_artifact_gate_errors": [
+    "worker_complete",
+    "numeric_complete",
+    "stages"
+  ],
+  "worker_first_failure": {
+    "category": "RESOURCE_STOP",
+    "code": "evidence_size_limit",
+    "phase": "bridge_parameter_arrangement",
+    "witness": {
+      "table": "parameter_segment_pair_coverage",
+      "file_bytes": 268434340,
+      "total_bytes": 287446998
+    }
+  },
+  "source_sha256": {
+    "run_bounded.py": "29b0b739edf61de744c31588971f6d19114a70cf0386b60ee83c94f5063ddda4",
+    "worker.py": "dfaf0dedefbce1cae9cbee8017b6270d0ba512f22a0440f6e97e3629d1e61ed8",
+    "completion_gates.py": "c24de5c25b0b87c128e2a604f8efdc44d18b2a274021c1f3bed96411d06e3efe"
+  },
+  "official_time_documentation": "https://docs.python.org/3/library/time.html#time.monotonic",
+  "official_change_note": "The Python docs state that on macOS the clock became the same for all processes in Python 3.10; the registered runtime is 3.9.6.",
+  "new_clock_probe": false,
+  "interpretation": "The saved same-supervisor-process observation bounds this failed run well below its time limits. The worker/supervisor cross-process monotonic subtraction is not independently qualified as a success gate on this runtime. Capacity, not time/RSS, was the first recorded stop."
+}

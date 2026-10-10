@@ -1,0 +1,3070 @@
+{
+  "actual_pose_count": 117,
+  "pitch_children": [
+    "B14.laser.axle_cap.-1",
+    "B14.laser.axle_cap.1",
+    "B14.laser.dorsal_cap",
+    "B14.laser.focus_bezel",
+    "B14.laser.focus_outer",
+    "B14.laser.focus_red",
+    "B14.laser.inner_optic",
+    "B14.laser.muzzle_armor",
+    "B14.laser.optical_hull",
+    "B14.laser.rear_collar",
+    "B14.laser.recessed_lens",
+    "B14.laser.trunnion.-1",
+    "B14.laser.trunnion.1"
+  ],
+  "vertex_matrix_comparisons_max_error_m": 0.00015934330008349207,
+  "continuous_actual_bounds": {
+    "B14.laser.axle_cap.-1": {
+      "x": [
+        -66.0,
+        -62.19999694824219
+      ],
+      "z_all_pitch": [
+        101.99999818721399,
+        130.000001812786
+      ]
+    },
+    "B14.laser.axle_cap.1": {
+      "x": [
+        62.20000076293945,
+        66.0
+      ],
+      "z_all_pitch": [
+        101.99999818721399,
+        130.000001812786
+      ]
+    },
+    "B14.laser.bearing": {
+      "x": [
+        -35.0,
+        35.0
+      ],
+      "z_all_pitch": [
+        83.0,
+        84.5
+      ]
+    },
+    "B14.laser.bearing_inlay": {
+      "x": [
+        -35.0,
+        35.0
+      ],
+      "z_all_pitch": [
+        84.0,
+        84.5
+      ]
+    },
+    "B14.laser.dorsal_cap": {
+      "x": [
+        -31.0,
+        31.0
+      ],
+      "z_all_pitch": [
+        161.70291827518383,
+        201.19416600226305
+      ]
+    },
+    "B14.laser.fitted_plinth": {
+      "x": [
+        -66.0,
+        66.0
+      ],
+      "z_all_pitch": [
+        46.75725555419922,
+        80.5
+      ]
+    },
+    "B14.laser.focus_bezel": {
+      "x": [
+        -34.5,
+        34.5
+      ],
+      "z_all_pitch": [
+        95.5,
+        202.27548916387116
+      ]
+    },
+    "B14.laser.focus_outer": {
+      "x": [
+        -28.5,
+        28.5
+      ],
+      "z_all_pitch": [
+        101.5,
+        196.63733343915567
+      ]
+    },
+    "B14.laser.focus_red": {
+      "x": [
+        -23.5,
+        23.5
+      ],
+      "z_all_pitch": [
+        106.5,
+        188.1766487586438
+      ]
+    },
+    "B14.laser.foundation": {
+      "x": [
+        -36.0,
+        36.0
+      ],
+      "z_all_pitch": [
+        80.5,
+        83.0
+      ]
+    },
+    "B14.laser.inner_optic": {
+      "x": [
+        -13.0,
+        13.0
+      ],
+      "z_all_pitch": [
+        117.0,
+        175.23169495046074
+      ]
+    },
+    "B14.laser.muzzle_armor": {
+      "x": [
+        -40.5,
+        40.5
+      ],
+      "z_all_pitch": [
+        89.5,
+        206.20354417195824
+      ]
+    },
+    "B14.laser.optical_hull": {
+      "x": [
+        -45.0,
+        45.0
+      ],
+      "z_all_pitch": [
+        88.5,
+        196.7582574193455
+      ]
+    },
+    "B14.laser.rear_collar": {
+      "x": [
+        -41.0,
+        41.0
+      ],
+      "z_all_pitch": [
+        89.52359541025255,
+        170.33231082882452
+      ]
+    },
+    "B14.laser.recessed_lens": {
+      "x": [
+        -18.0,
+        18.0
+      ],
+      "z_all_pitch": [
+        112.0,
+        179.58813791106462
+      ]
+    },
+    "B14.laser.trunnion.-1": {
+      "x": [
+        -64.0,
+        -32.999996185302734
+      ],
+      "z_all_pitch": [
+        105.99998685718447,
+        126.0
+      ]
+    },
+    "B14.laser.trunnion.1": {
+      "x": [
+        33.0,
+        64.0
+      ],
+      "z_all_pitch": [
+        105.99999433997887,
+        126.00000762939453
+      ]
+    },
+    "B14.laser.yoke.-1": {
+      "x": [
+        -60.0,
+        -48.0
+      ],
+      "z_all_pitch": [
+        87.5,
+        137.0
+      ]
+    },
+    "B14.laser.yoke.1": {
+      "x": [
+        48.0,
+        60.0
+      ],
+      "z_all_pitch": [
+        87.5,
+        137.0
+      ]
+    },
+    "B14.laser.yoke_trim.-1": {
+      "x": [
+        -62.0,
+        -59.5
+      ],
+      "z_all_pitch": [
+        98.0,
+        134.0
+      ]
+    },
+    "B14.laser.yoke_trim.1": {
+      "x": [
+        59.5,
+        62.0
+      ],
+      "z_all_pitch": [
+        98.0,
+        134.0
+      ]
+    },
+    "B21.laser.support.yaw_bridge": {
+      "x": [
+        -64.0,
+        64.0
+      ],
+      "z_all_pitch": [
+        84.5,
+        87.5
+      ]
+    }
+  },
+  "finite_joint_regions": [
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.optical_hull"
+      ],
+      "frozen_joint_rigid_max_error": 7.62939453125e-06,
+      "radial_representation_error": 1.994257958060075e-05,
+      "intersection_X_bounds": [
+        32.999996185302734,
+        45.0
+      ],
+      "X_region_representation_error": 3.814697265625e-06,
+      "passed": true,
+      "proof": "Every intersection surface/volume is a subset of the frozen connector solid and of the other part X bound; common yaw preserves classification, pitch preserves X and connector radial bound. Exact mesh reference, not whole-object name, defines the mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.rear_collar"
+      ],
+      "frozen_joint_rigid_max_error": 7.62939453125e-06,
+      "radial_representation_error": 1.994257958060075e-05,
+      "intersection_X_bounds": [
+        32.999996185302734,
+        41.0
+      ],
+      "X_region_representation_error": 3.814697265625e-06,
+      "passed": true,
+      "proof": "Every intersection surface/volume is a subset of the frozen connector solid and of the other part X bound; common yaw preserves classification, pitch preserves X and connector radial bound. Exact mesh reference, not whole-object name, defines the mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.yoke.-1"
+      ],
+      "frozen_joint_rigid_max_error": 7.62939453125e-06,
+      "radial_representation_error": 1.994257958060075e-05,
+      "intersection_X_bounds": [
+        48.0,
+        60.0
+      ],
+      "X_region_representation_error": 0,
+      "passed": true,
+      "proof": "Every intersection surface/volume is a subset of the frozen connector solid and of the other part X bound; common yaw preserves classification, pitch preserves X and connector radial bound. Exact mesh reference, not whole-object name, defines the mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.axle_cap.-1"
+      ],
+      "frozen_joint_rigid_max_error": 7.62939453125e-06,
+      "radial_representation_error": 1.994257958060075e-05,
+      "intersection_X_bounds": [
+        62.19999694824219,
+        64.0
+      ],
+      "X_region_representation_error": 3.051757815342171e-06,
+      "passed": true,
+      "proof": "Every intersection surface/volume is a subset of the frozen connector solid and of the other part X bound; common yaw preserves classification, pitch preserves X and connector radial bound. Exact mesh reference, not whole-object name, defines the mask."
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "frozen_joint_rigid_max_error": 0.0,
+      "radial_representation_error": 1.7453241756726356e-05,
+      "intersection_X_bounds": [
+        59.5,
+        60.0
+      ],
+      "X_region_representation_error": 0,
+      "passed": true,
+      "proof": "Every intersection surface/volume is a subset of the frozen connector solid and of the other part X bound; common yaw preserves classification, pitch preserves X and connector radial bound. Exact mesh reference, not whole-object name, defines the mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.optical_hull"
+      ],
+      "frozen_joint_rigid_max_error": 7.62939453125e-06,
+      "radial_representation_error": 1.994257958060075e-05,
+      "intersection_X_bounds": [
+        33.0,
+        45.0
+      ],
+      "X_region_representation_error": 0,
+      "passed": true,
+      "proof": "Every intersection surface/volume is a subset of the frozen connector solid and of the other part X bound; common yaw preserves classification, pitch preserves X and connector radial bound. Exact mesh reference, not whole-object name, defines the mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.rear_collar"
+      ],
+      "frozen_joint_rigid_max_error": 7.62939453125e-06,
+      "radial_representation_error": 1.994257958060075e-05,
+      "intersection_X_bounds": [
+        33.0,
+        41.0
+      ],
+      "X_region_representation_error": 0,
+      "passed": true,
+      "proof": "Every intersection surface/volume is a subset of the frozen connector solid and of the other part X bound; common yaw preserves classification, pitch preserves X and connector radial bound. Exact mesh reference, not whole-object name, defines the mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.yoke.1"
+      ],
+      "frozen_joint_rigid_max_error": 7.62939453125e-06,
+      "radial_representation_error": 1.994257958060075e-05,
+      "intersection_X_bounds": [
+        48.0,
+        60.0
+      ],
+      "X_region_representation_error": 0,
+      "passed": true,
+      "proof": "Every intersection surface/volume is a subset of the frozen connector solid and of the other part X bound; common yaw preserves classification, pitch preserves X and connector radial bound. Exact mesh reference, not whole-object name, defines the mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.axle_cap.1"
+      ],
+      "frozen_joint_rigid_max_error": 7.62939453125e-06,
+      "radial_representation_error": 1.994257958060075e-05,
+      "intersection_X_bounds": [
+        62.20000076293945,
+        64.0
+      ],
+      "X_region_representation_error": 0,
+      "passed": true,
+      "proof": "Every intersection surface/volume is a subset of the frozen connector solid and of the other part X bound; common yaw preserves classification, pitch preserves X and connector radial bound. Exact mesh reference, not whole-object name, defines the mask."
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "frozen_joint_rigid_max_error": 0.0,
+      "radial_representation_error": 1.7453241756726356e-05,
+      "intersection_X_bounds": [
+        59.5,
+        60.0
+      ],
+      "X_region_representation_error": 0,
+      "passed": true,
+      "proof": "Every intersection surface/volume is a subset of the frozen connector solid and of the other part X bound; common yaw preserves classification, pitch preserves X and connector radial bound. Exact mesh reference, not whole-object name, defines the mask."
+    }
+  ],
+  "all231_pair_bounds": [
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.foundation"
+      ],
+      "kind": "declared_boundary_interface",
+      "passed": true,
+      "status": "requires independent actual area/interior complement check"
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.bearing_inlay"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 3.5
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.bearing"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 2.5
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B21.laser.support.yaw_bridge"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 4.0
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.yoke.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 7.0
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.yoke.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 7.0
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.optical_hull"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 8.0
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.rear_collar"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 9.023595410252554
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.muzzle_armor"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 9.0
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.focus_bezel"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 15.0
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.focus_outer"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 21.0
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.focus_red"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 26.0
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 31.5
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 36.5
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 81.20291827518383
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 21.49999818721399
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 21.49999818721399
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 25.499986857184467
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 25.49999433997887
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 17.5
+    },
+    {
+      "pair": [
+        "B14.laser.fitted_plinth",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 17.5
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.bearing_inlay"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 1.0
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.bearing"
+      ],
+      "kind": "declared_boundary_interface",
+      "passed": true,
+      "status": "requires independent actual area/interior complement check"
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B21.laser.support.yaw_bridge"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 1.5
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.yoke.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 4.5
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.yoke.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 4.5
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.optical_hull"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 5.5
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.rear_collar"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 6.523595410252554
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.muzzle_armor"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 6.5
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.focus_bezel"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 12.5
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.focus_outer"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 18.5
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.focus_red"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 23.5
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 29.0
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 34.0
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 78.70291827518383
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 18.99999818721399
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 18.99999818721399
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 22.999986857184467
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 22.99999433997887
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 15.0
+    },
+    {
+      "pair": [
+        "B14.laser.foundation",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 15.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.bearing"
+      ],
+      "kind": "declared_boundary_interface",
+      "passed": true,
+      "status": "requires independent actual area/interior complement check"
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B21.laser.support.yaw_bridge"
+      ],
+      "kind": "declared_boundary_interface",
+      "passed": true,
+      "status": "requires independent actual area/interior complement check"
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.yoke.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 3.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.yoke.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 3.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.optical_hull"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 4.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.rear_collar"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 5.023595410252554
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.muzzle_armor"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 5.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.focus_bezel"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 11.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.focus_outer"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 17.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.focus_red"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 22.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 27.5
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 32.5
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 77.20291827518383
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 17.49999818721399
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 17.49999818721399
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 21.499986857184467
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 21.49999433997887
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 13.5
+    },
+    {
+      "pair": [
+        "B14.laser.bearing_inlay",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 13.5
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B21.laser.support.yaw_bridge"
+      ],
+      "kind": "declared_boundary_interface",
+      "passed": true,
+      "status": "requires independent actual area/interior complement check"
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.yoke.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 3.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.yoke.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 3.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.optical_hull"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 4.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.rear_collar"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 5.023595410252554
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.muzzle_armor"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 5.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.focus_bezel"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 11.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.focus_outer"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 17.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.focus_red"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 22.0
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 27.5
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 32.5
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 77.20291827518383
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 17.49999818721399
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 17.49999818721399
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 21.499986857184467
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 21.49999433997887
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 13.5
+    },
+    {
+      "pair": [
+        "B14.laser.bearing",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 13.5
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.yoke.-1"
+      ],
+      "kind": "declared_boundary_interface",
+      "passed": true,
+      "status": "requires independent actual area/interior complement check"
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.yoke.1"
+      ],
+      "kind": "declared_boundary_interface",
+      "passed": true,
+      "status": "requires independent actual area/interior complement check"
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.optical_hull"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 1.0
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.rear_collar"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 2.023595410252554
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.muzzle_armor"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 2.0
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.focus_bezel"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 8.0
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.focus_outer"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 14.0
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.focus_red"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 19.0
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 24.5
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 29.5
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 74.20291827518383
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 14.49999818721399
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 14.49999818721399
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 18.499986857184467
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 18.49999433997887
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 10.5
+    },
+    {
+      "pair": [
+        "B21.laser.support.yaw_bridge",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 10.5
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.yoke.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 96.0
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.optical_hull"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 3.0
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.rear_collar"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 7.0
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.muzzle_armor"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 7.5
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.focus_bezel"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 13.5
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.focus_outer"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 19.5
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.focus_red"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 24.5
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 30.0
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 35.0
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 24.702918275183833
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 2.1999969482421875
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 110.20000076293945
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "finite_internal_joint",
+      "passed": true
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 81.0
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "finite_internal_joint",
+      "passed": true
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 107.5
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.optical_hull"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 3.0
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.rear_collar"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 7.0
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.muzzle_armor"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 7.5
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.focus_bezel"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 13.5
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.focus_outer"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 19.5
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.focus_red"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 24.5
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 30.0
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 35.0
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 24.702918275183833
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 110.19999694824219
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 2.200000762939453
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 80.99999618530273
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "finite_internal_joint",
+      "passed": true
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 107.5
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "finite_internal_joint",
+      "passed": true
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.rear_collar"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.muzzle_armor"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.focus_bezel"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.focus_outer"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.focus_red"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 17.199996948242188
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 17.200000762939453
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "finite_internal_joint",
+      "passed": true
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "finite_internal_joint",
+      "passed": true
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 14.5
+    },
+    {
+      "pair": [
+        "B14.laser.optical_hull",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 14.5
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.muzzle_armor"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.focus_bezel"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.focus_outer"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.focus_red"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 21.199996948242188
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 21.200000762939453
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "finite_internal_joint",
+      "passed": true
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "finite_internal_joint",
+      "passed": true
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 18.5
+    },
+    {
+      "pair": [
+        "B14.laser.rear_collar",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 18.5
+    },
+    {
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.focus_bezel"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.focus_outer"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.focus_red"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 21.699996948242188
+    },
+    {
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 21.700000762939453
+    },
+    {
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_same_rigid_frame",
+      "passed": true,
+      "gap": 86.0
+    },
+    {
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_same_rigid_frame",
+      "passed": true,
+      "gap": 86.0
+    },
+    {
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 19.0
+    },
+    {
+      "pair": [
+        "B14.laser.muzzle_armor",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 19.0
+    },
+    {
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.focus_outer"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.focus_red"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 27.699996948242188
+    },
+    {
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 27.700000762939453
+    },
+    {
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_same_rigid_frame",
+      "passed": true,
+      "gap": 99.0
+    },
+    {
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_same_rigid_frame",
+      "passed": true,
+      "gap": 99.0
+    },
+    {
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 25.0
+    },
+    {
+      "pair": [
+        "B14.laser.focus_bezel",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 25.0
+    },
+    {
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.focus_red"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 33.69999694824219
+    },
+    {
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 33.70000076293945
+    },
+    {
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 4.499996185302734
+    },
+    {
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 4.5
+    },
+    {
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 31.0
+    },
+    {
+      "pair": [
+        "B14.laser.focus_outer",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 31.0
+    },
+    {
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.recessed_lens"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 38.69999694824219
+    },
+    {
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 38.70000076293945
+    },
+    {
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 9.499996185302734
+    },
+    {
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 9.5
+    },
+    {
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 36.0
+    },
+    {
+      "pair": [
+        "B14.laser.focus_red",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 36.0
+    },
+    {
+      "pair": [
+        "B14.laser.recessed_lens",
+        "B14.laser.inner_optic"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.recessed_lens",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.recessed_lens",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 44.19999694824219
+    },
+    {
+      "pair": [
+        "B14.laser.recessed_lens",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 44.20000076293945
+    },
+    {
+      "pair": [
+        "B14.laser.recessed_lens",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 14.999996185302734
+    },
+    {
+      "pair": [
+        "B14.laser.recessed_lens",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 15.0
+    },
+    {
+      "pair": [
+        "B14.laser.recessed_lens",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 41.5
+    },
+    {
+      "pair": [
+        "B14.laser.recessed_lens",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 41.5
+    },
+    {
+      "pair": [
+        "B14.laser.inner_optic",
+        "B14.laser.dorsal_cap"
+      ],
+      "kind": "protected_internal_relation",
+      "passed": true,
+      "status": "requires raw source-body exact preservation from reopening report"
+    },
+    {
+      "pair": [
+        "B14.laser.inner_optic",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 49.19999694824219
+    },
+    {
+      "pair": [
+        "B14.laser.inner_optic",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 49.20000076293945
+    },
+    {
+      "pair": [
+        "B14.laser.inner_optic",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 19.999996185302734
+    },
+    {
+      "pair": [
+        "B14.laser.inner_optic",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 20.0
+    },
+    {
+      "pair": [
+        "B14.laser.inner_optic",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 46.5
+    },
+    {
+      "pair": [
+        "B14.laser.inner_optic",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 46.5
+    },
+    {
+      "pair": [
+        "B14.laser.dorsal_cap",
+        "B14.laser.axle_cap.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 31.702916462397837
+    },
+    {
+      "pair": [
+        "B14.laser.dorsal_cap",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 31.702916462397837
+    },
+    {
+      "pair": [
+        "B14.laser.dorsal_cap",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 35.70291827518383
+    },
+    {
+      "pair": [
+        "B14.laser.dorsal_cap",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 35.7029106457893
+    },
+    {
+      "pair": [
+        "B14.laser.dorsal_cap",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 27.702918275183833
+    },
+    {
+      "pair": [
+        "B14.laser.dorsal_cap",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 27.702918275183833
+    },
+    {
+      "pair": [
+        "B14.laser.axle_cap.-1",
+        "B14.laser.axle_cap.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 124.39999771118164
+    },
+    {
+      "pair": [
+        "B14.laser.axle_cap.-1",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "finite_internal_joint",
+      "passed": true
+    },
+    {
+      "pair": [
+        "B14.laser.axle_cap.-1",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 95.19999694824219
+    },
+    {
+      "pair": [
+        "B14.laser.axle_cap.-1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 0.1999969482421875
+    },
+    {
+      "pair": [
+        "B14.laser.axle_cap.-1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 121.69999694824219
+    },
+    {
+      "pair": [
+        "B14.laser.axle_cap.1",
+        "B14.laser.trunnion.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 95.19999694824219
+    },
+    {
+      "pair": [
+        "B14.laser.axle_cap.1",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "finite_internal_joint",
+      "passed": true
+    },
+    {
+      "pair": [
+        "B14.laser.axle_cap.1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 121.70000076293945
+    },
+    {
+      "pair": [
+        "B14.laser.axle_cap.1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 0.20000076293945312
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.trunnion.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 65.99999618530273
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_full_radial_volumes",
+      "passed": true,
+      "gap": 0.08778978043796748
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 92.49999618530273
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 92.5
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_full_radial_volumes",
+      "passed": true,
+      "gap": 0.08778978043796748
+    },
+    {
+      "pair": [
+        "B14.laser.yoke_trim.-1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "kind": "disjoint_solid_bounds",
+      "passed": true,
+      "gap": 119.0
+    }
+  ],
+  "errors": [
+    {
+      "object": "B14.laser.inner_optic",
+      "yaw": -25,
+      "pitch": 5,
+      "max_error": 0.00011635321789071895
+    },
+    {
+      "object": "B14.laser.focus_red",
+      "yaw": -25,
+      "pitch": 5,
+      "max_error": 0.00011797814886449487
+    },
+    {
+      "object": "B14.laser.focus_bezel",
+      "yaw": -25,
+      "pitch": 5,
+      "max_error": 0.00011882236969995574
+    },
+    {
+      "object": "B14.laser.recessed_lens",
+      "yaw": -25,
+      "pitch": 5,
+      "max_error": 0.00011690060625824117
+    },
+    {
+      "object": "B14.laser.optical_hull",
+      "yaw": -25,
+      "pitch": 5,
+      "max_error": 0.000118665583386246
+    },
+    {
+      "object": "B14.laser.muzzle_armor",
+      "yaw": -25,
+      "pitch": 5,
+      "max_error": 0.00011996463661034795
+    },
+    {
+      "object": "B14.laser.rear_collar",
+      "yaw": -25,
+      "pitch": 5,
+      "max_error": 0.00011756915023397596
+    },
+    {
+      "object": "B14.laser.dorsal_cap",
+      "yaw": -25,
+      "pitch": 5,
+      "max_error": 0.00011797724346251925
+    },
+    {
+      "object": "B14.laser.focus_outer",
+      "yaw": -25,
+      "pitch": 5,
+      "max_error": 0.0001187902173569455
+    },
+    {
+      "object": "B14.laser.inner_optic",
+      "yaw": -25,
+      "pitch": 10,
+      "max_error": 0.00011632683231255214
+    },
+    {
+      "object": "B14.laser.focus_red",
+      "yaw": -25,
+      "pitch": 10,
+      "max_error": 0.00011762431802253559
+    },
+    {
+      "object": "B14.laser.focus_bezel",
+      "yaw": -25,
+      "pitch": 10,
+      "max_error": 0.00011756638730275881
+    },
+    {
+      "object": "B14.laser.trunnion.-1",
+      "yaw": -25,
+      "pitch": 10,
+      "max_error": 0.00015810766012691602
+    },
+    {
+      "object": "B14.laser.recessed_lens",
+      "yaw": -25,
+      "pitch": 10,
+      "max_error": 0.00011670157437038142
+    },
+    {
+      "object": "B14.laser.axle_cap.-1",
+      "yaw": -25,
+      "pitch": 10,
+      "max_error": 0.00011271420305547508
+    },
+    {
+      "object": "B14.laser.optical_hull",
+      "yaw": -25,
+      "pitch": 10,
+      "max_error": 0.00012274376729237702
+    },
+    {
+      "object": "B14.laser.axle_cap.1",
+      "yaw": -25,
+      "pitch": 10,
+      "max_error": 0.0001381199606385053
+    },
+    {
+      "object": "B14.laser.muzzle_armor",
+      "yaw": -25,
+      "pitch": 10,
+      "max_error": 0.00011961763982526463
+    },
+    {
+      "object": "B14.laser.rear_collar",
+      "yaw": -25,
+      "pitch": 10,
+      "max_error": 0.00012211085572744196
+    },
+    {
+      "object": "B14.laser.dorsal_cap",
+      "yaw": -25,
+      "pitch": 10,
+      "max_error": 0.00012193754844247451
+    },
+    {
+      "object": "B14.laser.focus_outer",
+      "yaw": -25,
+      "pitch": 10,
+      "max_error": 0.00011830596929485182
+    },
+    {
+      "object": "B14.laser.inner_optic",
+      "yaw": -25,
+      "pitch": 20,
+      "max_error": 0.0001434778806697068
+    },
+    {
+      "object": "B14.laser.focus_red",
+      "yaw": -25,
+      "pitch": 20,
+      "max_error": 0.00014580963545540726
+    },
+    {
+      "object": "B14.laser.focus_bezel",
+      "yaw": -25,
+      "pitch": 20,
+      "max_error": 0.00014637804156336642
+    },
+    {
+      "object": "B14.laser.trunnion.-1",
+      "yaw": -25,
+      "pitch": 20,
+      "max_error": 0.0001582743370818207
+    },
+    {
+      "object": "B14.laser.recessed_lens",
+      "yaw": -25,
+      "pitch": 20,
+      "max_error": 0.0001436213486840643
+    },
+    {
+      "object": "B14.laser.axle_cap.-1",
+      "yaw": -25,
+      "pitch": 20,
+      "max_error": 0.00011389014503038197
+    },
+    {
+      "object": "B14.laser.optical_hull",
+      "yaw": -25,
+      "pitch": 20,
+      "max_error": 0.0001459782230313067
+    },
+    {
+      "object": "B14.laser.axle_cap.1",
+      "yaw": -25,
+      "pitch": 20,
+      "max_error": 0.00013793258790428808
+    },
+    {
+      "object": "B14.laser.muzzle_armor",
+      "yaw": -25,
+      "pitch": 20,
+      "max_error": 0.00014837320895821904
+    },
+    {
+      "object": "B14.laser.rear_collar",
+      "yaw": -25,
+      "pitch": 20,
+      "max_error": 0.000143473663115401
+    },
+    {
+      "object": "B14.laser.dorsal_cap",
+      "yaw": -25,
+      "pitch": 20,
+      "max_error": 0.00014700066208206408
+    },
+    {
+      "object": "B14.laser.focus_outer",
+      "yaw": -25,
+      "pitch": 20,
+      "max_error": 0.00014705927480918035
+    },
+    {
+      "object": "B14.laser.trunnion.-1",
+      "yaw": -10,
+      "pitch": 7.5,
+      "max_error": 0.00011202279472399823
+    },
+    {
+      "object": "B14.laser.inner_optic",
+      "yaw": -10,
+      "pitch": 10,
+      "max_error": 0.00010043663928627211
+    },
+    {
+      "object": "B14.laser.focus_red",
+      "yaw": -10,
+      "pitch": 10,
+      "max_error": 0.00010245925773233466
+    },
+    {
+      "object": "B14.laser.focus_bezel",
+      "yaw": -10,
+      "pitch": 10,
+      "max_error": 0.00010488031375643914
+    },
+    {
+      "object": "B14.laser.recessed_lens",
+      "yaw": -10,
+      "pitch": 10,
+      "max_error": 0.00010051822289369738
+    },
+    {
+      "object": "B14.laser.optical_hull",
+      "yaw": -10,
+      "pitch": 10,
+      "max_error": 0.0001008532746027413
+    },
+    {
+      "object": "B14.laser.muzzle_armor",
+      "yaw": -10,
+      "pitch": 10,
+      "max_error": 0.00010475843521362549
+    },
+    {
+      "object": "B14.laser.focus_outer",
+      "yaw": -10,
+      "pitch": 10,
+      "max_error": 0.00010453316940584045
+    },
+    {
+      "object": "B14.laser.inner_optic",
+      "yaw": -5,
+      "pitch": 5,
+      "max_error": 0.00010514571681596863
+    },
+    {
+      "object": "B14.laser.focus_red",
+      "yaw": -5,
+      "pitch": 5,
+      "max_error": 0.00010595849619221553
+    },
+    {
+      "object": "B14.laser.focus_bezel",
+      "yaw": -5,
+      "pitch": 5,
+      "max_error": 0.00010640657728799852
+    },
+    {
+      "object": "B14.laser.recessed_lens",
+      "yaw": -5,
+      "pitch": 5,
+      "max_error": 0.00010504457827664737
+    },
+    {
+      "object": "B14.laser.optical_hull",
+      "yaw": -5,
+      "pitch": 5,
+      "max_error": 0.00010538471246945846
+    },
+    {
+      "object": "B14.laser.muzzle_armor",
+      "yaw": -5,
+      "pitch": 5,
+      "max_error": 0.00010665531294762332
+    },
+    {
+      "object": "B14.laser.rear_collar",
+      "yaw": -5,
+      "pitch": 5,
+      "max_error": 0.00010119360320004489
+    },
+    {
+      "object": "B14.laser.dorsal_cap",
+      "yaw": -5,
+      "pitch": 5,
+      "max_error": 0.00010477138505393668
+    },
+    {
+      "object": "B14.laser.focus_outer",
+      "yaw": -5,
+      "pitch": 5,
+      "max_error": 0.00010665506533769076
+    },
+    {
+      "object": "B14.laser.inner_optic",
+      "yaw": 5,
+      "pitch": 5,
+      "max_error": 0.00010514571681596863
+    },
+    {
+      "object": "B14.laser.focus_red",
+      "yaw": 5,
+      "pitch": 5,
+      "max_error": 0.00010595849619221553
+    },
+    {
+      "object": "B14.laser.focus_bezel",
+      "yaw": 5,
+      "pitch": 5,
+      "max_error": 0.00010640657728799852
+    },
+    {
+      "object": "B14.laser.recessed_lens",
+      "yaw": 5,
+      "pitch": 5,
+      "max_error": 0.00010504457827664737
+    },
+    {
+      "object": "B14.laser.optical_hull",
+      "yaw": 5,
+      "pitch": 5,
+      "max_error": 0.00010538471246945846
+    },
+    {
+      "object": "B14.laser.muzzle_armor",
+      "yaw": 5,
+      "pitch": 5,
+      "max_error": 0.00010665531294762332
+    },
+    {
+      "object": "B14.laser.rear_collar",
+      "yaw": 5,
+      "pitch": 5,
+      "max_error": 0.00010119360320004489
+    },
+    {
+      "object": "B14.laser.dorsal_cap",
+      "yaw": 5,
+      "pitch": 5,
+      "max_error": 0.00010477138505393668
+    },
+    {
+      "object": "B14.laser.focus_outer",
+      "yaw": 5,
+      "pitch": 5,
+      "max_error": 0.00010665506533769076
+    },
+    {
+      "object": "B14.laser.trunnion.1",
+      "yaw": 10,
+      "pitch": 7.5,
+      "max_error": 0.00011233039106173237
+    },
+    {
+      "object": "B14.laser.inner_optic",
+      "yaw": 10,
+      "pitch": 10,
+      "max_error": 0.00010043663928627211
+    },
+    {
+      "object": "B14.laser.focus_red",
+      "yaw": 10,
+      "pitch": 10,
+      "max_error": 0.00010245925773233466
+    },
+    {
+      "object": "B14.laser.focus_bezel",
+      "yaw": 10,
+      "pitch": 10,
+      "max_error": 0.00010488031375643914
+    },
+    {
+      "object": "B14.laser.recessed_lens",
+      "yaw": 10,
+      "pitch": 10,
+      "max_error": 0.00010051822289369738
+    },
+    {
+      "object": "B14.laser.optical_hull",
+      "yaw": 10,
+      "pitch": 10,
+      "max_error": 0.0001008532746027413
+    },
+    {
+      "object": "B14.laser.muzzle_armor",
+      "yaw": 10,
+      "pitch": 10,
+      "max_error": 0.00010475843521362549
+    },
+    {
+      "object": "B14.laser.focus_outer",
+      "yaw": 10,
+      "pitch": 10,
+      "max_error": 0.00010453316940584045
+    },
+    {
+      "object": "B14.laser.inner_optic",
+      "yaw": 25,
+      "pitch": 5,
+      "max_error": 0.00011635321789071895
+    },
+    {
+      "object": "B14.laser.focus_red",
+      "yaw": 25,
+      "pitch": 5,
+      "max_error": 0.00011797814886449487
+    },
+    {
+      "object": "B14.laser.focus_bezel",
+      "yaw": 25,
+      "pitch": 5,
+      "max_error": 0.00011882236969995574
+    },
+    {
+      "object": "B14.laser.recessed_lens",
+      "yaw": 25,
+      "pitch": 5,
+      "max_error": 0.00011690060625824117
+    },
+    {
+      "object": "B14.laser.optical_hull",
+      "yaw": 25,
+      "pitch": 5,
+      "max_error": 0.000118665583386246
+    },
+    {
+      "object": "B14.laser.muzzle_armor",
+      "yaw": 25,
+      "pitch": 5,
+      "max_error": 0.00011996463661034795
+    },
+    {
+      "object": "B14.laser.rear_collar",
+      "yaw": 25,
+      "pitch": 5,
+      "max_error": 0.00011756915023397596
+    },
+    {
+      "object": "B14.laser.dorsal_cap",
+      "yaw": 25,
+      "pitch": 5,
+      "max_error": 0.00011797724346251925
+    },
+    {
+      "object": "B14.laser.focus_outer",
+      "yaw": 25,
+      "pitch": 5,
+      "max_error": 0.0001187902173569455
+    },
+    {
+      "object": "B14.laser.inner_optic",
+      "yaw": 25,
+      "pitch": 10,
+      "max_error": 0.00011632683231255214
+    },
+    {
+      "object": "B14.laser.focus_red",
+      "yaw": 25,
+      "pitch": 10,
+      "max_error": 0.00011762431802253559
+    },
+    {
+      "object": "B14.laser.focus_bezel",
+      "yaw": 25,
+      "pitch": 10,
+      "max_error": 0.00011756638730275881
+    },
+    {
+      "object": "B14.laser.trunnion.1",
+      "yaw": 25,
+      "pitch": 10,
+      "max_error": 0.00015831292250823026
+    },
+    {
+      "object": "B14.laser.recessed_lens",
+      "yaw": 25,
+      "pitch": 10,
+      "max_error": 0.00011670157437038142
+    },
+    {
+      "object": "B14.laser.axle_cap.-1",
+      "yaw": 25,
+      "pitch": 10,
+      "max_error": 0.00013897573865051527
+    },
+    {
+      "object": "B14.laser.optical_hull",
+      "yaw": 25,
+      "pitch": 10,
+      "max_error": 0.00012274376729237702
+    },
+    {
+      "object": "B14.laser.axle_cap.1",
+      "yaw": 25,
+      "pitch": 10,
+      "max_error": 0.00011132406052638544
+    },
+    {
+      "object": "B14.laser.muzzle_armor",
+      "yaw": 25,
+      "pitch": 10,
+      "max_error": 0.00011961763982526463
+    },
+    {
+      "object": "B14.laser.rear_collar",
+      "yaw": 25,
+      "pitch": 10,
+      "max_error": 0.00012211085572744196
+    },
+    {
+      "object": "B14.laser.dorsal_cap",
+      "yaw": 25,
+      "pitch": 10,
+      "max_error": 0.00012193754844247451
+    },
+    {
+      "object": "B14.laser.focus_outer",
+      "yaw": 25,
+      "pitch": 10,
+      "max_error": 0.00011830596929485182
+    },
+    {
+      "object": "B14.laser.inner_optic",
+      "yaw": 25,
+      "pitch": 20,
+      "max_error": 0.0001434778806697068
+    },
+    {
+      "object": "B14.laser.focus_red",
+      "yaw": 25,
+      "pitch": 20,
+      "max_error": 0.00014580963545540726
+    },
+    {
+      "object": "B14.laser.focus_bezel",
+      "yaw": 25,
+      "pitch": 20,
+      "max_error": 0.00014637804156336642
+    },
+    {
+      "object": "B14.laser.trunnion.1",
+      "yaw": 25,
+      "pitch": 20,
+      "max_error": 0.00015934330008349207
+    },
+    {
+      "object": "B14.laser.recessed_lens",
+      "yaw": 25,
+      "pitch": 20,
+      "max_error": 0.0001436213486840643
+    },
+    {
+      "object": "B14.laser.axle_cap.-1",
+      "yaw": 25,
+      "pitch": 20,
+      "max_error": 0.00013994894595725782
+    },
+    {
+      "object": "B14.laser.optical_hull",
+      "yaw": 25,
+      "pitch": 20,
+      "max_error": 0.0001459782230313067
+    },
+    {
+      "object": "B14.laser.axle_cap.1",
+      "yaw": 25,
+      "pitch": 20,
+      "max_error": 0.00011133569182675274
+    },
+    {
+      "object": "B14.laser.muzzle_armor",
+      "yaw": 25,
+      "pitch": 20,
+      "max_error": 0.00014837320895821904
+    },
+    {
+      "object": "B14.laser.rear_collar",
+      "yaw": 25,
+      "pitch": 20,
+      "max_error": 0.000143473663115401
+    },
+    {
+      "object": "B14.laser.dorsal_cap",
+      "yaw": 25,
+      "pitch": 20,
+      "max_error": 0.00014700066208206408
+    },
+    {
+      "object": "B14.laser.focus_outer",
+      "yaw": 25,
+      "pitch": 20,
+      "max_error": 0.00014705927480918035
+    }
+  ],
+  "limits": [
+    "Actual disjoint/full-volume bounds sufficient, intended contact area/source/self-topology checked separately",
+    "No outer source or neighbor exemption; external continuous proof separate"
+  ]
+}

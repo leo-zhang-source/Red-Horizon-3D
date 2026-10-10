@@ -1,0 +1,66 @@
+{
+  "inputs": [
+    {
+      "path": "outputs/art/worlds/red_horizon_hangar/2026-09-08_1612_mechanical_articulation_v08/models/Red_Horizon_ARES07_Aircraft_v08.blend",
+      "size": 1130801,
+      "sha256": "c7a8e8b0170659bd477e521e3bc6493cce26da77b707adee84cd70e67a460f38"
+    },
+    {
+      "path": "outputs/game/levels/red_horizon_hangar/lighting/2026-09-08_1732_godot_lighting_v01/scripts/export_godot_scene.py",
+      "size": 5193,
+      "sha256": "6e7119e0e689037db2eb6b4fb7baff23e548b688c685efb1e0748cccb06a3ed4"
+    }
+  ],
+  "output_glb": {
+    "path": "outputs/game/levels/red_horizon_hangar/lighting/2026-09-08_2037_godot_scene_lighting_v02/godot_project/assets/Red_Horizon_ARES07_Godot_v02.glb",
+    "size": 19777020,
+    "sha256": "30b5e2d89cf046017ce5983b66b8b4ae0844a817cdff62ee50af333333fa00cf"
+  },
+  "final_parameters": {
+    "energy_k": 0.005,
+    "ambient_energy": 1.0,
+    "tonemap": "AgX",
+    "tonemap_exposure": 0.90125,
+    "camera": "Camera_01_Player_175cm",
+    "camera_v_fov_deg": 52.129,
+    "viewport": [
+      1600,
+      1000
+    ],
+    "renderer": "forward_plus",
+    "gi": "none",
+    "glow": 0.1,
+    "fill": 0.1,
+    "warm": 0.4,
+    "sky_color": [
+      0.5,
+      0.42,
+      0.38
+    ],
+    "sky_energy": 1.9,
+    "blender_world_color": [
+      0.344,
+      0.176,
+      0.096
+    ]
+  },
+  "final_renders": {
+    "10_Player_v02.png": {
+      "sha256": "ad5123850bd2951b",
+      "mtime": 1788927517.1079564
+    },
+    "11_Elevated_v02.png": {
+      "sha256": "273ab3e2dd7155ef",
+      "mtime": 1788927550.8551495
+    },
+    "12_ControlRoom_v02.png": {
+      "sha256": "4728323dfa629749",
+      "mtime": 1788927551.5085814
+    },
+    "13_DamagedDoor_v02.png": {
+      "sha256": "1fa0d0d9eac6f834",
+      "mtime": 1788927551.8567317
+    }
+  },
+  "note": "renders/final/10_-13_ 由本批次 main.tscn (sha256 6eca8d8256778cbd...) 重新渲染确认；同目录 01_-06_*.png 由另一并发会话写入，非本批次成果。"
+}

@@ -1,0 +1,31 @@
+{
+  "images": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2223_integrated_support_proposal_v52/renders/preview/side_integrated_plan.png",
+      "sha256": "dce1e085e4bca03bbd85739c3e4f1afa3173f5adf8156b8fb49a7b979b81e56e"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2223_integrated_support_proposal_v52/renders/preview/low_aft_integrated_plan.png",
+      "sha256": "a645ecec85d797f0f58aed45d87ef84aa67c317108692af5a784ee6bf16c3cf6"
+    }
+  ],
+  "actual_viewed": true,
+  "native_size": [
+    2400,
+    1100
+  ],
+  "tool_display_size": [
+    2048,
+    939
+  ],
+  "method": "view_image both full sheets, no production computation",
+  "limitations": [
+    "2D opaque planning faces, not actual new geometry or original-light render",
+    "low-aft facet edges and drawing order do not verify true visibility or air connectivity"
+  ],
+  "observations": [
+    "side B52 curve and low shoulder replace long straight upper wedge line; appreciable tapered seat silhouette remains",
+    "low-aft broader left/right shoulder faces visible, upper horizontal ring/air line remains legible; integration effectiveness awaits A",
+    "unchanged gun scale and thicker arms visible in same-scale three-panel reference"
+  ]
+}

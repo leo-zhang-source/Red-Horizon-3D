@@ -1,0 +1,34 @@
+{
+  "role": "P",
+  "assignment": "P18_SHIELD_FULL_DOMAIN_NUMERIC",
+  "status": "failed_numeric_C_exact_failure_verified_returned_A",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_1755_shield_full_domain_plan_v18/reports/TASK_CONTRACT.md",
+    "sha256": "f8e2d6443859c8f582427b7299adf56713fb7410703cd30dc2b0e03306565f5f"
+  },
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37",
+  "numeric_execution_budget": 1,
+  "executions_used": 1,
+  "automatic_retries": 0,
+  "model_budget": 0,
+  "prior_trace_executions": 2,
+  "resource_ceiling": {
+    "wall_seconds": 1800,
+    "process_tree_rss_GiB": 8,
+    "heavy_numeric_jobs": 1
+  },
+  "next_action": "A outer decision on exact declared-domain conflict; no retry/model automatically",
+  "spec": "reports/SPEC.md",
+  "plan": "reports/PLAN.md",
+  "manifest": "data/task_manifest.json",
+  "numeric_execution_remaining": 0,
+  "first_failure": "root cell.000001 uncovered_atomic_cell;8.834266400293661e-16m2;float32 and full domain checks not reached",
+  "handoff": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37/data/final_handoff.json",
+    "sha256": "13a948c1c1084a119514032e8055b0ab934d604668bc3ed27acd929fd9261514"
+  },
+  "C_report": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_1822_c_shield_atomic_failure_review_v01/reports/INDEPENDENT_FAILURE_REVIEW.md",
+    "sha256": "2c0d2853e193847a303fece0c91c8412b407fe970ba30ff44ed26134ec0e6531"
+  }
+}

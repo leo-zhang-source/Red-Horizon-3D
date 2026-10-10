@@ -1,0 +1,33 @@
+{
+  "task_scope": {
+    "status": "released_proposal_only",
+    "planner_thread_id": "01a11a3c-0039-74d2-bbd6-3ea560c215ce",
+    "B_thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+    "project_phase": "blockout",
+    "operations": [
+      "planning"
+    ],
+    "write_scope": "protocol_proposal_and_synthetic_only",
+    "planning_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2233_evidence_protocol_revision_plan_v34/reports/TASK_CONTRACT.md",
+      "sha256": "ffb4988c22b5b793db5e23b950f643872af364a0e0019569c29711a46633ec3a"
+    },
+    "design_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2233_evidence_protocol_revision_plan_v34/reports/A_DIRECTION.md",
+      "sha256": "0e25e71548e361d092054698d545bd6cc5d6256fafbe2bb763d788ecbe6a5112"
+    },
+    "module_ids": [
+      "B14.shield.root.1",
+      "B14.shield.inner.1"
+    ],
+    "output_root": "outputs/art/assets/mantis_lux/2026-10-08_2233_evidence_protocol_proposal_v53",
+    "model_write_authorized": false,
+    "new_model_attempt_budget": 0,
+    "new_production_numeric_budget": 0,
+    "prior_B48_numeric_used": 1,
+    "prior_B41_numeric_used": 1
+  },
+  "not_execution_authorization": true,
+  "source": "config/blender_workflow_control.json",
+  "meaning": "read-only scope snapshot, shared file remains P-owned and mutable"
+}

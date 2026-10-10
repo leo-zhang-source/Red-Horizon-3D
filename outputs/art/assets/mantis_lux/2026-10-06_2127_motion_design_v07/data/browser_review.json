@@ -1,0 +1,10 @@
+{
+  "url": "http://127.0.0.1:8769/previews/index.html",
+  "result": "module selection and range endpoint verified through keyboard activation",
+  "observations": [
+    "T module displays matching turret image, text and scale explanation",
+    "Range End updates 25.0 degree upward display and corresponding diagram",
+    "Mouse simulation did not trigger module change in this IAB session; keyboard activation worked; no console error observed"
+  ],
+  "scope": "review page controls; not model animation"
+}

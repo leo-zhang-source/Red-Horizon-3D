@@ -1,0 +1,27 @@
+{
+  "status": "independent_result_match",
+  "mismatches": [],
+  "scope": {
+    "meshes": 26,
+    "coordinate_references": 4,
+    "possible_pairs": 2023284,
+    "aabb_separated": 1938993,
+    "narrow_pairs": 84291,
+    "input_triangles": 8216
+  },
+  "narrow_classes": {
+    "disjoint": 34315,
+    "legal_shared_edge": 12324,
+    "legal_shared_vertex": 37652
+  },
+  "binding_counts": {
+    "before": 14,
+    "after": 14
+  },
+  "source_sha256": {
+    "C_result": "bb88ec9a8350077f1cc229ba7a24f119691ead2581aee783aa8ef3beb3888e50",
+    "B49_result": "f84b189d6341aa76b1ed2dbd84ae6f349b600640162a31adc2228273c33ba346",
+    "supervisor": "96d91565c97ed9e9dad0c98280aed55cecc4a44026ede516b70f6ddf67323168",
+    "integrity": "61afe5807aa1d61368da89fa41211d19bbee082f375402f3b697c59c9736f80e"
+  }
+}

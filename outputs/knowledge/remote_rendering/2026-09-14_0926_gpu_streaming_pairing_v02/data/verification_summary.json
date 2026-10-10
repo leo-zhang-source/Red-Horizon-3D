@@ -1,0 +1,25 @@
+{
+ "run_id": "2026-09-14_0926_gpu_streaming_pairing_v02",
+ "source_run": "2026-09-14_0859_gpu_streaming_setup_v01",
+ "game_files_changed": false,
+ "sunshine_version": "2026.906.222525",
+ "csrf": {"blocked_origin": "https://192.168.2.156:47990", "fix": "csrf_allowed_origins = https://192.168.2.156:47990", "credentials_created": "2026-09-15 00:27:12 (server time)"},
+ "pairing_bug": {
+  "symptom": "SSL Verification error :: Client certificate identity is not enabled (every ~7 s)",
+  "named_devices_before": 3,
+  "distinct_client_certs": 1,
+  "client_cert_fp": "74cab3a8197d9ccd",
+  "root_cause": "is_client_enabled() returns false on a second X509 match; duplicate pairings of one cert lock the client out",
+  "upstream_issue": "https://github.com/LizardByte/Sunshine/issues/5696",
+  "fix": "cleared root.named_devices (backup kept), user re-paired once",
+  "after_repair": {"named_devices": 1, "rejections": 0, "log": "logs/check_pairings_r2.log"}
+ },
+ "user_streamed_from_moonlight": [
+  {"scene": "f6", "server_time": "02:23", "log": "logs/box_game_logs/game_20260915_022307_f6.log", "errors": 0},
+  {"scene": "f5", "server_time": "02:26", "log": "logs/box_game_logs/game_20260915_022614_f5.log", "errors": 0},
+  {"scene": "f5", "server_time": "02:29-02:31", "log": "logs/box_game_logs/game_20260915_022902_f5.log", "errors": 1, "error": "Parameter \"current_scene\" is null (reload_current_scene)", "journal_id": "ae75048a0b80"}
+ ],
+ "tool_changes": ["launch/capture/Sunshine entries run via conhost.exe --headless (Windows Terminal ignored -WindowStyle Hidden)", "setup does not restart Sunshine while a Moonlight client is connected"],
+ "pending": ["headless Red Horizon Sunshine entries take effect after next Sunshine restart", "stream latency not measured", "gamepad needs ViGEmBus (not installed)", "F5 R-restart error needs repro"],
+ "journal_ids": ["255ebdf184f9", "ae75048a0b80"]
+}

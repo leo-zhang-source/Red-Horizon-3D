@@ -1,0 +1,9 @@
+{
+  "run_id": "2026-10-08_2221_c_b48_r2_resource_stop_review_v01",
+  "title": "C independent read-only review of B48 R2 resource stop",
+  "status": "complete",
+  "version": "v01",
+  "source_runs": ["2026-10-08_2118_bridge_coherent_numeric_v48", "2026-10-08_2118_bridge_coherent_numeric_plan_v29"],
+  "primary_outputs": ["reports/B48_R2_RESOURCE_STOP_REVIEW.md"],
+  "tags": ["mantis_lux", "C", "bridge_coherent", "resource_stop", "readonly"]
+}

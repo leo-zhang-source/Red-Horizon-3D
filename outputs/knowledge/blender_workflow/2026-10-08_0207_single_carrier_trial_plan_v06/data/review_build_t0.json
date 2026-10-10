@@ -1,0 +1,19 @@
+{
+  "task_id": "B25_BUILD_CARRIER_T0",
+  "registration_sha256": "0151d68e0c54621261f6cc8f0bdc653971c92c5dfe3864e74dddb1af44cb80e7",
+  "scope_review": "accepted_for_bounded_execution",
+  "module_ids": [
+    "B16.core.contact.carrier.05"
+  ],
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25",
+  "findings": [
+    "Read complete build and numeric helper. One new mesh datablock assigned only to carrier05; no new objects, other source objects unchanged.",
+    "Nominal 18-vertex footprint and actual base source constraints feed a single CDT; coordinate provenance correction precedes extrusion. Bottom source+0.005 and top239 remain fixed.",
+    "Construction epsilon1e-7 is distinct from acceptance tolerance; no relaxation of boundary/contact/source provenance.",
+    "Existing target slots preserved. Before-after non-target, material and world snapshots checked. Target nonmesh properties and full topology/contact must be independently checked on reopened candidate.",
+    "Build is initial method trial only. No accepted checkpoint or full-core result; C actual reopen and real original-light visual comparison remain required."
+  ],
+  "guard_preflight": "passed",
+  "registered_at": "2026-10-08T09:22:22.087671+00:00",
+  "model_execution": "by B only, not executed by P"
+}

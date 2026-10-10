@@ -1,0 +1,21 @@
+{
+  "title": "B58 carrier06 diagnostic context \u2014 stopped, source candidate failed C",
+  "version": "v58",
+  "status": "stopped_unaccepted_context_reopen_not_run",
+  "source_runs": [
+    "2026-10-09_0053_carrier06_trial_v57",
+    "2026-10-08_1741_core_checkpoint_sector06_probe_v36"
+  ],
+  "primary_outputs": [
+    "reports/DELIVERY.md",
+    "data/fixed_handoff.json",
+    "workfiles/carrier06_context_diagnostic.blend"
+  ],
+  "tags": [
+    "mantis_lux",
+    "carrier06",
+    "diagnostic_context",
+    "stopped",
+    "not_accepted"
+  ]
+}

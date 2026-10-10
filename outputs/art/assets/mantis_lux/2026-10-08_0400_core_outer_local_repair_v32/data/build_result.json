@@ -1,0 +1,18 @@
+{
+  "assignment": "P13_CORE_OUTER_LOCAL_REPAIR",
+  "initial_candidate": 1,
+  "automatic_geometry_corrections_used": 0,
+  "candidate_path": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/workfiles/outer_local_initial.blend",
+  "candidate_sha256": "0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f",
+  "parameters_sha256": "ce3608c63f05ad9d7748485feacc97bbe3dcb545901ce10171a3049ba3b1ba05",
+  "changed_objects": [
+    "B14.core.base.05",
+    "B16.core.contact.outer.1"
+  ],
+  "objects": 1943,
+  "seconds": 0.9911387080210261,
+  "peak_rss_bytes_macos": 389840896,
+  "blender": "5.2.1 LTS",
+  "executable": "/Applications/Blender.app/Contents/MacOS/Blender",
+  "status": "built_unaccepted_pending_reopen_checks_and_views"
+}

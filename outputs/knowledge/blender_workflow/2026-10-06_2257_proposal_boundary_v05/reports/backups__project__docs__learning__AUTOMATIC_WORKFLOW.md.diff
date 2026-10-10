@@ -1,0 +1,11 @@
+--- backups/project/docs/learning/AUTOMATIC_WORKFLOW.md
++++ /Users/leozhang/Desktop/red horizon 3D/docs/learning/AUTOMATIC_WORKFLOW.md
+@@ -6,6 +6,8 @@
+ 
+ 1. **运行时即时捕获。** Godot 的 `ProjectErrorCapture` 自动加载组件接收引擎错误／警告，写入 `user://logs/runtime_errors.md` 和同目录 JSONL 原始事件。Mac 默认位置为 `~/Library/Application Support/Godot/app_userdata/Red Horizon 3D/logs/`。同一运行中的同类事件去重，不往游戏界面弹出技术信息。
+ 2. **验证命令自动留档。** 用 `python3 tools/project_journal.py run --log <本批次新日志路径> -- <命令及参数>` 执行检查。标准输出和错误完整保留；失败退出及日志中的错误／警告自动追加到本目录 `ERROR_LOG.md`。日志使用新路径，绝不覆盖上次失败证据。默认超时 300 秒，可用 `--timeout` 调整。
++
++   母舰的直接Blender命令另外经过外层任务检查：读取 `config/blender_workflow_control.json`，方案阶段不启动建模。已派发任务用 `--blender-task <任务ID>` 引用，不把该参数当新授权；核对真实方案/直接实施依据、角色、范围版本、命令及脚本/输入哈希。普通命令、Godot和其他资产沿用原行为。此检查是项目派工边界，不是建模skill的技术步骤；不覆盖绕过journal的任意间接执行，禁止通过换入口绕过。
+ 3. **定时自动归档。** 截至 2026-09-14，Codex 中现有任务 `red-horizon-3d` 已启用，当前配置为每天上午 09:00 执行一次：执行 `sync`，读取本游戏运行日志、检查新完成批次的报告和验证结果，将有证据的经验追加到 `LESSONS.md`。没有新事件时保持安静；只在出现实质性错误、归档失败或需要处理的问题时通知。自动归档只维护文档，不能自行推进开发阶段或修改游戏。
+ 
+ 自动任务依赖 Codex 调度和本机文件访问可用；Godot 即时写本地 MD 不依赖定时任务。程序启动前的解析失败可能早于自动加载组件，后续同步通过引擎 `godot*.log` 补收；命令行检查由验证包装器补收。视觉错误、主观体验问题和未产生引擎错误的逻辑错误不能保证被日志自动发现，必须通过检查或用户反馈记入。

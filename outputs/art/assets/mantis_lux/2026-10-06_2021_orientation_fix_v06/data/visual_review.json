@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "reviewer": "assistant actual image inspection",
+  "views": [
+    {
+      "path": "renders/preview/r0/bow.png",
+      "passed": true,
+      "observation": "Viewed from pointed +Y bow; both adjacent former weapon.2/3 assemblies absent. Clean original plate layout remains."
+    },
+    {
+      "path": "renders/preview/r0/stern.png",
+      "passed": true,
+      "observation": "Broad -Y stern; restored large weapon.0/1 pair visible and twin drive exits face viewer at stern."
+    },
+    {
+      "path": "renders/preview/r0/stern_belly.png",
+      "passed": true,
+      "observation": "Drives flank central laser and inlet; broad stern placement and paired supports visible."
+    },
+    {
+      "path": "renders/preview/r0/drive_detail.png",
+      "passed": true,
+      "observation": "Nozzle faces -Y out of ship, two saddles meet shell, no reversed or floating assembly."
+    },
+    {
+      "path": "renders/preview/r0/side.png",
+      "passed": true,
+      "observation": "Pointed bow at image right, drive outlets at left/broad stern; both modules outside shell with visible connected supports."
+    },
+    {
+      "path": "renders/preview/r0/top.png",
+      "passed": true,
+      "observation": "Pointed end upper image, old bow pair absent; broad end lower image, restored pair present."
+    },
+    {
+      "path": "renders/preview/r0/portal.png",
+      "passed": true,
+      "observation": "Existing inlet and three reference aircraft unchanged; engine placement does not obstruct aperture."
+    }
+  ],
+  "user_acceptance": "pending",
+  "orientation": "pointed +Y bow / broad -Y stern",
+  "limits": "Static correction only; engine throat directions checked independently; no animated motion or Godot performance test."
+}

@@ -1,0 +1,23 @@
+{
+  "B_handoff": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_2233_evidence_protocol_proposal_v53/data/fixed_handoff.json",
+    "sha256": "446efd77e86d0fdc6dec02e11d196f55fcb0a3003a6abdd3faa96d28bbaec79b"
+  },
+  "P_contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_2233_evidence_protocol_revision_plan_v34/reports/TASK_CONTRACT.md",
+    "sha256": "ffb4988c22b5b793db5e23b950f643872af364a0e0019569c29711a46633ec3a"
+  },
+  "C_task": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_2233_evidence_protocol_revision_plan_v34/reports/C_B53_PROTOCOL_REVIEW_TASK.md",
+    "sha256": "56de60a597b56ff2cd28609963062e646f1bcbd98af1c76596918b370e5faf97"
+  },
+  "C_thread_id": "01a119ef-aef0-74e0-8cdd-26096f530faa",
+  "schedule": "after C2244 B52 fixed report",
+  "budgets": {
+    "production_numeric": 0,
+    "model": 0,
+    "Blender": 0,
+    "render": 0
+  },
+  "status": "queued_for_C_protocol_review"
+}

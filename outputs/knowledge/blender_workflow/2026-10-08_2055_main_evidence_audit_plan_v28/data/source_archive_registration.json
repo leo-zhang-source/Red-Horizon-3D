@@ -1,0 +1,31 @@
+{
+  "task": "B47_BOUNDED_SOURCE_ARCHIVE",
+  "authority": "P28 bounded30min source review, no new Blender registration required",
+  "argv": [
+    "python3",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-08_2055_main_evidence_audit_v47/scripts/archive_review_sources.py"
+  ],
+  "script_sha256": "8b0658a253016589d662c2dc5103941d8d428835fb35cbd3cc461103c62f4741",
+  "inputs": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2055_main_evidence_audit_v47/data/e0_capture.json",
+      "sha256": "1c1d9d46a0842f1e2be9869d73bfb637cbb21866e2b420e5cd8d930789f9a17d"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2055_main_evidence_audit_v47/data/e0_supervisor_result.json",
+      "sha256": "9e34741e56b070385531f242fd426a4790749cca08dd11686c3631083e13ee61"
+    }
+  ],
+  "journal_timeout_seconds": 120,
+  "script_budget_seconds": 110,
+  "per_request_timeout_seconds": 10,
+  "maximum_source_files": 8,
+  "maximum_bytes_per_file": 3145728,
+  "retries": 0,
+  "execute_downloaded_code": false,
+  "Blender": false,
+  "geometry": false,
+  "outputs": "B47/data/source_archive and source_archive_index.json",
+  "precision_proven": false,
+  "scope_review": "Full script read by P. Fixed official exact-revision URLs, exclusive output creation, bounded retrieval, per-file failures unknown. 120s journal is outer wall limit; no fallback or alternate revisions."
+}

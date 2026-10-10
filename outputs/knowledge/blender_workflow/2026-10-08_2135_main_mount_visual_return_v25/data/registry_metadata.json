@@ -1,0 +1,20 @@
+{
+  "title": "A实看主炮三图：悬盘楔台视觉退回",
+  "status": "completed",
+  "version": "v25",
+  "source_runs": [
+    "2026-10-08_2124_main_visual_diagnostic_v50",
+    "2026-10-08_1819_main_frame_overhang_boundary_v20"
+  ],
+  "primary_outputs": [
+    "reports/DESIGN_FEEDBACK.md",
+    "data/inputs.json",
+    "data/state.json"
+  ],
+  "tags": [
+    "blender_workflow",
+    "mantis_lux",
+    "A_visual_review",
+    "support_visual_failed"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "supervisor": {
+    "worker_exit_code": 0,
+    "stop_reason": null,
+    "seconds": 3.0313596670000003,
+    "worker_seconds_observed": 2.993887542,
+    "peak_supervisor_plus_worker_RSS_bytes": 184795136,
+    "RSS_samples": 11,
+    "sample_interval_seconds": 0.25,
+    "before_after_inputs_equal": true,
+    "worker_result_status": "complete_independent_single_mesh_review",
+    "completed": true
+  },
+  "mesh_count": 26,
+  "reference_count": 4,
+  "pair_count": 2023284,
+  "narrow_count": 84291,
+  "global_cells": 8216,
+  "input_bindings": 14,
+  "scope": "C independent single-mesh neutral only; full fixed report pending",
+  "artifact_refs": [
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/data/independent_supervisor_result_r2.json",
+      "sha256": "96d91565c97ed9e9dad0c98280aed55cecc4a44026ede516b70f6ddf67323168"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/data/independent_result.json",
+      "sha256": "bb88ec9a8350077f1cc229ba7a24f119691ead2581aee783aa8ef3beb3888e50"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/data/independent_input_integrity_r2.json",
+      "sha256": "61afe5807aa1d61368da89fa41211d19bbee082f375402f3b697c59c9736f80e"
+    }
+  ]
+}

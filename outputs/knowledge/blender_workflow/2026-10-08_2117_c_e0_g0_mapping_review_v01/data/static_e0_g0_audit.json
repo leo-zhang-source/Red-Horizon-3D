@@ -1,0 +1,286 @@
+{
+  "mode": "read_only_static_review",
+  "handoff_sha256": "a309ee76afee2661ddc68a879f12f4b6987b0b87f7dcc909f722213985d654d1",
+  "fixed_counts": {
+    "files": 41,
+    "inputs": 427,
+    "runtime_inputs": 2
+  },
+  "fixed_sha_mismatches": [],
+  "license_count": 10,
+  "mapped_license_count": 10,
+  "license_checks": [
+    {
+      "index": 0,
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.optical_hull"
+      ],
+      "original_exact_match": true,
+      "original_frame_present": true,
+      "mapped_original_frame_flag_correct": true,
+      "reference_object": "B14.laser.trunnion.-1",
+      "reference_world_vertices_and_triangles_present": true,
+      "reference_source_matches": true,
+      "raw_translation_preserved": true,
+      "source_parent_matches": true,
+      "neutral_parent_matches": true,
+      "expected_pose": "Y*Q*D(ref_world)",
+      "pose_expression_matches": true,
+      "signed_X_preserved": true,
+      "derived_frame": "shared yaw, with pitch for reference",
+      "actual_geometry_unrun": true
+    },
+    {
+      "index": 1,
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.rear_collar"
+      ],
+      "original_exact_match": true,
+      "original_frame_present": true,
+      "mapped_original_frame_flag_correct": true,
+      "reference_object": "B14.laser.trunnion.-1",
+      "reference_world_vertices_and_triangles_present": true,
+      "reference_source_matches": true,
+      "raw_translation_preserved": true,
+      "source_parent_matches": true,
+      "neutral_parent_matches": true,
+      "expected_pose": "Y*Q*D(ref_world)",
+      "pose_expression_matches": true,
+      "signed_X_preserved": true,
+      "derived_frame": "shared yaw, with pitch for reference",
+      "actual_geometry_unrun": true
+    },
+    {
+      "index": 2,
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.yoke.-1"
+      ],
+      "original_exact_match": true,
+      "original_frame_present": true,
+      "mapped_original_frame_flag_correct": true,
+      "reference_object": "B14.laser.trunnion.-1",
+      "reference_world_vertices_and_triangles_present": true,
+      "reference_source_matches": true,
+      "raw_translation_preserved": true,
+      "source_parent_matches": true,
+      "neutral_parent_matches": true,
+      "expected_pose": "Y*Q*D(ref_world)",
+      "pose_expression_matches": true,
+      "signed_X_preserved": true,
+      "derived_frame": "shared yaw, with pitch for reference",
+      "actual_geometry_unrun": true
+    },
+    {
+      "index": 3,
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.axle_cap.-1"
+      ],
+      "original_exact_match": true,
+      "original_frame_present": true,
+      "mapped_original_frame_flag_correct": true,
+      "reference_object": "B14.laser.trunnion.-1",
+      "reference_world_vertices_and_triangles_present": true,
+      "reference_source_matches": true,
+      "raw_translation_preserved": true,
+      "source_parent_matches": true,
+      "neutral_parent_matches": true,
+      "expected_pose": "Y*Q*D(ref_world)",
+      "pose_expression_matches": true,
+      "signed_X_preserved": true,
+      "derived_frame": "shared yaw, with pitch for reference",
+      "actual_geometry_unrun": true
+    },
+    {
+      "index": 4,
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "original_exact_match": true,
+      "original_frame_present": false,
+      "mapped_original_frame_flag_correct": true,
+      "reference_object": "B14.laser.yoke_trim.-1",
+      "reference_world_vertices_and_triangles_present": true,
+      "reference_source_matches": true,
+      "raw_translation_preserved": true,
+      "source_parent_matches": true,
+      "neutral_parent_matches": true,
+      "expected_pose": "Y*D(ref_world)",
+      "pose_expression_matches": true,
+      "signed_X_preserved": true,
+      "derived_frame": "shared yaw only",
+      "actual_geometry_unrun": true
+    },
+    {
+      "index": 5,
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.optical_hull"
+      ],
+      "original_exact_match": true,
+      "original_frame_present": true,
+      "mapped_original_frame_flag_correct": true,
+      "reference_object": "B14.laser.trunnion.1",
+      "reference_world_vertices_and_triangles_present": true,
+      "reference_source_matches": true,
+      "raw_translation_preserved": true,
+      "source_parent_matches": true,
+      "neutral_parent_matches": true,
+      "expected_pose": "Y*Q*D(ref_world)",
+      "pose_expression_matches": true,
+      "signed_X_preserved": true,
+      "derived_frame": "shared yaw, with pitch for reference",
+      "actual_geometry_unrun": true
+    },
+    {
+      "index": 6,
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.rear_collar"
+      ],
+      "original_exact_match": true,
+      "original_frame_present": true,
+      "mapped_original_frame_flag_correct": true,
+      "reference_object": "B14.laser.trunnion.1",
+      "reference_world_vertices_and_triangles_present": true,
+      "reference_source_matches": true,
+      "raw_translation_preserved": true,
+      "source_parent_matches": true,
+      "neutral_parent_matches": true,
+      "expected_pose": "Y*Q*D(ref_world)",
+      "pose_expression_matches": true,
+      "signed_X_preserved": true,
+      "derived_frame": "shared yaw, with pitch for reference",
+      "actual_geometry_unrun": true
+    },
+    {
+      "index": 7,
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.yoke.1"
+      ],
+      "original_exact_match": true,
+      "original_frame_present": true,
+      "mapped_original_frame_flag_correct": true,
+      "reference_object": "B14.laser.trunnion.1",
+      "reference_world_vertices_and_triangles_present": true,
+      "reference_source_matches": true,
+      "raw_translation_preserved": true,
+      "source_parent_matches": true,
+      "neutral_parent_matches": true,
+      "expected_pose": "Y*Q*D(ref_world)",
+      "pose_expression_matches": true,
+      "signed_X_preserved": true,
+      "derived_frame": "shared yaw, with pitch for reference",
+      "actual_geometry_unrun": true
+    },
+    {
+      "index": 8,
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.axle_cap.1"
+      ],
+      "original_exact_match": true,
+      "original_frame_present": true,
+      "mapped_original_frame_flag_correct": true,
+      "reference_object": "B14.laser.trunnion.1",
+      "reference_world_vertices_and_triangles_present": true,
+      "reference_source_matches": true,
+      "raw_translation_preserved": true,
+      "source_parent_matches": true,
+      "neutral_parent_matches": true,
+      "expected_pose": "Y*Q*D(ref_world)",
+      "pose_expression_matches": true,
+      "signed_X_preserved": true,
+      "derived_frame": "shared yaw, with pitch for reference",
+      "actual_geometry_unrun": true
+    },
+    {
+      "index": 9,
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "original_exact_match": true,
+      "original_frame_present": false,
+      "mapped_original_frame_flag_correct": true,
+      "reference_object": "B14.laser.yoke_trim.1",
+      "reference_world_vertices_and_triangles_present": true,
+      "reference_source_matches": true,
+      "raw_translation_preserved": true,
+      "source_parent_matches": true,
+      "neutral_parent_matches": true,
+      "expected_pose": "Y*D(ref_world)",
+      "pose_expression_matches": true,
+      "signed_X_preserved": true,
+      "derived_frame": "shared yaw only",
+      "actual_geometry_unrun": true
+    }
+  ],
+  "original_missing_frame_indices": [
+    4,
+    9
+  ],
+  "original_masks_unchanged": true,
+  "neutral_snapshot_before_equals_after": true,
+  "neutral_snapshot_equals_B38_R3": true,
+  "integrity": {
+    "before": {
+      "count": 428,
+      "all_expected_actual_match": true,
+      "unique_paths": true
+    },
+    "after": {
+      "count": 428,
+      "all_expected_actual_match": true,
+      "unique_paths": true
+    }
+  },
+  "capture_completed": true,
+  "capture_errors": [],
+  "capture_protection": {
+    "full_snapshot_unchanged": true,
+    "candidate_sha256_after": "fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a",
+    "scene_saved": false,
+    "root_setter_calls": 0
+  },
+  "capture_continuous_error_proven": false,
+  "supervisor": {
+    "exit_code": 0,
+    "resource_stop": null,
+    "exception": null,
+    "cleanup": [],
+    "seconds": 5.370049500023015,
+    "sampled_peak_process_group_RSS_bytes": 389349376,
+    "RSS_samples": 19,
+    "interval_seconds": 0.25,
+    "capture_completed": true,
+    "input_hashes_before_after_equal": true,
+    "continuous_error_proven": false,
+    "retry": false
+  },
+  "node_ids": [
+    "python_angle",
+    "rna_storage",
+    "XYZ_matrix",
+    "parent_chain",
+    "world_vertex",
+    "libm_environment"
+  ],
+  "all_node_accuracy_unknown": true,
+  "all_node_actual_binary_equivalence_unknown": true,
+  "archived_source_count": 8,
+  "all_archived_source_SHA_match": true,
+  "capture_script_stored_attributes": [
+    "argtypes",
+    "dont_write_bytecode",
+    "restype"
+  ],
+  "capture_script_no_bpy_ops": true,
+  "capture_script_no_angle_setter": true,
+  "capture_script_no_geometry_solver": true
+}

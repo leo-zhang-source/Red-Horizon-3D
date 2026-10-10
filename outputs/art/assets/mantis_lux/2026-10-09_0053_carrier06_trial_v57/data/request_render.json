@@ -1,0 +1,39 @@
+{
+  "task_id": "P38_B57_RENDER",
+  "owner_thread_id": "01a11a48-c47c-7eb3-8021-e089b2447a10",
+  "hard_stop_at": "2026-10-09T01:53:48-07:00",
+  "outer_argv": [
+    "python3",
+    "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/scripts/trial_supervisor.py",
+    "--request",
+    "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/data/request_render.json"
+  ],
+  "worker_argv": [
+    "/Applications/Blender.app/Contents/MacOS/Blender",
+    "-b",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/scripts/render_preview.py"
+  ],
+  "inner_log": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/logs/13_render_worker.log",
+  "started_marker": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/data/render_started.json",
+  "result_path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/data/render_supervisor_result.json",
+  "max_seconds": 180,
+  "rss_cap_bytes": 3221225472,
+  "candidate_attempt": "read_only_preview_of_fixed_correction1",
+  "inputs": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/scripts/render_preview.py",
+      "sha256": "dd3f59962844a4b4c79cc09b3521ef0d86fd1b92e8c20e4e33d38c898e9b03cf"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/data/build_result.json",
+      "sha256": "94a45ccedc4b47a86e157bd4e7d0acdbbe064e572e30a134a00e4903a3c9a060"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/workfiles/carrier06_correction1.blend",
+      "sha256": "5d8cf2eb4ac3872e927a6e2437762a8efe3032258555d078fde61650aeda34a0"
+    }
+  ]
+}

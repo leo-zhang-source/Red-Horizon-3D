@@ -1,0 +1,32 @@
+{
+  "results": [
+    {
+      "script": "check_motion_actual_schema2.py",
+      "log": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/logs/numeric_schema2_00_check_motion_actual_schema2.log",
+      "exit_code": 1,
+      "seconds": 0.787004874960985,
+      "sampled_peak_RSS_bytes": 207208448,
+      "RSS_samples": 3,
+      "worker_scope": "single Python worker; audited check scripts do not spawn subprocesses; NumPy threads share its RSS",
+      "resource_stop": null
+    }
+  ],
+  "seconds": 0.7873662909842096,
+  "all9_remaining_completed": false,
+  "all_completed_stages_pass": false,
+  "first_failure": "check_motion_actual_schema2.py",
+  "model_writes": false,
+  "resource_limits": {
+    "per_stage_seconds": 300,
+    "total_seconds": 1200,
+    "child_RSS_bytes": 3221225472,
+    "sample_interval_seconds": 0.25,
+    "termination_grace_seconds": 3,
+    "estimate_seconds": [
+      120,
+      360
+    ],
+    "estimate_peak_RSS_bytes": 1610612736
+  },
+  "note": "Sampled RSS is not an instantaneous kernel peak; cap enforced at250ms supervisor checks. No geometry/algorithm retry."
+}

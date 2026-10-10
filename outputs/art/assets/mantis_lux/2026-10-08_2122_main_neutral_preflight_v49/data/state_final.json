@@ -1,0 +1,29 @@
+{
+  "assignment": "P30_MAIN_NEUTRAL_PREFLIGHT",
+  "role": "B_WEAPONS",
+  "status": "neutral_preflight_pass_pending_C",
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/workfiles/main_mount_correction2.blend",
+    "sha256": "fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a"
+  },
+  "registration": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_2122_main_neutral_preflight_v49/data/registration_neutral_r2.json",
+    "sha256": "7fc775e6b2a10bffc993eaff4126419bcc80959c1fe9a9227cf6dec8fc67f6b2"
+  },
+  "production_runs": 1,
+  "model_writes": 0,
+  "Blender_runs": 0,
+  "render_runs": 0,
+  "P02_used": 2,
+  "reserved_not_authorized": 1,
+  "result": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_2122_main_neutral_preflight_v49/data/neutral_result.json",
+    "sha256": "f84b189d6341aa76b1ed2dbd84ae6f349b600640162a31adc2228273c33ba346"
+  },
+  "first_failure": null,
+  "C_review": "pending",
+  "visual_review": "Separate B50 diagnostic, A/C returned support appearance; no new visual claim",
+  "user_acceptance": "not_claimed",
+  "E1": "unknown",
+  "next": "P verifies fixed output and sends C; no retry, Mask volume, containment or model change"
+}

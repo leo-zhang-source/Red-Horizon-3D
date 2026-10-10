@@ -1,0 +1,3 @@
+# C scope: B37 first uncovered atomic cell
+
+Read-only independent review of P18/B37's sole failed numerical run. Bind the final 47-file/45-input handoff; recompute the exact rational cell area, part membership and lack of declared source ownership from frozen input polygons, inspect graph edge provenance and complete saved-stage counts, and distinguish the failure from unexecuted highest-source, float32, feet, bridge and model checks. View the two diagnostic images as location aids. No B worker replay, Blender, model, repair or parameter change. Report technical evidence to P and A for their decision.

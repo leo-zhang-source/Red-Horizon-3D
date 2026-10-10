@@ -1,0 +1,86 @@
+{
+  "task_id": "B21_CHECK_L0",
+  "task": {
+    "operation": "check",
+    "role": "B",
+    "thread_id": "01a11a48-c1a8-7c22-a651-aa3e545ca499",
+    "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+    "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+    "writes_model": false,
+    "write_scope": null,
+    "task_evidence": {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0056_main_gun_seating_v21/reports/SPEC.md",
+      "sha256": "6822c751f6897535463f36ab149ced52d228a267c6ead7be4a7856955e47364f"
+    },
+    "planning_assignment_id": "P02_MAIN_GUN_SEATING",
+    "planning_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_0056_main_gun_layout_plan_v02/reports/TASK_CONTRACT.md",
+      "sha256": "8bcef3d5966a6f9a3ff0ecc813f4bccee813aeb7c45263c8969b93ab006ca276"
+    },
+    "design_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+      "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+    },
+    "design_references": [
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+        "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+        "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+        "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+        "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+      }
+    ],
+    "visual_acceptance": [
+      "Low stable shell-conforming main support with continuous structural webs",
+      "Preserve faceted optical body and visible yaw/pitch support",
+      "No high opaque wedge or illegal body/yoke intersection"
+    ],
+    "inputs": [
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+        "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_weapon_support_sample_v19/workfiles/main_support_a1.blend",
+        "sha256": "dc89c71110b9367c0d0b3674d60e108cf1ebc1c3e9129c8d2a7761f0ecd7693b"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0056_main_gun_seating_v21/scripts/check_support.py",
+        "sha256": "6eff87e659f9304b0c059d487df023cca5ebe7296425c901da4727a17bffe6c5"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0056_main_gun_seating_v21/scripts/scene_records.py",
+        "sha256": "8472fd5ac734cbc801cfcb308bb2b9b76b041f69f5dc30dc95d08699b3c6ce44"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0056_main_gun_seating_v21/data/inputs.json",
+        "sha256": "936a60aaef4b3b059f00b2e273f25ecb0ab9762cc33abe2b49449db2432c34e1"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0056_main_gun_seating_v21/workfiles/main_seating_l0.blend",
+        "sha256": "40f4ce91f48f5b07a39a784b07d960b57772ec3f443fe56a5d37567bd4b87de6"
+      }
+    ],
+    "commands_sha256": [
+      "f98a23b4ca830b94120269270d22009446452d6a69acbd94db798d345d5c406d"
+    ]
+  },
+  "argv": [
+    "/Applications/Blender.app/Contents/MacOS/Blender",
+    "-b",
+    "outputs/art/assets/mantis_lux/2026-10-08_0056_main_gun_seating_v21/workfiles/main_seating_l0.blend",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "outputs/art/assets/mantis_lux/2026-10-08_0056_main_gun_seating_v21/scripts/check_support.py"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "role": "P",
+  "assignment": "P14_SHIELD_DOMAIN_DIAGNOSIS",
+  "status": "diagnostic_reproduced_original_event_but_evidence_serialization_failed",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_1723_shield_domain_diagnosis_plan_v14/reports/TASK_CONTRACT.md",
+    "sha256": "cbb38324e9e6088187ecde6788078dc6ad656d894354456ac5509d30452be032"
+  },
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_1723_shield_domain_diagnosis_v33",
+  "model_attempt_budget": 0,
+  "diagnostic_execution_budget": 1,
+  "candidate": null,
+  "next_action": "B freezes failed instrumentation evidence; P separate bounded serialization-only diagnostic repair review; no model or algorithm repair",
+  "diagnostic_executions": 1,
+  "diagnostic_remaining": 0
+}

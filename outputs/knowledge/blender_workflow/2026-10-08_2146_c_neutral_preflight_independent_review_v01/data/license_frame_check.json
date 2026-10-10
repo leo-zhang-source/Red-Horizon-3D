@@ -1,0 +1,109 @@
+{
+  "status": "source_license_and_symbolic_frame_match",
+  "original_licenses_unchanged": 10,
+  "trim_derived_yaw_only": 2,
+  "pitch_references": 8,
+  "rows": [
+    {
+      "index": 0,
+      "reference": "B14.laser.trunnion.-1",
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.optical_hull"
+      ],
+      "motion": "pitch_with_yaw",
+      "original_frame_present": true
+    },
+    {
+      "index": 1,
+      "reference": "B14.laser.trunnion.-1",
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.rear_collar"
+      ],
+      "motion": "pitch_with_yaw",
+      "original_frame_present": true
+    },
+    {
+      "index": 2,
+      "reference": "B14.laser.trunnion.-1",
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.yoke.-1"
+      ],
+      "motion": "pitch_with_yaw",
+      "original_frame_present": true
+    },
+    {
+      "index": 3,
+      "reference": "B14.laser.trunnion.-1",
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.axle_cap.-1"
+      ],
+      "motion": "pitch_with_yaw",
+      "original_frame_present": true
+    },
+    {
+      "index": 4,
+      "reference": "B14.laser.yoke_trim.-1",
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "motion": "yaw_only",
+      "original_frame_present": false
+    },
+    {
+      "index": 5,
+      "reference": "B14.laser.trunnion.1",
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.optical_hull"
+      ],
+      "motion": "pitch_with_yaw",
+      "original_frame_present": true
+    },
+    {
+      "index": 6,
+      "reference": "B14.laser.trunnion.1",
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.rear_collar"
+      ],
+      "motion": "pitch_with_yaw",
+      "original_frame_present": true
+    },
+    {
+      "index": 7,
+      "reference": "B14.laser.trunnion.1",
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.yoke.1"
+      ],
+      "motion": "pitch_with_yaw",
+      "original_frame_present": true
+    },
+    {
+      "index": 8,
+      "reference": "B14.laser.trunnion.1",
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.axle_cap.1"
+      ],
+      "motion": "pitch_with_yaw",
+      "original_frame_present": true
+    },
+    {
+      "index": 9,
+      "reference": "B14.laser.yoke_trim.1",
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "motion": "yaw_only",
+      "original_frame_present": false
+    }
+  ],
+  "limit": "Static source and symbolic-frame check; no pose transform, Mask, or geometry evaluated."
+}

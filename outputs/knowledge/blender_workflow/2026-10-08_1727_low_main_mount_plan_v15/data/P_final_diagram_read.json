@@ -1,0 +1,25 @@
+{
+  "time_utc": "2026-10-09T01:06:26.975977+00:00",
+  "handoff_sha256": "01debf45c09374397ffac578dd502134dc5cf52fab4a5a0cf20927b55e625b4c",
+  "images": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1727_low_main_mount_proposal_v34/renders/preview/side_comparison.png",
+      "sha256": "fa39bf4b044ce09f77159e9b49ee145e43c7c01be500616401d36fd7a4075beb",
+      "actually_opened_by": "P",
+      "observation": "Same body peak as B24; compact lower ring and longitudinal wedge compared B31; open aft cantilever and magenta actual tail/extreme-yaw frame overhang disclosed."
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1727_low_main_mount_proposal_v34/renders/preview/front_comparison.png",
+      "sha256": "68089f6c11784ee9980131f179e24029e41f67602ab715b8fab4d3bd68a494fe",
+      "actually_opened_by": "P",
+      "observation": "Short arms and wider ring reduce tall-neck impression; footprint mass still visible; no rendered appearance acceptance."
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1727_low_main_mount_proposal_v34/renders/preview/low_aft_comparison.png",
+      "sha256": "1c4acfd3b9c500aa56026179980a2d0ee554f85eb05ed4d9d67a8b585366a460",
+      "actually_opened_by": "P",
+      "observation": "Broad low base with ring/frame and short arms; full magenta yaw extrema shown. Transparent numerical projection cannot establish actual-light appearance."
+    }
+  ],
+  "decision": "C independent coverage review then A overhang/support design judgment; no modeling release"
+}

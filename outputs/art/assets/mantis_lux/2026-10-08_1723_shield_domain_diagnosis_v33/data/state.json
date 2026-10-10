@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "assignment": "P14_SHIELD_DOMAIN_DIAGNOSIS",
+  "role": "B_SURFACE",
+  "status": "instrumentation_output_failed_pending_P",
+  "diagnostic_execution_budget": 1,
+  "diagnostic_executions": 1,
+  "model_budget": 0,
+  "remaining_model_corrections": 0,
+  "candidate": null,
+  "validation": {
+    "trace": "original_assertion_reproduced_but_complete_evidence_failed",
+    "diagram_review": "not_run_no_trace",
+    "C": "pending_failure_review",
+    "model": "no_candidate_no_Blender"
+  },
+  "next_action": "Return frozen failure evidence to P; no automatic rerun or production algorithm.",
+  "diagnostic_execution_budget_remaining": 0,
+  "known_issue": "Original expected assertion reproduced, then None pre_union boundary caused provenance capture AttributeError before complete trace JSON."
+}

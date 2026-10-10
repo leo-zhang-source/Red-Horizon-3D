@@ -1,0 +1,65 @@
+{
+  "status": "float32 numeric coordinates audited; NOT a Blender model",
+  "triangle_count": 1840,
+  "native_float32_degenerate_faces": [],
+  "min_edge_m": 0.017433338456589228,
+  "native_float32_min_triangle_area_m2": 0.0038310589734464884,
+  "shared_edge_incidence_gt2": 0,
+  "boundary_edge_count": 246,
+  "boundary_reference_count": 246,
+  "raw_source_tests": 9076,
+  "minimum_source_clearance": 0.17209482537359122,
+  "source_penetrations": [],
+  "closest": {
+    "triangle": 74,
+    "source_object": "hull.upper",
+    "source_triangle": 738,
+    "source_polygon": 369,
+    "world": [
+      297.487764731373,
+      -285.5767753840699,
+      183.0
+    ]
+  },
+  "four_boundary_interval_checks": [
+    {
+      "side": "left",
+      "full_interval_checks": 244,
+      "uncovered_parameter_length": 0.0,
+      "max_z_difference_to_original_at_same_actual_xy": 1.1598813216551207e-05,
+      "max_xy_rounding_displacement": 1.914255885057481e-05,
+      "max_xyz_displacement_from_original_parametric_edge": 1.9955786425240692e-05
+    },
+    {
+      "side": "right",
+      "full_interval_checks": 240,
+      "uncovered_parameter_length": 0.0,
+      "max_z_difference_to_original_at_same_actual_xy": 1.4573638281945023e-05,
+      "max_xy_rounding_displacement": 2.0983534642816095e-05,
+      "max_xyz_displacement_from_original_parametric_edge": 2.1409891770053196e-05
+    },
+    {
+      "side": "start",
+      "full_interval_checks": 18,
+      "uncovered_parameter_length": 0.0,
+      "max_z_difference_to_original_at_same_actual_xy": 8.236398798544542e-06,
+      "max_xy_rounding_displacement": 1.7585536870595874e-05,
+      "max_xyz_displacement_from_original_parametric_edge": 1.907117720048462e-05
+    },
+    {
+      "side": "end",
+      "full_interval_checks": 18,
+      "uncovered_parameter_length": 0.0,
+      "max_z_difference_to_original_at_same_actual_xy": 9.892885202589241e-06,
+      "max_xy_rounding_displacement": 1.8073512167411005e-05,
+      "max_xyz_displacement_from_original_parametric_edge": 1.8076625279776765e-05
+    }
+  ],
+  "float32_projected_overlap_residue": 0.0,
+  "float32_vs_declared_double_boundary": {
+    "max_xy_displacement": 2.0983534642816095e-05,
+    "outside_area": 0.0011620821529114513,
+    "inside_missing_area": 0.0011534350435484938,
+    "meaning": "Arithmetic coordinate quantization, explicitly not exact double-boundary equality. Future body must share boundary vertices; outer approved plate/feet/source identities remain frozen. P/C must retain this evidence when setting numeric implementation tolerances."
+  }
+}

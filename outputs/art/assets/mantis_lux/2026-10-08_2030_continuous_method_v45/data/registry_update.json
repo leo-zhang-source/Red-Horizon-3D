@@ -1,0 +1,22 @@
+{
+  "run_id": "2026-10-08_2030_continuous_method_v45",
+  "title": "B weapons P26 actual continuous Euler and finite-contact proof method proposal",
+  "status": "fixed_method_proposal_actual_continuous_bound_unknown_P_C_review_pending",
+  "source_run": "2026-10-08_2011_main_physical_checks_v43",
+  "main_artifacts": [
+    "reports/HANDOFF.md",
+    "reports/METHOD_PROPOSAL.md",
+    "reports/ASSUMPTIONS_AND_EVIDENCE.md",
+    "data/evidence_index.json",
+    "data/fixed_handoff.json"
+  ],
+  "tags": [
+    "mantis_lux",
+    "B_WEAPONS",
+    "P26",
+    "method_only",
+    "continuous_unknown",
+    "model0"
+  ],
+  "note": "P serial registration only. No production geometry/numeric/Blender/render; future finite evidence audit or neutral-volume check is a proposal, not authorization."
+}

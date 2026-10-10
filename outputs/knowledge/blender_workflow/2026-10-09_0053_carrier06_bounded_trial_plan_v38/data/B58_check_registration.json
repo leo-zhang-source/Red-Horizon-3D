@@ -1,0 +1,89 @@
+{
+  "request": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/data/request_check.json",
+    "sha256": "dbe6caff53c17a3acb85995a959fc92ee1e2ffa804e139e71004e70d61c557ff"
+  },
+  "task": {
+    "operation": "check",
+    "role": "B",
+    "thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+    "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+    "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+    "writes_model": false,
+    "write_scope": null,
+    "task_evidence": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38/reports/TASK_CONTRACT.md",
+      "sha256": "880705f78961c82d203efc31adb3c33d624bbe06015a332dc8fec8c821d96b76"
+    },
+    "planning_assignment_id": "P38_CORE06_CONTEXT",
+    "planning_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38/reports/TASK_CONTRACT.md",
+      "sha256": "880705f78961c82d203efc31adb3c33d624bbe06015a332dc8fec8c821d96b76"
+    },
+    "design_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-09_0100_carrier06_design_alignment_v28/reports/DESIGN_BRIEF.md",
+      "sha256": "521977a80a41d8f9d25c76b2ad2f04192a2ae7851585e28bf565c51dc2a5effa"
+    },
+    "design_references": [
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+        "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+      }
+    ],
+    "visual_acceptance": [
+      "Preserve original carrier06 thin curved footprint and Z239 top with source-relative support; no other object changes"
+    ],
+    "inputs": [
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/workfiles/carrier06_context_diagnostic.blend",
+        "sha256": "aa325e1a086d31728cd472a10da5ac92fcf7abc6210e9e5d173ba9e0479898f3"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36/models/checkpoints/core05_outer_context_stage_checkpoint.blend",
+        "sha256": "0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/workfiles/carrier06_correction1.blend",
+        "sha256": "5d8cf2eb4ac3872e927a6e2437762a8efe3032258555d078fde61650aeda34a0"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/data/assembly_result.json",
+        "sha256": "b09b5f97f806173b689e109287946ec374b0e7d324e8d1edc389378c63b7bf16"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/scripts/check_context.py",
+        "sha256": "fa91b6ec53fa5b41093e6f60155acdb4b3881816ba244be3c03cd0ba6d2601a8"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/scripts/read_utils.py",
+        "sha256": "61db908dfc488dc6616af221dc49ada6809b1d569d52e06b40fd31dff08d23e1"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/scripts/trial_supervisor.py",
+        "sha256": "12465ba232f7ccd12574b74eaa9c27921b211db17b39bbc7ad9696ba3352f410"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_2011_main_physical_checks_v43/scripts/supervisor_support.py",
+        "sha256": "b9e70114213f3eb21471c0c6322cce8d19fcbdd55ae62402927becc16b508b7e"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/data/request_check.json",
+        "sha256": "dbe6caff53c17a3acb85995a959fc92ee1e2ffa804e139e71004e70d61c557ff"
+      },
+      {
+        "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38/reports/TASK_CONTRACT.md",
+        "sha256": "880705f78961c82d203efc31adb3c33d624bbe06015a332dc8fec8c821d96b76"
+      },
+      {
+        "path": "outputs/knowledge/blender_workflow/2026-10-09_0100_carrier06_design_alignment_v28/reports/DESIGN_BRIEF.md",
+        "sha256": "521977a80a41d8f9d25c76b2ad2f04192a2ae7851585e28bf565c51dc2a5effa"
+      }
+    ],
+    "commands_sha256": [
+      "46a09b6fd84aa98bd35256b3d1b27a6c76556709e2c46b1da75649eaf24ad17c",
+      "6754b12260c8bc18a3915a3d2867342a3fd0564dc9754ed2d013d1d97d55c6ce"
+    ],
+    "bounded_trial_id": "P38_CARRIER06_BOUNDED_TRIAL"
+  },
+  "registered_at": "2026-10-09T08:18:59.704659+00:00"
+}

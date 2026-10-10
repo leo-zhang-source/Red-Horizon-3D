@@ -1,0 +1,22 @@
+{
+  "received_at": "2026-10-09T00:53:48-07:00",
+  "hard_stop_at": "2026-10-09T01:53:48-07:00",
+  "readiness_deadline": "2026-10-09T01:08:48-07:00",
+  "selected_scope": "B16.core.contact.carrier.06 isolated repair plus designated B context trial",
+  "P_plan_path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38",
+  "status": "completed_trial_stage_failed_user_paused",
+  "full_resume": false,
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38/reports/TASK_CONTRACT.md",
+    "sha256": "880705f78961c82d203efc31adb3c33d624bbe06015a332dc8fec8c821d96b76"
+  },
+  "stopped_at": "2026-10-09T08:20:11.063723+00:00",
+  "result_path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38/reports/TRIAL_RESULT.md",
+  "production_enabled": false,
+  "finished_at": "2026-10-09T08:27:07.523523+00:00",
+  "final_report": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38/reports/TRIAL_RESULT.md",
+    "sha256": "793d7827813e6d49987e193d559a1067030d7c6e74f94ea860bf787ad2b5375d"
+  },
+  "final_handoff": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38/data/final_handoff.json"
+}

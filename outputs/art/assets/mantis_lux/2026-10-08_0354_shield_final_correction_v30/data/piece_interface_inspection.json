@@ -1,0 +1,716 @@
+[
+  {
+    "part": "B26.root.1",
+    "pair_count": 75,
+    "worst10": [
+      {
+        "i": 46,
+        "j": 14,
+        "source_i": {
+          "source_object": "hull.upper",
+          "triangle_index": 701,
+          "polygon_index": 350,
+          "normal": [
+            0.2717556096776092,
+            0.4860243290782947,
+            0.8306197927769026
+          ]
+        },
+        "source_j": {
+          "source_object": "hull.upper",
+          "triangle_index": 214,
+          "polygon_index": 107,
+          "normal": [
+            0.0,
+            -0.0,
+            1.0
+          ]
+        },
+        "close_length": 26.118273226071363,
+        "max_z_difference_on_near_edge": 1.3419828434280134e-05,
+        "worst_xy": [
+          267.2035653894821,
+          -154.57767687683398
+        ]
+      },
+      {
+        "i": 45,
+        "j": 40,
+        "source_i": {
+          "source_object": "hull.upper",
+          "triangle_index": 700,
+          "polygon_index": 349,
+          "normal": [
+            0.27175553353540527,
+            0.48602433993707617,
+            0.8306198113346543
+          ]
+        },
+        "source_j": {
+          "source_object": "hull.upper",
+          "triangle_index": 691,
+          "polygon_index": 345,
+          "normal": [
+            0.12334558742379963,
+            0.07425912114760284,
+            0.9895814514174482
+          ]
+        },
+        "close_length": 0.0023179326975101915,
+        "max_z_difference_on_near_edge": 1.0972816113508088e-05,
+        "worst_xy": [
+          319.9979680443706,
+          -179.5521960120574
+        ]
+      },
+      {
+        "i": 43,
+        "j": 40,
+        "source_i": {
+          "source_object": "hull.upper",
+          "triangle_index": 698,
+          "polygon_index": 349,
+          "normal": [
+            0.2717586129845486,
+            0.48603324707070733,
+            0.8306135918768842
+          ]
+        },
+        "source_j": {
+          "source_object": "hull.upper",
+          "triangle_index": 691,
+          "polygon_index": 345,
+          "normal": [
+            0.12334558742379963,
+            0.07425912114760284,
+            0.9895814514174482
+          ]
+        },
+        "close_length": 30.171509033011336,
+        "max_z_difference_on_near_edge": 1.0972815971399541e-05,
+        "worst_xy": [
+          319.9979680443706,
+          -179.5521960120574
+        ]
+      },
+      {
+        "i": 41,
+        "j": 38,
+        "source_i": {
+          "source_object": "hull.upper",
+          "triangle_index": 696,
+          "polygon_index": 348,
+          "normal": [
+            0.2717552535431013,
+            0.48602381883670037,
+            0.8306202078538152
+          ]
+        },
+        "source_j": {
+          "source_object": "hull.upper",
+          "triangle_index": 689,
+          "polygon_index": 344,
+          "normal": [
+            0.12334529291546782,
+            0.07425900452693898,
+            0.9895814968774757
+          ]
+        },
+        "close_length": 37.327662197176856,
+        "max_z_difference_on_near_edge": 1.097247371717458e-05,
+        "worst_xy": [
+          320.00041585659295,
+          -179.55316789323663
+        ]
+      },
+      {
+        "i": 44,
+        "j": 34,
+        "source_i": {
+          "source_object": "hull.upper",
+          "triangle_index": 699,
+          "polygon_index": 349,
+          "normal": [
+            0.2717547143700235,
+            0.4860230162151472,
+            0.8306208538959263
+          ]
+        },
+        "source_j": {
+          "source_object": "hull.upper",
+          "triangle_index": 670,
+          "polygon_index": 335,
+          "normal": [
+            -0.13593308143972113,
+            -0.0881223793760759,
+            -0.986791084081834
+          ]
+        },
+        "close_length": 12.139113201540203,
+        "max_z_difference_on_near_edge": 1.0637582136041601e-05,
+        "worst_xy": [
+          297.9525896099204,
+          -166.32451076625168
+        ]
+      },
+      {
+        "i": 45,
+        "j": 34,
+        "source_i": {
+          "source_object": "hull.upper",
+          "triangle_index": 700,
+          "polygon_index": 349,
+          "normal": [
+            0.27175553353540527,
+            0.48602433993707617,
+            0.8306198113346543
+          ]
+        },
+        "source_j": {
+          "source_object": "hull.upper",
+          "triangle_index": 670,
+          "polygon_index": 335,
+          "normal": [
+            -0.13593308143972113,
+            -0.0881223793760759,
+            -0.986791084081834
+          ]
+        },
+        "close_length": 8.51317076694431,
+        "max_z_difference_on_near_edge": 1.0637582136041601e-05,
+        "worst_xy": [
+          297.95258951816686,
+          -166.32451073119984
+        ]
+      },
+      {
+        "i": 42,
+        "j": 33,
+        "source_i": {
+          "source_object": "hull.upper",
+          "triangle_index": 697,
+          "polygon_index": 348,
+          "normal": [
+            0.27175503191842876,
+            0.4860229709292376,
+            0.8306207765016062
+          ]
+        },
+        "source_j": {
+          "source_object": "hull.upper",
+          "triangle_index": 669,
+          "polygon_index": 334,
+          "normal": [
+            -0.13593323083310524,
+            -0.08812219935971091,
+            -0.986791079578287
+          ]
+        },
+        "close_length": 58.26511379262811,
+        "max_z_difference_on_near_edge": 1.0631853683662484e-05,
+        "worst_xy": [
+          320.0,
+          -174.74709590972603
+        ]
+      },
+      {
+        "i": 46,
+        "j": 37,
+        "source_i": {
+          "source_object": "hull.upper",
+          "triangle_index": 701,
+          "polygon_index": 350,
+          "normal": [
+            0.2717556096776092,
+            0.4860243290782947,
+            0.8306197927769026
+          ]
+        },
+        "source_j": {
+          "source_object": "hull.upper",
+          "triangle_index": 673,
+          "polygon_index": 336,
+          "normal": [
+            -0.1359335025683371,
+            -0.08812237423650701,
+            -0.9867910265291354
+          ]
+        },
+        "close_length": 24.403567209083093,
+        "max_z_difference_on_near_edge": 1.0606632031340268e-05,
+        "worst_xy": [
+          267.2035572784353,
+          -154.57769518796053
+        ]
+      },
+      {
+        "i": 44,
+        "j": 35,
+        "source_i": {
+          "source_object": "hull.upper",
+          "triangle_index": 699,
+          "polygon_index": 349,
+          "normal": [
+            0.2717547143700235,
+            0.4860230162151472,
+            0.8306208538959263
+          ]
+        },
+        "source_j": {
+          "source_object": "hull.upper",
+          "triangle_index": 671,
+          "polygon_index": 335,
+          "normal": [
+            -0.13593326612214715,
+            -0.0881221989290348,
+            -0.9867910747555824
+          ]
+        },
+        "close_length": 10.856864760806515,
+        "max_z_difference_on_near_edge": 9.924650271386781e-06,
+        "worst_xy": [
+          320.0,
+          -174.74709448342503
+        ]
+      },
+      {
+        "i": 48,
+        "j": 19,
+        "source_i": {
+          "source_object": "hull.upper",
+          "triangle_index": 1093,
+          "polygon_index": 550,
+          "normal": [
+            -0.3534720346481018,
+            -0.33884560562818034,
+            -0.8719181018124368
+          ]
+        },
+        "source_j": {
+          "source_object": "hull.upper",
+          "triangle_index": 640,
+          "polygon_index": 320,
+          "normal": [
+            -0.15240689219218082,
+            -0.14610040010146988,
+            -0.9774593660620944
+          ]
+        },
+        "close_length": 129.8270187681698,
+        "max_z_difference_on_near_edge": 6.8955664005443396e-06,
+        "worst_xy": [
+          355.6580221571581,
+          -37.52992233765559
+        ]
+      }
+    ]
+  },
+  {
+    "part": "B26.inner.1",
+    "pair_count": 37,
+    "worst10": [
+      {
+        "i": 16,
+        "j": 0,
+        "source_i": {
+          "source_object": "hull.upper",
+          "triangle_index": 1121,
+          "polygon_index": 564,
+          "normal": [
+            -0.0812184439259949,
+            0.48731066355596936,
+            -0.8694434320592002
+          ]
+        },
+        "source_j": {
+          "source_object": "hull.upper",
+          "triangle_index": 720,
+          "polygon_index": 360,
+          "normal": [
+            -0.03510011342768475,
+            0.2106006805661085,
+            -0.9769418280442576
+          ]
+        },
+        "close_length": 34.02575212906441,
+        "max_z_difference_on_near_edge": 6.993441274971701e-06,
+        "worst_xy": [
+          377.2500285813108,
+          -257.2500155123233
+        ]
+      },
+      {
+        "i": 20,
+        "j": 6,
+        "source_i": {
+          "source_object": "hull.upper",
+          "triangle_index": 1127,
+          "polygon_index": 567,
+          "normal": [
+            -0.14233526618360712,
+            0.4007867040268183,
+            -0.9050473412345683
+          ]
+        },
+        "source_j": {
+          "source_object": "hull.upper",
+          "triangle_index": 738,
+          "polygon_index": 369,
+          "normal": [
+            -0.05952331705057416,
+            0.1676053636817554,
+            -0.9840555963930103
+          ]
+        },
+        "close_length": 22.336975326609917,
+        "max_z_difference_on_near_edge": 5.783566763284398e-06,
+        "worst_xy": [
+          298.9510729946153,
+          -285.0571177627799
+        ]
+      },
+      {
+        "i": 24,
+        "j": 11,
+        "source_i": {
+          "source_object": "hull.upper",
+          "triangle_index": 1134,
+          "polygon_index": 571,
+          "normal": [
+            -0.21674769280766173,
+            0.31764826876305924,
+            -0.9231034692895411
+          ]
+        },
+        "source_j": {
+          "source_object": "hull.upper",
+          "triangle_index": 760,
+          "polygon_index": 380,
+          "normal": [
+            -0.08917197257836813,
+            0.1306833874206036,
+            -0.9874057988277967
+          ]
+        },
+        "close_length": 6.638974404605741,
+        "max_z_difference_on_near_edge": 4.884607307076294e-06,
+        "worst_xy": [
+          295.48392096631306,
+          -286.7845214884612
+        ]
+      },
+      {
+        "i": 27,
+        "j": 13,
+        "source_i": {
+          "source_object": "hull.upper",
+          "triangle_index": 1138,
+          "polygon_index": 572,
+          "normal": [
+            -0.21674810072558542,
+            0.3176479814607591,
+            -0.9231034723722779
+          ]
+        },
+        "source_j": {
+          "source_object": "hull.upper",
+          "triangle_index": 763,
+          "polygon_index": 382,
+          "normal": [
+            -0.08917221907703476,
+            0.13068338452505343,
+            -0.9874057769498588
+          ]
+        },
+        "close_length": 39.45618338966472,
+        "max_z_difference_on_near_edge": 4.521931856515948e-06,
+        "worst_xy": [
+          257.40837856971257,
+          -312.7654756394193
+        ]
+      },
+      {
+        "i": 17,
+        "j": 4,
+        "source_i": {
+          "source_object": "hull.upper",
+          "triangle_index": 1124,
+          "polygon_index": 566,
+          "normal": [
+            -0.14233549023241981,
+            0.40078655024125553,
+            -0.9050473741003895
+          ]
+        },
+        "source_j": {
+          "source_object": "hull.upper",
+          "triangle_index": 736,
+          "polygon_index": 368,
+          "normal": [
+            -0.059523433172559495,
+            0.16760536251915262,
+            -0.9840555895670606
+          ]
+        },
+        "close_length": 60.75319261547606,
+        "max_z_difference_on_near_edge": 4.296426908467765e-06,
+        "worst_xy": [
+          377.250017558953,
+          -257.25000953000927
+        ]
+      },
+      {
+        "i": 29,
+        "j": 28,
+        "source_i": {
+          "source_object": "hull.upper",
+          "triangle_index": 1486,
+          "polygon_index": 748,
+          "normal": [
+            -0.2670776872063747,
+            0.39140695538865256,
+            -0.8806078038888135
+          ]
+        },
+        "source_j": {
+          "source_object": "hull.upper",
+          "triangle_index": 1483,
+          "polygon_index": 746,
+          "normal": [
+            -0.17365150430103923,
+            0.48896626139843136,
+            -0.8548433483791209
+          ]
+        },
+        "close_length": 22.931333343817162,
+        "max_z_difference_on_near_edge": 3.2435957564302953e-06,
+        "worst_xy": [
+          455.17565861271504,
+          -409.97381487003526
+        ]
+      },
+      {
+        "i": 8,
+        "j": 5,
+        "source_i": {
+          "source_object": "hull.upper",
+          "triangle_index": 741,
+          "polygon_index": 370,
+          "normal": [
+            -0.05952352512358905,
+            0.1676052327450516,
+            -0.9840556061083837
+          ]
+        },
+        "source_j": {
+          "source_object": "hull.upper",
+          "triangle_index": 737,
+          "polygon_index": 369,
+          "normal": [
+            -0.05952359657010935,
+            0.16760537233596726,
+            -0.984055578011466
+          ]
+        },
+        "close_length": 9.603676256596023,
+        "max_z_difference_on_near_edge": 2.9496268325601704e-06,
+        "worst_xy": [
+          290.0,
+          -230.0
+        ]
+      },
+      {
+        "i": 10,
+        "j": 5,
+        "source_i": {
+          "source_object": "hull.upper",
+          "triangle_index": 743,
+          "polygon_index": 371,
+          "normal": [
+            -0.05952352310698117,
+            0.16760542920333915,
+            -0.9840555727693925
+          ]
+        },
+        "source_j": {
+          "source_object": "hull.upper",
+          "triangle_index": 737,
+          "polygon_index": 369,
+          "normal": [
+            -0.05952359657010935,
+            0.16760537233596726,
+            -0.984055578011466
+          ]
+        },
+        "close_length": 50.25257843053359,
+        "max_z_difference_on_near_edge": 2.949626804138461e-06,
+        "worst_xy": [
+          290.0,
+          -230.0
+        ]
+      },
+      {
+        "i": 28,
+        "j": 18,
+        "source_i": {
+          "source_object": "hull.upper",
+          "triangle_index": 1483,
+          "polygon_index": 746,
+          "normal": [
+            -0.17365150430103923,
+            0.48896626139843136,
+            -0.8548433483791209
+          ]
+        },
+        "source_j": {
+          "source_object": "hull.upper",
+          "triangle_index": 1125,
+          "polygon_index": 566,
+          "normal": [
+            -0.14233541662600965,
+            0.4007867182742946,
+            -0.9050473112654506
+          ]
+        },
+        "close_length": 63.863145295099585,
+        "max_z_difference_on_near_edge": 2.7356684881851834e-06,
+        "worst_xy": [
+          453.39108157777224,
+          -406.34709285865085
+        ]
+      },
+      {
+        "i": 17,
+        "j": 16,
+        "source_i": {
+          "source_object": "hull.upper",
+          "triangle_index": 1124,
+          "polygon_index": 566,
+          "normal": [
+            -0.14233549023241981,
+            0.40078655024125553,
+            -0.9050473741003895
+          ]
+        },
+        "source_j": {
+          "source_object": "hull.upper",
+          "triangle_index": 1121,
+          "polygon_index": 564,
+          "normal": [
+            -0.0812184439259949,
+            0.48731066355596936,
+            -0.8694434320592002
+          ]
+        },
+        "close_length": 195.51532097599548,
+        "max_z_difference_on_near_edge": 2.679512135728146e-06,
+        "worst_xy": [
+          549.0874404634333,
+          -350.5136924991589
+        ]
+      }
+    ]
+  },
+  {
+    "part": "B26.inner.2",
+    "pair_count": 2,
+    "worst10": [
+      {
+        "i": 2,
+        "j": 0,
+        "source_i": {
+          "source_object": "ext.repair_skin.upper",
+          "triangle_index": 14,
+          "polygon_index": 7,
+          "normal": [
+            -0.32889202115552346,
+            0.22050715054745323,
+            -0.9182628354549025
+          ]
+        },
+        "source_j": {
+          "source_object": "ext.repair_skin.upper",
+          "triangle_index": 12,
+          "polygon_index": 6,
+          "normal": [
+            -0.2167479930922112,
+            0.3176478874895401,
+            -0.9231035299812971
+          ]
+        },
+        "close_length": 10.284273058830053,
+        "max_z_difference_on_near_edge": 3.225969294362585e-06,
+        "worst_xy": [
+          263.05899774283984,
+          -364.6182627247256
+        ]
+      },
+      {
+        "i": 1,
+        "j": 0,
+        "source_i": {
+          "source_object": "ext.repair_skin.upper",
+          "triangle_index": 13,
+          "polygon_index": 6,
+          "normal": [
+            -0.2167479836720645,
+            0.3176482291156819,
+            -0.9231034146366082
+          ]
+        },
+        "source_j": {
+          "source_object": "ext.repair_skin.upper",
+          "triangle_index": 12,
+          "polygon_index": 6,
+          "normal": [
+            -0.2167479930922112,
+            0.3176478874895401,
+            -0.9231035299812971
+          ]
+        },
+        "close_length": 49.78820003942922,
+        "max_z_difference_on_near_edge": 8.242295734817162e-12,
+        "worst_xy": [
+          308.8083915274358,
+          -325.75
+        ]
+      }
+    ]
+  },
+  {
+    "part": "B26.inner.3",
+    "pair_count": 1,
+    "worst10": [
+      {
+        "i": 1,
+        "j": 0,
+        "source_i": {
+          "source_object": "hull.upper",
+          "triangle_index": 689,
+          "polygon_index": 344,
+          "normal": [
+            0.12334529291546782,
+            0.07425900452693898,
+            0.9895814968774757
+          ]
+        },
+        "source_j": {
+          "source_object": "hull.upper",
+          "triangle_index": 688,
+          "polygon_index": 344,
+          "normal": [
+            0.12334525640351023,
+            0.07425887885517453,
+            0.9895815108589716
+          ]
+        },
+        "close_length": 78.06867762752834,
+        "max_z_difference_on_near_edge": 2.6432189770275727e-12,
+        "worst_xy": [
+          479.160477910792,
+          -255.0302853037023
+        ]
+      }
+    ]
+  }
+]

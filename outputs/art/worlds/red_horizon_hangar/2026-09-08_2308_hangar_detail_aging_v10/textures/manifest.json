@@ -1,0 +1,178 @@
+{
+  "concrete": {
+    "size": 1024,
+    "albedo_mean": 0.8937,
+    "orm_rough_mean": 0.9503,
+    "orm_metal_mean": 0.0,
+    "albedo": {
+      "file": "concrete_albedo.png",
+      "bytes": 484861
+    },
+    "orm": {
+      "file": "concrete_orm.png",
+      "bytes": 220152
+    },
+    "normal": {
+      "file": "concrete_normal.png",
+      "bytes": 1986536
+    }
+  },
+  "paintedmetal": {
+    "size": 1024,
+    "albedo_mean": 0.9299,
+    "orm_rough_mean": 0.5496,
+    "orm_metal_mean": 0.0098,
+    "albedo": {
+      "file": "paintedmetal_albedo.png",
+      "bytes": 348068
+    },
+    "orm": {
+      "file": "paintedmetal_orm.png",
+      "bytes": 340847
+    },
+    "normal": {
+      "file": "paintedmetal_normal.png",
+      "bytes": 802853
+    }
+  },
+  "paintedmetal_clean": {
+    "size": 512,
+    "albedo_mean": 0.9485,
+    "orm_rough_mean": 0.524,
+    "orm_metal_mean": 0.0013,
+    "albedo": {
+      "file": "paintedmetal_clean_albedo.png",
+      "bytes": 88133
+    },
+    "orm": {
+      "file": "paintedmetal_clean_orm.png",
+      "bytes": 110875
+    },
+    "normal": {
+      "file": "paintedmetal_clean_normal.png",
+      "bytes": 220080
+    }
+  },
+  "baremetal": {
+    "size": 1024,
+    "albedo_mean": 0.8467,
+    "orm_rough_mean": 0.4475,
+    "orm_metal_mean": 0.9259,
+    "albedo": {
+      "file": "baremetal_albedo.png",
+      "bytes": 333722
+    },
+    "orm": {
+      "file": "baremetal_orm.png",
+      "bytes": 567323
+    },
+    "normal": {
+      "file": "baremetal_normal.png",
+      "bytes": 1029170
+    }
+  },
+  "baremetal_clean": {
+    "size": 512,
+    "albedo_mean": 0.8587,
+    "orm_rough_mean": 0.43,
+    "orm_metal_mean": 0.9455,
+    "albedo": {
+      "file": "baremetal_clean_albedo.png",
+      "bytes": 85886
+    },
+    "orm": {
+      "file": "baremetal_clean_orm.png",
+      "bytes": 154353
+    },
+    "normal": {
+      "file": "baremetal_clean_normal.png",
+      "bytes": 219404
+    }
+  },
+  "rustymetal": {
+    "size": 512,
+    "albedo_mean": 0.6976,
+    "orm_rough_mean": 0.8899,
+    "orm_metal_mean": 0.268,
+    "albedo": {
+      "file": "rustymetal_albedo.png",
+      "bytes": 338057
+    },
+    "orm": {
+      "file": "rustymetal_orm.png",
+      "bytes": 222447
+    },
+    "normal": {
+      "file": "rustymetal_normal.png",
+      "bytes": 521281
+    }
+  },
+  "wallpanel": {
+    "size": 1024,
+    "albedo_mean": 0.9038,
+    "orm_rough_mean": 0.6547,
+    "orm_metal_mean": 0.2895,
+    "albedo": {
+      "file": "wallpanel_albedo.png",
+      "bytes": 665645
+    },
+    "orm": {
+      "file": "wallpanel_orm.png",
+      "bytes": 421099
+    },
+    "normal": {
+      "file": "wallpanel_normal.png",
+      "bytes": 671911
+    }
+  },
+  "rubber": {
+    "size": 512,
+    "albedo_mean": 0.9037,
+    "orm_rough_mean": 0.9404,
+    "orm_metal_mean": 0.0,
+    "albedo": {
+      "file": "rubber_albedo.png",
+      "bytes": 177555
+    },
+    "orm": {
+      "file": "rubber_orm.png",
+      "bytes": 79894
+    },
+    "normal": {
+      "file": "rubber_normal.png",
+      "bytes": 400360
+    }
+  },
+  "marsdust": {
+    "size": 512,
+    "albedo_mean": 0.9288,
+    "orm_rough_mean": 0.9472,
+    "orm_metal_mean": 0.0,
+    "albedo": {
+      "file": "marsdust_albedo.png",
+      "bytes": 172961
+    },
+    "orm": {
+      "file": "marsdust_orm.png",
+      "bytes": 23500
+    },
+    "normal": {
+      "file": "marsdust_normal.png",
+      "bytes": 434011
+    }
+  },
+  "glassgrime": {
+    "size": 512,
+    "albedo_mean": 0.9536,
+    "orm_rough_mean": 0.0881,
+    "orm_metal_mean": 0.0,
+    "albedo": {
+      "file": "glassgrime_albedo.png",
+      "bytes": 79614
+    },
+    "orm": {
+      "file": "glassgrime_orm.png",
+      "bytes": 44352
+    }
+  }
+}

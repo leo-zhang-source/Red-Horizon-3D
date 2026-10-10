@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-10-07_2341_p_module_plan_v01",
+  "role": "P",
+  "thread_id": "01a11a3c-0039-74d2-bbd6-3ea560c215ce",
+  "project_stage_ref": "config/blender_workflow_control.json",
+  "method_stage": "M1-M2 planning only",
+  "status": "B54_numeric_registration_preparation_B55_C_definition_review_dispatched",
+  "spec_path": "reports/SPEC.md",
+  "plan_path": "reports/PLAN.md",
+  "manifest_path": "data/module_ownership.json",
+  "candidate": null,
+  "accepted_checkpoint": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+    "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a"
+  },
+  "attempt_count": 0,
+  "repair_limit": 3,
+  "validation": {
+    "input_hashes": "verified",
+    "P_concept_visual_read": "done",
+    "B_selfcheck": "P06 single target14/14; previous broader samples failed or visually rejected",
+    "C_module": "carrier05 technical and P13 base05outer/outer.1lower scoped independent checks accepted; no complete module accepted.",
+    "C_assembly": "pending",
+    "A_plan_confirmation": "passed: A_PLAN_REVIEW.md",
+    "user_blockout_review": "pending"
+  },
+  "known_issues": [
+    "R3 actually reopened and rendered by all three Bs; diagnostic only, model not accepted",
+    "v14 three historical visual repairs retained; new bounded methods separately tracked",
+    "core seating/support/emission self-block and shallow-lens design unresolved",
+    "weapon high support/contact/self-intersection unresolved",
+    "surface topology/contact/shape unresolved;22 restored unchanged in v20 a4, not yet accepted assembled module"
+  ],
+  "next_action": "B54 full registration/code review; C B55 closure then ordinary technical loop",
+  "fixed_handoff": "data/inputs.json#fixed_B_handoff",
+  "issue_ledger": "data/issue_ledger.json",
+  "successor_planning_batch": "outputs/knowledge/blender_workflow/2026-10-08_0056_main_gun_layout_plan_v02",
+  "latest_local_status": {
+    "weapons": "A2253 supports B52 shape/air/D-Aplan; P35/B54 one300s3GiB numeric gate preparing code, not registered/run; model0 used2/reserved1",
+    "surface": "B55 fixed103refs verified; P read full definitions; C six-gap closure assigned;99literal not production; numeric/model0",
+    "core": "B36 environment blocked after3 service interruptions; no retry",
+    "accepted_scope": "carrier05 technical plus base05outer/outer.1lower local blockout; C B42 sampled pose/protection and B43 front3 technical checks scoped only; no complete module/assembly/current/game acceptance"
+  },
+  "no_whole_module_or_assembly_release": true,
+  "updated_at": "2026-10-09T06:26:26.150091+00:00",
+  "followup_plans": [
+    "outputs/knowledge/blender_workflow/2026-10-08_1830_shield_representation_proposal_plan_v20",
+    "outputs/knowledge/blender_workflow/2026-10-08_1821_main_mount_correction2_plan_v19",
+    "outputs/knowledge/blender_workflow/2026-10-08_1741_core_checkpoint_sector06_plan_v17",
+    "outputs/knowledge/blender_workflow/2026-10-08_1921_shield_finite_execution_plan_v22",
+    "outputs/knowledge/blender_workflow/2026-10-08_1935_main_pose_validation_plan_v23",
+    "outputs/knowledge/blender_workflow/2026-10-08_2011_main_physical_checks_plan_v24",
+    "outputs/knowledge/blender_workflow/2026-10-08_2015_bridge_target_coherence_plan_v25",
+    "outputs/knowledge/blender_workflow/2026-10-08_2031_continuous_method_plan_v26",
+    "outputs/knowledge/blender_workflow/2026-10-08_2048_bridge_rule_precision_plan_v27",
+    "outputs/knowledge/blender_workflow/2026-10-08_2055_main_evidence_audit_plan_v28",
+    "outputs/knowledge/blender_workflow/2026-10-08_2118_bridge_coherent_numeric_plan_v29",
+    "outputs/knowledge/blender_workflow/2026-10-08_2122_main_neutral_preflight_plan_v30",
+    "outputs/knowledge/blender_workflow/2026-10-08_2124_main_visual_diagnostic_plan_v31",
+    "outputs/knowledge/blender_workflow/2026-10-08_2157_main_support_revision_plan_v32",
+    "outputs/knowledge/blender_workflow/2026-10-08_2223_integrated_support_revision_plan_v33",
+    "outputs/knowledge/blender_workflow/2026-10-08_2233_evidence_protocol_revision_plan_v34",
+    "outputs/knowledge/blender_workflow/2026-10-08_2255_support_target_freeze_plan_v35",
+    "outputs/knowledge/blender_workflow/2026-10-08_2301_protocol_definition_completion_plan_v36"
+  ],
+  "latest_coordination": {
+    "weapons": "A2253 supports B52 shape/air/D-Aplan; P35/B54 one300s3GiB numeric gate preparing code, not registered/run; model0 used2/reserved1",
+    "surface": "B55 fixed103refs verified; P read full definitions; C six-gap closure assigned;99literal not production; numeric/model0",
+    "core": "B36 environment blocked after3 service interruptions; no retry",
+    "accepted_scope": "carrier05 technical plus base05outer/outer.1lower local blockout; C B42 sampled pose/protection and B43 front3 technical checks scoped only; no complete module/assembly/current/game acceptance"
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "scope": "C independently audited actual saved B28/B32 raw/evaluated extraction; contact and pair intersection audits are separate",
+  "checks": {
+    "source_candidate_bytes_unchanged": true,
+    "1941_non_targets_exact": true,
+    "target_nonmesh_exact": true,
+    "presentation_exact": true,
+    "budget": true,
+    "all_actual_AABB_neighbors_extracted": true,
+    "305_protected_base_polygons_exact": true,
+    "97_inner_and_61_carrier_source_preserved": true,
+    "base_only_20_unused_vertices_removed": true,
+    "outer_region_same_34_edges_no_new_points": true,
+    "outer_normal_target": true,
+    "shoe_XY_and_entire_top_exact": true,
+    "shoe_topology_and_face_semantics_exact": true,
+    "native_material_storage_semantically_same": true,
+    "both_closed_oriented_positive_solids": true
+  },
+  "passed": true,
+  "source_candidate_counts": [
+    {
+      "objects": 1943,
+      "meshes": 677,
+      "materials": 24,
+      "worlds": 1,
+      "cameras": 23,
+      "lights": 7,
+      "collections": 52
+    },
+    {
+      "objects": 1943,
+      "meshes": 677,
+      "materials": 24,
+      "worlds": 1,
+      "cameras": 23,
+      "lights": 7,
+      "collections": 52
+    }
+  ],
+  "broad_phase_neighbors": [
+    "B14.core.base.04",
+    "B14.core.brace.0",
+    "B14.core.brace.inset.0",
+    "B16.core.contact.carrier.05",
+    "hull.upper"
+  ],
+  "base": {
+    "source_vertices": 210,
+    "candidate_vertices": 190,
+    "source_polygons": 377,
+    "candidate_polygons": 337,
+    "protected_missing": [],
+    "protected_matched": 305,
+    "new_polygon_indices": [
+      305,
+      306,
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327,
+      328,
+      329,
+      330,
+      331,
+      332,
+      333,
+      334,
+      335,
+      336
+    ],
+    "old_boundary_edges": 34,
+    "new_boundary_edges": 34,
+    "old_outer_normal_variation": {
+      "triangles": 72,
+      "internal_edges": 91,
+      "max_angle_degrees": 33.68512561667429,
+      "over_20_degrees": 22
+    },
+    "new_outer_normal_variation": {
+      "triangles": 32,
+      "internal_edges": 31,
+      "max_angle_degrees": 9.082965327527639,
+      "over_20_degrees": 0
+    },
+    "new_inner_normal_variation": {
+      "triangles": 97,
+      "internal_edges": 127,
+      "max_angle_degrees": 0.4011294682020868,
+      "over_20_degrees": 0
+    },
+    "topology": {
+      "vertices": 190,
+      "triangles": 376,
+      "nonmanifold_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "components": [
+        190
+      ],
+      "signed_volume_m3": 36007.06898041196
+    }
+  },
+  "shoe": {
+    "XY_changed_ids": [],
+    "upper_changed_ids": [],
+    "lower_Z_changed_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+    ],
+    "topology": {
+      "vertices": 200,
+      "triangles": 396,
+      "nonmanifold_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "duplicate_triangles": 0,
+      "components": [
+        200
+      ],
+      "signed_volume_m3": 484.4848029797309
+    }
+  },
+  "native_layers": {
+    "B14.core.base.05": {
+      "added": [
+        "material_index"
+      ],
+      "removed": [],
+      "material_index_metadata": [
+        "FACE",
+        "INT"
+      ],
+      "material_values": [
+        0
+      ],
+      "selection_sharp_values": {
+        ".select_vert": {
+          "source_values": [
+            "True"
+          ],
+          "candidate_values": [
+            "True"
+          ]
+        },
+        ".select_edge": {
+          "source_values": [
+            "True"
+          ],
+          "candidate_values": [
+            "True"
+          ]
+        },
+        ".select_poly": {
+          "source_values": [
+            "True"
+          ],
+          "candidate_values": [
+            "True"
+          ]
+        },
+        "sharp_face": {
+          "source_values": [
+            "True"
+          ],
+          "candidate_values": [
+            "True"
+          ]
+        }
+      },
+      "UV_equal": true,
+      "color_equal": true,
+      "custom_normals_equal": true,
+      "passed_semantic_storage_check": true
+    },
+    "B16.core.contact.outer.1": {
+      "added": [
+        "material_index"
+      ],
+      "removed": [],
+      "material_index_metadata": [
+        "FACE",
+        "INT"
+      ],
+      "material_values": [
+        0
+      ],
+      "selection_sharp_values": {
+        ".select_vert": {
+          "source_values": [
+            "True"
+          ],
+          "candidate_values": [
+            "True"
+          ]
+        },
+        ".select_edge": {
+          "source_values": [
+            "True"
+          ],
+          "candidate_values": [
+            "True"
+          ]
+        },
+        ".select_poly": {
+          "source_values": [
+            "True"
+          ],
+          "candidate_values": [
+            "True"
+          ]
+        },
+        "sharp_face": {
+          "source_values": [
+            "True"
+          ],
+          "candidate_values": [
+            "True"
+          ]
+        }
+      },
+      "UV_equal": true,
+      "color_equal": true,
+      "custom_normals_equal": true,
+      "passed_semantic_storage_check": true
+    }
+  },
+  "scene_evaluated_triangles": 99295
+}

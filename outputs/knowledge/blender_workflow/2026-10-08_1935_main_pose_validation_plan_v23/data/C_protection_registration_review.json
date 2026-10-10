@@ -1,0 +1,16 @@
+{
+  "task_id": "C_P23_B42_PROTECTION_SUPPLEMENT",
+  "registration_sha256": "98e87895fa8ef378850c777ab3017e5c98059ef64331e71ff665f99104a3880d",
+  "scope_review": "accepted_C_readonly_inspection",
+  "output_root": "outputs/knowledge/blender_workflow/2026-10-08_1948_c_main_pose_independent_review_v01",
+  "findings": [
+    "P read C independent NumPy recomputation, protection extractor and supervisor; no model save or geometry changes",
+    "Same B42 local Euler method and117poses;1913protected normalized matrices plus full before/after snapshot;25owned actual matrices/world/local topology reproduced",
+    "Only2Euler temporary changes restored; candidate SHA and all snapshot equality",
+    "Exact same interpreter/Blender startup;300s/3GiB monitor strict ps malformed failure; journal330s; explicit inner original guard and ownedgroup termination",
+    "One C inspection, no B method retry/correction3; no continuous/physical/visual acceptance"
+  ],
+  "guard_preflight": "passed",
+  "execution": "not executed by P",
+  "registered_at": "2026-10-09T03:02:14.405740+00:00"
+}

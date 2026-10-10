@@ -1,0 +1,18 @@
+{
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "3bcaee32716f11912e4f412b31ed10cb493be70c3c0603a7a3230388d1216a61"
+    },
+    {
+      "path": "outputs/knowledge/game_design/2026-09-13_2208_combat_direction_v01/reports/design_advice.md",
+      "sha256": "e46970b1fc02867d9377ccd73b7df09aa49931cbc80903d5acc15c869fadcd2f"
+    },
+    {
+      "path": "docs/run_registry.json",
+      "sha256": "5efb0d91b2ab88980c93ad8237c6b18716d346b97d573d84e498ebd476e694f7"
+    }
+  ],
+  "user_correction": "不要环绕了。正面作战。局限3D活动范围。肉鸽要的是战斗方式的借鉴。",
+  "scope": "Design correction only; no game implementation"
+}

@@ -1,0 +1,60 @@
+{
+  "B14.shield.root.1": {
+    "original_projected_source_union_missing_area_m2": 2.613202628653094e-13,
+    "max_source_triangle_precision_hausdorff_m": 6.134336342986528e-08,
+    "precision_grid_m": 1e-07,
+    "maximum_single_vertex_rounding_bound_m": 7.071067811865476e-08,
+    "overlay_caveat": "Repeated Boolean operations on rounded line intersections do not prove exact source topology. Per-edge displacement/holes not certified solely by this vertex bound. Visible-domain residuals retained; no precision relaxation.",
+    "patch_original_margins": [
+      {
+        "id": "B23.proposed.root.front_inner",
+        "original_triangle_boundary_margin_m": 0.13619130427899043,
+        "nominal_plate_boundary_margin_m": 38.4633103799185
+      },
+      {
+        "id": "B23.proposed.root.front_outer",
+        "original_triangle_boundary_margin_m": 4.157318879423511,
+        "nominal_plate_boundary_margin_m": 23.529032367286216
+      },
+      {
+        "id": "B23.proposed.root.rear_inner",
+        "original_triangle_boundary_margin_m": 0.6791094281594363,
+        "nominal_plate_boundary_margin_m": 17.27006188268333
+      },
+      {
+        "id": "B23.proposed.root.rear_outer",
+        "original_triangle_boundary_margin_m": 0.18592702945247386,
+        "nominal_plate_boundary_margin_m": 0.7929891420954429
+      }
+    ]
+  },
+  "B14.shield.inner.1": {
+    "original_projected_source_union_missing_area_m2": 0.0,
+    "max_source_triangle_precision_hausdorff_m": 5.8767973692177625e-08,
+    "precision_grid_m": 1e-07,
+    "maximum_single_vertex_rounding_bound_m": 7.071067811865476e-08,
+    "overlay_caveat": "Repeated Boolean operations on rounded line intersections do not prove exact source topology. Per-edge displacement/holes not certified solely by this vertex bound. Visible-domain residuals retained; no precision relaxation.",
+    "patch_original_margins": [
+      {
+        "id": "B23.proposed.inner.front_inner",
+        "original_triangle_boundary_margin_m": 0.7630282700770229,
+        "nominal_plate_boundary_margin_m": 59.60656542340136
+      },
+      {
+        "id": "B23.proposed.inner.front_outer",
+        "original_triangle_boundary_margin_m": 0.6340391597474255,
+        "nominal_plate_boundary_margin_m": 9.335123593979642
+      },
+      {
+        "id": "B23.proposed.inner.rear_inner",
+        "original_triangle_boundary_margin_m": 0.9950121428721831,
+        "nominal_plate_boundary_margin_m": 20.82695271871594
+      },
+      {
+        "id": "B23.proposed.inner.rear_outer",
+        "original_triangle_boundary_margin_m": 4.746311597420593,
+        "nominal_plate_boundary_margin_m": 0.11860877262328479
+      }
+    ]
+  }
+}

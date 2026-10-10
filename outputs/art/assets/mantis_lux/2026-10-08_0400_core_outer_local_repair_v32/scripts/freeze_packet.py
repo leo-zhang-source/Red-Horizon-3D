@@ -1,0 +1,11 @@
+import json,hashlib
+from pathlib import Path
+R=Path(__file__).resolve().parent.parent;ROOT=next(p for p in R.parents if (p/'AGENTS.md').exists());sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+for x in json.loads((R/'data/inputs.json').read_text()):assert sha(ROOT/x['path'])==x['sha256'],x['path']
+for name in ['registration_build','registration_check','registration_render']:
+ reg=json.loads((R/'data'/f'{name}.json').read_text())
+ for x in reg['task']['inputs']:assert sha(ROOT/x['path'])==x['sha256'],x['path']
+b=json.loads((R/'data/build_result.json').read_text());assert sha(ROOT/b['candidate_path'])==b['candidate_sha256'];raw=json.loads((R/'data/check_initial.json').read_text());semantic=json.loads((R/'data/material_layer_semantics.json').read_text());pairs=json.loads((R/'data/triangle_pair_audit.json').read_text());assert sum(x['passed'] for x in raw['checks'])==17 and len(raw['checks'])==18;assert semantic['passed'] and pairs['passed']
+files=[{'path':str(p.relative_to(ROOT)),'sha256':sha(p),'bytes':p.stat().st_size} for p in sorted(R.rglob('*')) if p.is_file() and p.name not in ['fixed_handoff.json','14_freeze_packet.log'] and '__pycache__' not in p.parts and p.suffix!='.pyc'];packet={'assignment':'P13_CORE_OUTER_LOCAL_REPAIR','files':files,'candidate':b['candidate_path'],'candidate_sha256':b['candidate_sha256'],'accepted':False,'model_attempts':1,'automatic_geometry_corrections':0,'raw_primary_check':'17/18 pass, original strict native attribute-name failure retained','material_semantic_audit':'passed exact implicit/explicit material0 equality','actual_pair_check':'passed','visual_review':'B observed reduction of needle faceting; broader facets and occlusions disclosed, C pending','next':'P dispatches C independent actual reopen and image review; no automatic model changes','excluded':['data/fixed_handoff.json','logs/14_freeze_packet.log']};p=R/'data/fixed_handoff.json';p.write_text(json.dumps(packet,indent=2))
+for x in files:assert sha(ROOT/x['path'])==x['sha256']
+print(json.dumps({'files':len(files),'fixed_handoff_sha256':sha(p),'delivery_sha256':sha(R/'reports/DELIVERY.md'),'visual_review_sha256':sha(R/'reports/VISUAL_REVIEW.md'),'candidate_sha256':b['candidate_sha256'],'all_source_and_registered_input_hashes_exact':True,'accepted':False}))

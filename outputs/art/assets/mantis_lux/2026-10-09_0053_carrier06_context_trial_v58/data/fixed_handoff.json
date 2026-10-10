@@ -1,0 +1,78 @@
+{
+  "status": "stopped_unaccepted",
+  "frozen_at": "2026-10-09T08:21:32.114637+00:00",
+  "assignment": "P38_CORE06_CONTEXT",
+  "owner": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+  "files_sha256": {
+    "data/assembly_inputs.json": "44345889fa041a013403144e4f4659aabd0cb2c8c0651701fd37dfc7f501a8d4",
+    "data/assembly_result.json": "b09b5f97f806173b689e109287946ec374b0e7d324e8d1edc389378c63b7bf16",
+    "data/assembly_started.json": "ca5510039de4b63e58ce1c199a2b17ba6673818bbb60999da1a217806b76c8aa",
+    "data/assembly_supervisor_result.json": "4c4ec3c643b1f7805c827d890563c9a6c5b52aac5f072355f8fe4972ce523a34",
+    "data/dispatch.json": "9c5f2be39dada1efe938f4ddad7fe36e67e0eb053b85f223876672ddb0e34843",
+    "data/environment.json": "d08e3eb141fac82e89177a6f8587842f9e2a8ea8c409ef509a6dfa58d623c42f",
+    "data/registry_metadata.json": "b02f5627fa38e43cb3b09279c1f464e230a7920e509a32346827a6c102ae2a7e",
+    "data/request_assembly.json": "fefa7b1c81bcb0ba699d8956690804842e6abcdbefb758934adafbd08fae8cb5",
+    "data/request_assembly_r1.json": "955c01855160894854c8435399aa5601aa2499386141d5f371f0c58ed62e3893",
+    "data/request_check.json": "dbe6caff53c17a3acb85995a959fc92ee1e2ffa804e139e71004e70d61c557ff",
+    "data/scene_manifest.json": "bcd52140902fde45d3d736a7a67c93fffbc56f438ac3d35967daac565fa9620b",
+    "data/state.json": "32a7c79dc08c7652d957e9844420339f2573ce2aa313029c62683d884204df3c",
+    "logs/01_scripts_static.log": "008dfde7e0cb3df327dcb3911fbd10e0a94f180fd12d1095b7960021e0dbd226",
+    "logs/02_request_inputs.log": "06b6f137c01cdaf08296adcc1cbe9071d90cd3e2b5bc9a1c88cadf8c34e55993",
+    "logs/03_assembly_blender.log": "e5722e06dadbaecf772e1bf275baa30da4f35f88879595cd1493fb5f0064c418",
+    "logs/04_assembly_supervised.log": "099bdaba65fa4a0bc486dcc43d60280dd07f2867bd48d152473f555352158767",
+    "logs/05_check_request.log": "c77c7e7538271a32609f0faee1886b5ff94d3e386e837b9316410c391a300f27",
+    "reports/DELIVERY.md": "cc2d085515e498e498b2ccb43a95ee151dc986bc4f1b2c2cce524174ca54aa34",
+    "reports/PLAN.md": "013d2e7177b0497ad46c2e7f2427ef24cdbc17fe273a105f5ee907146e8d7e2d",
+    "reports/SPEC.md": "775fab57f7177cba87df9bf7121fc370634ca614a212b0345b070fc75ebe9db0",
+    "scripts/assemble_context.py": "3664326385b9e69a37314a7cf090f84783687ca8a7fadddeeeefb9255d1167bb",
+    "scripts/check_context.py": "fa91b6ec53fa5b41093e6f60155acdb4b3881816ba244be3c03cd0ba6d2601a8",
+    "scripts/prepare_check_request.py": "4339b9a63d7a9254824ecf617c1f4b1dcb4b66dd0cae31bfd29faff46cbec277",
+    "scripts/prepare_request.py": "30d2ba88b598253a081be094ae5867a4f533a2fed33f61221002c1144fe4621b",
+    "scripts/read_utils.py": "61db908dfc488dc6616af221dc49ada6809b1d569d52e06b40fd31dff08d23e1",
+    "scripts/render_context.py": "6b109414e9ae5ee6ff4dcf6a2c34582b54ebdfd48642922afacd94be306976f0",
+    "workfiles/carrier06_context_diagnostic.blend": "aa325e1a086d31728cd472a10da5ac92fcf7abc6210e9e5d173ba9e0479898f3"
+  },
+  "context_sha256": "aa325e1a086d31728cd472a10da5ac92fcf7abc6210e9e5d173ba9e0479898f3",
+  "executed": [
+    "static scripts",
+    "input hashes",
+    "assembly save"
+  ],
+  "not_executed": [
+    "context reopen protection",
+    "B58 render",
+    "C context acceptance"
+  ],
+  "external_inputs": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36/models/checkpoints/core05_outer_context_stage_checkpoint.blend",
+      "sha256": "0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/workfiles/carrier06_correction1.blend",
+      "sha256": "5d8cf2eb4ac3872e927a6e2437762a8efe3032258555d078fde61650aeda34a0"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/data/assembly_inputs.json",
+      "sha256": "44345889fa041a013403144e4f4659aabd0cb2c8c0651701fd37dfc7f501a8d4"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/scripts/assemble_context.py",
+      "sha256": "3664326385b9e69a37314a7cf090f84783687ca8a7fadddeeeefb9255d1167bb"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58/scripts/read_utils.py",
+      "sha256": "61db908dfc488dc6616af221dc49ada6809b1d569d52e06b40fd31dff08d23e1"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/scripts/trial_supervisor.py",
+      "sha256": "12465ba232f7ccd12574b74eaa9c27921b211db17b39bbc7ad9696ba3352f410"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2011_main_physical_checks_v43/scripts/supervisor_support.py",
+      "sha256": "b9e70114213f3eb21471c0c6322cce8d19fcbdd55ae62402927becc16b508b7e"
+    }
+  ],
+  "residual_processes": false,
+  "next_action": "none while paused"
+}

@@ -1,0 +1,18 @@
+{
+  "assignment": "P18_SHIELD_FULL_DOMAIN_NUMERIC",
+  "role": "B_SURFACE",
+  "status": "fixed_numeric_failure_pending_C",
+  "numeric_execution_count": 1,
+  "numeric_execution_remaining": 0,
+  "model_budget": 0,
+  "first_failure": "root cell.000001 uncovered_atomic_cell, exact positive area 8.834266400293661e-16 m2",
+  "production_scripts_parameters_and_scope_records": "unchanged after registration",
+  "candidate_path": null,
+  "last_accepted_checkpoint": "unchanged; no checkpoint produced by this numeric task",
+  "author_validation": "failed and stopped; downstream numeric checks unperformed",
+  "independent_C": "pending",
+  "user_acceptance": "not claimed",
+  "images_actually_opened": ["previews/overview.png", "previews/failure_cell.png"],
+  "image_limit": "failure width unresolved by ordinary floating point equal-scale pixels; rational coordinates authoritative",
+  "next": "freeze metadata/hashes; P registers index; C independently reviews fixed failure; P/A decide any separate task"
+}

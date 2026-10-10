@@ -1,0 +1,22 @@
+{
+  "aircraft_bounds": {
+    "max": [
+      5.39029884338379,
+      4.64539241790771,
+      6.19999980926514
+    ],
+    "min": [
+      -5.39029884338379,
+      -2.98023223876953e-08,
+      -5.30000019073486
+    ]
+  },
+  "door_outer_z": 30.55,
+  "exit_distance": 11.5,
+  "initial_lift": 0.2,
+  "cruise_lift": 1.0,
+  "climb_start_z": 4.0,
+  "climb_end_z": 10.0,
+  "camera_world_ceiling": 6.4,
+  "source": "v11 measured geometry: crane hook, barrel and exterior ridge retained"
+}

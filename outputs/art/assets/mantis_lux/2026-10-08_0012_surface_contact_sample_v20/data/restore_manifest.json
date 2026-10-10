@@ -1,0 +1,2341 @@
+{
+  "source": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+  "source_sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a",
+  "ids": [
+    "ext.rcs.-1.0.body",
+    "ext.rcs.-1.0.flange",
+    "ext.rcs.-1.0.mount",
+    "ext.rcs.-1.0.nozzle",
+    "ext.rcs.-1.0.throat",
+    "ext.rcs.-1.1.body",
+    "ext.rcs.-1.1.flange",
+    "ext.rcs.-1.1.mount",
+    "ext.rcs.-1.1.nozzle",
+    "ext.rcs.-1.1.throat",
+    "ext.rcs.1.0.body",
+    "ext.rcs.1.0.flange",
+    "ext.rcs.1.0.mount",
+    "ext.rcs.1.0.nozzle",
+    "ext.rcs.1.0.throat",
+    "ext.rcs.1.1.body",
+    "ext.rcs.1.1.flange",
+    "ext.rcs.1.1.mount",
+    "ext.rcs.1.1.nozzle",
+    "ext.rcs.1.1.throat",
+    "ext.repair_skin.lower",
+    "ext.repair_skin.upper"
+  ],
+  "source_records": {
+    "ext.rcs.-1.0.body": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        -520.0,
+        0.0,
+        1.0,
+        0.0,
+        -320.0,
+        0.0,
+        0.0,
+        1.0,
+        -84.44891357421875,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -8.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.-1.0.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.-1.0.body",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Graphite"
+      ],
+      "geometry": "eef1665d706570e5a6ba8e66231da5f56a53513c5fd068b554a533411e2a27ff"
+    },
+    "ext.rcs.-1.0.flange": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        -520.0,
+        0.0,
+        1.0,
+        0.0,
+        -320.0,
+        0.0,
+        0.0,
+        1.0,
+        -78.44891357421875,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -2.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.-1.0.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.-1.0.flange",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Brushed bronze"
+      ],
+      "geometry": "6d0adc60695f7522a4a3faa627eccdb5a9af604975ff1be040222e020e113663"
+    },
+    "ext.rcs.-1.0.mount": {
+      "type": "EMPTY",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        -520.0,
+        0.0,
+        1.0,
+        0.0,
+        -320.0,
+        0.0,
+        0.0,
+        1.0,
+        -76.44891357421875,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        -520.0,
+        0.0,
+        1.0,
+        0.0,
+        -320.0,
+        0.0,
+        0.0,
+        1.0,
+        -76.44891357421875,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": null,
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.-1.0.mount",
+        "module": "ext_ventral"
+      },
+      "materials": []
+    },
+    "ext.rcs.-1.0.nozzle": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        -520.0,
+        0.0,
+        1.0,
+        0.0,
+        -320.0,
+        0.0,
+        0.0,
+        1.0,
+        -93.44891357421875,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -17.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.-1.0.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.-1.0.nozzle",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Violet edge"
+      ],
+      "geometry": "de9b8cc675069750c4ef0b0c1de96e1ec8c2905991efb381ceb9697a49177e23"
+    },
+    "ext.rcs.-1.0.throat": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        -520.0,
+        0.0,
+        1.0,
+        0.0,
+        -320.0,
+        0.0,
+        0.0,
+        1.0,
+        -89.44891357421875,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -13.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.-1.0.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.-1.0.throat",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Graphite"
+      ],
+      "geometry": "94fc41e09e4d0f49778c82b636e3351c7aa9ebbd50b2a362dce399d9ef45fa75"
+    },
+    "ext.rcs.-1.1.body": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        -260.0,
+        0.0,
+        1.0,
+        0.0,
+        110.0,
+        0.0,
+        0.0,
+        1.0,
+        -94.11480712890625,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -8.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.-1.1.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.-1.1.body",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Graphite"
+      ],
+      "geometry": "eef1665d706570e5a6ba8e66231da5f56a53513c5fd068b554a533411e2a27ff"
+    },
+    "ext.rcs.-1.1.flange": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        -260.0,
+        0.0,
+        1.0,
+        0.0,
+        110.0,
+        0.0,
+        0.0,
+        1.0,
+        -88.11480712890625,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -2.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.-1.1.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.-1.1.flange",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Brushed bronze"
+      ],
+      "geometry": "6d0adc60695f7522a4a3faa627eccdb5a9af604975ff1be040222e020e113663"
+    },
+    "ext.rcs.-1.1.mount": {
+      "type": "EMPTY",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        -260.0,
+        0.0,
+        1.0,
+        0.0,
+        110.0,
+        0.0,
+        0.0,
+        1.0,
+        -86.11480712890625,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        -260.0,
+        0.0,
+        1.0,
+        0.0,
+        110.0,
+        0.0,
+        0.0,
+        1.0,
+        -86.11480712890625,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": null,
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.-1.1.mount",
+        "module": "ext_ventral"
+      },
+      "materials": []
+    },
+    "ext.rcs.-1.1.nozzle": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        -260.0,
+        0.0,
+        1.0,
+        0.0,
+        110.0,
+        0.0,
+        0.0,
+        1.0,
+        -103.11480712890625,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -17.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.-1.1.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.-1.1.nozzle",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Violet edge"
+      ],
+      "geometry": "de9b8cc675069750c4ef0b0c1de96e1ec8c2905991efb381ceb9697a49177e23"
+    },
+    "ext.rcs.-1.1.throat": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        -260.0,
+        0.0,
+        1.0,
+        0.0,
+        110.0,
+        0.0,
+        0.0,
+        1.0,
+        -99.11480712890625,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -13.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.-1.1.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.-1.1.throat",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Graphite"
+      ],
+      "geometry": "94fc41e09e4d0f49778c82b636e3351c7aa9ebbd50b2a362dce399d9ef45fa75"
+    },
+    "ext.rcs.1.0.body": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        520.0,
+        0.0,
+        1.0,
+        0.0,
+        -320.0,
+        0.0,
+        0.0,
+        1.0,
+        -84.44891357421875,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -8.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.1.0.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.1.0.body",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Graphite"
+      ],
+      "geometry": "eef1665d706570e5a6ba8e66231da5f56a53513c5fd068b554a533411e2a27ff"
+    },
+    "ext.rcs.1.0.flange": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        520.0,
+        0.0,
+        1.0,
+        0.0,
+        -320.0,
+        0.0,
+        0.0,
+        1.0,
+        -78.44891357421875,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -2.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.1.0.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.1.0.flange",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Brushed bronze"
+      ],
+      "geometry": "6d0adc60695f7522a4a3faa627eccdb5a9af604975ff1be040222e020e113663"
+    },
+    "ext.rcs.1.0.mount": {
+      "type": "EMPTY",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        520.0,
+        0.0,
+        1.0,
+        0.0,
+        -320.0,
+        0.0,
+        0.0,
+        1.0,
+        -76.44891357421875,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        520.0,
+        0.0,
+        1.0,
+        0.0,
+        -320.0,
+        0.0,
+        0.0,
+        1.0,
+        -76.44891357421875,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": null,
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.1.0.mount",
+        "module": "ext_ventral"
+      },
+      "materials": []
+    },
+    "ext.rcs.1.0.nozzle": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        520.0,
+        0.0,
+        1.0,
+        0.0,
+        -320.0,
+        0.0,
+        0.0,
+        1.0,
+        -93.44891357421875,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -17.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.1.0.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.1.0.nozzle",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Violet edge"
+      ],
+      "geometry": "de9b8cc675069750c4ef0b0c1de96e1ec8c2905991efb381ceb9697a49177e23"
+    },
+    "ext.rcs.1.0.throat": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        520.0,
+        0.0,
+        1.0,
+        0.0,
+        -320.0,
+        0.0,
+        0.0,
+        1.0,
+        -89.44891357421875,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -13.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.1.0.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.1.0.throat",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Graphite"
+      ],
+      "geometry": "94fc41e09e4d0f49778c82b636e3351c7aa9ebbd50b2a362dce399d9ef45fa75"
+    },
+    "ext.rcs.1.1.body": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        260.0,
+        0.0,
+        1.0,
+        0.0,
+        110.0,
+        0.0,
+        0.0,
+        1.0,
+        -94.11456298828125,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -8.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.1.1.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.1.1.body",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Graphite"
+      ],
+      "geometry": "eef1665d706570e5a6ba8e66231da5f56a53513c5fd068b554a533411e2a27ff"
+    },
+    "ext.rcs.1.1.flange": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        260.0,
+        0.0,
+        1.0,
+        0.0,
+        110.0,
+        0.0,
+        0.0,
+        1.0,
+        -88.11456298828125,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -2.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.1.1.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.1.1.flange",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Brushed bronze"
+      ],
+      "geometry": "6d0adc60695f7522a4a3faa627eccdb5a9af604975ff1be040222e020e113663"
+    },
+    "ext.rcs.1.1.mount": {
+      "type": "EMPTY",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        260.0,
+        0.0,
+        1.0,
+        0.0,
+        110.0,
+        0.0,
+        0.0,
+        1.0,
+        -86.11456298828125,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        260.0,
+        0.0,
+        1.0,
+        0.0,
+        110.0,
+        0.0,
+        0.0,
+        1.0,
+        -86.11456298828125,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": null,
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.1.1.mount",
+        "module": "ext_ventral"
+      },
+      "materials": []
+    },
+    "ext.rcs.1.1.nozzle": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        260.0,
+        0.0,
+        1.0,
+        0.0,
+        110.0,
+        0.0,
+        0.0,
+        1.0,
+        -103.11456298828125,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -17.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.1.1.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.1.1.nozzle",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Violet edge"
+      ],
+      "geometry": "de9b8cc675069750c4ef0b0c1de96e1ec8c2905991efb381ceb9697a49177e23"
+    },
+    "ext.rcs.1.1.throat": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        260.0,
+        0.0,
+        1.0,
+        0.0,
+        110.0,
+        0.0,
+        0.0,
+        1.0,
+        -99.11456298828125,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -13.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.1.1.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.1.1.throat",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Graphite"
+      ],
+      "geometry": "94fc41e09e4d0f49778c82b636e3351c7aa9ebbd50b2a362dce399d9ef45fa75"
+    },
+    "ext.repair_skin.lower": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": null,
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.repair_skin.lower",
+        "module": "ext_repair"
+      },
+      "materials": [
+        "03 | Deep hull"
+      ],
+      "geometry": "d9fe52f236a9d97153abb12a0b4e76b3cbbd11eea71f938d348ce957468900f6"
+    },
+    "ext.repair_skin.upper": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": null,
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.repair_skin.upper",
+        "module": "ext_repair"
+      },
+      "materials": [
+        "01 | Mantis violet"
+      ],
+      "geometry": "82ac7e6497ea64f3eec404da7435f8d4510c304ac24f967a65c57734489353eb"
+    }
+  },
+  "restored_records": {
+    "ext.rcs.-1.0.body": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        -520.0,
+        0.0,
+        1.0,
+        0.0,
+        -320.0,
+        0.0,
+        0.0,
+        1.0,
+        -84.44891357421875,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -8.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.-1.0.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.-1.0.body",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Graphite"
+      ],
+      "geometry": "eef1665d706570e5a6ba8e66231da5f56a53513c5fd068b554a533411e2a27ff"
+    },
+    "ext.rcs.-1.0.flange": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        -520.0,
+        0.0,
+        1.0,
+        0.0,
+        -320.0,
+        0.0,
+        0.0,
+        1.0,
+        -78.44891357421875,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -2.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.-1.0.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.-1.0.flange",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Brushed bronze"
+      ],
+      "geometry": "6d0adc60695f7522a4a3faa627eccdb5a9af604975ff1be040222e020e113663"
+    },
+    "ext.rcs.-1.0.mount": {
+      "type": "EMPTY",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        -520.0,
+        0.0,
+        1.0,
+        0.0,
+        -320.0,
+        0.0,
+        0.0,
+        1.0,
+        -76.44891357421875,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        -520.0,
+        0.0,
+        1.0,
+        0.0,
+        -320.0,
+        0.0,
+        0.0,
+        1.0,
+        -76.44891357421875,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": null,
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.-1.0.mount",
+        "module": "ext_ventral"
+      },
+      "materials": []
+    },
+    "ext.rcs.-1.0.nozzle": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        -520.0,
+        0.0,
+        1.0,
+        0.0,
+        -320.0,
+        0.0,
+        0.0,
+        1.0,
+        -93.44891357421875,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -17.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.-1.0.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.-1.0.nozzle",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Violet edge"
+      ],
+      "geometry": "de9b8cc675069750c4ef0b0c1de96e1ec8c2905991efb381ceb9697a49177e23"
+    },
+    "ext.rcs.-1.0.throat": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        -520.0,
+        0.0,
+        1.0,
+        0.0,
+        -320.0,
+        0.0,
+        0.0,
+        1.0,
+        -89.44891357421875,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -13.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.-1.0.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.-1.0.throat",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Graphite"
+      ],
+      "geometry": "94fc41e09e4d0f49778c82b636e3351c7aa9ebbd50b2a362dce399d9ef45fa75"
+    },
+    "ext.rcs.-1.1.body": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        -260.0,
+        0.0,
+        1.0,
+        0.0,
+        110.0,
+        0.0,
+        0.0,
+        1.0,
+        -94.11480712890625,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -8.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.-1.1.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.-1.1.body",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Graphite"
+      ],
+      "geometry": "eef1665d706570e5a6ba8e66231da5f56a53513c5fd068b554a533411e2a27ff"
+    },
+    "ext.rcs.-1.1.flange": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        -260.0,
+        0.0,
+        1.0,
+        0.0,
+        110.0,
+        0.0,
+        0.0,
+        1.0,
+        -88.11480712890625,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -2.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.-1.1.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.-1.1.flange",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Brushed bronze"
+      ],
+      "geometry": "6d0adc60695f7522a4a3faa627eccdb5a9af604975ff1be040222e020e113663"
+    },
+    "ext.rcs.-1.1.mount": {
+      "type": "EMPTY",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        -260.0,
+        0.0,
+        1.0,
+        0.0,
+        110.0,
+        0.0,
+        0.0,
+        1.0,
+        -86.11480712890625,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        -260.0,
+        0.0,
+        1.0,
+        0.0,
+        110.0,
+        0.0,
+        0.0,
+        1.0,
+        -86.11480712890625,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": null,
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.-1.1.mount",
+        "module": "ext_ventral"
+      },
+      "materials": []
+    },
+    "ext.rcs.-1.1.nozzle": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        -260.0,
+        0.0,
+        1.0,
+        0.0,
+        110.0,
+        0.0,
+        0.0,
+        1.0,
+        -103.11480712890625,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -17.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.-1.1.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.-1.1.nozzle",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Violet edge"
+      ],
+      "geometry": "de9b8cc675069750c4ef0b0c1de96e1ec8c2905991efb381ceb9697a49177e23"
+    },
+    "ext.rcs.-1.1.throat": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        -260.0,
+        0.0,
+        1.0,
+        0.0,
+        110.0,
+        0.0,
+        0.0,
+        1.0,
+        -99.11480712890625,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -13.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.-1.1.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.-1.1.throat",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Graphite"
+      ],
+      "geometry": "94fc41e09e4d0f49778c82b636e3351c7aa9ebbd50b2a362dce399d9ef45fa75"
+    },
+    "ext.rcs.1.0.body": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        520.0,
+        0.0,
+        1.0,
+        0.0,
+        -320.0,
+        0.0,
+        0.0,
+        1.0,
+        -84.44891357421875,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -8.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.1.0.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.1.0.body",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Graphite"
+      ],
+      "geometry": "eef1665d706570e5a6ba8e66231da5f56a53513c5fd068b554a533411e2a27ff"
+    },
+    "ext.rcs.1.0.flange": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        520.0,
+        0.0,
+        1.0,
+        0.0,
+        -320.0,
+        0.0,
+        0.0,
+        1.0,
+        -78.44891357421875,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -2.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.1.0.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.1.0.flange",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Brushed bronze"
+      ],
+      "geometry": "6d0adc60695f7522a4a3faa627eccdb5a9af604975ff1be040222e020e113663"
+    },
+    "ext.rcs.1.0.mount": {
+      "type": "EMPTY",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        520.0,
+        0.0,
+        1.0,
+        0.0,
+        -320.0,
+        0.0,
+        0.0,
+        1.0,
+        -76.44891357421875,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        520.0,
+        0.0,
+        1.0,
+        0.0,
+        -320.0,
+        0.0,
+        0.0,
+        1.0,
+        -76.44891357421875,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": null,
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.1.0.mount",
+        "module": "ext_ventral"
+      },
+      "materials": []
+    },
+    "ext.rcs.1.0.nozzle": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        520.0,
+        0.0,
+        1.0,
+        0.0,
+        -320.0,
+        0.0,
+        0.0,
+        1.0,
+        -93.44891357421875,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -17.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.1.0.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.1.0.nozzle",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Violet edge"
+      ],
+      "geometry": "de9b8cc675069750c4ef0b0c1de96e1ec8c2905991efb381ceb9697a49177e23"
+    },
+    "ext.rcs.1.0.throat": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        520.0,
+        0.0,
+        1.0,
+        0.0,
+        -320.0,
+        0.0,
+        0.0,
+        1.0,
+        -89.44891357421875,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -13.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.1.0.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.1.0.throat",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Graphite"
+      ],
+      "geometry": "94fc41e09e4d0f49778c82b636e3351c7aa9ebbd50b2a362dce399d9ef45fa75"
+    },
+    "ext.rcs.1.1.body": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        260.0,
+        0.0,
+        1.0,
+        0.0,
+        110.0,
+        0.0,
+        0.0,
+        1.0,
+        -94.11456298828125,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -8.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.1.1.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.1.1.body",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Graphite"
+      ],
+      "geometry": "eef1665d706570e5a6ba8e66231da5f56a53513c5fd068b554a533411e2a27ff"
+    },
+    "ext.rcs.1.1.flange": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        260.0,
+        0.0,
+        1.0,
+        0.0,
+        110.0,
+        0.0,
+        0.0,
+        1.0,
+        -88.11456298828125,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -2.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.1.1.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.1.1.flange",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Brushed bronze"
+      ],
+      "geometry": "6d0adc60695f7522a4a3faa627eccdb5a9af604975ff1be040222e020e113663"
+    },
+    "ext.rcs.1.1.mount": {
+      "type": "EMPTY",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        260.0,
+        0.0,
+        1.0,
+        0.0,
+        110.0,
+        0.0,
+        0.0,
+        1.0,
+        -86.11456298828125,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        260.0,
+        0.0,
+        1.0,
+        0.0,
+        110.0,
+        0.0,
+        0.0,
+        1.0,
+        -86.11456298828125,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": null,
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.1.1.mount",
+        "module": "ext_ventral"
+      },
+      "materials": []
+    },
+    "ext.rcs.1.1.nozzle": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        260.0,
+        0.0,
+        1.0,
+        0.0,
+        110.0,
+        0.0,
+        0.0,
+        1.0,
+        -103.11456298828125,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -17.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.1.1.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.1.1.nozzle",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Violet edge"
+      ],
+      "geometry": "de9b8cc675069750c4ef0b0c1de96e1ec8c2905991efb381ceb9697a49177e23"
+    },
+    "ext.rcs.1.1.throat": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        260.0,
+        0.0,
+        1.0,
+        0.0,
+        110.0,
+        0.0,
+        0.0,
+        1.0,
+        -99.11456298828125,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -13.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "ext.rcs.1.1.mount",
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.rcs.1.1.throat",
+        "module": "ext_ventral"
+      },
+      "materials": [
+        "ext | Graphite"
+      ],
+      "geometry": "94fc41e09e4d0f49778c82b636e3351c7aa9ebbd50b2a362dce399d9ef45fa75"
+    },
+    "ext.repair_skin.lower": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": null,
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.repair_skin.lower",
+        "module": "ext_repair"
+      },
+      "materials": [
+        "03 | Deep hull"
+      ],
+      "geometry": "d9fe52f236a9d97153abb12a0b4e76b3cbbd11eea71f938d348ce957468900f6"
+    },
+    "ext.repair_skin.upper": {
+      "type": "MESH",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": null,
+      "hide": [
+        false,
+        false,
+        false
+      ],
+      "properties": {
+        "asset_id": "ext.repair_skin.upper",
+        "module": "ext_repair"
+      },
+      "materials": [
+        "01 | Mantis violet"
+      ],
+      "geometry": "82ac7e6497ea64f3eec404da7435f8d4510c304ac24f967a65c57734489353eb"
+    }
+  },
+  "alteration": "none; original materials reused, source parents preserved"
+}

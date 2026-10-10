@@ -1,0 +1,129 @@
+{
+  "input_sha256_before": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+  "input_sha256_after": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+  "views": {
+    "hero": {
+      "seconds": 4.273505208984716,
+      "peak_rss_bytes": 2194391040,
+      "camera_location": [
+        1700,
+        -2300,
+        2300
+      ],
+      "target": [
+        0,
+        -60,
+        45
+      ],
+      "ortho_scale": 2900
+    },
+    "top": {
+      "seconds": 4.229683915997157,
+      "peak_rss_bytes": 2220195840,
+      "camera_location": [
+        0,
+        0,
+        3600
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "ortho_scale": 2900
+    },
+    "stern": {
+      "seconds": 3.6790117080090567,
+      "peak_rss_bytes": 2220195840,
+      "camera_location": [
+        0,
+        -3000,
+        750
+      ],
+      "target": [
+        0,
+        -200,
+        80
+      ],
+      "ortho_scale": 2850
+    },
+    "side": {
+      "seconds": 3.5485181669937447,
+      "peak_rss_bytes": 2220195840,
+      "camera_location": [
+        3000,
+        -300,
+        600
+      ],
+      "target": [
+        0,
+        -50,
+        80
+      ],
+      "ortho_scale": 2250
+    },
+    "propulsion": {
+      "seconds": 6.918606916995486,
+      "peak_rss_bytes": 2248261632,
+      "camera_location": [
+        710,
+        -1130,
+        300
+      ],
+      "target": [
+        330,
+        -626,
+        30
+      ],
+      "ortho_scale": 670
+    },
+    "fin": {
+      "seconds": 10.253271708992543,
+      "peak_rss_bytes": 2248261632,
+      "camera_location": [
+        1060,
+        -400,
+        600
+      ],
+      "target": [
+        758,
+        -289,
+        154
+      ],
+      "ortho_scale": 420
+    },
+    "spine": {
+      "seconds": 9.221294917020714,
+      "peak_rss_bytes": 2248261632,
+      "camera_location": [
+        320,
+        370,
+        560
+      ],
+      "target": [
+        0,
+        375,
+        160
+      ],
+      "ortho_scale": 720
+    },
+    "repair_zone": {
+      "seconds": 10.699400375015102,
+      "peak_rss_bytes": 2248261632,
+      "camera_location": [
+        720,
+        -860,
+        700
+      ],
+      "target": [
+        220,
+        -390,
+        120
+      ],
+      "ortho_scale": 580
+    }
+  },
+  "settings": "Cycles CPU 16 samples 1320x990; source materials/world/lights unchanged; temporary cameras only; no model saves",
+  "version": "5.2.1 LTS",
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O"
+}

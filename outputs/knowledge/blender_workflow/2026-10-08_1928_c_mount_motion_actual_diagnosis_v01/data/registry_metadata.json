@@ -1,0 +1,15 @@
+{
+  "run_id": "2026-10-08_1928_c_mount_motion_actual_diagnosis_v01",
+  "title": "C independent diagnosis of B38 actual motion comparison failure",
+  "status": "complete_diagnosis_B38_remains_failed",
+  "version": "v01",
+  "source_runs": [
+    "2026-10-08_1821_main_mount_correction2_v38",
+    "2026-10-08_1821_main_mount_correction2_plan_v19"
+  ],
+  "primary_outputs": [
+    "reports/INDEPENDENT_MOTION_DIAGNOSIS.md",
+    "data/independent_motion_decomposition.json"
+  ],
+  "tags": ["mantis_lux", "C", "motion_diagnosis", "readonly", "failed_candidate"]
+}

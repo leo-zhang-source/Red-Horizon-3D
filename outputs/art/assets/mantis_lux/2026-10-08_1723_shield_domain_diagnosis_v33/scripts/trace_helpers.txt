@@ -1,0 +1,41 @@
+# Instrumentation only: fixed inputs, one execution marker, and evidence output.
+import hashlib,sys,platform
+from shapely.geometry import mapping
+EXPECTED_XY=(572.4270629882812,-155.94488525390625)
+EXPECTED_SPREAD=.07573994237563397
+def file_sha(p):
+ h=hashlib.sha256()
+ with p.open('rb') as f:
+  for chunk in iter(lambda:f.read(1048576),b''):h.update(chunk)
+ return h.hexdigest()
+INPUTS=json.loads((R/'data/inputs.json').read_text())
+for item in INPUTS:assert file_sha(ROOT/item['path'])==item['sha256'],item['path']
+with (R/'data/execution_started.json').open('x') as marker:
+ json.dump({'diagnostic_execution_budget':1,'model_budget':0,'argv':sys.argv,'status':'started','script_sha256':file_sha(Path(__file__))},marker,indent=2)
+def describe(g):
+ return {'geometry':mapping(g),'wkb_sha256':hashlib.sha256(g.wkb).hexdigest(),'area':g.area,'length':g.length,'bounds':list(g.bounds),'valid':g.is_valid}
+def membership(q,xy):
+ p=Point(xy);g=q['g'];return {'covers':g.covers(p),'distance_m':g.distance(p),'plane_bottom_z':field(q['plane'],xy)}
+def write_failed_trace(part,orig,domain,sources,feet,line_metadata,network,cells,patches,node,indices,zz,spread):
+ world=[node[0]*G,node[1]*G];inc=[q for q in patches if node in q['ring']];records=[]
+ raw=json.loads((ROOT/'outputs/art/assets/mantis_lux/2026-10-08_0135_shield_source_probe_v23/data/source_geometry.json').read_text())
+ def source_record(i,representative):
+  q=sources[i];s=q['source'];mesh=raw[s['source_object']];tri=mesh['triangles'][s['triangle_index']];v=[mesh['vertices'][j] for j in tri['vertex_indices']];g=Polygon([p[:2] for p in v]);return {'index':i,'source':s,'bottom_plane':q['plane'],'approved_domain':describe(q['g']),'representative':membership(q,representative),'failed_node':membership(q,world),'raw_triangle_vertices':v,'raw_domain_representative':{'covers':g.covers(Point(representative)),'distance_m':g.distance(Point(representative))},'raw_domain_node':{'covers':g.covers(Point(world)),'distance_m':g.distance(Point(world))}}
+ def edge_record(a,b):
+  aa=[a[0]*G,a[1]*G];bb=[b[0]*G,b[1]*G];edge=LineString([aa,bb]);origins=[]
+  for li,m in enumerate(line_metadata):
+   line=m['pre_union'];distance=edge.distance(line)
+   if distance>G*2:continue
+   residual=edge.difference(line.buffer(G*1.5)).length
+   exact=edge.intersection(line).length
+   if exact==0 and residual>edge.length*.999:continue
+   row={k:v for k,v in m.items() if k not in ['original','pre_union','unrounded_extended_line']};row.update(line_index=li,pre_union=describe(line),exact_overlap_length=exact,edge_length_not_within_1_5_grid_buffer=residual,min_distance=distance,original=describe(m['original']) if 'original' in m else m.get('original_edge'))
+   if 'unrounded_extended_line' in m:row['unrounded_extended_line']=describe(m['unrounded_extended_line'])
+   origins.append(row)
+  return {'world_endpoints':[aa,bb],'length_m':edge.length,'network_exact_overlap_length':edge.intersection(network).length,'provenance_candidates':origins,'provenance_note':'exact_overlap is observed; 1.5grid proximity is candidate provenance, not proof of unique ancestry'}
+ for patch in inc:
+  ring=patch['ring'];where=[i for i,p in enumerate(ring) if p==node];edges=[]
+  for j in where:edges.extend([edge_record(ring[j-1],ring[j]),edge_record(ring[j],ring[(j+1)%len(ring)])])
+  cp=patch['trace_representative'];si=patch['source_index'];rows=[source_record(int(i),cp) for i in sorted(set(indices)|set(patch['trace_tree_hits'])|set(patch['trace_covers'])|{si})];g=patch['poly'];chosen=sources[si]['g'];rawring=patch['trace_raw_ring'];records.append({'cell_id':patch['trace_id'],'polygon':describe(g),'raw_integer_ring':rawring,'dense_integer_ring':ring,'dense_world_ring':[[x*G,y*G] for x,y in ring],'representative_xy':cp,'representative_inside_cell':g.covers(Point(cp)),'selection_branch':patch['trace_branch'],'tree_hits':patch['trace_tree_hits'],'cover_indices':patch['trace_covers'],'selected_source_index':int(si),'foot_code':patch['foot_code'],'source_memberships':rows,'cell_area_outside_chosen_approved_domain':g.difference(chosen).area,'cell_area_outside_approved_root':g.difference(orig).area,'cell_area_outside_snapped_root':g.difference(domain).area,'incident_edges':edges})
+ result={'status':'expected_failed_assertion_reproduced_and_stopped' if tuple(world)==EXPECTED_XY and abs(spread-EXPECTED_SPREAD)<1e-12 else 'unexpected_failure_stopped','part_id':part['id'],'world_xy':world,'integer_xy':node,'spread_m':spread,'unchanged_threshold_m':P['position_tolerance_m'],'incident_source_indices_with_duplicates':[int(i) for i in indices],'incident_source_indices_unique':[int(i) for i in sorted(set(indices))],'incident_heights':{str(i):field(sources[i]['plane'],world) for i in sorted(set(indices))},'incident_cells':records,'root_domain':describe(orig),'snapped_root_domain':describe(domain),'failed_node_root_membership':{'original_covers':orig.covers(Point(world)),'original_distance':orig.distance(Point(world)),'snapped_covers':domain.covers(Point(world)),'snapped_distance':domain.distance(Point(world))},'cell_count':len(cells),'source_count':len(sources),'grid_m':G,'B27_bridge_distance_m':Point(world).distance(Polygon(B['local_boundary'])),'environment':{'python':sys.version,'executable':sys.executable,'shapely':shapely.__version__,'geos':shapely.geos_version_string,'platform':platform.platform()},'model_created':False,'compiler_advanced_past_assertion':False,'alternative_algorithm_executed':False,'input_hash_mismatches_after':[q['path'] for q in INPUTS if file_sha(ROOT/q['path'])!=q['sha256']]}
+ (R/'data/incident_trace.json').write_text(json.dumps(result,indent=2));print(json.dumps({'status':result['status'],'cell_ids':[q['cell_id'] for q in records],'branches':[q['selection_branch'] for q in records],'source_indices':result['incident_source_indices_unique'],'spread_m':spread,'input_hash_mismatches':result['input_hash_mismatches_after']},indent=2))

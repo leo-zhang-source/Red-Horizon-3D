@@ -1,0 +1,26 @@
+{
+  "report_source": "C supplied report SHA verified",
+  "other_artifacts": "P hashes of C-declared fixed evidence",
+  "files": [
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2251_c_b53_evidence_protocol_review_v01/reports/B53_PROTOCOL_REVIEW.md",
+      "sha256": "a6ccbc6f5a39c6d63a799489b4c9bc8ed1440457d361e9e0bb9181ca0b2d1d01"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2251_c_b53_evidence_protocol_review_v01/data/static_audit.json",
+      "sha256": "7f21f2ccf06f71c929dcf4e4864b58e0e5976ae4e25932650eaa3c7321828ce6"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2251_c_b53_evidence_protocol_review_v01/data/literal_counterexamples.json",
+      "sha256": "b7b53e5dcc4fbd021ae91b02bd13d2a04f7e1433486b923e47d3059d7892815e"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2251_c_b53_evidence_protocol_review_v01/data/assessment.json",
+      "sha256": "6a6ac9acae9d3ab8a7b6375db30b39d42a1ea6d41b86b03bd981d8c85bd76b15"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2251_c_b53_evidence_protocol_review_v01/data/registry_metadata.json",
+      "sha256": "3fc9b798a7183d91f5c223867d8532354b1dd14957e6bd63056ace38eb969a63"
+    }
+  ]
+}

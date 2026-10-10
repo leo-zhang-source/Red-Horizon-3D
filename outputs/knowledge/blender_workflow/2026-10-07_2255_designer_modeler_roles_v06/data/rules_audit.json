@@ -1,0 +1,105 @@
+{
+  "checks": [
+    {
+      "check": "A不承担模型制作或技术渲染",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "C不建模、装配或导出",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "B负责全部制作操作",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "角色指令有真实引用及固定文件",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "保留原v09v10授权",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "四项设计引用完整且未改",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "A效果任务单固定",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "已拒绝v11",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "现行无旧A模型任务",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "已有模型图像及游戏文件哈希不变",
+      "passed": true,
+      "details": {
+        "count": 593,
+        "changed": []
+      }
+    },
+    {
+      "check": "v06模型基线SHA保持",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "旧状态撤回C视觉通过",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "旧预览显示退回且不再待审",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "移除旧有效角色条款：粗模任务`blockout`归已派A/B",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "移除旧有效角色条款：装配`assembly`归C",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "移除旧有效角色条款：A只有承担已授权粗模任务时才可写",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "移除旧有效角色条款：C独立检查和统一装配",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "移除旧有效角色条款：C先做低细节接口试装",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "技能引用说明存在",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "passed": 19,
+  "failed": 0,
+  "models_executed": false
+}

@@ -1,0 +1,3 @@
+# C scope — B38 actual motion diagnosis
+
+P19's `C_MOTION_DIAGNOSIS_TASK.md` SHA-256 `d80d42733efd4d5f93599f2efdbf82587c85dca7bbb5d70dab72436b4abab81d` assigns C a read-only independent diagnosis of the frozen B38 correction2 candidate. The goal is to separate neutral extraction error, evaluated pose matrix error, and unproved explanation for the 117-pose, 1e-4 m motion comparison failure. Inputs are the B38 fixed handoff, valid R3 geometry and pose matrices, P19 contract, manifest and parameters. Output is evidence and an A/P recommendation. No Blender run, model edit, check relaxation, collision clearance, whole-module acceptance or correction3 authorization.

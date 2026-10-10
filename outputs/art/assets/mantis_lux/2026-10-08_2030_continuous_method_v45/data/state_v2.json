@@ -1,0 +1,30 @@
+{
+  "assignment": "P26_CONTINUOUS_METHOD",
+  "role": "B_WEAPONS",
+  "status": "fixed_method_proposal_actual_continuous_bound_unknown_P_C_review_pending",
+  "method_stage": "M2 method/specification preparation only",
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/workfiles/main_mount_correction2.blend",
+    "sha256": "fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a"
+  },
+  "last_accepted_model_in_this_batch": null,
+  "model_attempts": 0,
+  "production_numeric_runs": 0,
+  "Blender_runs": 0,
+  "render_runs": 0,
+  "P02_used": 2,
+  "reserved_not_authorized": 1,
+  "B43_first3": "C2029 independently accepted bounded three subchecks; no continuous/internal/volume inheritance",
+  "actual_global_evaluator_bound": "unknown: build/libm/operation-path precision provenance not yet bound",
+  "continuous_clearance": "not_proven",
+  "internal_finite_contact_and_containment": "method proposed; no new geometry execution",
+  "visual_review": "not_run",
+  "C_method_review": "pending",
+  "user_acceptance": "not_claimed",
+  "next": "P scope/hash review then C method assessment; any E0/G0/E1 implementation/run needs new dispatch and frozen registration",
+  "C2029_report": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_2029_c_main_front3_independent_review_v01/reports/INDEPENDENT_FRONT3_REVIEW.md",
+    "sha256": "05e9cd8692e595a53934941427a09df03584b4d6dab13bb8a610a5084b198a0e"
+  },
+  "current_handoff": "reports/HANDOFF_C2029_ADDENDUM.md"
+}

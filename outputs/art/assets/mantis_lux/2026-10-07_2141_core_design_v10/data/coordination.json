@@ -1,0 +1,20 @@
+{
+  "project_stage": "proposal",
+  "A": {
+    "thread_id": "01a1149d-1e3e-70b0-958c-31c56f941ff9",
+    "deliverable": "核心设计修订及二维概念图",
+    "status": "ready_for_review"
+  },
+  "B": [],
+  "C": null,
+  "mother_scene_writer": null,
+  "model_tasks_dispatched": false,
+  "design_approval": null,
+  "new_module_suggestion": "B4外部核心，尚未派发",
+  "process_check": {
+    "scope": "中央外部dorsal_core，保留内部core与主炮区别",
+    "prior_feedback": "v09其他待审方向继续继承",
+    "delivery": "仅方案，不提升为模型或独立通过"
+  },
+  "next_handoff": "用户方案审阅"
+}

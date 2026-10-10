@@ -1,0 +1,13 @@
+{
+  "role": "A",
+  "status": "readonly_pose_validation_authorized",
+  "model_operations": false,
+  "model_budget": 0,
+  "P02_used": 2,
+  "reserved_not_authorized": 1,
+  "readonly_method_runs": 1,
+  "threshold_changed": false,
+  "saved_model_defect": "not_established",
+  "next_actor": "P",
+  "C_and_physical_acceptance": "pending"
+}

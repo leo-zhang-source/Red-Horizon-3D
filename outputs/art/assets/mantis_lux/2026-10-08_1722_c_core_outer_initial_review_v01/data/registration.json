@@ -1,0 +1,64 @@
+{
+  "task_id": "C32_INSPECT_CORE_OUTER_INITIAL",
+  "task": {
+    "operation": "inspect",
+    "role": "C",
+    "thread_id": "01a119ef-aef0-74e0-8cdd-26096f530faa",
+    "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+    "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+    "writes_model": false,
+    "write_scope": null,
+    "planning_assignment_id": "P13_CORE_OUTER_LOCAL_REPAIR",
+    "planning_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_0400_core_outer_repair_plan_v13/reports/TASK_CONTRACT.md",
+      "sha256": "04f48580fad6c2755bb141ce61b59a180d42450bf03e87326271cdcb6914c256"
+    },
+    "task_evidence": {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1722_c_core_outer_initial_review_v01/reports/SPEC.md",
+      "sha256": "eaec02991e0ab790f64e3c69dbd306463087df3543c1898c9267e5e979837579"
+    },
+    "inputs": [
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_1722_c_core_outer_initial_review_v01/scripts/extract_actual.py",
+        "sha256": "174641e13bfbb4025539ce1026a5de4d95e6d7631a1d3161560158ce7a0baa16"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_1722_c_core_outer_initial_review_v01/data/state.json",
+        "sha256": "dd00904151e83e8e84f32953cbbb391e1b293b4d7c77c69df58415f076779cf5"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/models/checkpoints/carrier05_context_technical_checkpoint.blend",
+        "sha256": "ddfff263629ee9fe39ca54d20e36f2cba6ef2679ed7bd4404ea68233d5ba3df4"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/workfiles/outer_local_initial.blend",
+        "sha256": "0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/data/fixed_handoff.json",
+        "sha256": "19485bca3f661f91708d46653ad6bce4cbc255e9e71d63be1a6e3e005ac517b0"
+      },
+      {
+        "path": "outputs/knowledge/blender_workflow/2026-10-08_0400_core_outer_repair_plan_v13/reports/TASK_CONTRACT.md",
+        "sha256": "04f48580fad6c2755bb141ce61b59a180d42450bf03e87326271cdcb6914c256"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_1722_c_core_outer_initial_review_v01/reports/SPEC.md",
+        "sha256": "eaec02991e0ab790f64e3c69dbd306463087df3543c1898c9267e5e979837579"
+      }
+    ],
+    "visual_acceptance": [
+      "C independent actual reopen and numeric checks remain separate from C viewed original-light comparison and A design decision"
+    ]
+  },
+  "argv": [
+    "/Applications/Blender.app/Contents/MacOS/Blender",
+    "-b",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "outputs/art/assets/mantis_lux/2026-10-08_1722_c_core_outer_initial_review_v01/scripts/extract_actual.py"
+  ],
+  "output": "outputs/art/assets/mantis_lux/2026-10-08_1722_c_core_outer_initial_review_v01/data/actual_scene.json",
+  "review_note": "Read-only B28/B32 actual reopen. Independently enumerates every evaluated mesh AABB in old/new scenes and all objects overlapping either target old/new bounds; exports dynamic near-neighbor geometry plus required carrier/backing interfaces. Fingerprints all1941 non-target actual objects, target nonmesh and presentation; C carrier 3640+3640 rays. No .blend save, mesh mutation or render."
+}

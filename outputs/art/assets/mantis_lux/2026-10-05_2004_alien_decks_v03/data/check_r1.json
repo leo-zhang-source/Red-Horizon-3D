@@ -1,0 +1,956 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "name": "322 original exterior flight core mechanism objects protected",
+      "passed": true,
+      "detail": {
+        "max_error": 0,
+        "bad": []
+      }
+    },
+    {
+      "name": "sampled route floors continuous on flat and stairs",
+      "passed": false,
+      "detail": {
+        "samples": 17139,
+        "failures": [
+          {
+            "route": "hub.main_stair_entry",
+            "at": [
+              -300.6000061035156,
+              -158.0,
+              -18.0
+            ],
+            "hit": "hub.stair.main.A.treads",
+            "hit_z": -17.799999237060547
+          },
+          {
+            "route": "hub.main_stair_entry",
+            "at": [
+              -301.0,
+              -158.0,
+              -18.0
+            ],
+            "hit": "hub.stair.main.A.treads",
+            "hit_z": -17.799999237060547
+          },
+          {
+            "route": "hub.main_stair_entry",
+            "at": [
+              -301.3999938964844,
+              -158.0,
+              -18.0
+            ],
+            "hit": "hub.stair.main.A.treads",
+            "hit_z": -17.799999237060547
+          },
+          {
+            "route": "hub.lower_to_stairs",
+            "at": [
+              -300.6000061035156,
+              -158.0,
+              -34.0
+            ],
+            "hit": "hub.stair.lower.A.treads",
+            "hit_z": -33.79999923706055
+          },
+          {
+            "route": "hub.lower_to_stairs",
+            "at": [
+              -301.0,
+              -158.0,
+              -34.0
+            ],
+            "hit": "hub.stair.lower.A.treads",
+            "hit_z": -33.79999923706055
+          },
+          {
+            "route": "hub.lower_to_stairs",
+            "at": [
+              -301.3999938964844,
+              -158.0,
+              -34.0
+            ],
+            "hit": "hub.stair.lower.A.treads",
+            "hit_z": -33.79999923706055
+          },
+          {
+            "route": "hub.stair.lower.B",
+            "at": [
+              -289.3999938964844,
+              -157.30435180664062,
+              -18.34782600402832
+            ],
+            "hit": "hub.main.stair_approach.-289",
+            "hit_z": -18.0
+          },
+          {
+            "route": "hub.stair.lower.B",
+            "at": [
+              -289.0,
+              -157.30435180664062,
+              -18.34782600402832
+            ],
+            "hit": "hub.main.stair_approach.-289",
+            "hit_z": -18.0
+          },
+          {
+            "route": "hub.stair.lower.B",
+            "at": [
+              -288.6000061035156,
+              -157.30435180664062,
+              -18.34782600402832
+            ],
+            "hit": "hub.main.stair_approach.-289",
+            "hit_z": -18.0
+          },
+          {
+            "route": "hub.stair.main.B",
+            "at": [
+              -289.3999938964844,
+              -157.30435180664062,
+              -2.3478260040283203
+            ],
+            "hit": "hub.upper.stair_approach.-289",
+            "hit_z": -2.0
+          },
+          {
+            "route": "hub.stair.main.B",
+            "at": [
+              -289.0,
+              -157.30435180664062,
+              -2.3478260040283203
+            ],
+            "hit": "hub.upper.stair_approach.-289",
+            "hit_z": -2.0
+          },
+          {
+            "route": "hub.stair.main.B",
+            "at": [
+              -288.6000061035156,
+              -157.30435180664062,
+              -2.3478260040283203
+            ],
+            "hit": "hub.upper.stair_approach.-289",
+            "hit_z": -2.0
+          },
+          {
+            "route": "core_access.descent",
+            "at": [
+              -79.5999984741211,
+              -51.30434799194336,
+              -2.3478260040283203
+            ],
+            "hit": "core_access.upper_gallery",
+            "hit_z": -2.0
+          },
+          {
+            "route": "core_access.descent",
+            "at": [
+              -79.5999984741211,
+              -49.21739196777344,
+              -3.3913044929504395
+            ],
+            "hit": "core_access.upper_gallery",
+            "hit_z": -3.0
+          },
+          {
+            "route": "core_access.descent",
+            "at": [
+              -80.0,
+              -51.30434799194336,
+              -2.3478260040283203
+            ],
+            "hit": "core_access.upper_gallery",
+            "hit_z": -2.0
+          },
+          {
+            "route": "core_access.descent",
+            "at": [
+              -80.0,
+              -49.21739196777344,
+              -3.3913044929504395
+            ],
+            "hit": "core_access.upper_gallery",
+            "hit_z": -3.0
+          },
+          {
+            "route": "core_access.descent",
+            "at": [
+              -80.4000015258789,
+              -51.30434799194336,
+              -2.3478260040283203
+            ],
+            "hit": "core_access.upper_gallery",
+            "hit_z": -2.0
+          },
+          {
+            "route": "core_access.descent",
+            "at": [
+              -80.4000015258789,
+              -49.21739196777344,
+              -3.3913044929504395
+            ],
+            "hit": "core_access.upper_gallery",
+            "hit_z": -3.0
+          },
+          {
+            "route": "core.lower_destination",
+            "at": [
+              -80.0,
+              -20.399999618530273,
+              -18.0
+            ],
+            "hit": "core_access.descent.nosing.78",
+            "hit_z": -17.77050018310547
+          },
+          {
+            "route": "core.lower_destination",
+            "at": [
+              -79.65217590332031,
+              -20.399999618530273,
+              -18.0
+            ],
+            "hit": "core_access.descent.nosing.78",
+            "hit_z": -17.77050018310547
+          },
+          {
+            "route": "core.lower_destination",
+            "at": [
+              -79.3043441772461,
+              -20.399999618530273,
+              -18.0
+            ],
+            "hit": "core_access.descent.nosing.78",
+            "hit_z": -17.77050018310547
+          },
+          {
+            "route": "core.lower_destination",
+            "at": [
+              -78.9565200805664,
+              -20.399999618530273,
+              -18.0
+            ],
+            "hit": "core_access.descent.nosing.78",
+            "hit_z": -17.77050018310547
+          },
+          {
+            "route": "core.lower_destination",
+            "at": [
+              -78.60869598388672,
+              -20.399999618530273,
+              -18.0
+            ],
+            "hit": "core_access.descent.nosing.78",
+            "hit_z": -17.77050018310547
+          },
+          {
+            "route": "core.lower_destination",
+            "at": [
+              -78.26087188720703,
+              -20.399999618530273,
+              -18.0
+            ],
+            "hit": "core_access.descent.nosing.78",
+            "hit_z": -17.77050018310547
+          },
+          {
+            "route": "core.lower_destination",
+            "at": [
+              -77.91304016113281,
+              -20.399999618530273,
+              -18.0
+            ],
+            "hit": "core_access.descent.nosing.78",
+            "hit_z": -17.77050018310547
+          },
+          {
+            "route": "core.lower_destination",
+            "at": [
+              -77.56521606445312,
+              -20.399999618530273,
+              -18.0
+            ],
+            "hit": "core_access.descent.nosing.78",
+            "hit_z": -17.77050018310547
+          },
+          {
+            "route": "core.lower_destination",
+            "at": [
+              -77.21739196777344,
+              -20.399999618530273,
+              -18.0
+            ],
+            "hit": "core_access.descent.nosing.78",
+            "hit_z": -17.77050018310547
+          }
+        ]
+      }
+    },
+    {
+      "name": "2.1m headroom above actual sampled ground",
+      "passed": false,
+      "detail": [
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -79.5999984741211,
+            -50.956520080566406,
+            -2.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -79.5999984741211,
+            -50.60869598388672,
+            -2.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -79.5999984741211,
+            -50.260868072509766,
+            -2.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -79.5999984741211,
+            -49.91304397583008,
+            -2.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -79.5999984741211,
+            -49.565216064453125,
+            -2.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -79.5999984741211,
+            -48.869564056396484,
+            -3.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -79.5999984741211,
+            -48.5217399597168,
+            -3.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -79.5999984741211,
+            -48.173912048339844,
+            -3.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -79.5999984741211,
+            -47.826087951660156,
+            -3.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -79.5999984741211,
+            -47.4782600402832,
+            -3.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -79.5999984741211,
+            -47.130435943603516,
+            -3.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -79.5999984741211,
+            -46.78260803222656,
+            -3.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -79.5999984741211,
+            -46.434783935546875,
+            -3.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -79.5999984741211,
+            -46.08695602416992,
+            -3.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.0,
+            -50.956520080566406,
+            -2.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.0,
+            -50.60869598388672,
+            -2.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.0,
+            -50.260868072509766,
+            -2.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.0,
+            -49.91304397583008,
+            -2.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.0,
+            -49.565216064453125,
+            -2.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.0,
+            -48.869564056396484,
+            -3.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.0,
+            -48.5217399597168,
+            -3.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.0,
+            -48.173912048339844,
+            -3.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.0,
+            -47.826087951660156,
+            -3.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.0,
+            -47.4782600402832,
+            -3.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.0,
+            -47.130435943603516,
+            -3.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.0,
+            -46.78260803222656,
+            -3.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.0,
+            -46.434783935546875,
+            -3.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.0,
+            -46.08695602416992,
+            -3.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.4000015258789,
+            -50.956520080566406,
+            -2.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.4000015258789,
+            -50.60869598388672,
+            -2.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.4000015258789,
+            -50.260868072509766,
+            -2.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.4000015258789,
+            -49.91304397583008,
+            -2.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.4000015258789,
+            -49.565216064453125,
+            -2.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.4000015258789,
+            -48.869564056396484,
+            -3.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.4000015258789,
+            -48.5217399597168,
+            -3.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.4000015258789,
+            -48.173912048339844,
+            -3.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.4000015258789,
+            -47.826087951660156,
+            -3.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.4000015258789,
+            -47.4782600402832,
+            -3.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.4000015258789,
+            -47.130435943603516,
+            -3.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.4000015258789,
+            -46.78260803222656,
+            -3.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "0.8m-wide body route sweeps clear",
+      "passed": false,
+      "detail": [
+        {
+          "route": "r07.E",
+          "object": "systems.power_branch.00",
+          "at": [
+            -449.0071716308594,
+            -280.3999938964844,
+            -33.20000076293945
+          ]
+        },
+        {
+          "route": "r07.E",
+          "object": "systems.power_branch.00",
+          "at": [
+            -449.0071716308594,
+            -280.3999938964844,
+            -31.899999618530273
+          ]
+        },
+        {
+          "route": "r07.E",
+          "object": "systems.power_branch.00",
+          "at": [
+            -448.8999938964844,
+            -280.0,
+            -33.20000076293945
+          ]
+        },
+        {
+          "route": "r07.E",
+          "object": "systems.power_branch.00",
+          "at": [
+            -448.8999938964844,
+            -280.0,
+            -31.899999618530273
+          ]
+        },
+        {
+          "route": "r07.E",
+          "object": "systems.power_branch.00",
+          "at": [
+            -449.0071716308594,
+            -279.6000061035156,
+            -33.20000076293945
+          ]
+        },
+        {
+          "route": "r07.E",
+          "object": "systems.power_branch.00",
+          "at": [
+            -449.0071716308594,
+            -279.6000061035156,
+            -31.899999618530273
+          ]
+        },
+        {
+          "route": "r07.N",
+          "object": "systems.power_branch.00",
+          "at": [
+            -449.6000061035156,
+            -279.0071716308594,
+            -33.20000076293945
+          ]
+        },
+        {
+          "route": "r07.N",
+          "object": "systems.power_branch.00",
+          "at": [
+            -449.6000061035156,
+            -279.0071716308594,
+            -31.899999618530273
+          ]
+        },
+        {
+          "route": "r07.N",
+          "object": "systems.power_branch.00",
+          "at": [
+            -450.0,
+            -278.8999938964844,
+            -33.20000076293945
+          ]
+        },
+        {
+          "route": "r07.N",
+          "object": "systems.power_branch.00",
+          "at": [
+            -450.0,
+            -278.8999938964844,
+            -31.899999618530273
+          ]
+        },
+        {
+          "route": "r07.N",
+          "object": "systems.power_branch.00",
+          "at": [
+            -450.3999938964844,
+            -279.0071716308594,
+            -33.20000076293945
+          ]
+        },
+        {
+          "route": "r07.N",
+          "object": "systems.power_branch.00",
+          "at": [
+            -450.3999938964844,
+            -279.0071716308594,
+            -31.899999618530273
+          ]
+        },
+        {
+          "route": "r08.S",
+          "object": "systems.coolant.-1.00",
+          "at": [
+            -450.3999938964844,
+            -142.51206970214844,
+            -33.20000076293945
+          ]
+        },
+        {
+          "route": "r08.S",
+          "object": "systems.coolant.-1.00",
+          "at": [
+            -450.3999938964844,
+            -142.51206970214844,
+            -31.899999618530273
+          ]
+        },
+        {
+          "route": "r08.S",
+          "object": "systems.coolant.-1.00",
+          "at": [
+            -450.0,
+            -142.35000610351562,
+            -33.20000076293945
+          ]
+        },
+        {
+          "route": "r08.S",
+          "object": "systems.coolant.-1.00",
+          "at": [
+            -450.0,
+            -142.35000610351562,
+            -31.899999618530273
+          ]
+        },
+        {
+          "route": "r08.S",
+          "object": "systems.coolant.-1.00",
+          "at": [
+            -449.6000061035156,
+            -142.51206970214844,
+            -33.20000076293945
+          ]
+        },
+        {
+          "route": "r08.S",
+          "object": "systems.coolant.-1.00",
+          "at": [
+            -449.6000061035156,
+            -142.51206970214844,
+            -31.899999618530273
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -79.5999984741211,
+            -50.400001525878906,
+            -2.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -79.5999984741211,
+            -47.79999923706055,
+            -2.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.0,
+            -50.400001525878906,
+            -2.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.0,
+            -47.79999923706055,
+            -1.999999761581421
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.4000015258789,
+            -50.400001525878906,
+            -2.0
+          ]
+        },
+        {
+          "route": "core_access.descent",
+          "object": "core_access.upper_gallery",
+          "at": [
+            -80.4000015258789,
+            -47.79999923706055,
+            -1.999999761581421
+          ]
+        },
+        {
+          "route": "core.lower_destination",
+          "object": "core_access.descent.post.-1.8",
+          "at": [
+            -76.95000457763672,
+            -20.0,
+            -17.200000762939453
+          ]
+        }
+      ]
+    },
+    {
+      "name": "six actual stair flights: 0.2m risers / 0.4m treads / >=6m width",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "three 16m-separated functional decks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "nine rooms retain distinct missions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "keel supports terminate at measured inner hull",
+      "passed": true,
+      "detail": {
+        "count": 23,
+        "bad": []
+      }
+    },
+    {
+      "name": "original fly-in and landing route preserved",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "40m inlet still permits three span envelopes",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "lift independent parked platform and closed remote gates",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "airlock has four independently sliding leaves",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coolant supply return and laser power trunk modeled",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous source and 555 runtime files unchanged",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "IDs unique and asset budget respected",
+      "passed": true,
+      "detail": {
+        "objects": 1806,
+        "triangles": 73619
+      }
+    },
+    {
+      "name": "no external texture dependencies",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "triangles": 73619
+}

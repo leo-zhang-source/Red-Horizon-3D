@@ -1,0 +1,20 @@
+{
+  "title": "A未派发主炮修模草稿撤回：先核只读姿态设置",
+  "status": "withdrawn_unissued_draft",
+  "version": "v22",
+  "source_runs": [
+    "2026-10-08_1928_c_mount_motion_actual_diagnosis_v01",
+    "2026-10-08_1821_main_mount_correction2_v38"
+  ],
+  "primary_outputs": [
+    "reports/WITHDRAWN.md",
+    "logs/01_verify_refs.log",
+    "data/state.json"
+  ],
+  "tags": [
+    "blender_workflow",
+    "mantis_lux",
+    "A_design_boundary",
+    "correction3"
+  ]
+}

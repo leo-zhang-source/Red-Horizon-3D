@@ -1,0 +1,21 @@
+{
+  "task_id": "B32_BUILD_CORE_OUTER_INITIAL",
+  "registration_sha256": "83aba12b44a65db42a3675550dfa4f57704d053152f4087ebca25efe34b73af5",
+  "scope_review": "accepted_for_bounded_execution",
+  "module_ids": [
+    "B14.core.base.05",
+    "B16.core.contact.outer.1"
+  ],
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32",
+  "findings": [
+    "Read full build_initial.py, read_utils.py, SPEC and registration; reviewed parameter schema, fixed vertex/face scope and numerical expectations.",
+    "Only base05 outer 72 polygons replaced by 32 boundary-only triangles; retain all 34 original boundary vertices/edges and all other original faces via explicit index mapping. Twenty removed unused interior vertices are inside authorized outer region.",
+    "Shoe changes only lower 0..99 Z; no XY/top changes or new topology. All 100 upper vertices, upper polygons and brace relationship require independent exact regression.",
+    "Recorded local surface height delta -0.567214543..+1.349860149 m changes the previously diagnosed outer faceting within fixed macro boundary; falls within A0345 outer-cap authorization, not a new design scope. Actual original-light appearance remains unaccepted.",
+    "Numerical normal target <=15 degrees/zero above20 is justified against R3; actual full bearing, closedness, intersections, target nonmesh and protected face attributes require saved-candidate reinspection. Scene snapshots are not sufficient proof by themselves.",
+    "One initial candidate only; zero automatic corrections. This registration does not authorize rerunning a failed model attempt, assembly, whole-core acceptance or current/game changes."
+  ],
+  "guard_preflight": "passed",
+  "registered_at": "2026-10-08T11:11:53.681967+00:00",
+  "model_execution": "by B only, not executed by P"
+}

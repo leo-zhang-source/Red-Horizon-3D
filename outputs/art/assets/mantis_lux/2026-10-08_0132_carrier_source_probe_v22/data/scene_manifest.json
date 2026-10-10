@@ -1,0 +1,35 @@
+{
+  "assignment": "P03_CARRIER_SOURCE_PROBE",
+  "kind": "read_only_geometry_evidence_not_model",
+  "candidate_sha256": "44cdea121e1513a8f996003796221b91357bc4a8217681fe622a25edf7307dfb",
+  "objects_protected": 1943,
+  "objects_changed": [],
+  "objects_created": [],
+  "source_records": [
+    {
+      "id": "B14.core.base.05",
+      "world_evaluated_geometry_sha256": "57587987ea0f7752174fa4306661b08407b70a1f090ab2f1cd3533837aa9e521",
+      "vertices": 210,
+      "triangles": 416,
+      "provenance": "data/source_geometry.json: polygon and evaluated loop-triangle IDs, world coordinates"
+    },
+    {
+      "id": "B16.core.contact.carrier.05",
+      "world_evaluated_geometry_sha256": "f6377a016337e45854ab3e3aea181e8744e9317dc5517958dd6d9b5405f82404",
+      "vertices": 412,
+      "triangles": 828,
+      "provenance": "data/source_geometry.json: polygon and evaluated loop-triangle IDs, world coordinates"
+    },
+    {
+      "id": "B16.core.band_backing.05",
+      "world_evaluated_geometry_sha256": "c8fd48fa3daae6ff9646419ad1d3426dc76e602153087309487829a6de8c6120",
+      "vertices": 72,
+      "triangles": 140,
+      "provenance": "data/source_geometry.json: polygon and evaluated loop-triangle IDs, world coordinates"
+    }
+  ],
+  "assembly_authorized": false,
+  "modeling_attempts": 0,
+  "original_probe_status": "source_feasible_false_retained",
+  "combined_author_conclusion": "Continuous unique source supported by full-area and identical-source precision diagnosis; footprint mismatch explicitly open; P/C review required"
+}

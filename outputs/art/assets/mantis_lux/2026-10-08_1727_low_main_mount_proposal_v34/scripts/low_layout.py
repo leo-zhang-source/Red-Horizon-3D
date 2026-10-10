@@ -1,0 +1,24 @@
+from pathlib import Path
+import json,math,sys
+sys.dont_write_bytecode=True
+ROOT=next(p for p in Path(__file__).resolve().parents if (p/'AGENTS.md').exists());RUN=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/'outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts'));import deck_math as M
+FULL=json.loads((ROOT/'outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json').read_text());cy=-789.;N=64
+foot=[[-54,-824],[54,-824],[66,-812],[66,-764],[54,-752],[-54,-752],[-66,-764],[-66,-812]]
+seat=M.analyze('low longitudinal original-deck footprint',foot)
+z0=M.height(0,-824)[0]+6;rise=M.slope+15.9/29
+planes={'plateau':[0,0,80.5],'aft_longitudinal':[0,rise,z0+824*rise],'right_chamfer':[-1.6,0,144.5],'left_chamfer':[1.6,0,144.5]}
+body_ids=json.loads((ROOT/'outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/proposed_parameters.json').read_text())['body_ids']
+body={n:{'vertices':[[x,y-8,z] for x,y,z in FULL['current'][n]['vertices']],'triangles':FULL['current'][n]['triangles']} for n in body_ids}
+poses=[]
+for yaw in [-25,-20,-15,-12.5,-10,-5,0,5,10,12.5,15,20,25]:
+ for pitch in [0,2.5,5,7.5,10,12.5,15,17.5,20]:
+  a=math.radians(-pitch);b=math.radians(yaw);pts=[]
+  for d in body.values():
+   for x,y,z in d['vertices']:
+    u,v=y+752,z-116;y=-752+u*math.cos(a)-v*math.sin(a);z=116+u*math.sin(a)+v*math.cos(a);u,v=x,y-cy;x=u*math.cos(b)-v*math.sin(b);y=cy+u*math.sin(b)+v*math.cos(b);pts.append([x,y,z])
+  poses.append({'yaw':yaw,'pitch':pitch,'bounds':[[min(p[k] for p in pts) for k in range(3)],[max(p[k] for p in pts) for k in range(3)]],'body_min_above_frame_top':min(p[2] for p in pts)-87.5})
+factor=N/2*math.sin(math.tau/N)
+P={'status':'one low mathematical proposal only, no model','body_ids':body_ids,'body_delta_from_B24':[0,-8,0],'shaft_delta_from_B24':[0,-16,-14],'roots':{'platform':[0,cy,M.height(0,cy)[0]+.008],'yaw':[0,cy,84.5],'pitch':[0,-752,116]},'world_yaw':[-25,25],'pitch':[0,20],'fixed_seat':{'id':'B14.laser.fitted_plinth','footprint':foot,'upper_planes':planes,'floor_upper_minimum':.5,'bottom_gap':.008,'top_rule':'max(actual highest source+.5,min(declared4planes))','load_domain':seat,'max_allowed_vertical_solid_thickness':22.142,'material':'B14.ceramic_violet','tail_ramp_angle_deg':math.degrees(math.atan(rise))},'foundation':{'id':'B14.laser.foundation','radii':[14,36],'z':[80.5,83],'material':'B14.ceramic_violet','bottom_contact':'only actual seat plateau intersection with annulus; other rear sector is genuine annular cantilever, no hidden support column'},'bearing':{'id':'B14.laser.bearing','cross_section_radius_z':[[14,83],[35,83],[35,84],[33,84],[33,84.5],[14,84.5]],'material':'B14.titanium'},'inlay':{'id':'B14.laser.bearing_inlay','radii':[33,35],'z':[84,84.5],'material':'B14.muted_bronze'},'yaw_frame':{'id':'B21.laser.support.yaw_bridge','ellipse':[64,32],'z':[84.5,87.5],'material':'B14.titanium'},'yokes':{'ids':['B14.laser.yoke.-1','B14.laser.yoke.1'],'x_intervals':[[-60,-48],[48,60]],'yz_profile':[[-799,87.5],[-779,87.5],[-734,107],[-732,126],[-748,137],[-764,134],[-780,106],[-803,100],[-803,94]],'material':'B14.titanium','contact_patches':[{'x':[-60,-48],'y':[-799,-779],'z':87.5,'area':240},{'x':[48,60],'y':[-799,-779],'z':87.5,'area':240}]},'interfaces':{'foundation_whole_annulus_area':factor*(36**2-14**2),'foundation_bearing':factor*(35**2-14**2),'bearing_top_titanium_gross_area':factor*(33**2-14**2),'bronze_top_gross_area':factor*(35**2-33**2),'bearing_inlay_floor':factor*(35**2-33**2),'bearing_top_total_gross_area':factor*(35**2-14**2),'radius_segments':64,'area_tolerance_fraction':.01,'foundation_partial_contact_fraction_min':.55},'pose_vertex_bounds':poses,'new_ids':[],'removed_existing_ids':[],'expected_object_count':1938,'non_target_count':1913,'selected_changes_not_necessities':['-8 bodyY','yaw center-789','pitch center-752/Z116','36foundation/35bearing radii','annular cantilever instead of filling entire support footprint'],'limits':['numeric parameter proposal, not realized topology or stress proof','foundation partial support must have quantified connected real solid load path and containment/contact checks','sampled poses are not continuous certificate']}
+(RUN/'data/proposed_parameters.json').write_text(json.dumps(P,indent=2));(RUN/'data/proposed_optical_coordinates.json').write_text(json.dumps(body,separators=(',',':')))
+print(json.dumps({'body_max_neutral':max(v[2] for d in body.values() for v in d['vertices']),'body_min_frame_gap_sampled':min(p['body_min_above_frame_top'] for p in poses),'source_foot_area':seat['area_m2'],'missing':seat['missing_area_m2'],'source_z_range':seat['source_z_range'],'tail_plane_angle':P['fixed_seat']['tail_ramp_angle_deg'],'ring_areas':P['interfaces']},indent=2))

@@ -1,0 +1,51 @@
+{
+  "kind": "static array lengths and file sizes only, no geometry evaluation",
+  "parts": [
+    {
+      "id": "B26.root.1",
+      "outline_ring_lengths": [
+        8
+      ],
+      "source_pieces": 51,
+      "source_polygon_coordinate_count": 236,
+      "feet": 4
+    },
+    {
+      "id": "B26.inner.1",
+      "outline_ring_lengths": [
+        10
+      ],
+      "source_pieces": 31,
+      "source_polygon_coordinate_count": 160,
+      "feet": 4
+    },
+    {
+      "id": "B26.inner.2",
+      "outline_ring_lengths": [
+        6
+      ],
+      "source_pieces": 3,
+      "source_polygon_coordinate_count": 16,
+      "feet": 2
+    },
+    {
+      "id": "B26.inner.3",
+      "outline_ring_lengths": [
+        4
+      ],
+      "source_pieces": 2,
+      "source_polygon_coordinate_count": 9,
+      "feet": 2
+    }
+  ],
+  "raw_triangle_count": 3863,
+  "raw_coordinate_count": 7745,
+  "bridge_faces": 1840,
+  "bridge_boundary_segments": {
+    "left": 8,
+    "right": 6,
+    "start": 2,
+    "end": 2
+  },
+  "all_input_file_bytes": 10812139
+}

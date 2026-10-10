@@ -1,0 +1,95 @@
+{
+  "unchanged_input_count": 28,
+  "unchanged_inputs": [
+    "godot_project/project.godot",
+    "godot_project/main.tscn",
+    "godot_project/player/player.gd",
+    "godot_project/player/quality.gd",
+    "godot_project/robot_arm/robot_arm.gd",
+    "godot_project/场景/机库开场3D/ground_player_3d.gd",
+    "godot_project/场景/机库开场3D/boarding_camera_3d.gd",
+    "godot_project/场景/机库开场3D/boarding_interaction_3d.gd",
+    "godot_project/场景/机库开场3D/preflight_3d.gd",
+    "godot_project/场景/机库开场3D/ground_player_3d.tscn",
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v06_gameplay.glb",
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay.glb",
+    "godot_project/场景/机库开场3D/data/stage2_layout_v11.json",
+    "godot_project/场景/机库开场3D/data/v06_reference.json",
+    "godot_project/场景/机库开场3D/data/stage2_layout.json",
+    "godot_project/场景/机库开场3D/data/v11_reference.json",
+    "godot_project/场景/机库开场3D/data/preflight_cable_v11.json",
+    "godot_project/场景/机库开场3D/data/launch/route.json",
+    "godot_project/场景/机库开场3D/data/launch/aircraft_body.scn",
+    "godot_project/场景/火星地表/mars_terrain_generator.gd",
+    "godot_project/场景/火星地表/mars_terrain.gdshader",
+    "godot_project/场景/火星地表/default_mars_terrain.tres",
+    "godot_project/场景/火星地表/mars_terrain_settings.gd",
+    "godot_project/场景/火星地表/README.md",
+    "godot_project/场景/火星地表/mars_rock_meshes.gd",
+    "godot_project/场景/火星地表/mars_terrain.tscn",
+    "godot_project/场景/火星地表/mars_terrain_streamer.gd",
+    "outputs/art/worlds/red_horizon_hangar/2026-09-09_1539_texture_tiling_fix_v11/models/Red_Horizon_ARES07_v11.blend"
+  ],
+  "new_or_modified_runtime_sha256": {
+    "godot_project/场景/机库开场3D/free_flight_3d.gd": "e714cc7930126302895c5d834900a57e207bf1e9b96e99da7577b7dbbefbfcbd",
+    "godot_project/场景/机库开场3D/flight_chase_3d.gd": "2b31bb6758c96fd9e0c47be418b26141041a09045b2ba64c6a5f29629f8f109b",
+    "godot_project/场景/机库开场3D/hangar_intro_3d.gd": "e18fbdb76f9a30f8eebebd0aa040fc035a613d1770e768386f935cc7114b9344",
+    "godot_project/场景/机库开场3D/launch_assist_3d.gd": "d93d69cc51c7c516b5e344cb5c819c90a630f71818ac672448ca4c0999480b03"
+  },
+  "checks": {
+    "flight_validation_current.json": 373,
+    "current/flight_input.json": 10,
+    "current/ground/ground.json": 32,
+    "current/preflight/preflight_validation_final.json": 66,
+    "current/interruptions/interruptions.json": 14,
+    "current/launch/launch_validation.json": 358,
+    "current/launch_input/launch_input.json": 12
+  },
+  "total_checks": 865,
+  "capture_runtime_files_match": [
+    "场景/机库开场3D/launch_assist_3d.gd",
+    "场景/机库开场3D/ground_player_3d.gd",
+    "场景/机库开场3D/boarding_camera_3d.gd",
+    "场景/机库开场3D/free_flight_3d.gd",
+    "场景/机库开场3D/boarding_interaction_3d.gd",
+    "场景/机库开场3D/flight_chase_3d.gd",
+    "场景/机库开场3D/hangar_intro_3d.gd",
+    "场景/机库开场3D/hangar_intro_3d.tscn",
+    "场景/机库开场3D/preflight_3d.gd",
+    "场景/机库开场3D/ground_player_3d.tscn",
+    "场景/机库开场3D/data/stage2_layout_v11.json",
+    "场景/机库开场3D/data/v06_reference.json",
+    "场景/机库开场3D/data/stage2_layout.json",
+    "场景/机库开场3D/data/v11_reference.json",
+    "场景/机库开场3D/data/preflight_cable_v11.json",
+    "场景/机库开场3D/data/launch/route.json",
+    "场景/机库开场3D/data/launch/aircraft_body.scn",
+    "场景/火星地表/mars_terrain_generator.gd",
+    "场景/火星地表/mars_terrain.gdshader",
+    "场景/火星地表/default_mars_terrain.tres",
+    "场景/火星地表/mars_terrain_settings.gd",
+    "场景/火星地表/mars_rock_meshes.gd",
+    "场景/火星地表/mars_terrain.tscn",
+    "场景/火星地表/mars_terrain_streamer.gd",
+    "场景/机库外观/exterior_metal.gdshader",
+    "场景/机库外观/hangar_exterior.gd",
+    "场景/机库外观/hangar_exterior.tscn"
+  ],
+  "video": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "width": 1280,
+        "height": 720,
+        "nb_frames": "792"
+      }
+    ],
+    "format": {
+      "duration": "26.400000"
+    }
+  },
+  "framing_samples": 17,
+  "external_scene_change": "Documented HangarExterior instance only; files frozen in concurrent_exterior_inputs.json",
+  "stage": "5; no combat, physical controller or real-time performance claim"
+}

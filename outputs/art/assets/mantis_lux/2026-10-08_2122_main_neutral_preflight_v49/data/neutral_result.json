@@ -1,0 +1,1199 @@
+{
+  "status": "neutral_surface_preflight_pass",
+  "coordinate_checks": [
+    {
+      "object": "B14.laser.trunnion.-1",
+      "file": "coordinate_0.json",
+      "passed": true,
+      "tested_vertices": 256,
+      "maximum_exact": "1/131072"
+    },
+    {
+      "object": "B14.laser.trunnion.1",
+      "file": "coordinate_1.json",
+      "passed": true,
+      "tested_vertices": 256,
+      "maximum_exact": "1/131072"
+    },
+    {
+      "object": "B14.laser.yoke_trim.-1",
+      "file": "coordinate_2.json",
+      "passed": true,
+      "tested_vertices": 256,
+      "maximum_exact": "0"
+    },
+    {
+      "object": "B14.laser.yoke_trim.1",
+      "file": "coordinate_3.json",
+      "passed": true,
+      "tested_vertices": 256,
+      "maximum_exact": "0"
+    }
+  ],
+  "mesh_checks": [
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.axle_cap.-1",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 256,
+      "triangle_count": 512,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 768,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 512,
+          "oriented_volume6": "954879273441872367/70368744177664",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 130816,
+      "visited_pairs": 130816,
+      "aabb_separated": 124428,
+      "narrow_pairs": 6388,
+      "disjoint": 3316,
+      "legal_shared_edge": 768,
+      "legal_shared_vertex": 2304,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.axle_cap.1",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 256,
+      "triangle_count": 512,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 768,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 512,
+          "oriented_volume6": "1909756629739333839/140737488355328",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 130816,
+      "visited_pairs": 130816,
+      "aabb_separated": 124428,
+      "narrow_pairs": 6388,
+      "disjoint": 3316,
+      "legal_shared_edge": 768,
+      "legal_shared_vertex": 2304,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.bearing",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 384,
+      "triangle_count": 768,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 1152,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 768,
+          "oriented_volume6": "1908193242456435/68719476736",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 294528,
+      "visited_pairs": 294528,
+      "aabb_separated": 287286,
+      "narrow_pairs": 7242,
+      "disjoint": 2634,
+      "legal_shared_edge": 1152,
+      "legal_shared_vertex": 3456,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.bearing_inlay",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 256,
+      "triangle_count": 512,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 768,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 512,
+          "oriented_volume6": "21985274894109/17179869184",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 130816,
+      "visited_pairs": 130816,
+      "aabb_separated": 126962,
+      "narrow_pairs": 3854,
+      "disjoint": 782,
+      "legal_shared_edge": 768,
+      "legal_shared_vertex": 2304,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.dorsal_cap",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 24,
+      "triangle_count": 44,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 66,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 44,
+          "oriented_volume6": "2531934491612279/8589934592",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 946,
+      "visited_pairs": 946,
+      "aabb_separated": 649,
+      "narrow_pairs": 297,
+      "disjoint": 51,
+      "legal_shared_edge": 66,
+      "legal_shared_vertex": 180,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.fitted_plinth",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 238,
+      "triangle_count": 472,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 708,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 472,
+          "oriented_volume6": "1118936675054439721719/2251799813685248",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 111156,
+      "visited_pairs": 111156,
+      "aabb_separated": 105637,
+      "narrow_pairs": 5519,
+      "disjoint": 2283,
+      "legal_shared_edge": 708,
+      "legal_shared_vertex": 2528,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.focus_bezel",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 32,
+      "triangle_count": 64,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 96,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 64,
+          "oriented_volume6": "153052019451495/2147483648",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 2016,
+      "visited_pairs": 2016,
+      "aabb_separated": 1512,
+      "narrow_pairs": 504,
+      "disjoint": 120,
+      "legal_shared_edge": 96,
+      "legal_shared_vertex": 288,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.focus_outer",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 32,
+      "triangle_count": 64,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 96,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 64,
+          "oriented_volume6": "7560769747455843/68719476736",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 2016,
+      "visited_pairs": 2016,
+      "aabb_separated": 1512,
+      "narrow_pairs": 504,
+      "disjoint": 120,
+      "legal_shared_edge": 96,
+      "legal_shared_vertex": 288,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.focus_red",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 32,
+      "triangle_count": 64,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 96,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 64,
+          "oriented_volume6": "606085987222683/34359738368",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 2016,
+      "visited_pairs": 2016,
+      "aabb_separated": 1512,
+      "narrow_pairs": 504,
+      "disjoint": 120,
+      "legal_shared_edge": 96,
+      "legal_shared_vertex": 288,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.foundation",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 256,
+      "triangle_count": 512,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 768,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 512,
+          "oriented_volume6": "3556442561639475/68719476736",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 130816,
+      "visited_pairs": 130816,
+      "aabb_separated": 125458,
+      "narrow_pairs": 5358,
+      "disjoint": 2286,
+      "legal_shared_edge": 768,
+      "legal_shared_vertex": 2304,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.inner_optic",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 32,
+      "triangle_count": 64,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 96,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 64,
+          "oriented_volume6": "220394916163881/68719476736",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 2016,
+      "visited_pairs": 2016,
+      "aabb_separated": 1512,
+      "narrow_pairs": 504,
+      "disjoint": 120,
+      "legal_shared_edge": 96,
+      "legal_shared_vertex": 288,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.muzzle_armor",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 32,
+      "triangle_count": 64,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 96,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 64,
+          "oriented_volume6": "2231498567564919/8589934592",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 2016,
+      "visited_pairs": 2016,
+      "aabb_separated": 1512,
+      "narrow_pairs": 504,
+      "disjoint": 120,
+      "legal_shared_edge": 96,
+      "legal_shared_vertex": 288,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.optical_hull",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 32,
+      "triangle_count": 60,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 90,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 60,
+          "oriented_volume6": "286509359861558441/68719476736",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 1770,
+      "visited_pairs": 1770,
+      "aabb_separated": 1372,
+      "narrow_pairs": 398,
+      "disjoint": 56,
+      "legal_shared_edge": 90,
+      "legal_shared_vertex": 252,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.rear_collar",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 32,
+      "triangle_count": 64,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 96,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 64,
+          "oriented_volume6": "3788037597733851/34359738368",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 2016,
+      "visited_pairs": 2016,
+      "aabb_separated": 1512,
+      "narrow_pairs": 504,
+      "disjoint": 120,
+      "legal_shared_edge": 96,
+      "legal_shared_vertex": 288,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.recessed_lens",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 16,
+      "triangle_count": 28,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 42,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 28,
+          "oriented_volume6": "92979104858505/4294967296",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 378,
+      "visited_pairs": 378,
+      "aabb_separated": 192,
+      "narrow_pairs": 186,
+      "disjoint": 36,
+      "legal_shared_edge": 42,
+      "legal_shared_vertex": 108,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.trunnion.-1",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 256,
+      "triangle_count": 512,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 768,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 512,
+          "oriented_volume6": "962179294618137489/17592186044416",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 130816,
+      "visited_pairs": 130816,
+      "aabb_separated": 124972,
+      "narrow_pairs": 5844,
+      "disjoint": 2772,
+      "legal_shared_edge": 768,
+      "legal_shared_vertex": 2304,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.trunnion.1",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 256,
+      "triangle_count": 512,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 768,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 512,
+          "oriented_volume6": "3848716949071039171/70368744177664",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 130816,
+      "visited_pairs": 130816,
+      "aabb_separated": 124970,
+      "narrow_pairs": 5846,
+      "disjoint": 2774,
+      "legal_shared_edge": 768,
+      "legal_shared_vertex": 2304,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.yoke.-1",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 18,
+      "triangle_count": 32,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 48,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 32,
+          "oriented_volume6": "132390",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 496,
+      "visited_pairs": 496,
+      "aabb_separated": 258,
+      "narrow_pairs": 238,
+      "disjoint": 60,
+      "legal_shared_edge": 48,
+      "legal_shared_vertex": 130,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.yoke.1",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 18,
+      "triangle_count": 32,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 48,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 32,
+          "oriented_volume6": "132390",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 496,
+      "visited_pairs": 496,
+      "aabb_separated": 258,
+      "narrow_pairs": 238,
+      "disjoint": 60,
+      "legal_shared_edge": 48,
+      "legal_shared_vertex": 130,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.yoke_trim.-1",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 256,
+      "triangle_count": 512,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 768,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 512,
+          "oriented_volume6": "22428799664235/2147483648",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 130816,
+      "visited_pairs": 130816,
+      "aabb_separated": 126144,
+      "narrow_pairs": 4672,
+      "disjoint": 1600,
+      "legal_shared_edge": 768,
+      "legal_shared_vertex": 2304,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.yoke_trim.1",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 256,
+      "triangle_count": 512,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 768,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 512,
+          "oriented_volume6": "22428799664235/2147483648",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 130816,
+      "visited_pairs": 130816,
+      "aabb_separated": 126144,
+      "narrow_pairs": 4672,
+      "disjoint": 1600,
+      "legal_shared_edge": 768,
+      "legal_shared_vertex": 2304,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B21.laser.support.yaw_bridge",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 128,
+      "triangle_count": 252,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 378,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 252,
+          "oriented_volume6": "62076096040005/536870912",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 31626,
+      "visited_pairs": 31626,
+      "aabb_separated": 28797,
+      "narrow_pairs": 2829,
+      "disjoint": 959,
+      "legal_shared_edge": 378,
+      "legal_shared_vertex": 1492,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    },
+    {
+      "dataset": "reference_original_world",
+      "object": "B14.laser.trunnion.-1",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 256,
+      "triangle_count": 512,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 768,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 512,
+          "oriented_volume6": "29363388041877/536870912",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 130816,
+      "visited_pairs": 130816,
+      "aabb_separated": 124840,
+      "narrow_pairs": 5976,
+      "disjoint": 2904,
+      "legal_shared_edge": 768,
+      "legal_shared_vertex": 2304,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    },
+    {
+      "dataset": "reference_original_world",
+      "object": "B14.laser.trunnion.1",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 256,
+      "triangle_count": 512,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 768,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 512,
+          "oriented_volume6": "3848716130118511945/70368744177664",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 130816,
+      "visited_pairs": 130816,
+      "aabb_separated": 124838,
+      "narrow_pairs": 5978,
+      "disjoint": 2906,
+      "legal_shared_edge": 768,
+      "legal_shared_vertex": 2304,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    },
+    {
+      "dataset": "reference_original_world",
+      "object": "B14.laser.yoke_trim.-1",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 256,
+      "triangle_count": 512,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 768,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 512,
+          "oriented_volume6": "22428799664235/2147483648",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 130816,
+      "visited_pairs": 130816,
+      "aabb_separated": 126144,
+      "narrow_pairs": 4672,
+      "disjoint": 1600,
+      "legal_shared_edge": 768,
+      "legal_shared_vertex": 2304,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    },
+    {
+      "dataset": "reference_original_world",
+      "object": "B14.laser.yoke_trim.1",
+      "status": "applicable_closed_oriented_components",
+      "vertex_count": 256,
+      "triangle_count": 512,
+      "gate": "complete",
+      "completed_gates": [
+        "schema",
+        "degenerate_duplicate",
+        "edge_incidence_orientation",
+        "vertex_links_components",
+        "complete_self_intersection"
+      ],
+      "degenerate_count": 0,
+      "duplicate_face_count": 0,
+      "exact_duplicate_coordinate_count": 0,
+      "edge_count": 768,
+      "boundary_edge_count": 0,
+      "nonmanifold_edge_count": 0,
+      "inconsistent_orientation_edge_count": 0,
+      "components": [
+        {
+          "first_triangle": 0,
+          "face_count": 512,
+          "oriented_volume6": "22428799664235/2147483648",
+          "orientation": "positive"
+        }
+      ],
+      "component_count": 1,
+      "unused_vertices": 0,
+      "possible_pairs": 130816,
+      "visited_pairs": 130816,
+      "aabb_separated": 126144,
+      "narrow_pairs": 4672,
+      "disjoint": 1600,
+      "legal_shared_edge": 768,
+      "legal_shared_vertex": 2304,
+      "limits": "Per-component bounded surface qualification only; mutual containment and material solid semantics not checked"
+    }
+  ],
+  "first_failure": null,
+  "unperformed": [],
+  "model_writes": 0,
+  "Blender_runs": 0,
+  "Mask_runs": 0,
+  "continuous_runs": 0,
+  "seconds": 12.22273162502097,
+  "global_cells_used": 70516,
+  "global_narrow_pairs": 84291,
+  "coordinate_references_expected": [
+    "B14.laser.trunnion.-1",
+    "B14.laser.trunnion.1",
+    "B14.laser.yoke_trim.-1",
+    "B14.laser.yoke_trim.1"
+  ],
+  "mesh_scope_expected": [
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.axle_cap.-1"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.axle_cap.1"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.bearing"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.bearing_inlay"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.dorsal_cap"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.fitted_plinth"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.focus_bezel"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.focus_outer"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.focus_red"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.foundation"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.inner_optic"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.muzzle_armor"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.optical_hull"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.rear_collar"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.recessed_lens"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.trunnion.-1"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.trunnion.1"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.yoke.-1"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.yoke.1"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.yoke_trim.-1"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.yoke_trim.1"
+    },
+    {
+      "dataset": "candidate",
+      "object": "B21.laser.support.yaw_bridge"
+    },
+    {
+      "dataset": "reference_original_world",
+      "object": "B14.laser.trunnion.-1"
+    },
+    {
+      "dataset": "reference_original_world",
+      "object": "B14.laser.trunnion.1"
+    },
+    {
+      "dataset": "reference_original_world",
+      "object": "B14.laser.yoke_trim.-1"
+    },
+    {
+      "dataset": "reference_original_world",
+      "object": "B14.laser.yoke_trim.1"
+    }
+  ],
+  "limits": "No Mask volume/copper complement/containment/continuous/open hull/entry or visual acceptance",
+  "geometry_seconds": 11.870484167011455,
+  "audit_seconds": 0.3515289999777451
+}

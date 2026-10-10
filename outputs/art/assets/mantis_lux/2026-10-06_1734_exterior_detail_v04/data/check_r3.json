@@ -1,0 +1,97 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "1706 protected non-target objects exact",
+      "passed": true,
+      "detail": {
+        "count": 1706,
+        "bad": []
+      }
+    },
+    {
+      "name": "original materials unchanged",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "hull dimensions 1800 x 2610",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "new parts stay within planar silhouette bounds",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scene budget",
+      "passed": true,
+      "detail": {
+        "objects": 2522,
+        "triangles": 202427
+      }
+    },
+    {
+      "name": "stable unique IDs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "flight route and three craft entrance envelope",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "new exterior parts do not obstruct sampled interior headroom",
+      "passed": true,
+      "detail": {
+        "samples": 1983,
+        "bad": []
+      }
+    },
+    {
+      "name": "fitted plate vertices and shell attachments",
+      "passed": true,
+      "detail": {
+        "samples": 10198,
+        "bad": []
+      }
+    },
+    {
+      "name": "armor replacement sufficient coverage",
+      "passed": true,
+      "detail": {
+        "panels": 111
+      }
+    },
+    {
+      "name": "laser and turret detail follows original motion pivots",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "saved exterior viewport clipping and hidden helpers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no missing external image dependencies",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "runtime untouched during asset work",
+      "passed": true,
+      "detail": {
+        "files": 728,
+        "changed": []
+      }
+    },
+    {
+      "name": "source checkpoint hash unchanged",
+      "passed": true,
+      "detail": null
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+ "created": "2026-09-13T22:52:50.067349",
+ "f5_main_scene": "res://场景/机库开场3D/hangar_intro_3d.tscn",
+ "inputs": [
+  {
+   "path": "AGENTS.md",
+   "sha256": "c9f6e491e34f3f57349d4f1539005a36f69dab142c8fcd317609dd7cad48b3c6"
+  },
+  {
+   "path": "docs/STAGE6_COMBAT_PLAN.md",
+   "sha256": "02190d4cc03078407c4c6dc0ea324c44d9860e37fb015c735e226f0691e7569d"
+  },
+  {
+   "path": "outputs/knowledge/game_design/2026-09-13_2243_stage6_plan_v04/reports/plan.md",
+   "sha256": "455ccfa098239b1f09a835412cae11de2e7311ca685276ab4b0ed92cf360c244"
+  },
+  {
+   "path": "godot_project/project.godot",
+   "sha256": "e4fa59170cfc386ebba274a846bc614a2f17c416c847e2b4b47c3933c97262e5"
+  },
+  {
+   "path": "godot_project/main.tscn",
+   "sha256": "f8fe2fdab7cf75800fd5c4e34faf379b1adb52a8dc1eeda17e43415c125b4fe0"
+  },
+  {
+   "path": "godot_project/player/player.gd",
+   "sha256": "76ca2bacc44c30fe92c491cbfac71eded55af7a74d302b380ffa975b8e0583af"
+  },
+  {
+   "path": "godot_project/player/quality.gd",
+   "sha256": "a23ea5c096726ab7d833dfa2af97e7813dce863bbb3f96ce331956bc4af0c89a"
+  },
+  {
+   "path": "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay.glb",
+   "sha256": "f87e119bdf6ce2b86a670bab7c1f0f45893245a01c487d3a982ffaf75b9bb7f2"
+  },
+  {
+   "path": "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay.glb.import",
+   "sha256": "63d218984f98d213d3cb8a07b46ba4857fe8c6b393d39ce678f77ccf44ce4f7e"
+  },
+  {
+   "path": "godot_project/场景/机库开场3D/data/launch/route.json",
+   "sha256": "8e61936782831465fa2fdd1e1d262fc436e7eb64e3c5e7b8726055b5435c8a92"
+  },
+  {
+   "path": "godot_project/场景/机库开场3D/data/launch/aircraft_body.scn",
+   "sha256": "382f3876d3e711c4687e5e0345142c69bf929aa09e3abf6a44c9ef96d131e6b7"
+  },
+  {
+   "path": "godot_project/场景/机库开场3D/boarding_camera_3d.gd",
+   "sha256": "f7b8b91b1d52992a6ae8d36f1aad398c144ba2301a64bf34442a5210dac1e1c7"
+  },
+  {
+   "path": "godot_project/场景/机库开场3D/boarding_interaction_3d.gd",
+   "sha256": "08764a8e903f36c62a31c74ef314baad878a38ebd11a6f4fea9488161ec8c18f"
+  },
+  {
+   "path": "godot_project/场景/机库开场3D/flight_chase_3d.gd",
+   "sha256": "2b31bb6758c96fd9e0c47be418b26141041a09045b2ba64c6a5f29629f8f109b"
+  },
+  {
+   "path": "godot_project/场景/机库开场3D/free_flight_3d.gd",
+   "sha256": "154de18f01f7247793274395ac620d8e3d5a1713066959c612fb5c64ebe5085a"
+  },
+  {
+   "path": "godot_project/场景/机库开场3D/ground_player_3d.gd",
+   "sha256": "df2bda37c85b6fd5b95a6fcc1f773d44b91baa1b6fced9dd6178b1262621edb1"
+  },
+  {
+   "path": "godot_project/场景/机库开场3D/hangar_intro_3d.gd",
+   "sha256": "e18fbdb76f9a30f8eebebd0aa040fc035a613d1770e768386f935cc7114b9344"
+  },
+  {
+   "path": "godot_project/场景/机库开场3D/launch_assist_3d.gd",
+   "sha256": "d93d69cc51c7c516b5e344cb5c819c90a630f71818ac672448ca4c0999480b03"
+  },
+  {
+   "path": "godot_project/场景/机库开场3D/preflight_3d.gd",
+   "sha256": "dab6dfdaef4874c32330ad9380b5f272bae89e0482fe6a472613cd70b4160336"
+  },
+  {
+   "path": "godot_project/场景/机库开场3D/ground_player_3d.tscn",
+   "sha256": "e803db4443e72cab6ef3a69f2d3454707b7a16285bc50cd693271446f5fee7d3"
+  },
+  {
+   "path": "godot_project/场景/机库开场3D/hangar_intro_3d.tscn",
+   "sha256": "0a034f8350411e9cf9b7a9d34807bbde45bcd40ae4c6704f4b773dbdb3b7807e"
+  }
+ ]
+}

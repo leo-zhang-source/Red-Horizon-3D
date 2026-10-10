@@ -1,0 +1,70 @@
+{
+  "checks": {
+    "same_frozen_failed_node": true,
+    "same_failed_field_spread": true,
+    "stop_and_budget_trace_flags": true,
+    "root_boundary_membership": true,
+    "two_actual_incident_cells": true,
+    "root.cell.0020 geometry": true,
+    "root.cell.0020 selected_by_nearest": true,
+    "root.cell.0020 domain_and_height": true,
+    "root.cell.0020 area_outside": true,
+    "root.cell.0021 geometry": true,
+    "root.cell.0021 selected_by_nearest": true,
+    "root.cell.0021 domain_and_height": true,
+    "root.cell.0021 area_outside": true,
+    "cell0020_long_extrapolation": true,
+    "cell0021_approaches_approved_edge": true,
+    "actual_short_shared_edge": true,
+    "represented_edge_metrics_recomputed": false,
+    "four_none_provenance_preserved": true,
+    "B27_bridge_distant": true
+  },
+  "passed": false,
+  "cell_recomputation": {
+    "root.cell.0020": {
+      "selected_source": 48,
+      "area_m2": 0.0006654709577560425,
+      "representative_distance_from_approved_domain_m": 9.911427707163005e-06,
+      "node_distance_from_approved_domain_m": 2.2238036829686716,
+      "cell_area_outside_chosen_domain_m2": 0.0005870430970276175,
+      "fraction_outside_chosen_domain": 0.8821468317822877,
+      "cell_area_outside_approved_root_m2": 0.0004926398068079152,
+      "cell_area_outside_snapped_root_m2": 0.00010605181412617706,
+      "raw_triangle_representative_covers": true,
+      "raw_triangle_node_covers": false,
+      "field_at_node_m": 141.39123622306855
+    },
+    "root.cell.0021": {
+      "selected_source": 49,
+      "area_m2": 0.0011583659797906876,
+      "representative_distance_from_approved_domain_m": 1.3674553637940443e-05,
+      "node_distance_from_approved_domain_m": 5.027996148835903e-05,
+      "cell_area_outside_chosen_domain_m2": 0.0007759644641325281,
+      "fraction_outside_chosen_domain": 0.669878499256981,
+      "cell_area_outside_approved_root_m2": 0.0007759644643172692,
+      "cell_area_outside_snapped_root_m2": 0.0003935821824825325,
+      "raw_triangle_representative_covers": true,
+      "raw_triangle_node_covers": true,
+      "field_at_node_m": 141.3154962806929
+    }
+  },
+  "shared_edge_m": 8.631674575031098e-05,
+  "edge_candidate_rechecks": 3,
+  "edge_candidate_mismatches": [
+    [
+      "root.cell.0020",
+      47,
+      "edge_length_not_within_1_5_grid_buffer",
+      3.9908743389413113,
+      3.9908164241540027
+    ]
+  ],
+  "unrepresented_line_indices": [
+    6,
+    31,
+    37,
+    46
+  ],
+  "limits": "Final network geometry is not serialized in the trace, so C independently recomputes cell boundaries and recorded represented pre_union candidate metrics, not the reported whole-network overlap or unique ancestor chain. Only this failed event is captured; no replacement method or model was run."
+}

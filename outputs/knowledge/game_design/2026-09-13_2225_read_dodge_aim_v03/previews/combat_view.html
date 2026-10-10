@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Red Horizon 3D · 看弹与瞄准示意</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101820;color:#e8eff4;font:16px/1.65 system-ui,-apple-system,sans-serif}main{max-width:1120px;margin:auto;padding:28px}h1{font-size:28px;margin:8px 0}p{color:#b4c7d1}small{color:#a1b7c4}input{accent-color:#71deed}label{display:inline-block;padding:8px 16px;margin:12px 8px 14px 0;background:#263541;border-radius:8px;cursor:pointer}input:focus-visible+label{outline:3px solid white}svg{width:100%;height:auto;background:#172b37;border-radius:14px;border:1px solid #3e5360}svg text{font-family:system-ui,sans-serif;fill:#edf5f7;font-size:17px}.hint{fill:#b9ced6;font-size:14px}.tag{fill:#12212c;stroke:#668391}.read,.move,.aim,.panel{display:none}#read:checked~svg .read,#move:checked~svg .move,#aim:checked~svg .aim{display:inline}#read:checked~.read-panel,#move:checked~.move-panel,#aim:checked~.aim-panel{display:block}.panel{padding:18px 22px;margin-top:14px;border:1px solid #48616d;border-radius:12px;background:#182630}a{color:#8bdced}.footer{font-size:13px}
+</style>
+<main><small>RED HORIZON 3D / 战斗设计 v03</small><h1>左手躲弹，右手瞄准，画面保持朝前</h1><p>切换标注，查看同一画面中的三项任务。此图为概念布局，非游戏截图；位置、比例与弹路未按实际物理模拟。</p>
+<input type="radio" id="read" name="mode" checked><label for="read">① 看清危险</label><input type="radio" id="move" name="mode"><label for="move">② 移动躲避</label><input type="radio" id="aim" name="mode"><label for="aim">③ 独立瞄准</label>
+<svg viewBox="0 0 1040 580" role="img" aria-label="玩家飞机位于下方，敌机在前方；敌弹留有左上缺口，瞄准准星独立指向右上敌机">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#11212d"/><stop offset="1" stop-color="#48565b"/></linearGradient><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3Z" fill="#8be4ec"/></marker></defs>
+<rect x="1" y="1" width="1038" height="578" rx="14" fill="url(#sky)"/>
+<path d="M0 345L110 308 175 330 300 265 375 308 450 283 570 322 735 270 835 317 925 297 1040 327V580H0Z" fill="#655049" opacity=".6"/>
+<path d="M0 460L220 410 350 429 500 370 690 427 840 398 1040 449V580H0Z" fill="#8c6750" opacity=".3"/>
+<path d="M155 130H885V520H155Z" fill="none" stroke="#97b7c1" stroke-dasharray="5 12" opacity=".2"/>
+<text x="28" y="35" class="hint">稳定朝前的后上方视角</text><text x="722" y="35" class="hint">敌人留在前方，不环绕</text>
+<g transform="translate(635 165)"><path d="M0 -26L15 -4 53 15 45 25 10 17 0 27 -10 17 -45 25 -53 15 -15 -4Z" fill="#a9b2ba" stroke="#e7d4c2" stroke-width="2"/><path d="M-62 -35H-46M-62 -35V-18M62 -35H46M62 -35V-18M-62 36H-46M-62 36V18M62 36H46M62 36V18" stroke="#8be4ec" fill="none" stroke-width="2"/></g>
+<g fill="#f5bc67" stroke="#fff2c9" stroke-width="1.5"><circle cx="406" cy="244" r="4"/><circle cx="444" cy="244" r="4"/><circle cx="482" cy="244" r="4"/><circle cx="520" cy="244" r="4"/><circle cx="558" cy="244" r="4"/><circle cx="596" cy="244" r="4"/><circle cx="634" cy="244" r="4"/>
+<circle cx="335" cy="311" r="7"/><circle cx="515" cy="311" r="7"/><circle cx="570" cy="311" r="7"/><circle cx="625" cy="311" r="7"/><circle cx="680" cy="311" r="7"/>
+<circle cx="265" cy="389" r="10"/><circle cx="522" cy="394" r="10"/><circle cx="590" cy="390" r="10"/><circle cx="662" cy="389" r="10"/><circle cx="734" cy="389" r="10"/></g>
+<g stroke="#ffc477" stroke-width="3" opacity=".55"><path d="M521 372L522 384M587 367L590 380M659 367L662 379"/></g>
+<g transform="translate(520 468)"><path d="M0 -45L17 -8 96 28 75 41 21 20 13 43 -13 43 -21 20 -75 41 -96 28 -17 -8Z" fill="#7199ac" fill-opacity=".75" stroke="#b2d9ea" stroke-width="2"/><path d="M-11 42L-8 61M11 42L8 61" stroke="#9cdbea" stroke-width="5"/><circle r="7" fill="#fff" stroke="#1d3f57" stroke-width="3"/></g>
+<g transform="translate(650 160)" stroke="#9bedf2" stroke-width="2" fill="none"><circle r="14"/><path d="M-25 0H-8M25 0H8M0 -25V-8M0 25V8"/></g>
+<g stroke="#8bd2dd" stroke-width="2" opacity=".5"><path d="M550 426L558 407M574 366L583 344M598 302L608 277M619 242L628 216"/></g>
+<text x="27" y="552" class="hint">十字：瞄准方向　·　机身白点：受击核心　·　方括号：选中敌机</text>
+<g class="read"><rect class="tag" x="46" y="171" width="292" height="66" rx="8"/><text x="63" y="198">远处看整片图案与缺口</text><text class="hint" x="63" y="221">核心清楚，泛光不要连成一团</text><path d="M338 212L400 244" stroke="#a8c7d0" fill="none"/>
+<circle cx="522" cy="394" r="18" stroke="#ffe0a3" stroke-width="3" fill="none"/><rect class="tag" x="734" y="428" width="278" height="67" rx="8"/><text x="749" y="456">近处突出少量迫近威胁</text><text class="hint" x="749" y="478">真实三维接近关系决定提示</text><path d="M734 438L541 398" stroke="#a8c7d0"/>
+<text x="721" y="100" class="hint">未威胁到机体的弹仍可见</text></g>
+<g class="move"><path d="M494 446Q447 403 415 329" stroke="#8be4ec" stroke-width="5" fill="none" marker-end="url(#arrow)"/><ellipse cx="418" cy="311" rx="56" ry="27" stroke="#8be4ec" stroke-dasharray="6 5" fill="none"/><rect class="tag" x="40" y="163" width="323" height="88" rx="8"/><text x="58" y="194">普通移动：把核心带进缺口</text><text class="hint" x="58" y="218">左手向左上移，准星仍留在敌机上</text><text class="hint" x="58" y="240">这里是路线示意，不是自动导航</text><rect class="tag" x="692" y="449" width="310" height="54" rx="8"/><text x="708" y="480">冲刺用于来不及走位的短时避险</text></g>
+<g class="aim"><rect class="tag" x="54" y="98" width="320" height="82" rx="8"/><text x="71" y="128">鼠标控制前方准星</text><text class="hint" x="71" y="152">机炮小角度朝准星收敛，镜头不旋转</text><path d="M374 141L624 160" stroke="#a8c7d0"/><rect class="tag" x="707" y="218" width="292" height="83" rx="8"/><text x="724" y="248">方括号只表示当前目标</text><text class="hint" x="724" y="272">锁定不代表必中；遮挡与射程仍有效</text><path d="M753 217L697 199" stroke="#a8c7d0"/><rect class="tag" x="45" y="422" width="312" height="66" rx="8"/><text x="63" y="450">白点是挨打的位置，不是准星</text><text class="hint" x="63" y="473">左右躲弹时仍可持续向右上方开火</text><path d="M357 455L506 468" stroke="#a8c7d0"/></g>
+</svg>
+<section class="panel read-panel"><strong>看弹：先读图案，再判断迫近危险。</strong><br>清晰弹体、短拖尾和稳定镜头提供基础线索。辅助提示只突出少量迫近威胁；在屏幕上与机身重叠的远弹不一定即将命中。机身若挡住近弹，测试局部淡出。</section>
+<section class="panel move-panel"><strong>躲弹：位置变化不强制改变瞄准方向。</strong><br>上下左右移动是主要解法，有限前后移动调整迎弹时机。冲刺给短暂脱险机会，不能代替所有走位；到达战斗边缘时也必须留有可达的逃生路线。</section>
+<section class="panel aim-panel"><strong>攻击：先做好快速主炮和轻度瞄准辅助。</strong><br>武器射界有限。机炮从真实枪口出弹，建筑能挡住炮弹；慢速弹攻击横移敌机时，再考虑给当前目标显示提前量提示。锁定副武器后续再加。</section>
+<p class="footer">所有具体布局、比例和动作均为待试玩建议。<a href="../reports/design_advice.md">完整设计说明</a></p></main></html>

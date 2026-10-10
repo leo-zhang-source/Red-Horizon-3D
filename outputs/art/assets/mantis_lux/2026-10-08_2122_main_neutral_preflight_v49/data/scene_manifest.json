@@ -1,0 +1,530 @@
+{
+  "actual_path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/actual_geometry_r3.json",
+  "reference_path": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+  "license_path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/internal_joint_scope.json",
+  "map_path": "outputs/art/assets/mantis_lux/2026-10-08_2055_main_evidence_audit_v47/data/G0_reference_map.json",
+  "owned_ids": [
+    "B14.laser.axle_cap.-1",
+    "B14.laser.axle_cap.1",
+    "B14.laser.bearing",
+    "B14.laser.bearing_inlay",
+    "B14.laser.dorsal_cap",
+    "B14.laser.fitted_plinth",
+    "B14.laser.focus_bezel",
+    "B14.laser.focus_outer",
+    "B14.laser.focus_red",
+    "B14.laser.foundation",
+    "B14.laser.inner_optic",
+    "B14.laser.muzzle_armor",
+    "B14.laser.optical_hull",
+    "B14.laser.rear_collar",
+    "B14.laser.recessed_lens",
+    "B14.laser.trunnion.-1",
+    "B14.laser.trunnion.1",
+    "B14.laser.yoke.-1",
+    "B14.laser.yoke.1",
+    "B14.laser.yoke_trim.-1",
+    "B14.laser.yoke_trim.1",
+    "B21.laser.support.yaw_bridge"
+  ],
+  "reference_ids": [
+    "B14.laser.trunnion.-1",
+    "B14.laser.trunnion.1",
+    "B14.laser.yoke_trim.-1",
+    "B14.laser.yoke_trim.1"
+  ],
+  "translation": [
+    0,
+    -16,
+    -14
+  ],
+  "input_triangle_count": 8216,
+  "counts": [
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.axle_cap.-1",
+      "vertices": 256,
+      "triangles": 512
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.axle_cap.1",
+      "vertices": 256,
+      "triangles": 512
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.bearing",
+      "vertices": 384,
+      "triangles": 768
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.bearing_inlay",
+      "vertices": 256,
+      "triangles": 512
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.dorsal_cap",
+      "vertices": 24,
+      "triangles": 44
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.fitted_plinth",
+      "vertices": 238,
+      "triangles": 472
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.focus_bezel",
+      "vertices": 32,
+      "triangles": 64
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.focus_outer",
+      "vertices": 32,
+      "triangles": 64
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.focus_red",
+      "vertices": 32,
+      "triangles": 64
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.foundation",
+      "vertices": 256,
+      "triangles": 512
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.inner_optic",
+      "vertices": 32,
+      "triangles": 64
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.muzzle_armor",
+      "vertices": 32,
+      "triangles": 64
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.optical_hull",
+      "vertices": 32,
+      "triangles": 60
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.rear_collar",
+      "vertices": 32,
+      "triangles": 64
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.recessed_lens",
+      "vertices": 16,
+      "triangles": 28
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.trunnion.-1",
+      "vertices": 256,
+      "triangles": 512
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.trunnion.1",
+      "vertices": 256,
+      "triangles": 512
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.yoke.-1",
+      "vertices": 18,
+      "triangles": 32
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.yoke.1",
+      "vertices": 18,
+      "triangles": 32
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.yoke_trim.-1",
+      "vertices": 256,
+      "triangles": 512
+    },
+    {
+      "dataset": "candidate",
+      "object": "B14.laser.yoke_trim.1",
+      "vertices": 256,
+      "triangles": 512
+    },
+    {
+      "dataset": "candidate",
+      "object": "B21.laser.support.yaw_bridge",
+      "vertices": 128,
+      "triangles": 252
+    },
+    {
+      "dataset": "reference_original_world",
+      "object": "B14.laser.trunnion.-1",
+      "vertices": 256,
+      "triangles": 512
+    },
+    {
+      "dataset": "reference_original_world",
+      "object": "B14.laser.trunnion.1",
+      "vertices": 256,
+      "triangles": 512
+    },
+    {
+      "dataset": "reference_original_world",
+      "object": "B14.laser.yoke_trim.-1",
+      "vertices": 256,
+      "triangles": 512
+    },
+    {
+      "dataset": "reference_original_world",
+      "object": "B14.laser.yoke_trim.1",
+      "vertices": 256,
+      "triangles": 512
+    }
+  ],
+  "ordered_license_copy": [
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.optical_hull"
+      ],
+      "signed_x_interval": [
+        33,
+        45
+      ],
+      "side": -1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.trunnion.-1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.rear_collar"
+      ],
+      "signed_x_interval": [
+        33,
+        41
+      ],
+      "side": -1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.trunnion.-1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.yoke.-1"
+      ],
+      "signed_x_interval": [
+        48,
+        60
+      ],
+      "side": -1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.trunnion.-1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.-1",
+        "B14.laser.axle_cap.-1"
+      ],
+      "signed_x_interval": [
+        62.2,
+        64
+      ],
+      "side": -1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.trunnion.-1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.-1",
+        "B14.laser.yoke_trim.-1"
+      ],
+      "signed_x_interval": [
+        59.5,
+        60
+      ],
+      "side": -1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 18
+      },
+      "region_type": "actual trim solid intersected with the yoke and finite X slab",
+      "surface_rule": "contact/embedded surface only in declared slab and actual trim boundary",
+      "volume_rule": "only intersection in declared slab, not the whole yoke or trim",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.yoke_trim.-1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.optical_hull"
+      ],
+      "signed_x_interval": [
+        33,
+        45
+      ],
+      "side": 1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.trunnion.1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.rear_collar"
+      ],
+      "signed_x_interval": [
+        33,
+        41
+      ],
+      "side": 1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.trunnion.1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.yoke.1"
+      ],
+      "signed_x_interval": [
+        48,
+        60
+      ],
+      "side": 1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.trunnion.1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.trunnion.1",
+        "B14.laser.axle_cap.1"
+      ],
+      "signed_x_interval": [
+        62.2,
+        64
+      ],
+      "side": 1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 10
+      },
+      "region_type": "bounded connector cylinder intersected with both actual closed solids",
+      "surface_rule": "only intersection surfaces inside this region; no whole-part exemption",
+      "volume_rule": "only positive intersection volume inside this region may remain",
+      "frame": "shared yaw frame; circular outer bound invariant under all pitch 0..20",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.trunnion.1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    },
+    {
+      "pair": [
+        "B14.laser.yoke.1",
+        "B14.laser.yoke_trim.1"
+      ],
+      "signed_x_interval": [
+        59.5,
+        60
+      ],
+      "side": 1,
+      "radial_region": {
+        "center_yz": [
+          -752,
+          116
+        ],
+        "outer_radius": 18
+      },
+      "region_type": "actual trim solid intersected with the yoke and finite X slab",
+      "surface_rule": "contact/embedded surface only in declared slab and actual trim boundary",
+      "volume_rule": "only intersection in declared slab, not the whole yoke or trim",
+      "raw_reference": {
+        "mesh_file": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+        "object": "B14.laser.yoke_trim.1",
+        "translation": [
+          0,
+          -16,
+          -14
+        ]
+      },
+      "precision": "Actual frozen vertex representation deviation <=0.0001m separately; no shape allowance. Exact reference-solid mask takes precedence over nominal cylinder.",
+      "exact_region": "Intersection of both actual solids, the declared signed-X slab, and the frozen translated shaft solid (or trim solid for trim/yoke), transformed by the actual shared yaw and applicable pitch. Boundary faces and the enclosed volume only inside this same finite mask."
+    }
+  ]
+}

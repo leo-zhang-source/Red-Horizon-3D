@@ -1,0 +1,16 @@
+{
+  "role": "P",
+  "stage": "read_only_source_prerequisite",
+  "status": "B_readonly_complete_C_review_pending",
+  "planning_assignment_id": "P03_CARRIER_SOURCE_PROBE",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_0132_carrier_method_plan_v03/reports/TASK_CONTRACT.md",
+    "sha256": "364d77f4df74d23bde052635d97eb3606bd4a72c001da24eea7598c9d621af7a"
+  },
+  "modeling_authorized": false,
+  "next_action": "C source evidence and unreleased draft review",
+  "B_packet": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0132_carrier_source_probe_v22/data/fixed_handoff.json",
+    "sha256": "926181d3fb6ae2c8b3ec3d76e5a24f49154e7c4b9ab018fc9575305cacc5bf7e"
+  }
+}

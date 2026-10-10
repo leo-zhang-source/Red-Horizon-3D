@@ -1,0 +1,160 @@
+{
+  "checks": {
+    "foundation_real_annulus_area": true,
+    "foundation_front_plateau_only_contact": true,
+    "foundation_rear_sector_true_cantilever": true,
+    "B34_connected_fixed_stack_separate_from_plinth_limit": true,
+    "unconnected_column_includes_air_gap": true,
+    "gross_vs_actual_frame_contact_separate": true,
+    "all_13_yaw_actual_intersections": true,
+    "copper_titanium_complementary_region": true
+  },
+  "passed": true,
+  "foundation": {
+    "whole_annulus_area_m2": 3450.203339600536,
+    "plateau_contact_area_m2": 2056.8401343515975,
+    "plateau_contact_fraction": 0.5961504096711407,
+    "annulus_under_seat_footprint_m2": 3439.412276347022,
+    "area_not_in_plateau_contact_m2": 1393.3632052489384,
+    "connected_fixed_stack_vertical_max_m": 23.62379276045118,
+    "projected_column_including_air_gap_m": 36.24274257438441
+  },
+  "bearing": {
+    "gross_annulus_area_m2": 3227.508396771771,
+    "gross_titanium_m2": 2800.9378020575246,
+    "gross_bronze_m2": 426.57059471424645
+  },
+  "actual_frame_contacts": [
+    {
+      "yaw": -25,
+      "computed_titanium": 2776.0142938730837,
+      "computed_bronze": 318.6819117208288,
+      "computed_total": 3094.696205593915,
+      "reported_total": 3094.69620559392,
+      "reported_titanium": 2776.0142938730864,
+      "reported_bronze": 318.68191172083334,
+      "difference": -5.002220859751105e-12
+    },
+    {
+      "yaw": -20,
+      "computed_titanium": 2776.014293873085,
+      "computed_bronze": 318.68191172082845,
+      "computed_total": 3094.6962055939125,
+      "reported_total": 3094.6962055939234,
+      "reported_titanium": 2776.014293873079,
+      "reported_bronze": 318.68191172084425,
+      "difference": -1.0913936421275139e-11
+    },
+    {
+      "yaw": -15,
+      "computed_titanium": 2776.018316309384,
+      "computed_bronze": 318.6802855138918,
+      "computed_total": 3094.698601823276,
+      "reported_total": 3094.698601823276,
+      "reported_titanium": 2776.0183163093866,
+      "reported_bronze": 318.68028551388943,
+      "difference": 0.0
+    },
+    {
+      "yaw": -12.5,
+      "computed_titanium": 2776.0256431343505,
+      "computed_bronze": 318.6772315047217,
+      "computed_total": 3094.702874639075,
+      "reported_total": 3094.702874639074,
+      "reported_titanium": 2776.0256431343555,
+      "reported_bronze": 318.6772315047183,
+      "difference": 1.3642420526593924e-12
+    },
+    {
+      "yaw": -10,
+      "computed_titanium": 2776.025643134353,
+      "computed_bronze": 318.67723150472307,
+      "computed_total": 3094.702874639077,
+      "reported_total": 3094.7028746390783,
+      "reported_titanium": 2776.025643134359,
+      "reported_bronze": 318.6772315047192,
+      "difference": -1.3642420526593924e-12
+    },
+    {
+      "yaw": -5,
+      "computed_titanium": 2776.03478338346,
+      "computed_bronze": 318.673187049365,
+      "computed_total": 3094.7079704328276,
+      "reported_total": 3094.7079704328376,
+      "reported_titanium": 2776.034783383466,
+      "reported_bronze": 318.67318704937134,
+      "difference": -1.000444171950221e-11
+    },
+    {
+      "yaw": 0,
+      "computed_titanium": 2776.042348873151,
+      "computed_bronze": 318.6697446132864,
+      "computed_total": 3094.712093486438,
+      "reported_total": 3094.712093486441,
+      "reported_titanium": 2776.042348873151,
+      "reported_bronze": 318.6697446132903,
+      "difference": -3.183231456205249e-12
+    },
+    {
+      "yaw": 5,
+      "computed_titanium": 2776.0347833834608,
+      "computed_bronze": 318.6731870493661,
+      "computed_total": 3094.7079704328257,
+      "reported_total": 3094.7079704328285,
+      "reported_titanium": 2776.0347833834644,
+      "reported_bronze": 318.67318704936406,
+      "difference": -2.7284841053187847e-12
+    },
+    {
+      "yaw": 10,
+      "computed_titanium": 2776.025643134353,
+      "computed_bronze": 318.6772315047224,
+      "computed_total": 3094.702874639075,
+      "reported_total": 3094.7028746390783,
+      "reported_titanium": 2776.0256431343582,
+      "reported_bronze": 318.6772315047201,
+      "difference": -3.183231456205249e-12
+    },
+    {
+      "yaw": 12.5,
+      "computed_titanium": 2776.0256431343523,
+      "computed_bronze": 318.6772315047215,
+      "computed_total": 3094.702874639073,
+      "reported_total": 3094.7028746390765,
+      "reported_titanium": 2776.025643134353,
+      "reported_bronze": 318.67723150472375,
+      "difference": -3.637978807091713e-12
+    },
+    {
+      "yaw": 15,
+      "computed_titanium": 2776.0183163093834,
+      "computed_bronze": 318.68028551389125,
+      "computed_total": 3094.6986018232756,
+      "reported_total": 3094.698601823275,
+      "reported_titanium": 2776.018316309382,
+      "reported_bronze": 318.68028551389307,
+      "difference": 4.547473508864641e-13
+    },
+    {
+      "yaw": 20,
+      "computed_titanium": 2776.014293873084,
+      "computed_bronze": 318.6819117208281,
+      "computed_total": 3094.696205593913,
+      "reported_total": 3094.69620559392,
+      "reported_titanium": 2776.014293873083,
+      "reported_bronze": 318.681911720837,
+      "difference": -6.821210263296962e-12
+    },
+    {
+      "yaw": 25,
+      "computed_titanium": 2776.0142938730837,
+      "computed_bronze": 318.6819117208287,
+      "computed_total": 3094.6962055939125,
+      "reported_total": 3094.6962055939152,
+      "reported_titanium": 2776.014293873092,
+      "reported_bronze": 318.68191172082334,
+      "difference": -2.7284841053187847e-12
+    }
+  ],
+  "internal_joint_limit": "Only axis/finite region hypotheses are frozen; full 3D joint contact and containment were not calculated by this 2D area audit."
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-10-08_0012_surface_contact_sample_v20",
+  "current_task": "P01_SURFACE_RESTORE_SHIELD_SAMPLE",
+  "method_stage": "M5 failed; evidence frozen; no checkpoint",
+  "status": "fixed_failed_sample_pending_P_C_method_review",
+  "historical_visual_repairs": 3,
+  "new_method_attempt": 3,
+  "repair_limit": 3,
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_surface_contact_sample_v20/workfiles/candidate_a4.blend",
+    "sha256": "2f7f39dfab9de26d6f7d0e58e000984502f9eca17b523c33c6ec8fe081cf88cc"
+  },
+  "accepted_checkpoint": null,
+  "spec_path": "reports/SPEC.md",
+  "plan_path": "reports/PLAN.md",
+  "manifest_path": "data/scene_manifest.json",
+  "validation": {
+    "structural": "failed actual reopened A4; source restore1672 and nontarget1935/materials/world/rays passed within measured scope",
+    "visual": "six actual A4 views compared to v09; failed, original black hole resolved but spikes and bad transitions",
+    "C": "pending independent scene check; P to dispatch",
+    "user_acceptance": "not_granted"
+  },
+  "next_action": "P/C reviews alternative load-bearing structure; B awaits precise next task before final correction",
+  "technical_failures": 1,
+  "technical_executions": 4,
+  "geometric_correction_round": 2,
+  "known_issues": [
+    "A4 inner unsupported connections max17.68m and upper-envelope intrusion10.495m",
+    "A4 root unsupported connections5.245m,9degenerate faces,122757.453m Z spike",
+    "C03-C06 remain open; primary gun interface now P02 pending new fixed bounds"
+  ],
+  "remaining_geometric_correction_rounds": 1,
+  "blocked_reason": "Full-source upper-envelope skin has unsupported vertical connections; even thickness creates singular spikes",
+  "resource_slots": "all released"
+}

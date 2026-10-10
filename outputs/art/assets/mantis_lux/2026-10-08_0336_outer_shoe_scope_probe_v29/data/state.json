@@ -1,0 +1,28 @@
+{
+  "assignment": "P10_OUTER_SHOE_SCOPE_PROBE",
+  "status": "readonly_scope_evidence_complete_pending_C_A_review",
+  "spec": "reports/SPEC.md",
+  "plan": "reports/PLAN.md",
+  "manifest": "data/scene_manifest.json",
+  "model_attempts": 0,
+  "repair_authorized": false,
+  "historical_P01_corrections": 3,
+  "P06_corrections": 0,
+  "next": "P routes fixed evidence to C/A; separate model contract required",
+  "program_checks": "actual extraction10checks passed; full classification/overlay unions and exact source mapping verified",
+  "visual_review": "actual-data v2 diagram viewed; no model appearance acceptance",
+  "user_acceptance": "unchanged; no new design/scope approval",
+  "checks": "data/summary.json",
+  "interface_evidence": [
+    "data/interface_map.json",
+    "data/interface_metrics.json",
+    "data/full_interface_analysis.json",
+    "data/protected_upper_records.json"
+  ],
+  "report": "reports/DELIVERY.md",
+  "limitations": [
+    "vertical not Euclidean thickness",
+    "whole top not load-bearing:57.3percent within .02m",
+    "no proposed candidate or model render tested"
+  ]
+}

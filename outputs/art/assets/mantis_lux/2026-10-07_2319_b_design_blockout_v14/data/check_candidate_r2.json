@@ -1,0 +1,96 @@
+{
+  "checks": [
+    {
+      "check": "all protected objects exact",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "original materials exact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "worlds exact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "removed components absent",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "original hull bounds",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "object budget",
+      "passed": true,
+      "detail": 1937
+    },
+    {
+      "check": "triangle budget",
+      "passed": true,
+      "detail": 97811
+    },
+    {
+      "check": "two propulsion lips",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "eight fins",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "two spines",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "eight broad core braces",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "core center retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "two dual cannon roots",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "single main laser",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "missing dependencies",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "passed": true,
+  "topology_observations": {
+    "nonmanifold": [
+      "B14.core.lens_constraint",
+      "B14.core.lens_red_boundary",
+      "B14.laser.bearing_inlay",
+      "B14.shield.inner.1",
+      "B14.turret0.bearing_inlay",
+      "B14.turret1.bearing_inlay"
+    ],
+    "degenerate": [
+      "B14.shield.inner.1",
+      "B14.shield.root.1"
+    ]
+  },
+  "objects": 1937,
+  "triangles": 97811
+}

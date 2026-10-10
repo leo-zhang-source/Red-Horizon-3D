@@ -1,0 +1,13 @@
+{
+  "exit_code": 0,
+  "resource_stop": null,
+  "seconds": 17.573728833987843,
+  "sampled_peak_process_group_RSS_bytes": 530563072,
+  "RSS_samples": 64,
+  "interval_seconds": 0.25,
+  "termination_grace_seconds": 3,
+  "result_written": true,
+  "passed": true,
+  "guard": "Explicit unmodified project guard checked exact inner Blender argv before launch; outer invocation through journal; both commands registered",
+  "retry": false
+}

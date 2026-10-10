@@ -1,0 +1,25 @@
+{
+  "source_geometry_sha": "b526f16971ed6a7f3d118ad5c431f3e9f644355e744c68211be3b4eeca3f236d",
+  "parameters_sha": "2f0e8587163d612c2ba3686b6404c9598aeb76d03402d4b0ce2c048467eddfb6",
+  "section_loops": {
+    "B14.laser.fitted_plinth@0": 0,
+    "B14.laser.foundation@0": 2,
+    "B14.laser.bearing@0": 2,
+    "B14.laser.bearing_inlay@0": 2,
+    "B21.laser.support.yaw_bridge@0": 1,
+    "B15.laser.support.fore_web.1@20": 1,
+    "B15.laser.support.aft_web.1@20": 1,
+    "B14.laser.yoke.1@55": 2,
+    "B14.laser.optical_hull@0.001": 1,
+    "B14.laser.rear_collar@0.001": 2,
+    "B14.laser.muzzle_armor@0.001": 2,
+    "B14.laser.focus_bezel@0.001": 2,
+    "B14.laser.focus_outer@0.001": 2,
+    "B14.laser.focus_red@0.001": 2,
+    "B14.laser.recessed_lens@0.001": 1,
+    "B14.laser.inner_optic@0.001": 2,
+    "B14.laser.dorsal_cap@0.001": 1
+  },
+  "models_created": 0,
+  "note": "vector drawing only; original and prediction same3.55px/m; body sliceX.001 avoids coplanar edge ambiguity"
+}

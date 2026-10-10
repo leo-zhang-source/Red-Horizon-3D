@@ -1,0 +1,353 @@
+{
+  "handoff_sha256": "47e9fa177aae99f36a76aadefab00f7b033c34ce330c4b4afb04f250f5ec499c",
+  "file_references": 16,
+  "input_references": 10,
+  "hash_mismatches": [],
+  "B27_bridge_sha256": "648bb96e358963ee8113b612f837513612391e9015e4f7c36686d352980a5c28",
+  "saved_local_boundary_points": 5,
+  "saved_local_boundary_closed": true,
+  "old_surface_count": 1840,
+  "three_world_and_parameter_vertices_each": true,
+  "side_segments": {
+    "left": {
+      "segment_count": 8,
+      "joins": [
+        {
+          "between": [
+            0,
+            1
+          ],
+          "parameter_exact_equal": true,
+          "world_xy_exact_equal": true,
+          "height_exact_equal": false,
+          "left_b": 4.196618243,
+          "right_a": 4.196618243,
+          "left_world_b": [
+            295.4839052437871,
+            -286.784509140723
+          ],
+          "right_world_a": [
+            295.4839052437871,
+            -286.784509140723
+          ],
+          "left_zb": 183.25000000121528,
+          "right_za": 183.2500000031597
+        },
+        {
+          "between": [
+            1,
+            2
+          ],
+          "parameter_exact_equal": true,
+          "world_xy_exact_equal": true,
+          "height_exact_equal": true,
+          "left_b": 27.107719828,
+          "right_a": 27.107719828,
+          "left_world_b": [
+            313.5024837575785,
+            -300.9354597865462
+          ],
+          "right_world_a": [
+            313.5024837575785,
+            -300.9354597865462
+          ],
+          "left_zb": 174.14970889386444,
+          "right_za": 174.14970889386444
+        },
+        {
+          "between": [
+            2,
+            3
+          ],
+          "parameter_exact_equal": true,
+          "world_xy_exact_equal": true,
+          "height_exact_equal": false,
+          "left_b": 33.663252791,
+          "right_a": 33.663252791,
+          "left_world_b": [
+            318.6581234790181,
+            -304.98445861239117
+          ],
+          "right_world_a": [
+            318.6581234790181,
+            -304.98445861239117
+          ],
+          "left_zb": 171.54585130622803,
+          "right_za": 171.54585130622806
+        },
+        {
+          "between": [
+            3,
+            4
+          ],
+          "parameter_exact_equal": true,
+          "world_xy_exact_equal": true,
+          "height_exact_equal": false,
+          "left_b": 35.36948446,
+          "right_a": 35.36948446,
+          "left_world_b": [
+            320.0000000001681,
+            -306.0383058073321
+          ],
+          "right_world_a": [
+            320.0000000001681,
+            -306.0383058073321
+          ],
+          "left_zb": 170.86813642820243,
+          "right_za": 170.86813639505147
+        },
+        {
+          "between": [
+            4,
+            5
+          ],
+          "parameter_exact_equal": true,
+          "world_xy_exact_equal": true,
+          "height_exact_equal": false,
+          "left_b": 36.056627446,
+          "right_a": 36.056627446,
+          "left_world_b": [
+            320.5404078804923,
+            -306.4627169359474
+          ],
+          "right_world_a": [
+            320.5404078804923,
+            -306.4627169359474
+          ],
+          "left_zb": 170.59520313985786,
+          "right_za": 170.59520313985792
+        },
+        {
+          "between": [
+            5,
+            6
+          ],
+          "parameter_exact_equal": true,
+          "world_xy_exact_equal": true,
+          "height_exact_equal": false,
+          "left_b": 200.571196275,
+          "right_a": 200.571196275,
+          "left_world_b": [
+            449.92391500302347,
+            -408.0744851602319
+          ],
+          "right_world_a": [
+            449.92391500302347,
+            -408.0744851602319
+          ],
+          "left_zb": 105.2500000192747,
+          "right_za": 105.25000002489645
+        },
+        {
+          "between": [
+            6,
+            7
+          ],
+          "parameter_exact_equal": true,
+          "world_xy_exact_equal": true,
+          "height_exact_equal": false,
+          "left_b": 202.726642404,
+          "right_a": 202.726642404,
+          "left_world_b": [
+            451.6190790335938,
+            -409.4057878773033
+          ],
+          "right_world_a": [
+            451.6190790335938,
+            -409.4057878773033
+          ],
+          "left_zb": 104.1441481234042,
+          "right_za": 104.14414812340414
+        }
+      ],
+      "all_ordered_positive": true,
+      "first_a": 0,
+      "last_b": 205.874576171,
+      "saved_length": 205.87457617134922
+    },
+    "right": {
+      "segment_count": 6,
+      "joins": [
+        {
+          "between": [
+            0,
+            1
+          ],
+          "parameter_exact_equal": true,
+          "world_xy_exact_equal": true,
+          "height_exact_equal": false,
+          "left_b": 4.213853677,
+          "right_a": 4.213853677,
+          "left_world_b": [
+            297.65922125491755,
+            -284.04255769655765
+          ],
+          "right_world_a": [
+            297.65922125491755,
+            -284.04255769655765
+          ],
+          "left_zb": 183.50093851747428,
+          "right_za": 183.5009385174743
+        },
+        {
+          "between": [
+            1,
+            2
+          ],
+          "parameter_exact_equal": true,
+          "world_xy_exact_equal": true,
+          "height_exact_equal": false,
+          "left_b": 5.856453844,
+          "right_a": 5.856453844,
+          "left_world_b": [
+            298.95105438507284,
+            -285.0571031477138
+          ],
+          "right_world_a": [
+            298.95105438507284,
+            -285.0571031477138
+          ],
+          "left_zb": 183.25000000017863,
+          "right_za": 183.25000000046438
+        },
+        {
+          "between": [
+            2,
+            3
+          ],
+          "parameter_exact_equal": true,
+          "world_xy_exact_equal": true,
+          "height_exact_equal": false,
+          "left_b": 32.620747757,
+          "right_a": 32.620747757,
+          "left_world_b": [
+            319.99999999986227,
+            -301.58796268879894
+          ],
+          "right_world_a": [
+            319.99999999986227,
+            -301.58796268879894
+          ],
+          "left_zb": 172.6192235219183,
+          "right_za": 172.61922352191826
+        },
+        {
+          "between": [
+            3,
+            4
+          ],
+          "parameter_exact_equal": true,
+          "world_xy_exact_equal": true,
+          "height_exact_equal": false,
+          "left_b": 37.774741565,
+          "right_a": 37.774741565,
+          "left_world_b": [
+            324.05339052517184,
+            -304.7713064374748
+          ],
+          "right_world_a": [
+            324.05339052517184,
+            -304.7713064374748
+          ],
+          "left_zb": 170.57205666219403,
+          "right_za": 170.57205666219414
+        },
+        {
+          "between": [
+            4,
+            5
+          ],
+          "parameter_exact_equal": true,
+          "world_xy_exact_equal": true,
+          "height_exact_equal": false,
+          "left_b": 202.231030381,
+          "right_a": 202.231030381,
+          "left_world_b": [
+            453.3910629685572,
+            -406.3470782438419
+          ],
+          "right_world_a": [
+            453.3910629685572,
+            -406.3470782438419
+          ],
+          "left_zb": 105.25000001914606,
+          "right_za": 105.2500000247303
+        }
+      ],
+      "all_ordered_positive": true,
+      "first_a": 0,
+      "last_b": 205.874576171,
+      "saved_length": 205.87457617134922
+    },
+    "start": {
+      "segment_count": 2,
+      "joins": [
+        {
+          "between": [
+            0,
+            1
+          ],
+          "parameter_exact_equal": true,
+          "world_xy_exact_equal": true,
+          "height_exact_equal": false,
+          "left_b": 1.750003394,
+          "right_a": 1.750003394,
+          "left_world_b": [
+            293.264331319909,
+            -282.8161835299733
+          ],
+          "right_world_a": [
+            293.264331319909,
+            -282.8161835299733
+          ],
+          "left_zb": 183.97565709086075,
+          "right_za": 183.9756570900212
+        }
+      ],
+      "all_ordered_positive": true,
+      "first_a": 0,
+      "last_b": 3.500000059,
+      "saved_length": 3.5000000586079953
+    },
+    "end": {
+      "segment_count": 2,
+      "joins": [
+        {
+          "between": [
+            0,
+            1
+          ],
+          "parameter_exact_equal": true,
+          "world_xy_exact_equal": true,
+          "height_exact_equal": false,
+          "left_b": 1.749998847,
+          "right_a": 1.749998847,
+          "left_world_b": [
+            455.1756709658948,
+            -409.97379914058035
+          ],
+          "right_world_a": [
+            455.1756709658948,
+            -409.97379914058035
+          ],
+          "left_zb": 102.81301080935242,
+          "right_za": 102.81301080876551
+        }
+      ],
+      "all_ordered_positive": true,
+      "first_a": 0,
+      "last_b": 3.500000059,
+      "saved_length": 3.5000000586079953
+    }
+  },
+  "side_join_count": 14,
+  "side_parameter_join_equal_count": 14,
+  "side_XY_join_equal_count": 14,
+  "side_Z_join_equal_count": 1,
+  "max_saved_Z_join_disagreement_exact_m": "291599/8796093022208",
+  "max_saved_Z_join_disagreement_m": 3.315096819278551e-08,
+  "schema_tables": 11,
+  "schema_definition_only": true,
+  "schema_actual_geometry_records": false,
+  "scope": "frozen SHA, record counts, literal saved-field equality and order only; no R/P/h/W/Q/K built"
+}

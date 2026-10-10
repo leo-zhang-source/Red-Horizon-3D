@@ -1,0 +1,11 @@
+{
+  "task": "B55/P36 EP1.1 definition independent review",
+  "status": "paused_by_user_after_review",
+  "input_handoff": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/data/fixed_handoff.json",
+  "input_sha256": "c20d58508f8200d01d36225edb4f0f9bb55732582c856c9ffa07f8eba8594f11",
+  "checks": {"binding": "passed_static_103_refs_79_sites_6_calls_66_tables_29_stages", "scope": "six_pair_calls_defined_nonpair_event_recipes_open", "references": "247_rules_static_match_origin_depends_on_nonpair_recipes", "equivalence_hash": "old_json_literal_passed_tuple_subclass_boundary_open", "stream_budget_marker": "rules_defined_budget_formula_not_proven_upper_bound_os_untested"},
+  "production_numeric_or_model_run": false,
+  "evidence": ["reports/B55_DEFINITION_REVIEW.md", "data/static_audit.json", "data/literal_audit.json", "logs/01_static_audit.log", "logs/02_static_audit_corrected.log", "logs/03_literal_audit.log"],
+  "stop_record": "User instructed all workflow to stop. No C-owned process is running. Review report and logs are preserved. C registry completion/index sync and journal lesson were not performed after the stop; P owns shared control. No further task starts until explicit user resume.",
+  "next": "On explicit user resume, read this state and fixed report first; coordinate with P before any registration, sync, or new review."
+}

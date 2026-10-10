@@ -1,0 +1,103 @@
+{
+  "candidate_sha256": "44cdea121e1513a8f996003796221b91357bc4a8217681fe622a25edf7307dfb",
+  "views": {
+    "core_top": {
+      "seconds": 9.294963708001887,
+      "location": [
+        0,
+        -67.5,
+        1000
+      ],
+      "target": [
+        0,
+        -67.5,
+        240
+      ],
+      "scale": 590,
+      "near_clip": 0.1,
+      "section_disclosure": "All geometry visible, original lights/world"
+    },
+    "core_low_sample_front": {
+      "seconds": 7.139461499988101,
+      "location": [
+        280,
+        570,
+        375
+      ],
+      "target": [
+        0,
+        -30,
+        247
+      ],
+      "scale": 530,
+      "near_clip": 0.1,
+      "section_disclosure": "All geometry visible, original lights/world"
+    },
+    "sample_side": {
+      "seconds": 7.8539403330069035,
+      "location": [
+        370,
+        78,
+        260
+      ],
+      "target": [
+        0,
+        78,
+        249
+      ],
+      "scale": 155,
+      "near_clip": 0.1,
+      "section_disclosure": "All geometry visible, original lights/world"
+    },
+    "outer_foot": {
+      "seconds": 12.395788167021237,
+      "location": [
+        85,
+        210,
+        278
+      ],
+      "target": [
+        0,
+        117,
+        238
+      ],
+      "scale": 105,
+      "near_clip": 0.1,
+      "section_disclosure": "All geometry visible, original lights/world"
+    },
+    "inner_landing": {
+      "seconds": 12.058701667003334,
+      "location": [
+        82,
+        5,
+        325
+      ],
+      "target": [
+        0,
+        63,
+        254
+      ],
+      "scale": 150,
+      "near_clip": 0.1,
+      "section_disclosure": "All geometry visible, original lights/world"
+    },
+    "section_x6": {
+      "seconds": 13.365815875004046,
+      "location": [
+        350,
+        85,
+        248
+      ],
+      "target": [
+        0,
+        85,
+        248
+      ],
+      "scale": 145,
+      "near_clip": 344,
+      "section_disclosure": "Camera near-plane cuts at world X=6; no geometry saved or hidden"
+    }
+  },
+  "settings": "Cycles CPU24 samples1200x900 original lighting/world/materials",
+  "peak_rss_bytes_macos": 2110275584
+}

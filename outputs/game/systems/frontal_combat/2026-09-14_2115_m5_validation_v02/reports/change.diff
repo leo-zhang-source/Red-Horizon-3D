@@ -1,0 +1,308 @@
+--- before/godot_project/场景/正面弹幕测试/frontal_combat_test.gd
++++ after/godot_project/场景/正面弹幕测试/frontal_combat_test.gd
+@@ -54,6 +54,20 @@
+ var frame_ms := PackedFloat32Array()
+ var peak_rounds := 0
+ var last_summary := {}
++var result_frame_ms := PackedFloat32Array()
++var frame_samples_total := 0
++var frame_samples_dropped := 0
++var diagnostic_used := false
++var sample_events: Array[Dictionary] = []
++var sample_event_overflow := 0
++var _last_frame_usec := 0
++var _previous_frame_phase := -1
++var _result_capture := false
++var _result_capture_age := 0.0
++var _save_sequence := 0
++var _session_id := "%s_%d_%d" % [Time.get_datetime_string_from_system().replace(":", ""), OS.get_process_id(), Time.get_ticks_usec()]
++var last_perf_path := ""
++const FRAME_LIMIT := 72000
+ 
+ func _ready() -> void:
+ 	process_mode = Node.PROCESS_MODE_ALWAYS
+@@ -90,11 +104,14 @@
+ 	_flash(Vector3(0, -50, 60), Color(1, 1, 1, 0), 0.1, 0.3) # Compile the flash material early too.
+ 
+ func _exit_tree() -> void:
++	if not drive_externally and (state == State.FIGHT or _result_capture): save_perf("scene_exit")
+ 	CombatInput.unregister()
+ 	get_tree().paused = false
+ 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+ 
+ func reset_match() -> void:
++	# Keep an interrupted attempt before wiping it. Never mix attempts or READY/paused time.
++	if not drive_externally and (state == State.FIGHT or _result_capture): save_perf("restart")
+ 	state = State.READY
+ 	paused = false
+ 	get_tree().paused = false
+@@ -105,6 +122,18 @@
+ 	result_count = 0
+ 	hurt = 0.0
+ 	trigger_latched = true
++	frame_ms.clear()
++	result_frame_ms.clear()
++	frame_samples_total = 0
++	frame_samples_dropped = 0
++	peak_rounds = 0
++	last_summary = {}
++	diagnostic_used = false
++	sample_events.clear()
++	sample_event_overflow = 0
++	_result_capture = false
++	_result_capture_age = 0.0
++	_reset_frame_clock()
+ 	player.reset(spawn)
+ 	enemy.reset()
+ 	rounds.clear()
+@@ -120,6 +149,9 @@
+ 	if state != State.READY: return
+ 	state = State.FIGHT
+ 	trigger_latched = true
++	_reset_frame_clock()
++	diagnostic_used = player.invincible or enemy.motion_mode != CombatEnemy3D.Motion.AUTO or bot.is_valid() or drive_externally
++	_note_event("start")
+ 
+ func _apply_mouse_mode() -> void:
+ 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE if paused else Input.MOUSE_MODE_CONFINED_HIDDEN
+@@ -128,30 +160,36 @@
+ 	paused = not paused
+ 	get_tree().paused = paused
+ 	trigger_latched = true # Resuming never fires until the button is released.
++	_reset_frame_clock()
++	if state == State.FIGHT: _note_event("pause" if paused else "resume")
+ 	_apply_mouse_mode()
+ 	_refresh_hud()
+ 
+ func _unhandled_input(event: InputEvent) -> void:
+ 	if event.is_action_pressed("combat_pause"):
+ 		_toggle_pause()
++	elif event.is_action_pressed("combat_restart"):
++		reset_match()
+ 	elif paused:
+ 		return
+-	elif event.is_action_pressed("combat_restart"):
+-		reset_match()
+ 	elif state == State.READY and (event.is_action_pressed("combat_start") or event.is_action_pressed("combat_fire")):
+ 		start_fight()
+ 	elif event is InputEventKey and event.pressed and not event.echo:
+ 		# Number keys, not F-keys: on a Mac F3/F4 are Mission Control/Launchpad without fn, and
+ 		# F-keys overlap Godot's run/stop shortcuts.
+ 		match event.physical_keycode:
+-			KEY_1: player.invincible = not player.invincible
+-			KEY_2: enemy.motion_mode = (enemy.motion_mode + 1) % 3 as CombatEnemy3D.Motion
++			KEY_1:
++				player.invincible = not player.invincible
++				if state == State.FIGHT and player.invincible: diagnostic_used = true
++			KEY_2:
++				enemy.motion_mode = (enemy.motion_mode + 1) % 3 as CombatEnemy3D.Motion
++				if state == State.FIGHT: diagnostic_used = true
+ 			KEY_3: show_perf = not show_perf
+ 			KEY_4: save_perf("manual")
+ 
+ func _process(delta: float) -> void:
+-	if frame_ms.size() < 72000: frame_ms.append(delta * 1000.0)
+ 	if drive_externally: return
++	_sample_frame_clock()
+ 	if paused:
+ 		_refresh_hud()
+ 		return
+@@ -165,6 +203,13 @@
+ 			"cursor": get_viewport().get_mouse_position(),
+ 		}
+ 	simulate(delta, input)
++	# Include the destruction effect in a separate one-second window before saving. Ending
++	# the match inside _tick must not erase the last wall peak or omit the final expensive frame.
++	if _result_capture and state in [State.WON, State.LOST]:
++		_result_capture_age += delta
++		if _result_capture_age >= 1.0:
++			save_perf("match_end")
++			_result_capture = false
+ 
+ ## One frame of the match. Long frames are split into <= 1/60 s ticks (bounded at 0.1 s).
+ func simulate(delta: float, input: Dictionary) -> void:
+@@ -186,14 +231,19 @@
+ 	if state == State.LOST:
+ 		move = Vector3.ZERO
+ 		dash = false
++	var dash_uses_before := player.dash.uses
+ 	player.step(h, move, dash)
+ 	if fighting:
++		diagnostic_used = diagnostic_used or player.invincible or enemy.motion_mode != CombatEnemy3D.Motion.AUTO or bot.is_valid() or drive_externally
++		if player.dash.uses > dash_uses_before:
++			_note_event("dash")
+ 		fight_time += h
+ 		enemy.step(h, player.core_position().y)
+ 		wall_timer -= h
+ 		if wall_timer <= 0.0:
+ 			_launch_wall()
+ 			wall_timer += wall_interval_late if enemy.hp < enemy.max_hp * 0.5 else wall_interval
++		peak_rounds = maxi(peak_rounds, rounds.count)
+ 		rounds.step(h, player.core_before, player.core_position(), player.core_radius, player.take_hit)
+ 	gun.update_aim(input.get("cursor", Vector2.ZERO))
+ 	var fire: bool = input.get("fire", false)
+@@ -213,16 +263,17 @@
+ 	results_total += 1
+ 	rounds.clear() # No new attacks or damage after the result.
+ 	gun.count = 0
+-	last_summary = {"result": STATE_NAMES[result], "time": fight_time, "hits_taken": player.hits_taken,
+-		"enemy_hp": enemy.hp, "walls": wall_index, "shots": gun.shots_fired, "shots_hit": gun.shots_hit,
+-		"dashes": player.dash.uses, "invincible_diag": player.invincible}
+-	save_perf("match_end")
++	last_summary = _match_summary()
++	_note_event("result")
++	_result_capture = true
++	_result_capture_age = 0.0
+ 
+ func _launch_wall() -> void:
+ 	for p in pattern.build(wall_index):
+ 		rounds.spawn(Vector3(p.x, p.y, wall_form_z), Vector3(0, 0, -wall_speed), round_radius, wall_telegraph)
+ 	last_gap = pattern.gap_rect(wall_index)
+ 	wall_index += 1
++	_note_event("wall")
+ 	_flash(enemy.emitter_position(), Color(1.0, 0.3, 0.85), 3.0, 0.35)
+ 
+ func _on_round_hit(point: Vector3, killed: bool) -> void:
+@@ -236,6 +287,7 @@
+ 	_flash(point, Color(1, 1, 1), 5.0, 0.3)
+ 
+ func _on_player_damaged(_hp: int) -> void:
++	if state == State.FIGHT: _note_event("hit")
+ 	hurt = 1.0
+ 	_flash(player.core_position(), Color(1.0, 0.25, 0.2), 2.5, 0.25)
+ 
+@@ -290,7 +342,7 @@
+ 	return STATE_NAMES[state]
+ 
+ func _panel_text() -> String:
+-	if paused: return "暂停\n战斗计时已停止"
++	if paused: return "暂停\n战斗计时已停止\nR 重开 · Esc 继续"
+ 	match state:
+ 		State.READY:
+ 			return "正面弹幕测试 · ARES-07\n\nA / D 左右　W / S 上下　Q / E 后退 / 前进\n鼠标 瞄准　按住左键 射击\n方向键 + 空格 冲刺（必须带方向，1 格充能）\nR 重开　Esc 暂停\n\n只有机身中央的青色核心会被敌弹击中，机翼擦弹不算。\n从弹墙的缺口穿过，边躲边打，击毁前方靶舰。\n\n点击左键或按 Enter 开始"
+@@ -303,6 +355,7 @@
+ func _diag_text() -> String:
+ 	var lines := PackedStringArray()
+ 	if player.invincible: lines.append("诊断：无敌已开启（数字键 1），本局不可用于验收")
++	elif diagnostic_used: lines.append("本局使用过诊断设置，记录将保留此标记")
+ 	if state == State.READY or enemy.motion_mode != CombatEnemy3D.Motion.AUTO:
+ 		lines.append("敌机移动：%s（数字键 2 切换）" % MOTION_NAMES[enemy.motion_mode])
+ 	if show_perf:
+@@ -312,34 +365,106 @@
+ 	if state == State.READY: lines.append("数字键：1 无敌诊断 · 2 敌机移动 · 3 性能显示 · 4 保存性能记录")
+ 	return "\n".join(lines)
+ 
+-## Frame-time summary over the last `window` frames (all frames when window <= 0).
++func _reset_frame_clock() -> void:
++	_last_frame_usec = 0
++	_previous_frame_phase = -1
++
++## Wall-clock frame intervals, rather than bounded simulation delta. The previous frame's
++## phase owns the interval, including its work. Pausing/restarting resets the clock, so a pause
++## gap cannot become a slow combat frame. Script-driven tests never claim real frame timing.
++func _sample_frame_clock(now_usec: int = -1) -> void:
++	if now_usec < 0: now_usec = Time.get_ticks_usec()
++	if _last_frame_usec > 0 and now_usec >= _last_frame_usec:
++		_accept_frame_sample(float(now_usec - _last_frame_usec) / 1000.0, _previous_frame_phase)
++	_last_frame_usec = now_usec
++	_previous_frame_phase = -1 if paused else int(state)
++
++func _accept_frame_sample(ms: float, phase: int) -> void:
++	if phase == State.FIGHT:
++		frame_samples_total += 1
++		if frame_ms.size() >= FRAME_LIMIT:
++			# Keep a recent window without freezing forever at the first 72000 samples.
++			frame_ms = frame_ms.slice(600)
++			frame_samples_dropped += 600
++		frame_ms.append(ms)
++	elif phase in [State.WON, State.LOST] and _result_capture:
++		if result_frame_ms.size() < FRAME_LIMIT: result_frame_ms.append(ms)
++
++func _note_event(kind: String) -> void:
++	if sample_events.size() >= 2048:
++		sample_event_overflow += 1
++		return
++	sample_events.append({"kind": kind, "fight_seconds": fight_time, "frame_sample": frame_samples_total,
++		"player": [player.position.x, player.position.y, player.position.z], "hp": player.hp,
++		"enemy_rounds": rounds.count})
++
++func _match_summary() -> Dictionary:
++	return {"result": STATE_NAMES[state], "time": fight_time, "hits_taken": player.hits_taken,
++		"enemy_hp": enemy.hp, "walls": wall_index, "shots": gun.shots_fired, "shots_hit": gun.shots_hit,
++		"dashes": player.dash.uses, "invincible_diag": player.invincible,
++		"diagnostic_used": diagnostic_used, "enemy_motion_mode": enemy.motion_mode,
++		"scripted": drive_externally or bot.is_valid()}
++
++## Fight-only recent sample summary (all retained fight samples when window <= 0).
+ func frame_stats(window: int) -> Dictionary:
+ 	var start := 0 if window <= 0 else maxi(0, frame_ms.size() - window)
+-	var samples := frame_ms.slice(start)
+-	if samples.is_empty(): return {"count": 0, "avg": 0.0, "p50": 0.0, "p95": 0.0, "p99": 0.0, "max": 0.0, "over_33ms": 0}
++	return _summarize_frames(frame_ms.slice(start))
++
++func _summarize_frames(samples: PackedFloat32Array) -> Dictionary:
++	if samples.is_empty(): return {"count": 0, "avg": 0.0, "p50": 0.0, "p95": 0.0, "p99": 0.0, "max": 0.0, "over_16_7ms": 0, "over_33ms": 0}
+ 	var sorted := samples.duplicate()
+ 	sorted.sort()
+ 	var total := 0.0
+ 	var over := 0
++	var over_budget := 0
+ 	for v in samples:
+ 		total += v
+ 		if v > 33.4: over += 1
+-	var pick := func(q: float) -> float: return sorted[mini(sorted.size() - 1, int(q * sorted.size()))]
++		if v > 1000.0 / 60.0: over_budget += 1
++	var pick := func(q: float) -> float: return sorted[clampi(ceili(q * sorted.size()) - 1, 0, sorted.size() - 1)]
+ 	return {"count": samples.size(), "avg": total / samples.size(), "p50": pick.call(0.5), "p95": pick.call(0.95),
+-		"p99": pick.call(0.99), "max": sorted[sorted.size() - 1], "over_33ms": over}
++		"p99": pick.call(0.99), "max": sorted[sorted.size() - 1], "over_33ms": over, "over_16_7ms": over_budget}
+ 
+ ## Real-run performance record in user://combat_perf/ (the user's own Godot run).
+ func save_perf(reason: String) -> void:
+ 	if DisplayServer.get_name() == "headless": return
+-	var record := {
++	last_perf_path = write_perf_record(perf_record(reason), "user://combat_perf")
++
++func perf_record(reason: String) -> Dictionary:
++	return {
++		"schema_version": 2, "session_id": _session_id, "attempt": restarts,
+ 		"reason": reason, "time": Time.get_datetime_string_from_system(), "godot": Engine.get_version_info().string,
+ 		"model": OS.get_model_name(), "cpu": OS.get_processor_name(), "gpu": RenderingServer.get_video_adapter_name(),
+-		"window": str(get_viewport().get_visible_rect().size), "vsync": DisplayServer.window_get_vsync_mode(),
+-		"frames": frame_stats(0), "peak_enemy_rounds": peak_rounds, "match": last_summary,
++		"os": OS.get_name(), "display_backend": DisplayServer.get_name(),
++		"window": str(get_viewport().get_visible_rect().size), "physical_window": str(DisplayServer.window_get_size()),
++		"window_mode": DisplayServer.window_get_mode(), "vsync": DisplayServer.window_get_vsync_mode(),
++		"frames": frame_stats(0), "frame_clock": "monotonic_wall_clock_usec", "sample_scope": "recent_fight_frames_only",
++		"frame_samples_total": frame_samples_total, "frame_samples_dropped": frame_samples_dropped,
++		"result_frames": _summarize_frames(result_frame_ms), "result_capture_seconds": _result_capture_age,
++		"peak_enemy_rounds": peak_rounds, "match": _match_summary(),
++		"events": sample_events.duplicate(true), "event_overflow": sample_event_overflow,
++		"settings": {"wall_speed": wall_speed, "wall_interval": wall_interval, "wall_interval_late": wall_interval_late,
++			"core_radius": player.core_radius, "dash_distance": player.dash.distance, "dash_duration": player.dash.duration,
++			"enemy_max_hp": enemy.max_hp, "camera_fov": camera.fov},
+ 	}
+-	DirAccess.make_dir_recursive_absolute("user://combat_perf")
+-	var file := FileAccess.open("user://combat_perf/perf_%s_%s.json" % [Time.get_datetime_string_from_system().replace(":", ""), reason], FileAccess.WRITE)
+-	if file != null: file.store_string(JSON.stringify(record, " "))
++
++## Separate writing from capture so persistence can be tested headless using synthetic data.
++func write_perf_record(record: Dictionary, directory: String) -> String:
++	var error := DirAccess.make_dir_recursive_absolute(directory)
++	if error != OK:
++		push_error("Cannot create combat performance directory: %s" % error_string(error))
++		return ""
++	var path := ""
++	while path.is_empty() or FileAccess.file_exists(path):
++		_save_sequence += 1
++		path = directory.path_join("perf_%s_%06d.json" % [_session_id, _save_sequence])
++	var file := FileAccess.open(path, FileAccess.WRITE)
++	if file == null:
++		push_error("Cannot save combat performance record: %s" % error_string(FileAccess.get_open_error()))
++		return ""
++	file.store_string(JSON.stringify(record, " "))
++	file.close()
++	return path
+ 
+ func snapshot() -> Dictionary:
+ 	return {"state": state, "paused": paused, "tree_paused": get_tree().paused, "fight_time": fight_time,

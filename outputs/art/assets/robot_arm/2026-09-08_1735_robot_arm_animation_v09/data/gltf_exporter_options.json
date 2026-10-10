@@ -1,0 +1,599 @@
+{
+  "filepath": {
+    "type": "STRING",
+    "default": "",
+    "enum": null
+  },
+  "check_existing": {
+    "type": "BOOLEAN",
+    "default": true,
+    "enum": null
+  },
+  "export_import_convert_lighting_mode": {
+    "type": "ENUM",
+    "default": "SPEC",
+    "enum": [
+      "SPEC",
+      "COMPAT",
+      "RAW"
+    ]
+  },
+  "gltf_export_id": {
+    "type": "STRING",
+    "default": "",
+    "enum": null
+  },
+  "export_use_gltfpack": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_gltfpack_tc": {
+    "type": "BOOLEAN",
+    "default": true,
+    "enum": null
+  },
+  "export_gltfpack_tq": {
+    "type": "INT",
+    "default": 8,
+    "enum": null
+  },
+  "export_gltfpack_si": {
+    "type": "FLOAT",
+    "default": 1.0,
+    "enum": null
+  },
+  "export_gltfpack_sa": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_gltfpack_slb": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_gltfpack_vp": {
+    "type": "INT",
+    "default": 14,
+    "enum": null
+  },
+  "export_gltfpack_vt": {
+    "type": "INT",
+    "default": 12,
+    "enum": null
+  },
+  "export_gltfpack_vn": {
+    "type": "INT",
+    "default": 8,
+    "enum": null
+  },
+  "export_gltfpack_vc": {
+    "type": "INT",
+    "default": 8,
+    "enum": null
+  },
+  "export_gltfpack_vpi": {
+    "type": "ENUM",
+    "default": "Integer",
+    "enum": [
+      "Integer",
+      "Normalized",
+      "Floating-point"
+    ]
+  },
+  "export_gltfpack_noq": {
+    "type": "BOOLEAN",
+    "default": true,
+    "enum": null
+  },
+  "export_gltfpack_kn": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_format": {
+    "type": "ENUM",
+    "default": "",
+    "enum": []
+  },
+  "ui_tab": {
+    "type": "ENUM",
+    "default": "GENERAL",
+    "enum": [
+      "GENERAL",
+      "MESHES",
+      "OBJECTS",
+      "ANIMATION"
+    ]
+  },
+  "export_copyright": {
+    "type": "STRING",
+    "default": "",
+    "enum": null
+  },
+  "export_image_format": {
+    "type": "ENUM",
+    "default": "AUTO",
+    "enum": [
+      "AUTO",
+      "JPEG",
+      "WEBP",
+      "NONE"
+    ]
+  },
+  "export_image_add_webp": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_image_webp_fallback": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_texture_dir": {
+    "type": "STRING",
+    "default": "",
+    "enum": null
+  },
+  "export_jpeg_quality": {
+    "type": "INT",
+    "default": 75,
+    "enum": null
+  },
+  "export_image_quality": {
+    "type": "INT",
+    "default": 75,
+    "enum": null
+  },
+  "export_keep_originals": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_texcoords": {
+    "type": "BOOLEAN",
+    "default": true,
+    "enum": null
+  },
+  "export_normals": {
+    "type": "BOOLEAN",
+    "default": true,
+    "enum": null
+  },
+  "export_gn_mesh": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_meshopt_compression_enable": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_meshopt_extension": {
+    "type": "ENUM",
+    "default": "EXT_meshopt_compression",
+    "enum": [
+      "EXT_meshopt_compression",
+      "KHR_meshopt_compression"
+    ]
+  },
+  "export_draco_mesh_compression_enable": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_draco_mesh_compression_level": {
+    "type": "INT",
+    "default": 6,
+    "enum": null
+  },
+  "export_draco_position_quantization": {
+    "type": "INT",
+    "default": 14,
+    "enum": null
+  },
+  "export_draco_normal_quantization": {
+    "type": "INT",
+    "default": 10,
+    "enum": null
+  },
+  "export_draco_texcoord_quantization": {
+    "type": "INT",
+    "default": 12,
+    "enum": null
+  },
+  "export_draco_color_quantization": {
+    "type": "INT",
+    "default": 10,
+    "enum": null
+  },
+  "export_draco_generic_quantization": {
+    "type": "INT",
+    "default": 12,
+    "enum": null
+  },
+  "export_tangents": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_materials": {
+    "type": "ENUM",
+    "default": "EXPORT",
+    "enum": [
+      "EXPORT",
+      "PLACEHOLDER",
+      "VIEWPORT",
+      "NONE"
+    ]
+  },
+  "export_unused_images": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_unused_textures": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_vertex_color": {
+    "type": "ENUM",
+    "default": "MATERIAL",
+    "enum": [
+      "MATERIAL",
+      "ACTIVE",
+      "NAME",
+      "NONE"
+    ]
+  },
+  "export_vertex_color_name": {
+    "type": "STRING",
+    "default": "Color",
+    "enum": null
+  },
+  "export_all_vertex_colors": {
+    "type": "BOOLEAN",
+    "default": true,
+    "enum": null
+  },
+  "export_active_vertex_color_when_no_material": {
+    "type": "BOOLEAN",
+    "default": true,
+    "enum": null
+  },
+  "export_attributes": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "use_mesh_edges": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "use_mesh_vertices": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_cameras": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "use_selection": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "use_visible": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "use_renderable": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "use_active_collection_with_nested": {
+    "type": "BOOLEAN",
+    "default": true,
+    "enum": null
+  },
+  "use_active_collection": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "use_active_scene": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "collection": {
+    "type": "STRING",
+    "default": "",
+    "enum": null
+  },
+  "at_collection_center": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_extras": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_yup": {
+    "type": "BOOLEAN",
+    "default": true,
+    "enum": null
+  },
+  "export_apply": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_shared_accessors": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_animations": {
+    "type": "BOOLEAN",
+    "default": true,
+    "enum": null
+  },
+  "export_frame_range": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_frame_step": {
+    "type": "INT",
+    "default": 1,
+    "enum": null
+  },
+  "export_force_sampling": {
+    "type": "BOOLEAN",
+    "default": true,
+    "enum": null
+  },
+  "export_sampling_interpolation_fallback": {
+    "type": "ENUM",
+    "default": "LINEAR",
+    "enum": [
+      "LINEAR",
+      "STEP"
+    ]
+  },
+  "export_pointer_animation": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_animation_mode": {
+    "type": "ENUM",
+    "default": "ACTIONS",
+    "enum": [
+      "ACTIONS",
+      "ACTIVE_ACTIONS",
+      "BROADCAST",
+      "NLA_TRACKS",
+      "SCENE"
+    ]
+  },
+  "export_nla_strips_merged_animation_name": {
+    "type": "STRING",
+    "default": "Animation",
+    "enum": null
+  },
+  "export_def_bones": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_hierarchy_flatten_bones": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_hierarchy_flatten_objs": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_armature_object_remove": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_leaf_bone": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_optimize_animation_size": {
+    "type": "BOOLEAN",
+    "default": true,
+    "enum": null
+  },
+  "export_optimize_animation_keep_anim_armature": {
+    "type": "BOOLEAN",
+    "default": true,
+    "enum": null
+  },
+  "export_optimize_animation_keep_anim_object": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_optimize_disable_viewport": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_negative_frame": {
+    "type": "ENUM",
+    "default": "SLIDE",
+    "enum": [
+      "SLIDE",
+      "CROP"
+    ]
+  },
+  "export_anim_slide_to_zero": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_bake_animation": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_merge_animation": {
+    "type": "ENUM",
+    "default": "ACTION",
+    "enum": [
+      "NLA_TRACK",
+      "ACTION",
+      "NONE"
+    ]
+  },
+  "export_anim_single_armature": {
+    "type": "BOOLEAN",
+    "default": true,
+    "enum": null
+  },
+  "export_reset_pose_bones": {
+    "type": "BOOLEAN",
+    "default": true,
+    "enum": null
+  },
+  "export_current_frame": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_rest_position_armature": {
+    "type": "BOOLEAN",
+    "default": true,
+    "enum": null
+  },
+  "export_anim_scene_split_object": {
+    "type": "BOOLEAN",
+    "default": true,
+    "enum": null
+  },
+  "export_skins": {
+    "type": "BOOLEAN",
+    "default": true,
+    "enum": null
+  },
+  "export_influence_nb": {
+    "type": "INT",
+    "default": 4,
+    "enum": null
+  },
+  "export_all_influences": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_morph": {
+    "type": "BOOLEAN",
+    "default": true,
+    "enum": null
+  },
+  "export_morph_normal": {
+    "type": "BOOLEAN",
+    "default": true,
+    "enum": null
+  },
+  "export_morph_tangent": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_morph_animation": {
+    "type": "BOOLEAN",
+    "default": true,
+    "enum": null
+  },
+  "export_morph_reset_sk_data": {
+    "type": "BOOLEAN",
+    "default": true,
+    "enum": null
+  },
+  "export_lights": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_try_sparse_sk": {
+    "type": "BOOLEAN",
+    "default": true,
+    "enum": null
+  },
+  "export_try_omit_sparse_sk": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_gpu_instances": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_action_filter": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_convert_animation_pointer": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_nla_strips": {
+    "type": "BOOLEAN",
+    "default": true,
+    "enum": null
+  },
+  "export_original_specular": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "will_save_settings": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_hierarchy_full_collections": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_extra_animations": {
+    "type": "BOOLEAN",
+    "default": false,
+    "enum": null
+  },
+  "export_loglevel": {
+    "type": "INT",
+    "default": -1,
+    "enum": null
+  },
+  "filter_glob": {
+    "type": "STRING",
+    "default": "*.glb",
+    "enum": null
+  }
+}

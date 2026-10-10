@@ -1,0 +1,27 @@
+{
+  "run_id": "2026-10-06_1734_room_design_v01",
+  "status": "design_approved_documentation_complete",
+  "user_acceptance": {
+    "room_design": "approved_in_chat",
+    "model_visuals": "not_accepted_by_this_approval",
+    "gameplay": "not_implemented_or_tested"
+  },
+  "scope": "Record approved design only; no model or runtime edits",
+  "design": "reports/ROOM_DESIGN.md",
+  "sources": "data/sources.json",
+  "verification": "data/verification.json",
+  "next_action": "Refine room floor plans, movement routes, sightlines and interactions from the approved design; modeling remains a later stage",
+  "unresolved": [
+    "Movement, dodge and camera parameters",
+    "Combat balance and enemies",
+    "Destruction, extraction timing and failure rules",
+    "Viewport artifacts from prior batch"
+  ],
+  "registry": "registered",
+  "index_refresh": {
+    "status": "pending_external_batch_registration",
+    "unregistered_run": "2026-10-06_1734_exterior_detail_v04",
+    "evidence": "logs/02_rebuild_index.log",
+    "reason": "Separate exterior batch is inspecting_source; its files and registration were not modified."
+  }
+}

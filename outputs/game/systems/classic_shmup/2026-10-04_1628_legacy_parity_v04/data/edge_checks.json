@@ -1,0 +1,90 @@
+[
+  {
+    "label": "BGM remains on Music",
+    "pass": true
+  },
+  {
+    "label": "main shot retains authored SFX routing",
+    "pass": true
+  },
+  {
+    "label": "original BGM loop and -21.4 dB",
+    "pass": true
+  },
+  {
+    "label": "space starts through real viewport input",
+    "pass": true
+  },
+  {
+    "label": "escape opens original pause menu",
+    "pass": true
+  },
+  {
+    "label": "space resumes without rolling",
+    "pass": true
+  },
+  {
+    "label": "space then rolls with original cooldown",
+    "pass": true
+  },
+  {
+    "label": "authored roll animation completes",
+    "pass": true
+  },
+  {
+    "label": "practice infinity label survives cheat off",
+    "pass": true
+  },
+  {
+    "label": "movement exactly1500 pixels per second",
+    "pass": true
+  },
+  {
+    "label": "real Area2D collision subtracts one HP",
+    "pass": true
+  },
+  {
+    "label": "hit bullet is actually consumed",
+    "pass": true
+  },
+  {
+    "label": "core phase reaches real sweeping laser",
+    "pass": true
+  },
+  {
+    "label": "3D beam displays source laser",
+    "pass": true
+  },
+  {
+    "label": "pause freezes actual boss attack timer",
+    "pass": true
+  },
+  {
+    "label": "body phase hides live laser",
+    "pass": true
+  },
+  {
+    "label": "victory interface visible",
+    "pass": true
+  },
+  {
+    "label": "complete result animation reaches replay prompt",
+    "pass": true
+  },
+  {
+    "label": "host result is copied",
+    "pass": true
+  },
+  {
+    "label": "restart clears frame samples",
+    "pass": true
+  },
+  {
+    "label": "viewport follows resize without fixed4K assumptions",
+    "pass": true
+  },
+  {
+    "label": "new viewport corner keeps exact projection",
+    "pass": true
+  }
+]

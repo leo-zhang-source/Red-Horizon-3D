@@ -1,0 +1,100 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "ship 1800m / player 12m = 150",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "player wingspan 11m",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "entry deck and tunnel width 40m = 3.64 wingspans",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "three aircraft parallel ingress clearance",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "flight path to landing clear",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "9 rooms / 5 combat / 2 intel",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual room floor area 54700 square metres",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all zones and core reachable with two graph loops",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all links and room door routes pass 1.8m body clearance",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "continuous walkable floor along all links",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "large laser 130m muzzle and forward socket",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "laser recoil shrouds and focus pivot independent",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected geometry materials parents preserved at 1.5 scale",
+      "passed": true,
+      "detail": {
+        "max_vertex_error_m": 6.291359902370698e-05,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "source and both game projects unchanged",
+      "passed": true,
+      "detail": {
+        "count": 555,
+        "changed": []
+      }
+    },
+    {
+      "name": "object and evaluated triangle budgets",
+      "passed": true,
+      "detail": {
+        "objects": 621,
+        "triangles": 34011
+      }
+    },
+    {
+      "name": "stable unique object IDs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no external texture dependencies",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "triangles": 34011
+}

@@ -1,0 +1,21 @@
+{
+  "task": "C_P32_B51_SUPPORT_PROPOSAL_STATIC_REVIEW",
+  "role": "C",
+  "status": "complete_static_review_scope_decisions_pending",
+  "fixed_B51_handoff_sha256": "b5f2332260d7d8aa1000f6f8466220052c525f0f50aee4aa22ef550b71de48bb",
+  "C_Blender_runs": 0,
+  "C_model_writes": 0,
+  "C_actual_geometry_runs": 0,
+  "fixed_binding_check": "59/59",
+  "changed_meshes": 5,
+  "unmodified_meshes": 17,
+  "affected_old_pair_proofs": 95,
+  "static_source_differential": "passed",
+  "technical_document_fix": "separate ten immutable licenses/references from 95 obsolete geometry-specific pair proofs and interface descriptions",
+  "A_scope_decisions_pending": ["up to 6.5m old-air redistribution", "new bearing/frame contact target outside old 1% band", "nonhorizontal foundation/seat 3D area versus XY footprint target"],
+  "visual_review": "six fixed images viewed; side triangular seat remains visible in 2D; A decides effect",
+  "actual_geometry_review": "not_run",
+  "user_acceptance": "not_requested_for_proposal",
+  "report": "reports/B51_STATIC_REVIEW.md",
+  "next_action": "P submits fixed C result with B51 proposal to A; no model authorization inferred"
+}

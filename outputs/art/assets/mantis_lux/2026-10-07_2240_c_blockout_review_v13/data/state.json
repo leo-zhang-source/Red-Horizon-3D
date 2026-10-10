@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-10-07_2240_c_blockout_review_v13",
+  "source_runs": ["2026-10-06_2021_orientation_fix_v06", "2026-10-07_2202_approved_blockout_v11", "2026-10-07_2217_c_review_prep_v12"],
+  "project_stage_ref": "config/blender_workflow_control.json",
+  "project_stage": "blockout",
+  "role": "C independent inspection",
+  "status": "C_design_conformance_failed_return_A",
+  "deliverable_kind": "read-only independent blockout review",
+  "spec_path": "reports/SPEC.md",
+  "plan_path": "reports/PLAN.md",
+  "handoff_ref": "outputs/art/assets/mantis_lux/2026-10-07_2202_approved_blockout_v11/data/c_handoff.json",
+  "candidate": {"path": "outputs/art/assets/mantis_lux/2026-10-07_2202_approved_blockout_v11/workfiles/blockout_surface_v2.blend", "sha256": "b78aa4893dd1366578872d039215e04407ee097d768e521c1444a4610cbb37e6"},
+  "accepted_checkpoint": null,
+  "attempt_count": 1,
+  "validation": {
+    "handoff_hashes": {"status": "passed", "evidence": "logs/01_verify_handoff.log"},
+    "blender_scene": {"status": "passed", "evidence": "logs/02_c_scene_check.log", "hard_failures": 0},
+    "visual": {"status": "failed_approved_design_conformance", "evidence": ["data/visual_review.json", "reports/DESIGN_CONFORMANCE_REVIEW.md"], "views_personally_viewed": 9, "approved_design_references_personally_viewed": 2},
+    "quality_individual_large_forms": "failed_design_conformance",
+    "quality_overall_fit": "failed_design_conformance",
+    "quality_static_reasonableness": "numeric_structure_passed_visual_mechanism_expression_insufficient",
+    "independent_C": {"status": "structural_checks_passed_design_conformance_failed", "evidence": ["reports/INDEPENDENT_REVIEW.md", "reports/DESIGN_CONFORMANCE_REVIEW.md"]},
+    "user_blockout_acceptance": "rejected_design_deviation_as_relayed_by_A",
+    "dynamic_motion": "not_run",
+    "full_entry_navigation": "not_run",
+    "godot": "not_run"
+  },
+  "known_issues": ["C-01 propulsion shoulder and outlet", "C-02 main laser silhouette and support", "C-03 twin turret family", "C-04 swept fins", "C-05 armor zones and spines", "C-06 core structural language"],
+  "next_action": "Return the design-conformance findings to A for feedback and B assignment. This user-rejected candidate is not a B production baseline; pause blockout release. B decides and performs all modeling, assembly, rendering, export and technical delivery within the assigned target; C only performs read-only independent inspection and final checks on a newly frozen B result, then reports to A. No Blender, assembly, repair or production dispatch in this C turn."
+}

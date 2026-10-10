@@ -1,0 +1,71 @@
+{
+  "original_objects_preserved": 2252,
+  "rest_bounds_max_deviation_m": 4.76837158203125e-07,
+  "errors": [],
+  "translation_tests": [
+    {
+      "controller": "CTRL_Robot_Jaw_1",
+      "channel": "location",
+      "delta": 0.025,
+      "downstream_displacement_m": 0.025000095180985938
+    },
+    {
+      "controller": "CTRL_Crane_BridgeTravel",
+      "channel": "location",
+      "delta": 0.08,
+      "downstream_displacement_m": 0.07999992331951906
+    },
+    {
+      "controller": "CTRL_Crane_TrolleyTravel",
+      "channel": "location",
+      "delta": 0.08,
+      "downstream_displacement_m": 0.07999992331951906
+    },
+    {
+      "controller": "CTRL_Crane_Hoist",
+      "channel": "location",
+      "delta": 0.1,
+      "downstream_displacement_m": 0.09999990575011103
+    }
+  ],
+  "hoist_cable_endpoint_error_m": [
+    0.0,
+    0.0
+  ],
+  "hydraulic_aim_tests": [
+    {
+      "drive": "Robot_ShoulderHydraulic",
+      "shoulder_radians": 0,
+      "aim_error": 2.0314473658800125e-08
+    },
+    {
+      "drive": "Robot_ElbowHydraulic",
+      "shoulder_radians": 0,
+      "aim_error": 3.5390257835388184e-08
+    },
+    {
+      "drive": "Robot_ShoulderHydraulic",
+      "shoulder_radians": 0.1,
+      "aim_error": -8.149072527885437e-09
+    },
+    {
+      "drive": "Robot_ElbowHydraulic",
+      "shoulder_radians": 0.1,
+      "aim_error": 5.436595529317856e-08
+    },
+    {
+      "drive": "Robot_ShoulderHydraulic",
+      "shoulder_radians": -0.1,
+      "aim_error": 1.5133991837501526e-09
+    },
+    {
+      "drive": "Robot_ElbowHydraulic",
+      "shoulder_radians": -0.1,
+      "aim_error": 2.9103830456733704e-09
+    }
+  ],
+  "source_unchanged": true,
+  "human_objects": 0,
+  "door_min_z_m": 7.491215705871582,
+  "door_clearance_hits": []
+}

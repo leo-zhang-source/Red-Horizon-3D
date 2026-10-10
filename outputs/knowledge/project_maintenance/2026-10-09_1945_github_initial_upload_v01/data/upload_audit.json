@@ -1,0 +1,21 @@
+{
+  "selected_file_count": 5419,
+  "selected_bytes": 1089542875,
+  "scanned_text_files": 4558,
+  "credential_findings": [],
+  "broken_published_symlinks": [],
+  "files_at_least_50_mib": [],
+  "runtime_references_checked": 537,
+  "missing_runtime_references": [],
+  "game_files_in_baseline": 732,
+  "changed_game_files": [],
+  "omitted_game_files": [],
+  "production_control_unchanged": true,
+  "current_links_unchanged": true,
+  "limitations": [
+    "Pattern scan is not a guarantee that all confidential data is detected.",
+    "Static resource scan cannot prove arbitrary dynamically constructed paths or runtime behavior.",
+    "No model production, visual acceptance, or human gameplay testing is performed."
+  ],
+  "passed": true
+}

@@ -1,0 +1,28 @@
+{
+  "task": "P34_EVIDENCE_PROTOCOL_REVISION",
+  "B": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+  "project_stage_ref": "P34 TASK_CONTRACT",
+  "method_stage": [
+    "M1",
+    "M2"
+  ],
+  "status": "proposal_complete_pending_P_C_A",
+  "synthetic_attempts": 2,
+  "fixture_corrections": 1,
+  "synthetic_passed": 69,
+  "production_numeric": 0,
+  "prior_B48_used": 1,
+  "prior_B41_used": 1,
+  "new_production_budget": 0,
+  "model": 0,
+  "Blender": 0,
+  "render": 0,
+  "C_review": "pending",
+  "A_review": "pending",
+  "user_acceptance": "not_requested_this_protocol_stage",
+  "program_checks": "static and synthetic only",
+  "visual": "not_applicable",
+  "old_evidence": "read_only",
+  "future_completion_guaranteed": false,
+  "next_action": "P verify fixed handoff -> C protocol inspectability -> A decide future scope; no production autorun"
+}

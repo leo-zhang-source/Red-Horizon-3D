@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "objects": 494,
+  "required": [
+    "hub.lower.floor",
+    "hub.main.floor.S",
+    "hub.upper.floor.S",
+    "hub.stair.lower.A.treads",
+    "hub.stair.lower.B.treads",
+    "hub.stair.main.A.treads",
+    "hub.stair.main.B.treads",
+    "lift.platform",
+    "lift.platform.pivot",
+    "lift_access_main.0.floor",
+    "lift_access_upper.0.floor",
+    "lift_access_lower.0.floor"
+  ],
+  "scope": "independent module reopen and hierarchy; full-scene route geometry verified separately"
+}

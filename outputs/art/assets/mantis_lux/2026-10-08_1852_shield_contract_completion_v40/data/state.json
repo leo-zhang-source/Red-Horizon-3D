@@ -1,0 +1,56 @@
+{
+  "task": "P21_SHIELD_CONTRACT_COMPLETION",
+  "role": "B_SURFACE",
+  "phase": "document_completion_only",
+  "status": "contract_draft_fixed_for_P_C_A",
+  "candidate_model_path": null,
+  "last_accepted_model_changed": false,
+  "input_count": 106,
+  "spec": "reports/SPEC.md",
+  "plan": "reports/PLAN.md",
+  "manifest": "data/reference_manifest.json",
+  "main_contract": "reports/IMPLEMENTATION_CONTRACT_DRAFT.md",
+  "C_response": "reports/C_RESPONSE.md",
+  "evidence_schema": [
+    "reports/EVIDENCE_SCHEMA_DRAFT.md",
+    "data/evidence_schema_draft.json"
+  ],
+  "numeric_execution_count_this_task": 0,
+  "numeric_execution_budget": 0,
+  "model_execution_count_this_task": 0,
+  "model_budget": 0,
+  "prior_failure_counters_reset": false,
+  "technical_rules_active": false,
+  "method_count": 1,
+  "new_geometry_algorithm_implemented": false,
+  "new_geometric_measurements": false,
+  "program_check_scope": "static input hashes, saved structures, JSON and AST only",
+  "visual_review_this_batch": "not_applicable_no_new_visual_output",
+  "C_review": "pending",
+  "A_amendment_and_finite_execution_decision": "pending",
+  "proposed_allocation_m": {
+    "geom": "1/50000",
+    "store": "1/12500",
+    "total": "1/10000"
+  },
+  "historical_B39_allocation_status": "never_approved_not_modified",
+  "known_issue_records": [
+    "f672ea8363e9"
+  ],
+  "open_measurements": [
+    "full_source_H_and_authority_conflicts",
+    "complete_mapping_and_inverse_cover",
+    "protected_edge_representability",
+    "full_point_error_bounds",
+    "post_storage_3D_intersections_and_whole_foot_contact",
+    "finite_execution_resource_cost",
+    "actual_Blender_storage_evaluation_reopen_after_separate_authorization"
+  ],
+  "next_action": "P scope check and registration; independent C testability review; one A decision; no execution by this packet",
+  "registry_owner": "P",
+  "shared_control_edited": false,
+  "protected_previous_packet": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1830_shield_representation_proposal_v39/data/fixed_handoff.json",
+    "sha256": "2972899830de911100b8acaf1efa72a363749010040ff562e7af0d696487a5e9"
+  }
+}

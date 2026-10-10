@@ -1,0 +1,32 @@
+{
+  "task_id": "B18_core_contact_build_a1",
+  "registration_sha256": "9d58700df1397d180a4bc72e95c86098a63dbfaddf48396bdd841c72dd3551c2",
+  "scope_review": "accepted_for_bounded_execution",
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18",
+  "module_ids": [
+    "B14.core.base.05",
+    "B14.core.base.06",
+    "B14.core.pressure.05",
+    "B14.core.pressure.06",
+    "B14.core.basin.05",
+    "B14.core.basin.06",
+    "B14.core.emitter.05",
+    "B14.core.emitter.06",
+    "B14.core.brace.0",
+    "B14.core.brace.inset.0"
+  ],
+  "reviewed_scripts": [
+    "build_sample.py",
+    "model_utils.py"
+  ],
+  "findings": [
+    "P read entire two scripts and SPEC/input metadata. Writes only v18 candidate and metadata; source scenes read-only.",
+    "Mesh replacement limited to assigned core base.05/.06 and brace0/inset0; remaining assigned meshes unchanged except collection ownership. New meshes use permitted prefixes.",
+    "Materials, environment, cameras and reference geometry not intentionally edited; actual non-target comparison required after reopen.",
+    "Support declarations include genuine outer/shoulder/inner patches plus explicit free spans; neither successful save nor code review proves contact/topology/visual pass.",
+    "Independent selfcheck and C geometry/visual review still pending."
+  ],
+  "guard_preflight": "passed",
+  "registered_at": "2026-10-08T07:29:37.248945+00:00",
+  "model_execution": "by B only, not executed by P"
+}

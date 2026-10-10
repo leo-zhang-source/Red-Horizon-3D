@@ -1,0 +1,32 @@
+{
+  "role": "B_CORE",
+  "status": "read_only_complete_combined_evidence_pending_P_C",
+  "assignment": "P03_CARRIER_SOURCE_PROBE",
+  "project_stage_ref": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_0132_carrier_method_plan_v03/reports/TASK_CONTRACT.md",
+    "sha256": "364d77f4df74d23bde052635d97eb3606bd4a72c001da24eea7598c9d621af7a"
+  },
+  "method_stage": "read-only source prerequisite",
+  "modeling_authorized": false,
+  "model_attempts": 0,
+  "historical_visual_repairs": 3,
+  "prior_method_candidates": 4,
+  "prior_method_corrections": 3,
+  "candidate_source": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/workfiles/core_contact_a4.blend",
+    "sha256": "44cdea121e1513a8f996003796221b91357bc4a8217681fe622a25edf7307dfb"
+  },
+  "spec_path": "reports/SPEC.md",
+  "plan_path": "reports/PLAN.md",
+  "manifest_path": "data/scene_manifest.json",
+  "validation": {
+    "original_probe": "12_of_13_passed_original_false_retained",
+    "supplement": "same648sourceIDs_short_ray_error_under_original_threshold",
+    "source_author_assessment": "unique_continuous_source_supported_pending_P_C",
+    "actual_footprint": "area_and_half_mm_sampled_boundary_difference_open",
+    "C": "pending",
+    "visual": "not_authorized",
+    "user": "not_run"
+  },
+  "next_action": "C independently reviews fixed combined evidence and footprint difference; P may issue separate model task, none authorized here"
+}

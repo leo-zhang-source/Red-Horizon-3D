@@ -1,0 +1,26 @@
+{
+  "files": [
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2221_c_b48_r2_resource_stop_review_v01/reports/B48_R2_RESOURCE_STOP_REVIEW.md",
+      "sha256": "f7330658a2eb3eb7a0e6ece219fa74dbd590e6345e1bfe504cb493aa0dbeb3a1"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2221_c_b48_r2_resource_stop_review_v01/data/bindings_and_receipts.json",
+      "sha256": "bd2afea7b0c3b5d96eba77563419a6bc771eda7d49545633ba120c0fe5ad6934"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2221_c_b48_r2_resource_stop_review_v01/data/jsonl_prefix_audit.json",
+      "sha256": "fe9a299e137626930f8a45d84c9790fbd962e94f958d37195c18e0a8684af105"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2221_c_b48_r2_resource_stop_review_v01/data/clock_resource_audit.json",
+      "sha256": "ce066fb8c37eb25302c3777e1cce83f13c0346c799f70ba65bec8404d153d640"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2221_c_b48_r2_resource_stop_review_v01/data/registry_metadata.json",
+      "sha256": "47720f89e5daf3282e440fa880548c51d122e7b98163a59cfc3799245d56aba9"
+    }
+  ],
+  "P_verification": "logs/08_C_fixed_report_verify.log",
+  "scope": "read-only evidence and resource-stop review; no geometry acceptance"
+}

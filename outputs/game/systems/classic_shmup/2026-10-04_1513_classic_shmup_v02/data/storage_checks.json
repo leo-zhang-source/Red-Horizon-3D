@@ -1,0 +1,46 @@
+{
+	"all_pass": true,
+	"checks": [
+		{
+			"name": "eligible victory saves highest score",
+			"pass": true
+		},
+		{
+			"name": "settings saved successfully",
+			"pass": true
+		},
+		{
+			"name": "record serialized",
+			"pass": true
+		},
+		{
+			"name": "performance written with matching result",
+			"pass": true
+		},
+		{
+			"name": "performance percentile correct",
+			"pass": true
+		},
+		{
+			"name": "headless performance not reported as real FPS",
+			"pass": true
+		},
+		{
+			"name": "new round uses unique recording path",
+			"pass": true
+		},
+		{
+			"name": "practice run does not overwrite actual best",
+			"pass": true
+		},
+		{
+			"name": "best persists across scene instances",
+			"pass": true
+		},
+		{
+			"name": "independent music and effects settings persist",
+			"pass": true
+		}
+	],
+	"storage_scope": "isolated validation project user directory"
+}

@@ -1,0 +1,22 @@
+{
+  "AST": {
+    "prepare_registration_r2.py": 653,
+    "independent_audit_r2.py": 928,
+    "prepare_registration.py": 1136,
+    "run_neutral_supervised.py": 932,
+    "worker_neutral.py": 1310,
+    "test_audit_deadline.py": 280,
+    "worker_neutral_r2.py": 1602,
+    "run_neutral_supervised_r2.py": 978,
+    "test_synthetic.py": 999,
+    "exact_preflight.py": 2999,
+    "independent_audit.py": 836
+  },
+  "production_geometry_runs": 0,
+  "Blender_runs": 0,
+  "R1_preserved": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_2122_main_neutral_preflight_v49/data/registration_neutral.json",
+    "sha256": "ff553c6bb0ea210f22c33f13a0b54302876141eb76a58e3243f453d27112b6c3"
+  },
+  "deadline_fixture_pass": 6
+}

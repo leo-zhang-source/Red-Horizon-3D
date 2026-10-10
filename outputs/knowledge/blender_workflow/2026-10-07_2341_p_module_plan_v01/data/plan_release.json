@@ -1,0 +1,46 @@
+{
+  "version": "P01-r1",
+  "status": "released_by_P_after_A_confirmation",
+  "files": [
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/C_REVIEW_BASIS.md",
+      "sha256": "310271444167e6af054bb65fe24e01eef0f4371b3eb89f52469f9c25ba12b627"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/INTERFACE_CONTRACT.md",
+      "sha256": "215718fc5fce3866242c9bab599b939c3fb886a8e9c22e4ced6d40b21f60ca8a"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/INVENTORY.md",
+      "sha256": "55ceff51f11cf3025aaf1c971e06aa53f0e04a870094918698346dd3e30f3201"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/PLAN.md",
+      "sha256": "5511b200d55e177b5d849dc6927d9b90026788d294c82915740ffd1e7111290f"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/SPEC.md",
+      "sha256": "bfdb4a5593090f261d85e5959ab12e944cdf6eb1492c5e4cc6febdec014ba861"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/TASKS.md",
+      "sha256": "652eff41b2a7d16b12e85b3aa80d68c484c1ba700f20d838d4a59df044531e13"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/data/inputs.json",
+      "sha256": "445061339020f2f9345a29375ef43275e3c240561775a90a289f36db34e10025"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/data/interfaces.json",
+      "sha256": "909490f6fc08bdd6da77b7a47e684ee5770e617b95f1e63b14355e107ddf7cfc"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/data/module_ownership.json",
+      "sha256": "ab5d48653ac1fccbbc46f3cff69ab4094b63eb830eefbd0949f8a96ff319b188"
+    }
+  ],
+  "A_review": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-07_2339_planner_parallel_v07/reports/A_PLAN_REVIEW.md",
+    "sha256": "10fbbf8bfd7d85620c4592ccd23454ee4a773a1c02af4bbf46bf3f83595a865f"
+  }
+}

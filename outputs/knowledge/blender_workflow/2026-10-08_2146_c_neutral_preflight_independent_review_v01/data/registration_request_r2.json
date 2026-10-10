@@ -1,0 +1,112 @@
+{
+  "revision": "R2",
+  "mode": "one_actual_pure_json_independent_review",
+  "task": "C_P30_B49_NEUTRAL_PREFLIGHT_INDEPENDENT_REVIEW",
+  "fixed_B49_handoff_sha256": "6262cd61f724f3b7c9c7052761a5922561b7849573aa957d53e70894e2bcd399",
+  "scope": "26 frozen meshes, four ordered coordinate references; no B49 geometry kernel import",
+  "method": "exact binary64 coordinates scaled to common power-of-two integers; closed oriented edge/link/volume topology; all within-mesh i<j pairs with strict AABB early reject and exact segment-triangle clipping",
+  "inputs": [
+    {
+      "name": "B38_actual_geometry",
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/actual_geometry_r3.json",
+      "sha256": "a4d0b8637c25bbeae89926ba633decd1ef5b4c7c05e3c6ec8100bc360181d911"
+    },
+    {
+      "name": "B31_full_actual_geometry",
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+      "sha256": "701acfb9aca85d98f97c46b30d1bf1853be7e849df6d4220de02133d6b81cf68"
+    },
+    {
+      "name": "B38_scene_manifest",
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json",
+      "sha256": "da7ddf54c108601b9a30eaf2664846253203ba5b1e1493a6db661e36a36cf750"
+    },
+    {
+      "name": "B38_internal_joint_scope",
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/internal_joint_scope.json",
+      "sha256": "d7abba52827d2c738f23d9875be0fa26ecee6d4de53d5d8af5ed13f076c5c2c2"
+    },
+    {
+      "name": "B47_G0_reference_map",
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-08_2055_main_evidence_audit_v47/data/G0_reference_map.json",
+      "sha256": "d3bca5f4567802fe16b9e1f9bd5cc5b81b06a9cc00a189b8ba1f956befc31e81"
+    },
+    {
+      "name": "B38_candidate_blend_readonly",
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/workfiles/main_mount_correction2.blend",
+      "sha256": "fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a"
+    },
+    {
+      "name": "B49_fixed_handoff",
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-08_2122_main_neutral_preflight_v49/data/fixed_handoff.json",
+      "sha256": "6262cd61f724f3b7c9c7052761a5922561b7849573aa957d53e70894e2bcd399"
+    },
+    {
+      "name": "B49_neutral_result_claim",
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-08_2122_main_neutral_preflight_v49/data/neutral_result.json",
+      "sha256": "f84b189d6341aa76b1ed2dbd84ae6f349b600640162a31adc2228273c33ba346"
+    }
+  ],
+  "scripts": [
+    {
+      "name": "geom_core.py",
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/scripts/geom_core.py",
+      "sha256": "64f7f532166371bc1ede667849351c2d9bb07e1ab3fbe2bc36c81ae7fa85088a"
+    },
+    {
+      "name": "worker_independent_r2.py",
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/scripts/worker_independent_r2.py",
+      "sha256": "ba2c70f7fce623e062a1f24f29d59372219dcd578c2a929a5ff9654acf77a07d"
+    },
+    {
+      "name": "run_supervised_r2.py",
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/scripts/run_supervised_r2.py",
+      "sha256": "a08a8d7f80481c803dfc6555797b88854684726e77aa2776d431913592fb3758"
+    },
+    {
+      "name": "synthetic_controls.py",
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/scripts/synthetic_controls.py",
+      "sha256": "ad7bec2cd2a3d579ff4088a84aff6dfcee8b4026bc55b6efe70e5ac1f6cdab5c"
+    },
+    {
+      "name": "synthetic_supervisor_r2.py",
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/scripts/synthetic_supervisor_r2.py",
+      "sha256": "6d3622a4a0176b4bba26d24b816e71d69d08360717573877dea7f7be39354a34"
+    }
+  ],
+  "runtime_inputs": [
+    {
+      "name": "system_python3",
+      "path": "/usr/bin/python3",
+      "sha256": "34129c71a01a74f7f3b2443521519b2e5447553fa187f5fcafaaf8c42cc192e2"
+    }
+  ],
+  "worker_argv": [
+    "/usr/bin/python3",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/scripts/worker_independent_r2.py",
+    "--registration",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/data/registration_request_r2.json"
+  ],
+  "supervisor_argv": [
+    "/usr/bin/python3",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/scripts/run_supervised_r2.py",
+    "--registration",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/data/registration_request_r2.json"
+  ],
+  "journal_log": "outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/logs/08_actual_independent_supervisor_r2.log",
+  "process_tree_seconds": 300,
+  "process_tree_bytes": 3221225472,
+  "worker_seconds": 270,
+  "max_cells": 100000,
+  "max_narrow_pairs": 2000000,
+  "cell_count_definition": "retained input triangles; exact predicates do not construct arrangement cells",
+  "first_failure_stop": true,
+  "automatic_retry": false,
+  "actual_geometry_runs_so_far": 0,
+  "expected_outputs": [
+    "data/independent_result.json",
+    "data/independent_input_integrity_r2.json",
+    "data/independent_supervisor_result_r2.json",
+    "logs/09_independent_worker_r2.log"
+  ]
+}

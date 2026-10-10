@@ -1,0 +1,142 @@
+{
+  "task": "P38_CARRIER06_BOUNDED_TRIAL",
+  "status": "completed_trial_model_stage_failed_user_paused",
+  "received_at": "2026-10-09T00:53:48-07:00",
+  "hard_stop_at": "2026-10-09T01:53:48-07:00",
+  "readiness_deadline": "2026-10-09T01:08:48-07:00",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38/reports/TASK_CONTRACT.md",
+    "sha256": "880705f78961c82d203efc31adb3c33d624bbe06015a332dc8fec8c821d96b76"
+  },
+  "selected_module": "B16.core.contact.carrier.06",
+  "candidate_budget": 1,
+  "correction_budget": 1,
+  "candidate_used": 1,
+  "correction_used": 1,
+  "next_action": "User explicit future decision only; keep candidate and evidence read-only; old lines paused",
+  "events": [
+    {
+      "at": "2026-10-09T00:53:48-07:00",
+      "event": "trial_received"
+    },
+    {
+      "at": "2026-10-09T07:58:50.728354+00:00",
+      "event": "A_design_aligned_and_B_assignments_released"
+    },
+    {
+      "at": "2026-10-09T08:01:18.200888+00:00",
+      "event": "B concrete source-partition reconstruction route ready; author disclosed unregistered factory-startup environment query; no model change, process ended"
+    },
+    {
+      "at": "2026-10-09T08:07:11.660010+00:00",
+      "event": "B57 initial candidate command registered"
+    },
+    {
+      "at": "2026-10-09T08:08:35.321113+00:00",
+      "event": "initial payload failed old_top count; 249 normal-selected vs250 actual top including reversed face; no model output; one targeted correction approved"
+    },
+    {
+      "at": "2026-10-09T08:10:06.947538+00:00",
+      "event": "corrected unsupported guard under1-minute estimate; 97 guard cases do not erase disclosed unregistered environment command; old planar role-selected evidence marked affected"
+    },
+    {
+      "at": "2026-10-09T08:11:39.868195+00:00",
+      "event": "correction payload built exit0; fixed apply registered"
+    },
+    {
+      "at": "2026-10-09T08:14:29.365591+00:00",
+      "event": "real Blender candidate built; early original-light rendering released; B58 missing python-exit-code1 flagged before registration"
+    },
+    {
+      "at": "2026-10-09T08:16:58.661260+00:00",
+      "event": "C actual reopen source/candidate unchanged and1942 protected pass; B58 context assembly released"
+    },
+    {
+      "at": "2026-10-09T08:20:11.063723+00:00",
+      "event": "C actual structural failure; global pause restored, trial allowlist cleared"
+    }
+  ],
+  "preparation_checks": {
+    "inputs": "data/input_check.json",
+    "guard": "data/guard_checks.json",
+    "old_tasks_denied": 93,
+    "Blender_started": false
+  },
+  "visual_basis_review": {
+    "viewed": [
+      "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+      "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36/renders/preview/actual_sector06_failure_map_v2.png"
+    ],
+    "observation": "concept keeps low broad base and layered ring; source plot locates seam defect but is not material/light render",
+    "acceptance": "none for carrier06 yet"
+  },
+  "guard_maintenance": {
+    "started_at": "2026-10-09T00:56:00-07:00",
+    "completed_at": "2026-10-09T07:57:44.326726+00:00",
+    "estimated_minutes": "not precisely measured; recorded start/end interval about104 seconds, active tool work not separately instrumented",
+    "scope": "allowlist and expiry in existing guard, no new modeling pipeline",
+    "previous_estimate_invalid": "earlier under1 minute claim inconsistent with recorded interval; withdrawn"
+  },
+  "A_design_brief": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-09_0100_carrier06_design_alignment_v28/reports/DESIGN_BRIEF.md",
+    "sha256": "521977a80a41d8f9d25c76b2ad2f04192a2ae7851585e28bf565c51dc2a5effa"
+  },
+  "B_output": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57",
+  "assembly_output": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_context_trial_v58",
+  "C_output": "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01",
+  "readiness": {
+    "determined_at": "2026-10-09T08:01:18.200498+00:00",
+    "result": "same-domain carrier reconstruction concrete route reported; exact command registration pending",
+    "old_budget_conflict": false
+  },
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/workfiles/carrier06_correction1.blend",
+    "sha256": "5d8cf2eb4ac3872e927a6e2437762a8efe3032258555d078fde61650aeda34a0"
+  },
+  "first_images": {
+    "paths": [
+      "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/renders/preview/full_core.png",
+      "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/renders/preview/carrier06_top.png",
+      "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/renders/preview/carrier06_low.png"
+    ],
+    "P_actual_viewed_at": "2026-10-09T01:15:47-07:00",
+    "P_observation": "low wide ring silhouette retained; target occluded; protected base06 sharp faceting visible; cannot visually establish full contact",
+    "A_early": "no design block; hidden contact remains C responsibility",
+    "C_early": "red layer seam discontinuity requires attribution; no geometry rework requested"
+  },
+  "stopped_at": "2026-10-09T08:20:11.063723+00:00",
+  "stop_reason": "C4degenerate triangles and residual overlap; no geometry attempts remain",
+  "quality": {
+    "stage_passed": false,
+    "nonmanifold_edges": {
+      "source": 6,
+      "candidate": 0
+    },
+    "degenerate_triangles": {
+      "source": 0,
+      "candidate": 4
+    },
+    "projected_overlap_m2_per_surface": 6.821729243711161e-06,
+    "bottom_contact_range_m": [
+      0.004992694398367803,
+      0.005007459678751047
+    ],
+    "top_contact_m": 0.0050048828125,
+    "non_target_objects_preserved": 1942,
+    "footprint_boundary_hausdorff_m": 4.442933835924833e-06,
+    "C_extra_area_threshold": "withdrawn false positive; not B failure",
+    "pair_check": "not completed",
+    "context_reopen_and_visuals": "not executed",
+    "red_seam_cause": "unverified"
+  },
+  "process_stop_confirmations": {
+    "P": "no owned running processes",
+    "B57": "delivery confirms no running process",
+    "B58": "explicit no running process; check not started",
+    "C": "final report confirms no running process"
+  },
+  "final_report": "reports/TRIAL_RESULT.md",
+  "completed_at": "2026-10-09T08:27:07.523523+00:00",
+  "remaining_running_processes": 0,
+  "role_confirmations": "A/B57/B58/C stop confirmed; no final acceptance"
+}

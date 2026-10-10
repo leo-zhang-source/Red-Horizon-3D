@@ -1,0 +1,45 @@
+{
+  "task_id": "B20_BUILD_SAMPLE_A1",
+  "registration_sha256": "00e5faecf8d6657e5c46531d105781ef066e27a9a44a2b7d6104671d2b42603c",
+  "scope_review": "accepted_for_bounded_execution",
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_0012_surface_contact_sample_v20",
+  "module_ids": [
+    "B14.shield.inner.1",
+    "B14.shield.root.1",
+    "ext.rcs.-1.0.body",
+    "ext.rcs.-1.0.flange",
+    "ext.rcs.-1.0.mount",
+    "ext.rcs.-1.0.nozzle",
+    "ext.rcs.-1.0.throat",
+    "ext.rcs.-1.1.body",
+    "ext.rcs.-1.1.flange",
+    "ext.rcs.-1.1.mount",
+    "ext.rcs.-1.1.nozzle",
+    "ext.rcs.-1.1.throat",
+    "ext.rcs.1.0.body",
+    "ext.rcs.1.0.flange",
+    "ext.rcs.1.0.mount",
+    "ext.rcs.1.0.nozzle",
+    "ext.rcs.1.0.throat",
+    "ext.rcs.1.1.body",
+    "ext.rcs.1.1.flange",
+    "ext.rcs.1.1.mount",
+    "ext.rcs.1.1.nozzle",
+    "ext.rcs.1.1.throat",
+    "ext.repair_skin.lower",
+    "ext.repair_skin.upper"
+  ],
+  "reviewed_scripts": [
+    "build_sample.py",
+    "scene_records.py"
+  ],
+  "findings": [
+    "P read full production/helper scripts, bound parameter/SPEC; restore22 from source via library into isolated v20 candidate; original source not saved.",
+    "Source material references and parent transforms validated before save; imported orphan materials only removed in candidate.",
+    "Only two target shield meshes/modifiers rebuilt by B using source-constrained triangle surface; other objects comparison gates save.",
+    "All protections, actual bottom bearing/topology/coverage and same-view visual black-hole restoration still require independent selfcheck and C; no assembly or other surface module writes."
+  ],
+  "guard_preflight": "passed",
+  "registered_at": "2026-10-08T07:38:43.978994+00:00",
+  "model_execution": "by B only, not executed by P"
+}

@@ -1,0 +1,402 @@
+<title>07 号机库外观计划</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=Martian+Mono:wght@400;600&family=Big+Shoulders+Stencil+Display:wght@800&display=swap">
+<style>
+:root{
+  color-scheme:light;
+  --ground:#E7E8E3; --panel:#F3F3EF; --panel-2:#ECEDE8;
+  --ink:#1B1F23; --ink-2:#454B50; --muted:#6B7176; --rule:#C9CBC4; --rule-soft:#DADBD5;
+  --ochre:#D29B21; --ochre-ink:#7A5400; --oxide:#B4452C; --cyan:#1B7C85;
+  --sv-clad:#C9C4BB; --sv-edge:#8E8A83; --sv-rib:rgba(27,31,35,.13); --sv-steel:#474E54; --sv-door:#24282C;
+  --sv-doorpanel:#6A4130; --sv-plinth:#A99F94; --sv-roof:#777B7E; --sv-far:#D9D7D1; --sv-far-edge:#AFB1AB;
+  --sv-win:#6FBFCD; --sv-lamp:#F0CF8A; --sv-beacon:#D8412A; --sv-amber:#DB8F22; --sv-concrete:#BDB6AC;
+  --sv-berm:#C28B66; --sv-paint:#F4EEDF; --sv-num-edge:#5B5750;
+  --f-sans:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  --f-mono:"Martian Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --f-stencil:"Big Shoulders Stencil Display","Saira Stencil One","Arial Narrow",sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --ground:#121518; --panel:#1A1E22; --panel-2:#20252A;
+    --ink:#E8EBE7; --ink-2:#B8BEC2; --muted:#8A9196; --rule:#30373C; --rule-soft:#262C31;
+    --ochre:#E3B040; --ochre-ink:#EBC262; --oxide:#E36B45; --cyan:#56C2CB;
+    --sv-clad:#6B675F; --sv-edge:#4B4843; --sv-rib:rgba(0,0,0,.28); --sv-steel:#2E3439; --sv-door:#0D0F11;
+    --sv-doorpanel:#4D2F24; --sv-plinth:#58514A; --sv-roof:#5C6063; --sv-far:#2B3034; --sv-far-edge:#42494F;
+    --sv-win:#5DB3C2; --sv-lamp:#F0CF8A; --sv-beacon:#FF5B3E; --sv-amber:#F0A840; --sv-concrete:#5F5951;
+    --sv-berm:#7C5139; --sv-paint:#EFE6D2; --sv-num-edge:#2A2724;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --ground:#121518; --panel:#1A1E22; --panel-2:#20252A;
+  --ink:#E8EBE7; --ink-2:#B8BEC2; --muted:#8A9196; --rule:#30373C; --rule-soft:#262C31;
+  --ochre:#E3B040; --ochre-ink:#EBC262; --oxide:#E36B45; --cyan:#56C2CB;
+  --sv-clad:#6B675F; --sv-edge:#4B4843; --sv-rib:rgba(0,0,0,.28); --sv-steel:#2E3439; --sv-door:#0D0F11;
+  --sv-doorpanel:#4D2F24; --sv-plinth:#58514A; --sv-roof:#5C6063; --sv-far:#2B3034; --sv-far-edge:#42494F;
+  --sv-win:#5DB3C2; --sv-lamp:#F0CF8A; --sv-beacon:#FF5B3E; --sv-amber:#F0A840; --sv-concrete:#5F5951;
+  --sv-berm:#7C5139; --sv-paint:#EFE6D2; --sv-num-edge:#2A2724;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--f-sans);font-size:16px;line-height:1.75}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ochre);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:40px 32px 88px}
+@media (max-width:720px){.wrap{padding:24px 18px 64px}}
+
+.meta{display:flex;flex-wrap:wrap;gap:4px 18px;margin:0 0 18px;font-family:var(--f-mono);font-size:11.5px;letter-spacing:.06em;color:var(--muted)}
+.meta span:first-child{color:var(--ink);font-weight:600}
+h1{margin:0;font-weight:900;font-size:clamp(30px,4.4vw,44px);line-height:1.15;letter-spacing:.01em;text-wrap:balance}
+h1 .code{font-family:var(--f-stencil);font-weight:800;font-size:1.3em;letter-spacing:.03em;margin-right:.16em;vertical-align:-.06em;color:var(--oxide)}
+.lede{max-width:42em;margin:16px 0 0;font-size:17px;color:var(--ink-2)}
+.status{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.status li{padding:2px 9px;border:1px solid var(--rule);border-radius:2px;font-size:13px;color:var(--ink-2)}
+.status li.now{border-color:var(--ochre);color:var(--ochre-ink);font-weight:700}
+.hazard{height:8px;margin-top:28px;background:repeating-linear-gradient(135deg,var(--ochre) 0 12px,#1B1F23 12px 24px)}
+.toc{display:flex;flex-wrap:wrap;gap:6px 16px;margin:16px 0 0;padding:0;list-style:none;font-size:13px}
+.toc a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--rule)}
+.toc a:hover{color:var(--ink);border-color:var(--ochre)}
+
+section{margin-top:64px}
+h2{font-size:25px;font-weight:800;line-height:1.3;margin:0 0 8px;text-wrap:balance}
+h3{font-size:17px;font-weight:700;line-height:1.5;margin:0 0 4px}
+.thesis{margin:0 0 20px;font-size:17px;font-weight:500;max-width:42em}
+p{max-width:42em}
+code{font-family:var(--f-mono);font-size:.8em;background:var(--panel-2);padding:.08em .35em;border-radius:2px;overflow-wrap:anywhere}
+kbd{display:inline-block;min-width:1.7em;padding:0 .4em;font-family:var(--f-mono);font-size:12px;line-height:1.7;text-align:center;color:var(--ink);background:var(--panel);border:1px solid var(--rule);border-bottom-width:2px;border-radius:3px}
+.note{font-size:14px;color:var(--muted)}
+
+/* before / after slider */
+.viewbar{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.viewbar button{font:inherit;font-size:13px;line-height:1.5;padding:4px 11px;color:var(--ink-2);background:transparent;border:1px solid var(--rule);border-radius:3px;cursor:pointer}
+.viewbar button:hover{border-color:var(--ochre)}
+.viewbar button[aria-pressed="true"]{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+.cmp{position:relative;aspect-ratio:1280/803;overflow:hidden;border-radius:3px;background:#3B2A22;user-select:none;-webkit-user-select:none}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.cmp .after{clip-path:inset(0 0 0 var(--split,50%))}
+.cmp .rule{position:absolute;top:0;bottom:0;left:var(--split,50%);width:4px;transform:translateX(-50%);background:repeating-linear-gradient(180deg,#D29B21 0 12px,#1B1F23 12px 24px);pointer-events:none}
+.cmp .knob{position:absolute;top:50%;left:var(--split,50%);transform:translate(-50%,-50%);width:36px;height:36px;border-radius:50%;background:#1B1F23;border:2px solid #D29B21;display:grid;place-items:center;color:#F3F3EF;font:600 13px/1 var(--f-mono);letter-spacing:.1em;pointer-events:none}
+.cmp:focus-within .knob{box-shadow:0 0 0 3px var(--ground),0 0 0 5px var(--ochre)}
+.cmp input[type=range]{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
+.cmp .tag{position:absolute;top:12px;padding:2px 9px;font:600 11.5px/1.6 var(--f-mono);letter-spacing:.1em;color:#F3F3EF;background:rgba(27,31,35,.74);border-radius:2px;pointer-events:none}
+.cmp .tag.l{left:12px} .cmp .tag.r{right:12px}
+.figcap{margin:10px 0 0;font-size:13.5px;line-height:1.65;color:var(--muted);max-width:60em;min-height:3.3em}
+
+/* to-scale drawings */
+.drawing{margin-top:20px;padding:14px 12px 8px;background:var(--panel);border-radius:3px}
+.scroll-x{overflow-x:auto}
+.fig-svg{display:block;width:100%;height:auto;min-width:720px}
+.fig-svg text,.opt-svg text{font-family:var(--f-sans)}
+.g-ground{stroke:var(--ink-2);stroke-width:1.4}
+.g-old{stroke:var(--ink);stroke-width:1.2;stroke-dasharray:6 4;opacity:.75}
+.g-oldbox{fill:none;stroke:var(--ink);stroke-width:1;stroke-dasharray:4 3;opacity:.7}
+.g-clad{fill:var(--sv-clad);stroke:var(--sv-edge);stroke-width:.8}
+.g-rib{stroke:var(--sv-rib);stroke-width:1}
+.g-accent{fill:var(--oxide)}
+.g-plinth{fill:var(--sv-plinth)}
+.g-door{fill:var(--sv-door)}
+.g-doorpanel{fill:var(--sv-doorpanel)}
+.g-steel{fill:var(--sv-steel)}
+.g-hz{fill:url(#hz)}
+.hz-a{fill:#D29B21} .hz-b{fill:#1B1F23}
+.g-lamp{fill:var(--sv-lamp)}
+.g-win{fill:var(--sv-win)}
+.g-far{fill:var(--sv-far);stroke:var(--sv-far-edge);stroke-width:.8}
+.g-roof{fill:var(--sv-roof)}
+.g-beacon{fill:var(--sv-beacon)}
+.g-amber{fill:var(--sv-amber)}
+.g-concrete{fill:var(--sv-concrete);stroke:var(--sv-edge);stroke-width:.8}
+.g-berm{fill:var(--sv-berm)}
+.g-num{font-family:var(--f-stencil)!important;font-weight:800;font-size:92px;letter-spacing:.02em;fill:var(--sv-paint);stroke:var(--sv-num-edge);stroke-width:2px;paint-order:stroke}
+.g-hdr{font-family:var(--f-mono)!important;font-size:10px;letter-spacing:.12em;fill:var(--sv-paint)}
+.g-doort{font-size:13px;fill:#E8E4DC}
+.g-lbl{font-size:12.5px;fill:var(--ink-2)}
+.g-dim{stroke:var(--muted);stroke-width:1}
+.g-dimt{font-family:var(--f-mono)!important;font-size:11px;fill:var(--muted)}
+.mk circle{fill:var(--ink);stroke:var(--panel);stroke-width:2}
+.mk text{font-family:var(--f-mono)!important;font-size:11.5px;font-weight:600;fill:var(--panel)}
+.legend{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:10px 30px;counter-reset:mk}
+.legend li{counter-increment:mk;display:grid;grid-template-columns:24px 1fr;gap:10px;font-size:14px;line-height:1.6;color:var(--ink-2)}
+.legend li::before{content:counter(mk);display:grid;place-items:center;width:22px;height:22px;margin-top:1px;border-radius:50%;background:var(--ink);color:var(--panel);font:600 11px/1 var(--f-mono)}
+.legend b{color:var(--ink)}
+
+.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}
+@media (max-width:860px){.opts{grid-template-columns:1fr}}
+.opt{margin:0;padding:12px 14px 16px;background:var(--panel);border:1px solid transparent;border-radius:3px}
+.opt.pick{border-color:var(--ochre)}
+.opt-svg{display:block;width:100%;height:auto}
+.opt h3{margin:10px 0 4px;font-size:16px}
+.opt p{margin:0;font-size:14px;color:var(--ink-2)}
+
+.ledger{display:grid;grid-template-columns:repeat(3,1fr);gap:22px 30px;border-top:1px solid var(--rule);padding-top:18px}
+@media (max-width:820px){.ledger{grid-template-columns:1fr}}
+.ledger h3{display:flex;align-items:center;gap:8px;font-size:13px;letter-spacing:.14em;color:var(--muted)}
+.ledger h3::before{content:"";width:8px;height:8px;background:var(--rule)}
+.ledger .add h3::before{background:var(--oxide)}
+.ledger .touch h3::before{background:var(--ochre)}
+.ledger .keep h3::before{background:var(--cyan)}
+.ledger ul{margin:0;padding-left:1.1em;color:var(--ink-2);font-size:14.5px}
+.ledger li{margin:0 0 8px}
+
+.tbl-wrap{overflow-x:auto;margin-top:14px}
+table{border-collapse:collapse;font-size:14px;width:100%;min-width:560px}
+th,td{padding:7px 14px 7px 0;border-bottom:1px solid var(--rule-soft);text-align:left;vertical-align:top}
+th{font-weight:600;color:var(--muted);font-size:12.5px;line-height:1.5}
+tbody tr:last-child td{border-bottom:0}
+.num{font-family:var(--f-mono);font-size:12.5px;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+.decide{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.decide > li{padding:16px 0;border-bottom:1px solid var(--rule)}
+.decide h3{margin:0 0 6px;font-size:16px}
+.decide ul{margin:0;padding-left:1.15em;color:var(--ink-2)}
+.decide li li{margin:3px 0}
+.rec{display:inline-block;margin-right:6px;padding:0 5px;background:var(--ochre);color:#1B1F23;font-size:11.5px;font-weight:700;border-radius:2px;vertical-align:1px}
+.reply{margin:18px 0 0;padding:12px 16px;border-left:3px solid var(--ochre);background:var(--panel);max-width:none}
+
+.checks{list-style:none;margin:0;padding:0;columns:2 22rem;column-gap:36px}
+.checks li{break-inside:avoid;position:relative;padding-left:22px;margin:0 0 12px;color:var(--ink-2);font-size:15px}
+.checks li::before{content:"";position:absolute;left:2px;top:.62em;width:9px;height:9px;border:2px solid var(--cyan);border-radius:1px}
+.checks b{color:var(--ink)}
+.steps{margin:0;padding-left:1.5em;color:var(--ink-2)}
+.steps li{margin:0 0 10px;padding-left:4px}
+.steps b{color:var(--ink)}
+.limits{margin:0;padding-left:1.15em;color:var(--ink-2)}
+.limits li{margin:0 0 9px}
+footer{margin-top:72px;padding-top:16px;border-top:1px solid var(--rule);font-family:var(--f-mono);font-size:11.5px;color:var(--muted);letter-spacing:.04em}
+footer p{max-width:none;margin:0 0 4px;overflow-wrap:anywhere}
+</style>
+<div class="wrap">
+<header>
+  <p class="meta"><span>RED HORIZON 3D</span><span>机库外观 · 计划说明</span><span>批次 2026-09-13_0020 · 计划稿 v01</span><span>2026-09-13</span></p>
+  <h1><span class="code">07</span>号机库外观计划</h1>
+  <p class="lede">现在从外面看，机库是一个深棕色的平顶盒子。计划给它加上拱形屋顶、带警示条的大门框、07 编号和门前停机坪，室内一点不动。下面的对比图来自工程的临时副本，右边是我搭的草模，只用来看方向。</p>
+  <ul class="status" aria-label="进度">
+    <li class="now">计划稿（本页）</li><li>你检查、拍板</li><li>执行</li>
+  </ul>
+  <div class="hazard" aria-hidden="true"></div>
+  <ul class="toc">
+    <li><a href="#look">改完的样子</a></li><li><a href="#why">为什么像机库</a></li><li><a href="#roof">屋顶选哪种</a></li>
+    <li><a href="#breach">风暴破口</a></li><li><a href="#files">会动哪些文件</a></li><li><a href="#test">怎么检查</a></li>
+    <li><a href="#decide">需要你拍板</a></li><li><a href="#proof">怎么证明</a></li><li><a href="#limits">限制</a></li><li><a href="#steps">执行顺序</a></li>
+  </ul>
+</header>
+
+<section id="look" aria-labelledby="h-look">
+  <h2 id="h-look">改完大概是这个样子</h2>
+  <p class="thesis">拖动中间的警示条对比：左边是现在游戏里的截图，右边加上了草模。灯光、雾和地形都是游戏里原样的。</p>
+  <div class="viewbar" role="group" aria-label="选择机位" data-switch="cmp-look" data-caption="cap-look">
+    <button type="button" data-view="e1_front_approach" aria-pressed="true" data-cap="空中进场：离大门约 100 米、高 22 米，自由飞行回来时最常看到的角度。">空中进场</button>
+    <button type="button" data-view="e2_front_ground" aria-pressed="false" data-cap="门前地面：站在停机坪上看大门，人眼高度。门头下的泛光灯、警示条和 RED HORIZON 字样都在这一眼里。">门前地面</button>
+    <button type="button" data-view="e3_west_sunlit" aria-pressed="false" data-cap="西侧：向阳的一面。左边是风暴破口，墙上写着 RED HORIZON，右下是人员气闸。">西侧（向阳）</button>
+    <button type="button" data-view="e4_east_shade" aria-pressed="false" data-cap="东侧：背阴的一面。现在这里是一片黑墙，草模靠亮灯的车间窗户和屋面的光泽让它有了层次。">东侧（背阴）</button>
+    <button type="button" data-view="e5_rear_high" aria-pressed="false" data-cap="后方高处：后山墙也有 07，左侧屋角是撕开的破口。">后方高处</button>
+    <button type="button" data-view="e6_top_140m" aria-pressed="false" data-cap="140 米往下看：这是自由飞行允许的最高高度。屋顶上的 07 从门前进场的方向正着读。">140 米俯视</button>
+    <button type="button" data-view="e7_wide_establishing" aria-pressed="false" data-cap="远景：约 330 米外、高 110 米。拱顶轮廓和门前停机坪在远处也能认出来。">远景</button>
+  </div>
+  <div class="cmp" id="cmp-look">
+    <img class="before" src="img/e1_front_approach_now.jpg" alt="现在：空中进场" width="1280" height="803">
+    <img class="after" src="img/e1_front_approach_concept.jpg" alt="草模：空中进场" width="1280" height="803">
+    <span class="rule" aria-hidden="true"></span>
+    <span class="knob" aria-hidden="true">‹›</span>
+    <span class="tag l">现在</span><span class="tag r">草模</span>
+    <input type="range" min="0" max="100" value="50" aria-label="左右拖动，对比现在和草模">
+  </div>
+  <p class="figcap" id="cap-look">空中进场：离大门约 100 米、高 22 米，自由飞行回来时最常看到的角度。</p>
+  <p class="note">草模只有大形和配色，没有板缝、螺栓、窗框这些细节，正式版会更精细。它的外壳约 6 千个三角面，另有 {{EXTRA_NODES}} 个小道具，进游戏时生成用了 110–136 毫秒（多轮实测）。</p>
+</section>
+
+<section id="why" aria-labelledby="h-why">
+  <h2 id="h-why">为什么这样就像机库了</h2>
+  <p class="thesis">人认出机库，靠的是几样东西凑在一起：一道弧形屋顶，一面几乎和墙一样宽的大门，门上的编号，门前一块画着线的停机坪。现在这几样一样都没有。</p>
+  <figure class="drawing" style="margin:20px 0 0">
+    <div class="scroll-x"><!--FIG_FRONT--></div>
+    <figcaption class="figcap">方案 A 的正立面，按比例绘制，右侧刻度每格 5 米。虚线是现在平屋顶的高度。东侧车间、西侧气闸和灯杆在立面后方，颜色画得浅一些。</figcaption>
+  </figure>
+  <ol class="legend">
+    <li><span><b>拱形屋顶</b>：屋脊 21.7 米，比现在高 6.4 米，外面 9 道拱肋，和室内桁架一样每 6 米一道</span></li>
+    <li><span><b>橙红拱框</b>：把正面框出来，远处也认得出轮廓</span></li>
+    <li><span><b>07</b>：约 4 米高。前后山墙、屋顶、停机坪各一个</span></li>
+    <li><span><b>门头和泛光灯</b>：门头向外凸出 1.2 米，写 RED HORIZON · ARES FLIGHT OPS，下挂 3 盏泛光灯</span></li>
+    <li><span><b>警示条门柱</b>：黄黑斜纹，门柱下部 2.4 米和门头下沿</span></li>
+    <li><span><b>波纹墙板和腰线</b>：浅暖灰金属板，4.4–5 米高一道橙红腰线，呼应室内的橙色墙带</span></li>
+    <li><span><b>混凝土墙脚</b>：1.2 米高，积着一层火星尘，让建筑“种”在地上</span></li>
+    <li><span><b>航空障碍灯</b>：屋檐四角和屋脊两端，红灯慢闪</span></li>
+    <li><span><b>通信桅杆</b>：天线盘加顶端红灯，在屋顶后部</span></li>
+    <li><span><b>东侧车间</b>：一排亮灯的窗，背阴面也有生气</span></li>
+    <li><span><b>西侧人员气闸</b>：圆形舱门，门上一盏琥珀色灯</span></li>
+    <li><span><b>泛光灯杆</b>：14 米高，照停机坪，放在门前两角偏后，不挡起飞</span></li>
+  </ol>
+</section>
+
+<section id="roof" aria-labelledby="h-roof">
+  <h2 id="h-roof">屋顶选哪一种</h2>
+  <p class="thesis">三个方向按同一比例画在下面，虚线是现在的机库。我推荐 A。</p>
+  <div class="opts">
+    <figure class="opt pick">
+      <!--FIG_A-->
+      <figcaption><h3><span class="rec">推荐</span>A 拱顶</h3><p>最典型的机库轮廓。在旧平顶上面再盖一层弧形屋顶，占地不变，室内看不到变化。上面的草模就是这个方案。</p></figcaption>
+    </figure>
+    <figure class="opt">
+      <!--FIG_B-->
+      <figcaption><h3>B 平顶，加高门头</h3><p>改动最小：平顶不动，门头加高到 19 米、两侧加门塔。但从空中往下看，它还是一个方盒子。</p></figcaption>
+    </figure>
+    <figure class="opt">
+      <!--FIG_C-->
+      <figcaption><h3>C 火星掩体</h3><p>像半埋在沙里的混凝土防护棚，很有火星基地的味道。但两边各多占 7.5 米，正面要整个重做，工作量大约是 A 的两倍。</p></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="breach" aria-labelledby="h-breach">
+  <h2 id="h-breach">原来的风暴破口要保留</h2>
+  <p class="thesis">量尺寸时发现：现在的机库西墙后段缺了两块墙板，屋顶缺了一块 6 × 6 米的板。室内能看到天光，地上有掉下来的屋面板和碎片。这是之前故意做的损坏。</p>
+  <p>新外壳在同一个位置也撕开，而且比原来的洞大一圈，边上做成翘起的板子和断掉的檩条。这样室内抬头看破口，看到的还是天空，照进来的阳光也不变；从外面也能看出机库受过伤，和室内对得上。</p>
+  <p>还有一条规则保证室内不变：镜头在机库里时，只显示从大门看得到的门口部分（门框、门头、泛光灯、停机坪），屋顶、墙板和附属建筑先藏起来。原因是旧屋顶板之间有 6 厘米的缝、墙顶还有 3 厘米的缝，不藏的话，新外壳会从缝里和破口里露出来。镜头一出大门，外观就全部出现。</p>
+  <div class="viewbar" role="group" aria-label="选择破口机位" data-switch="cmp-breach" data-caption="cap-breach">
+    <button type="button" data-view="e8_breach_closeup" aria-pressed="true" data-cap="从外面看破口：屋顶和西墙在同一个角上撕开。">外面看</button>
+    <button type="button" data-view="i7_breach_from_floor" aria-pressed="false" data-cap="机库里从地面看破口：改前改后几乎一样，破口外面还是天空。">里面看破口</button>
+    <button type="button" data-view="i8_breach_looking_up" aria-pressed="false" data-cap="站在破口正下方抬头看：新屋顶的开口比旧洞大，视线不被挡住。">破口下抬头</button>
+  </div>
+  <div class="cmp" id="cmp-breach">
+    <img class="before" src="img/e8_breach_closeup_now.jpg" alt="现在：外面看破口" width="1280" height="803">
+    <img class="after" src="img/e8_breach_closeup_concept.jpg" alt="草模：外面看破口" width="1280" height="803">
+    <span class="rule" aria-hidden="true"></span>
+    <span class="knob" aria-hidden="true">‹›</span>
+    <span class="tag l">现在</span><span class="tag r">草模</span>
+    <input type="range" min="0" max="100" value="50" aria-label="左右拖动，对比现在和草模">
+  </div>
+  <p class="figcap" id="cap-breach">从外面看破口：屋顶和西墙在同一个角上撕开。</p>
+  <p>{{BREACH_SENTENCE}}</p>
+</section>
+
+<section id="files" aria-labelledby="h-files">
+  <h2 id="h-files">会动哪些文件</h2>
+  <div class="ledger">
+    <div class="add"><h3>新增</h3><ul>
+      <li>新文件夹 <code>场景/机库外观/</code>：外观生成脚本、场景、金属板着色器和中文说明，共 4 个文件</li>
+      <li>一个实现批次，存放截图、测试日志和报告</li></ul></div>
+    <div class="touch"><h3>只改一处</h3><ul>
+      <li><code>hangar_intro_3d.tscn</code>：加 1 个外观节点，共两行</li>
+      <li>写入前核对文件指纹；另一个会话改过就先停下，重新比对</li></ul></div>
+    <div class="keep"><h3>不碰</h3><ul>
+      <li><code>main.tscn</code>（正式灯光和环境）、<code>project.godot</code></li>
+      <li>登机、起飞准备、推进出库、自由飞行的脚本</li>
+      <li>v11 机库模型和碰撞，火星地表</li></ul></div>
+  </div>
+  <p>另一个会话正在做自由飞行。外观只多一个节点和一些碰撞，不改那边的代码。新屋顶和现在的墙一样，飞机撞上会被挡住。</p>
+</section>
+
+<section id="test" aria-labelledby="h-test">
+  <h2 id="h-test">做完后你可以这样检查</h2>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>在哪</th><th>怎么做</th><th>应该看到</th></tr></thead>
+    <tbody>
+      <tr><td>F5 机库</td><td>走出大门，回头看</td><td>拱形屋顶、红色拱框、07、带警示条的门框和停机坪</td></tr>
+      <tr><td>F5 机库</td><td>在机库里走一圈，看西侧后面的破口</td><td>和现在一样，破口外面还是天空</td></tr>
+      <tr><td>F5 机库</td><td>登机、起飞准备、按住 <kbd>W</kbd> 出库</td><td>和现在一样，飞机和镜头都不碰到新东西</td></tr>
+      <tr><td>自由飞行</td><td>绕机库飞一圈</td><td>屋顶上的 07、闪烁的红色障碍灯、东侧车间亮着的窗</td></tr>
+      <tr><td>自由飞行</td><td>低空冲向屋顶</td><td>被挡停，不会穿过去</td></tr>
+      <tr><td>任意时候</td><td><kbd>F1</kbd> 切换画质</td><td>低、中、高、原始四档都正常</td></tr>
+    </tbody></table></div>
+</section>
+
+<section id="decide" aria-labelledby="h-decide">
+  <h2 id="h-decide">需要你拍板的 5 件事</h2>
+  <ol class="decide">
+    <li><h3>1. 屋顶样式</h3><ul><li><span class="rec">推荐</span>A 拱顶</li><li>B 平顶，加高门头</li><li>C 火星掩体</li></ul></li>
+    <li><h3>2. 西侧的风暴破口</h3><ul><li><span class="rec">推荐</span>外面也保留，做成撕裂、翘起的样子</li><li>外面用篷布盖住（室内看破口会变暗，不再有天光）</li></ul></li>
+    <li><h3>3. 附属建筑</h3><ul><li><span class="rec">推荐</span>加东侧车间（亮灯的窗）和西侧人员气闸</li><li>不加，只做机库本身</li></ul></li>
+    <li><h3>4. 门前</h3><ul><li><span class="rec">推荐</span>停机坪加宽加长、画线、蓝色边灯、两根泛光灯杆、风向袋</li><li>只加宽停机坪和画线</li><li>门前不动</li></ul></li>
+    <li><h3>5. 大字标识</h3><ul><li><span class="rec">推荐</span>前后山墙、屋顶、停机坪写 07，西墙写 RED HORIZON</li><li>只在正门写 07</li><li>不写字</li></ul></li>
+  </ol>
+  <p class="reply">直接回复“按推荐执行”就行。想改哪一条，写上编号和选项，比如“1 选 B”或“4 门前不动”。</p>
+</section>
+
+<section id="proof" aria-labelledby="h-proof">
+  <h2 id="h-proof">我怎么证明做好了</h2>
+  <ul class="checks">
+    <li><b>机库里 8 个固定机位</b>（含看破口的 2 个）改前改后逐像素对比，差异不超过同一场景重拍两次的差异，只允许透过大门看到的门外景物变化</li>
+    <li><b>出库和自由飞行</b>的验证脚本全部通过；飞机 343 个碰撞体扫过出库路线，不碰任何新东西</li>
+    <li><b>飞机撞新屋顶</b>会被挡停；地面玩家贴着新墙走，走不进去</li>
+    <li><b>室外 8 个机位</b>截图，颜色按取样亮度调，不凭肉眼</li>
+    <li><b>中画质档实测</b>：机库里帧时间增加不超过 0.3 毫秒，室外不超过 1.5 毫秒</li>
+    <li><b>低、中、原始</b>三档画质截图检查</li>
+  </ul>
+  <h3 style="margin-top:28px">草模已经实测的数字</h3>
+  <p class="note">同一台电脑（Apple M4）、中画质档。室外机位在 3420×2146 下拍；拍到一半外接大屏断开了，机库里的机位改为改前、改后都在 1280×720 下重拍，所以两组的帧时间不能互相比。帧时间受后台程序影响，只看量级；正式版会交替测三轮取平均。</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>机位</th><th>绘制调用</th><th>阴影绘制调用</th><th>帧时间（毫秒）</th></tr></thead>
+    <tbody>
+      {{PERF_ROWS}}
+    </tbody></table></div>
+  <div class="tbl-wrap" style="margin-top:22px"><table>
+    <thead><tr><th>机库里的机位</th><th>明显变化的像素</th><th>变化很大的像素</th><th>同一场景重拍的差异</th></tr></thead>
+    <tbody>
+      {{INTERIOR_ROWS}}
+    </tbody></table></div>
+  <p class="note">“明显变化”指任一颜色通道差超过 10/255，“变化很大”指超过 30/255。{{INTERIOR_NOTE}}</p>
+</section>
+
+<section id="limits" aria-labelledby="h-limits">
+  <h2 id="h-limits">目前知道的限制</h2>
+  <ul class="limits">
+    <li>草模只有大形和配色。正式版会补上板缝、螺栓、灯罩和墙面的尘痕；正面的 07 现在偏淡，会加深色描边提高对比度。</li>
+    <li>草模西侧那张图里，从破口能看到屋顶夹层里反着的 07。重拍前已经把夹层封上，正式版也会这样做。</li>
+    <li>门前原来那块停机坪和新加的部分颜色不一样，正式版会统一。</li>
+    <li>自由飞行的离地保护只认地形、不认机库，这是现状。屋脊加高 6 米后，低空撞机库会更早被挡停。要不要让飞机自动避开机库，由负责飞行的会话决定。</li>
+    <li>这次不修门、不改室内、不做夜景。</li>
+  </ul>
+</section>
+
+<section id="steps" aria-labelledby="h-steps">
+  <h2 id="h-steps">执行顺序</h2>
+  <ol class="steps">
+    <li><b>建新批次</b>，记录受保护文件的指纹，备份机库场景文件。</li>
+    <li><b>写 <code>场景/机库外观/</code></b>：外观生成、金属板着色器、碰撞和参数，每个脚本做语法检查。</li>
+    <li><b>在临时副本里接入</b>，室外 8 个机位截图，按取样亮度调颜色和比例。</li>
+    <li><b>室内 8 个机位逐像素对比</b>，再截低、中、原始三档画质。</li>
+    <li><b>跑出库和自由飞行的验证脚本</b>，加“撞屋顶被挡停”和“贴墙走”两个新测试，前后测性能。</li>
+    <li><b>核对指纹后接入正式工程</b>，再回归一轮，写交付报告，登记批次。</li>
+  </ol>
+  <p>执行完我会发给你：改了什么、前后对比图、测试结果，以及在 Godot 里怎么看。</p>
+</section>
+
+<footer>
+  <p>技术计划 reports/technical_plan.md · 截图 renders/comparison/ · 测量 data/compare_*.json · 草模 scripts/concept_arch_a.gd</p>
+  <p>outputs/game/levels/red_horizon_hangar/exterior/2026-09-13_0020_exterior_plan_v01</p>
+</footer>
+</div>
+
+<script>
+for (const box of document.querySelectorAll('.cmp')) {
+  const range = box.querySelector('input[type=range]');
+  const apply = () => box.style.setProperty('--split', range.value + '%');
+  range.addEventListener('input', apply);
+  apply();
+  // Exterior shots are 3420×2146 and interior shots 1280×720: follow each image's own shape.
+  const before = box.querySelector('.before');
+  const fit = () => { if (before.naturalWidth) box.style.aspectRatio = before.naturalWidth + ' / ' + before.naturalHeight; };
+  before.addEventListener('load', fit);
+  fit();
+}
+for (const bar of document.querySelectorAll('.viewbar')) {
+  const box = document.getElementById(bar.dataset.switch);
+  const cap = document.getElementById(bar.dataset.caption);
+  bar.addEventListener('click', (event) => {
+    const button = event.target.closest('button[data-view]');
+    if (!button) return;
+    for (const other of bar.querySelectorAll('button')) other.setAttribute('aria-pressed', String(other === button));
+    const view = button.dataset.view;
+    const name = button.textContent.trim();
+    const before = box.querySelector('.before');
+    const after = box.querySelector('.after');
+    before.src = 'img/' + view + '_now.jpg';
+    before.alt = '现在：' + name;
+    after.src = 'img/' + view + '_concept.jpg';
+    after.alt = '草模：' + name;
+    cap.textContent = button.dataset.cap;
+  });
+}
+</script>

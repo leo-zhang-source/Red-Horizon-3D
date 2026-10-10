@@ -1,0 +1,12 @@
+{
+  "mode": "built-in image_gen",
+  "image": "renders/concept/energy_core_proposal.png",
+  "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d",
+  "prompt": "data/concept_prompt.txt",
+  "reference_sources": [
+    "v09整舰概念配色与材料",
+    "一号游戏boss核心.png的机械层次与环形识别"
+  ],
+  "modeling_performed": false,
+  "visual_review": "实际查看概念图：三层结构与侧轮廓清楚，弹幕为右下角示意；环数/弹数与光晕不是游戏参数。"
+}

@@ -1,0 +1,115 @@
+{
+  "target_objects": {
+    "B14.shield.root.1": [
+      "B26.root.1"
+    ],
+    "B14.shield.inner.1": [
+      "B26.inner.1",
+      "B26.inner.2",
+      "B26.inner.3"
+    ]
+  },
+  "roles": [
+    {
+      "surface_role": "original_bridge_lower",
+      "id_pattern": "bridge.orig.i.lower",
+      "B40_B44_table": "references.bridge_bottom"
+    },
+    {
+      "surface_role": "original_bridge_upper",
+      "id_pattern": "bridge.orig.i.upper",
+      "B40_B44_table": "references.bridge_top"
+    },
+    {
+      "surface_role": "completion_bridge_lower",
+      "id_pattern": "bridge.completion.c.lower",
+      "B40_B44_table": "completion_targets.lower"
+    },
+    {
+      "surface_role": "completion_bridge_upper",
+      "id_pattern": "bridge.completion.c.upper",
+      "B40_B44_table": "completion_targets.upper"
+    },
+    {
+      "surface_role": "side_lower_curve",
+      "id_pattern": "bridge.side.side.j.lower_curve",
+      "B40_B44_table": "protected_boundary"
+    },
+    {
+      "surface_role": "side_upper_curve",
+      "id_pattern": "bridge.side.side.j.upper_curve",
+      "B40_B44_table": "protected_boundary"
+    },
+    {
+      "surface_role": "bridge_vertical_band",
+      "id_pattern": "bridge.side.side.j.vertical",
+      "B40_B44_table": "plate_side/bridge_side"
+    },
+    {
+      "surface_role": "original_plate_lower",
+      "id_pattern": "plate.part.k.lower",
+      "B40_B44_table": "plate_declared.lower"
+    },
+    {
+      "surface_role": "original_plate_upper",
+      "id_pattern": "plate.part.k.upper",
+      "B40_B44_table": "plate_declared.upper"
+    },
+    {
+      "surface_role": "plate_exterior_vertical",
+      "id_pattern": "plate.part.edge.vertical",
+      "B40_B44_table": "plate_side"
+    },
+    {
+      "surface_role": "internal_bridge_plate",
+      "id_pattern": "interface.bridge_plate.segment",
+      "B40_B44_table": "internal_attachment"
+    },
+    {
+      "surface_role": "foot_sole",
+      "id_pattern": "foot.f.sole",
+      "B40_B44_table": "foot_sole"
+    },
+    {
+      "surface_role": "foot_upper_attachment",
+      "id_pattern": "foot.f.upper",
+      "B40_B44_table": "foot_upper"
+    },
+    {
+      "surface_role": "foot_wall",
+      "id_pattern": "foot.f.edge.wall",
+      "B40_B44_table": "foot_side"
+    },
+    {
+      "surface_role": "plate_foot_attachment",
+      "id_pattern": "interface.plate_foot.f",
+      "B40_B44_table": "attachment_topology"
+    }
+  ],
+  "expected_source_counts": {
+    "original_bridge_bottom": 1840,
+    "original_side_segments": 18,
+    "feet": 12,
+    "plate_source_declarations": 87,
+    "physical_components": 4,
+    "source_triangles": 3863
+  },
+  "material": "B14.ceramic_violet",
+  "parent": null,
+  "matrix_world": "identity",
+  "protected": "all previous batches, models, 22 restore references, current, Godot, old2D; no writes",
+  "geometry_created": false,
+  "original_input_refs": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0259_shield_local_bridge_proposal_v27/data/bridge_proposal_v3.json",
+      "sha256": "648bb96e358963ee8113b612f837513612391e9015e4f7c36686d352980a5c28",
+      "bytes": 5169775
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0259_shield_local_bridge_proposal_v27/data/updated_proposal_final_v3.json",
+      "sha256": "397d55f18100b73485ac53359d2726e4d9d92be1063cfe05bbeecaa6388fa708",
+      "bytes": 225552
+    }
+  ],
+  "expected_M_spec_sha256": "e9f5f85ff3b21292bd7303775c4cac4e324999bec28060287cd991afd1ad4439"
+}

@@ -1,0 +1,24 @@
+{
+  "run_id": "2026-10-08_2122_main_neutral_preflight_v49",
+  "title": "B weapons P30 exact neutral representation and closed-component preflight",
+  "status": "pending_review",
+  "source_runs": [
+    "2026-10-08_2055_main_evidence_audit_v47",
+    "2026-10-08_1821_main_mount_correction2_v38"
+  ],
+  "main_artifacts": [
+    "reports/NEUTRAL_RESULT.md",
+    "data/state_final.json",
+    "data/supervisor_result.json",
+    "data/fixed_handoff.json"
+  ],
+  "tags": [
+    "mantis_lux",
+    "B_WEAPONS",
+    "P30",
+    "neutral_preflight",
+    "model0",
+    "continuous_unknown"
+  ],
+  "note": "neutral_preflight_pass_pending_C; single registered R2 attempt; no model/Blender/render/Mask/containment; P serial registry"
+}

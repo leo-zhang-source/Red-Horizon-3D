@@ -1,0 +1,23 @@
+import bpy,json,time,sys
+from pathlib import Path
+R=Path(__file__).resolve().parent.parent
+start=time.monotonic();bpy.ops.wm.read_factory_settings(use_empty=True);bpy.ops.import_scene.gltf(filepath=str(R/'exports/mantis_lux_blockout.glb'))
+expected=json.loads((R/'data/export_expected.json').read_text());actual={o.name:o for o in bpy.data.objects if o.type=='MESH'};results=[]
+def ck(n,p,d=None):results.append({'name':n,'passed':bool(p),'detail':d})
+ck('mesh_names_preserved',set(expected)==set(actual),{'expected':len(expected),'actual':len(actual)})
+max_error=0;bad=[]
+for name,rec in expected.items():
+ if name not in actual:continue
+ o=actual[name];v=[o.matrix_world@p.co for p in o.data.vertices]
+ lo=[min(p[i] for p in v) for i in range(3)];hi=[max(p[i] for p in v) for i in range(3)]
+ err=max(abs(a-b) for a,b in zip(lo+hi,rec['bounds_min']+rec['bounds_max']));max_error=max(max_error,err)
+ if err>.02:bad.append(name)
+ck('mesh_world_bounds_within_2cm',not bad,{'max_error_m':max_error,'bad':bad})
+ck('four_weapon_pivot_chains',all(bpy.data.objects['weapon.%d.pitch'%i].parent.name=='weapon.%d.yaw'%i for i in range(4)))
+ck('stable_ids_exported',all(o.get('asset_id')==o.name for o in actual.values()))
+materials=set(m.name for o in actual.values() for m in o.data.materials if m)
+expected_materials=set(n for rec in expected.values() for n in rec['materials'])
+ck('materials_preserved',materials==expected_materials,sorted(materials))
+ck('no_game_or_absolute_asset_dependencies',not any(i.source=='FILE' and not i.packed_file and i.filepath for i in bpy.data.images))
+result={'passed':all(r['passed'] for r in results),'checks':results,'import_seconds':time.monotonic()-start,'note':'Blender glTF roundtrip only; target Godot appearance/performance not tested.'}
+(R/'data/export_check.json').write_text(json.dumps(result,indent=2));print(json.dumps(result,indent=2));assert result['passed']

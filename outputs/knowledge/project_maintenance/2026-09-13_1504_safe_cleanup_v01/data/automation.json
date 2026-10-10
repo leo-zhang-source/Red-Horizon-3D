@@ -1,0 +1,14 @@
+{
+  "automation_id": "red-horizon-3d-2",
+  "name": "Red Horizon 3D 安全清理",
+  "status": "ACTIVE",
+  "schedule_local": "每周日 04:00（America/Los_Angeles）",
+  "actions": [
+    "validate-policy",
+    "scan",
+    "collect --apply",
+    "trash-expired --apply"
+  ],
+  "quiet_when_unchanged": true,
+  "permanent_delete_supported": false
+}

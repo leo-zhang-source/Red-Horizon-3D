@@ -1,0 +1,3 @@
+# C scope — fixed B34/P15 low main-mount numeric proposal
+
+Independent read-only review of the single frozen numerical layout. Bind P15 contract and B34 packet by SHA-256; recompute actual-source footprint/contact, B24/B34 same-basis height and thickness, rigid nine-piece shift, full-scene protection/count, sampled versus continuous external separation, open-hull supplemental exclusion, layer interfaces, and continuous stern projection. View final side/front/low-aft diagrams and compare with v09 design direction. C reports technical facts and limitations to A/P; only A decides whether upper rotating frame projection may overhang the actual stern. No B algorithm replay, Blender, model, or parameter edit.

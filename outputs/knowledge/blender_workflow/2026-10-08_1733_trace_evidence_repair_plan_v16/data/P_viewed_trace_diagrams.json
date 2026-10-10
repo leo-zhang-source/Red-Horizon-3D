@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1733_trace_evidence_repair_v35/previews/final/root_context.png",
+      "sha256": "291936edf5bdc52b1f379234039f32dad49e05faf6d0a7ec73830c5144faf607",
+      "actually_viewed": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1733_trace_evidence_repair_v35/previews/final/node_local.png",
+      "sha256": "0cb7aabfab948ccbf4f25a62dca58012e4400077285ffaa266d78f64c6b0184d",
+      "actually_viewed": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1733_trace_evidence_repair_v35/previews/final/node_rounding.png",
+      "sha256": "90e6ceedcec942f643242f9b15642bf5df38bb907599bdc49d177d9ad2d8658a",
+      "actually_viewed": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1733_trace_evidence_repair_v35/previews/final/sliver_detail.png",
+      "sha256": "fc8419f9fce508cc7ab0d9dba3a28943f10e701f430dc1cb74640d947355f284",
+      "actually_viewed": true
+    }
+  ],
+  "findings": [
+    "Two long micron-width cells share failed node and use different nearest fields; diagram illustrates field-domain extrapolation, not design repair.",
+    "Root context/local/micron window are readable; sliver detail explicitly uses unequal meter/micrometer axes.",
+    "Missing line provenance and candidate-nearness ancestry limitations remain; replacement method is unexecuted."
+  ],
+  "status": "P actual diagram viewing; independent C method review pending fixed handoff"
+}

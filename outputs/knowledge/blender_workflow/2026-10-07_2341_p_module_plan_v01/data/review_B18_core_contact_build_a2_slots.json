@@ -1,0 +1,27 @@
+{
+  "task_id": "B18_core_contact_build_a2_slots",
+  "registration_sha256": "3de226a215399ca9d1211f1dbf45d7b3943f8002052a3619e3363f61eded441c",
+  "scope_review": "accepted_for_bounded_execution",
+  "module_ids": [
+    "B14.core.base.05",
+    "B14.core.base.06",
+    "B14.core.pressure.05",
+    "B14.core.pressure.06",
+    "B14.core.basin.05",
+    "B14.core.basin.06",
+    "B14.core.emitter.05",
+    "B14.core.emitter.06",
+    "B14.core.brace.0",
+    "B14.core.brace.inset.0"
+  ],
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18",
+  "findings": [
+    "P reviewed full prior scripts plus all a2 helper/build diffs and final material-slot alternative.",
+    "Same two sectors/brace10-ID scope; closes common boundary T junctions before solid faces, conforms inset to actual top, adjusts local support transition within original footprint and dark backing clearance.",
+    "Three original materials kept in unused slots of allowed base.05; no fake-user/source shader changes, no new face assignments.",
+    "Only new a2 candidate/output files; source/a1 untouched. First geometry correction; all same strict checks and C recheck required."
+  ],
+  "guard_preflight": "passed",
+  "registered_at": "2026-10-08T07:50:48.496646+00:00",
+  "model_execution": "by B only, not executed by P"
+}

@@ -1,0 +1,51 @@
+{
+  "checks": {
+    "one_closed_oriented_positive_solid": false,
+    "source_candidate_bytes_unchanged": true,
+    "1942_non_targets_exact": true,
+    "target_object_nonmesh_exact": true,
+    "materials_worlds_presentation_exact": true,
+    "target_material_names_exact": true,
+    "all_target_faces_valid_material": true,
+    "scene_object_count_exact": true
+  },
+  "passed": false,
+  "source_topology": {
+    "vertices": 346,
+    "triangles": 690,
+    "nonmanifold_edges": 6,
+    "orientation_errors": 0,
+    "degenerate_triangles": 0,
+    "duplicate_triangles": 2,
+    "components": [
+      346
+    ],
+    "signed_volume_m3": 400.2703978999326
+  },
+  "candidate_topology": {
+    "vertices": 372,
+    "triangles": 740,
+    "nonmanifold_edges": 0,
+    "orientation_errors": 0,
+    "degenerate_triangles": 4,
+    "duplicate_triangles": 0,
+    "components": [
+      372
+    ],
+    "signed_volume_m3": 400.2823553064808
+  },
+  "source_mesh_counts": [
+    346,
+    690
+  ],
+  "candidate_mesh_counts": [
+    372,
+    740
+  ],
+  "source_materials": [
+    "B14.titanium"
+  ],
+  "candidate_materials": [
+    "B14.titanium"
+  ]
+}

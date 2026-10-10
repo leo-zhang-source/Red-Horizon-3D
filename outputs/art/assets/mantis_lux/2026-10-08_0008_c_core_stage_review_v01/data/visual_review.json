@@ -1,0 +1,24 @@
+{
+  "reviewer_role": "C independent read-only inspection",
+  "reviewer_thread": "01a119ef-aef0-74e0-8cdd-26096f530faa",
+  "candidate_sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+  "handoff_sha256": "c70762ebc0c11b6fd0a823a36b083b92cba9acf4607f25cdc2903c6a7a9614ae",
+  "personally_viewed": [
+    "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+    "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+    "outputs/art/assets/mantis_lux/2026-10-07_2351_core_module_v16/renders/preview/core_top.png",
+    "outputs/art/assets/mantis_lux/2026-10-07_2351_core_module_v16/renders/preview/core_low.png",
+    "outputs/art/assets/mantis_lux/2026-10-07_2351_core_module_v16/renders/preview/core_side.png",
+    "outputs/art/assets/mantis_lux/2026-10-07_2351_core_module_v16/renders/preview/core_under_support.png",
+    "outputs/art/assets/mantis_lux/2026-10-07_2351_core_module_v16/renders/preview/overall.png"
+  ],
+  "observations": {
+    "top": "The candidate retains a recognizable red circular core, segmented outer sectors and eight broad bronze braces. The smooth dark red convex lens occupies the dominant central read, while the recessed basin is visually weak and a small bright disk reads attached on top.",
+    "low_and_side": "A continuous dark gap separates the upper segmented pressure ring from the exposed bright emitter band; the band reads as a luminous plate between layers rather than a channel mounted in dark structure. Broad braces are present but their outer foot, upper ring shoulder and inner landing do not read as one supported load path.",
+    "under_support": "The core lower skirt and braces have visible volume, but the brace connection across levels and the lower foundation's seating against the deck are not visually established. Nearby black openings are part of the wider R3 context and are not assigned to B_CORE by these images alone.",
+    "overall": "The red circular landmark remains visible from ship scale. Its local layered mechanical language is simplified relative to v10; the overall ship image does not prove final cross-module fit."
+  },
+  "design_visual_result": "failed_for_this_fixed_stage_candidate",
+  "independent_geometry_measurement": "not_run_no_registered_C_Blender_task",
+  "author_measurements": "Read as diagnostic evidence only; not independently repeated by C."
+}

@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "check_reopen",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "module_check",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "visual_review",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "export_check",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "preview links",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "deliverables",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source remains readonly",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "runtime unchanged",
+      "passed": true,
+      "detail": {
+        "count": 728,
+        "bad": []
+      }
+    }
+  ],
+  "sha256": {
+    "models/checkpoints/mantis_lux_exterior_v05.blend": "8c4db1c9e3737639d8ac835886d2e93f429797a8bae61895bf04e1e0fe0e03ed",
+    "models/propulsion_assembly_v05.blend": "2b4468312c2fb49a9853005fc1e45e435434877beba4ed91da97a156a84bf619",
+    "exports/mantis_lux_exterior_v05.glb": "30cb0c66c8909b5b7b962be32aab98ef16c2af447fa1b7af5d0b9d219874eab8"
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "handoff_v2_sha256": "9451daedffd62eff412763ca54584bb63f4e39344a45de7b0ae5e50df9b4c055",
+  "local_references": 24,
+  "input_references": 389,
+  "hash_mismatch": [],
+  "candidate_blend_sha256": "fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a",
+  "C2029_report_sha256": "05e9cd8692e595a53934941427a09df03584b4d6dab13bb8a610a5084b198a0e",
+  "license_copy_equal_original": true,
+  "original_scope_sha256": "d7abba52827d2c738f23d9875be0fa26ecee6d4de53d5d8af5ed13f076c5c2c2",
+  "licenses": 10,
+  "unique_pairs": 10,
+  "side_counts": {
+    "-1": 5,
+    "1": 5
+  },
+  "rows_with_explicit_frame_field": 8,
+  "rows_without_explicit_frame_field": 2,
+  "signed_x_intervals": [
+    [
+      33,
+      41
+    ],
+    [
+      33,
+      45
+    ],
+    [
+      48,
+      60
+    ],
+    [
+      59.5,
+      60
+    ],
+    [
+      62.2,
+      64
+    ]
+  ],
+  "all_reference_mesh_files_bound": true,
+  "license_rows": {
+    "B14.laser.trunnion.-1/B14.laser.optical_hull": {
+      "side": -1,
+      "signed_x_interval": [
+        33,
+        45
+      ],
+      "raw_reference_object": "B14.laser.trunnion.-1",
+      "raw_reference_translation": [
+        0,
+        -16,
+        -14
+      ],
+      "frame_present": true,
+      "exact_region_present": true
+    },
+    "B14.laser.trunnion.-1/B14.laser.rear_collar": {
+      "side": -1,
+      "signed_x_interval": [
+        33,
+        41
+      ],
+      "raw_reference_object": "B14.laser.trunnion.-1",
+      "raw_reference_translation": [
+        0,
+        -16,
+        -14
+      ],
+      "frame_present": true,
+      "exact_region_present": true
+    },
+    "B14.laser.trunnion.-1/B14.laser.yoke.-1": {
+      "side": -1,
+      "signed_x_interval": [
+        48,
+        60
+      ],
+      "raw_reference_object": "B14.laser.trunnion.-1",
+      "raw_reference_translation": [
+        0,
+        -16,
+        -14
+      ],
+      "frame_present": true,
+      "exact_region_present": true
+    },
+    "B14.laser.trunnion.-1/B14.laser.axle_cap.-1": {
+      "side": -1,
+      "signed_x_interval": [
+        62.2,
+        64
+      ],
+      "raw_reference_object": "B14.laser.trunnion.-1",
+      "raw_reference_translation": [
+        0,
+        -16,
+        -14
+      ],
+      "frame_present": true,
+      "exact_region_present": true
+    },
+    "B14.laser.yoke.-1/B14.laser.yoke_trim.-1": {
+      "side": -1,
+      "signed_x_interval": [
+        59.5,
+        60
+      ],
+      "raw_reference_object": "B14.laser.yoke_trim.-1",
+      "raw_reference_translation": [
+        0,
+        -16,
+        -14
+      ],
+      "frame_present": false,
+      "exact_region_present": true
+    },
+    "B14.laser.trunnion.1/B14.laser.optical_hull": {
+      "side": 1,
+      "signed_x_interval": [
+        33,
+        45
+      ],
+      "raw_reference_object": "B14.laser.trunnion.1",
+      "raw_reference_translation": [
+        0,
+        -16,
+        -14
+      ],
+      "frame_present": true,
+      "exact_region_present": true
+    },
+    "B14.laser.trunnion.1/B14.laser.rear_collar": {
+      "side": 1,
+      "signed_x_interval": [
+        33,
+        41
+      ],
+      "raw_reference_object": "B14.laser.trunnion.1",
+      "raw_reference_translation": [
+        0,
+        -16,
+        -14
+      ],
+      "frame_present": true,
+      "exact_region_present": true
+    },
+    "B14.laser.trunnion.1/B14.laser.yoke.1": {
+      "side": 1,
+      "signed_x_interval": [
+        48,
+        60
+      ],
+      "raw_reference_object": "B14.laser.trunnion.1",
+      "raw_reference_translation": [
+        0,
+        -16,
+        -14
+      ],
+      "frame_present": true,
+      "exact_region_present": true
+    },
+    "B14.laser.trunnion.1/B14.laser.axle_cap.1": {
+      "side": 1,
+      "signed_x_interval": [
+        62.2,
+        64
+      ],
+      "raw_reference_object": "B14.laser.trunnion.1",
+      "raw_reference_translation": [
+        0,
+        -16,
+        -14
+      ],
+      "frame_present": true,
+      "exact_region_present": true
+    },
+    "B14.laser.yoke.1/B14.laser.yoke_trim.1": {
+      "side": 1,
+      "signed_x_interval": [
+        59.5,
+        60
+      ],
+      "raw_reference_object": "B14.laser.yoke_trim.1",
+      "raw_reference_translation": [
+        0,
+        -16,
+        -14
+      ],
+      "frame_present": false,
+      "exact_region_present": true
+    }
+  },
+  "scope": "SHA and literal frozen-license identity only; no actual geometry/angle/volume computation"
+}

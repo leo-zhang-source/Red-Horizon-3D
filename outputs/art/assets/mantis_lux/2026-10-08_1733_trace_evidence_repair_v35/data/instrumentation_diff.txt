@@ -1,0 +1,51 @@
+--- frozen_B33_trace_failed_node.py
++++ B35_trace_failed_node.py
+@@ -51,7 +51,13 @@
+ with (R/'data/execution_started.json').open('x') as marker:
+  json.dump({'diagnostic_execution_budget':1,'model_budget':0,'argv':sys.argv,'status':'started','script_sha256':file_sha(Path(__file__))},marker,indent=2)
+ def describe(g):
+- return {'geometry':mapping(g),'wkb_sha256':hashlib.sha256(g.wkb).hexdigest(),'area':g.area,'length':g.length,'bounds':list(g.bounds),'valid':g.is_valid}
++ # Evidence representation only. Do not change or filter the mathematical inputs.
++ if g is None:return {'representation_status':'missing_none','geometry':None,'reason':'pre_union boundary is None; no exact spatial ancestry can be inferred from this entry'}
++ try:
++  if g.is_empty:return {'representation_status':'empty','geometry':mapping(g),'wkb_sha256':hashlib.sha256(g.wkb).hexdigest(),'area':g.area,'length':g.length,'bounds':[],'valid':g.is_valid}
++  return {'representation_status':'represented','geometry':mapping(g),'wkb_sha256':hashlib.sha256(g.wkb).hexdigest(),'area':g.area,'length':g.length,'bounds':list(g.bounds),'valid':g.is_valid}
++ except (AttributeError,TypeError,ValueError,NotImplementedError) as error:
++  return {'representation_status':'unsupported','geometry':None,'python_type':type(g).__name__,'error_type':type(error).__name__,'error':str(error),'reason':'Evidence serializer cannot represent this item; no spatial ancestry is claimed'}
+ def membership(q,xy):
+  p=Point(xy);g=q['g'];return {'covers':g.covers(p),'distance_m':g.distance(p),'plane_bottom_z':field(q['plane'],xy)}
+ def write_failed_trace(part,orig,domain,sources,feet,line_metadata,network,cells,patches,node,indices,zz,spread):
+@@ -62,7 +68,14 @@
+  def edge_record(a,b):
+   aa=[a[0]*G,a[1]*G];bb=[b[0]*G,b[1]*G];edge=LineString([aa,bb]);origins=[]
+   for li,m in enumerate(line_metadata):
+-   line=m['pre_union'];distance=edge.distance(line)
++   line=m['pre_union'];line_description=describe(line)
++   if line_description['representation_status']!='represented':
++    row={k:v for k,v in m.items() if k not in ['original','pre_union','unrounded_extended_line']}
++    row.update(line_index=li,pre_union=line_description,exact_overlap_length=None,edge_length_not_within_1_5_grid_buffer=None,min_distance=None,original=describe(m['original']) if 'original' in m else m.get('original_edge'),provenance_status='unmatched_missing_empty_or_unsupported_metadata',limitation='Entry preserved in original lines/network; serializer skips spatial comparison only. Inclusion here does not establish ancestry of this edge.')
++    if 'unrounded_extended_line' in m:row['unrounded_extended_line']=describe(m['unrounded_extended_line'])
++    origins.append(row)
++    continue
++   distance=edge.distance(line)
+    if distance>G*2:continue
+    residual=edge.difference(line.buffer(G*1.5)).length
+    exact=edge.intersection(line).length
+@@ -75,7 +88,7 @@
+   ring=patch['ring'];where=[i for i,p in enumerate(ring) if p==node];edges=[]
+   for j in where:edges.extend([edge_record(ring[j-1],ring[j]),edge_record(ring[j],ring[(j+1)%len(ring)])])
+   cp=patch['trace_representative'];si=patch['source_index'];rows=[source_record(int(i),cp) for i in sorted(set(indices)|set(patch['trace_tree_hits'])|set(patch['trace_covers'])|{si})];g=patch['poly'];chosen=sources[si]['g'];rawring=patch['trace_raw_ring'];records.append({'cell_id':patch['trace_id'],'polygon':describe(g),'raw_integer_ring':rawring,'dense_integer_ring':ring,'dense_world_ring':[[x*G,y*G] for x,y in ring],'representative_xy':cp,'representative_inside_cell':g.covers(Point(cp)),'selection_branch':patch['trace_branch'],'tree_hits':patch['trace_tree_hits'],'cover_indices':patch['trace_covers'],'selected_source_index':int(si),'foot_code':patch['foot_code'],'source_memberships':rows,'cell_area_outside_chosen_approved_domain':g.difference(chosen).area,'cell_area_outside_approved_root':g.difference(orig).area,'cell_area_outside_snapped_root':g.difference(domain).area,'incident_edges':edges})
+- result={'status':'expected_failed_assertion_reproduced_and_stopped' if tuple(world)==EXPECTED_XY and abs(spread-EXPECTED_SPREAD)<1e-12 else 'unexpected_failure_stopped','part_id':part['id'],'world_xy':world,'integer_xy':node,'spread_m':spread,'unchanged_threshold_m':P['position_tolerance_m'],'incident_source_indices_with_duplicates':[int(i) for i in indices],'incident_source_indices_unique':[int(i) for i in sorted(set(indices))],'incident_heights':{str(i):field(sources[i]['plane'],world) for i in sorted(set(indices))},'incident_cells':records,'root_domain':describe(orig),'snapped_root_domain':describe(domain),'failed_node_root_membership':{'original_covers':orig.covers(Point(world)),'original_distance':orig.distance(Point(world)),'snapped_covers':domain.covers(Point(world)),'snapped_distance':domain.distance(Point(world))},'cell_count':len(cells),'source_count':len(sources),'grid_m':G,'B27_bridge_distance_m':Point(world).distance(Polygon(B['local_boundary'])),'environment':{'python':sys.version,'executable':sys.executable,'shapely':shapely.__version__,'geos':shapely.geos_version_string,'platform':platform.platform()},'model_created':False,'compiler_advanced_past_assertion':False,'alternative_algorithm_executed':False,'input_hash_mismatches_after':[q['path'] for q in INPUTS if file_sha(ROOT/q['path'])!=q['sha256']]}
++ result={'status':'expected_failed_assertion_reproduced_and_stopped' if tuple(world)==EXPECTED_XY and abs(spread-EXPECTED_SPREAD)<1e-12 else 'unexpected_failure_stopped','part_id':part['id'],'world_xy':world,'integer_xy':node,'spread_m':spread,'unchanged_threshold_m':P['position_tolerance_m'],'incident_source_indices_with_duplicates':[int(i) for i in indices],'incident_source_indices_unique':[int(i) for i in sorted(set(indices))],'incident_heights':{str(i):field(sources[i]['plane'],world) for i in sorted(set(indices))},'incident_cells':records,'root_domain':describe(orig),'snapped_root_domain':describe(domain),'failed_node_root_membership':{'original_covers':orig.covers(Point(world)),'original_distance':orig.distance(Point(world)),'snapped_covers':domain.covers(Point(world)),'snapped_distance':domain.distance(Point(world))},'unrepresented_line_metadata':[dict({k:v for k,v in m.items() if k not in ['original','pre_union','unrounded_extended_line']},line_index=i,pre_union=describe(m['pre_union']),original=describe(m['original']) if 'original' in m else m.get('original_edge')) for i,m in enumerate(line_metadata) if describe(m['pre_union'])['representation_status']!='represented'],'provenance_limitation':'Missing/empty/unsupported pre_union entries remain unchanged in the mathematical network. Their IDs and available original metadata are recorded, but exact edge ancestry is not inferred from absence or proximity.','cell_count':len(cells),'source_count':len(sources),'grid_m':G,'B27_bridge_distance_m':Point(world).distance(Polygon(B['local_boundary'])),'environment':{'python':sys.version,'executable':sys.executable,'shapely':shapely.__version__,'geos':shapely.geos_version_string,'platform':platform.platform()},'model_created':False,'compiler_advanced_past_assertion':False,'alternative_algorithm_executed':False,'input_hash_mismatches_after':[q['path'] for q in INPUTS if file_sha(ROOT/q['path'])!=q['sha256']]}
+  (R/'data/incident_trace.json').write_text(json.dumps(result,indent=2));print(json.dumps({'status':result['status'],'cell_ids':[q['cell_id'] for q in records],'branches':[q['selection_branch'] for q in records],'source_indices':result['incident_source_indices_unique'],'spread_m':spread,'input_hash_mismatches':result['input_hash_mismatches_after']},indent=2))
+ 
+ allout={};summaries=[]
+@@ -144,7 +157,7 @@
+     write_failed_trace(part,orig,domain,sources,feet,line_metadata,network,cells,patches,xy,indices,zz,spread)
+     expected=(part['id']=='B26.root.1' and world==EXPECTED_XY and abs(spread-EXPECTED_SPREAD)<1e-12)
+     if not expected:raise
+-    print('Recorded the expected original assertion and stopped. No node heights, model mesh, Blender or replacement algorithm executed.')
++    print('Recorded the expected original assertion and stopped. Earlier numeric nodes were evaluated; no production mesh, Blender or replacement algorithm executed.')
+     raise SystemExit(0)
+    value=float(np.float32((min(zz)+max(zz))*.5));nodez[xy]=value;maxfloat=max(maxfloat,max(abs(value-z) for z in zz));assert maxfloat<=P['position_tolerance_m']
+   raise RuntimeError('Known failed root event was not reproduced; stop without advancing to any other part')

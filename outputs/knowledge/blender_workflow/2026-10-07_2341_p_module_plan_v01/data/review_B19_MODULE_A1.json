@@ -1,0 +1,29 @@
+{
+  "task_id": "B19_MODULE_A1",
+  "registration_sha256": "482cdcd87bfaa4bc3646485f5357b3f8fea634550120c7530d6326e634083ac1",
+  "scope_review": "accepted_for_bounded_execution",
+  "module_ids": [
+    "B14.laser.fitted_plinth",
+    "B14.laser.foundation",
+    "B14.laser.bearing",
+    "B14.laser.bearing_inlay",
+    "B14.laser.yoke.-1",
+    "B14.laser.yoke.1",
+    "B14.laser.yoke_trim.-1",
+    "B14.laser.yoke_trim.1",
+    "B14.laser.trunnion.-1",
+    "B14.laser.trunnion.1",
+    "B14.laser.axle_cap.-1",
+    "B14.laser.axle_cap.1"
+  ],
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_0012_weapon_support_sample_v19",
+  "findings": [
+    "P reviewed a1 diff: sew contact sheet before extrusion to remove documented interior wall, no silhouette/axis change.",
+    "Three original materials kept in unused slots of allowed pad; no source shader changes or face assignments.",
+    "P actually viewed a0 side/section/context; current open high support visually fails. A effect review pending; technical cleanup alone cannot qualify visual fidelity.",
+    "Only bounded existing12 IDs and permitted webs; fresh a1 candidate, no source/a0 overwrite."
+  ],
+  "guard_preflight": "passed",
+  "registered_at": "2026-10-08T07:50:48.609394+00:00",
+  "model_execution": "by B only, not executed by P"
+}

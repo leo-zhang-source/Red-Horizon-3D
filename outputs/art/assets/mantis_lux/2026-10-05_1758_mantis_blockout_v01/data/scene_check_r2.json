@@ -1,0 +1,514 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "name": "hull_length_1200m",
+      "passed": true,
+      "detail": 1200.0
+    },
+    {
+      "name": "player_length_12m",
+      "passed": true,
+      "detail": 12.0
+    },
+    {
+      "name": "length_ratio_100",
+      "passed": true,
+      "detail": 100.0
+    },
+    {
+      "name": "triangle_budget",
+      "passed": true,
+      "detail": 18494
+    },
+    {
+      "name": "object_budget",
+      "passed": true,
+      "detail": 287
+    },
+    {
+      "name": "unique_stable_ids",
+      "passed": true,
+      "detail": 331
+    },
+    {
+      "name": "weapon_0_hierarchy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "weapon_1_hierarchy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "weapon_2_hierarchy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "weapon_3_hierarchy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "door_leaf_outside_opening_-1",
+      "passed": true,
+      "detail": [
+        [
+          159.0,
+          -363.0,
+          -12.0
+        ],
+        [
+          229.0,
+          -359.0,
+          68.0
+        ]
+      ]
+    },
+    {
+      "name": "door_leaf_outside_opening_1",
+      "passed": true,
+      "detail": [
+        [
+          371.0,
+          -363.0,
+          -12.0
+        ],
+        [
+          441.0,
+          -359.0,
+          68.0
+        ]
+      ]
+    },
+    {
+      "name": "entry_clear_140x80_sampled",
+      "passed": false,
+      "detail": [
+        {
+          "x": 231,
+          "z": -10,
+          "object": "hull.lower",
+          "point": [
+            231.0,
+            -462.8328552246094,
+            -10.0
+          ]
+        },
+        {
+          "x": 231,
+          "z": 0,
+          "object": "hull.lower",
+          "point": [
+            231.0,
+            -497.3471374511719,
+            0.0
+          ]
+        },
+        {
+          "x": 231,
+          "z": 15,
+          "object": "hull.upper",
+          "point": [
+            231.0,
+            -487.883544921875,
+            15.0
+          ]
+        },
+        {
+          "x": 231,
+          "z": 40,
+          "object": "hull.upper",
+          "point": [
+            231.0,
+            -420.1543273925781,
+            40.0
+          ]
+        },
+        {
+          "x": 231,
+          "z": 60,
+          "object": "hull.upper",
+          "point": [
+            231.0,
+            -355.67449951171875,
+            60.0
+          ]
+        },
+        {
+          "x": 231,
+          "z": 67,
+          "object": "hull.upper",
+          "point": [
+            231.0,
+            -333.1065673828125,
+            67.0
+          ]
+        },
+        {
+          "x": 240,
+          "z": -10,
+          "object": "hull.lower",
+          "point": [
+            240.0,
+            -452.78759765625,
+            -10.0
+          ]
+        },
+        {
+          "x": 240,
+          "z": 0,
+          "object": "hull.lower",
+          "point": [
+            240.0,
+            -492.0971374511719,
+            0.0
+          ]
+        },
+        {
+          "x": 240,
+          "z": 15,
+          "object": "hull.upper",
+          "point": [
+            240.0,
+            -482.633544921875,
+            15.0
+          ]
+        },
+        {
+          "x": 240,
+          "z": 40,
+          "object": "hull.upper",
+          "point": [
+            240.0,
+            -406.7305908203125,
+            40.0
+          ]
+        },
+        {
+          "x": 240,
+          "z": 60,
+          "object": "hull.upper",
+          "point": [
+            240.0,
+            -342.2507629394531,
+            60.0
+          ]
+        },
+        {
+          "x": 240,
+          "z": 67,
+          "object": "hull.upper",
+          "point": [
+            240.0,
+            -319.705810546875,
+            67.0
+          ]
+        },
+        {
+          "x": 270,
+          "z": -10,
+          "object": "hull.lower",
+          "point": [
+            270.0,
+            -408.0418395996094,
+            -10.0
+          ]
+        },
+        {
+          "x": 270,
+          "z": 0,
+          "object": "hull.lower",
+          "point": [
+            270.0,
+            -455.63409423828125,
+            0.0
+          ]
+        },
+        {
+          "x": 270,
+          "z": 15,
+          "object": "hull.upper",
+          "point": [
+            270.0,
+            -442.5845947265625,
+            15.0
+          ]
+        },
+        {
+          "x": 270,
+          "z": 40,
+          "object": "hull.upper",
+          "point": [
+            270.0,
+            -361.98480224609375,
+            40.0
+          ]
+        },
+        {
+          "x": 270,
+          "z": 60,
+          "object": "hull.upper",
+          "point": [
+            270.0,
+            -314.9841613769531,
+            60.0
+          ]
+        },
+        {
+          "x": 270,
+          "z": 67,
+          "object": "hull.upper",
+          "point": [
+            270.0,
+            -299.23516845703125,
+            67.0
+          ]
+        },
+        {
+          "x": 300,
+          "z": -10,
+          "object": "hull.lower",
+          "point": [
+            300.0,
+            -371.6513671875,
+            -10.0
+          ]
+        },
+        {
+          "x": 300,
+          "z": 0,
+          "object": "hull.lower",
+          "point": [
+            300.0,
+            -410.8883361816406,
+            0.0
+          ]
+        },
+        {
+          "x": 300,
+          "z": 15,
+          "object": "hull.upper",
+          "point": [
+            300.0,
+            -397.8388366699219,
+            15.0
+          ]
+        },
+        {
+          "x": 300,
+          "z": 40,
+          "object": "hull.upper",
+          "point": [
+            300.0,
+            -339.5106201171875,
+            40.0
+          ]
+        },
+        {
+          "x": 300,
+          "z": 60,
+          "object": "hull.upper",
+          "point": [
+            300.0,
+            -294.5135803222656,
+            60.0
+          ]
+        },
+        {
+          "x": 330,
+          "z": -10,
+          "object": "hull.lower",
+          "point": [
+            330.0,
+            -351.1807861328125,
+            -10.0
+          ]
+        },
+        {
+          "x": 330,
+          "z": 0,
+          "object": "hull.lower",
+          "point": [
+            330.0,
+            -384.39288330078125,
+            0.0
+          ]
+        },
+        {
+          "x": 330,
+          "z": 15,
+          "object": "hull.upper",
+          "point": [
+            330.0,
+            -375.28631591796875,
+            15.0
+          ]
+        },
+        {
+          "x": 330,
+          "z": 40,
+          "object": "hull.upper",
+          "point": [
+            330.0,
+            -319.0400390625,
+            40.0
+          ]
+        },
+        {
+          "x": 360,
+          "z": -10,
+          "object": "hull.lower",
+          "point": [
+            360.0,
+            -330.7101745605469,
+            -10.0
+          ]
+        },
+        {
+          "x": 360,
+          "z": 0,
+          "object": "hull.lower",
+          "point": [
+            360.0,
+            -363.92230224609375,
+            0.0
+          ]
+        },
+        {
+          "x": 360,
+          "z": 15,
+          "object": "hull.upper",
+          "point": [
+            360.0,
+            -354.81573486328125,
+            15.0
+          ]
+        },
+        {
+          "x": 360,
+          "z": 40,
+          "object": "hull.upper",
+          "point": [
+            360.0,
+            -302.84051513671875,
+            40.0
+          ]
+        },
+        {
+          "x": 369,
+          "z": -10,
+          "object": "hull.lower",
+          "point": [
+            369.0,
+            -324.6195068359375,
+            -10.0
+          ]
+        },
+        {
+          "x": 369,
+          "z": 0,
+          "object": "hull.lower",
+          "point": [
+            369.0,
+            -357.7811279296875,
+            0.0
+          ]
+        },
+        {
+          "x": 369,
+          "z": 15,
+          "object": "hull.upper",
+          "point": [
+            369.0,
+            -348.674560546875,
+            15.0
+          ]
+        },
+        {
+          "x": 369,
+          "z": 40,
+          "object": "hull.upper",
+          "point": [
+            369.0,
+            -299.64422607421875,
+            40.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "continuous_flight_and_walk_paths",
+      "passed": false,
+      "detail": [
+        {
+          "route": "flight_route",
+          "segment": 0,
+          "offset": -5.5,
+          "object": "hull.upper",
+          "point": [
+            294.5,
+            -406.042236328125,
+            15.0
+          ]
+        },
+        {
+          "route": "flight_route",
+          "segment": 0,
+          "offset": 0,
+          "object": "hull.upper",
+          "point": [
+            300.0,
+            -397.8388366699219,
+            15.0
+          ]
+        },
+        {
+          "route": "flight_route",
+          "segment": 0,
+          "offset": 5.5,
+          "object": "hull.upper",
+          "point": [
+            305.5,
+            -392.00396728515625,
+            15.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "walk_floor_continuity",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "human_headroom_4m",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "protected_originals_unchanged",
+      "passed": true,
+      "detail": {
+        "count": 555,
+        "changed": []
+      }
+    },
+    {
+      "name": "external_dependencies_present",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "scene_reopened",
+      "passed": true,
+      "detail": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-05_1758_mantis_blockout_v01/workfiles/mantis_blockout_r2.blend"
+    }
+  ],
+  "triangles": 18494,
+  "asset_meshes": 287,
+  "seconds": 3.783655292005278,
+  "limits": "Geometric samples only; no Godot physics, frame-rate or human playtest claim."
+}

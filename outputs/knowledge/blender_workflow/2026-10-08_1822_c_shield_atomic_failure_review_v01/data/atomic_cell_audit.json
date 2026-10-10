@@ -1,0 +1,234 @@
+{
+  "checks": {
+    "saved_graph_failure_cell_identity": true,
+    "independent_shoelace_positive_exact_area": true,
+    "witness_and_centroid_strictly_inside_root": true,
+    "entire_positive_cell_inside_approved_root": true,
+    "all_51_source_piece_polygons_exactly_triangulated": true,
+    "no_declared_piece_owner_at_two_points": true,
+    "entire_positive_cell_has_zero_source_piece_intersection": true,
+    "three_failure_edges_have_frozen_provenance": true,
+    "all_saved_graph_edges_have_some_origin": true,
+    "all_three_vertices_recomputed_from_original_constraints": true
+  },
+  "passed": true,
+  "exact_area": "4466429450689198827676896473938579267458488405502775/5055801181794483752338667625135290020856167076443227064692331511808",
+  "area_m2": 8.834266400293661e-16,
+  "witness": [
+    "2466488675605448402414132585147923574375017014394020008126422206671551464550915094166781509305465146715772259400233/10141429808252061299367906468470976990927116346680738513565099495451327833213972553214282557771644917376801046528",
+    "-178941860002993858096697514110841021062325813648292316831450227288105026339049658989111098661137066167423708421681/1267678726031507662420988308558872123865889543335092314195637436931415979151746569151785319721455614672100130816"
+  ],
+  "centroid": [
+    "279586929550659593243513358523056218002518662364881884877/1149556097014848035618949239764172039225779161925681152",
+    "-486687280909184702376032734141720874459129009947781369327/3448668291044544106856847719292516117677337485777043456"
+  ],
+  "root_membership": {
+    "witness": "inside",
+    "centroid": "inside"
+  },
+  "root_cell_intersection_area": "4466429450689198827676896473938579267458488405502775/5055801181794483752338667625135290020856167076443227064692331511808",
+  "source_piece_witness_owners": [],
+  "source_piece_centroid_owners": [],
+  "positive_source_piece_intersections": [],
+  "source_piece_convex_count": 48,
+  "raw_source": {
+    "bbox_candidates": 32,
+    "witness_owners": [
+      {
+        "object": "hull.upper",
+        "triangle": 131,
+        "polygon": 65,
+        "projection_area": "871561007001/536870912"
+      },
+      {
+        "object": "hull.upper",
+        "triangle": 145,
+        "polygon": 72,
+        "projection_area": "4985653949043/4294967296"
+      },
+      {
+        "object": "hull.lower",
+        "triangle": 131,
+        "polygon": 65,
+        "projection_area": "871561007001/536870912"
+      },
+      {
+        "object": "hull.lower",
+        "triangle": 145,
+        "polygon": 72,
+        "projection_area": "4985653949043/4294967296"
+      }
+    ],
+    "positive_intersections": [
+      {
+        "object": "hull.upper",
+        "triangle": 131,
+        "polygon": 65,
+        "intersection_area": "4466429450689198827676896473938579267458488405502775/5055801181794483752338667625135290020856167076443227064692331511808",
+        "intersection_area_m2": 8.834266400293661e-16
+      },
+      {
+        "object": "hull.upper",
+        "triangle": 145,
+        "polygon": 72,
+        "intersection_area": "4466429450689198827676896473938579267458488405502775/5055801181794483752338667625135290020856167076443227064692331511808",
+        "intersection_area_m2": 8.834266400293661e-16
+      },
+      {
+        "object": "hull.lower",
+        "triangle": 131,
+        "polygon": 65,
+        "intersection_area": "4466429450689198827676896473938579267458488405502775/5055801181794483752338667625135290020856167076443227064692331511808",
+        "intersection_area_m2": 8.834266400293661e-16
+      },
+      {
+        "object": "hull.lower",
+        "triangle": 145,
+        "polygon": 72,
+        "intersection_area": "4466429450689198827676896473938579267458488405502775/5055801181794483752338667625135290020856167076443227064692331511808",
+        "intersection_area_m2": 8.834266400293661e-16
+      }
+    ]
+  },
+  "failure_edge_provenance": [
+    {
+      "edge_id": 0,
+      "nodes": [
+        130,
+        129
+      ],
+      "origins": [
+        {
+          "constraint": "B26.root.1.outline",
+          "constraint_metadata": {
+            "type": "approved_outline"
+          },
+          "original_segment": 0,
+          "edge_is_subsegment": true,
+          "original_matches_saved_constraint_edge": true,
+          "saved_constraint_matches_frozen_input": true
+        }
+      ]
+    },
+    {
+      "edge_id": 190,
+      "nodes": [
+        129,
+        131
+      ],
+      "origins": [
+        {
+          "constraint": "B26.root.1.source.0004",
+          "constraint_metadata": {
+            "kind": "source",
+            "source": {
+              "source_object": "hull.upper",
+              "triangle_index": 131,
+              "polygon_index": 65,
+              "normal": [
+                0.0,
+                -0.0,
+                -1.0
+              ]
+            },
+            "domain_index": 4
+          },
+          "original_segment": 20,
+          "edge_is_subsegment": true,
+          "original_matches_saved_constraint_edge": true,
+          "saved_constraint_matches_frozen_input": true
+        }
+      ]
+    },
+    {
+      "edge_id": 653,
+      "nodes": [
+        131,
+        130
+      ],
+      "origins": [
+        {
+          "constraint": "B26.root.1.raw.0129",
+          "constraint_metadata": {
+            "kind": "raw_source_domain",
+            "source": {
+              "source_object": "hull.upper",
+              "triangle_index": 129,
+              "polygon_index": 65
+            }
+          },
+          "original_segment": 159,
+          "edge_is_subsegment": true,
+          "original_matches_saved_constraint_edge": true,
+          "saved_constraint_matches_frozen_input": true
+        },
+        {
+          "constraint": "B26.root.1.raw.0131",
+          "constraint_metadata": {
+            "kind": "raw_source_domain",
+            "source": {
+              "source_object": "hull.upper",
+              "triangle_index": 131,
+              "polygon_index": 65
+            }
+          },
+          "original_segment": 159,
+          "edge_is_subsegment": true,
+          "original_matches_saved_constraint_edge": true,
+          "saved_constraint_matches_frozen_input": true
+        },
+        {
+          "constraint": "B26.root.1.raw.2038",
+          "constraint_metadata": {
+            "kind": "raw_source_domain",
+            "source": {
+              "source_object": "hull.lower",
+              "triangle_index": 129,
+              "polygon_index": 65
+            }
+          },
+          "original_segment": 159,
+          "edge_is_subsegment": true,
+          "original_matches_saved_constraint_edge": true,
+          "saved_constraint_matches_frozen_input": true
+        },
+        {
+          "constraint": "B26.root.1.raw.2040",
+          "constraint_metadata": {
+            "kind": "raw_source_domain",
+            "source": {
+              "source_object": "hull.lower",
+              "triangle_index": 131,
+              "polygon_index": 65
+            }
+          },
+          "original_segment": 159,
+          "edge_is_subsegment": true,
+          "original_matches_saved_constraint_edge": true,
+          "saved_constraint_matches_frozen_input": true
+        }
+      ]
+    }
+  ],
+  "all_graph_edge_origin_entries": 1860,
+  "bad_saved_edge_provenance": [],
+  "recomputed_nodes": {
+    "129_outline_source": [
+      "8556762238229069/35184372088832",
+      "-4970097606053531/35184372088832"
+    ],
+    "130_outline_raw": [
+      "21302006448125865614957314539782373437/87583097213723934846655903351963648",
+      "-6177040602938067460129447931290540965/43791548606861967423327951675981824"
+    ],
+    "131_source_raw": [
+      "37440240765063570291727261469743327/153935370107837326130556442771456",
+      "-32570155485506619089842664726644997/230903055161755989195834664157184"
+    ]
+  },
+  "longest_edge_m": 0.20439403601938294,
+  "altitude_relative_to_longest_edge_m": 8.644348506779226e-15,
+  "binary64_alias": true,
+  "float32_alias": true,
+  "scope": "Exact frozen input/graph audit; no B graph reconstruction, no float32 mapping stage, no model."
+}

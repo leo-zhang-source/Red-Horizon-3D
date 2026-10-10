@@ -1,0 +1,113 @@
+{
+  "passed": true,
+  "scope": "A author check, not C or user acceptance",
+  "checks": [
+    {
+      "name": "Protected geometry, transforms, parents, materials, cameras and lights unchanged",
+      "passed": true,
+      "detail": {
+        "count": 1669,
+        "changed": []
+      }
+    },
+    {
+      "name": "Original material nodes and world unchanged",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "All replaced source objects absent",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "No maintenance or radiator objects",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Exactly two turrets, two emitter barrels each",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Eight swept fin meshes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Two propulsion roots and aft axis",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Propulsion exit actual width 160m",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Original turret anchors retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Original main laser anchor retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Articulation hierarchy yaw then pitch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Core original XY retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Core has real vertical relief and target top",
+      "passed": true,
+      "detail": {
+        "min_z": 196.19805908203125,
+        "max_z": 290.0
+      }
+    },
+    {
+      "name": "Separate core barrage marker and laser aperture",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Coarse solid meshes manifold except deliberate emissive faces",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "All new vertices finite",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Stable new IDs unique",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Object and geometry budgets",
+      "passed": true,
+      "detail": {
+        "new_objects": 130,
+        "scene_triangles": 148865
+      }
+    },
+    {
+      "name": "External image dependencies resolve",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "seconds": 0.36770183299086057,
+  "candidate_sha256": "b78aa4893dd1366578872d039215e04407ee097d768e521c1444a4610cbb37e6",
+  "motion_note": "hierarchy only; no full travel/animation acceptance"
+}

@@ -1,0 +1,182 @@
+{
+  "checks": {
+    "aimed rounds originate at visible muzzles without hovering telegraph": true,
+    "arc radius invariant and left endpoint clamps": true,
+    "banked visual hull remains inside semicircle and altitude boundaries": true,
+    "blocked dash neither crosses edge nor extends immunity": true,
+    "camera frames enemy and core across arc and heights": true,
+    "continuous collisions work for front and both side attack directions": true,
+    "dash end clears invulnerability": true,
+    "dash extra speed ramps from and back to zero": true,
+    "dash recharges": true,
+    "depth actions removed": true,
+    "depth intent cannot move or spend dash": true,
+    "expanded ceiling clamps": true,
+    "fired bullets keep straight velocity after player moves": true,
+    "front arc provides over 200m lateral travel": true,
+    "idle player loses to actual enemy gunfire": true,
+    "large-step diagonal dash preserves distance": true,
+    "left input stays screen-left at all arc angles": true,
+    "mouse lock and real muzzle bullets hit at all arc angles": true,
+    "other-angle live rounds are not retired by player world Z": true,
+    "restart clears orbit movement": true,
+    "result not repeated moving=false": true,
+    "result not repeated moving=true": true,
+    "right endpoint and floor clamp": true,
+    "rounds fade beyond whole arc at all azimuths": true,
+    "scripted moving aim can win without invincibility": true,
+    "single result and cleared rounds moving=false": true,
+    "single result and cleared rounds moving=true": true,
+    "smooth boost integrates to stated distance": true,
+    "stationary dash does not consume charge": true,
+    "two five-round fans replace screen-wide walls": true,
+    "vertical travel enlarged beyond old 17m": true
+  },
+  "details": {
+    "half_angle_degrees": 83.4465377516439,
+    "playable_altitude": [
+      7.98386420640478,
+      35.370735746293
+    ],
+    "projection_checks": [
+      {
+        "angle": -1.45641683315593,
+        "core_pixel": "(640.0, 493.2928)",
+        "enemy_pixel": "(640.0001, 323.8668)",
+        "hits": 1,
+        "y": 7.98386420640478
+      },
+      {
+        "angle": -1.45641683315593,
+        "core_pixel": "(640.0, 493.2928)",
+        "enemy_pixel": "(640.0001, 323.8668)",
+        "hits": 1,
+        "y": 17.0
+      },
+      {
+        "angle": -1.45641683315593,
+        "core_pixel": "(640.0, 493.2928)",
+        "enemy_pixel": "(640.0001, 323.8668)",
+        "hits": 1,
+        "y": 35.370735746293
+      },
+      {
+        "angle": -0.8,
+        "core_pixel": "(639.9999, 493.2929)",
+        "enemy_pixel": "(640.0, 323.8668)",
+        "hits": 1,
+        "y": 7.98386420640478
+      },
+      {
+        "angle": -0.8,
+        "core_pixel": "(639.9999, 493.2929)",
+        "enemy_pixel": "(640.0, 323.8668)",
+        "hits": 1,
+        "y": 17.0
+      },
+      {
+        "angle": -0.8,
+        "core_pixel": "(639.9999, 493.2929)",
+        "enemy_pixel": "(640.0, 323.8668)",
+        "hits": 1,
+        "y": 35.370735746293
+      },
+      {
+        "angle": 0.0,
+        "core_pixel": "(640.0, 493.2929)",
+        "enemy_pixel": "(640.0, 323.8668)",
+        "hits": 1,
+        "y": 7.98386420640478
+      },
+      {
+        "angle": 0.0,
+        "core_pixel": "(640.0, 493.2929)",
+        "enemy_pixel": "(640.0, 323.8668)",
+        "hits": 1,
+        "y": 17.0
+      },
+      {
+        "angle": 0.0,
+        "core_pixel": "(640.0, 493.2929)",
+        "enemy_pixel": "(640.0, 323.8668)",
+        "hits": 1,
+        "y": 35.370735746293
+      },
+      {
+        "angle": 0.8,
+        "core_pixel": "(640.0001, 493.2929)",
+        "enemy_pixel": "(640.0, 323.8668)",
+        "hits": 1,
+        "y": 7.98386420640478
+      },
+      {
+        "angle": 0.8,
+        "core_pixel": "(640.0001, 493.2929)",
+        "enemy_pixel": "(640.0, 323.8668)",
+        "hits": 1,
+        "y": 17.0
+      },
+      {
+        "angle": 0.8,
+        "core_pixel": "(640.0001, 493.2929)",
+        "enemy_pixel": "(640.0, 323.8668)",
+        "hits": 1,
+        "y": 35.370735746293
+      },
+      {
+        "angle": 1.45641683315593,
+        "core_pixel": "(640.0, 493.2928)",
+        "enemy_pixel": "(639.9999, 323.8668)",
+        "hits": 1,
+        "y": 7.98386420640478
+      },
+      {
+        "angle": 1.45641683315593,
+        "core_pixel": "(640.0, 493.2928)",
+        "enemy_pixel": "(639.9999, 323.8668)",
+        "hits": 1,
+        "y": 17.0
+      },
+      {
+        "angle": 1.45641683315593,
+        "core_pixel": "(640.0, 493.2928)",
+        "enemy_pixel": "(639.9999, 323.8668)",
+        "hits": 1,
+        "y": 35.370735746293
+      }
+    ],
+    "scripted_matches_not_human_acceptance": [
+      {
+        "dashes": 0,
+        "diagnostic_used": true,
+        "enemy_hp": 600,
+        "enemy_motion_mode": 0,
+        "hits_taken": 5,
+        "invincible_diag": false,
+        "result": "失败",
+        "salvos": 4,
+        "scripted": true,
+        "shots": 0,
+        "shots_hit": 0,
+        "time": 7.29999999999998
+      },
+      {
+        "dashes": 0,
+        "diagnostic_used": true,
+        "enemy_hp": 0,
+        "enemy_motion_mode": 0,
+        "hits_taken": 0,
+        "invincible_diag": false,
+        "result": "胜利",
+        "salvos": 35,
+        "scripted": true,
+        "shots": 603,
+        "shots_hit": 600,
+        "time": 50.2166666666651
+      }
+    ]
+  },
+  "failures": [],
+  "human_feel_verified": false,
+  "real_fps_verified": false
+}

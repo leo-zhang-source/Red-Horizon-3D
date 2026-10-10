@@ -1,0 +1,1696 @@
+{
+  "scope": "read-only R3 B_SURFACE diagnosis against original v06 complete shell; no modeling/no render/no save",
+  "owned_expected": 48,
+  "owned_meshes": 46,
+  "owned_present": 48,
+  "objects": {
+    "B14.spear.inner.-1": {
+      "aabb": [
+        [
+          -93.75062561035156,
+          140.01626586914062,
+          37.50571823120117
+        ],
+        [
+          -8.985560417175293,
+          824.4762573242188,
+          209.78451538085938
+        ]
+      ],
+      "surface_area_m2": 63566.905619457364,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 208,
+      "triangles": 412
+    },
+    "B14.spear.outer.-1": {
+      "aabb": [
+        [
+          -231.70013427734375,
+          79.93395233154297,
+          75.73981475830078
+        ],
+        [
+          -49.74209213256836,
+          599.5111694335938,
+          194.63507080078125
+        ]
+      ],
+      "surface_area_m2": 70517.93891674653,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 262,
+      "triangles": 520
+    },
+    "B14.spear.flank.-1": {
+      "aabb": [
+        [
+          -443.5185852050781,
+          -36.59275436401367,
+          110.87130737304688
+        ],
+        [
+          -175.901611328125,
+          207.48193359375,
+          197.27464294433594
+        ]
+      ],
+      "surface_area_m2": 69010.75856677443,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 144,
+      "triangles": 284
+    },
+    "B14.shield.root.-1": {
+      "aabb": [
+        [
+          -589.9833374023438,
+          -206.3450927734375,
+          132.06265258789062
+        ],
+        [
+          -237.9116668701172,
+          -20.006942749023438,
+          218.6090087890625
+        ]
+      ],
+      "surface_area_m2": 101184.34326158535,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 1
+      },
+      "vertices": 492,
+      "triangles": 976
+    },
+    "B14.shield.upper.-1": {
+      "aabb": [
+        [
+          -798.4572143554688,
+          -267.62640380859375,
+          84.9826889038086
+        ],
+        [
+          -473.5826110839844,
+          -48.39280700683594,
+          176.59425354003906
+        ]
+      ],
+      "surface_area_m2": 50140.10187652707,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 130,
+      "triangles": 256
+    },
+    "B14.shield.outer.-1": {
+      "aabb": [
+        [
+          -1130.6015625,
+          -591.3283081054688,
+          49.20676040649414
+        ],
+        [
+          -723.5477905273438,
+          -278.25628662109375,
+          133.83241271972656
+        ]
+      ],
+      "surface_area_m2": 51714.921247154474,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 266,
+      "triangles": 524
+    },
+    "B14.shield.tip.-1": {
+      "aabb": [
+        [
+          -1144.3687744140625,
+          -605.4647827148438,
+          60.4177131652832
+        ],
+        [
+          -1139.6055908203125,
+          -603.122802734375,
+          63.545345306396484
+        ]
+      ],
+      "surface_area_m2": 24.721539713442326,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 48,
+      "triangles": 92
+    },
+    "B14.shield.lower.-1": {
+      "aabb": [
+        [
+          -946.4808349609375,
+          -509.7876892089844,
+          13.149600982666016
+        ],
+        [
+          -584.9539794921875,
+          -320.7226867675781,
+          187.84593200683594
+        ]
+      ],
+      "surface_area_m2": 60822.382757782936,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 300,
+      "triangles": 584
+    },
+    "B14.shield.inner.-1": {
+      "aabb": [
+        [
+          -560.7216796875,
+          -437.64898681640625,
+          89.63517761230469
+        ],
+        [
+          -245.9445343017578,
+          -214.72755432128906,
+          211.37510681152344
+        ]
+      ],
+      "surface_area_m2": 104365.15066954214,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 292,
+      "triangles": 576
+    },
+    "B14.shoulder.inner.-1": {
+      "aabb": [
+        [
+          -250.6999053955078,
+          -572.54150390625,
+          131.82424926757812
+        ],
+        [
+          -89.00484466552734,
+          -322.04815673828125,
+          195.1379852294922
+        ]
+      ],
+      "surface_area_m2": 52402.69427801762,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 192,
+      "triangles": 380
+    },
+    "B14.spear.inner.1": {
+      "aabb": [
+        [
+          8.936369895935059,
+          139.97450256347656,
+          37.4183235168457
+        ],
+        [
+          93.78472900390625,
+          824.553466796875,
+          209.7945098876953
+        ]
+      ],
+      "surface_area_m2": 63662.580264529286,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 306,
+      "triangles": 608
+    },
+    "B14.spear.outer.1": {
+      "aabb": [
+        [
+          49.276851654052734,
+          79.57099914550781,
+          75.5150146484375
+        ],
+        [
+          231.96585083007812,
+          599.944580078125,
+          194.8246307373047
+        ]
+      ],
+      "surface_area_m2": 71102.48023344149,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 364,
+      "triangles": 724
+    },
+    "B14.spear.flank.1": {
+      "aabb": [
+        [
+          175.9019775390625,
+          -36.59241485595703,
+          110.8692398071289
+        ],
+        [
+          443.5183410644531,
+          207.48190307617188,
+          197.2686004638672
+        ]
+      ],
+      "surface_area_m2": 68985.72924604267,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 252,
+      "triangles": 500
+    },
+    "B14.shield.root.1": {
+      "aabb": [
+        [
+          237.927734375,
+          -206.33018493652344,
+          132.12660217285156
+        ],
+        [
+          589.8911743164062,
+          -20.045196533203125,
+          218.62225341796875
+        ]
+      ],
+      "surface_area_m2": 95304.83257758184,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 1
+      },
+      "vertices": 768,
+      "triangles": 1524
+    },
+    "B14.shield.upper.1": {
+      "aabb": [
+        [
+          473.5826110839844,
+          -267.6263732910156,
+          84.98131561279297
+        ],
+        [
+          798.457275390625,
+          -48.39280700683594,
+          176.61988830566406
+        ]
+      ],
+      "surface_area_m2": 50153.48973492533,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 130,
+      "triangles": 256
+    },
+    "B14.shield.outer.1": {
+      "aabb": [
+        [
+          730.7392578125,
+          -591.263671875,
+          49.255985260009766
+        ],
+        [
+          1130.5023193359375,
+          -278.3190002441406,
+          130.7023162841797
+        ]
+      ],
+      "surface_area_m2": 49614.00736051798,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 232,
+      "triangles": 456
+    },
+    "B14.shield.tip.1": {
+      "aabb": [
+        [
+          1139.6055908203125,
+          -605.4647827148438,
+          60.41768264770508
+        ],
+        [
+          1144.3685302734375,
+          -603.1228637695312,
+          63.54530334472656
+        ]
+      ],
+      "surface_area_m2": 24.720243892632425,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 48,
+      "triangles": 92
+    },
+    "B14.shield.lower.1": {
+      "aabb": [
+        [
+          584.9539794921875,
+          -509.7877502441406,
+          24.113231658935547
+        ],
+        [
+          946.4808349609375,
+          -321.3807373046875,
+          187.84593200683594
+        ]
+      ],
+      "surface_area_m2": 51596.21924903989,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 192,
+      "triangles": 376
+    },
+    "B14.shield.inner.1": {
+      "aabb": [
+        [
+          245.917236328125,
+          -437.7464294433594,
+          89.55848693847656
+        ],
+        [
+          555.4393920898438,
+          -214.68215942382812,
+          211.46261596679688
+        ]
+      ],
+      "surface_area_m2": 102502.77928345924,
+      "topology": {
+        "nonmanifold_edges": 25,
+        "boundary_edges": 16,
+        "degenerate_faces": 2
+      },
+      "vertices": 474,
+      "triangles": 956
+    },
+    "B14.shoulder.inner.1": {
+      "aabb": [
+        [
+          101.57561492919922,
+          -572.5416259765625,
+          131.8178253173828
+        ],
+        [
+          249.97869873046875,
+          -322.04644775390625,
+          194.68121337890625
+        ]
+      ],
+      "surface_area_m2": 40928.942812785506,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 264,
+      "triangles": 520
+    },
+    "B14.spine.bow": {
+      "aabb": [
+        [
+          -77.0,
+          150.0,
+          35.29020690917969
+        ],
+        [
+          77.0,
+          817.0,
+          215.8751678466797
+        ]
+      ],
+      "surface_area_m2": 218683.67435467243,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 250,
+      "triangles": 496
+    },
+    "B14.spine.inlay.bow": {
+      "aabb": [
+        [
+          -1.5,
+          150.0,
+          46.392276763916016
+        ],
+        [
+          1.5,
+          817.0,
+          216.1251678466797
+        ]
+      ],
+      "surface_area_m2": 4537.764886558056,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 100,
+      "triangles": 196
+    },
+    "B14.spine.stern": {
+      "aabb": [
+        [
+          -98.0,
+          -680.0,
+          0.2795131206512451
+        ],
+        [
+          98.0,
+          -290.0,
+          209.60781860351562
+        ]
+      ],
+      "surface_area_m2": 167199.96042585373,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 250,
+      "triangles": 496
+    },
+    "B14.spine.inlay.stern": {
+      "aabb": [
+        [
+          -1.5,
+          -680.0,
+          111.50308227539062
+        ],
+        [
+          1.5,
+          -290.0,
+          209.85781860351562
+        ]
+      ],
+      "surface_area_m2": 2664.886555016041,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 100,
+      "triangles": 196
+    },
+    "B14.fin.-1.0": {
+      "aabb": [
+        [
+          -135.73709106445312,
+          397.44195556640625,
+          55.923622131347656
+        ],
+        [
+          -69.8284912109375,
+          579.763427734375,
+          125.85200500488281
+        ]
+      ],
+      "surface_area_m2": 25301.102389872074,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 170,
+      "triangles": 336
+    },
+    "B14.fin.-1.1": {
+      "aabb": [
+        [
+          -311.86846923828125,
+          59.96952819824219,
+          105.63095092773438
+        ],
+        [
+          -164.49330139160156,
+          284.7134094238281,
+          228.13360595703125
+        ]
+      ],
+      "surface_area_m2": 51156.91274237633,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 170,
+      "triangles": 336
+    },
+    "B14.fin.-1.2": {
+      "aabb": [
+        [
+          -872.7971801757812,
+          -408.7720642089844,
+          97.52613830566406
+        ],
+        [
+          -633.8443603515625,
+          -157.3687286376953,
+          206.1128692626953
+        ]
+      ],
+      "surface_area_m2": 71045.97997611761,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 170,
+      "triangles": 336
+    },
+    "B14.fin.-1.3": {
+      "aabb": [
+        [
+          -1088.1942138671875,
+          -599.2056884765625,
+          81.38610076904297
+        ],
+        [
+          -881.7770385742188,
+          -392.7684326171875,
+          163.25848388671875
+        ]
+      ],
+      "surface_area_m2": 47370.328828305006,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 170,
+      "triangles": 336
+    },
+    "B14.fin.1.0": {
+      "aabb": [
+        [
+          69.8284912109375,
+          397.44195556640625,
+          55.923377990722656
+        ],
+        [
+          135.7371063232422,
+          579.763427734375,
+          125.85188293457031
+        ]
+      ],
+      "surface_area_m2": 25301.11835449934,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 170,
+      "triangles": 336
+    },
+    "B14.fin.1.1": {
+      "aabb": [
+        [
+          164.49330139160156,
+          59.96953201293945,
+          105.63094329833984
+        ],
+        [
+          311.86846923828125,
+          284.71337890625,
+          228.13360595703125
+        ]
+      ],
+      "surface_area_m2": 51156.803784549236,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 170,
+      "triangles": 336
+    },
+    "B14.fin.1.2": {
+      "aabb": [
+        [
+          633.8443603515625,
+          -408.7720642089844,
+          97.52601623535156
+        ],
+        [
+          872.7971801757812,
+          -157.3687286376953,
+          206.1129913330078
+        ]
+      ],
+      "surface_area_m2": 71046.06978052855,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 170,
+      "triangles": 336
+    },
+    "B14.fin.1.3": {
+      "aabb": [
+        [
+          881.7770385742188,
+          -599.2056884765625,
+          81.38610076904297
+        ],
+        [
+          1088.1942138671875,
+          -392.7684326171875,
+          163.25808715820312
+        ]
+      ],
+      "surface_area_m2": 47370.02799388766,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 170,
+      "triangles": 336
+    },
+    "B14.drive.shoulder.-1": {
+      "aabb": [
+        [
+          -508.0,
+          -799.1875610351562,
+          2.504725217819214
+        ],
+        [
+          -211.1170654296875,
+          -450.4441833496094,
+          162.2659912109375
+        ]
+      ],
+      "surface_area_m2": 195944.6098022461,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 510,
+      "triangles": 1016
+    },
+    "B14.drive.lip.-1": {
+      "aabb": [
+        [
+          -447.0,
+          -815.0,
+          -16.5
+        ],
+        [
+          -273.0,
+          -797.0,
+          38.5
+        ]
+      ],
+      "surface_area_m2": 19901.6318359375,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 32,
+      "triangles": 64
+    },
+    "B14.drive.edge.-1": {
+      "aabb": [
+        [
+          -447.0,
+          -816.0,
+          -16.5
+        ],
+        [
+          -273.0,
+          -813.0,
+          38.5
+        ]
+      ],
+      "surface_area_m2": 4158.360794067383,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 32,
+      "triangles": 64
+    },
+    "B14.drive.cavity.-1": {
+      "aabb": [
+        [
+          -440.7418212890625,
+          -815.0,
+          -10.374863624572754
+        ],
+        [
+          -279.2581787109375,
+          -790.3219604492188,
+          32.464141845703125
+        ]
+      ],
+      "surface_area_m2": 18459.986967086792,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 48,
+      "triangles": 96
+    },
+    "B14.drive.throat.-1": {
+      "aabb": [
+        [
+          -424.0,
+          -794.0,
+          5.5
+        ],
+        [
+          -296.0,
+          -790.0,
+          28.5
+        ]
+      ],
+      "surface_area_m2": 3818.1812744140625,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 32,
+      "triangles": 64
+    },
+    "B14.drive.deep.-1": {
+      "aabb": [
+        [
+          -421.5,
+          -789.0,
+          8.5
+        ],
+        [
+          -298.5,
+          -786.0,
+          25.5
+        ]
+      ],
+      "surface_area_m2": 4683.210174560547,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 16,
+      "triangles": 28
+    },
+    "B14.drive.keel.-1": {
+      "aabb": [
+        [
+          -447.5,
+          -807.0,
+          -27.5
+        ],
+        [
+          -272.5,
+          -558.0,
+          -6.5
+        ]
+      ],
+      "surface_area_m2": 90439.19555664062,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 24,
+      "triangles": 44
+    },
+    "B14.drive.shoulder.1": {
+      "aabb": [
+        [
+          211.11705017089844,
+          -799.1875610351562,
+          2.504722833633423
+        ],
+        [
+          508.0,
+          -450.44415283203125,
+          162.26611328125
+        ]
+      ],
+      "surface_area_m2": 195944.6230354309,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 510,
+      "triangles": 1016
+    },
+    "B14.drive.lip.1": {
+      "aabb": [
+        [
+          273.0,
+          -815.0,
+          -16.5
+        ],
+        [
+          447.0,
+          -797.0,
+          38.5
+        ]
+      ],
+      "surface_area_m2": 19901.631103515625,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 32,
+      "triangles": 64
+    },
+    "B14.drive.edge.1": {
+      "aabb": [
+        [
+          273.0,
+          -816.0,
+          -16.5
+        ],
+        [
+          447.0,
+          -813.0,
+          38.5
+        ]
+      ],
+      "surface_area_m2": 4158.359085083008,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 32,
+      "triangles": 64
+    },
+    "B14.drive.cavity.1": {
+      "aabb": [
+        [
+          279.2581787109375,
+          -815.0,
+          -10.374863624572754
+        ],
+        [
+          440.7418212890625,
+          -790.3219604492188,
+          32.464141845703125
+        ]
+      ],
+      "surface_area_m2": 18459.986948013306,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 48,
+      "triangles": 96
+    },
+    "B14.drive.throat.1": {
+      "aabb": [
+        [
+          296.0,
+          -794.0,
+          5.5
+        ],
+        [
+          424.0,
+          -790.0,
+          28.5
+        ]
+      ],
+      "surface_area_m2": 3818.1812744140625,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 32,
+      "triangles": 64
+    },
+    "B14.drive.deep.1": {
+      "aabb": [
+        [
+          298.5,
+          -789.0,
+          8.5
+        ],
+        [
+          421.5,
+          -786.0,
+          25.5
+        ]
+      ],
+      "surface_area_m2": 4683.210052490234,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 16,
+      "triangles": 28
+    },
+    "B14.drive.keel.1": {
+      "aabb": [
+        [
+          272.5,
+          -807.0,
+          -27.5
+        ],
+        [
+          447.5,
+          -558.0,
+          -6.5
+        ]
+      ],
+      "surface_area_m2": 90439.19622802734,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      },
+      "vertices": 24,
+      "triangles": 44
+    }
+  },
+  "protected_count": 1672,
+  "missing_protected": [
+    "ext.rcs.-1.0.body",
+    "ext.rcs.-1.0.flange",
+    "ext.rcs.-1.0.mount",
+    "ext.rcs.-1.0.nozzle",
+    "ext.rcs.-1.0.throat",
+    "ext.rcs.-1.1.body",
+    "ext.rcs.-1.1.flange",
+    "ext.rcs.-1.1.mount",
+    "ext.rcs.-1.1.nozzle",
+    "ext.rcs.-1.1.throat",
+    "ext.rcs.1.0.body",
+    "ext.rcs.1.0.flange",
+    "ext.rcs.1.0.mount",
+    "ext.rcs.1.0.nozzle",
+    "ext.rcs.1.0.throat",
+    "ext.rcs.1.1.body",
+    "ext.rcs.1.1.flange",
+    "ext.rcs.1.1.mount",
+    "ext.rcs.1.1.nozzle",
+    "ext.rcs.1.1.throat",
+    "ext.repair_skin.lower",
+    "ext.repair_skin.upper"
+  ],
+  "changed_present_protected": [],
+  "restore_objects": {
+    "ext.rcs.-1.0.body": {
+      "aabb": [
+        [
+          -537.0,
+          -337.0,
+          -90.44891357421875
+        ],
+        [
+          -503.0,
+          -303.0,
+          -78.44891357421875
+        ]
+      ],
+      "surface_area_m2": 3083.906951904297,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      }
+    },
+    "ext.rcs.-1.0.flange": {
+      "aabb": [
+        [
+          -542.0,
+          -342.0,
+          -81.44891357421875
+        ],
+        [
+          -498.0,
+          -298.0,
+          -75.44891357421875
+        ]
+      ],
+      "surface_area_m2": 3009.536087036133,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      }
+    },
+    "ext.rcs.-1.0.mount": {
+      "type": "EMPTY"
+    },
+    "ext.rcs.-1.0.nozzle": {
+      "aabb": [
+        [
+          -540.0,
+          -340.0,
+          -98.44891357421875
+        ],
+        [
+          -500.0,
+          -300.0,
+          -88.44891357421875
+        ]
+      ],
+      "surface_area_m2": 3605.5709228515625,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      }
+    },
+    "ext.rcs.-1.0.throat": {
+      "aabb": [
+        [
+          -531.0,
+          -331.0,
+          -90.44891357421875
+        ],
+        [
+          -509.0,
+          -309.0,
+          -88.44891357421875
+        ]
+      ],
+      "surface_area_m2": 893.3978729248047,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      }
+    },
+    "ext.rcs.-1.1.body": {
+      "aabb": [
+        [
+          -277.0,
+          93.0,
+          -100.11480712890625
+        ],
+        [
+          -243.0,
+          127.0,
+          -88.11480712890625
+        ]
+      ],
+      "surface_area_m2": 3083.906951904297,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      }
+    },
+    "ext.rcs.-1.1.flange": {
+      "aabb": [
+        [
+          -282.0,
+          88.0,
+          -91.11480712890625
+        ],
+        [
+          -238.0,
+          132.0,
+          -85.11480712890625
+        ]
+      ],
+      "surface_area_m2": 3009.536087036133,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      }
+    },
+    "ext.rcs.-1.1.mount": {
+      "type": "EMPTY"
+    },
+    "ext.rcs.-1.1.nozzle": {
+      "aabb": [
+        [
+          -280.0,
+          90.0,
+          -108.11480712890625
+        ],
+        [
+          -240.0,
+          130.0,
+          -98.11480712890625
+        ]
+      ],
+      "surface_area_m2": 3605.5709228515625,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      }
+    },
+    "ext.rcs.-1.1.throat": {
+      "aabb": [
+        [
+          -271.0,
+          99.0,
+          -100.11480712890625
+        ],
+        [
+          -249.0,
+          121.0,
+          -98.11480712890625
+        ]
+      ],
+      "surface_area_m2": 893.3978729248047,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      }
+    },
+    "ext.rcs.1.0.body": {
+      "aabb": [
+        [
+          503.0,
+          -337.0,
+          -90.44891357421875
+        ],
+        [
+          537.0,
+          -303.0,
+          -78.44891357421875
+        ]
+      ],
+      "surface_area_m2": 3083.906951904297,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      }
+    },
+    "ext.rcs.1.0.flange": {
+      "aabb": [
+        [
+          498.0,
+          -342.0,
+          -81.44891357421875
+        ],
+        [
+          542.0,
+          -298.0,
+          -75.44891357421875
+        ]
+      ],
+      "surface_area_m2": 3009.536087036133,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      }
+    },
+    "ext.rcs.1.0.mount": {
+      "type": "EMPTY"
+    },
+    "ext.rcs.1.0.nozzle": {
+      "aabb": [
+        [
+          500.0,
+          -340.0,
+          -98.44891357421875
+        ],
+        [
+          540.0,
+          -300.0,
+          -88.44891357421875
+        ]
+      ],
+      "surface_area_m2": 3605.5709228515625,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      }
+    },
+    "ext.rcs.1.0.throat": {
+      "aabb": [
+        [
+          509.0,
+          -331.0,
+          -90.44891357421875
+        ],
+        [
+          531.0,
+          -309.0,
+          -88.44891357421875
+        ]
+      ],
+      "surface_area_m2": 893.3978729248047,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      }
+    },
+    "ext.rcs.1.1.body": {
+      "aabb": [
+        [
+          243.0,
+          93.0,
+          -100.11456298828125
+        ],
+        [
+          277.0,
+          127.0,
+          -88.11456298828125
+        ]
+      ],
+      "surface_area_m2": 3083.906951904297,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      }
+    },
+    "ext.rcs.1.1.flange": {
+      "aabb": [
+        [
+          238.0,
+          88.0,
+          -91.11456298828125
+        ],
+        [
+          282.0,
+          132.0,
+          -85.11456298828125
+        ]
+      ],
+      "surface_area_m2": 3009.536087036133,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      }
+    },
+    "ext.rcs.1.1.mount": {
+      "type": "EMPTY"
+    },
+    "ext.rcs.1.1.nozzle": {
+      "aabb": [
+        [
+          240.0,
+          90.0,
+          -108.11456298828125
+        ],
+        [
+          280.0,
+          130.0,
+          -98.11456298828125
+        ]
+      ],
+      "surface_area_m2": 3605.5709228515625,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      }
+    },
+    "ext.rcs.1.1.throat": {
+      "aabb": [
+        [
+          249.0,
+          99.0,
+          -100.11456298828125
+        ],
+        [
+          271.0,
+          121.0,
+          -98.11456298828125
+        ]
+      ],
+      "surface_area_m2": 893.3978729248047,
+      "topology": {
+        "nonmanifold_edges": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0
+      }
+    },
+    "ext.repair_skin.lower": {
+      "aabb": [
+        [
+          35.0,
+          -445.0,
+          -115.54348754882812
+        ],
+        [
+          325.0,
+          -325.0,
+          -70.67176818847656
+        ]
+      ],
+      "surface_area_m2": 35314.69277572632,
+      "topology": {
+        "nonmanifold_edges": 44,
+        "boundary_edges": 44,
+        "degenerate_faces": 0
+      }
+    },
+    "ext.repair_skin.upper": {
+      "aabb": [
+        [
+          35.0,
+          -445.0,
+          123.34248352050781
+        ],
+        [
+          325.0,
+          -325.0,
+          204.07907104492188
+        ]
+      ],
+      "surface_area_m2": 36419.38798522949,
+      "topology": {
+        "nonmanifold_edges": 44,
+        "boundary_edges": 44,
+        "degenerate_faces": 0
+      }
+    }
+  },
+  "patch_changed_samples": 800,
+  "aperture_summary": [
+    {
+      "side": -1,
+      "front_y": -815.0,
+      "inner_polygon_xz": [
+        [
+          -411.20001,
+          -9.5
+        ],
+        [
+          -308.79999,
+          -9.5
+        ],
+        [
+          -280.0,
+          -1.3
+        ],
+        [
+          -280.0,
+          23.3
+        ],
+        [
+          -308.79999,
+          31.5
+        ],
+        [
+          -411.20001,
+          31.5
+        ],
+        [
+          -440.0,
+          23.3
+        ],
+        [
+          -440.0,
+          -1.3
+        ]
+      ],
+      "visible_width": 160.0,
+      "visible_height": 41.0,
+      "ray_count": 1790,
+      "blocked_count": 0
+    },
+    {
+      "side": 1,
+      "front_y": -815.0,
+      "inner_polygon_xz": [
+        [
+          308.79999,
+          -9.5
+        ],
+        [
+          411.20001,
+          -9.5
+        ],
+        [
+          440.0,
+          -1.3
+        ],
+        [
+          440.0,
+          23.3
+        ],
+        [
+          411.20001,
+          31.5
+        ],
+        [
+          308.79999,
+          31.5
+        ],
+        [
+          280.0,
+          23.3
+        ],
+        [
+          280.0,
+          -1.3
+        ]
+      ],
+      "visible_width": 160.0,
+      "visible_height": 41.0,
+      "ray_count": 1790,
+      "blocked_count": 0
+    }
+  ],
+  "contact_summaries": {
+    "B14.spine.bow": {
+      "classification": "raw shell perimeter: proposed bearing/transition boundary, must classify and correct",
+      "summary": {
+        "count": 56,
+        "min": 0.5999984741210938,
+        "p50": 0.5999984741210938,
+        "p95": 0.600006103515625,
+        "max": 0.600006103515625,
+        "abs_over_002": 56
+      },
+      "no_source_surface": 0
+    },
+    "B14.spine.stern": {
+      "classification": "raw shell perimeter: proposed bearing/transition boundary, must classify and correct",
+      "summary": {
+        "count": 56,
+        "min": -197.05966794490814,
+        "p50": 0.600006103515625,
+        "p95": 0.600006103515625,
+        "max": 0.600006103515625,
+        "abs_over_002": 56
+      },
+      "no_source_surface": 0
+    },
+    "B14.fin.-1.0": {
+      "classification": "raw shell perimeter: proposed bearing/transition boundary, must classify and correct",
+      "summary": {
+        "count": 40,
+        "min": 0.7999992370605469,
+        "p50": 0.8000030517578125,
+        "p95": 6.3000030517578125,
+        "max": 6.4209747314453125,
+        "abs_over_002": 40
+      },
+      "no_source_surface": 0
+    },
+    "B14.fin.-1.1": {
+      "classification": "raw shell perimeter: proposed bearing/transition boundary, must classify and correct",
+      "summary": {
+        "count": 40,
+        "min": 0.8000030517578125,
+        "p50": 0.8000030517578125,
+        "p95": 6.119354248046875,
+        "max": 6.169525146484375,
+        "abs_over_002": 40
+      },
+      "no_source_surface": 0
+    },
+    "B14.fin.-1.2": {
+      "classification": "raw shell perimeter: proposed bearing/transition boundary, must classify and correct",
+      "summary": {
+        "count": 40,
+        "min": 0.8000030517578125,
+        "p50": 0.8000030517578125,
+        "p95": 7.364166259765625,
+        "max": 7.404815673828125,
+        "abs_over_002": 40
+      },
+      "no_source_surface": 0
+    },
+    "B14.fin.-1.3": {
+      "classification": "raw shell perimeter: proposed bearing/transition boundary, must classify and correct",
+      "summary": {
+        "count": 28,
+        "min": 0.8000030517578125,
+        "p50": 0.8000030517578125,
+        "p95": 15.519584655761719,
+        "max": 15.739555358886719,
+        "abs_over_002": 28
+      },
+      "no_source_surface": 12
+    },
+    "B14.fin.1.0": {
+      "classification": "raw shell perimeter: proposed bearing/transition boundary, must classify and correct",
+      "summary": {
+        "count": 40,
+        "min": 0.7999992370605469,
+        "p50": 0.8000030517578125,
+        "p95": 6.3000946044921875,
+        "max": 6.4210662841796875,
+        "abs_over_002": 40
+      },
+      "no_source_surface": 0
+    },
+    "B14.fin.1.1": {
+      "classification": "raw shell perimeter: proposed bearing/transition boundary, must classify and correct",
+      "summary": {
+        "count": 40,
+        "min": 0.8000030517578125,
+        "p50": 0.8000030517578125,
+        "p95": 6.1192169189453125,
+        "max": 6.1691436767578125,
+        "abs_over_002": 40
+      },
+      "no_source_surface": 0
+    },
+    "B14.fin.1.2": {
+      "classification": "raw shell perimeter: proposed bearing/transition boundary, must classify and correct",
+      "summary": {
+        "count": 40,
+        "min": 0.8000030517578125,
+        "p50": 0.8000030517578125,
+        "p95": 7.364280700683594,
+        "max": 7.404808044433594,
+        "abs_over_002": 40
+      },
+      "no_source_surface": 0
+    },
+    "B14.fin.1.3": {
+      "classification": "raw shell perimeter: proposed bearing/transition boundary, must classify and correct",
+      "summary": {
+        "count": 28,
+        "min": 0.8000030517578125,
+        "p50": 0.8000030517578125,
+        "p95": 15.519676208496094,
+        "max": 15.739280700683594,
+        "abs_over_002": 28
+      },
+      "no_source_surface": 12
+    },
+    "B14.drive.shoulder.-1": {
+      "classification": "raw shoulder perimeter; rear aperture rim is a functional free edge, anterior/lateral shell contacts require separate review",
+      "summary": {
+        "count": 36,
+        "min": 2.5,
+        "p50": 2.5,
+        "p95": 2.5,
+        "max": 2.5,
+        "abs_over_002": 36
+      },
+      "no_source_surface": 24
+    },
+    "B14.drive.keel.-1": {
+      "classification": "anterior keel section relative lower shell, proposed load path",
+      "summary": {
+        "count": 8,
+        "min": -7.6029052734375,
+        "p50": 29.0081787109375,
+        "p95": 44.0081787109375,
+        "max": 48.0272216796875,
+        "abs_over_002": 8
+      },
+      "no_source_surface": 0
+    },
+    "B14.drive.shoulder.1": {
+      "classification": "raw shoulder perimeter; rear aperture rim is a functional free edge, anterior/lateral shell contacts require separate review",
+      "summary": {
+        "count": 36,
+        "min": 2.5,
+        "p50": 2.5,
+        "p95": 2.5,
+        "max": 2.5,
+        "abs_over_002": 36
+      },
+      "no_source_surface": 24
+    },
+    "B14.drive.keel.1": {
+      "classification": "anterior keel section relative lower shell, proposed load path",
+      "summary": {
+        "count": 8,
+        "min": -7.60302734375,
+        "p50": 29.0081787109375,
+        "p95": 44.0081787109375,
+        "max": 48.02734375,
+        "abs_over_002": 8
+      },
+      "no_source_surface": 0
+    }
+  },
+  "source_hashes_before": {
+    "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a",
+    "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749"
+  },
+  "source_hashes_after": {
+    "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a",
+    "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749"
+  },
+  "environment": {
+    "version": "5.2.1 LTS",
+    "binary": "/Applications/Blender.app/Contents/MacOS/Blender",
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+    "renderer": "CYCLES"
+  },
+  "performance": {
+    "elapsed_seconds": 0.8584433750074822,
+    "peak_rss_bytes": 449069056
+  },
+  "visual_status": "not_run; requires registered read-only preview rendering and actual comparison"
+}

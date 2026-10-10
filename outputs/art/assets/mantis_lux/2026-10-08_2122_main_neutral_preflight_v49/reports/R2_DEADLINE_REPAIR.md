@@ -1,0 +1,7 @@
+# R2：独立审核纳入270秒计时
+
+P审读R1时指出：worker在audit前只看260秒，audit内部与结束后无截止检查，neutral_result.seconds又在audit前采集。因此审核可能越过270秒仍标通过。R1请求ff553c6b…和全部原脚本/日志保留，实际生产未执行，不消耗唯一额度。
+
+R2保留几何算法、坐标1e-4、原许可/范围及300秒/3GiB监督上限。新增independent_audit_r2，接受绝对deadline和可注入时钟；进入、读取后、各坐标/三角循环、结束均检查同一worker起点+270秒。worker_neutral_r2在审核前后及输出后复查，记录geometry_seconds、audit_seconds及包含审核的seconds；worker_finished.json记录包括neutral_result写入后的最终时长，是整体worker通过的最终门。结束超界即退出2，监督必须同时看到worker_finished的within_deadline与qualification_passed才能放行，不凭早期neutral_result通过字段。
+
+run_neutral_supervised_r2绑定R2唯一argv，不启动旧脚本。合成时钟验证进入已超时、读取后超时、退出时超时、审核后超时和270秒边界；测试采用内存假文件，不读取实际几何。原17几何fixtures继续使用未变kernel。R2待P审读登记，不提前真实预检。

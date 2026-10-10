@@ -1,0 +1,7 @@
+from pathlib import Path
+import json,hashlib
+R=next(p for p in Path(__file__).resolve().parents if (p/'AGENTS.md').is_file());B=Path(__file__).resolve().parents[1]
+def entry(p):return {'path':str(p.relative_to(R)),'sha256':hashlib.sha256(p.read_bytes()).hexdigest()}
+d=json.loads((B/'data/dispatch.json').read_text())
+packet={'assignment':d['assignment'],'status':'fixed_proposal_pending_P_C_A_not_model_authorization','files':[entry(p) for p in sorted(B.rglob('*')) if p.is_file() and p.name!='fixed_handoff.json' and p.suffix!='.pyc'],'inputs':[d['contract']]+d['inputs'],'mutable_context_note':'data/inputs.json extra_inputs record context read-time hashes; not runtime input invariance or execution authorization','budgets':d['budgets'],'main_artifacts':['reports/PROPOSAL.md','reports/SPEC.md','reports/PLAN.md','reports/DIAGRAM_REVIEW.md','data/proposed_changes.json','data/state.json','renders/preview/side_plan.png','renders/preview/low_aft_plan.png'],'scope_decisions_pending':['6.5m upper air-volume redistribution','frame coverage target changes outside old actual 1% band','nonhorizontal foundation/seat true-area versus footprint-fraction definition; original acceptance band not relaxed'],'post_freeze_files':'delivery/final verification logs may be appended; bound files immutable'}
+p=B/'data/fixed_handoff.json';p.write_text(json.dumps(packet,ensure_ascii=False,indent=2)+'\n');print(json.dumps({'packet':str(p.relative_to(R)),'sha256':entry(p)['sha256'],'files':len(packet['files']),'inputs':len(packet['inputs'])}))

@@ -1,0 +1,60 @@
+{
+  "assignment": "P37_EVENT_RECIPE_COMPLETION",
+  "B_thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_2339_event_recipe_completion_plan_v37/reports/TASK_CONTRACT.md",
+    "sha256": "e339c22aeebaaf0107b4821bb9547c3e85cd9f416cbf55cb2a21de1501a7dd07"
+  },
+  "inputs": [
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2301_protocol_definition_completion_plan_v36/reports/TASK_CONTRACT.md",
+      "sha256": "275a2c67e50eea4f3be16d0c0143124183b3442bf74486e6d1999708f29c0699"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2301_protocol_definition_completion_plan_v36/reports/A_TECHNICAL_REVISION_DIRECTION.md",
+      "sha256": "83b3cb5c138eb8f6bce0063a840d95fb96ce950dd852d4082c5b22096f0654cc"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2301_protocol_definition_completion_v55/data/fixed_handoff.json",
+      "sha256": "c20d58508f8200d01d36225edb4f0f9bb55732582c856c9ffa07f8eba8594f11"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2326_c_b55_definition_review_v01/reports/B55_DEFINITION_REVIEW.md",
+      "sha256": "14cb8c6bb35cc3c0e6169db23988acd82e40fb555ab605d83039553bb4dfd604"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2326_c_b55_definition_review_v01/data/static_audit.json",
+      "sha256": "594d23b75cfc690309e0822d0e917658bf9dd418def3d5875db66605d5fea59f"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2326_c_b55_definition_review_v01/data/literal_audit.json",
+      "sha256": "d92acbbd976ccee3351373c789d801215c06b2e1869db9b3888d0eeb2d349b87"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2326_c_b55_definition_review_v01/data/assessment.json",
+      "sha256": "b548c4c92304fede23671e8686ea08d2a18850077c91328da78ff954eef49f3d"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2326_c_b55_definition_review_v01/data/registry_metadata.json",
+      "sha256": "71ca986065049adf2dc3634f363c7715559b4ce48aa4c731c586401bea461694"
+    }
+  ],
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_2339_event_recipe_completion_v56",
+  "status": "user_paused",
+  "budgets": {
+    "production_numeric": 0,
+    "model": 0,
+    "Blender": 0,
+    "render": 0,
+    "synthetic_seconds": 300,
+    "synthetic_tree_bytes": 1073741824,
+    "synthetic_output_bytes": 67108864
+  },
+  "next_action": "等待用户明确恢复；不执行旧派单。",
+  "user_pause": {
+    "active": true,
+    "at": "2026-10-09T06:41:02.105867+00:00",
+    "previous_status": "released_same_scope_technical_revision",
+    "previous_next_action": "B fixed three-point revision then C independent closure review"
+  }
+}

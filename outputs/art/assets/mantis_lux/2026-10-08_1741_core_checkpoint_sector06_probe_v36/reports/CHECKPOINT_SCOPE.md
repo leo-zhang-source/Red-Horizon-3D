@@ -1,0 +1,9 @@
+# Scoped stage checkpoint — exact B32 bytes
+
+Archived by B_CORE under P17, source/destination SHA0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f. Copy evidence: data/checkpoint_copy.json and logs/01_exact_checkpoint_copy.log. No Blender resave, geometry change or new model attempt.
+
+Accepted stage scope: A1739 explicitly accepts the P13 **base05 outer-cap and outer.1 lower-shoe local blockout repair effect**. C32 independently reopened source/candidate and passed protection, complete actual lower bearing, carrier05 regression, topology, pair and material-semantics checks. Its reports and actual extraction hashes are bound in data/inputs.json. Inherited carrier05 structural/contact/no-new-visible-protrusion scope remains limited as described by C32; no new whole-object/final acceptance is inferred.
+
+All1943objects remain a contextual scene. The presence of geometry in this file does not accept the entire base05/shoe/core/world. Broader diagonal facets' final finish, other base sectors/carrier06, optics/emission, cavities/functional firing and whole-corev10 fidelity remain open. User/final/in-engine acceptance is not granted. Original B32 raw17/18 check remains failed on an implicit-zero versus explicit-zero native material-layer name distinction; C verified semantic material equality. Preserve that failure and explanation, not a rewritten18/18 claim.
+
+History: P13initial1/automatic correction0 used; P01three corrections, v14three visual repairs, P06zero corrections retained. Never overwrite this checkpoint or frozen B32. Recover a future P-authorized local candidate by copying exact bytes into that new assigned batch, bind source hash and explicit accepted/protected region, register commands before editing. No current/assembly/export/Godot action. Sector06 diagnosis uses this context read-only and cannot inherit05 contact measurements or model acceptance.

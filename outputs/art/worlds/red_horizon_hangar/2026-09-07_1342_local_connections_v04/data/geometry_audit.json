@@ -1,0 +1,66 @@
+{
+  "pairs": {
+    "Aircraft_IntakeSurround / Aircraft_Port_SweptWing": 0,
+    "Aircraft_IntakeSurround / Aircraft_Port_WingRootFairing": 0,
+    "Aircraft_WingServicePanel / Aircraft_EngineArmor": 0,
+    "Aircraft_WingLeadingWear / Aircraft_EngineArmor": 0,
+    "Aircraft_IntakeSurround.001 / Aircraft_Starboard_SweptWing": 0,
+    "Aircraft_IntakeSurround.001 / Aircraft_Starboard_WingRootFairing": 0,
+    "Aircraft_WingServicePanel.001 / Aircraft_EngineArmor.001": 0,
+    "Aircraft_WingLeadingWear.001 / Aircraft_EngineArmor.001": 0
+  },
+  "clearance": [],
+  "loose_candidates": [],
+  "cabinet_neighbours": [],
+  "frame_quality": {
+    "Aircraft_IntakeSurround": {
+      "volume_m3": 0.20572623064396406,
+      "nonmanifold_edges": 0
+    },
+    "Aircraft_IntakeSurround.001": {
+      "volume_m3": 0.20572622685147957,
+      "nonmanifold_edges": 0
+    }
+  },
+  "chock_contact": {
+    "Aircraft_WheelChock": {
+      "lowest_z": 0.0,
+      "tire_gap_m": 0.0006001437432132661,
+      "surface_intersections": 0
+    },
+    "Aircraft_WheelChock.001": {
+      "lowest_z": 0.0,
+      "tire_gap_m": 0.0005999298300594091,
+      "surface_intersections": 0
+    },
+    "Aircraft_WheelChock.002": {
+      "lowest_z": 0.0,
+      "tire_gap_m": 0.0005999149288982153,
+      "surface_intersections": 0
+    },
+    "Aircraft_WheelChock.003": {
+      "lowest_z": 0.0,
+      "tire_gap_m": 0.0005999000277370214,
+      "surface_intersections": 0
+    },
+    "Aircraft_WheelChock.004": {
+      "lowest_z": 0.0,
+      "tire_gap_m": 0.0005999074783176184,
+      "surface_intersections": 0
+    },
+    "Aircraft_WheelChock.005": {
+      "lowest_z": 0.0,
+      "tire_gap_m": 0.0005999149288982153,
+      "surface_intersections": 0
+    }
+  },
+  "mirror_max_surface_error": {
+    "Aircraft_IntakeSurround": 3.96270024793921e-06,
+    "Aircraft_Port_WingRootFairing": 1.4885894415783696e-05,
+    "Aircraft_Port_PodSaddle_0": 3.488272284357663e-07,
+    "Aircraft_Port_PodSaddle_1": 4.915124804938387e-07
+  },
+  "passed": true,
+  "aircraft_meshes_screened": 229,
+  "intake_lower_nearby_intersections": []
+}

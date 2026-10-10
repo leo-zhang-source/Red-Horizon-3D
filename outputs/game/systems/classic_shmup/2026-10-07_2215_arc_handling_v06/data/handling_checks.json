@@ -1,0 +1,114 @@
+[
+  {
+    "label": "start responds faster than unchanged first-range defaults",
+    "pass": true
+  },
+  {
+    "label": "stop responds faster than unchanged first-range defaults",
+    "pass": true
+  },
+  {
+    "label": "reverse responds faster than unchanged first-range defaults",
+    "pass": true
+  },
+  {
+    "label": "top speed remains30 on both axes",
+    "pass": true
+  },
+  {
+    "label": "dash mechanics unchanged",
+    "pass": true
+  },
+  {
+    "label": "camera closes movement lag faster",
+    "pass": true
+  },
+  {
+    "label": "camera distance and FOV unchanged",
+    "pass": true
+  },
+  {
+    "label": "arc radius remains72",
+    "pass": true
+  },
+  {
+    "label": "diagonal speed does not exceed30",
+    "pass": true
+  },
+  {
+    "label": "no rear orbit and no upper bound escape",
+    "pass": true
+  },
+  {
+    "label": "exact cursor projection (5.0, 5.0)",
+    "pass": true
+  },
+  {
+    "label": "unclamped muzzle direction (5.0, 5.0)",
+    "pass": true
+  },
+  {
+    "label": "exact cursor projection (1915.0, 5.0)",
+    "pass": true
+  },
+  {
+    "label": "unclamped muzzle direction (1915.0, 5.0)",
+    "pass": true
+  },
+  {
+    "label": "exact cursor projection (5.0, 1075.0)",
+    "pass": true
+  },
+  {
+    "label": "unclamped muzzle direction (5.0, 1075.0)",
+    "pass": true
+  },
+  {
+    "label": "exact cursor projection (1915.0, 1075.0)",
+    "pass": true
+  },
+  {
+    "label": "unclamped muzzle direction (1915.0, 1075.0)",
+    "pass": true
+  },
+  {
+    "label": "exact cursor projection (960.0, 540.0)",
+    "pass": true
+  },
+  {
+    "label": "unclamped muzzle direction (960.0, 540.0)",
+    "pass": true
+  },
+  {
+    "label": "shots beyond former28-degree limit accepted",
+    "pass": true
+  },
+  {
+    "label": "nearby target does not snap cursor",
+    "pass": true
+  },
+  {
+    "label": "direct target aims at ray surface, not centre",
+    "pass": true
+  },
+  {
+    "label": "direction plus Space works without previous-frame intent",
+    "pass": true
+  },
+  {
+    "label": "brief direction buffer spends no idle charge",
+    "pass": true
+  },
+  {
+    "label": "direction within80ms starts dash",
+    "pass": true
+  },
+  {
+    "label": "pause cancels buffered dash",
+    "pass": true
+  },
+  {
+    "label": "resume does not spend dash",
+    "pass": true
+  }
+]

@@ -1,0 +1,458 @@
+{
+  "scope": "all exact neutral proposal/external vertex sets within mutual AABBs, both directions; actual full mesh triangles for ray tests",
+  "controls": "unit box inside/outside three generic directions passed",
+  "rows": [
+    {
+      "proposal": "B14.laser.fitted_plinth",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 282,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.foundation",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 256,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.bearing_inlay",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 256,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.bearing",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 384,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B21.laser.support.yaw_bridge",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 128,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.yoke.-1",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 18,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.yoke.1",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 18,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.optical_hull",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 32,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.rear_collar",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 32,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.muzzle_armor",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 32,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.focus_bezel",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 32,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.focus_outer",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 32,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.focus_red",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 32,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.recessed_lens",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 16,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.inner_optic",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 32,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.dorsal_cap",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 24,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.axle_cap.-1",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 256,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.axle_cap.1",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 256,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.trunnion.-1",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 256,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.trunnion.1",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 256,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.yoke_trim.-1",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 256,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.yoke_trim.1",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 256,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    }
+  ],
+  "hits": [],
+  "ambiguous": [],
+  "open_target_records": [
+    {
+      "proposal": "B14.laser.fitted_plinth",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 282,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.foundation",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 256,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.bearing_inlay",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 256,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.bearing",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 384,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B21.laser.support.yaw_bridge",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 128,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.yoke.-1",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 18,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.yoke.1",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 18,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.optical_hull",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 32,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.rear_collar",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 32,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.muzzle_armor",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 32,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.focus_bezel",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 32,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.focus_outer",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 32,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.focus_red",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 32,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.recessed_lens",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 16,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.inner_optic",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 32,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.dorsal_cap",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 24,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.axle_cap.-1",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 256,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.axle_cap.1",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 256,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.trunnion.-1",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 256,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.trunnion.1",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 256,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.yoke_trim.-1",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 256,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    },
+    {
+      "proposal": "B14.laser.yoke_trim.1",
+      "neighbor": "hull.upper",
+      "direction": "proposal_vertices_inside_protected",
+      "points_tested": 256,
+      "inside_three_directions": 0,
+      "mixed_direction_votes": 0,
+      "protected_topology_closed": false,
+      "protected_bad_edge_count": 3827
+    }
+  ],
+  "total_points": 3142,
+  "seconds": 10.109287541999947,
+  "limits": [
+    "vertex/component classification plus no surface crossing rules out complete containment for closed connected pieces; no volume claim for open/invalid protected topology",
+    "continuous external no-crossing envelope is independent supporting evidence for invariance through motion",
+    "analytic support boundaries are not realized mesh topology; actual Blender still requires closedness/self-intersection and exact contact checks",
+    "joint containment is intentional only in explicit finite shaft/collar/yoke contact zones and separately specified"
+  ]
+}

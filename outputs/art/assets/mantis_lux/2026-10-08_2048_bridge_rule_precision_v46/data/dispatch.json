@@ -1,0 +1,32 @@
+{
+  "assignment": "P27_BRIDGE_RULE_PRECISION",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_2048_bridge_rule_precision_plan_v27/reports/TASK_CONTRACT.md",
+    "sha256": "5d7735a7ebe5db0bf747ec45ed05de42678e0f86ec014363dc4adf6aea94f445"
+  },
+  "inputs": [
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2041_c_bridge_rule_review_v01/reports/INDEPENDENT_RULE_REVIEW.md",
+      "sha256": "8c179932249ec32a1d77e2b2fb161b0859b9293b293d4d8a1b3b4c72436c41ca"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2041_c_bridge_rule_review_v01/data/static_binding_audit.json",
+      "sha256": "dedb2667d8ac3bf4cfca3c76d22046ddfdad335aea7ad2774dc2270f8a10952d"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2015_bridge_target_coherence_proposal_v44/data/fixed_handoff.json",
+      "sha256": "47e9fa177aae99f36a76aadefab00f7b033c34ce330c4b4afb04f250f5ec499c"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2015_bridge_target_coherence_plan_v25/reports/TASK_CONTRACT.md",
+      "sha256": "030dc57e92f3eea96ac20a32bd8065918fdbf9c8b784347d36baf1bed8bade19"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1852_shield_contract_completion_v40/reports/IMPLEMENTATION_CONTRACT_DRAFT.md",
+      "sha256": "15a50c76f282e0b8dc7963f06c43827e9ccd49da2ec5e05cce9b2d93cbd29d6c"
+    }
+  ],
+  "numeric_budget": 0,
+  "model_budget": 0,
+  "status": "proposal_revision_only"
+}

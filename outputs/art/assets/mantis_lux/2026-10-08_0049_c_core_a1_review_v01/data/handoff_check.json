@@ -1,0 +1,124 @@
+{
+  "handoff_path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/data/a1_fixed_failure.json",
+  "handoff_sha256": "e4627bf833e1d283f6a4cab13df0014579db8afa59f094fc9cc87d922767d44a",
+  "candidate_sha256": "85b7a24633dc6d658dc16fe224641a6d552afe731807a552c00c0d031c583215",
+  "checked_count": 19,
+  "mismatches": [],
+  "all_match": true,
+  "checks": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/workfiles/core_contact_a1.blend",
+      "expected": "85b7a24633dc6d658dc16fe224641a6d552afe731807a552c00c0d031c583215",
+      "actual": "85b7a24633dc6d658dc16fe224641a6d552afe731807a552c00c0d031c583215",
+      "matches": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/data/check_a1.json",
+      "expected": "75ab781770ee38c46b0e015e8e868c3d1f7741a6576806845bce124eda230190",
+      "actual": "75ab781770ee38c46b0e015e8e868c3d1f7741a6576806845bce124eda230190",
+      "matches": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/data/scene_manifest.json",
+      "expected": "53feb37501e29f0581e3373c2938ace62a5dc8e9c091b8d8ca718b37b77263cf",
+      "actual": "53feb37501e29f0581e3373c2938ace62a5dc8e9c091b8d8ca718b37b77263cf",
+      "matches": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/data/build_metrics_a1.json",
+      "expected": "b7abe60e2ac12d3d085b5a1edaa1647849096741560f351191c4a770d9c40435",
+      "actual": "b7abe60e2ac12d3d085b5a1edaa1647849096741560f351191c4a770d9c40435",
+      "matches": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/data/render_metrics_a1.json",
+      "expected": "776ce7d1ab52843f00733de84bd31d0166d07a29d241d1387a2c26edb5b268a7",
+      "actual": "776ce7d1ab52843f00733de84bd31d0166d07a29d241d1387a2c26edb5b268a7",
+      "matches": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/scripts/build_sample.py",
+      "expected": "23127f7fc5b1d003a1eeb1a8cd2cd4555548ab291d7b11eae124f18022d4e8ba",
+      "actual": "23127f7fc5b1d003a1eeb1a8cd2cd4555548ab291d7b11eae124f18022d4e8ba",
+      "matches": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/scripts/model_utils.py",
+      "expected": "0358edd446e45f70cf51e9063db3cef33cc99f4c38daede0d158f01f62856dd7",
+      "actual": "0358edd446e45f70cf51e9063db3cef33cc99f4c38daede0d158f01f62856dd7",
+      "matches": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/scripts/check_sample.py",
+      "expected": "6f4439d9c2b69e135daf7942b9ba3d292c4bf38460f80461524f93879324cbe6",
+      "actual": "6f4439d9c2b69e135daf7942b9ba3d292c4bf38460f80461524f93879324cbe6",
+      "matches": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/scripts/render_sample.py",
+      "expected": "201a7d3c573233a703d3ac87260c0da8a4d55f1aab77dc16a7ae7fafe7009840",
+      "actual": "201a7d3c573233a703d3ac87260c0da8a4d55f1aab77dc16a7ae7fafe7009840",
+      "matches": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/renders/preview/core_low_sample_front.png",
+      "expected": "234cbab06b94b51784c74877ee7ab3fb726de8584e350c56186503b9d416b82a",
+      "actual": "234cbab06b94b51784c74877ee7ab3fb726de8584e350c56186503b9d416b82a",
+      "matches": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/renders/preview/core_top.png",
+      "expected": "4e218eded1709dc856398d43c4b039d5c480e4421c7f6292d2ad829a6c782eaa",
+      "actual": "4e218eded1709dc856398d43c4b039d5c480e4421c7f6292d2ad829a6c782eaa",
+      "matches": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/renders/preview/inner_landing.png",
+      "expected": "a1bf7db91dd02bc7002d4c5f5fccc0926fadc04ae3b78ffc8751fdea58daa4d4",
+      "actual": "a1bf7db91dd02bc7002d4c5f5fccc0926fadc04ae3b78ffc8751fdea58daa4d4",
+      "matches": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/renders/preview/outer_foot.png",
+      "expected": "95bf390daeb132c428e5ec3e78694b599a1585c3682fe574edb5ab6cbfe320ff",
+      "actual": "95bf390daeb132c428e5ec3e78694b599a1585c3682fe574edb5ab6cbfe320ff",
+      "matches": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/renders/preview/sample_side.png",
+      "expected": "9ac75c280ce0a0e429a1d0ddbe5a5b59c50e1123802178b6e55d6e6b4bc1fb2a",
+      "actual": "9ac75c280ce0a0e429a1d0ddbe5a5b59c50e1123802178b6e55d6e6b4bc1fb2a",
+      "matches": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_core_contact_sample_v18/renders/preview/section_x6.png",
+      "expected": "28ac58901e2746b8f1a378ec7bf1c50ad7e9f4f93848529596f41744baff7b60",
+      "actual": "28ac58901e2746b8f1a378ec7bf1c50ad7e9f4f93848529596f41744baff7b60",
+      "matches": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+      "expected": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+      "actual": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+      "matches": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+      "expected": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a",
+      "actual": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a",
+      "matches": true
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/LOCAL_CORE_CONTACT_SAMPLE.md",
+      "expected": "2adfc9f9c8705bc17e54344c4a91e10c7e65a5cedda4d47fa1834c8eff92e385",
+      "actual": "2adfc9f9c8705bc17e54344c4a91e10c7e65a5cedda4d47fa1834c8eff92e385",
+      "matches": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+      "expected": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d",
+      "actual": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d",
+      "matches": true
+    }
+  ]
+}

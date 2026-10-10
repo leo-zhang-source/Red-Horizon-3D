@@ -1,0 +1,67 @@
+{
+  "assignment": "P30_MAIN_NEUTRAL_PREFLIGHT",
+  "status": "complete_scoped_author_and_C_neutral_preflight",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_2122_main_neutral_preflight_plan_v30/reports/TASK_CONTRACT.md",
+    "sha256": "4d47e779fc7a390ed7834cf751b757db8c1fe3151c3ef6915772197509a1ff30"
+  },
+  "inputs": [
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2117_c_e0_g0_mapping_review_v01/reports/INDEPENDENT_E0_G0_REVIEW.md",
+      "sha256": "9b3e1aeceb21a444482da136539d786512c63080a54f7248b34ba8ecc604102a"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2117_c_e0_g0_mapping_review_v01/data/static_e0_g0_audit.json",
+      "sha256": "bdece87db6beb1b1a75a02d37ba086b82b4add6c927d4c9ca84f61e836937ea3"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2055_main_evidence_audit_v47/data/fixed_handoff.json",
+      "sha256": "a309ee76afee2661ddc68a879f12f4b6987b0b87f7dcc909f722213985d654d1"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2055_main_evidence_audit_plan_v28/reports/TASK_CONTRACT.md",
+      "sha256": "cd3eeb18cd814b8a57139847a6766d18d306db1ca79860b8e812416d516db1b7"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2055_main_evidence_audit_v47/data/G0_reference_map.json",
+      "sha256": "d3bca5f4567802fe16b9e1f9bd5cc5b81b06a9cc00a189b8ba1f956befc31e81"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/actual_geometry_r3.json",
+      "sha256": "a4d0b8637c25bbeae89926ba633decd1ef5b4c7c05e3c6ec8100bc360181d911"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/internal_joint_scope.json",
+      "sha256": "d7abba52827d2c738f23d9875be0fa26ecee6d4de53d5d8af5ed13f076c5c2c2"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json",
+      "sha256": "da7ddf54c108601b9a30eaf2664846253203ba5b1e1493a6db661e36a36cf750"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0357_main_mount_numeric_proposal_v31/data/full_actual_geometry.json",
+      "sha256": "701acfb9aca85d98f97c46b30d1bf1853be7e849df6d4220de02133d6b81cf68"
+    }
+  ],
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_2122_main_neutral_preflight_v49",
+  "numeric_budget": 1,
+  "numeric_used": 1,
+  "registered": true,
+  "seconds_max": 300,
+  "RSS_bytes_max": 3221225472,
+  "cell_max": 100000,
+  "narrow_pairs_max": 2000000,
+  "model_budget": 0,
+  "Blender_budget": 0,
+  "render_budget": 0,
+  "E1": "unknown_not_authorized",
+  "next_action": "P32 B combined support proposal; no Mask/continuous/model authorization",
+  "registered_task": "B49_JSON_NEUTRAL_PREFLIGHT_R2",
+  "registration_sha256": "7fc775e6b2a10bffc993eaff4126419bcc80959c1fe9a9227cf6dec8fc67f6b2",
+  "B49_fixed_handoff": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_2122_main_neutral_preflight_v49/data/fixed_handoff.json",
+    "sha256": "6262cd61f724f3b7c9c7052761a5922561b7849573aa957d53e70894e2bcd399"
+  },
+  "C_report": "outputs/knowledge/blender_workflow/2026-10-08_2146_c_neutral_preflight_independent_review_v01/reports/INDEPENDENT_NEUTRAL_REVIEW.md",
+  "C_report_sha256": "2a45e1d4bb55e3ada3173eef49db7638296d1a45769b2b3cf2376438a0b3fbc7"
+}

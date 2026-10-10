@@ -1,0 +1,573 @@
+{
+  "status": "diagnostic_existing_R3_only_not_assembly_approved",
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+    "sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+    "status": "candidate_not_accepted"
+  },
+  "coordinate_system": "world metres, +Y bow, -Y stern, +Z up",
+  "mounts": {
+    "laser.mount": {
+      "max_matrix_difference": 0.0,
+      "within_1e_5": true,
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -650.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "weapon.0.mount": {
+      "max_matrix_difference": 0.0,
+      "within_1e_5": true,
+      "matrix": [
+        [
+          1.5,
+          0.0,
+          0.0,
+          -633.0
+        ],
+        [
+          0.0,
+          1.5,
+          0.0,
+          -285.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.5,
+          173.76942443847656
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "weapon.1.mount": {
+      "max_matrix_difference": 0.0,
+      "within_1e_5": true,
+      "matrix": [
+        [
+          1.5,
+          0.0,
+          0.0,
+          633.0
+        ],
+        [
+          0.0,
+          1.5,
+          0.0,
+          -285.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.5,
+          173.7693328857422
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  },
+  "weapons": {
+    "laser": {
+      "bounds": [
+        [
+          -60.0,
+          -863.0,
+          47.523338317871094
+        ],
+        [
+          60.0,
+          -726.0,
+          211.6856689453125
+        ]
+      ],
+      "platform_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -786.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          92.1856689453125
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "yaw_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -786.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          111.1856689453125
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "pitch_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -786.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          159.1856689453125
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "sampled_moving_envelope": [
+        [
+          -68.81131744384766,
+          -872.5739135742188,
+          105.52302551269531
+        ],
+        [
+          68.81131744384766,
+          -715.1466674804688,
+          221.86866760253906
+        ]
+      ],
+      "materials": [
+        "B14.ceramic_violet",
+        "B14.coral",
+        "B14.edge_violet",
+        "B14.muted_bronze",
+        "B14.ruby_lens",
+        "B14.titanium"
+      ],
+      "contact_footprint": {
+        "status": "failed_current_surface",
+        "bottom_radius_world_m": 60,
+        "report": "data/inspection_r3.json",
+        "contact_summary": {
+          "samples": 353,
+          "hits": 305,
+          "missing_hull": 48,
+          "min": 0.099609375,
+          "median": 6.97119140625,
+          "p95": 33.818359375,
+          "max": 43.68505859375,
+          "outside_abs_0_02": 305
+        }
+      },
+      "adjacent_keepout": {
+        "kind": "sampled_moving_body_AABB",
+        "bounds": [
+          [
+            -68.81131744384766,
+            -872.5739135742188,
+            105.52302551269531
+          ],
+          [
+            68.81131744384766,
+            -715.1466674804688,
+            221.86866760253906
+          ]
+        ],
+        "warning": "Only 6 samples, not full sweep; fixed U supports in whole module bounds; no safety margin asserted."
+      },
+      "pose_range": {
+        "yaw_deg": [
+          -25,
+          0,
+          25
+        ],
+        "elevation_deg": [
+          0,
+          20
+        ],
+        "approved_full_range": false,
+        "double_turret_range_status": "design target, sampled only"
+      }
+    },
+    "turret0": {
+      "bounds": [
+        [
+          -684.5999755859375,
+          -347.7799987792969,
+          135.26272583007812
+        ],
+        [
+          -581.4000244140625,
+          -233.39999389648438,
+          275.2303466796875
+        ]
+      ],
+      "platform_matrix": [
+        [
+          0.8600000143051147,
+          0.0,
+          0.0,
+          -633.0
+        ],
+        [
+          0.0,
+          0.8600000143051147,
+          0.0,
+          -285.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.8600000143051147,
+          188.370361328125
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "yaw_matrix": [
+        [
+          0.8600000143051147,
+          0.0,
+          0.0,
+          -633.0
+        ],
+        [
+          0.0,
+          0.8600000143051147,
+          0.0,
+          -285.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.8600000143051147,
+          204.71035766601562
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "pitch_matrix": [
+        [
+          0.8600000143051147,
+          0.0,
+          0.0,
+          -633.0
+        ],
+        [
+          0.0,
+          0.8600000143051147,
+          0.0,
+          -285.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.8600000143051147,
+          245.9903564453125
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "sampled_moving_envelope": [
+        [
+          -688.0596923828125,
+          -354.07366943359375,
+          212.47650146484375
+        ],
+        [
+          -577.9402465820312,
+          -233.10256958007812,
+          279.5101318359375
+        ]
+      ],
+      "materials": [
+        "B14.ceramic_violet",
+        "B14.coral",
+        "B14.edge_violet",
+        "B14.muted_bronze",
+        "B14.ruby_lens",
+        "B14.titanium"
+      ],
+      "contact_footprint": {
+        "status": "failed_current_surface",
+        "bottom_radius_world_m": 51.6,
+        "report": "data/inspection_r3.json",
+        "contact_summary": {
+          "samples": 353,
+          "hits": 353,
+          "missing_hull": 0,
+          "min": -3.728271484375,
+          "median": 0.280517578125,
+          "p95": 5.66796875,
+          "max": 7.139892578125,
+          "outside_abs_0_02": 353
+        }
+      },
+      "adjacent_keepout": {
+        "kind": "sampled_moving_body_AABB",
+        "bounds": [
+          [
+            -688.0596923828125,
+            -354.07366943359375,
+            212.47650146484375
+          ],
+          [
+            -577.9402465820312,
+            -233.10256958007812,
+            279.5101318359375
+          ]
+        ],
+        "warning": "Only 6 samples, not full sweep; fixed U supports in whole module bounds; no safety margin asserted."
+      },
+      "pose_range": {
+        "yaw_deg": [
+          -25,
+          0,
+          25
+        ],
+        "elevation_deg": [
+          0,
+          20
+        ],
+        "approved_full_range": false,
+        "double_turret_range_status": "diagnostic inherited samples only, P/A confirmation pending"
+      }
+    },
+    "turret1": {
+      "bounds": [
+        [
+          581.4000244140625,
+          -347.7799987792969,
+          135.26272583007812
+        ],
+        [
+          684.5999755859375,
+          -233.39999389648438,
+          275.2303466796875
+        ]
+      ],
+      "platform_matrix": [
+        [
+          0.8600000143051147,
+          0.0,
+          0.0,
+          633.0
+        ],
+        [
+          0.0,
+          0.8600000143051147,
+          0.0,
+          -285.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.8600000143051147,
+          188.370361328125
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "yaw_matrix": [
+        [
+          0.8600000143051147,
+          0.0,
+          0.0,
+          633.0
+        ],
+        [
+          0.0,
+          0.8600000143051147,
+          0.0,
+          -285.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.8600000143051147,
+          204.71035766601562
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "pitch_matrix": [
+        [
+          0.8600000143051147,
+          0.0,
+          0.0,
+          633.0
+        ],
+        [
+          0.0,
+          0.8600000143051147,
+          0.0,
+          -285.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.8600000143051147,
+          245.9903564453125
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "sampled_moving_envelope": [
+        [
+          577.9402465820312,
+          -354.07366943359375,
+          212.47650146484375
+        ],
+        [
+          688.0596923828125,
+          -233.10256958007812,
+          279.5101318359375
+        ]
+      ],
+      "materials": [
+        "B14.ceramic_violet",
+        "B14.coral",
+        "B14.edge_violet",
+        "B14.muted_bronze",
+        "B14.ruby_lens",
+        "B14.titanium"
+      ],
+      "contact_footprint": {
+        "status": "failed_current_surface",
+        "bottom_radius_world_m": 51.6,
+        "report": "data/inspection_r3.json",
+        "contact_summary": {
+          "samples": 353,
+          "hits": 353,
+          "missing_hull": 0,
+          "min": -8.98681640625,
+          "median": 0.077880859375,
+          "p95": 2.27490234375,
+          "max": 5.29248046875,
+          "outside_abs_0_02": 344
+        }
+      },
+      "adjacent_keepout": {
+        "kind": "sampled_moving_body_AABB",
+        "bounds": [
+          [
+            577.9402465820312,
+            -354.07366943359375,
+            212.47650146484375
+          ],
+          [
+            688.0596923828125,
+            -233.10256958007812,
+            279.5101318359375
+          ]
+        ],
+        "warning": "Only 6 samples, not full sweep; fixed U supports in whole module bounds; no safety margin asserted."
+      },
+      "pose_range": {
+        "yaw_deg": [
+          -25,
+          0,
+          25
+        ],
+        "elevation_deg": [
+          0,
+          20
+        ],
+        "approved_full_range": false,
+        "double_turret_range_status": "diagnostic inherited samples only, P/A confirmation pending"
+      }
+    }
+  },
+  "C_review": "pending",
+  "continuous_sweep": "not_tested"
+}

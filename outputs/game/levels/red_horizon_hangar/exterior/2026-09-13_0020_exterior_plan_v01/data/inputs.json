@@ -1,0 +1,253 @@
+{
+  "recorded_at": "2026-09-13T00:26:50-07:00",
+  "project_root": "/Users/leozhang/Desktop/red horizon 3D",
+  "purpose": "Exterior plan batch: read-only measurement and concept captures in a throwaway project copy.",
+  "concurrency_note": "Another session (free_flight_v11) is editing 场景/机库开场3D/ at the same time; this batch changes no file under godot_project/.",
+  "files": {
+    "godot_project/project.godot": {
+      "sha256": "e4fa59170cfc386ebba274a846bc614a2f17c416c847e2b4b47c3933c97262e5",
+      "bytes": 4039,
+      "mtime_local": "2026-09-13T00:03:35"
+    },
+    "godot_project/main.tscn": {
+      "sha256": "f8fe2fdab7cf75800fd5c4e34faf379b1adb52a8dc1eeda17e43415c125b4fe0",
+      "bytes": 7686,
+      "mtime_local": "2026-09-10T21:33:28"
+    },
+    "godot_project/player/quality.gd": {
+      "sha256": "a23ea5c096726ab7d833dfa2af97e7813dce863bbb3f96ce331956bc4af0c89a",
+      "bytes": 3202,
+      "mtime_local": "2026-09-08T23:48:33"
+    },
+    "godot_project/场景/机库开场3D/hangar_intro_3d.tscn": {
+      "sha256": "1a715f0871469820a101ab40bde7b814a26f3d3d04ca6cf4ab007155397931e1",
+      "bytes": 836,
+      "mtime_local": "2026-09-12T23:37:01"
+    },
+    "godot_project/场景/机库开场3D/hangar_intro_3d.gd": {
+      "sha256": "e18fbdb76f9a30f8eebebd0aa040fc035a613d1770e768386f935cc7114b9344",
+      "bytes": 10473,
+      "mtime_local": "2026-09-12T23:59:06"
+    },
+    "godot_project/场景/机库开场3D/launch_assist_3d.gd": {
+      "sha256": "d93d69cc51c7c516b5e344cb5c819c90a630f71818ac672448ca4c0999480b03",
+      "bytes": 4880,
+      "mtime_local": "2026-09-12T23:59:06"
+    },
+    "godot_project/场景/机库开场3D/free_flight_3d.gd": {
+      "sha256": "31e0a52a950b754370ee950c2acc5dd500b8e7cdfded835d31ddf0c63cde9a96",
+      "bytes": 8205,
+      "mtime_local": "2026-09-12T23:59:06"
+    },
+    "godot_project/场景/机库开场3D/flight_chase_3d.gd": {
+      "sha256": "768ae80cb81ce02f49c9455b304d3c0ccc9d18edc17285fba7316f554b31f8b6",
+      "bytes": 2479,
+      "mtime_local": "2026-09-12T23:59:06"
+    },
+    "godot_project/场景/机库开场3D/boarding_camera_3d.gd": {
+      "sha256": "f7b8b91b1d52992a6ae8d36f1aad398c144ba2301a64bf34442a5210dac1e1c7",
+      "bytes": 3086,
+      "mtime_local": "2026-09-12T14:14:20"
+    },
+    "godot_project/场景/机库开场3D/boarding_interaction_3d.gd": {
+      "sha256": "08764a8e903f36c62a31c74ef314baad878a38ebd11a6f4fea9488161ec8c18f",
+      "bytes": 2315,
+      "mtime_local": "2026-09-10T23:06:49"
+    },
+    "godot_project/场景/机库开场3D/preflight_3d.gd": {
+      "sha256": "dab6dfdaef4874c32330ad9380b5f272bae89e0482fe6a472613cd70b4160336",
+      "bytes": 16128,
+      "mtime_local": "2026-09-12T14:12:28"
+    },
+    "godot_project/场景/机库开场3D/ground_player_3d.gd": {
+      "sha256": "df2bda37c85b6fd5b95a6fcc1f773d44b91baa1b6fced9dd6178b1262621edb1",
+      "bytes": 634,
+      "mtime_local": "2026-09-10T23:09:16"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay.glb": {
+      "sha256": "f87e119bdf6ce2b86a670bab7c1f0f45893245a01c487d3a982ffaf75b9bb7f2",
+      "bytes": 39733660,
+      "mtime_local": "2026-09-10T16:56:32"
+    },
+    "godot_project/场景/机库开场3D/data/v11_reference.json": {
+      "sha256": "8a2d9d871531fc50ee9b6b01444f8f0c1efae3ffd4a899bf837ea4cf6d3aa6ac",
+      "bytes": 756651,
+      "mtime_local": "2026-09-10T16:58:44"
+    },
+    "godot_project/场景/机库开场3D/data/stage2_layout_v11.json": {
+      "sha256": "43f5121c04ec4353349c0d8af04eca1fdbacc784416f062fba49e03b67e88478",
+      "bytes": 3157,
+      "mtime_local": "2026-09-10T17:00:25"
+    },
+    "godot_project/场景/机库开场3D/data/launch/route.json": {
+      "sha256": "8e61936782831465fa2fdd1e1d262fc436e7eb64e3c5e7b8726055b5435c8a92",
+      "bytes": 476,
+      "mtime_local": "2026-09-12T23:36:36"
+    },
+    "godot_project/场景/机库开场3D/data/collisions_v11/Hangar_Static_Root.res": {
+      "sha256": "529a3c3781e180bf61964d636bc8ddeb1ef324841d57bab22b73ea692eb28c7c",
+      "bytes": 1830111,
+      "mtime_local": "2026-09-10T17:00:25"
+    },
+    "godot_project/场景/火星地表/mars_terrain.tscn": {
+      "sha256": "328ab73252a661d7efb82008ea4704abab946a69bfb8fe53e389ef5d12ceb7df",
+      "bytes": 320,
+      "mtime_local": "2026-09-12T18:34:32"
+    },
+    "godot_project/场景/火星地表/mars_terrain_settings.gd": {
+      "sha256": "d21897d115e22fa5e9f43fb20167b66df4b0240c0817c7acaf81b5672304c0b1",
+      "bytes": 4592,
+      "mtime_local": "2026-09-12T23:30:21"
+    },
+    "godot_project/场景/火星地表/default_mars_terrain.tres": {
+      "sha256": "d86601df80d0e737d151267c23594188b4683522f27e74fbbf4f4b0d903d1c6a",
+      "bytes": 270,
+      "mtime_local": "2026-09-12T18:34:30"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_baremetal_albedo.png": {
+      "sha256": "ce28df3dc04de3e2a7ffb4de5af31305fcb134abe8842d18320c0ffa0ff361f8",
+      "bytes": 209139,
+      "mtime_local": "2026-09-10T16:56:57"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_baremetal_clean_albedo.png": {
+      "sha256": "56d9b8055840c9a1deb6431622f52ccd8d973555e36620a785401ffb67e8b020",
+      "bytes": 62024,
+      "mtime_local": "2026-09-10T16:57:00"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_baremetal_clean_normal.png": {
+      "sha256": "3d3c34c971b5973c36fc2f302b6178f3bc947df8d1c649e98ea221eecb36c6e5",
+      "bytes": 154116,
+      "mtime_local": "2026-09-10T16:57:00"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_baremetal_clean_orm.png": {
+      "sha256": "8d591176dda01e26427ae0f7a4019accb785f4c94c130c1cc9c6384d837f95ba",
+      "bytes": 118943,
+      "mtime_local": "2026-09-10T16:57:00"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_baremetal_normal.png": {
+      "sha256": "4aacf65f8f106c0be207b1db79dcee2341812b3b84285e627d81f61a68761f04",
+      "bytes": 525186,
+      "mtime_local": "2026-09-10T16:56:57"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_baremetal_orm.png": {
+      "sha256": "4248753658e21a09b90699cac57a7c89a432a1aae84e2ed0815093cf62dc2c52",
+      "bytes": 384610,
+      "mtime_local": "2026-09-10T16:56:58"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_concrete_albedo.png": {
+      "sha256": "bffe804039cb2500ca2a4c8af1a8aaec63b50be4e46372d896555e14b3e467ae",
+      "bytes": 379306,
+      "mtime_local": "2026-09-10T16:56:59"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_concrete_normal.png": {
+      "sha256": "0683c67ec821982d19d6abde0277e8a3b6c777bbdbe1c5f10983970d9bfc3a0f",
+      "bytes": 1937148,
+      "mtime_local": "2026-09-10T16:56:58"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_concrete_orm.png": {
+      "sha256": "893e78bc891d6a0ed9bbb0dfd86f539a05f857baceb4b0ca862355c9f968b4a1",
+      "bytes": 218963,
+      "mtime_local": "2026-09-10T16:56:59"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_glassgrime_albedo.png": {
+      "sha256": "3e145ee9540c90a9397c648a33345eacc66a07cc703f8e780b1b4b3ae29b6473",
+      "bytes": 79614,
+      "mtime_local": "2026-09-10T16:57:01"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_glassgrime_orm.png": {
+      "sha256": "be4671209ad40c964df037458218a4c498d1230d51b4d1eb55a4c36f3560eb9c",
+      "bytes": 44352,
+      "mtime_local": "2026-09-10T16:57:01"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_marsdust_albedo.png": {
+      "sha256": "9eec8434577387bc2136582584156d0b8972e9af89a9bfdceecdc526d94a8105",
+      "bytes": 166310,
+      "mtime_local": "2026-09-10T16:56:58"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_marsdust_normal.png": {
+      "sha256": "f82082ebfbc4d651b76c4110d2659968de92a382727bddf95fa84eb49df29d18",
+      "bytes": 420656,
+      "mtime_local": "2026-09-10T16:56:58"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_marsdust_orm.png": {
+      "sha256": "a183d709a04a59ed83bb91d427551c3e2aa49003d41da74eb2447853bea44f8d",
+      "bytes": 23500,
+      "mtime_local": "2026-09-10T16:56:58"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_paintedmetal_albedo.png": {
+      "sha256": "351185a42222c66622e20895ed88226efa28b106859a5412eabe3337e5ea6228",
+      "bytes": 243029,
+      "mtime_local": "2026-09-10T16:56:59"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_paintedmetal_clean_albedo.png": {
+      "sha256": "69ba64f92266364445607dd0e6c3df975a943d12c537d57862b195659045bc6c",
+      "bytes": 73957,
+      "mtime_local": "2026-09-10T16:57:01"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_paintedmetal_clean_normal.png": {
+      "sha256": "8dbb39caaf9a2983c4ea0ee59b502b62b1bf8ecefc99871ee3ca34c3f2b7fb95",
+      "bytes": 195264,
+      "mtime_local": "2026-09-10T16:57:01"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_paintedmetal_clean_orm.png": {
+      "sha256": "7e2d5464e3194252d671dc3365783175dd5cce4ecc2048f314c39eae9359c294",
+      "bytes": 98876,
+      "mtime_local": "2026-09-10T16:57:01"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_paintedmetal_normal.png": {
+      "sha256": "64c670ece1004e5a9b2ddd0234df1be3303ab1aff32f410d9a656353affbc558",
+      "bytes": 672049,
+      "mtime_local": "2026-09-10T16:56:59"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_paintedmetal_orm.png": {
+      "sha256": "f07bb5e65f577a548f643b027887a8c3086a30a810ecb18a51fa0d0c83414dce",
+      "bytes": 303071,
+      "mtime_local": "2026-09-10T16:57:00"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_rubber_albedo.png": {
+      "sha256": "c6289c18c06c5bcee9a5a67e987d335ae90ef9fb9bc79af52c687f39a1550863",
+      "bytes": 173862,
+      "mtime_local": "2026-09-10T16:56:58"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_rubber_normal.png": {
+      "sha256": "6afc2c62a1a7c53f6b9f8749de5aad1830dcde813c74fb2d7c426845f0738c8a",
+      "bytes": 400360,
+      "mtime_local": "2026-09-10T16:56:58"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_rubber_orm.png": {
+      "sha256": "e0e987e5672f42e772c709b299a0803f0d4de50c30bd1b55618bef5d2c7fe9d7",
+      "bytes": 79894,
+      "mtime_local": "2026-09-10T16:56:58"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_rustymetal_albedo.png": {
+      "sha256": "4eb841250dc9476a422a03d4970b4b1700ac27f1236788a5f40b2e5c5ea3a32a",
+      "bytes": 328509,
+      "mtime_local": "2026-09-10T16:56:57"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_rustymetal_normal.png": {
+      "sha256": "2dce41a60ebe0947987885fc26a9d1eb19918c752ff1c8735810a29cb78f88e4",
+      "bytes": 496627,
+      "mtime_local": "2026-09-10T16:56:57"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_rustymetal_orm.png": {
+      "sha256": "8535c0cce7b3b92abbc007aed0d62df3b567ebb093e425aab373950ab2fbf4ab",
+      "bytes": 222447,
+      "mtime_local": "2026-09-10T16:56:57"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_wallpanel_albedo.png": {
+      "sha256": "7af25a4bf8a92a352bf851a8a9e239d3ff489477348322c9a7dd391454c0daa2",
+      "bytes": 276445,
+      "mtime_local": "2026-09-10T16:57:01"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_wallpanel_normal.png": {
+      "sha256": "62ff843378481238270b985747fb5e2a127b54653e6dc33d0f275a2756aa8ec7",
+      "bytes": 934190,
+      "mtime_local": "2026-09-10T16:57:00"
+    },
+    "godot_project/场景/机库开场3D/art/Red_Horizon_ARES07_v11_gameplay_wallpanel_orm.png": {
+      "sha256": "e09ab256e812f1c44d727489cf7838b2681aedab2c1510f28b3f8fe5dd44cf01",
+      "bytes": 73381,
+      "mtime_local": "2026-09-10T16:57:01"
+    }
+  }
+}

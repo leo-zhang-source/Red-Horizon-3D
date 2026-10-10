@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "original lights and world exact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original non-target viewport/render visibility preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "legacy accidental upper gaps now covered by fitted service skin",
+      "passed": true,
+      "detail": {
+        "samples": 140,
+        "bad": []
+      }
+    },
+    {
+      "name": "plate surface centres outside source skin",
+      "passed": true,
+      "detail": {
+        "samples": 776,
+        "minimum_clearance": 0.3999481201171875,
+        "bad": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "axle_axis_actual_optical_hull_intersections_x": [
+    -39.69230769,
+    39.69230769
+  ],
+  "shaft_inner_x_abs": 33,
+  "axis_embed_each_side_m": 6.69230769,
+  "axle_to_optical_full_cylinder_contact": "axis only; full region/solid intended contact needs future actual geometry check, not established by centerline",
+  "yoke_frame_contacts": [
+    {
+      "foot": {
+        "x": [
+          -60,
+          -48
+        ],
+        "y": [
+          -750,
+          -722
+        ],
+        "z": 123.5,
+        "area": 336
+      },
+      "actual_polygon_overlap_area": 336.0,
+      "foot_outside_area": 0.0
+    },
+    {
+      "foot": {
+        "x": [
+          48,
+          60
+        ],
+        "y": [
+          -750,
+          -722
+        ],
+        "z": 123.5,
+        "area": 336
+      },
+      "actual_polygon_overlap_area": 336.0,
+      "foot_outside_area": 0.0
+    }
+  ],
+  "body_yoke_x_gap_neutral_pitch": 3,
+  "pitch_rotation_keeps_x_gap": true,
+  "height_accounting": {
+    "annular_source_max": 107.33627480254631,
+    "lowest_possible_plateau_for_this_footprint_at_nominal_gap": 107.34427480254631,
+    "chosen_plateau": 112,
+    "chosen_extra_plateau_clearance": 4.655725197453691,
+    "chosen_foundation_thickness": 2,
+    "chosen_bearing_height": 3,
+    "chosen_frame_height": 6.5,
+    "chosen_frame_top": 123.5,
+    "source_B24_neutral_body_min_z": 88.5,
+    "chosen_body_delta_z": 42,
+    "new_body_min_z": 130.5,
+    "chosen_sampled_gap_above_frame": 7,
+    "note": "Only source nonpenetration at the chosen footprint is a necessary lower bound. Footprint,112,2/3/6.5 and+42 are this failed proposal choices, not globally necessary dimensions or proof of impossibility."
+  },
+  "load_chain": [
+    "actual original highest deck -> complete fixed-seat bottom",
+    "full fixed-seat upper annulus -> foundation",
+    "foundation -> titanium bearing",
+    "bearing titanium + bronze inset complementary top -> frame",
+    "frame -> left/right actual rectangular lower yoke faces",
+    "thick yokes -> trunnions -> protected optical body (axis embedding sampled; entire joint region requires future full check)"
+  ],
+  "bronze_exterior_nonoverlap": "L-section bearing at r42..44/Z116.4..117 removed from titanium; copper occupies it. Outer exposed r44 wall split atZ116.4, top radial domains r12..42 and42..44 complementary. Internal floor andr42 wall intentional mating only; actual future meshes must independently verify zero exposed overlap."
+}

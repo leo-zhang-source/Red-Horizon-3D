@@ -1,0 +1,80 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "mesh_names_preserved",
+      "passed": true,
+      "detail": {
+        "expected": 2352,
+        "actual": 2352
+      }
+    },
+    {
+      "name": "mesh_world_bounds_within_2cm",
+      "passed": true,
+      "detail": {
+        "max_error_m": 0.0001220703125,
+        "bad": []
+      }
+    },
+    {
+      "name": "four_weapon_pivot_chains",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "laser_focus_and_recoil_hierarchy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "entry_slide_and_nine_map_modules",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "lift_platform_and_stair_geometry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "stable_ids_exported",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "materials_preserved",
+      "passed": true,
+      "detail": [
+        "01 | Mantis violet",
+        "02 | Violet facets",
+        "03 | Deep hull",
+        "04 | Bronze mechanics",
+        "05 | Reactor crimson",
+        "06 | Interior graphite",
+        "07 | Pale titanium",
+        "08 | Flight cyan",
+        "09 | Mission amber",
+        "10 | Intelligence teal",
+        "ext | Brushed bronze",
+        "ext | Ceramic violet",
+        "ext | Cyan signal",
+        "ext | Graphite",
+        "ext | Titanium",
+        "ext | Violet edge"
+      ]
+    },
+    {
+      "name": "no_game_or_absolute_asset_dependencies",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "exterior detail pivots preserved",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "import_seconds": 0.9359644590003882,
+  "note": "Blender glTF roundtrip only; target Godot appearance/performance not tested."
+}

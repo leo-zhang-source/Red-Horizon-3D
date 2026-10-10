@@ -1,0 +1,11 @@
+{
+  "checks": 5,
+  "failures": [],
+  "verified": [
+    "nonzero exit preserved",
+    "error markdown written",
+    "runtime sync written",
+    "dedup on resync",
+    "lesson markdown written"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "status": "fixed_packet_and_receipt_chains_match",
+  "fixed_handoff_sha256": "e0e75555f270bfcde751a9c9f8066b88a0b4442b2d497c5586e7be1b6991103a",
+  "packet_counts": {
+    "files": 111,
+    "inputs": 315,
+    "total": 426
+  },
+  "registration_sha256": "605884723e3f7ad99f191d8acd9b9bfc1f631c9810686f3e187ea39237da533f",
+  "execution_binding_counts": {
+    "inputs": 263,
+    "scripts": 20,
+    "scope_records": 16,
+    "runtime_dependencies": 81,
+    "total": 380
+  },
+  "execution_marker": "outputs/art/assets/mantis_lux/2026-10-08_2118_bridge_coherent_numeric_v48/data/execution_started.json",
+  "metadata_discrepancy": {
+    "workfiles_state_P_execution_authorization": "not_issued",
+    "actual_authorization_file_authorized": true,
+    "P29_current_state": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2118_bridge_coherent_numeric_plan_v29/data/state.json",
+      "sha256": "4ca84018758c3fe3feb0f3fda80e2dffe4861fba987691ead4ff977b6780992e",
+      "numeric_registered": true,
+      "numeric_used": 1,
+      "numeric_remaining": 0
+    },
+    "interpretation": "The historical workfiles state field was not advanced; fixed P authorization, marker, actual receipts, B48 final handoff and current P29 state agree that one authorized run used its 1/1 budget."
+  },
+  "worker_exit_code": 1,
+  "numeric_status": "first_failure_stopped",
+  "supervisor_status": "not_completed",
+  "first_failure": {
+    "category": "RESOURCE_STOP",
+    "code": "evidence_size_limit",
+    "phase": "bridge_parameter_arrangement",
+    "witness": {
+      "table": "parameter_segment_pair_coverage",
+      "file_bytes": 268434340,
+      "total_bytes": 287446998
+    }
+  },
+  "completed": [
+    "fixed_inventory_and_derived_references"
+  ],
+  "unperformed": [
+    "original_plate_field_support_edges",
+    "original_protected_edge_derivation",
+    "full_R_P_h_W_Q_construction",
+    "independent_R_P_h_W_partition",
+    "B26.root.1.source_qualification",
+    "B26.inner.1.source_qualification",
+    "B26.inner.2.source_qualification",
+    "B26.inner.3.source_qualification",
+    "finite_storage",
+    "full_point_mappings_and_error",
+    "internal_attachment_mappings_and_error",
+    "bidirectional_partitions_and_attachment_domains",
+    "all_declared_and_bridge_reference_coverage",
+    "shared_and_protected_edge_correspondence",
+    "all_actual_protected_and_new_edge_classification",
+    "all_G_auxiliary_curves_no_new_ridge",
+    "full_original_bridge_XYZ_mapping",
+    "all_Q_lower_upper_mapping",
+    "full_18_side_and_bridge_plate_roles",
+    "all_plate_and_foot_role_ledger",
+    "full_3m_and_foot_thickness_pairs",
+    "topology",
+    "all_3D_pair_checks",
+    "component_containment",
+    "all_internal_full_domain_volume_occupancy",
+    "complete_post_storage_source_and_whole_sole_bearing",
+    "whole_foot_minimum_3D_distance",
+    "complete_15_role_inventory"
+  ],
+  "numeric_to_worker_sha256": "63553e190c691a55857f8296de8d36d39cbfb5be25fea9a2a470bf3b816d6199",
+  "supervisor_to_finished_sha256": "152021c8598560a3072137e57e4cda7bf5efd7c17f2f22cbba07e105aee55ca1",
+  "current_binding_unchanged": true,
+  "recorded_before_after_mismatches": [
+    [],
+    []
+  ],
+  "elapsed_seconds": 0.336120041,
+  "peak_C_audit_rss_bytes": 14417920,
+  "limit": "Read-only packet/receipt/hash audit; prior before/after state is based on immutable saved supervisor fields, not a reconstructed historic machine state."
+}

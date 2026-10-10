@@ -1,0 +1,105 @@
+{
+  "passed": true,
+  "reviewer": "A / current assistant; actual image inspection",
+  "scope": "Design-stage static silhouette, readability and apparent support; not independent C review or animation clearance",
+  "views": [
+    {
+      "path": "renders/preview/r2/stern.png",
+      "sha256": "beed879f5d88d70de03bb5125a69ff0361a1b16e0285f1f3ba263d947b81b7c0",
+      "observed": true,
+      "result": "passed_for_design_stage",
+      "observation": "Whole broad stern: existing outline and visual focus retained; new mechanisms remain small at full-ship distance."
+    },
+    {
+      "path": "renders/preview/r2/bow.png",
+      "sha256": "3145aa7aed6e8a7e1d8b5b1789d46a19315e0b84638b2437c00101eb754336f4",
+      "observed": true,
+      "result": "passed_for_design_stage",
+      "observation": "Pointed +Y bow retains its clean plate region; only two broad-end turrets remain."
+    },
+    {
+      "path": "renders/preview/r2/side.png",
+      "sha256": "34c31613f6119d399ca303013b2a9746180cc6f46558f4f4739861f67200ce97",
+      "observed": true,
+      "result": "passed_for_design_stage",
+      "observation": "Both nacelles outside lower shell and still supported by original saddles; new collar does not change hull outline."
+    },
+    {
+      "path": "renders/preview/r2/top.png",
+      "sha256": "9e8c491fe728f9c859dabe425788bdc5df81a0471d104864c5e564389efead8f",
+      "observed": true,
+      "result": "passed_for_design_stage",
+      "observation": "Original width/length and mirrored turret arrangement retained; localized radiator detail leaves large plate areas clear."
+    },
+    {
+      "path": "renders/preview/r2/laser.png",
+      "sha256": "6b2206444b01ac7529baa23b28bcc9a794d2eb5f772bb1f5f955dbef288939c2",
+      "observed": true,
+      "result": "passed_for_design_stage",
+      "observation": "Muzzle and existing aperture remain readable; rails deliberately mostly under original armor, requiring cutaway for review."
+    },
+    {
+      "path": "renders/preview/r2/turret.png",
+      "sha256": "d54c00645fdb1deeb1b3938d0ab6c572d10f822bb74c99537079b045f340377c",
+      "observed": true,
+      "result": "passed_for_design_stage",
+      "observation": "Visible trunnion cap, supported cheek and paired return cylinders. No apparent detached pieces in static view; pitch slot still needs motion-stage verification."
+    },
+    {
+      "path": "renders/preview/r2/drive.png",
+      "sha256": "67937c6d112014f7629ae9215a401fe2996b83768aee706b376d8d4db1f144a1",
+      "observed": true,
+      "result": "passed_for_design_stage",
+      "observation": "Four actuator placement and continuous synchronization collar visible; existing saddles/heat rings and -Y outlet retained. Full moving linkage is not implemented."
+    },
+    {
+      "path": "renders/preview/r2/radiator.png",
+      "sha256": "388186c111b870361456edfe5b9bcd116d3fa5e8084109f7f5d391b584117369",
+      "observed": true,
+      "result": "passed_for_design_stage",
+      "observation": "Nine exposed shaft ends and common linkage lead into a driver box; consistent scale and material hierarchy."
+    },
+    {
+      "path": "renders/preview/r2/service.png",
+      "sha256": "12bc2bf33d8964615c2f5a74f3a328daa592650a19bdcb3ff2abe1609650136d",
+      "observed": true,
+      "result": "passed_for_design_stage",
+      "observation": "Underside mirrored linkage remains close to cassette, with no apparent floating box in this static angle."
+    },
+    {
+      "path": "renders/preview/r2/portal.png",
+      "sha256": "25972c112cbb53658f9388724bc2292d156fdfd7ebf8d9987b04862901e1b9d9",
+      "observed": true,
+      "result": "passed_for_design_stage",
+      "observation": "Same three reference craft, entrance lights, opening and platform as source. No new mechanism overlaps entrance."
+    },
+    {
+      "path": "renders/preview/r2/laser_inside.png",
+      "sha256": "b462df8b59837527085a7d9ba2165f24f8d5ceb93b90c32f4ede030dfddf6c0a",
+      "observed": true,
+      "result": "passed_for_design_stage",
+      "observation": "Lower view preserves laser/ship interface and nearby entrance; source plating occludes mechanism as expected."
+    },
+    {
+      "path": "renders/preview/r2/laser_mechanism.png",
+      "sha256": "bbbf87b66b0368e75fee13c4d91162fef7052934ee0c5c4d3361113e621e663e",
+      "observed": true,
+      "result": "passed_for_design_stage",
+      "observation": "Actual shell-removed render exposes bilateral guide, buffer cylinder and collars. Static coarse connections readable; background retains a tiny historical reference label outside focal area."
+    },
+    {
+      "path": "renders/preview/r2/modules.png",
+      "sha256": "b6b5c49746ee0d669d8a98bd3598b9c89c87180f297fc6fc90105ed49f0ab007",
+      "observed": true,
+      "result": "passed_for_design_stage",
+      "observation": "Transient color pass distinguishes orange laser, blue turrets, green propulsion and yellow service cassettes; saved asset retains original materials."
+    }
+  ],
+  "quality_dimensions": {
+    "individual_detail": "passed for coarse mechanism design only",
+    "whole_ship_consistency": "passed at shown static views",
+    "rationality": "static support concept readable; dynamic linkage unverified"
+  },
+  "user_design_review": "pending",
+  "user_final_acceptance": "not_run"
+}

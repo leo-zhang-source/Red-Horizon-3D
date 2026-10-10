@@ -1,0 +1,13 @@
+{
+  "task_id": "P38_B57_RENDER",
+  "worker_exit_code": 0,
+  "stop_reason": null,
+  "seconds": 8.530582125,
+  "sampled_peak_group_rss_bytes": 1210548224,
+  "rss_samples": 30,
+  "rss_limit_bytes": 3221225472,
+  "measurement_limit": "sampled process-group RSS; unobserved peaks cannot be certified",
+  "inner_log": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/logs/13_render_worker.log",
+  "candidate_attempt": "read_only_preview_of_fixed_correction1",
+  "success": true
+}

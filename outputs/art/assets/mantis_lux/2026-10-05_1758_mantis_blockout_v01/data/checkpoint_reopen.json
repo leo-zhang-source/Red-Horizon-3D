@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "checks": {
+    "checkpoint_name": true,
+    "hull_present": true,
+    "four_pivots": true,
+    "core_present": true,
+    "no_external_missing": true
+  },
+  "objects": 352,
+  "blender": "5.2.1 LTS"
+}

@@ -1,0 +1,14 @@
+{
+  "reviewer": "C independent read-only",
+  "method": "Opened each PNG with view_image; judged visible 2D or original-light content, not hidden geometry.",
+  "viewed": [
+    {"path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png", "observation": "Concept main laser uses a low wide ring, paired side supports and a visually integrated mount; it is concept art, not dimension proof."},
+    {"path": "outputs/art/assets/mantis_lux/2026-10-08_2124_main_visual_diagnostic_v50/renders/preview/main_side.png", "observation": "Original-light failed layout reads as a long dark straight wedge and thin separated horizontal ring; hull slope is visually prominent."},
+    {"path": "outputs/art/assets/mantis_lux/2026-10-08_2124_main_visual_diagnostic_v50/renders/preview/low_aft.png", "observation": "Original-light low aft shows mount in deep shadow and large angled support face; actual visibility is limited under existing light."},
+    {"path": "outputs/art/assets/mantis_lux/2026-10-08_2157_main_support_revision_proposal_v51/renders/preview/side_plan.png", "observation": "Rejected B51 keeps one large straight triangular support and a separate thick ring."},
+    {"path": "outputs/art/assets/mantis_lux/2026-10-08_2157_main_support_revision_proposal_v51/renders/preview/low_aft_plan.png", "observation": "Overlapping transparent lines obscure which faces are actually exposed."},
+    {"path": "outputs/art/assets/mantis_lux/2026-10-08_2223_integrated_support_proposal_v52/renders/preview/side_integrated_plan.png", "observation": "Final 2400x1100 equal-scale three-panel 2D plan uses opaque bands: B52 right panel has a curved low shoulder, smooth lengthwise taper, thicker ring rear wall and substantial arm root; it still has a slope-following tapered silhouette, which A has said is not alone a rejection reason."},
+    {"path": "outputs/art/assets/mantis_lux/2026-10-08_2223_integrated_support_proposal_v52/renders/preview/low_aft_integrated_plan.png", "observation": "Final equal-scale three-panel 2D plan separates broad left/right shoulder faces, ring and paired arms more legibly than B51. Some low-aft face edges remain coarse and the annotated rear opening is not a solved visible aperture or connectivity proof."}
+  ],
+  "limits": ["B52 hull is a central reference plane and schematic side extension, not the real full source.", "B52 opaque drawing order is not a model occlusion result or original-light render.", "No actual new solid, visual visibility, thickness, interface, air path or motion result was viewed.", "A alone signs the design effect; A preliminary direction is recorded separately."]
+}

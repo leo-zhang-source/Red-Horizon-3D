@@ -1,0 +1,820 @@
+{
+  "executable": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3.12",
+  "version": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=1, no_user_site=1, no_site=1, ignore_environment=1, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=1, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=True, int_max_str_digits=4300)",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "uname": [
+    "Darwin",
+    "Mac.lan",
+    "27.0.0",
+    "Darwin Kernel Version 27.0.0: Tue Aug 11 21:02:57 PDT 2026; root:xnu-13432.1.9~1/RELEASE_ARM64_T8132",
+    "arm64",
+    "arm"
+  ],
+  "module_files": [
+    {
+      "module": "__main__",
+      "file": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/scripts/synthetic_checks.py"
+    },
+    {
+      "module": "_collections_abc",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/_collections_abc.py"
+    },
+    {
+      "module": "_frozen_importlib",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/_bootstrap.py"
+    },
+    {
+      "module": "_frozen_importlib_external",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/_bootstrap_external.py"
+    },
+    {
+      "module": "_weakrefset",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/_weakrefset.py"
+    },
+    {
+      "module": "abc",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/abc.py"
+    },
+    {
+      "module": "area_freeze",
+      "file": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/scripts/area_freeze.py"
+    },
+    {
+      "module": "ast",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/ast.py"
+    },
+    {
+      "module": "base64",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/base64.py"
+    },
+    {
+      "module": "bisect",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/bisect.py"
+    },
+    {
+      "module": "codecs",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/codecs.py"
+    },
+    {
+      "module": "collections",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/collections/__init__.py"
+    },
+    {
+      "module": "collections.abc",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/collections/abc.py"
+    },
+    {
+      "module": "contextlib",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/contextlib.py"
+    },
+    {
+      "module": "copyreg",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/copyreg.py"
+    },
+    {
+      "module": "decimal",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/decimal.py"
+    },
+    {
+      "module": "encodings",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/encodings/__init__.py"
+    },
+    {
+      "module": "encodings.aliases",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/encodings/aliases.py"
+    },
+    {
+      "module": "encodings.utf_8",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/encodings/utf_8.py"
+    },
+    {
+      "module": "enum",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/enum.py"
+    },
+    {
+      "module": "execution_support",
+      "file": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/scripts/execution_support.py"
+    },
+    {
+      "module": "fnmatch",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/fnmatch.py"
+    },
+    {
+      "module": "fractions",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/fractions.py"
+    },
+    {
+      "module": "functools",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/functools.py"
+    },
+    {
+      "module": "genericpath",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/genericpath.py"
+    },
+    {
+      "module": "hashlib",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/hashlib.py"
+    },
+    {
+      "module": "hmac",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/hmac.py"
+    },
+    {
+      "module": "importlib",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/__init__.py"
+    },
+    {
+      "module": "importlib._abc",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/_abc.py"
+    },
+    {
+      "module": "importlib._bootstrap",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/_bootstrap.py"
+    },
+    {
+      "module": "importlib._bootstrap_external",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/_bootstrap_external.py"
+    },
+    {
+      "module": "importlib.util",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/util.py"
+    },
+    {
+      "module": "io",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/io.py"
+    },
+    {
+      "module": "ipaddress",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/ipaddress.py"
+    },
+    {
+      "module": "json",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py"
+    },
+    {
+      "module": "json.decoder",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/decoder.py"
+    },
+    {
+      "module": "json.encoder",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py"
+    },
+    {
+      "module": "json.scanner",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/scanner.py"
+    },
+    {
+      "module": "keyword",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/keyword.py"
+    },
+    {
+      "module": "linecache",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/linecache.py"
+    },
+    {
+      "module": "locale",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/locale.py"
+    },
+    {
+      "module": "math_core",
+      "file": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/scripts/math_core.py"
+    },
+    {
+      "module": "ntpath",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/ntpath.py"
+    },
+    {
+      "module": "numbers",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/numbers.py"
+    },
+    {
+      "module": "operator",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/operator.py"
+    },
+    {
+      "module": "os",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/os.py"
+    },
+    {
+      "module": "os.path",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/posixpath.py"
+    },
+    {
+      "module": "pathlib",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py"
+    },
+    {
+      "module": "platform",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/platform.py"
+    },
+    {
+      "module": "posixpath",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/posixpath.py"
+    },
+    {
+      "module": "random",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/random.py"
+    },
+    {
+      "module": "re",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/re/__init__.py"
+    },
+    {
+      "module": "re._casefix",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/re/_casefix.py"
+    },
+    {
+      "module": "re._compiler",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/re/_compiler.py"
+    },
+    {
+      "module": "re._constants",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/re/_constants.py"
+    },
+    {
+      "module": "re._parser",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/re/_parser.py"
+    },
+    {
+      "module": "reprlib",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/reprlib.py"
+    },
+    {
+      "module": "runtime_support",
+      "file": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/scripts/runtime_support.py"
+    },
+    {
+      "module": "secrets",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/secrets.py"
+    },
+    {
+      "module": "selectors",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/selectors.py"
+    },
+    {
+      "module": "signal",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/signal.py"
+    },
+    {
+      "module": "source_proof",
+      "file": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-08_2255_support_target_freeze_v54/scripts/source_proof.py"
+    },
+    {
+      "module": "stat",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/stat.py"
+    },
+    {
+      "module": "struct",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/struct.py"
+    },
+    {
+      "module": "subprocess",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py"
+    },
+    {
+      "module": "sysconfig",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/sysconfig.py"
+    },
+    {
+      "module": "textwrap",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/textwrap.py"
+    },
+    {
+      "module": "threading",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/threading.py"
+    },
+    {
+      "module": "token",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/token.py"
+    },
+    {
+      "module": "tokenize",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/tokenize.py"
+    },
+    {
+      "module": "traceback",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/traceback.py"
+    },
+    {
+      "module": "types",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/types.py"
+    },
+    {
+      "module": "urllib",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/urllib/__init__.py"
+    },
+    {
+      "module": "urllib.parse",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/urllib/parse.py"
+    },
+    {
+      "module": "warnings",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/warnings.py"
+    },
+    {
+      "module": "zipimport",
+      "file": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/zipimport.py"
+    }
+  ],
+  "runtime_inputs": [
+    {
+      "path": "/System/Library/CoreServices/SystemVersion.plist",
+      "sha256": "bd61e19dd67dd97ce9a27c79a2148d42cc9685a71c6f17ff27d62b819f39f983"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3.12",
+      "sha256": "ac60cfe0268614638d0ffa35f3b0284fc7b3a11482723793455e17eeb278509e"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/_weakrefset.cpython-312.pyc",
+      "sha256": "e8b9d3fe9f49f23183f841afb16fb3059f14cb5f98514e30f191e40e1696c1b4"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/ast.cpython-312.pyc",
+      "sha256": "0fbcdc129228e7a29a5937c57041f88839f42bd64f25c633ba1c5dc022396724"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/base64.cpython-312.pyc",
+      "sha256": "a701bc033f8a2eb779ac59a5c238531fce12ff3b832ef924c5468f0e9cd5ef61"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/bisect.cpython-312.pyc",
+      "sha256": "f24658a4049b58c14c51677604b3f1546cc6fb1f615bcfc5fba66ca4712d73db"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/contextlib.cpython-312.pyc",
+      "sha256": "ba21d116bc01463b2cfbafb34177f37f44fc72d20ce9f6eac508d572e54077ba"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/copyreg.cpython-312.pyc",
+      "sha256": "5eea7a05a3057b08edfa60576e6615b342e8e556f861adbef87c968397cf364e"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/decimal.cpython-312.pyc",
+      "sha256": "6db4b5599231a5642cbad1fa902604e6cde0ff24338c394b73a27f44242484b4"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/enum.cpython-312.pyc",
+      "sha256": "3240dc355f933451e074238f2e47f5c8ad4be7af59dfeb2ef52007c7972e884a"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/fnmatch.cpython-312.pyc",
+      "sha256": "2bda92c44e3bd44cf08a12b782b3e77b429b32f2d14439cc4f8df6ab13750ee2"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/fractions.cpython-312.pyc",
+      "sha256": "e7a64af9b51ae869063a04e5a0df8adecebaf33bde559b521763b44cfed50756"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/functools.cpython-312.pyc",
+      "sha256": "bf4a19d293860ef7e893bf5a8bb29c5603bdc01b3048f154a999dd74d33bb19d"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/hashlib.cpython-312.pyc",
+      "sha256": "833b89fddbb0a1d6c273378a0b4b0a3d4d8b6c5111421ce964de009834b0a7c2"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/hmac.cpython-312.pyc",
+      "sha256": "9b50f1f37e5090ef978f74c68f6c134d04715ea2d0b050bf17647c02a2327035"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/ipaddress.cpython-312.pyc",
+      "sha256": "6e5c59c0bd0468041a13577df467dfd9087cf66d58ce5af3bbb051b4f36139b9"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/keyword.cpython-312.pyc",
+      "sha256": "c2dfa6a3a44a2da4fe11466d9d3a6e918d28b61eca844af5e535698a6016dd1d"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/linecache.cpython-312.pyc",
+      "sha256": "8ba15153eeb4f6625cab07adf6a7ad7fcfa7347804cb05c26315d55dbb686a61"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/locale.cpython-312.pyc",
+      "sha256": "14ab701dcb8c346d377babd1cbf2f8de440f45fc033a6ce8b869fd96487fa15b"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/numbers.cpython-312.pyc",
+      "sha256": "ed2704802f919421877c1ce31e97f4ebfd4a5bf9cf201d7374c02bd392876cfe"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/operator.cpython-312.pyc",
+      "sha256": "029ffe8400aeb1a2b49e24d9214878b73f9a520b879529842205faf2513f3a03"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/pathlib.cpython-312.pyc",
+      "sha256": "e013bdef911d29b431fed99da79a75d1f61c98cbfae7bd24a4b1489d390f7299"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/platform.cpython-312.pyc",
+      "sha256": "330b5698045725183b3242a1b7050d4316cd4d5d1ada209370d40070e48faa71"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/random.cpython-312.pyc",
+      "sha256": "e57e61b708df38304cabdabceafb2738307d48209f889cf464f4f303c65e345c"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/reprlib.cpython-312.pyc",
+      "sha256": "fd600ea64df8ba6f42f107fa8c2a744e860f248a68ee31d2c3ff0bd795c84579"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/secrets.cpython-312.pyc",
+      "sha256": "25344bc99c6a02475807b7a405f2c88f9b330f0cac7985b00e9bb84cf2400592"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/selectors.cpython-312.pyc",
+      "sha256": "9f3d40eb9296670deccb85f756dc2938f3488fde6e439de2352db92019d1b083"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/signal.cpython-312.pyc",
+      "sha256": "66183082a2ed65586a7098710d9c8f1c8760cb6bc9c894c382ebd812a2c3405a"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/struct.cpython-312.pyc",
+      "sha256": "e8ea95689ce373635a505b856c81e4eac782ae21e3762ebcc3edef103a372220"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/subprocess.cpython-312.pyc",
+      "sha256": "968fb4c6c4c8d9e1bf8393ed04383ef3d70ae66167e70aabe8dba5d1ff87377a"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/sysconfig.cpython-312.pyc",
+      "sha256": "6e149c4df0ff276ca0b94ff3bb46320402bdd0a5d399d1e49c28276e1b0c3941"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/textwrap.cpython-312.pyc",
+      "sha256": "7352badbf2aebafdd27183962eb860fd93cbb76c33e08b6e40ad83ec3eef5b71"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/threading.cpython-312.pyc",
+      "sha256": "72a065cd3c219b6ccd72707ec84f4c6abd47aab50819baa3db7e1b18c6601792"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/token.cpython-312.pyc",
+      "sha256": "c3d95749346658af98bf02083bb13a8c0c9714ee3b07017b6b2d65e530b419a8"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/tokenize.cpython-312.pyc",
+      "sha256": "14f3ff4fbd721c92fb3a30dc78152fc156065f4cf3d1c2ca3957299579af2862"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/traceback.cpython-312.pyc",
+      "sha256": "863b6ca6e59494a840987a7d513b2b86da2bb032dd3d1f66aa9673fe1201c7a1"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/types.cpython-312.pyc",
+      "sha256": "ba0a1500f241284fa03ec3e753a2d2a5cb7350a75377aa0489ca5984c3607c84"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/__pycache__/warnings.cpython-312.pyc",
+      "sha256": "22b52c039e13078e0ebfb4078a9206d10edc3da154ab054fef9c535c9e12f36b"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/_collections_abc.py",
+      "sha256": "d4945c8410c4bab351741b04bca3de066f7c27ed7e38df89e206a96617102ffb"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/_weakrefset.py",
+      "sha256": "91895a451d06e9f521a1171b31b9b19bc9740f35af00d4fa106338ab7167c9ac"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/abc.py",
+      "sha256": "e558702a95cdce3febd289da021715d2b92bc43995b8a1bc58dfa1c3d8010287"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/ast.py",
+      "sha256": "b515c23dbbc459329d3b802a3aac742cc456d7472e66f7ed6e9dc97e40596d7d"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/base64.py",
+      "sha256": "8d1f608dbf030d11d6ec4df9e4c55b73fb68cdfbd9f53a7c91684a93b55564b5"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/bisect.py",
+      "sha256": "f1cf7b85fc36b5da249813fc5ab97d9464f8cc1bc817f7146206fa2713e35999"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/codecs.py",
+      "sha256": "7b7839e53a77961153240aecfe11edc8054d05b1dedd83894450dae21ec05785"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/collections/__init__.py",
+      "sha256": "7fdb04dd248ab37909f46d2085bfee56b32d7e91e49ad3a2fad99c453295659b"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/collections/__pycache__/__init__.cpython-312.pyc",
+      "sha256": "503515a2f31f0d6b02af9ea564008122030ffb8459baa1aa16143256dfe3b548"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/collections/__pycache__/abc.cpython-312.pyc",
+      "sha256": "197db61f7f964f428efe7b37a7090f690247e28d0390737e1e1470ac92f8ce36"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/collections/abc.py",
+      "sha256": "9cb4208f99128a0489b6c8e6c61637617dd7d4250c59e065491957eda084dd10"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/contextlib.py",
+      "sha256": "8b7a477f978a8532852fd81e241c78182516bc4975d672d580a5848a76e11eb6"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/copyreg.py",
+      "sha256": "c8eda41f05c6bf95a4da4726a530409d2485ae060b8d019b3a8034389a15d3e9"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/decimal.py",
+      "sha256": "c3e37c55ef72b3dd6cb7b466a907b966467b6a9c58d85302193e64cbb5fd53d0"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/encodings/__init__.py",
+      "sha256": "78c4744d407690f321565488710b5aaf6486b5afa8d185637aa1e7633ab59cd8"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/encodings/__pycache__/__init__.cpython-312.pyc",
+      "sha256": "88052494fcb8908e19cfa28061703c66ebe2a89022d91fb6b48141d5d9ce3e60"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/encodings/__pycache__/aliases.cpython-312.pyc",
+      "sha256": "71622d66c658f053eb235a1c54864438a89433246918546d9a06c579fee297d2"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/encodings/__pycache__/utf_8.cpython-312.pyc",
+      "sha256": "b2d971bfc7970cce5c690eabae93629ec6d13fd2b7653bf901ae7f6359a04dc3"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/encodings/aliases.py",
+      "sha256": "6fdcc49ba23a0203ae6cf28e608f8e6297d7c4d77d52e651db3cb49b9564c6d2"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/encodings/utf_8.py",
+      "sha256": "ba0cac060269583523ca9506473a755203037c57d466a11aa89a30a5f6756f3d"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/enum.py",
+      "sha256": "f35e542d8c4c1d2b5e910138d726fa48774925f3c4dc5462793ebcb66aa55501"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/fnmatch.py",
+      "sha256": "6683da36e47af523f3f41e18ad244d837783e19e98911cc0b7415dea81494ebc"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/fractions.py",
+      "sha256": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/functools.py",
+      "sha256": "de4a1d37c795e2a065124b5c49357893433bc6bb111b41277ccc9930ef08d4c9"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/genericpath.py",
+      "sha256": "2b0b35d2206778af4081cf81dd9b513876e72c35a55bec941402e1fa62b1f1aa"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/hashlib.py",
+      "sha256": "6dbdebf270868b391080e21dc9687eddfaf321c965ad979f68d3f5c423c613ab"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/hmac.py",
+      "sha256": "7facd1330e5487ed995eda5c8619df0d3e32f69cb619f97662372fb76325746e"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/__init__.py",
+      "sha256": "d540b5ac137fcb3e26a8d5f2939649e34373c6685f98a30a9f682cf231be5854"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/__pycache__/__init__.cpython-312.pyc",
+      "sha256": "af6e56da00c7366e9f6360345c750592c61f5320d048a2e00e15838ccd4f1ee1"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/__pycache__/_abc.cpython-312.pyc",
+      "sha256": "1984f03c08f90468729e5760bec60f9590c5762b0646bd804052680bac4e661d"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/_abc.py",
+      "sha256": "80aab7931dc999dee581c8b8b56fcd973fe156335a96ceeaf6acfc03cebf10e8"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/_bootstrap.py",
+      "sha256": "d112d54b7831cf4a818d4841d5ff8003b54df220a6dabafa61f67d7c7a5603f7"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/_bootstrap_external.py",
+      "sha256": "e6ad72f3f0f9b65c99ab52598cd02ab748511dcdce1dd51f18dace9be9a680c6"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/util.py",
+      "sha256": "671f2995653f673f6d5056a1089debef473bc28ae7114f7a8db71475733d6876"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/io.py",
+      "sha256": "7cec3cb8ac004058dd0a5af246e6d950fb59c7ddd0058fda48bcb3fcb98d8822"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/ipaddress.py",
+      "sha256": "ba8d3389ff084fcb232b48204ec04f2b3ea4bd0eadf7b18c814947d185de2c64"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py",
+      "sha256": "d5d41e2c29049515d295d81a6d40b4890fbec8d8482cfb401630f8ef2f77e4d5"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__pycache__/__init__.cpython-312.pyc",
+      "sha256": "fc130bcb0369934cd07c5c812ee9173f385f3f50ab6416874f52c9873d4bafb3"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__pycache__/decoder.cpython-312.pyc",
+      "sha256": "6115eda77026635a17b9a7d177eab6466eaf91d5b47e9df5a2c517c0c0afc86e"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__pycache__/encoder.cpython-312.pyc",
+      "sha256": "c796106daf5459dd1179c4a4a30a592832612f856c4fb4363e765fe69a52e5f2"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__pycache__/scanner.cpython-312.pyc",
+      "sha256": "55ac1b9cabf7561c7acf607a2458428b849a3e6380aef22dbb104a40c8d03032"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/decoder.py",
+      "sha256": "382cd02af6f7efede5a6d4abbcda1015e5c7a75794b0016022878f9cf32a24f6"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py",
+      "sha256": "52bfb1b66029cc70fa3bd7fe11df9f2e03922d413407a341b387a22c987f24f8"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/scanner.py",
+      "sha256": "572958017eae8842eeddd0e3d18d3c56cc0a197348224915e1d87ce937841764"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/keyword.py",
+      "sha256": "18c2be738c04ad20ad375f6a71db34b3823c7f40b0340f5294d0e89f3c9b093b"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/linecache.py",
+      "sha256": "9eb9194707991b49f9fea67a5222b0e6a0e49c865cdffc69fbc80a1f829e77fb"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/locale.py",
+      "sha256": "3988c5419552d5b9f0bef3695102376f79357f0f440e9cd1f32c501f966e6ef3"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/ntpath.py",
+      "sha256": "6c0d55ee892f98ef87b1ed3c50c9dfc7e267a98d2db47e08d3dc67529af56725"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/numbers.py",
+      "sha256": "ac381960a3dc1db0498b0bd43d8ef278d6599713121a186b153ff09d9552e0db"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/operator.py",
+      "sha256": "b2af20f67667203c1730e686cc5d0427becc94db4c97f1d3efe3ed2158473f6a"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/os.py",
+      "sha256": "54c43a1fc69c979c70d8f7d097174cee163bfe59937723ee353043dd4a0211e1"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py",
+      "sha256": "10ba48ae8063cfe7589436041d0d4628c05f427c7709cf8e75e486f8930cc32c"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/platform.py",
+      "sha256": "f5ff83f15c841792be42709a6710dc8d7a9f72791c1ae4cad719b1fb0abe0a05"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/posixpath.py",
+      "sha256": "03825681086638649a43480954f7f6a16b4da3bd41ece956864ae96e4f795cd9"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/random.py",
+      "sha256": "de48263a837339c7e01cf9f3c4d756696e0e0775f7778eb9cf81ad5b00134569"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/re/__init__.py",
+      "sha256": "8ff3c37c63b917fcf8dc8d50993a502292a3dc159e41de4f4018c72a53d1c07b"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/re/__pycache__/__init__.cpython-312.pyc",
+      "sha256": "b00779df4684dfb6283cc01f06b0a1485a52361fb2e97e2ef2256b4822e4ca6a"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/re/__pycache__/_casefix.cpython-312.pyc",
+      "sha256": "9027dfaa41107df0cd10346736abefb97fc2c548895ebba39eccbe72bd4c772c"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/re/__pycache__/_compiler.cpython-312.pyc",
+      "sha256": "3ae2af4ef70acba82c2a9f53cd4974136e7f52bf6829d82fc4f1a789b460a75d"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/re/__pycache__/_constants.cpython-312.pyc",
+      "sha256": "0525d4f9040b29c724ad3b46f6b2a5e74b120509521c1280b9bf2621408c878d"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/re/__pycache__/_parser.cpython-312.pyc",
+      "sha256": "af22dcc979d3c60ee4bfce531e0bf60ab0b11baa2d2354ad2c66e039e7b22505"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/re/_casefix.py",
+      "sha256": "1b12d9136f23db6c3f6f26053fefc15ca964b886838c7b9c1fabf8d2efc1e5c8"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/re/_compiler.py",
+      "sha256": "c75620761098a70ed75b9accef63ef2881d8abb6d4e5cbfd10074bd165eefe4d"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/re/_constants.py",
+      "sha256": "fa4fdb200f238f9e7817b63892b0d69833d8165134801e775e10cc113348a375"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/re/_parser.py",
+      "sha256": "a51a85b37cf3f44ba7ff25754da5f31306e4ccfa6eb3c017f9d37bdf4e770840"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/reprlib.py",
+      "sha256": "e177bc70da83a7fbcde6fd261dc15da34e8a20873b1cccd4f9a1f8f27cca3779"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/secrets.py",
+      "sha256": "277000574358a6ecda4bb40e73332ae81a3bc1c8e1fa36f50e5c6a7d4d3f0f17"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/selectors.py",
+      "sha256": "1eeb102373e18c96311203f30c516e785bd8642275aa0bd66e43a284c9692385"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/signal.py",
+      "sha256": "0363c964c90ac0b3e515de5749205e6e6454051a1211058375d84d91eab6071a"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/stat.py",
+      "sha256": "052af0327eae6941b69b05c088b3e748f79995635f80ac4cc7125eb333eb4c77"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/struct.py",
+      "sha256": "9c231f9497caf513a22dee8f790b07f969b0e45854a0bdd6dd84b492e08c2856"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py",
+      "sha256": "85d29b2bf0249f5436838298c9a60ee93508b1102e9ac43b001f8a7e7ae8f375"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/sysconfig.py",
+      "sha256": "ce56212ba89be181fb90fe62496e6d2e436befaf2dffd10e87ce37d1685271a8"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/textwrap.py",
+      "sha256": "62867e40cdea6669b361f72af4d7daf0359f207c92cbeddfc7c7506397c1f31c"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/threading.py",
+      "sha256": "846f450ae794e4aab823a163f8c71d27751148af33e91dd3de886686a4e8ebfb"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/token.py",
+      "sha256": "1a4d994ce9744f4bfe2d964fc24d112a1e76796a08c2e45a2d73c82a8587f922"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/tokenize.py",
+      "sha256": "026f566ac63e60d69c8185a3880831b657accc5eac984fadf271fc99a5e5825d"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/traceback.py",
+      "sha256": "2c44af2848836d9af0c7b3547469695cd22586c64274d362eafcf466af284bd6"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/types.py",
+      "sha256": "345474ef027a1273f353da9bdc1f7c18f65335e72e681bcc0376774cc51f2405"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/urllib/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/urllib/__pycache__/__init__.cpython-312.pyc",
+      "sha256": "5e5fcca82ff167dfc1bfc9d1d283081d2ec260aa5eebcd8eae8315012d8898c2"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/urllib/__pycache__/parse.cpython-312.pyc",
+      "sha256": "a7345d4729e57dacc4415e3240c1941017dc7edeb88bc67137c7e4dee91f714e"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/urllib/parse.py",
+      "sha256": "e6af7f475262f1de335bb2e41e26adb94d6103977cf5fe1ddc430dc6a3b1623f"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/warnings.py",
+      "sha256": "6405e281882932205eae641b2d31fba7776f94517a206d289465a1caffbf310e"
+    },
+    {
+      "path": "/Users/leozhang/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/zipimport.py",
+      "sha256": "a96f1d7a7b6aaf421a3cf382b94b1422f4f0ad452fdd0bb61d635b560d7a4e91"
+    },
+    {
+      "path": "/bin/ps",
+      "sha256": "a06fe087161557f1f8c030672eaedcd90bc6a8e92b8f2d44e07cffedc3349205"
+    }
+  ],
+  "OS_dependency_limit": "Apple dyld shared-cache system libraries are identified by OS build/SystemVersion plist rather than copied or independently hashed; no claim to bytewise bind the whole OS",
+  "production_import_policy": "-I -S -B; script directory inserted explicitly; pure stdlib and five registered local modules only"
+}

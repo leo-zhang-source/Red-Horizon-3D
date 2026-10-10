@@ -1,0 +1,22 @@
+{
+  "source": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0207_single_carrier_trial_v25/workfiles/carrier05_t0.blend",
+    "sha256": "ddfff263629ee9fe39ca54d20e36f2cba6ef2679ed7bd4404ea68233d5ba3df4"
+  },
+  "checkpoint": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/models/checkpoints/carrier05_context_technical_checkpoint.blend",
+    "sha256": "ddfff263629ee9fe39ca54d20e36f2cba6ef2679ed7bd4404ea68233d5ba3df4"
+  },
+  "byte_identical": true,
+  "saved_through_Blender": false,
+  "accepted_target_only": "B16.core.contact.carrier.05",
+  "not_accepted": "All other1942context objects and whole core; base streaks/optics/emission remain failed",
+  "C_report": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0237_c_single_carrier_t0_review_v01/reports/CORE_CARRIER_T0_REVIEW.md",
+    "sha256": "0aff8b92a351aa0a86c491db985f202b5600d395bbceb9fa03a1a80e238b1a80"
+  },
+  "C_actual_audit": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0237_c_single_carrier_t0_review_v01/data/actual_audit.json",
+    "sha256": "40c660885cf599cf4730cb777e150e1f245bde5ef7a8d8416855eefdaa932e8d"
+  }
+}

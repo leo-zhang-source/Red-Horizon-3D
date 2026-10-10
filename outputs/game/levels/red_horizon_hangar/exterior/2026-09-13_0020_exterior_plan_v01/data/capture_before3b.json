@@ -1,0 +1,268 @@
+{
+  "adapter": "Apple M4 (Apple9)",
+  "completed": true,
+  "first_settle_s": 0.992,
+  "on_top": true,
+  "only": [
+    "i1_door_eye",
+    "i2_platform",
+    "i3_chase_cam",
+    "i4_ceiling",
+    "i5_overview",
+    "i6_apron_out",
+    "i7_breach_from_floor",
+    "i8_breach_looking_up"
+  ],
+  "quality_preset": {
+    "index": 1,
+    "name": "中"
+  },
+  "ready_ms": 1578.043,
+  "undrawn_waits": 0,
+  "views": [
+    {
+      "at": [
+        0.0,
+        3.0,
+        120.0
+      ],
+      "fov": 75.0,
+      "frames_drawn_after_move": 36,
+      "id": "i1_door_eye",
+      "image_size": [
+        1280,
+        720
+      ],
+      "metrics": {
+        "draw_shadow": 982.0,
+        "draw_visible": 514.0,
+        "frame_ms": 8.32,
+        "objects_visible": 514.0,
+        "primitives_shadow": 120112.0,
+        "primitives_visible": 182328.0,
+        "samples": 24
+      },
+      "mode": "before3b",
+      "pos": [
+        0.0,
+        1.70000004768372,
+        16.0
+      ],
+      "terrain_settle_s": 0.015
+    },
+    {
+      "at": [
+        0.0,
+        3.0,
+        60.0
+      ],
+      "fov": 75.0,
+      "frames_drawn_after_move": 36,
+      "id": "i2_platform",
+      "image_size": [
+        1280,
+        720
+      ],
+      "metrics": {
+        "draw_shadow": 3441.0,
+        "draw_visible": 1118.0,
+        "frame_ms": 8.3,
+        "objects_visible": 1118.0,
+        "primitives_shadow": 416529.0,
+        "primitives_visible": 274646.0,
+        "samples": 24
+      },
+      "mode": "before3b",
+      "pos": [
+        -5.98999977111816,
+        3.26999998092651,
+        -1.9099999666214
+      ],
+      "terrain_settle_s": 0.009
+    },
+    {
+      "at": [
+        0.0,
+        2.40000009536743,
+        3.0
+      ],
+      "fov": 75.0,
+      "frames_drawn_after_move": 36,
+      "id": "i3_chase_cam",
+      "image_size": [
+        1280,
+        720
+      ],
+      "metrics": {
+        "draw_shadow": 3796.0,
+        "draw_visible": 1712.0,
+        "frame_ms": 8.34,
+        "objects_visible": 1712.0,
+        "primitives_shadow": 499657.0,
+        "primitives_visible": 367122.0,
+        "samples": 24
+      },
+      "mode": "before3b",
+      "pos": [
+        0.0,
+        6.19999980926514,
+        -10.0
+      ],
+      "terrain_settle_s": 0.01
+    },
+    {
+      "at": [
+        2.0,
+        15.0,
+        -12.0
+      ],
+      "fov": 75.0,
+      "frames_drawn_after_move": 36,
+      "id": "i4_ceiling",
+      "image_size": [
+        1280,
+        720
+      ],
+      "metrics": {
+        "draw_shadow": 2198.0,
+        "draw_visible": 921.0,
+        "frame_ms": 8.33,
+        "objects_visible": 921.0,
+        "primitives_shadow": 319908.0,
+        "primitives_visible": 233456.0,
+        "samples": 24
+      },
+      "mode": "before3b",
+      "pos": [
+        0.0,
+        2.0,
+        5.0
+      ],
+      "terrain_settle_s": 0.007
+    },
+    {
+      "at": [
+        4.0,
+        1.5,
+        8.0
+      ],
+      "fov": 75.0,
+      "frames_drawn_after_move": 36,
+      "id": "i5_overview",
+      "image_size": [
+        1280,
+        720
+      ],
+      "metrics": {
+        "draw_shadow": 8534.0,
+        "draw_visible": 2348.0,
+        "frame_ms": 11.5,
+        "objects_visible": 2348.0,
+        "primitives_shadow": 1049982.0,
+        "primitives_visible": 428059.0,
+        "samples": 24
+      },
+      "mode": "before3b",
+      "pos": [
+        -15.0,
+        9.5,
+        -26.0
+      ],
+      "terrain_settle_s": 0.046
+    },
+    {
+      "at": [
+        0.0,
+        6.0,
+        400.0
+      ],
+      "fov": 75.0,
+      "frames_drawn_after_move": 36,
+      "id": "i6_apron_out",
+      "image_size": [
+        1280,
+        720
+      ],
+      "metrics": {
+        "draw_shadow": 28.0,
+        "draw_visible": 109.0,
+        "frame_ms": 8.34,
+        "objects_visible": 109.0,
+        "primitives_shadow": 12640.0,
+        "primitives_visible": 124976.0,
+        "samples": 24
+      },
+      "mode": "before3b",
+      "pos": [
+        0.0,
+        1.70000004768372,
+        44.0
+      ],
+      "terrain_settle_s": 0.053
+    },
+    {
+      "at": [
+        -15.0,
+        15.0,
+        -21.0
+      ],
+      "fov": 75.0,
+      "frames_drawn_after_move": 36,
+      "id": "i7_breach_from_floor",
+      "image_size": [
+        1280,
+        720
+      ],
+      "metrics": {
+        "draw_shadow": 898.0,
+        "draw_visible": 249.0,
+        "frame_ms": 8.31,
+        "objects_visible": 249.0,
+        "primitives_shadow": 124600.0,
+        "primitives_visible": 68762.0,
+        "samples": 24
+      },
+      "mode": "before3b",
+      "pos": [
+        -6.0,
+        1.70000004768372,
+        -8.0
+      ],
+      "terrain_settle_s": 0.037
+    },
+    {
+      "at": [
+        -15.5,
+        17.0,
+        -22.0
+      ],
+      "fov": 75.0,
+      "frames_drawn_after_move": 36,
+      "id": "i8_breach_looking_up",
+      "image_size": [
+        1280,
+        720
+      ],
+      "metrics": {
+        "draw_shadow": 424.0,
+        "draw_visible": 108.0,
+        "frame_ms": 8.35,
+        "objects_visible": 108.0,
+        "primitives_shadow": 61248.0,
+        "primitives_visible": 32720.0,
+        "samples": 24
+      },
+      "mode": "before3b",
+      "pos": [
+        -13.5,
+        1.70000004768372,
+        -16.5
+      ],
+      "terrain_settle_s": 0.004
+    }
+  ],
+  "window": [
+    1280,
+    720
+  ]
+}

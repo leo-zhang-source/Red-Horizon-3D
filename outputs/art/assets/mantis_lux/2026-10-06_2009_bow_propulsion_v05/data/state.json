@@ -1,0 +1,39 @@
+{
+  "status": "validated_exterior_detail_user_review_pending",
+  "source_runs": [
+    "2026-10-06_1734_exterior_detail_v04"
+  ],
+  "accepted_checkpoint": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-06_2009_bow_propulsion_v05/models/checkpoints/mantis_lux_exterior_v05.blend",
+    "sha256": "8c4db1c9e3737639d8ac835886d2e93f429797a8bae61895bf04e1e0fe0e03ed",
+    "scope": "17 independent checks and 8 assistant-inspected images; user appearance review pending"
+  },
+  "attempt_count": 2,
+  "validation": {
+    "structural": "passed: data/check_reopen.json",
+    "visual": "passed: data/visual_review.json",
+    "module": "passed: data/module_check.json",
+    "glb": "passed: data/export_check.json",
+    "package": "passed: data/delivery_check.json",
+    "user_acceptance": "pending"
+  },
+  "candidate": "workfiles/candidate.blend",
+  "next_action": "User exterior review; future local refinements resume from v05. Interior design remains separate.",
+  "repair_count": 1,
+  "repair_limit": 3,
+  "schema_version": 1,
+  "run_id": "2026-10-06_2009_bow_propulsion_v05",
+  "updated_at": "2026-10-06T20:18:23.194256-07:00",
+  "stage": "exterior local detail delivered",
+  "current_task": "V05-EXTERIOR",
+  "spec_path": "reports/SPEC.md",
+  "plan_path": "reports/PLAN.md",
+  "manifest_path": "data/scene_manifest.json",
+  "environment_path": "data/source_snapshot.json",
+  "known_issues": [
+    "Motion animation, LOD and Godot integration not implemented",
+    "Live interactive FPS not measured"
+  ],
+  "blocked_reason": null,
+  "candidate_sha256": "c86772c237f45b047acb5d667855661e8340c4d6cb0fe8a5cb57d30cbf1da926"
+}

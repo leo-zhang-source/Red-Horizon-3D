@@ -1,0 +1,178 @@
+[
+  {
+    "label": "title pauses encounter, not tree",
+    "pass": true
+  },
+  {
+    "label": "test invincible, no damage multiplier",
+    "pass": true
+  },
+  {
+    "label": "old health and speed unchanged",
+    "pass": true
+  },
+  {
+    "label": "original main and side cadence",
+    "pass": true
+  },
+  {
+    "label": "same first-range movement and camera classes",
+    "pass": true
+  },
+  {
+    "label": "first range radius72, FOV65, chase26",
+    "pass": true
+  },
+  {
+    "label": "world conversion remains50pixels per metre",
+    "pass": true
+  },
+  {
+    "label": "old background no longer loaded by view",
+    "pass": true
+  },
+  {
+    "label": "background contains real depth geometry",
+    "pass": true
+  },
+  {
+    "label": "camera motion cannot move world enemies",
+    "pass": true
+  },
+  {
+    "label": "no automatic fire without trigger",
+    "pass": true
+  },
+  {
+    "label": "right follows arc, changes X and Z",
+    "pass": true
+  },
+  {
+    "label": "arc radius constant",
+    "pass": true
+  },
+  {
+    "label": "up changes altitude, not forward distance",
+    "pass": true
+  },
+  {
+    "label": "no rear360 orbit",
+    "pass": true
+  },
+  {
+    "label": "height clamped",
+    "pass": true
+  },
+  {
+    "label": "first-range directional dash starts",
+    "pass": true
+  },
+  {
+    "label": "dash invulnerability window",
+    "pass": true
+  },
+  {
+    "label": "pause freezes dash and movement",
+    "pass": true
+  },
+  {
+    "label": "pause leaves global time and tree alone",
+    "pass": true
+  },
+  {
+    "label": "original first wave5 after delay5",
+    "pass": true
+  },
+  {
+    "label": "original Dust50HP,1500 bullet speed",
+    "pass": true
+  },
+  {
+    "label": "3D target shapes exist for five enemies",
+    "pass": true
+  },
+  {
+    "label": "swept3D shot calls original damage",
+    "pass": true
+  },
+  {
+    "label": "shot above enemy does not hit hidden2D shape",
+    "pass": true
+  },
+  {
+    "label": "normal damage uses original heart and100 penalty",
+    "pass": true
+  },
+  {
+    "label": "practice prevents HP and score loss",
+    "pass": true
+  },
+  {
+    "label": "held mouse fires main/side real rounds",
+    "pass": true
+  },
+  {
+    "label": "legacy bullets have no2D collision",
+    "pass": true
+  },
+  {
+    "label": "original second wave3 Reapers and1 saw",
+    "pass": true
+  },
+  {
+    "label": "wave2 bridge survives beams and saw cycles",
+    "pass": true
+  },
+  {
+    "label": "boss original50 body50turret200core",
+    "pass": true
+  },
+  {
+    "label": "boss original ring and burst timing",
+    "pass": true
+  },
+  {
+    "label": "boss4component shapes plus body",
+    "pass": true
+  },
+  {
+    "label": "body shield blocks before turrets",
+    "pass": true
+  },
+  {
+    "label": "actual3D hits advance all turrets to core",
+    "pass": true
+  },
+  {
+    "label": "core loss opens body and stops ring/laser",
+    "pass": true
+  },
+  {
+    "label": "boss kill produces original victory result",
+    "pass": true
+  },
+  {
+    "label": "diagnostic never accepted as normal record",
+    "pass": true
+  },
+  {
+    "label": "restart resets rounds and title",
+    "pass": true
+  },
+  {
+    "label": "restart retains one spatial player",
+    "pass": true
+  },
+  {
+    "label": "audio buses cleaned",
+    "pass": true
+  },
+  {
+    "label": "embedded defaults normal damage",
+    "pass": true
+  },
+  {
+    "label": "return abort remains local and one result",
+    "pass": true
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "current_task": "P04_SHIELD_SOURCE_PROBE",
+  "role": "B_SURFACE",
+  "status": "readonly_complete_method_conflict_pending_C_P",
+  "model_writes_authorized": false,
+  "historical_visual_repairs": 3,
+  "v20_geometric_corrections_used": 2,
+  "v20_remaining": 1,
+  "new_model_attempts": 0,
+  "spec_path": "reports/SPEC.md",
+  "plan_path": "reports/PLAN.md",
+  "candidate": null,
+  "accepted_checkpoint": null,
+  "validation": {
+    "source_measurement": "executed; samples and full triangles retained",
+    "proposal": "numeric_method_conflict_not_ready_to_freeze",
+    "C": "pending_independent_review",
+    "user_acceptance": "not_claimed"
+  },
+  "next_action": "P/C review fixed source/foot proposal; resolve low-thin edge clearance before separately released final correction",
+  "evidence": [
+    "data/inspect_result.json",
+    "data/numeric_support_proposal_v4.json",
+    "data/proposal_assessment.json",
+    "data/precision_assessment.json",
+    "reports/METHOD_PROPOSAL.md"
+  ]
+}

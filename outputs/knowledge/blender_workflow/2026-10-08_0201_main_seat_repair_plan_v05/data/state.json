@@ -1,0 +1,22 @@
+{
+  "role": "P",
+  "status": "completed_correction1_C_visual_failed",
+  "assignment": "P05_MAIN_SEAT_REPAIR",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_0201_main_seat_repair_plan_v05/reports/TASK_CONTRACT.md",
+    "sha256": "dfc79a9a0756ab5a0bfd7aa32c5859c862f03fde1b7a7cb2146bf730c02e26e7"
+  },
+  "model_command_registered": true,
+  "P02_correction_index": 1,
+  "next_action": "P12 one numeric compact mount proposal under A0353",
+  "technical_spec_release": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_0201_main_seat_repair_plan_v05/data/v2_spec_release.json",
+    "sha256": "26ac748bf5845575d4b74176450ebca0a5db7dc4e77e714dddf2932ec5acfe86"
+  },
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/workfiles/main_seat_correction1.blend",
+    "sha256": "fded2c7295acfe6b67723269365182b27255028e0e3f0d3a0785e71d24c3d2f6"
+  },
+  "author_check": "data/check_correction1_v2.json:25_of26_true;5plinth_pairs_flagged",
+  "heavy_render_slot": "released"
+}

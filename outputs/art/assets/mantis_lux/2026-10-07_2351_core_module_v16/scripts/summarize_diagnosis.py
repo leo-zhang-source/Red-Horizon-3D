@@ -1,0 +1,17 @@
+from pathlib import Path
+import json,math
+ROOT=next(p for p in Path(__file__).resolve().parents if (p/'AGENTS.md').exists());R=Path(__file__).resolve().parent.parent
+d=json.loads((R/'data/inspection_r3.json').read_text());obj=d['objects']
+def group(prefix):return [x for x in obj if x['name'].startswith('B14.core.'+prefix)]
+def bounds(items):return [[min(x['aabb'][0][i] for x in items) for i in range(3)],[max(x['aabb'][1][i] for x in items) for i in range(3)]]
+res={'status':'measured_R3_diagnostic_not_frozen_for_assembly','source':d['input'],'unit':'meter','axis':'+Y bow/-Y stern/+Z up','center_xy':[0,-67.5],'module_aabb':d['module_aabb'],'max_radial_footprint':max(x['r_max'] for x in obj),'groups':{},'contact_footprint':{},'emission':{'radii':[150,165],'z':[243,249],'radial_test_length':300,'ray_count':len(d['emission_rays']),'blocked_against_baseline_complete_shell_and_R3_armor_spines':d['emission_blocked'],'not_tested':['own broad braces','other weapon/propulsion modules','continuous angles/heights','future restored surface assembly'],'full_clearance_accepted':False},'material_roles':{'purple_armor':['B14.ceramic_violet','B14.violet'],'dark_structure':['B14.titanium'],'bronze_support':['B14.muted_bronze'],'red_energy':['B14.coral','B14.ruby_lens','B14.core_light']},'adjacent_keepout':{'measurement_only':True,'shell_footprint_radius':193,'brace_radial_extent':max(x['r_max'] for x in group('brace.')),'core_z_top':d['module_aabb'][1][2],'rule':'Surface/spines must respect true emitter first-path clearance, with final interfaces reviewed by P/C. Do not shrink core to resolve overlaps.'}}
+for p in ['base.','emitter.','pressure.','basin.','shallow_lens','bright_center','brace.']:
+ g=group(p);res['groups'][p]={'mesh_count':len(g),'aabb':bounds(g),'radius_min':min(x['r_min'] for x in g),'radius_max':max(x['r_max'] for x in g)}
+for rad in [179,192,193]:
+ ss=[x for x in d['base_lower_surface_samples'] if abs(math.hypot(x['sample'][0],x['sample'][1]+67.5)-rad)<.001]
+ unique={(tuple(x['sample']),x['object']):x for x in ss};ss=list(unique.values())
+ res['contact_footprint'][str(rad)]={'unique_samples':len(ss),'gap_range':[min(x['gap_z'] for x in ss),max(x['gap_z'] for x in ss)],'source_shell_z_range':[min(x['sample'][2]-x['gap_z'] for x in ss),max(x['sample'][2]-x['gap_z'] for x in ss)],'classification':{179:'lower return edge; possible load path, local penetration observed',192:'outer lower foot edge; all sampled points separated >0.55m',193:'upper outer bevel edge, not bearing; 6m gap is intentional height and not contact failure'}[rad]}
+res['proportion']={'base_outer_diameter':386,'lens_diameter':158,'lens_to_base_diameter':158/386,'lens_rise':37,'lens_rise_to_lens_diameter':37/158,'full_z_range_over_base_diameter':(d['module_aabb'][1][2]-d['module_aabb'][0][2])/386,'note':'Full Z range is not the same as protrusion over a curved deck. Design 15-20% is a visual intention, not isolated pass/fail.'}
+(R/'data/interfaces_diagnostic.json').write_text(json.dumps(res,ensure_ascii=False,indent=2))
+p=R/'data/state.json';s=json.loads(p.read_text());s['status']='R3_measured_wait_render_slot';s['validation']['structural']='diagnostic_measures_complete_not_accepted';s['next_action']='P register read-only render; view fixed R3; finish method review';s['evidence']=['data/inspection_r3.json','data/interfaces_diagnostic.json','logs/04_inspect_r3.log'];p.write_text(json.dumps(s,ensure_ascii=False,indent=2))
+print(json.dumps({'proportion':res['proportion'],'contact':res['contact_footprint']},indent=2))

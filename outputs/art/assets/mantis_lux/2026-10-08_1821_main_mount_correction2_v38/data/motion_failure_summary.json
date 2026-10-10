@@ -1,0 +1,19 @@
+{
+  "pose_count": 117,
+  "error_count": 100,
+  "max_difference_m": 0.00015934330008349207,
+  "worst_record": {
+    "object": "B14.laser.trunnion.1",
+    "yaw": 25,
+    "pitch": 20,
+    "max_error": 0.00015934330008349207
+  },
+  "failed_joint_regions": [],
+  "failed_pair_bounds": [],
+  "candidate_sha256": "fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a",
+  "interpretation": "actual evaluated matrix/local-vertex vs ideal rotation comparison exceeded1e-4; cause not independently verified; no collision or design-change conclusion",
+  "stopped": true,
+  "model_modified": false,
+  "later8stages": "not_run",
+  "render": "not_run"
+}

@@ -1,0 +1,5 @@
+# 引用计数澄清（不修改原失败证据）
+
+FAILURE_HANDOFF.md中的“58登记引用执行前后无差异”需细分：worker监督脚本实际逐项校验57项（45输入+5脚本+5范围记录+参数和输入清单2项）。P登记的58项另含registration_request.json自身；该文件未被worker的57项列表再次纳入。
+
+交接核验日志13另外核对registration_request.json仍为执行前日志07的SHA fa8b92ce04afbbe70ac2d9c9efc01da9e64fae76d0467e8d65da55f5ec66ea00。因此57项运行前后校验加1项登记请求交接校验合计58项，没有把两种检查混称为同一运行时检查。所有数值失败、资源数据、未执行范围与预算结论不变。

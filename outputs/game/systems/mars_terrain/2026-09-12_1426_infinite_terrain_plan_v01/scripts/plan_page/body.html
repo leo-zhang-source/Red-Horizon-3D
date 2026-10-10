@@ -1,0 +1,155 @@
+<div class="wrap">
+<header>
+  <p class="meta"><span>RED HORIZON 3D</span><span>地形系统 · 计划说明</span><span>批次 2026-09-12_1426 · 计划稿 v01</span><span>2026-09-12</span></p>
+  <h1><span class="code">RH-3D</span>火星无限地表计划</h1>
+  <p class="lede">目标是把门外那块 260 × 150 米的沙地，扩展成飞到哪里、就生成到哪里的火星荒漠。地形由“种子”计算出来：同一个种子永远得到同一个世界，换一个种子就是另一个世界，不会出现两块一样的地，和 Minecraft 是同一个道理。这一页说明打算怎么做、会改哪些文件、你怎么检查。看完回复“按推荐执行”，或者告诉我哪里要改。</p>
+  <ul class="status"><li class="now">等你检查计划</li><li>游戏工程还没改动</li><li>生成速度已实测</li></ul>
+  <div class="hazard" aria-hidden="true"></div>
+  <ul class="toc">
+    <li><a href="#result">做完的样子</a></li><li><a href="#how">怎么做到无限</a></li><li><a href="#seed">为什么不重复</a></li>
+    <li><a href="#landforms">地形种类</a></li><li><a href="#hangar">和机库衔接</a></li><li><a href="#files">改哪些文件</a></li>
+    <li><a href="#test">怎么检查</a></li><li><a href="#decide">要你拍板</a></li><li><a href="#proof">验收标准</a></li><li><a href="#limits">限制</a></li><li><a href="#steps">执行顺序</a></li>
+  </ul>
+</header>
+
+<section id="result" aria-labelledby="h-result">
+  <h2 id="h-result">做完后你会看到什么</h2>
+  <ul class="gets">
+    <li><div class="where"><b>机库</b>F5 · 现在的入口</div><p>站在门口往外看：旧沙地和尖山还在，再往外是连绵的沙丘、台地和陨石坑，远处偶尔有山，一直延伸进雾里。以后飞机飞出去，地形会自动跟着生成，不需要改登机和起飞的代码。</p></li>
+    <li><div class="where"><b>测试飞行</b>F6 · 新场景</div><p>开着 ARES-07 在火星上随便飞。按 <kbd>J</kbd> 向前瞬移 50 公里，看到的是全新的地形；按 <kbd>N</kbd> 换一个种子，整个世界都会变。</p></li>
+    <li><div class="where"><b>改参数</b>default_mars_<wbr>terrain.tres</div><p>在 Godot 里双击这个文件，在右边的 Inspector 里改种子、沙丘高度、陨石坑数量、山的高度等参数。保存后重新运行就生效。</p></li>
+  </ul>
+</section>
+
+<section id="how" aria-labelledby="h-how">
+  <h2 id="h-how">它是怎么做到“无限”的</h2>
+  <p class="thesis">不是提前做一张无限大的地图，而是把世界切成 128 米见方的地块，只计算飞机周围那一圈。</p>
+  <p>飞机周围 1.1 公里内大约有 260 块地。近处的块算得细，每 2 米一个点；远处的块算得粗，每 16 米一个点。远处本来就看不清，省下来的计算量可以用在近处。飞机往前飞时，前方边缘的块排队生成，后方离开的块被删掉。</p>
+  <figure>
+    <div class="scroll-x"><!--FIG:chunks--></div>
+    <figcaption>每个小方块代表一个 128 米的地块。颜色越深，精度越高；格子里的细线表示网格有多密。黄框是飞机再往前飞一块时要新算的块，虚线框是即将离开视野的块。生成都在后台线程里进行，不会卡画面。实测一块最精细的地块用 5.3 毫秒，10 个核一起每秒能算约 290 块，飞机以 600 米/秒飞行也够用。</figcaption>
+  </figure>
+</section>
+
+<section id="seed" aria-labelledby="h-seed">
+  <h2 id="h-seed">为什么不会重复</h2>
+  <p class="thesis">种子就是世界的编号。每个地块长什么样，只由“种子 + 地块坐标”决定，和你先去哪、后去哪无关。</p>
+  <p>所以同一个种子，今天看和明天看、从东边飞过去和从西边飞过去，看到的都是同一片地。换一个种子，整个世界都不一样。地形用的“噪声”没有周期，不会像贴图那样每隔几米就重复一次。下面这张小地图可以直接试：拖动地图就像飞机在飞，拖回原处还是原来那片地。</p>
+  <div class="demo">
+    <div class="demo-bar">
+      <label for="seed">种子</label><input id="seed" type="number" inputmode="numeric" value="20260912">
+      <button class="btn primary" id="seed-random" type="button">换一个种子</button>
+      <button class="btn" id="seed-default" type="button">回到 20260912 和起点</button>
+    </div>
+    <div class="map"><canvas id="seedmap" width="480" height="270" tabindex="0" aria-label="按种子生成的火星地形俯视示意图，可拖动或用方向键移动"></canvas></div>
+    <p class="readout" id="readout">种子 20260912</p>
+  </div>
+  <p style="font-size:13.5px;color:var(--muted)">这是网页里做的原理示意，不是游戏里的真实地形数据。游戏里的算法思路相同，但层次更多。</p>
+</section>
+
+<section id="landforms" aria-labelledby="h-landforms">
+  <h2 id="h-landforms">会出现哪几种地形</h2>
+  <p class="thesis">四种地貌区大片轮换，交界处自然过渡。另外还有偶尔出现的山脉，陨石坑则到处都有。飞得越远，遇到的组合越多。</p>
+  <div class="landforms">
+    <div><!--FIG:pf_dune--><p><b>沙丘</b>迎风坡缓、背风坡陡，丘脊弯曲。高约 12 米，间距约 90 米。</p></div>
+    <div><!--FIG:pf_mesa--><p><b>台地</b>平顶加陡壁，每级约 18 米，颜色按岩层分出条带。</p></div>
+    <div><!--FIG:pf_crater--><p><b>陨石坑</b>碗形坑底，外面一圈隆起的坑缘。大坑半径 40–180 米，小坑 5–30 米；沙多的地方坑会被埋浅。</p></div>
+    <div><!--FIG:pf_canyon--><p><b>峡谷</b>蜿蜒的干河道，平底陡壁，深约 45 米，偶尔出现。</p></div>
+    <div><!--FIG:pf_mountain--><p><b>山脉</b>脊状山系，最高约 180 米，只在少数区域出现，飞行时可以当地标。</p></div>
+  </div>
+  <p>第四种地貌区是<b>玄武岩平原</b>：地势平缓，石头多，颜色偏深。它的剖面就是普通丘陵，所以没有单独画。近处的地面还会撒上低多边形石块，大小 0.3–3 米，偶尔有 4–8 米的巨石，风格和门口的尖山一致。</p>
+</section>
+
+<section id="hangar" aria-labelledby="h-hangar">
+  <h2 id="h-hangar">和机库怎么接</h2>
+  <p class="thesis">机库和门外那块旧沙地都原样保留，新地形从它们外围接出去。</p>
+  <figure>
+    <div class="scroll-x"><!--FIG:hangar--></div>
+    <figcaption>这是按真实尺寸画的俯视图：上方是机库后墙，下方是门外。旧沙地平板和 20 座尖山的位置取自 v11 模型。旧沙地下面的新地形压低到 0.6 米以下，藏起来看不见；在平板边缘，新地形只比平板低 3 厘米，看不出台阶。机库四周 20 米内压平，再往外的 90 米内慢慢长出起伏。</figcaption>
+  </figure>
+  <p>如果你更想让门外也换成新地形（尖山会被替换掉），可以打开开关 <code>replace_hangar_patch</code>。这个开关默认是关的。</p>
+</section>
+
+<section id="files" aria-labelledby="h-files">
+  <h2 id="h-files">会动哪些文件</h2>
+  <div class="ledger">
+    <div class="add"><h3>新增</h3><ul>
+      <li>新文件夹 <code>场景/火星地表/</code>，约 10 个文件：地形生成、地块管理、着色、石头、测试飞行场景和中文说明</li>
+      <li>一个新批次，存放测试日志、截图和报告</li></ul></div>
+    <div class="touch"><h3>只改一处</h3><ul>
+      <li><code>hangar_intro_3d.tscn</code>：加 1 个地形节点，共两行</li>
+      <li>改之前会重新读一遍这个文件，确认另一个会话没有同时在改</li></ul></div>
+    <div class="keep"><h3>不碰</h3><ul>
+      <li><code>main.tscn</code>（正式灯光和环境）、<code>project.godot</code></li>
+      <li>登机、起飞准备、玩家和机械臂的脚本</li></ul></div>
+  </div>
+  <p>登机、起飞准备和以后的正式飞行由另一个会话负责。地形只是跟着当前镜头走，不需要改那边的代码；等正式飞行做好，地形会自动跟着飞机生成。</p>
+</section>
+
+<section id="test" aria-labelledby="h-test">
+  <h2 id="h-test">做完后怎么检查</h2>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>场景</th><th>操作</th><th>应该看到</th></tr></thead>
+    <tbody>
+      <tr><td>F5 机库</td><td>走到门口往外看</td><td>旧沙地外面接着连绵的地形，没有断崖、缝隙或悬空的地块</td></tr>
+      <tr><td>F5 机库</td><td>步行、跳跃、登机、起飞准备</td><td>和现在完全一样</td></tr>
+      <tr><td>F6 测试飞行</td><td>鼠标转向，<kbd>W</kbd> <kbd>S</kbd> 油门，<kbd>Shift</kbd> 加力</td><td>飞到哪里地面都在，远处先粗后细</td></tr>
+      <tr><td>F6 测试飞行</td><td><kbd>J</kbd></td><td>瞬移 50 公里，几秒内出现全新地形</td></tr>
+      <tr><td>F6 测试飞行</td><td><kbd>N</kbd>，再按 <kbd>R</kbd></td><td>换种子后整个世界变样；按 R 回到默认种子，地形和最初一模一样</td></tr>
+      <tr><td>F6 测试飞行</td><td><kbd>L</kbd></td><td>地块按精度上色，能看到地块跟着飞机走</td></tr>
+    </tbody></table></div>
+</section>
+
+<section id="decide" aria-labelledby="h-decide">
+  <h2 id="h-decide">需要你拍板的 4 件事</h2>
+  <ol class="decide">
+    <li><h3>1. 门外的旧沙地和 20 座尖山</h3><ul><li><span class="rec">推荐</span>保留，新地形从外面接上</li><li>换成新地形（打开开关）</li></ul></li>
+    <li><h3>2. 世界种子</h3><ul><li><span class="rec">推荐</span>固定一个种子（20260912），每次进游戏门外都是同一片地</li><li>每次启动随机生成一个新世界</li></ul></li>
+    <li><h3>3. 怎么测试</h3><ul><li><span class="rec">推荐</span>做一个临时的测试飞行场景（正式飞行还没做好）</li><li>不做测试场景，等正式飞行做好后再看</li></ul></li>
+    <li><h3>4. 地形的样子</h3><ul><li><span class="rec">推荐</span>平滑自然，近处每 2 米一个点</li><li>低多边形棱角风，和门口的尖山一样</li></ul></li>
+  </ol>
+  <p class="reply">直接回复“按推荐执行”就行。想改哪一条，写上编号和选项，比如“1 换成新地形”。</p>
+</section>
+
+<section id="proof" aria-labelledby="h-proof">
+  <h2 id="h-proof">我怎么证明做好了</h2>
+  <ul class="checks">
+    <li><b>同一个种子算两遍</b>，每一块地都逐位一致；换一个种子，地形明显不同</li>
+    <li><b>相邻地块的边缘</b>高度完全吻合；精度不同的块之间用一圈“裙边”遮住缝隙</li>
+    <li><b>随机抽几百块</b>相距很远的地，两两都不一样</li>
+    <li><b>模拟以 150 和 600 米/秒飞行</b>，视野内始终没有空洞；每帧主线程处理地形不超过 3 毫秒</li>
+    <li><b>机库里</b>地形不冒出地面、不穿墙；旧沙地边缘两侧取像素对比颜色</li>
+    <li><b>复跑原有检查</b>（步行、跳跃、登机、起飞准备），结果和改之前一样；接入前后实测帧率</li>
+  </ul>
+  <p>每一项都会留下日志和截图，放在新的实现批次里。</p>
+</section>
+
+<section id="limits" aria-labelledby="h-limits">
+  <h2 id="h-limits">目前知道的限制</h2>
+  <ul class="limits">
+    <li>测试飞行是临时的简易操控，只用来看地形。正式的推进和自由飞行仍按原计划（阶段 4、5），由负责登机和起飞的会话来做。</li>
+    <li>飞出约 1000 公里以后，地形细节会慢慢变粗。这是电脑小数精度的限制，Minecraft 的“远方边境”也是这个原因，正常游玩到不了那么远。</li>
+    <li>能看到的范围约 1.1 公里，受现在机库的雾和镜头 900 米可视距离限制，再远就是雾。</li>
+    <li>“低”画质档没有雾，所以地形边缘会淡出成天空色，避免看到一道硬边。</li>
+    <li>地形上暂时没有着陆点、基地、跑道这类可以交互的地标。</li>
+  </ul>
+</section>
+
+<section id="steps" aria-labelledby="h-steps">
+  <h2 id="h-steps">执行顺序</h2>
+  <ol class="steps">
+    <li><b>建新批次</b>，记录受保护文件的指纹，备份机库场景文件。</li>
+    <li><b>写地形生成器</b>（种子 → 高度、颜色、陨石坑、石头），先用自动检查验证“同种子同世界”和接缝。</li>
+    <li><b>写地块管理</b>（跟随、近细远粗、后台生成、碰撞），模拟高速飞行，确认没有空洞。</li>
+    <li><b>做测试飞行场景</b>，截图检查不同高度、不同距离和不同种子。</li>
+    <li><b>接入机库</b>（加一个节点），截图门口、平台和登机镜头，对比帧率。</li>
+    <li><b>回归检查原有功能</b>，写交付报告和测试报告，登记批次。</li>
+  </ol>
+  <p>执行完我会发给你：改了什么、截图、测试结果，以及怎么在 Godot 里查看。</p>
+</section>
+
+<footer>
+  <p>技术计划 reports/technical_plan.md · 性能测试 data/feasibility_bench.json</p>
+  <p>outputs/game/systems/mars_terrain/2026-09-12_1426_infinite_terrain_plan_v01</p>
+</footer>
+</div>

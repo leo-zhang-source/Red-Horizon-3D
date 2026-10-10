@@ -1,0 +1,190 @@
+[
+  {
+    "label": "title pauses encounter only",
+    "pass": true
+  },
+  {
+    "label": "normal time scale unchanged",
+    "pass": true
+  },
+  {
+    "label": "standalone practice on, damage multiplier unchanged",
+    "pass": true
+  },
+  {
+    "label": "player HP 5 plus core",
+    "pass": true
+  },
+  {
+    "label": "player speed 1500 and margin20",
+    "pass": true
+  },
+  {
+    "label": "main .17, side .11, original offsets",
+    "pass": true
+  },
+  {
+    "label": "scene override finale acceleration25000",
+    "pass": true
+  },
+  {
+    "label": "camera closer50 with 50degree slope",
+    "pass": true
+  },
+  {
+    "label": "screen projection roundtrip (20.0, 20.0)",
+    "pass": true
+  },
+  {
+    "label": "screen projection roundtrip (3820.0, 2140.0)",
+    "pass": true
+  },
+  {
+    "label": "screen projection roundtrip (1920.0, 1080.0)",
+    "pass": true
+  },
+  {
+    "label": "world hidden and HUD retained",
+    "pass": true
+  },
+  {
+    "label": "authored spawn intervals",
+    "pass": true
+  },
+  {
+    "label": "title holds initial spawn timer",
+    "pass": true
+  },
+  {
+    "label": "three independent main/side shots",
+    "pass": true
+  },
+  {
+    "label": "bullet speed3000 damage1",
+    "pass": true
+  },
+  {
+    "label": "practice immune without triple damage",
+    "pass": true
+  },
+  {
+    "label": "pause freezes player and wave timer",
+    "pass": true
+  },
+  {
+    "label": "pause leaves outer tree active",
+    "pass": true
+  },
+  {
+    "label": "wave1 spawns five actual enemies",
+    "pass": true
+  },
+  {
+    "label": "dust hp speed bullet timing",
+    "pass": true
+  },
+  {
+    "label": "dust V anchor exact",
+    "pass": true
+  },
+  {
+    "label": "clear schedules full five second wait",
+    "pass": true
+  },
+  {
+    "label": "all three reapers listed",
+    "pass": true
+  },
+  {
+    "label": "reaper timing hp movement original",
+    "pass": true
+  },
+  {
+    "label": "saw exists with original random lower-half target",
+    "pass": true
+  },
+  {
+    "label": "boss natural transition",
+    "pass": true
+  },
+  {
+    "label": "boss scene overrides retained",
+    "pass": true
+  },
+  {
+    "label": "boss independent component HP",
+    "pass": true
+  },
+  {
+    "label": "boss ring/gun speeds",
+    "pass": true
+  },
+  {
+    "label": "boss lasers timings",
+    "pass": true
+  },
+  {
+    "label": "all turrets open core",
+    "pass": true
+  },
+  {
+    "label": "core opens body and stops attacks",
+    "pass": true
+  },
+  {
+    "label": "victory waits for authored finale",
+    "pass": true
+  },
+  {
+    "label": "finale starts after 3.5 sec",
+    "pass": true
+  },
+  {
+    "label": "victory after seven seconds",
+    "pass": true
+  },
+  {
+    "label": "test result never claims perfect",
+    "pass": true
+  },
+  {
+    "label": "no runtime 3D bullet cap",
+    "pass": true
+  },
+  {
+    "label": "restart preserves practice and clears result",
+    "pass": true
+  },
+  {
+    "label": "normal first hit loses one and100points",
+    "pass": true
+  },
+  {
+    "label": "five hits empty shields, core remains",
+    "pass": true
+  },
+  {
+    "label": "sixth hit starts death",
+    "pass": true
+  },
+  {
+    "label": "local slowdown leaves Engine unchanged",
+    "pass": true
+  },
+  {
+    "label": "cleanup removes scoped audio buses",
+    "pass": true
+  },
+  {
+    "label": "host starts normally without practice",
+    "pass": true
+  },
+  {
+    "label": "host pause stays local",
+    "pass": true
+  },
+  {
+    "label": "host return aborts once",
+    "pass": true
+  }
+]

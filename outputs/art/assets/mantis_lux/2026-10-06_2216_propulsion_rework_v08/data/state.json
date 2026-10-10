@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-10-06_2216_propulsion_rework_v08",
+  "source_runs": [
+    "2026-10-06_2127_motion_design_v07"
+  ],
+  "current_task": "V08-EXTERIOR-DESIGN-REVISION",
+  "stage": "A design proposal only; modeling not authorized at this stage",
+  "status": "frozen_after_user_workflow_correction",
+  "attempt_count": 7,
+  "repair_limit": 3,
+  "candidate": "workfiles/exterior_candidate_m2r2.blend",
+  "accepted_checkpoint": null,
+  "spec_path": "reports/SPEC.md",
+  "plan_path": "reports/PLAN.md",
+  "manifest_path": "data/scene_manifest.json",
+  "validation": {
+    "author_self_check": {
+      "passed": true,
+      "evidence": "data/check_m2r2"
+    },
+    "visual": "failed_open_wing_armor_artifacts",
+    "independent_C": "not_run_not_dispatched",
+    "user_design_review": "not_approved_user_required_proposal_first"
+  },
+  "next_action": "Prepare a reviewable design proposal only. Do not build, modify or render revised models until user confirms the proposal and workflow advances. Retain v08 as frozen unapproved process evidence.",
+  "environment_path": "data/source_snapshot.json",
+  "repair_count": 3,
+  "known_issues": [
+    "Outer wing armor shows broken/intersecting shading in top/armor views. Root resampling did not resolve it; likely armor parameter mapping, not yet proven.",
+    "Propulsion shoulder now faceted; further visual refinement remains.",
+    "build_stats_m2r2.json seconds invalid due timer variable reuse; no timing claim."
+  ],
+  "recovery_baseline": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-06_2127_motion_design_v07/models/checkpoints/mantis_lux_mechanical_design_v07.blend",
+    "sha256": "90a4db6b39858284beab450cefa1eb0a6339f4ceefb58582c330a84d6044e139",
+    "source_run": "2026-10-06_2127_motion_design_v07",
+    "scope": "v07 stage3 static self-check baseline; design feedback now requires local revision, not accepted production"
+  },
+  "method": "M2 prevalidated fin footprints",
+  "method_attempt_count": 3,
+  "method_repair_count": 2,
+  "candidate_sha256": "c13892de9bed943217bad75919e79f0dcf130296640ff12eb414ad8b41424999",
+  "model_writes_allowed": false
+}

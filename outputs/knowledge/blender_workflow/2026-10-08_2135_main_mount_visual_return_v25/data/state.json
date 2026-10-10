@@ -1,0 +1,21 @@
+{
+  "role": "A",
+  "status": "visual_return_support_scope",
+  "model_operations": false,
+  "visual_views_actually_opened": [
+    "main_side",
+    "low_aft",
+    "context",
+    "v09_concept",
+    "B34_side",
+    "B34_low_aft"
+  ],
+  "A_support_visual": "failed",
+  "C_visual": "pending",
+  "technical_results_preserved_in_original_scope": true,
+  "model_budget": 0,
+  "P02_used": 2,
+  "reserved_not_authorized": 1,
+  "next_actor": "P",
+  "next_action": "consolidate C visual and G0 findings with one B support repair plan before model budget decision"
+}

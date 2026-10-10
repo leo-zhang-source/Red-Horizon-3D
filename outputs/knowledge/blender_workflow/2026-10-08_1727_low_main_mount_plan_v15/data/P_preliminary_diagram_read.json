@@ -1,0 +1,26 @@
+{
+  "images": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1727_low_main_mount_proposal_v34/renders/preview/side_comparison.png",
+      "sha256": "702d9c8e3122590dbbfddcb4f2ebff0545ef427ac9daa9aa19b6610ce60c4170",
+      "actually_viewed": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1727_low_main_mount_proposal_v34/renders/preview/front_comparison.png",
+      "sha256": "91e236d52aeab26b8053ea02751626fb53bb738ba31a18d21f6b193b1fd6a424",
+      "actually_viewed": true
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1727_low_main_mount_proposal_v34/renders/preview/low_aft_comparison.png",
+      "sha256": "64fdd5249fdd02cfb49fe02617bd3ba626f54506592a43b4d965656067651bea",
+      "actually_viewed": true
+    }
+  ],
+  "status": "preliminary_B_packet_not_frozen",
+  "findings": [
+    "Compared B24/B31/B34 at same scale; low-side proposal stays at original neutral body ceiling and avoids B31 enlarged high platform.",
+    "Wider low bearing and short side support read coherently; aft underside opening/partial cantilever remains visible and must retain true structural/contact explanation.",
+    "Not model acceptance; full source/contact/motion/containment and C validation coverage still required.",
+    "Requested caption correction two columns to three before freeze; no parameter alteration requested."
+  ]
+}

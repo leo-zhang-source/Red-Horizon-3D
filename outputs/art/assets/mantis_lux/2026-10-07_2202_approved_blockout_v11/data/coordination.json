@@ -1,0 +1,27 @@
+{
+  "A": {
+    "thread_id": "01a1149d-1e3e-70b0-958c-31c56f941ff9",
+    "scope": "当前仅设计与派工；本批次A曾做粗模的历史已被用户纠正"
+  },
+  "B": [],
+  "C": {
+    "thread_id": "01a119ef-aef0-74e0-8cdd-26096f530faa",
+    "title": "母舰 C 独立检查与核对",
+    "scope": "只读独检与最终核对，结论交A",
+    "status": "design_conformance_failed_returned_A",
+    "handoff": "data/c_handoff.json",
+    "candidate_sha256": "b78aa4893dd1366578872d039215e04407ee097d768e521c1444a4610cbb37e6"
+  },
+  "mother_scene_writer": null,
+  "phase": "blockout",
+  "dispatch_status": "closed_rejected_no_more_model_operations",
+  "authorization": "data/user_authorization.json",
+  "B_start_condition": "v09/v10设计已确认，B接A效果任务后从v06制作粗模；不等A先建模",
+  "B_planned_scopes": {
+    "B1": "hull armor, spines and eight fins",
+    "B2": "two propulsion modules",
+    "B3": "main laser and exactly two twin turrets",
+    "B4": "central raised ring-barrage core"
+  },
+  "current_coordination_ref": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/data/coordination.json"
+}

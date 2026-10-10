@@ -1,0 +1,102 @@
+[
+  {
+    "file": "RobotArm_ARES_Service_v09.glb",
+    "rig": "RIG_RobotArm",
+    "objects": 97,
+    "bones": 32,
+    "actions": [
+      "Robot_Deploy_OneShot",
+      "Robot_Maintenance_Full_OneShot",
+      "Robot_Retract_OneShot",
+      "Robot_Work_Loop"
+    ],
+    "clips": {
+      "Robot_Deploy_OneShot": {
+        "max_bone_world_position_error_m": 2.0921145409088427e-06,
+        "samples": 7,
+        "import_frame_range": [
+          0.0,
+          72.0
+        ]
+      },
+      "Robot_Work_Loop": {
+        "max_bone_world_position_error_m": 3.015782985847835e-06,
+        "samples": 9,
+        "import_frame_range": [
+          0.0,
+          96.0
+        ]
+      },
+      "Robot_Retract_OneShot": {
+        "max_bone_world_position_error_m": 2.261837239385876e-06,
+        "samples": 7,
+        "import_frame_range": [
+          0.0,
+          72.0
+        ]
+      },
+      "Robot_Maintenance_Full_OneShot": {
+        "max_bone_world_position_error_m": 2.728825364651584e-06,
+        "samples": 14,
+        "import_frame_range": [
+          0.0,
+          288.0
+        ]
+      }
+    },
+    "root_object_identity_error": 0.0
+  },
+  {
+    "file": "Red_Horizon_ARES07_Aircraft_v09.glb",
+    "rig": "RIG_RobotArm",
+    "objects": 2384,
+    "bones": 32,
+    "actions": [
+      "Robot_Deploy_OneShot",
+      "Robot_Maintenance_Full_OneShot",
+      "Robot_Retract_OneShot",
+      "Robot_Work_Loop"
+    ],
+    "clips": {
+      "Robot_Deploy_OneShot": {
+        "max_bone_world_position_error_m": 2.0921145409088427e-06,
+        "samples": 7,
+        "import_frame_range": [
+          0.0,
+          72.0
+        ]
+      },
+      "Robot_Work_Loop": {
+        "max_bone_world_position_error_m": 3.015782985847835e-06,
+        "samples": 9,
+        "import_frame_range": [
+          0.0,
+          96.0
+        ]
+      },
+      "Robot_Retract_OneShot": {
+        "max_bone_world_position_error_m": 2.261837239385876e-06,
+        "samples": 7,
+        "import_frame_range": [
+          0.0,
+          72.0
+        ]
+      },
+      "Robot_Maintenance_Full_OneShot": {
+        "max_bone_world_position_error_m": 2.728825364651584e-06,
+        "samples": 14,
+        "import_frame_range": [
+          0.0,
+          288.0
+        ]
+      }
+    },
+    "root_object_identity_error": 0.0,
+    "static_check": {
+      "objects": 2196,
+      "missing": [],
+      "max_world_bbox_error_m": 3.0994415283203125e-06,
+      "material_assignment_errors": []
+    }
+  }
+]

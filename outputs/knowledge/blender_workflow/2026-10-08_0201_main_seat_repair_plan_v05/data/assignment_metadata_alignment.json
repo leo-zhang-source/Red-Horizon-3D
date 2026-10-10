@@ -1,0 +1,57 @@
+{
+  "reason": "Align copied convenience metadata with already frozen P05 TASK_CONTRACT source l0 and 17 support group. No scope or contract change; no model command registered.",
+  "before": {
+    "source_candidate": {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0012_weapon_support_sample_v19/workfiles/main_support_a1.blend",
+      "sha256": "dc89c71110b9367c0d0b3674d60e108cf1ebc1c3e9129c8d2a7761f0ecd7693b"
+    },
+    "editable_support": [
+      "B14.laser.fitted_plinth",
+      "B14.laser.foundation",
+      "B14.laser.bearing",
+      "B14.laser.bearing_inlay",
+      "B14.laser.yoke.-1",
+      "B14.laser.yoke.1",
+      "B14.laser.yoke_trim.-1",
+      "B14.laser.yoke_trim.1",
+      "B14.laser.trunnion.-1",
+      "B14.laser.trunnion.1",
+      "B14.laser.axle_cap.-1",
+      "B14.laser.axle_cap.1",
+      "B15.laser.support.fore_web.-1",
+      "B15.laser.support.aft_web.-1",
+      "B15.laser.support.fore_web.1",
+      "B15.laser.support.aft_web.1",
+      "B21.laser.support.yaw_bridge"
+    ]
+  },
+  "after": {
+    "source_candidate": {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0056_main_gun_seating_v21/workfiles/main_seating_l0.blend",
+      "sha256": "40f4ce91f48f5b07a39a784b07d960b57772ec3f443fe56a5d37567bd4b87de6"
+    },
+    "editable_support": [
+      "B14.laser.fitted_plinth",
+      "B14.laser.foundation",
+      "B14.laser.bearing",
+      "B14.laser.bearing_inlay",
+      "B14.laser.yoke.-1",
+      "B14.laser.yoke.1",
+      "B14.laser.yoke_trim.-1",
+      "B14.laser.yoke_trim.1",
+      "B14.laser.trunnion.-1",
+      "B14.laser.trunnion.1",
+      "B14.laser.axle_cap.-1",
+      "B14.laser.axle_cap.1",
+      "B15.laser.support.fore_web.-1",
+      "B15.laser.support.aft_web.-1",
+      "B15.laser.support.fore_web.1",
+      "B15.laser.support.aft_web.1",
+      "B21.laser.support.yaw_bridge"
+    ]
+  },
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_0201_main_seat_repair_plan_v05/reports/TASK_CONTRACT.md",
+    "sha256": "dfc79a9a0756ab5a0bfd7aa32c5859c862f03fde1b7a7cb2146bf730c02e26e7"
+  }
+}

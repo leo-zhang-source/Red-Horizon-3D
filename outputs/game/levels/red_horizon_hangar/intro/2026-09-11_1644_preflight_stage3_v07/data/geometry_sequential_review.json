@@ -1,0 +1,2220 @@
+{
+  "samples": 36,
+  "plug_intersections": [
+    {
+      "t": 0.0,
+      "moving": "Aircraft_ServiceSocketPlug",
+      "fixed": [
+        "Aircraft_ServiceSocketFlange"
+      ],
+      "triangle_pairs": 30
+    },
+    {
+      "t": 0.2,
+      "moving": "Aircraft_ServiceSocketPlug",
+      "fixed": [
+        "Aircraft_ServiceSocketFlange"
+      ],
+      "triangle_pairs": 30
+    },
+    {
+      "t": 0.4,
+      "moving": "Aircraft_ServiceSocketPlug",
+      "fixed": [
+        "Aircraft_ServiceSocketFlange"
+      ],
+      "triangle_pairs": 30
+    },
+    {
+      "t": 0.6,
+      "moving": "Aircraft_ServiceSocketPlug",
+      "fixed": [
+        "Aircraft_ServiceSocketFlange"
+      ],
+      "triangle_pairs": 30
+    }
+  ],
+  "robot_aircraft_intersections": [
+    {
+      "t": 1.2,
+      "moving": "EXP_Robot_ToolJaw",
+      "fixed": [
+        "Aircraft_EngineCore.001",
+        "Aircraft_ExposedEngineRib.002"
+      ],
+      "triangle_pairs": 58
+    },
+    {
+      "t": 1.2,
+      "moving": "EXP_Robot_ToolJaw_001",
+      "fixed": [
+        "Aircraft_EngineCore.001",
+        "Aircraft_ExposedEngineRib.003"
+      ],
+      "triangle_pairs": 55
+    },
+    {
+      "t": 3.2,
+      "moving": "EXP_Robot_Joint_3_CoverBolt_03",
+      "fixed": [
+        "Aircraft_Starboard_SweptWing"
+      ],
+      "triangle_pairs": 38
+    },
+    {
+      "t": 3.2,
+      "moving": "EXP_Robot_Joint_3_CoverBolt_06",
+      "fixed": [
+        "Aircraft_Starboard_SweptWing"
+      ],
+      "triangle_pairs": 26
+    },
+    {
+      "t": 3.2,
+      "moving": "EXP_Robot_Joint_3_GearCase",
+      "fixed": [
+        "Aircraft_Starboard_SweptWing"
+      ],
+      "triangle_pairs": 30
+    },
+    {
+      "t": 3.2,
+      "moving": "EXP_Robot_Joint_3_RotorCap",
+      "fixed": [
+        "Aircraft_Starboard_SweptWing"
+      ],
+      "triangle_pairs": 41
+    },
+    {
+      "t": 3.4,
+      "moving": "EXP_Robot_Joint_3_CoverBolt_06",
+      "fixed": [
+        "Aircraft_Starboard_SweptWing"
+      ],
+      "triangle_pairs": 27
+    },
+    {
+      "t": 3.4,
+      "moving": "EXP_Robot_Joint_3_GearCase",
+      "fixed": [
+        "Aircraft_Starboard_SweptWing"
+      ],
+      "triangle_pairs": 33
+    },
+    {
+      "t": 3.4,
+      "moving": "EXP_Robot_Joint_3_RotorCap",
+      "fixed": [
+        "Aircraft_Starboard_SweptWing"
+      ],
+      "triangle_pairs": 32
+    }
+  ],
+  "cable_intersections": [
+    {
+      "t": 1.6,
+      "point": 1,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.013345060870051384
+    },
+    {
+      "t": 1.8,
+      "point": 1,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0038070932496339083
+    },
+    {
+      "t": 2.0,
+      "point": 1,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.005656707100570202
+    },
+    {
+      "t": 2.2,
+      "point": 1,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.01578335464000702
+    },
+    {
+      "t": 2.4,
+      "point": 2,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.009808095172047615
+    },
+    {
+      "t": 2.6,
+      "point": 2,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.009745179675519466
+    },
+    {
+      "t": 2.6,
+      "point": 3,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.017730431631207466
+    },
+    {
+      "t": 2.8,
+      "point": 3,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.009291139431297779
+    },
+    {
+      "t": 2.8,
+      "point": 4,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.008203587494790554
+    },
+    {
+      "t": 3.0,
+      "point": 4,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.018868841230869293
+    },
+    {
+      "t": 3.0,
+      "point": 5,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.008288022130727768
+    },
+    {
+      "t": 3.0,
+      "point": 6,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0022288691252470016
+    },
+    {
+      "t": 3.0,
+      "point": 7,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.014002961106598377
+    },
+    {
+      "t": 3.2,
+      "point": 7,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.01826336979866028
+    },
+    {
+      "t": 3.2,
+      "point": 8,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.012130660936236382
+    },
+    {
+      "t": 3.2,
+      "point": 9,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.005997951608151197
+    },
+    {
+      "t": 3.2,
+      "point": 10,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.00011243522021686658
+    },
+    {
+      "t": 3.2,
+      "point": 11,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.006224222015589476
+    },
+    {
+      "t": 3.2,
+      "point": 12,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.01343471184372902
+    },
+    {
+      "t": 3.4,
+      "point": 10,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.015954172238707542
+    },
+    {
+      "t": 3.4,
+      "point": 11,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011430525220930576
+    },
+    {
+      "t": 3.4,
+      "point": 12,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.00690664816647768
+    },
+    {
+      "t": 3.4,
+      "point": 13,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0023828858975321054
+    },
+    {
+      "t": 3.4,
+      "point": 14,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.002079905243590474
+    },
+    {
+      "t": 3.4,
+      "point": 15,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.006665376480668783
+    },
+    {
+      "t": 3.4,
+      "point": 16,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011981858871877193
+    },
+    {
+      "t": 3.4,
+      "point": 17,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0174102745950222
+    },
+    {
+      "t": 3.6,
+      "point": 10,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.015954172238707542
+    },
+    {
+      "t": 3.6,
+      "point": 11,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011430525220930576
+    },
+    {
+      "t": 3.6,
+      "point": 12,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.00690664816647768
+    },
+    {
+      "t": 3.6,
+      "point": 13,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0023828858975321054
+    },
+    {
+      "t": 3.6,
+      "point": 14,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.002079905243590474
+    },
+    {
+      "t": 3.6,
+      "point": 15,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.006665376480668783
+    },
+    {
+      "t": 3.6,
+      "point": 16,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011981858871877193
+    },
+    {
+      "t": 3.6,
+      "point": 17,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0174102745950222
+    },
+    {
+      "t": 3.8,
+      "point": 10,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.015954172238707542
+    },
+    {
+      "t": 3.8,
+      "point": 11,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011430525220930576
+    },
+    {
+      "t": 3.8,
+      "point": 12,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.00690664816647768
+    },
+    {
+      "t": 3.8,
+      "point": 13,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0023828858975321054
+    },
+    {
+      "t": 3.8,
+      "point": 14,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.002079905243590474
+    },
+    {
+      "t": 3.8,
+      "point": 15,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.006665376480668783
+    },
+    {
+      "t": 3.8,
+      "point": 16,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011981858871877193
+    },
+    {
+      "t": 3.8,
+      "point": 17,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0174102745950222
+    },
+    {
+      "t": 4.0,
+      "point": 10,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.015954172238707542
+    },
+    {
+      "t": 4.0,
+      "point": 11,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011430525220930576
+    },
+    {
+      "t": 4.0,
+      "point": 12,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.00690664816647768
+    },
+    {
+      "t": 4.0,
+      "point": 13,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0023828858975321054
+    },
+    {
+      "t": 4.0,
+      "point": 14,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.002079905243590474
+    },
+    {
+      "t": 4.0,
+      "point": 15,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.006665376480668783
+    },
+    {
+      "t": 4.0,
+      "point": 16,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011981858871877193
+    },
+    {
+      "t": 4.0,
+      "point": 17,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0174102745950222
+    },
+    {
+      "t": 4.2,
+      "point": 10,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.015954172238707542
+    },
+    {
+      "t": 4.2,
+      "point": 11,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011430525220930576
+    },
+    {
+      "t": 4.2,
+      "point": 12,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.00690664816647768
+    },
+    {
+      "t": 4.2,
+      "point": 13,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0023828858975321054
+    },
+    {
+      "t": 4.2,
+      "point": 14,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.002079905243590474
+    },
+    {
+      "t": 4.2,
+      "point": 15,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.006665376480668783
+    },
+    {
+      "t": 4.2,
+      "point": 16,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011981858871877193
+    },
+    {
+      "t": 4.2,
+      "point": 17,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0174102745950222
+    },
+    {
+      "t": 4.4,
+      "point": 10,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.015954172238707542
+    },
+    {
+      "t": 4.4,
+      "point": 11,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011430525220930576
+    },
+    {
+      "t": 4.4,
+      "point": 12,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.00690664816647768
+    },
+    {
+      "t": 4.4,
+      "point": 13,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0023828858975321054
+    },
+    {
+      "t": 4.4,
+      "point": 14,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.002079905243590474
+    },
+    {
+      "t": 4.4,
+      "point": 15,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.006665376480668783
+    },
+    {
+      "t": 4.4,
+      "point": 16,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011981858871877193
+    },
+    {
+      "t": 4.4,
+      "point": 17,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0174102745950222
+    },
+    {
+      "t": 4.6,
+      "point": 10,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.015954172238707542
+    },
+    {
+      "t": 4.6,
+      "point": 11,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011430525220930576
+    },
+    {
+      "t": 4.6,
+      "point": 12,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.00690664816647768
+    },
+    {
+      "t": 4.6,
+      "point": 13,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0023828858975321054
+    },
+    {
+      "t": 4.6,
+      "point": 14,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.002079905243590474
+    },
+    {
+      "t": 4.6,
+      "point": 15,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.006665376480668783
+    },
+    {
+      "t": 4.6,
+      "point": 16,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011981858871877193
+    },
+    {
+      "t": 4.6,
+      "point": 17,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0174102745950222
+    },
+    {
+      "t": 4.8,
+      "point": 10,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.015954172238707542
+    },
+    {
+      "t": 4.8,
+      "point": 11,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011430525220930576
+    },
+    {
+      "t": 4.8,
+      "point": 12,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.00690664816647768
+    },
+    {
+      "t": 4.8,
+      "point": 13,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0023828858975321054
+    },
+    {
+      "t": 4.8,
+      "point": 14,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.002079905243590474
+    },
+    {
+      "t": 4.8,
+      "point": 15,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.006665376480668783
+    },
+    {
+      "t": 4.8,
+      "point": 16,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011981858871877193
+    },
+    {
+      "t": 4.8,
+      "point": 17,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0174102745950222
+    },
+    {
+      "t": 5.0,
+      "point": 10,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.015954172238707542
+    },
+    {
+      "t": 5.0,
+      "point": 11,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011430525220930576
+    },
+    {
+      "t": 5.0,
+      "point": 12,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.00690664816647768
+    },
+    {
+      "t": 5.0,
+      "point": 13,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0023828858975321054
+    },
+    {
+      "t": 5.0,
+      "point": 14,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.002079905243590474
+    },
+    {
+      "t": 5.0,
+      "point": 15,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.006665376480668783
+    },
+    {
+      "t": 5.0,
+      "point": 16,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011981858871877193
+    },
+    {
+      "t": 5.0,
+      "point": 17,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0174102745950222
+    },
+    {
+      "t": 5.2,
+      "point": 10,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.015954172238707542
+    },
+    {
+      "t": 5.2,
+      "point": 11,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011430525220930576
+    },
+    {
+      "t": 5.2,
+      "point": 12,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.00690664816647768
+    },
+    {
+      "t": 5.2,
+      "point": 13,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0023828858975321054
+    },
+    {
+      "t": 5.2,
+      "point": 14,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.002079905243590474
+    },
+    {
+      "t": 5.2,
+      "point": 15,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.006665376480668783
+    },
+    {
+      "t": 5.2,
+      "point": 16,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011981858871877193
+    },
+    {
+      "t": 5.2,
+      "point": 17,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0174102745950222
+    },
+    {
+      "t": 5.4,
+      "point": 10,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.015954172238707542
+    },
+    {
+      "t": 5.4,
+      "point": 11,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011430525220930576
+    },
+    {
+      "t": 5.4,
+      "point": 12,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.00690664816647768
+    },
+    {
+      "t": 5.4,
+      "point": 13,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0023828858975321054
+    },
+    {
+      "t": 5.4,
+      "point": 14,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.002079905243590474
+    },
+    {
+      "t": 5.4,
+      "point": 15,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.006665376480668783
+    },
+    {
+      "t": 5.4,
+      "point": 16,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011981858871877193
+    },
+    {
+      "t": 5.4,
+      "point": 17,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0174102745950222
+    },
+    {
+      "t": 5.6,
+      "point": 10,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.015954172238707542
+    },
+    {
+      "t": 5.6,
+      "point": 11,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011430525220930576
+    },
+    {
+      "t": 5.6,
+      "point": 12,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.00690664816647768
+    },
+    {
+      "t": 5.6,
+      "point": 13,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0023828858975321054
+    },
+    {
+      "t": 5.6,
+      "point": 14,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.002079905243590474
+    },
+    {
+      "t": 5.6,
+      "point": 15,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.006665376480668783
+    },
+    {
+      "t": 5.6,
+      "point": 16,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011981858871877193
+    },
+    {
+      "t": 5.6,
+      "point": 17,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0174102745950222
+    },
+    {
+      "t": 5.8,
+      "point": 10,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.015954172238707542
+    },
+    {
+      "t": 5.8,
+      "point": 11,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011430525220930576
+    },
+    {
+      "t": 5.8,
+      "point": 12,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.00690664816647768
+    },
+    {
+      "t": 5.8,
+      "point": 13,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0023828858975321054
+    },
+    {
+      "t": 5.8,
+      "point": 14,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.002079905243590474
+    },
+    {
+      "t": 5.8,
+      "point": 15,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.006665376480668783
+    },
+    {
+      "t": 5.8,
+      "point": 16,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011981858871877193
+    },
+    {
+      "t": 5.8,
+      "point": 17,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0174102745950222
+    },
+    {
+      "t": 6.0,
+      "point": 10,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.015954172238707542
+    },
+    {
+      "t": 6.0,
+      "point": 11,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011430525220930576
+    },
+    {
+      "t": 6.0,
+      "point": 12,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.00690664816647768
+    },
+    {
+      "t": 6.0,
+      "point": 13,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0023828858975321054
+    },
+    {
+      "t": 6.0,
+      "point": 14,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.002079905243590474
+    },
+    {
+      "t": 6.0,
+      "point": 15,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.006665376480668783
+    },
+    {
+      "t": 6.0,
+      "point": 16,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011981858871877193
+    },
+    {
+      "t": 6.0,
+      "point": 17,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0174102745950222
+    },
+    {
+      "t": 6.2,
+      "point": 10,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.015954172238707542
+    },
+    {
+      "t": 6.2,
+      "point": 11,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011430525220930576
+    },
+    {
+      "t": 6.2,
+      "point": 12,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.00690664816647768
+    },
+    {
+      "t": 6.2,
+      "point": 13,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0023828858975321054
+    },
+    {
+      "t": 6.2,
+      "point": 14,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.002079905243590474
+    },
+    {
+      "t": 6.2,
+      "point": 15,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.006665376480668783
+    },
+    {
+      "t": 6.2,
+      "point": 16,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011981858871877193
+    },
+    {
+      "t": 6.2,
+      "point": 17,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0174102745950222
+    },
+    {
+      "t": 6.4,
+      "point": 10,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.015954172238707542
+    },
+    {
+      "t": 6.4,
+      "point": 11,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011430525220930576
+    },
+    {
+      "t": 6.4,
+      "point": 12,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.00690664816647768
+    },
+    {
+      "t": 6.4,
+      "point": 13,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0023828858975321054
+    },
+    {
+      "t": 6.4,
+      "point": 14,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.002079905243590474
+    },
+    {
+      "t": 6.4,
+      "point": 15,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.006665376480668783
+    },
+    {
+      "t": 6.4,
+      "point": 16,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011981858871877193
+    },
+    {
+      "t": 6.4,
+      "point": 17,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0174102745950222
+    },
+    {
+      "t": 6.6,
+      "point": 10,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.015954172238707542
+    },
+    {
+      "t": 6.6,
+      "point": 11,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011430525220930576
+    },
+    {
+      "t": 6.6,
+      "point": 12,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.00690664816647768
+    },
+    {
+      "t": 6.6,
+      "point": 13,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0023828858975321054
+    },
+    {
+      "t": 6.6,
+      "point": 14,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.002079905243590474
+    },
+    {
+      "t": 6.6,
+      "point": 15,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.006665376480668783
+    },
+    {
+      "t": 6.6,
+      "point": 16,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011981858871877193
+    },
+    {
+      "t": 6.6,
+      "point": 17,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0174102745950222
+    },
+    {
+      "t": 6.8,
+      "point": 10,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.015954172238707542
+    },
+    {
+      "t": 6.8,
+      "point": 11,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011430525220930576
+    },
+    {
+      "t": 6.8,
+      "point": 12,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.00690664816647768
+    },
+    {
+      "t": 6.8,
+      "point": 13,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0023828858975321054
+    },
+    {
+      "t": 6.8,
+      "point": 14,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.002079905243590474
+    },
+    {
+      "t": 6.8,
+      "point": 15,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.006665376480668783
+    },
+    {
+      "t": 6.8,
+      "point": 16,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011981858871877193
+    },
+    {
+      "t": 6.8,
+      "point": 17,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0174102745950222
+    },
+    {
+      "t": 6.8,
+      "point": 10,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.015954172238707542
+    },
+    {
+      "t": 6.8,
+      "point": 11,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011430525220930576
+    },
+    {
+      "t": 6.8,
+      "point": 12,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.00690664816647768
+    },
+    {
+      "t": 6.8,
+      "point": 13,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0023828858975321054
+    },
+    {
+      "t": 6.8,
+      "point": 14,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.002079905243590474
+    },
+    {
+      "t": 6.8,
+      "point": 15,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.006665376480668783
+    },
+    {
+      "t": 6.8,
+      "point": 16,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.011981858871877193
+    },
+    {
+      "t": 6.8,
+      "point": 17,
+      "fixed": "ServicePower_StrainRelief",
+      "distance": 0.0174102745950222
+    }
+  ],
+  "robot_final_bounds": {
+    "min": [
+      5.85000038146973,
+      0.0,
+      -4.87900066375732
+    ],
+    "max": [
+      7.75,
+      3.97732043266296,
+      -1.73694324493408
+    ]
+  },
+  "expected_contacts": {
+    "socket_before_unlock": [
+      {
+        "t": 0.0,
+        "moving": "Aircraft_ServiceSocketPlug",
+        "fixed": [
+          "Aircraft_ServiceSocketFlange"
+        ],
+        "triangle_pairs": 30
+      },
+      {
+        "t": 0.2,
+        "moving": "Aircraft_ServiceSocketPlug",
+        "fixed": [
+          "Aircraft_ServiceSocketFlange"
+        ],
+        "triangle_pairs": 30
+      },
+      {
+        "t": 0.4,
+        "moving": "Aircraft_ServiceSocketPlug",
+        "fixed": [
+          "Aircraft_ServiceSocketFlange"
+        ],
+        "triangle_pairs": 30
+      },
+      {
+        "t": 0.6,
+        "moving": "Aircraft_ServiceSocketPlug",
+        "fixed": [
+          "Aircraft_ServiceSocketFlange"
+        ],
+        "triangle_pairs": 30
+      }
+    ],
+    "fixed_cable_strain_relief": [
+      {
+        "t": 1.6,
+        "point": 1,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.013345060870051384
+      },
+      {
+        "t": 1.8,
+        "point": 1,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0038070932496339083
+      },
+      {
+        "t": 2.0,
+        "point": 1,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.005656707100570202
+      },
+      {
+        "t": 2.2,
+        "point": 1,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.01578335464000702
+      },
+      {
+        "t": 2.4,
+        "point": 2,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.009808095172047615
+      },
+      {
+        "t": 2.6,
+        "point": 2,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.009745179675519466
+      },
+      {
+        "t": 2.6,
+        "point": 3,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.017730431631207466
+      },
+      {
+        "t": 2.8,
+        "point": 3,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.009291139431297779
+      },
+      {
+        "t": 2.8,
+        "point": 4,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.008203587494790554
+      },
+      {
+        "t": 3.0,
+        "point": 4,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.018868841230869293
+      },
+      {
+        "t": 3.0,
+        "point": 5,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.008288022130727768
+      },
+      {
+        "t": 3.0,
+        "point": 6,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0022288691252470016
+      },
+      {
+        "t": 3.0,
+        "point": 7,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.014002961106598377
+      },
+      {
+        "t": 3.2,
+        "point": 7,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.01826336979866028
+      },
+      {
+        "t": 3.2,
+        "point": 8,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.012130660936236382
+      },
+      {
+        "t": 3.2,
+        "point": 9,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.005997951608151197
+      },
+      {
+        "t": 3.2,
+        "point": 10,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.00011243522021686658
+      },
+      {
+        "t": 3.2,
+        "point": 11,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.006224222015589476
+      },
+      {
+        "t": 3.2,
+        "point": 12,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.01343471184372902
+      },
+      {
+        "t": 3.4,
+        "point": 10,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.015954172238707542
+      },
+      {
+        "t": 3.4,
+        "point": 11,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011430525220930576
+      },
+      {
+        "t": 3.4,
+        "point": 12,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.00690664816647768
+      },
+      {
+        "t": 3.4,
+        "point": 13,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0023828858975321054
+      },
+      {
+        "t": 3.4,
+        "point": 14,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.002079905243590474
+      },
+      {
+        "t": 3.4,
+        "point": 15,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.006665376480668783
+      },
+      {
+        "t": 3.4,
+        "point": 16,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011981858871877193
+      },
+      {
+        "t": 3.4,
+        "point": 17,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0174102745950222
+      },
+      {
+        "t": 3.6,
+        "point": 10,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.015954172238707542
+      },
+      {
+        "t": 3.6,
+        "point": 11,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011430525220930576
+      },
+      {
+        "t": 3.6,
+        "point": 12,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.00690664816647768
+      },
+      {
+        "t": 3.6,
+        "point": 13,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0023828858975321054
+      },
+      {
+        "t": 3.6,
+        "point": 14,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.002079905243590474
+      },
+      {
+        "t": 3.6,
+        "point": 15,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.006665376480668783
+      },
+      {
+        "t": 3.6,
+        "point": 16,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011981858871877193
+      },
+      {
+        "t": 3.6,
+        "point": 17,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0174102745950222
+      },
+      {
+        "t": 3.8,
+        "point": 10,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.015954172238707542
+      },
+      {
+        "t": 3.8,
+        "point": 11,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011430525220930576
+      },
+      {
+        "t": 3.8,
+        "point": 12,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.00690664816647768
+      },
+      {
+        "t": 3.8,
+        "point": 13,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0023828858975321054
+      },
+      {
+        "t": 3.8,
+        "point": 14,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.002079905243590474
+      },
+      {
+        "t": 3.8,
+        "point": 15,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.006665376480668783
+      },
+      {
+        "t": 3.8,
+        "point": 16,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011981858871877193
+      },
+      {
+        "t": 3.8,
+        "point": 17,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0174102745950222
+      },
+      {
+        "t": 4.0,
+        "point": 10,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.015954172238707542
+      },
+      {
+        "t": 4.0,
+        "point": 11,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011430525220930576
+      },
+      {
+        "t": 4.0,
+        "point": 12,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.00690664816647768
+      },
+      {
+        "t": 4.0,
+        "point": 13,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0023828858975321054
+      },
+      {
+        "t": 4.0,
+        "point": 14,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.002079905243590474
+      },
+      {
+        "t": 4.0,
+        "point": 15,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.006665376480668783
+      },
+      {
+        "t": 4.0,
+        "point": 16,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011981858871877193
+      },
+      {
+        "t": 4.0,
+        "point": 17,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0174102745950222
+      },
+      {
+        "t": 4.2,
+        "point": 10,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.015954172238707542
+      },
+      {
+        "t": 4.2,
+        "point": 11,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011430525220930576
+      },
+      {
+        "t": 4.2,
+        "point": 12,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.00690664816647768
+      },
+      {
+        "t": 4.2,
+        "point": 13,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0023828858975321054
+      },
+      {
+        "t": 4.2,
+        "point": 14,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.002079905243590474
+      },
+      {
+        "t": 4.2,
+        "point": 15,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.006665376480668783
+      },
+      {
+        "t": 4.2,
+        "point": 16,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011981858871877193
+      },
+      {
+        "t": 4.2,
+        "point": 17,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0174102745950222
+      },
+      {
+        "t": 4.4,
+        "point": 10,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.015954172238707542
+      },
+      {
+        "t": 4.4,
+        "point": 11,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011430525220930576
+      },
+      {
+        "t": 4.4,
+        "point": 12,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.00690664816647768
+      },
+      {
+        "t": 4.4,
+        "point": 13,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0023828858975321054
+      },
+      {
+        "t": 4.4,
+        "point": 14,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.002079905243590474
+      },
+      {
+        "t": 4.4,
+        "point": 15,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.006665376480668783
+      },
+      {
+        "t": 4.4,
+        "point": 16,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011981858871877193
+      },
+      {
+        "t": 4.4,
+        "point": 17,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0174102745950222
+      },
+      {
+        "t": 4.6,
+        "point": 10,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.015954172238707542
+      },
+      {
+        "t": 4.6,
+        "point": 11,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011430525220930576
+      },
+      {
+        "t": 4.6,
+        "point": 12,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.00690664816647768
+      },
+      {
+        "t": 4.6,
+        "point": 13,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0023828858975321054
+      },
+      {
+        "t": 4.6,
+        "point": 14,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.002079905243590474
+      },
+      {
+        "t": 4.6,
+        "point": 15,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.006665376480668783
+      },
+      {
+        "t": 4.6,
+        "point": 16,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011981858871877193
+      },
+      {
+        "t": 4.6,
+        "point": 17,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0174102745950222
+      },
+      {
+        "t": 4.8,
+        "point": 10,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.015954172238707542
+      },
+      {
+        "t": 4.8,
+        "point": 11,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011430525220930576
+      },
+      {
+        "t": 4.8,
+        "point": 12,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.00690664816647768
+      },
+      {
+        "t": 4.8,
+        "point": 13,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0023828858975321054
+      },
+      {
+        "t": 4.8,
+        "point": 14,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.002079905243590474
+      },
+      {
+        "t": 4.8,
+        "point": 15,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.006665376480668783
+      },
+      {
+        "t": 4.8,
+        "point": 16,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011981858871877193
+      },
+      {
+        "t": 4.8,
+        "point": 17,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0174102745950222
+      },
+      {
+        "t": 5.0,
+        "point": 10,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.015954172238707542
+      },
+      {
+        "t": 5.0,
+        "point": 11,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011430525220930576
+      },
+      {
+        "t": 5.0,
+        "point": 12,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.00690664816647768
+      },
+      {
+        "t": 5.0,
+        "point": 13,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0023828858975321054
+      },
+      {
+        "t": 5.0,
+        "point": 14,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.002079905243590474
+      },
+      {
+        "t": 5.0,
+        "point": 15,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.006665376480668783
+      },
+      {
+        "t": 5.0,
+        "point": 16,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011981858871877193
+      },
+      {
+        "t": 5.0,
+        "point": 17,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0174102745950222
+      },
+      {
+        "t": 5.2,
+        "point": 10,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.015954172238707542
+      },
+      {
+        "t": 5.2,
+        "point": 11,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011430525220930576
+      },
+      {
+        "t": 5.2,
+        "point": 12,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.00690664816647768
+      },
+      {
+        "t": 5.2,
+        "point": 13,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0023828858975321054
+      },
+      {
+        "t": 5.2,
+        "point": 14,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.002079905243590474
+      },
+      {
+        "t": 5.2,
+        "point": 15,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.006665376480668783
+      },
+      {
+        "t": 5.2,
+        "point": 16,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011981858871877193
+      },
+      {
+        "t": 5.2,
+        "point": 17,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0174102745950222
+      },
+      {
+        "t": 5.4,
+        "point": 10,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.015954172238707542
+      },
+      {
+        "t": 5.4,
+        "point": 11,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011430525220930576
+      },
+      {
+        "t": 5.4,
+        "point": 12,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.00690664816647768
+      },
+      {
+        "t": 5.4,
+        "point": 13,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0023828858975321054
+      },
+      {
+        "t": 5.4,
+        "point": 14,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.002079905243590474
+      },
+      {
+        "t": 5.4,
+        "point": 15,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.006665376480668783
+      },
+      {
+        "t": 5.4,
+        "point": 16,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011981858871877193
+      },
+      {
+        "t": 5.4,
+        "point": 17,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0174102745950222
+      },
+      {
+        "t": 5.6,
+        "point": 10,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.015954172238707542
+      },
+      {
+        "t": 5.6,
+        "point": 11,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011430525220930576
+      },
+      {
+        "t": 5.6,
+        "point": 12,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.00690664816647768
+      },
+      {
+        "t": 5.6,
+        "point": 13,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0023828858975321054
+      },
+      {
+        "t": 5.6,
+        "point": 14,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.002079905243590474
+      },
+      {
+        "t": 5.6,
+        "point": 15,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.006665376480668783
+      },
+      {
+        "t": 5.6,
+        "point": 16,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011981858871877193
+      },
+      {
+        "t": 5.6,
+        "point": 17,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0174102745950222
+      },
+      {
+        "t": 5.8,
+        "point": 10,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.015954172238707542
+      },
+      {
+        "t": 5.8,
+        "point": 11,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011430525220930576
+      },
+      {
+        "t": 5.8,
+        "point": 12,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.00690664816647768
+      },
+      {
+        "t": 5.8,
+        "point": 13,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0023828858975321054
+      },
+      {
+        "t": 5.8,
+        "point": 14,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.002079905243590474
+      },
+      {
+        "t": 5.8,
+        "point": 15,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.006665376480668783
+      },
+      {
+        "t": 5.8,
+        "point": 16,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011981858871877193
+      },
+      {
+        "t": 5.8,
+        "point": 17,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0174102745950222
+      },
+      {
+        "t": 6.0,
+        "point": 10,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.015954172238707542
+      },
+      {
+        "t": 6.0,
+        "point": 11,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011430525220930576
+      },
+      {
+        "t": 6.0,
+        "point": 12,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.00690664816647768
+      },
+      {
+        "t": 6.0,
+        "point": 13,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0023828858975321054
+      },
+      {
+        "t": 6.0,
+        "point": 14,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.002079905243590474
+      },
+      {
+        "t": 6.0,
+        "point": 15,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.006665376480668783
+      },
+      {
+        "t": 6.0,
+        "point": 16,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011981858871877193
+      },
+      {
+        "t": 6.0,
+        "point": 17,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0174102745950222
+      },
+      {
+        "t": 6.2,
+        "point": 10,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.015954172238707542
+      },
+      {
+        "t": 6.2,
+        "point": 11,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011430525220930576
+      },
+      {
+        "t": 6.2,
+        "point": 12,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.00690664816647768
+      },
+      {
+        "t": 6.2,
+        "point": 13,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0023828858975321054
+      },
+      {
+        "t": 6.2,
+        "point": 14,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.002079905243590474
+      },
+      {
+        "t": 6.2,
+        "point": 15,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.006665376480668783
+      },
+      {
+        "t": 6.2,
+        "point": 16,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011981858871877193
+      },
+      {
+        "t": 6.2,
+        "point": 17,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0174102745950222
+      },
+      {
+        "t": 6.4,
+        "point": 10,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.015954172238707542
+      },
+      {
+        "t": 6.4,
+        "point": 11,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011430525220930576
+      },
+      {
+        "t": 6.4,
+        "point": 12,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.00690664816647768
+      },
+      {
+        "t": 6.4,
+        "point": 13,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0023828858975321054
+      },
+      {
+        "t": 6.4,
+        "point": 14,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.002079905243590474
+      },
+      {
+        "t": 6.4,
+        "point": 15,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.006665376480668783
+      },
+      {
+        "t": 6.4,
+        "point": 16,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011981858871877193
+      },
+      {
+        "t": 6.4,
+        "point": 17,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0174102745950222
+      },
+      {
+        "t": 6.6,
+        "point": 10,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.015954172238707542
+      },
+      {
+        "t": 6.6,
+        "point": 11,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011430525220930576
+      },
+      {
+        "t": 6.6,
+        "point": 12,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.00690664816647768
+      },
+      {
+        "t": 6.6,
+        "point": 13,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0023828858975321054
+      },
+      {
+        "t": 6.6,
+        "point": 14,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.002079905243590474
+      },
+      {
+        "t": 6.6,
+        "point": 15,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.006665376480668783
+      },
+      {
+        "t": 6.6,
+        "point": 16,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011981858871877193
+      },
+      {
+        "t": 6.6,
+        "point": 17,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0174102745950222
+      },
+      {
+        "t": 6.8,
+        "point": 10,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.015954172238707542
+      },
+      {
+        "t": 6.8,
+        "point": 11,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011430525220930576
+      },
+      {
+        "t": 6.8,
+        "point": 12,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.00690664816647768
+      },
+      {
+        "t": 6.8,
+        "point": 13,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0023828858975321054
+      },
+      {
+        "t": 6.8,
+        "point": 14,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.002079905243590474
+      },
+      {
+        "t": 6.8,
+        "point": 15,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.006665376480668783
+      },
+      {
+        "t": 6.8,
+        "point": 16,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011981858871877193
+      },
+      {
+        "t": 6.8,
+        "point": 17,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0174102745950222
+      },
+      {
+        "t": 6.8,
+        "point": 10,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.015954172238707542
+      },
+      {
+        "t": 6.8,
+        "point": 11,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011430525220930576
+      },
+      {
+        "t": 6.8,
+        "point": 12,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.00690664816647768
+      },
+      {
+        "t": 6.8,
+        "point": 13,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0023828858975321054
+      },
+      {
+        "t": 6.8,
+        "point": 14,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.002079905243590474
+      },
+      {
+        "t": 6.8,
+        "point": 15,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.006665376480668783
+      },
+      {
+        "t": 6.8,
+        "point": 16,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.011981858871877193
+      },
+      {
+        "t": 6.8,
+        "point": 17,
+        "fixed": "ServicePower_StrainRelief",
+        "distance": 0.0174102745950222
+      }
+    ]
+  },
+  "unexpected_plug_intersections": [],
+  "unexpected_cable_intersections": [],
+  "nonadjacent_self_intersections": []
+}

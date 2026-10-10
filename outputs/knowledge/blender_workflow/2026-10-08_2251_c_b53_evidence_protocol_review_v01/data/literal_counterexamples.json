@@ -1,0 +1,41 @@
+{
+  "scope": "literal protocol illustration only; no B53 code, geometry or real tables executed",
+  "fraction_old_json_value": {
+    "id": "r",
+    "v": [
+      "1",
+      "2"
+    ]
+  },
+  "fraction_EP1_tagged_wire_value": {
+    "id": "r",
+    "v": {
+      "$q": [
+        "1",
+        "2"
+      ]
+    }
+  },
+  "fraction_EP1_untyped_value_repr": "{'id': 'r', 'v': Fraction(1, 2)}",
+  "direct_expand_equals_old_json_value": false,
+  "after_explicit_legacy_projection_equals_old_json_value": true,
+  "expected_scope_from_external_toy_source": [
+    "A",
+    "B"
+  ],
+  "self_consistent_one_scope_packet": {
+    "catalog_sha256": "e95a4ead831413efeda3a738f41a8fdfb05bd66bf73ea502a3b079165416a384",
+    "row_file_sha256": "e3994c46367e7e3662d66e33d26885698c85a2fe9ea7307c34d2cc5e0aa82eda",
+    "last_row_sha256": "46932d50aa95758241b5bba4670c35cf450a06d795eea91b27d55e04a183f181",
+    "row_count": 1,
+    "catalog_count": 1
+  },
+  "self_consistent_two_scope_packet": {
+    "catalog_sha256": "53b0063454d575a258827638651a3402ea6c3d3088c8ba87abde874bfd98030e",
+    "row_file_sha256": "0c4ae88c0a49c5c82769416e95159796abbfb8f8b6bacd5799bdd74e2f2303e9",
+    "last_row_sha256": "6e67861bc1efbb54b785ee78789b6c3ff2ae4e8e5f813bc69146dd2afb0b57d3",
+    "row_count": 2,
+    "catalog_count": 2
+  },
+  "inference": "Both packets can close their own descriptor/catalog/row hashes. Only an independently bound expected-scope enumerator can reject the omission of B from the one-scope packet."
+}

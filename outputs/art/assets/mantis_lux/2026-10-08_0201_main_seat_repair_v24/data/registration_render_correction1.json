@@ -1,0 +1,122 @@
+{
+  "task_id": "B24_RENDER_CORRECTION1",
+  "task": {
+    "operation": "render",
+    "role": "B",
+    "thread_id": "01a11a48-c1a8-7c22-a651-aa3e545ca499",
+    "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+    "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+    "writes_model": false,
+    "write_scope": null,
+    "task_evidence": {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/reports/SPEC_PROPOSAL_V2.md",
+      "sha256": "eefc7f688df2fabd66fe06390c6f67c61fd75f9fd894b746791cb5bef0b97d6b"
+    },
+    "planning_assignment_id": "P05_MAIN_SEAT_REPAIR",
+    "planning_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_0201_main_seat_repair_plan_v05/reports/TASK_CONTRACT.md",
+      "sha256": "dfc79a9a0756ab5a0bfd7aa32c5859c862f03fde1b7a7cb2146bf730c02e26e7"
+    },
+    "design_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+      "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+    },
+    "design_references": [
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+        "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+      },
+      {
+        "path": "outputs/knowledge/blender_workflow/2026-10-08_0158_main_gun_effect_brief_v10/reports/DESIGN_FEEDBACK.md",
+        "sha256": "c97f683b965e77a73f176656bb99b3bcec4fbb6378e30353f8d5bf70395b6380"
+      },
+      {
+        "path": "outputs/knowledge/blender_workflow/2026-10-08_0245_main_seat_trial_decision_v12/reports/DECISION.md",
+        "sha256": "ea6bc3188ba0c9a9b97d03d0b69c42f10aa2b25550e15f0d64fb3c8cef0322b8"
+      }
+    ],
+    "visual_acceptance": [
+      "Broad low real seat transitions to sloped original deck; no isolated black pedestal or high wedge",
+      "Preserve complete protected heavy optical body and world-Z yaw/independent pitch",
+      "Original same-camera front/side/rear/context/extreme plus low-aft evidence; visual not inferred from hard tests"
+    ],
+    "inputs": [
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0056_main_gun_seating_v21/workfiles/main_seating_l0.blend",
+        "sha256": "40f4ce91f48f5b07a39a784b07d960b57772ec3f443fe56a5d37567bd4b87de6"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+        "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a"
+      },
+      {
+        "path": "outputs/knowledge/blender_workflow/2026-10-08_0201_main_seat_repair_plan_v05/data/v2_spec_release.json",
+        "sha256": "26ac748bf5845575d4b74176450ebca0a5db7dc4e77e714dddf2932ec5acfe86"
+      },
+      {
+        "path": "outputs/knowledge/blender_workflow/2026-10-08_0245_main_seat_trial_decision_v12/reports/DECISION.md",
+        "sha256": "ea6bc3188ba0c9a9b97d03d0b69c42f10aa2b25550e15f0d64fb3c8cef0322b8"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/reports/SPEC_PROPOSAL_V2.md",
+        "sha256": "eefc7f688df2fabd66fe06390c6f67c61fd75f9fd894b746791cb5bef0b97d6b"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/parameters_v2.json",
+        "sha256": "2f0e8587163d612c2ba3686b6404c9598aeb76d03402d4b0ce2c048467eddfb6"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/renders/preview/l0_vs_proposed_v2_section_r2_full.png",
+        "sha256": "1da9b0ad75488a829c04861204376b05dd1ca0e5184a0a923bff13ca2f65b33f"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/render_correction1.py",
+        "sha256": "ffd5b296ca5b84402487c0bee99e1e8434f0e4429cbdb69c3433c2ce5f009f08"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/scene_records.py",
+        "sha256": "8472fd5ac734cbc801cfcb308bb2b9b76b041f69f5dc30dc95d08699b3c6ce44"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/inputs.json",
+        "sha256": "3794ca730055ea0a13c3e4c897e6ad96d3c4ae954910bab1138a46f0ee6b354c"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/target_groups.json",
+        "sha256": "e8750de9cfc495a5969e3a48ea73c73c67fc972659315a09cfca805a2d723ca9"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/actual_geometry.json",
+        "sha256": "b526f16971ed6a7f3d118ad5c431f3e9f644355e744c68211be3b4eeca3f236d"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/vertical_axis_candidate_v2.json",
+        "sha256": "0ff8bb0d538702802e811cc9943156c47a960762597d44340c519781568a97a5"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/data/seat_sections_v2.json",
+        "sha256": "e41d31fba2adfc5f82e0661d39d17eb44b43fa9afdcb0faf29424a50ee90b0a4"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/check_geometry_math.py",
+        "sha256": "c97e6854fd003f855f68f2105c4f9b8f1a34a7604a532ac376e95ae1b9b1a006"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/workfiles/main_seat_correction1.blend",
+        "sha256": "fded2c7295acfe6b67723269365182b27255028e0e3f0d3a0785e71d24c3d2f6"
+      }
+    ],
+    "commands_sha256": [
+      "8fc298016da2199539727d3a81c43684a1142bdef2bf44dbcd8b1f73d1c9673c"
+    ]
+  },
+  "argv": [
+    "/Applications/Blender.app/Contents/MacOS/Blender",
+    "-b",
+    "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/workfiles/main_seat_correction1.blend",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "outputs/art/assets/mantis_lux/2026-10-08_0201_main_seat_repair_v24/scripts/render_correction1.py"
+  ]
+}

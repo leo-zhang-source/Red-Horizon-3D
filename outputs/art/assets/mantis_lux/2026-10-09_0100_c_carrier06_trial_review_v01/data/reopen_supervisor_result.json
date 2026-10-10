@@ -1,0 +1,13 @@
+{
+  "task_id": "P38_C_REOPEN_CARRIER06",
+  "worker_exit_code": 0,
+  "stop_reason": null,
+  "seconds": 2.769734209,
+  "sampled_peak_group_rss_bytes": 385630208,
+  "rss_samples": 10,
+  "rss_limit_bytes": 3221225472,
+  "measurement_limit": "sampled process-group RSS; unobserved peaks cannot be certified",
+  "inner_log": "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/logs/06_reopen_worker.log",
+  "candidate_attempt": null,
+  "success": true
+}

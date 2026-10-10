@@ -1,0 +1,31 @@
+{
+  "task": "P20_SHIELD_REPRESENTATION_PROPOSAL",
+  "role": "B_SURFACE",
+  "status": "proposal_only_pending_P_C_A",
+  "project_stage_ref": "P20 TASK_CONTRACT and A_DIRECTION_RECEIVED; technical amendment not active",
+  "method_stage": "static source lineage and specification proposal",
+  "numeric_execution_count_this_task": 0,
+  "numeric_execution_budget": 0,
+  "model_execution_count_this_task": 0,
+  "model_budget": 0,
+  "candidate_path": null,
+  "last_fixed_numeric_result": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1755_shield_full_domain_numeric_v37/data/final_handoff.json",
+    "sha256": "13a948c1c1084a119514032e8055b0ab934d604668bc3ed27acd929fd9261514",
+    "status": "failed; C1822 independently confirmed; unchanged"
+  },
+  "spec": "reports/SPEC.md",
+  "plan": "reports/PLAN.md",
+  "manifest": "data/source_manifest.json",
+  "reference_list": "data/inputs.json",
+  "proposals": ["reports/METHOD_PROPOSAL.md", "reports/RULE_CHANGE_PROPOSAL.md", "reports/VALIDATION_PLAN.md"],
+  "static_evidence": "reports/SOURCE_LINEAGE.md and data/lineage_saved_extract.json",
+  "source_lineage_limit": "saved chain confirmed; unique historical operation causing the exact microgap not measured",
+  "program_checks": "static metadata equality, syntax, input and packet hashes only",
+  "geometry_checks": "none performed in B39; cite frozen B37/C1822 evidence only",
+  "visual_review": "no new image or model; no new visual acceptance claimed",
+  "C_proposal_review": "pending",
+  "A_rule_amendment": "pending",
+  "user_acceptance": "not claimed; no repeated design approval requested",
+  "next": "P reviews fixed proposal, C independently critiques, A decides technical amendment; do not implement before a separate authorized task"
+}

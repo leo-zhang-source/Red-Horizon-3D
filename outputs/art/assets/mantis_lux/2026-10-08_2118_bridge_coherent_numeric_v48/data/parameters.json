@@ -1,0 +1,67 @@
+{
+  "task": "P29_BRIDGE_COHERENT_NUMERIC",
+  "model_budget": 0,
+  "numeric_budget": 1,
+  "limits": {
+    "proof_triangles": 100000,
+    "events": 200000,
+    "mapping_records": 200000,
+    "edge_segments": 200000,
+    "finite_triangles": 20000,
+    "finite_vertices": 15000,
+    "fraction_bits": 2048,
+    "pair_limit": 2000000,
+    "bernstein_levels": 8,
+    "file_bytes": 268435456,
+    "total_bytes": 2147483648,
+    "worker_seconds": 1680,
+    "supervisor_seconds": 1740,
+    "early_rss_bytes": 6442450944,
+    "overall_seconds": 1800,
+    "overall_rss_bytes": 8589934592,
+    "rss_poll_seconds": 0.1
+  },
+  "exact_errors": {
+    "geom_m": [
+      "1",
+      "50000"
+    ],
+    "storage_m": [
+      "1",
+      "12500"
+    ],
+    "total_m": [
+      "1",
+      "10000"
+    ],
+    "bearing_m": [
+      "1",
+      "50"
+    ]
+  },
+  "expected_M_version": "P29-M-1",
+  "expected_M_spec_sha256": "e9f5f85ff3b21292bd7303775c4cac4e324999bec28060287cd991afd1ad4439",
+  "topology_source_refs": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0259_shield_local_bridge_proposal_v27/data/bridge_proposal_v3.json",
+      "sha256": "648bb96e358963ee8113b612f837513612391e9015e4f7c36686d352980a5c28",
+      "bytes": 5169775
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_0259_shield_local_bridge_proposal_v27/data/updated_proposal_final_v3.json",
+      "sha256": "397d55f18100b73485ac53359d2726e4d9d92be1063cfe05bbeecaa6388fa708",
+      "bytes": 225552
+    }
+  ],
+  "actual_Blender_pipeline": "not_executed; stored/evaluated/reopened unverified",
+  "construction": "coherent_bridge_region_retriangulation_v1",
+  "bridge_reference_policy": "B46_full_L_common_G_old_S_unchanged",
+  "no_alternate_method": true,
+  "fixed_ray": [
+    1,
+    17,
+    101
+  ],
+  "expected_bridge_surface_count": 1840,
+  "certificate_subdivision_used": 0
+}

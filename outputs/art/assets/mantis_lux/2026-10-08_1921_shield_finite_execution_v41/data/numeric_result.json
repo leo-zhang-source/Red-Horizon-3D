@@ -1,0 +1,167 @@
+{
+  "status": "first_failure_stopped",
+  "first_failure": {
+    "category": "DESIGN_CONFLICT",
+    "code": "bridge_target_uncovered",
+    "phase": "B26.inner.1.source_qualification",
+    "witness": {
+      "cell": "B26.inner.1.atlas.000210",
+      "domain": [
+        [
+          [
+            "1442170287781636504782912292150485386646019",
+            "3174034646104891490043076497935926558720"
+          ],
+          [
+            "-1304547353687359049933536264671358662785059",
+            "3174034646104891490043076497935926558720"
+          ]
+        ],
+        [
+          [
+            "240361710605386042598306323692245123875721",
+            "529005765492547979720121185932691898368"
+          ],
+          [
+            "-54356138826772995553453356860711299718793",
+            "132251441373136994930030296483172974592"
+          ]
+        ],
+        [
+          [
+            "720656287791908607842160875765818509116483",
+            "1587017296477616062800236448520846966784"
+          ],
+          [
+            "-652819718261794911026599916905741554309977",
+            "1587017296477616062800236448520846966784"
+          ]
+        ],
+        [
+          [
+            "960875066479183578223968810816627120523559",
+            "2116023097403223824881259128569611681792"
+          ],
+          [
+            "-1740852611182245871541635352772211765748167",
+            "4232046194806447649762518257139223363584"
+          ]
+        ]
+      ]
+    }
+  },
+  "task": "P22_SHIELD_FINITE_EXECUTION",
+  "numeric_executions": 1,
+  "model_executions": 0,
+  "completed": [
+    "fixed_inventory_and_derived_references",
+    "B26.root.1.source_qualification"
+  ],
+  "unperformed": [
+    "B26.inner.1.source_qualification",
+    "B26.inner.2.source_qualification",
+    "B26.inner.3.source_qualification",
+    "finite_storage",
+    "full_point_mappings_and_error",
+    "internal_attachment_mappings_and_error",
+    "bidirectional_partitions_and_attachment_domains",
+    "all_declared_and_bridge_reference_coverage",
+    "shared_and_protected_edge_correspondence",
+    "topology",
+    "all_3D_pair_checks",
+    "component_containment",
+    "complete_post_storage_source_and_whole_sole_bearing",
+    "whole_foot_minimum_3D_distance"
+  ],
+  "elapsed_seconds": 757.650108208,
+  "counters": {
+    "proof_triangles": 34964,
+    "events": 34952,
+    "pair_leaves_highest": 55790,
+    "pair_leaves_boundary": 1963910
+  },
+  "blocks": {
+    "original_sources": {
+      "path": "data/evidence/original_sources.jsonl",
+      "bytes": 4269830,
+      "records": 3863,
+      "sha256": "f7f2a02819e976c5eec679857322e195c7ea18e522277804a7fc35f15f901d9f"
+    },
+    "source_sheet_connectivity": {
+      "path": "data/evidence/source_sheet_connectivity.jsonl",
+      "bytes": 298543,
+      "records": 1,
+      "sha256": "cf18b1ec8c066a67db02d8e8386554ea252066bcc000bf722bdb1ccefac423d9"
+    },
+    "declared_sources": {
+      "path": "data/evidence/declared_sources.jsonl",
+      "bytes": 51261,
+      "records": 87,
+      "sha256": "76635276154bd5ff67e0fffde853d05acc8e8d78ffd54398f5b149a2c4afb55b"
+    },
+    "references": {
+      "path": "data/evidence/references.jsonl",
+      "bytes": 3026099,
+      "records": 4266,
+      "sha256": "bc3b3cd760a0673e8ac0ab92977012a8a8614cbbf955acdae2a7ea72d2edb3c5"
+    },
+    "bridge_plane_audit": {
+      "path": "data/evidence/bridge_plane_audit.jsonl",
+      "bytes": 1972557,
+      "records": 1840,
+      "sha256": "bed73b5d562195a126db30bbe939f5a2251a4e0a917bacc3ca57af6153106a43"
+    },
+    "expected_M": {
+      "path": "data/evidence/expected_M.jsonl",
+      "bytes": 10825,
+      "records": 1,
+      "sha256": "41abd73cad562810442f3a4836a0266e3f0dd79cf81bb5b956da9792e5427f97"
+    },
+    "arrangement_steps": {
+      "path": "data/evidence/arrangement_steps.jsonl",
+      "bytes": 76529115,
+      "records": 34783,
+      "sha256": "1dbf843210e75315dae05c3ea24dee7907c88b98dc17b6cc1c7c2d3b346ff0e8"
+    },
+    "source_relations": {
+      "path": "data/evidence/source_relations.jsonl",
+      "bytes": 6429591,
+      "records": 1736,
+      "sha256": "98f3434c6b4f80392dfbdf03813730a76667820cd546189d1369f621bd56686a"
+    },
+    "atlas_cells": {
+      "path": "data/evidence/atlas_cells.jsonl",
+      "bytes": 1606422,
+      "records": 1723,
+      "sha256": "360f89d82c5b3aaadf56aa0df7096878485d2ee030715433e004a280cccc2ffb"
+    },
+    "boundary_highest": {
+      "path": "data/evidence/boundary_highest.jsonl",
+      "bytes": 9397025,
+      "records": 6523,
+      "sha256": "6e4f8a0a34af3b36ce8a6fe42885701f594e0f385be287a4fbb9a14f5881854c"
+    },
+    "highest_splits": {
+      "path": "data/evidence/highest_splits.jsonl",
+      "bytes": 324879,
+      "records": 169,
+      "sha256": "a8fbc2ab9a5584908b1c5ce98732af5f7dc109eb8ba3c98aa37c3441fcf8dd6f"
+    },
+    "atlas_domain_partition": {
+      "path": "data/evidence/atlas_domain_partition.jsonl",
+      "bytes": 83704,
+      "records": 1,
+      "sha256": "543ece4f24598febe79013eb07bdef19135ed5f7acc2156ab2ba35c78dcf8d72"
+    }
+  },
+  "inputs_manifest_sha256": "3e79242f8549d6cc90e830ca52ca76ff26700843709d8005719e5471792aec3f",
+  "expected_M_spec_sha256": "239baed032ffcec4a77a76e7d592a120b796cbc44e8050d047eda50faed05033",
+  "schema_sha256": "f26d1c823a2e16fcca3df9d6c0cf9570326761ca1fd8960ff7534bd7ed8f53f2",
+  "Eeval": null,
+  "actual_total": "unverified",
+  "actual_evaluated": "unverified",
+  "reopened": "unverified",
+  "visual": "unverified",
+  "C_review": "pending",
+  "automatic_retry": false
+}

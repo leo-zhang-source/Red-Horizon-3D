@@ -1,0 +1,13 @@
+# P to A — bounded moving-frame design decision, not a model pass
+
+B34 fixed handoff01debf45c09374397ffac578dd502134dc5cf52fab4a5a0cf20927b55e625b4c and C1806 report47d292650012978a9367d70439bcb7a91bde70e3f438b506815fc7a77d03a2bd bind this decision. P read both reports and opened final three diagrams; A preliminary diagram feedback is preserved separately. Data hashes in C_B34_review_received.json.
+
+Please decide whether this one exact upper rotating frame may project beyond the real stern source boundary by at most3.632923505m at yaw±25, Z84.5..87.5, with Ymin-828.632923505 against source Y=-825 and neutral frame/whole fixed-seat/foundation source coverage. This is the moving frame, not an ungrounded fixed seat; do not grant any blanket exception to source/spine/entry/mount/height protections.
+
+C independently reproduced body common shift(0,-8,0), height182.5, plinth thickness21.123793<22.142, 47 full source cells, source+.008 clearance, entire fixed support footprint coverage, 59.61504% front ring contact/40.38496% actual aft cantilever, 13yaw copper/titanium true contact3094.696206–3094.712093m² and exact moving-frame overhang. Rear air gap remains visible, no stress certification. Fixed stack23.623793 is separately disclosed and lower than same-basis B24; not confused with the22.142plinth-only bound.
+
+Full1857external mesh/96573triangle source includes entry,1913non-targets and22restore references. C independently checked full frame-source envelope, >=3.598692m where source exists. C verified motion-envelope formula/error bounds and810interval records but did not re-evaluate all58809SAT witnesses. Entire internal joint surfaces/volumetric containment across pitch remain unchecked, and frozen hull is open. Thus P will not label full motion/internal assembly as independently passed.
+
+If A allows the bounded design scope, P may prepare a separate correction2 candidate contract using the existing P02used1/remains2 history, with full internal connection and actual float32 re-open/source/continuous sweep/entry/protection/self-intersection verification and C review before any checkpoint promotion. These are explicit future required checks, not a waiver or automatic model pass. P will return technical coverage concerns to B/C as needed; no new design-body deformation, narrowed original motion or source edits. If A rejects the scope, B receives one clearly bounded revised proposal task; no hidden parameter search or global impossibility claim.
+
+Current state: no new model permission has been issued by P; model attempt this numerical task0. Whole weapons/core/assembly/current/Godot remain unreleased.

@@ -1,0 +1,50 @@
+{
+  "task_id": "B15_WEAPONS_RENDER_R3",
+  "task": {
+    "operation": "render",
+    "role": "B",
+    "thread_id": "01a11a48-c1a8-7c22-a651-aa3e545ca499",
+    "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+    "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+    "writes_model": false,
+    "task_evidence": {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2351_weapons_module_v15/reports/SPEC.md",
+      "sha256": "2ad6ab3243f58c28753901a3347ee9e2ba0e5d2dbe5039d101733028f5bd51c9"
+    },
+    "planning_assignment_id": "P01_B_WEAPONS_DIAG",
+    "planning_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/data/plan_release.json",
+      "sha256": "2c03f716255f221db9eb3017105012beaeb1287c03e0f9c3f1e7c504f72e38ab"
+    },
+    "inputs": [
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+        "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+        "sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+        "status": "candidate_not_accepted"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2351_weapons_module_v15/data/inputs.json",
+        "sha256": "4dd6687c4a3d7547b9489cc53ab8bbae75f3c7a3007de818d042e763b17f55f3"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2351_weapons_module_v15/scripts/render_diagnosis.py",
+        "sha256": "2a74db6d5419d9f0a9e31ce11243db319e644d643ea784496ed1ffe1ecc6f6d9"
+      }
+    ],
+    "commands_sha256": [
+      "8ff7661e4585c4bcc23f4558cc18cb70acff6ee8a3021a0afc113ad8a71327e8"
+    ]
+  },
+  "argv": [
+    "/Applications/Blender.app/Contents/MacOS/Blender",
+    "-b",
+    "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+    "--python",
+    "outputs/art/assets/mantis_lux/2026-10-07_2351_weapons_module_v15/scripts/render_diagnosis.py"
+  ],
+  "read_only_note": "Temporary diagnostic cameras/render settings, original geometry/material/light/world, fixed neutral pose, no blend save. Requires P render operation release and heavy slot."
+}

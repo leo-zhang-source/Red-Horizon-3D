@@ -1,0 +1,186 @@
+{
+  "scope": "targeted public-source research, not systematic exhaustive review",
+  "access_date": "2026-10-09",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Skyrim’s Modular Approach to Level Design",
+      "author_or_publisher": "Joel Burgess; co-presented with Nathan Purkeypile",
+      "url": "https://www.gamedeveloper.com/design/skyrim-s-modular-approach-to-level-design",
+      "publication_date_or_year": "2013-05-01",
+      "access_mode": "direct_relevant_body",
+      "source_type": "First-person historical production case",
+      "supports": "Concept, Proof, Graybox, Build-Out, Polish; interface rules and practical early iteration",
+      "limitations": "Self-reported historical case; not a controlled efficiency study",
+      "access_date": "2026-10-09"
+    },
+    {
+      "id": "S02",
+      "title": "Fallout 4’s Modular Level Design",
+      "author_or_publisher": "GDC; Joel Burgess and Nathan Purkeypile, Bethesda Game Studios",
+      "url": "https://gdcvault.com/play/1023202/-Fallout-4-s-Modula",
+      "publication_date_or_year": "2016",
+      "access_mode": "search_returned_official_overview",
+      "source_type": "Conference organizer abstract",
+      "supports": "Modular kits and iterative level design in Fallout 4",
+      "limitations": "Overview only; video not watched and slide PDF fetch failed",
+      "access_date": "2026-10-09"
+    },
+    {
+      "id": "S03",
+      "title": "Asset Pipeline",
+      "author_or_publisher": "Blender Studio",
+      "url": "https://studio.blender.org/tools/addons/asset_pipeline",
+      "publication_date_or_year": null,
+      "access_mode": "search_index_relevant_body_direct_open_402",
+      "source_type": "Official tool documentation",
+      "supports": "Task-layer data ownership and Active/Staged/Sandbox publishes",
+      "limitations": "Direct page inaccessible; use only text actually returned by search; current local compatibility untested",
+      "access_date": "2026-10-09"
+    },
+    {
+      "id": "S04",
+      "title": "Design Principles",
+      "author_or_publisher": "Blender Studio",
+      "url": "https://studio.blender.org/tools/overview/design-principles",
+      "publication_date_or_year": null,
+      "access_mode": "search_index_relevant_body_direct_open_402",
+      "source_type": "Official studio workflow documentation",
+      "supports": "Editorial/previz reference point; centralized review and version control",
+      "limitations": "Not read as direct complete page; studio-specific choices not universal standards",
+      "access_date": "2026-10-09"
+    },
+    {
+      "id": "S05",
+      "title": "Modeling",
+      "author_or_publisher": "Walt Disney Animation Studios",
+      "url": "https://www.disneyanimation.com/process/modeling/",
+      "publication_date_or_year": null,
+      "access_mode": "direct_body",
+      "source_type": "Official production overview",
+      "supports": "Concept-to-model and artistic/technical collaboration",
+      "limitations": "Overview not complete internal SOP",
+      "access_date": "2026-10-09"
+    },
+    {
+      "id": "S06",
+      "title": "Layout & Final Layout",
+      "author_or_publisher": "Walt Disney Animation Studios",
+      "url": "https://www.disneyanimation.com/process/layout/",
+      "publication_date_or_year": null,
+      "access_mode": "direct_body",
+      "source_type": "Official production overview",
+      "supports": "Early rough scenes and iterations; later final layout",
+      "limitations": "Film-specific; does not authorize changes to protected game lighting",
+      "access_date": "2026-10-09"
+    },
+    {
+      "id": "S07",
+      "title": "Look Development",
+      "author_or_publisher": "Walt Disney Animation Studios",
+      "url": "https://www.disneyanimation.com/process/look-development/",
+      "publication_date_or_year": null,
+      "access_mode": "direct_body",
+      "source_type": "Official production overview",
+      "supports": "Begin from defined shapes and references before all detail is complete",
+      "limitations": "Not a prescription for game-mesh tolerances or project timings",
+      "access_date": "2026-10-09"
+    },
+    {
+      "id": "S08",
+      "title": "Production Management",
+      "author_or_publisher": "Walt Disney Animation Studios",
+      "url": "https://www.disneyanimation.com/process/production-management/",
+      "publication_date_or_year": null,
+      "access_mode": "direct_body",
+      "source_type": "Official role overview",
+      "supports": "Schedule, milestones, priority balancing and cross-department communication",
+      "limitations": "No measured performance claim",
+      "access_date": "2026-10-09"
+    },
+    {
+      "id": "S09",
+      "title": "VFX Pipeline TD",
+      "author_or_publisher": "DNEG employer listing on Jobvite",
+      "url": "https://jobs.jobvite.com/double-negative-visual-effects/job/oc1Yyfwt",
+      "publication_date_or_year": null,
+      "access_mode": "direct_body",
+      "source_type": "Employer job description",
+      "supports": "Artist support, tools, workflow improvement and collaboration",
+      "limitations": "Expected job duties rather than observed process performance; no direct match to D authority",
+      "access_date": "2026-10-09"
+    },
+    {
+      "id": "S10",
+      "title": "Data Validation",
+      "author_or_publisher": "Epic Games",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/data-validation-in-unreal-engine",
+      "publication_date_or_year": null,
+      "access_mode": "direct_body",
+      "source_type": "Official engine documentation",
+      "supports": "Naming and resource budgets; asset/dependency/project validation scopes",
+      "limitations": "Page presented as UE 5.8; use conceptual comparison only, not local Godot implementation",
+      "access_date": "2026-10-09"
+    },
+    {
+      "id": "S11",
+      "title": "The review workflow",
+      "author_or_publisher": "Autodesk",
+      "url": "https://help.autodesk.com/cloudhelp/ENU/SG-Supervisor-Artist/files/sa-review-approval/SG_Supervisor_Artist_sa_review_approval_sa_review_workflow_html.html",
+      "publication_date_or_year": null,
+      "access_mode": "direct_body",
+      "source_type": "Official demonstration transcript",
+      "supports": "Version-based media review, annotation and feedback",
+      "limitations": "Vendor workflow example, not evidence all studios use it or proof of ROI",
+      "access_date": "2026-10-09"
+    },
+    {
+      "id": "S12",
+      "title": "Modeling Tools at Disney Animation",
+      "author_or_publisher": "Dmitriy Pinskiy; Jose L. Gomez Diaz",
+      "url": "https://media.disneyanimation.com/uploads/production/publication_asset/101/asset/digiPro2014_modeling_tools_at_disney.pdf",
+      "publication_date_or_year": "2014",
+      "access_mode": "direct_single_page_pdf_text",
+      "source_type": "Author-signed technical publication on studio domain",
+      "supports": "Proprietary tools designed for intuitive integration and efficiency",
+      "limitations": "Historical technical short paper; not current complete pipeline",
+      "access_date": "2026-10-09"
+    },
+    {
+      "id": "S13",
+      "title": "The Kanban Guide",
+      "author_or_publisher": "Guide authors and contributors listed on site",
+      "url": "https://kanbanguides.org/the-kanban-guide",
+      "publication_date_or_year": "2025-05-01",
+      "access_mode": "direct_body",
+      "source_type": "Methodology source",
+      "supports": "Defined workflow, WIP, throughput, work item age and cycle time",
+      "limitations": "Knowledge-work guide, not an AI modeling experiment",
+      "access_date": "2026-10-09"
+    },
+    {
+      "id": "S14",
+      "title": "Continuous Improvement",
+      "author_or_publisher": "American Society for Quality",
+      "url": "https://asq.org/quality-resources/continuous-improvement",
+      "publication_date_or_year": null,
+      "access_mode": "direct_body",
+      "source_type": "Professional quality organization",
+      "supports": "PDCA: small-scale change, analyze results, expand successful changes",
+      "limitations": "General improvement method; no project-specific gain guarantee",
+      "access_date": "2026-10-09"
+    }
+  ],
+  "not_claimed": [
+    "No controlled comparison with this project",
+    "No industry standard five-chat architecture",
+    "No universal two-round stopping threshold",
+    "No automatic proof of D effectiveness"
+  ],
+  "access_issues": [
+    "Some Blender Studio direct requests returned402; no bypass used",
+    "GDC2016 slide PDF not fetched; no full talk viewed",
+    "GDC2024 abstract found but not relied on in final report"
+  ],
+  "copyright_handling": "Original Chinese synthesis and brief paraphrases; no full articles or screenshots copied"
+}

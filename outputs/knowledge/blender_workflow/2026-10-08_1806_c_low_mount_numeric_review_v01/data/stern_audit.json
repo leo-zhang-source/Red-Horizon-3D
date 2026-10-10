@@ -1,0 +1,105 @@
+{
+  "checks": {
+    "64_vertex_complete_trig_interval": true,
+    "actual_source_rectangle_covered": true,
+    "no_real_source_below_minus825": true,
+    "3_632923505m_upper_frame_overhang": true,
+    "critical_cases_source_boundary": true
+  },
+  "passed": true,
+  "minimum_y": {
+    "Y": -828.6329235045129,
+    "X": -31.45204881220664,
+    "vertex": 40,
+    "yaw_deg": 25.0
+  },
+  "maximum_y": {
+    "Y": -749.3670764954871,
+    "X": 31.452048812206634,
+    "vertex": 8,
+    "yaw_deg": 25.0
+  },
+  "max_abs_x_m": 59.52753301931627,
+  "actual_source_rectangle": {
+    "area_m2": 9681.014208577646,
+    "missing_m2": 0.0,
+    "below_minus825_overlap_m2": 0.0
+  },
+  "critical": [
+    {
+      "reported": {
+        "yaw": 25,
+        "ellipse_vertex": 40,
+        "xy": [
+          -31.45204881220664,
+          -828.6329235045129
+        ],
+        "actual_source_boundary": [
+          -31.45204881220664,
+          -825,
+          46.292030334472656
+        ],
+        "source_triangle": [
+          "hull.upper",
+          1580
+        ],
+        "frame_vertical_edge_z": [
+          84.5,
+          87.5
+        ],
+        "horizontal_XY_overhang_m": 3.63292350451286,
+        "frame_lower_above_boundary_z": 38.207969665527344
+      },
+      "source_heights_at_boundary": [
+        [
+          46.292030334472656,
+          "hull.upper",
+          1580
+        ],
+        [
+          35.79203216264755,
+          "hull.upper",
+          1583
+        ]
+      ]
+    },
+    {
+      "reported": {
+        "yaw": -25,
+        "ellipse_vertex": 56,
+        "xy": [
+          31.452048812206623,
+          -828.6329235045129
+        ],
+        "actual_source_boundary": [
+          31.452048812206623,
+          -825,
+          46.292030334472656
+        ],
+        "source_triangle": [
+          "hull.upper",
+          1566
+        ],
+        "frame_vertical_edge_z": [
+          84.5,
+          87.5
+        ],
+        "horizontal_XY_overhang_m": 3.63292350451286,
+        "frame_lower_above_boundary_z": 38.207969665527344
+      },
+      "source_heights_at_boundary": [
+        [
+          46.292030334472656,
+          "hull.upper",
+          1566
+        ],
+        [
+          35.792030334472656,
+          "hull.upper",
+          1572
+        ]
+      ]
+    }
+  ],
+  "scope": "Analytic actual 64-vertex polygon extrema and B31 frozen source-triangle XY union; upper frame projection only, not an automatic A design waiver or whole-model feasibility proof."
+}

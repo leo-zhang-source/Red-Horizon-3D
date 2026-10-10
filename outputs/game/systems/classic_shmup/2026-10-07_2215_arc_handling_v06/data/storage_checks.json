@@ -1,0 +1,42 @@
+[
+  {
+    "label": "normal score writes isolated record",
+    "pass": true
+  },
+  {
+    "label": "stored normal score roundtrips",
+    "pass": true
+  },
+  {
+    "label": "diagnostic cannot overwrite record",
+    "pass": true
+  },
+  {
+    "label": "best remains unchanged after practice",
+    "pass": true
+  },
+  {
+    "label": "record writes can be disabled",
+    "pass": true
+  },
+  {
+    "label": "authored volume saving uses independent path",
+    "pass": true
+  },
+  {
+    "label": "volume affects local Music only",
+    "pass": true
+  },
+  {
+    "label": "pause excludes frame samples",
+    "pass": true
+  },
+  {
+    "label": "headless performance remains labelled diagnostic",
+    "pass": true
+  },
+  {
+    "label": "closing active scene records aborted result",
+    "pass": true
+  }
+]

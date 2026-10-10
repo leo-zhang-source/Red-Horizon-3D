@@ -1,0 +1,67 @@
+{
+  "candidate_sha256": "ddfff263629ee9fe39ca54d20e36f2cba6ef2679ed7bd4404ea68233d5ba3df4",
+  "views": {
+    "local_top": {
+      "seconds": 9.071679457993014,
+      "location": [
+        25,
+        87,
+        350
+      ],
+      "target": [
+        25,
+        87,
+        238
+      ],
+      "scale": 55,
+      "disclosure": "Original materials/lights/world, no object hidden; neighboring geometry may occlude the thin carrier"
+    },
+    "local_low_oblique": {
+      "seconds": 10.737413166003535,
+      "location": [
+        70,
+        220,
+        237
+      ],
+      "target": [
+        25,
+        87,
+        238.4
+      ],
+      "scale": 55,
+      "disclosure": "Original materials/lights/world, no object hidden; neighboring geometry may occlude the thin carrier"
+    },
+    "side_back_interface": {
+      "seconds": 12.76787866698578,
+      "location": [
+        115,
+        87,
+        242
+      ],
+      "target": [
+        25,
+        87,
+        238
+      ],
+      "scale": 52,
+      "disclosure": "Original materials/lights/world, no object hidden; neighboring geometry may occlude the thin carrier"
+    },
+    "full_core_context": {
+      "seconds": 7.2933830420079175,
+      "location": [
+        280,
+        570,
+        375
+      ],
+      "target": [
+        0,
+        -30,
+        247
+      ],
+      "scale": 530,
+      "disclosure": "Original materials/lights/world, no object hidden; neighboring geometry may occlude the thin carrier"
+    }
+  },
+  "settings": "CyclesCPU24samples1200x900;temporary cameras only, no save",
+  "peak_rss_bytes_macos": 2105475072
+}

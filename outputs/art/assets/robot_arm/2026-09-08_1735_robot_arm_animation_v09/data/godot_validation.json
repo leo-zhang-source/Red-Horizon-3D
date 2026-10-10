@@ -1,0 +1,266 @@
+{
+	"Red_Horizon_ARES07_Aircraft_v09.glb": {
+		"animations": [
+			"RESET",
+			"Robot_Deploy_OneShot",
+			"Robot_Maintenance_Full_OneShot",
+			"Robot_Retract_OneShot",
+			"Robot_Work_Loop"
+		],
+		"attachment_position_error_m": 0.0,
+		"bone_count": 32,
+		"bones": [
+			"Root",
+			"BaseYaw",
+			"BasePitch",
+			"Shoulder",
+			"Elbow",
+			"Wrist",
+			"ToolRoll",
+			"Jaw_L",
+			"Jaw_R",
+			"SOCKET_FX_EngineContact",
+			"HOSE_0_0",
+			"HOSE_0_1",
+			"HOSE_0_2",
+			"HOSE_0_3",
+			"HOSE_0_4",
+			"HOSE_0_5",
+			"HOSE_1_0",
+			"HOSE_1_1",
+			"HOSE_1_2",
+			"HOSE_1_3",
+			"HOSE_1_4",
+			"HOSE_1_5",
+			"HOSE_2_0",
+			"HOSE_2_1",
+			"HOSE_2_2",
+			"HOSE_2_3",
+			"HOSE_2_4",
+			"HOSE_2_5",
+			"HYD_Elbow_Barrel",
+			"HYD_Elbow_Rod",
+			"HYD_Shoulder_Barrel",
+			"HYD_Shoulder_Rod"
+		],
+		"clips": {
+			"Robot_Deploy_OneShot": {
+				"duration_seconds": 3.0,
+				"max_blender_position_error_m": 0.00000161703349021991,
+				"tracks": 96
+			},
+			"Robot_Maintenance_Full_OneShot": {
+				"duration_seconds": 12.0,
+				"max_blender_position_error_m": 0.00000161703349021991,
+				"tracks": 96
+			},
+			"Robot_Retract_OneShot": {
+				"duration_seconds": 3.0,
+				"max_blender_position_error_m": 0.00000209211452784075,
+				"tracks": 96
+			},
+			"Robot_Work_Loop": {
+				"duration_seconds": 4.0,
+				"max_blender_position_error_m": 0.00000183132783604378,
+				"tracks": 96
+			}
+		},
+		"sequence_reset": {
+			"position_m": 0.00000213248063118954,
+			"rotation_degrees": 0.000130180184127335
+		},
+		"stop_reset": {
+			"position_m": 0.0,
+			"rotation_degrees": 0.0
+		},
+		"ten_loop_seams": [
+			{
+				"position_m": 0.0,
+				"rotation_degrees": 0.000011244335775567
+			},
+			{
+				"position_m": 0.0,
+				"rotation_degrees": 0.000011244335775567
+			},
+			{
+				"position_m": 0.0,
+				"rotation_degrees": 0.000011244335775567
+			},
+			{
+				"position_m": 0.0,
+				"rotation_degrees": 0.000011244335775567
+			},
+			{
+				"position_m": 0.0,
+				"rotation_degrees": 0.000011244335775567
+			},
+			{
+				"position_m": 0.0,
+				"rotation_degrees": 0.000011244335775567
+			},
+			{
+				"position_m": 0.0,
+				"rotation_degrees": 0.000011244335775567
+			},
+			{
+				"position_m": 0.0,
+				"rotation_degrees": 0.000011244335775567
+			},
+			{
+				"position_m": 0.0,
+				"rotation_degrees": 0.000011244335775567
+			},
+			{
+				"position_m": 0.0,
+				"rotation_degrees": 0.000011244335775567
+			}
+		],
+		"three_full_resets": [
+			{
+				"position_m": 0.00000213248063118954,
+				"rotation_degrees": 0.000130180184127335
+			},
+			{
+				"position_m": 0.00000213248063118954,
+				"rotation_degrees": 0.000130180184127335
+			},
+			{
+				"position_m": 0.00000213248063118954,
+				"rotation_degrees": 0.000130180184127335
+			}
+		]
+	},
+	"RobotArm_ARES_Service_v09.glb": {
+		"animations": [
+			"RESET",
+			"Robot_Deploy_OneShot",
+			"Robot_Maintenance_Full_OneShot",
+			"Robot_Retract_OneShot",
+			"Robot_Work_Loop"
+		],
+		"attachment_position_error_m": 0.0,
+		"bone_count": 32,
+		"bones": [
+			"Root",
+			"BaseYaw",
+			"BasePitch",
+			"Shoulder",
+			"Elbow",
+			"Wrist",
+			"ToolRoll",
+			"Jaw_L",
+			"Jaw_R",
+			"SOCKET_FX_EngineContact",
+			"HOSE_0_0",
+			"HOSE_0_1",
+			"HOSE_0_2",
+			"HOSE_0_3",
+			"HOSE_0_4",
+			"HOSE_0_5",
+			"HOSE_1_0",
+			"HOSE_1_1",
+			"HOSE_1_2",
+			"HOSE_1_3",
+			"HOSE_1_4",
+			"HOSE_1_5",
+			"HOSE_2_0",
+			"HOSE_2_1",
+			"HOSE_2_2",
+			"HOSE_2_3",
+			"HOSE_2_4",
+			"HOSE_2_5",
+			"HYD_Elbow_Barrel",
+			"HYD_Elbow_Rod",
+			"HYD_Shoulder_Barrel",
+			"HYD_Shoulder_Rod"
+		],
+		"clips": {
+			"Robot_Deploy_OneShot": {
+				"duration_seconds": 3.0,
+				"max_blender_position_error_m": 0.00000161703349021991,
+				"tracks": 96
+			},
+			"Robot_Maintenance_Full_OneShot": {
+				"duration_seconds": 12.0,
+				"max_blender_position_error_m": 0.00000161703349021991,
+				"tracks": 96
+			},
+			"Robot_Retract_OneShot": {
+				"duration_seconds": 3.0,
+				"max_blender_position_error_m": 0.00000209211452784075,
+				"tracks": 96
+			},
+			"Robot_Work_Loop": {
+				"duration_seconds": 4.0,
+				"max_blender_position_error_m": 0.00000183132783604378,
+				"tracks": 96
+			}
+		},
+		"sequence_reset": {
+			"position_m": 0.00000213248063118954,
+			"rotation_degrees": 0.000130180184127335
+		},
+		"stop_reset": {
+			"position_m": 0.0,
+			"rotation_degrees": 0.0
+		},
+		"ten_loop_seams": [
+			{
+				"position_m": 0.0,
+				"rotation_degrees": 0.000011244335775567
+			},
+			{
+				"position_m": 0.0,
+				"rotation_degrees": 0.000011244335775567
+			},
+			{
+				"position_m": 0.0,
+				"rotation_degrees": 0.000011244335775567
+			},
+			{
+				"position_m": 0.0,
+				"rotation_degrees": 0.000011244335775567
+			},
+			{
+				"position_m": 0.0,
+				"rotation_degrees": 0.000011244335775567
+			},
+			{
+				"position_m": 0.0,
+				"rotation_degrees": 0.000011244335775567
+			},
+			{
+				"position_m": 0.0,
+				"rotation_degrees": 0.000011244335775567
+			},
+			{
+				"position_m": 0.0,
+				"rotation_degrees": 0.000011244335775567
+			},
+			{
+				"position_m": 0.0,
+				"rotation_degrees": 0.000011244335775567
+			},
+			{
+				"position_m": 0.0,
+				"rotation_degrees": 0.000011244335775567
+			}
+		],
+		"three_full_resets": [
+			{
+				"position_m": 0.00000213248063118954,
+				"rotation_degrees": 0.000130180184127335
+			},
+			{
+				"position_m": 0.00000213248063118954,
+				"rotation_degrees": 0.000130180184127335
+			},
+			{
+				"position_m": 0.00000213248063118954,
+				"rotation_degrees": 0.000130180184127335
+			}
+		]
+	},
+	"failures": [],
+	"status": "PASS"
+}

@@ -1,0 +1,9 @@
+{
+  "run_id": "2026-10-09_0100_c_carrier06_trial_review_v01",
+  "title": "C independent carrier06 bounded-trial review",
+  "status": "complete",
+  "version": "v01",
+  "source_runs": ["2026-10-09_0053_carrier06_bounded_trial_plan_v38", "2026-10-09_0100_carrier06_design_alignment_v28", "2026-10-08_1741_core_checkpoint_sector06_probe_v36"],
+  "primary_outputs": ["reports/INDEPENDENT_REVIEW.md", "data/reopen_checks.json", "data/structure_audit.json", "data/contact_audit.json", "data/state.json"],
+  "tags": ["mantis_lux", "carrier06", "C", "P38", "bounded_trial", "readonly"]
+}

@@ -1,0 +1,5 @@
+# P actually viewed core diagnosis evidence
+
+P read complete B28 DIAGNOSIS and opened actual_low_camera_normals_v2.png, actual_upper_source_maps_v2.png plus original B25 local_low_oblique.png. In the fixed low view the long pointed alternating triangles on the outer purple slope visibly correspond to the actual-data projected triangle region. The diagram explicitly omits occlusion/light and retains original camera cropping; it is correlation, not a controlled causal render. The XY diagram differentiates exact carrier-support faces from outer-foot samples, and shows the outer surface cannot be altered safely on carrier preservation alone. The original upper plateau is much calmer than the outer cap.
+
+P accepts this as a concrete bounded diagnostic submission for C; no repair or full-core visual pass. The existing outer.1 foot contact is passing, and the proposed new cap would break117of1148 historical samples. Complete upper/sidewall topology is missing, so P10 separately dispatches read-only evidence collection. C and A must review the quantified protected-scope change before a model contract.

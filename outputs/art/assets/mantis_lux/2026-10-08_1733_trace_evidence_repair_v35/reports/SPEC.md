@@ -1,0 +1,6 @@
+# B35 P16取证序列化最小修复
+B_SURFACE执行P16_SHIELD_TRACE_EVIDENCE_REPAIR，合同34b5e31784f3772995bc0bf44b279774badfc8a7ce9727ebb9b2f62928265a9d。B33失败原件及其marker只读。仅新增批次路径/marker与证据表示的健壮处理；原数学输入及allout之后整个计算主体逐字一致，仅末尾stdout改成准确说明已计算前序数值节点。
+
+None记录为missing_none、空对象为empty、不支持类型为unsupported，保留line序号/source metadata/可用原几何/限制。仅证据匹配循环不对这些对象调用buffer；不从原lines/network/cells中删除、替换或修复。所有incident边都明确这些条目未作空间来源匹配，不能以邻近或缺失证明唯一祖先。单独汇总unrepresented_line_metadata。完整diff可审计。
+
+P登记后唯一一次原事件trace，按原阈值原停止条件捕获断言，成功写证据即退出。意外失败停止交P，无自动重试。与B33合计诊断最多2次，模型预算0。替代生产算法、本体建模、Blender与渲染均不执行；只许事后2D证据图与一种方法/全域验证计划文本。

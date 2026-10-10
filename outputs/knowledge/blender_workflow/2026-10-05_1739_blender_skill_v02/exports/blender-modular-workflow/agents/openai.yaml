@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender 模块化建模"
+  short_description: "分阶段推进复杂资产与大型场景，结合多视角验收、检查点和中断恢复"
+  default_prompt: "使用 $blender-modular-workflow，按当前项目规格与状态推进 Blender 建模，执行多视角检查并保存可续作检查点。"

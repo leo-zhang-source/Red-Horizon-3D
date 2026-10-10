@@ -1,0 +1,12 @@
+{
+  "task": "C_MAIN_SEAT_CORRECTION1_VISUAL_REVIEW",
+  "status": "visual_failed_technical_unaccepted",
+  "b24_handoff_sha256": "84aacf840bcd1b32a4b45fb395cee0f4ed9ecf8cbae927b7b9e71cfea1c9cf6f",
+  "candidate_sha256": "fded2c7295acfe6b67723269365182b27255028e0e3f0d3a0785e71d24c3d2f6",
+  "model_changed": false,
+  "c_blender_reopened": false,
+  "viewed": ["B24 seven correction1 original-light PNGs", "B21 l0 same-camera side PNG", "v09 exterior concept PNG"],
+  "report": "reports/VISUAL_REVIEW.md",
+  "unresolved": ["Steep wedge and short dark neck", "Flared radial lower seat", "Author-reported bearing/inlay coplanar duplicate surfaces", "No C actual geometry acceptance"],
+  "next_action": "Send visual failure to P for A decision; no correction2 authorization inferred"
+}

@@ -1,0 +1,24 @@
+{
+  "assignment_id": "P01_WEAPONS_MAIN_SUPPORT_SAMPLE",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/LOCAL_WEAPONS_MAIN_SUPPORT_SAMPLE.md",
+    "sha256": "032faa87f0153158fbef8fe88969aa6625ff4f21066ddf23688b4343b6624bda"
+  },
+  "module_ids": [
+    "B14.laser.fitted_plinth",
+    "B14.laser.foundation",
+    "B14.laser.bearing",
+    "B14.laser.bearing_inlay",
+    "B14.laser.yoke.-1",
+    "B14.laser.yoke.1",
+    "B14.laser.yoke_trim.-1",
+    "B14.laser.yoke_trim.1",
+    "B14.laser.trunnion.-1",
+    "B14.laser.trunnion.1",
+    "B14.laser.axle_cap.-1",
+    "B14.laser.axle_cap.1"
+  ],
+  "C_review": "outputs/art/assets/mantis_lux/2026-10-08_0017_c_weapons_stage_review_v01/reports/WEAPONS_STAGE_REVIEW.md",
+  "model_execution": "not_yet; B authors implementation",
+  "time": "2026-10-08T07:24:15.079550+00:00"
+}

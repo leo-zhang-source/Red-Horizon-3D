@@ -1,0 +1,21 @@
+{
+  "P24_manifest": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_2011_main_physical_checks_plan_v24/data/module_manifest.json",
+    "sha256": "0c2b89d195cd5e3cdb04900baedcb5178fed7a2b67bba4396869369bc94ac8ec"
+  },
+  "B38_actual_manifest": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/scene_manifest.json",
+    "sha256": "da7ddf54c108601b9a30eaf2664846253203ba5b1e1493a6db661e36a36cf750"
+  },
+  "B42_actual_pose_index": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1935_main_pose_validation_v42/data/pose_index.json",
+    "sha256": "122b8cb25a853185a2b45fbb92b18e389a725b97f7e7165695cf94174dca4a09"
+  },
+  "owned_objects": 25,
+  "protected_objects": 1913,
+  "restored_reference_objects": 22,
+  "external_meshes": 1857,
+  "external_triangles": 96573,
+  "writes": "No model or scene properties; data/report output only",
+  "actual_motion_input": "B42 world_vertices, not old B38 world-matrix poses or ideal transformed vertices"
+}

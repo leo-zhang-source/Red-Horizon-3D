@@ -1,0 +1,21 @@
+{
+  "status": "failed_first_piece_retained_no_promotion",
+  "all_six_views_actually_viewed": true,
+  "files": {
+    "workfiles/core_contact_a1.blend": "85b7a24633dc6d658dc16fe224641a6d552afe731807a552c00c0d031c583215",
+    "data/check_a1.json": "75ab781770ee38c46b0e015e8e868c3d1f7741a6576806845bce124eda230190",
+    "data/scene_manifest.json": "53feb37501e29f0581e3373c2938ace62a5dc8e9c091b8d8ca718b37b77263cf",
+    "data/build_metrics_a1.json": "b7abe60e2ac12d3d085b5a1edaa1647849096741560f351191c4a770d9c40435",
+    "data/render_metrics_a1.json": "776ce7d1ab52843f00733de84bd31d0166d07a29d241d1387a2c26edb5b268a7",
+    "scripts/build_sample.py": "23127f7fc5b1d003a1eeb1a8cd2cd4555548ab291d7b11eae124f18022d4e8ba",
+    "scripts/model_utils.py": "0358edd446e45f70cf51e9063db3cef33cc99f4c38daede0d158f01f62856dd7",
+    "scripts/check_sample.py": "6f4439d9c2b69e135daf7942b9ba3d292c4bf38460f80461524f93879324cbe6",
+    "scripts/render_sample.py": "201a7d3c573233a703d3ac87260c0da8a4d55f1aab77dc16a7ae7fafe7009840",
+    "renders/preview/core_low_sample_front.png": "234cbab06b94b51784c74877ee7ab3fb726de8584e350c56186503b9d416b82a",
+    "renders/preview/core_top.png": "4e218eded1709dc856398d43c4b039d5c480e4421c7f6292d2ad829a6c782eaa",
+    "renders/preview/inner_landing.png": "a1bf7db91dd02bc7002d4c5f5fccc0926fadc04ae3b78ffc8751fdea58daa4d4",
+    "renders/preview/outer_foot.png": "95bf390daeb132c428e5ec3e78694b599a1585c3682fe574edb5ab6cbfe320ff",
+    "renders/preview/sample_side.png": "9ac75c280ce0a0e429a1d0ddbe5a5b59c50e1123802178b6e55d6e6b4bc1fb2a",
+    "renders/preview/section_x6.png": "28ac58901e2746b8f1a378ec7bf1c50ad7e9f4f93848529596f41744baff7b60"
+  }
+}

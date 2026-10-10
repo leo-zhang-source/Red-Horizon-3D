@@ -1,0 +1,10 @@
+--- backups/skill/references/project-records.md
++++ /Users/leozhang/.codex/skills/blender-modular-workflow/references/project-records.md
+@@ -64,6 +64,7 @@
+ 仅在启用多聊天流程时补充以下记录，详见[协作流程](multi-chat-production.md)：
+ 
+ - `data/coordination.json`：总设计/部件/独立检查聊天的实际ID、角色和模块；用户启动/协调授权来源；规格与接口版本；依赖、唯一母场景写入者；各模块状态与输入/输出路径及哈希。未创建聊天的ID为null，状态明确为未派工，不编造ID。
++- 开工/交接/交付核对沿用上述记录：补充本轮角色/阶段、沿用确认的来源和范围、真实派发结果、完成声明对应的证据、下一接手者。执行授权与设计认可分开；记录尚未发生的B/C步骤。历史批次只读，在新批次引用原记录，不能为纠正汇报而倒填过去的独立验收。
+ - `reports/USER_REVIEW.md`：设计包/粗模/重大变更/最终版本的用户意见来源、原话、路径与哈希、明确认可的范围和待改项；超时不是确认。
+ - `reports/INDEPENDENT_REVIEW.md`：独立逐件和整体检查结果，分别记录个体细节、整体搭配、合理性、实际图像和运行证据；问题ID、所属模块/版本、责任人、复验要求与结果。
+ - `data/assembly_manifest.json`：装入的每个固定版本和哈希、合同兼容版本、装配变换及材质覆盖、C的变更清单、不同作者的复核证据；未齐套时列出占位与缺失项。

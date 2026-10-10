@@ -1,0 +1,4076 @@
+{
+  "next.drive.-1.clamp.-1.0": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -90.0,
+      0.0,
+      1.0,
+      0.0,
+      423.0,
+      0.0,
+      0.0,
+      1.0,
+      -112.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.clamp.-1.0",
+      "module": "next_propulsion"
+    },
+    "geometry": "4589043cf1dd6c0f74a91842b3fc7deaa59fb67b3784c5477a983fd0c50a216e"
+  },
+  "next.drive.-1.clamp.-1.1": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -90.0,
+      0.0,
+      1.0,
+      0.0,
+      470.0,
+      0.0,
+      0.0,
+      1.0,
+      -112.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.clamp.-1.1",
+      "module": "next_propulsion"
+    },
+    "geometry": "4589043cf1dd6c0f74a91842b3fc7deaa59fb67b3784c5477a983fd0c50a216e"
+  },
+  "next.drive.-1.clamp.-1.2": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -90.0,
+      0.0,
+      1.0,
+      0.0,
+      502.0,
+      0.0,
+      0.0,
+      1.0,
+      -112.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.clamp.-1.2",
+      "module": "next_propulsion"
+    },
+    "geometry": "4589043cf1dd6c0f74a91842b3fc7deaa59fb67b3784c5477a983fd0c50a216e"
+  },
+  "next.drive.-1.clamp.1.0": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -50.0,
+      0.0,
+      1.0,
+      0.0,
+      423.0,
+      0.0,
+      0.0,
+      1.0,
+      -112.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.clamp.1.0",
+      "module": "next_propulsion"
+    },
+    "geometry": "4589043cf1dd6c0f74a91842b3fc7deaa59fb67b3784c5477a983fd0c50a216e"
+  },
+  "next.drive.-1.clamp.1.1": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -50.0,
+      0.0,
+      1.0,
+      0.0,
+      470.0,
+      0.0,
+      0.0,
+      1.0,
+      -112.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.clamp.1.1",
+      "module": "next_propulsion"
+    },
+    "geometry": "4589043cf1dd6c0f74a91842b3fc7deaa59fb67b3784c5477a983fd0c50a216e"
+  },
+  "next.drive.-1.clamp.1.2": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -50.0,
+      0.0,
+      1.0,
+      0.0,
+      502.0,
+      0.0,
+      0.0,
+      1.0,
+      -112.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.clamp.1.2",
+      "module": "next_propulsion"
+    },
+    "geometry": "4589043cf1dd6c0f74a91842b3fc7deaa59fb67b3784c5477a983fd0c50a216e"
+  },
+  "next.drive.-1.cover.-1": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -100.80000305175781,
+      0.0,
+      1.0,
+      0.0,
+      454.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.cover.-1.pivot",
+    "materials": [
+      "ext | Ceramic violet"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.cover.-1",
+      "module": "next_propulsion"
+    },
+    "geometry": "24761b357b05a19358779a15a65bfb4c6dee0066418e44f151d135851bd254de"
+  },
+  "next.drive.-1.cover.-1.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -100.0,
+      0.0,
+      1.0,
+      0.0,
+      454.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.-1.cover.-1.pivot",
+      "module": "next_propulsion",
+      "axis": "Y",
+      "range_deg": "0,60"
+    }
+  },
+  "next.drive.-1.cover.1": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -39.20000076293945,
+      0.0,
+      1.0,
+      0.0,
+      454.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.cover.1.pivot",
+    "materials": [
+      "ext | Ceramic violet"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.cover.1",
+      "module": "next_propulsion"
+    },
+    "geometry": "24761b357b05a19358779a15a65bfb4c6dee0066418e44f151d135851bd254de"
+  },
+  "next.drive.-1.cover.1.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -40.0,
+      0.0,
+      1.0,
+      0.0,
+      454.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.-1.cover.1.pivot",
+      "module": "next_propulsion",
+      "axis": "Y",
+      "range_deg": "0,60"
+    }
+  },
+  "next.drive.-1.feed.-1": {
+    "type": "MESH",
+    "matrix": [
+      -1.0,
+      -1.5099574568466778e-07,
+      1.5099583094979607e-07,
+      -90.0,
+      1.5099578831723193e-07,
+      3.139165016818879e-07,
+      1.0,
+      461.0,
+      -1.5099580252808664e-07,
+      1.0,
+      -3.1391647326017846e-07,
+      -112.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.feed.-1",
+      "module": "next_propulsion"
+    },
+    "geometry": "7767e58d90f7693c3dc45b13a8bef4be9c88a352ebc07d52d4a9f2c0dcf352a3"
+  },
+  "next.drive.-1.feed.1": {
+    "type": "MESH",
+    "matrix": [
+      -1.0,
+      -1.5099574568466778e-07,
+      1.5099583094979607e-07,
+      -50.0,
+      1.5099578831723193e-07,
+      3.139165016818879e-07,
+      1.0,
+      461.0,
+      -1.5099580252808664e-07,
+      1.0,
+      -3.1391647326017846e-07,
+      -112.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.feed.1",
+      "module": "next_propulsion"
+    },
+    "geometry": "7767e58d90f7693c3dc45b13a8bef4be9c88a352ebc07d52d4a9f2c0dcf352a3"
+  },
+  "next.drive.-1.forward_bulkhead": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -70.0,
+      0.0,
+      -4.371138828673793e-08,
+      -1.0,
+      361.0,
+      0.0,
+      1.0,
+      -4.371138828673793e-08,
+      -139.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.forward_bulkhead",
+      "module": "next_propulsion"
+    },
+    "geometry": "a114da7dd2b6b2cc075a4caf91552a072a35430be671d2130b082cd9262b9e8e"
+  },
+  "next.drive.-1.heat_ring.0": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -70.0,
+      0.0,
+      -4.371138828673793e-08,
+      -1.0,
+      395.0,
+      0.0,
+      1.0,
+      -4.371138828673793e-08,
+      -139.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [
+      "ext | Brushed bronze"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.heat_ring.0",
+      "module": "next_propulsion"
+    },
+    "geometry": "5c9e93f2da5347d2694ae11b9b791f9f1502baee8ade831bdf3c3a153b42eeaa"
+  },
+  "next.drive.-1.heat_ring.1": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -70.0,
+      0.0,
+      -4.371138828673793e-08,
+      -1.0,
+      418.0,
+      0.0,
+      1.0,
+      -4.371138828673793e-08,
+      -139.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [
+      "ext | Brushed bronze"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.heat_ring.1",
+      "module": "next_propulsion"
+    },
+    "geometry": "5c9e93f2da5347d2694ae11b9b791f9f1502baee8ade831bdf3c3a153b42eeaa"
+  },
+  "next.drive.-1.heat_ring.2": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -70.0,
+      0.0,
+      -4.371138828673793e-08,
+      -1.0,
+      441.0,
+      0.0,
+      1.0,
+      -4.371138828673793e-08,
+      -139.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [
+      "ext | Brushed bronze"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.heat_ring.2",
+      "module": "next_propulsion"
+    },
+    "geometry": "5c9e93f2da5347d2694ae11b9b791f9f1502baee8ade831bdf3c3a153b42eeaa"
+  },
+  "next.drive.-1.heat_ring.3": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -70.0,
+      0.0,
+      -4.371138828673793e-08,
+      -1.0,
+      464.0,
+      0.0,
+      1.0,
+      -4.371138828673793e-08,
+      -139.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [
+      "ext | Brushed bronze"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.heat_ring.3",
+      "module": "next_propulsion"
+    },
+    "geometry": "5c9e93f2da5347d2694ae11b9b791f9f1502baee8ade831bdf3c3a153b42eeaa"
+  },
+  "next.drive.-1.heat_ring.4": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -70.0,
+      0.0,
+      -4.371138828673793e-08,
+      -1.0,
+      487.0,
+      0.0,
+      1.0,
+      -4.371138828673793e-08,
+      -139.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [
+      "ext | Brushed bronze"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.heat_ring.4",
+      "module": "next_propulsion"
+    },
+    "geometry": "5c9e93f2da5347d2694ae11b9b791f9f1502baee8ade831bdf3c3a153b42eeaa"
+  },
+  "next.drive.-1.heat_ring.5": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -70.0,
+      0.0,
+      -4.371138828673793e-08,
+      -1.0,
+      510.0,
+      0.0,
+      1.0,
+      -4.371138828673793e-08,
+      -139.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [
+      "ext | Brushed bronze"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.heat_ring.5",
+      "module": "next_propulsion"
+    },
+    "geometry": "5c9e93f2da5347d2694ae11b9b791f9f1502baee8ade831bdf3c3a153b42eeaa"
+  },
+  "next.drive.-1.inner_liner": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -70.0,
+      0.0,
+      -4.371138828673793e-08,
+      -1.0,
+      559.0,
+      0.0,
+      1.0,
+      -4.371138828673793e-08,
+      -139.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.inner_liner",
+      "module": "next_propulsion"
+    },
+    "geometry": "9a7b48e3b2f7bb524c66edf86bd0b3acb4aa738c62472e97e214c25a3c0361f2"
+  },
+  "next.drive.-1.mount": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -70.0,
+      0.0,
+      1.0,
+      0.0,
+      360.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": null,
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.-1.mount",
+      "module": "next_propulsion",
+      "interface": "belly aft fixed cradle; thrust +Y",
+      "assembly": "independent propulsion nacelle"
+    }
+  },
+  "next.drive.-1.nozzle_lip": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -70.0,
+      0.0,
+      -4.371138828673793e-08,
+      -1.0,
+      579.0,
+      0.0,
+      1.0,
+      -4.371138828673793e-08,
+      -139.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [
+      "ext | Brushed bronze"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.nozzle_lip",
+      "module": "next_propulsion"
+    },
+    "geometry": "68a955a112a8870c8e3f83ea4fb10575e3e9dbb60e6f95c5e8b3c27e408bb4de"
+  },
+  "next.drive.-1.petal.00.blade": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -40.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.petal.00.pivot",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.00.blade",
+      "module": "next_propulsion"
+    },
+    "geometry": "8333138161601090ea67b69fd34abcd74aff21a9d5a9b366fe39596e92a9f51f"
+  },
+  "next.drive.-1.petal.00.pin": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -40.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.petal.00.pivot",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.00.pin",
+      "module": "next_propulsion"
+    },
+    "geometry": "4d50ad0e8e69704334ab70c4a1fe4e870de18b9013dc12fdfc5d6991f06898b6"
+  },
+  "next.drive.-1.petal.00.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -40.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.00.pivot",
+      "module": "next_propulsion",
+      "axis_local": "<bpy id property array [3]>",
+      "range_deg": "0,12",
+      "motion_state": "prepared_only"
+    }
+  },
+  "next.drive.-1.petal.01.blade": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -44.01923751831055,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -124.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.petal.01.pivot",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.01.blade",
+      "module": "next_propulsion"
+    },
+    "geometry": "933601e874a9be0c6e63a827bf050107a9d77af7e889042b8e487a9ed5de8fee"
+  },
+  "next.drive.-1.petal.01.pin": {
+    "type": "MESH",
+    "matrix": [
+      -4.371138828673793e-08,
+      0.8660253882408142,
+      -0.5000000596046448,
+      -44.01923751831055,
+      -1.0,
+      -3.785517321830412e-08,
+      2.1855697696082643e-08,
+      567.0,
+      0.0,
+      0.5000000596046448,
+      0.8660253882408142,
+      -124.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.petal.01.pivot",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.01.pin",
+      "module": "next_propulsion"
+    },
+    "geometry": "4d50ad0e8e69704334ab70c4a1fe4e870de18b9013dc12fdfc5d6991f06898b6"
+  },
+  "next.drive.-1.petal.01.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -44.01923751831055,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -124.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.01.pivot",
+      "module": "next_propulsion",
+      "axis_local": "<bpy id property array [3]>",
+      "range_deg": "0,12",
+      "motion_state": "prepared_only"
+    }
+  },
+  "next.drive.-1.petal.02.blade": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -55.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -113.14997863769531,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.petal.02.pivot",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.02.blade",
+      "module": "next_propulsion"
+    },
+    "geometry": "0d96cb11562a2894351f7b990783d7d1a62188f3749c58b298518794abec01e6"
+  },
+  "next.drive.-1.petal.02.pin": {
+    "type": "MESH",
+    "matrix": [
+      -4.371138828673793e-08,
+      0.4999999701976776,
+      -0.866025447845459,
+      -55.0,
+      -1.0,
+      -5.346582909737663e-08,
+      1.9605055356919365e-08,
+      567.0,
+      -3.650023927548318e-08,
+      0.866025447845459,
+      0.4999999701976776,
+      -113.14997863769531,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.petal.02.pivot",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.02.pin",
+      "module": "next_propulsion"
+    },
+    "geometry": "4d50ad0e8e69704334ab70c4a1fe4e870de18b9013dc12fdfc5d6991f06898b6"
+  },
+  "next.drive.-1.petal.02.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -55.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -113.14997863769531,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.02.pivot",
+      "module": "next_propulsion",
+      "axis_local": "<bpy id property array [3]>",
+      "range_deg": "0,12",
+      "motion_state": "prepared_only"
+    }
+  },
+  "next.drive.-1.petal.03.blade": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -70.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -109.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.petal.03.pivot",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.03.blade",
+      "module": "next_propulsion"
+    },
+    "geometry": "57507e32714f1e00c9d8c45e769a84eefd105e79237373f22ea32409e47e7ad6"
+  },
+  "next.drive.-1.petal.03.pin": {
+    "type": "MESH",
+    "matrix": [
+      -4.371138828673793e-08,
+      -4.371138828673793e-08,
+      -1.0,
+      -70.0,
+      -1.0,
+      1.910685676922942e-15,
+      4.371138828673793e-08,
+      567.0,
+      0.0,
+      1.0,
+      -4.371138828673793e-08,
+      -109.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.petal.03.pivot",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.03.pin",
+      "module": "next_propulsion"
+    },
+    "geometry": "4d50ad0e8e69704334ab70c4a1fe4e870de18b9013dc12fdfc5d6991f06898b6"
+  },
+  "next.drive.-1.petal.03.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -70.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -109.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.03.pivot",
+      "module": "next_propulsion",
+      "axis_local": "<bpy id property array [3]>",
+      "range_deg": "0,12",
+      "motion_state": "prepared_only"
+    }
+  },
+  "next.drive.-1.petal.04.blade": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -85.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -113.14997863769531,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.petal.04.pivot",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.04.blade",
+      "module": "next_propulsion"
+    },
+    "geometry": "4ae1ce9c69f8afa796380f1988288fae8f02439cc3ff7aa1156b3d3f6013b0ff"
+  },
+  "next.drive.-1.petal.04.pin": {
+    "type": "MESH",
+    "matrix": [
+      -4.371138828673793e-08,
+      -0.5000000596046448,
+      -0.8660253882408142,
+      -85.0,
+      -1.0,
+      -9.7544363697466e-09,
+      5.610529285604571e-08,
+      567.0,
+      -3.650023927548318e-08,
+      0.8660253882408142,
+      -0.5000000596046448,
+      -113.14997863769531,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.petal.04.pivot",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.04.pin",
+      "module": "next_propulsion"
+    },
+    "geometry": "4d50ad0e8e69704334ab70c4a1fe4e870de18b9013dc12fdfc5d6991f06898b6"
+  },
+  "next.drive.-1.petal.04.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -85.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -113.14997863769531,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.04.pivot",
+      "module": "next_propulsion",
+      "axis_local": "<bpy id property array [3]>",
+      "range_deg": "0,12",
+      "motion_state": "prepared_only"
+    }
+  },
+  "next.drive.-1.petal.05.blade": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -95.98075866699219,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -124.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.petal.05.pivot",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.05.blade",
+      "module": "next_propulsion"
+    },
+    "geometry": "af517ab21ec6c8ccc5face2d62e1ed982e184a340075f9ada21d689991964301"
+  },
+  "next.drive.-1.petal.05.pin": {
+    "type": "MESH",
+    "matrix": [
+      -4.371138828673793e-08,
+      -0.8660253882408142,
+      -0.5000000596046448,
+      -95.98075866699219,
+      -1.0,
+      6.838821775545512e-08,
+      -3.102908507912616e-08,
+      567.0,
+      6.1066089074302e-08,
+      0.5000000596046448,
+      -0.8660253882408142,
+      -124.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.petal.05.pivot",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.05.pin",
+      "module": "next_propulsion"
+    },
+    "geometry": "4d50ad0e8e69704334ab70c4a1fe4e870de18b9013dc12fdfc5d6991f06898b6"
+  },
+  "next.drive.-1.petal.05.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -95.98075866699219,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -124.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.05.pivot",
+      "module": "next_propulsion",
+      "axis_local": "<bpy id property array [3]>",
+      "range_deg": "0,12",
+      "motion_state": "prepared_only"
+    }
+  },
+  "next.drive.-1.petal.06.blade": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -100.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.petal.06.pivot",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.06.blade",
+      "module": "next_propulsion"
+    },
+    "geometry": "ef8418aed81408b4b9a8113e800b4c3087384c29dfff534bd1e9c88f6d68b4da"
+  },
+  "next.drive.-1.petal.06.pin": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      -1.2246468525851679e-16,
+      7.575308304467376e-31,
+      -100.0,
+      -1.2246468525851679e-16,
+      -1.0,
+      -1.5099580252808664e-07,
+      567.0,
+      1.8491653769405908e-23,
+      1.5099580252808664e-07,
+      -1.0,
+      -139.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.petal.06.pivot",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.06.pin",
+      "module": "next_propulsion"
+    },
+    "geometry": "4d50ad0e8e69704334ab70c4a1fe4e870de18b9013dc12fdfc5d6991f06898b6"
+  },
+  "next.drive.-1.petal.06.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -100.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.06.pivot",
+      "module": "next_propulsion",
+      "axis_local": "<bpy id property array [3]>",
+      "range_deg": "0,12",
+      "motion_state": "prepared_only"
+    }
+  },
+  "next.drive.-1.petal.07.blade": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -95.98075866699219,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -154.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.petal.07.pivot",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.07.blade",
+      "module": "next_propulsion"
+    },
+    "geometry": "dce67e47d9baf75077b0c74d4a5f698d2845f69850e9e9c04b3ac6fa5dd47713"
+  },
+  "next.drive.-1.petal.07.pin": {
+    "type": "MESH",
+    "matrix": [
+      -4.371138828673793e-08,
+      0.8660253882408142,
+      0.5000000596046448,
+      -95.98075866699219,
+      1.0,
+      6.838821775545512e-08,
+      -3.102908507912616e-08,
+      567.0,
+      -6.1066089074302e-08,
+      0.5000000596046448,
+      -0.8660253882408142,
+      -154.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.petal.07.pivot",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.07.pin",
+      "module": "next_propulsion"
+    },
+    "geometry": "4d50ad0e8e69704334ab70c4a1fe4e870de18b9013dc12fdfc5d6991f06898b6"
+  },
+  "next.drive.-1.petal.07.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -95.98075866699219,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -154.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.07.pivot",
+      "module": "next_propulsion",
+      "axis_local": "<bpy id property array [3]>",
+      "range_deg": "0,12",
+      "motion_state": "prepared_only"
+    }
+  },
+  "next.drive.-1.petal.08.blade": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -85.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -165.1114959716797,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.petal.08.pivot",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.08.blade",
+      "module": "next_propulsion"
+    },
+    "geometry": "0c351dbfe45fd05ca6f83459297b47c678e1f511121b21f98686bb550a9b22e1"
+  },
+  "next.drive.-1.petal.08.pin": {
+    "type": "MESH",
+    "matrix": [
+      -4.371138828673793e-08,
+      0.5000000596046448,
+      0.8660253882408142,
+      -85.0,
+      1.0,
+      -9.7544363697466e-09,
+      5.610529285604571e-08,
+      567.0,
+      3.650023927548318e-08,
+      0.8660253882408142,
+      -0.5000000596046448,
+      -165.1114959716797,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.petal.08.pivot",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.08.pin",
+      "module": "next_propulsion"
+    },
+    "geometry": "4d50ad0e8e69704334ab70c4a1fe4e870de18b9013dc12fdfc5d6991f06898b6"
+  },
+  "next.drive.-1.petal.08.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -85.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -165.1114959716797,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.08.pivot",
+      "module": "next_propulsion",
+      "axis_local": "<bpy id property array [3]>",
+      "range_deg": "0,12",
+      "motion_state": "prepared_only"
+    }
+  },
+  "next.drive.-1.petal.09.blade": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -70.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -169.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.petal.09.pivot",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.09.blade",
+      "module": "next_propulsion"
+    },
+    "geometry": "e3f48f717acc303932b5f7a26188d31cdf0ea45ada1311b350f754dd0a7e9aaf"
+  },
+  "next.drive.-1.petal.09.pin": {
+    "type": "MESH",
+    "matrix": [
+      -4.371138828673793e-08,
+      4.371138828673793e-08,
+      1.0,
+      -70.0,
+      1.0,
+      1.910685676922942e-15,
+      4.371138828673793e-08,
+      567.0,
+      0.0,
+      1.0,
+      -4.371138828673793e-08,
+      -169.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.petal.09.pivot",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.09.pin",
+      "module": "next_propulsion"
+    },
+    "geometry": "4d50ad0e8e69704334ab70c4a1fe4e870de18b9013dc12fdfc5d6991f06898b6"
+  },
+  "next.drive.-1.petal.09.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -70.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -169.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.09.pivot",
+      "module": "next_propulsion",
+      "axis_local": "<bpy id property array [3]>",
+      "range_deg": "0,12",
+      "motion_state": "prepared_only"
+    }
+  },
+  "next.drive.-1.petal.10.blade": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -55.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -165.1114959716797,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.petal.10.pivot",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.10.blade",
+      "module": "next_propulsion"
+    },
+    "geometry": "61af460a9280b45ce1b6fda3593ce066516b9e331f023218237c7995a27a33a6"
+  },
+  "next.drive.-1.petal.10.pin": {
+    "type": "MESH",
+    "matrix": [
+      -4.371138828673793e-08,
+      -0.4999999701976776,
+      0.866025447845459,
+      -55.0,
+      1.0,
+      -5.346582909737663e-08,
+      1.9605055356919365e-08,
+      567.0,
+      3.650023927548318e-08,
+      0.866025447845459,
+      0.4999999701976776,
+      -165.1114959716797,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.petal.10.pivot",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.10.pin",
+      "module": "next_propulsion"
+    },
+    "geometry": "4d50ad0e8e69704334ab70c4a1fe4e870de18b9013dc12fdfc5d6991f06898b6"
+  },
+  "next.drive.-1.petal.10.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -55.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -165.1114959716797,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.10.pivot",
+      "module": "next_propulsion",
+      "axis_local": "<bpy id property array [3]>",
+      "range_deg": "0,12",
+      "motion_state": "prepared_only"
+    }
+  },
+  "next.drive.-1.petal.11.blade": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -44.01923751831055,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -154.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.petal.11.pivot",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.11.blade",
+      "module": "next_propulsion"
+    },
+    "geometry": "6d456a8e638fb180ecec2c74b7a1a9772dbd2535698c0989309c5bf07ae5c4a3"
+  },
+  "next.drive.-1.petal.11.pin": {
+    "type": "MESH",
+    "matrix": [
+      -4.371138828673793e-08,
+      -0.8660253882408142,
+      0.5000000596046448,
+      -44.01923751831055,
+      1.0,
+      -3.785517321830412e-08,
+      2.1855697696082643e-08,
+      567.0,
+      0.0,
+      0.5000000596046448,
+      0.8660253882408142,
+      -154.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.petal.11.pivot",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.11.pin",
+      "module": "next_propulsion"
+    },
+    "geometry": "4d50ad0e8e69704334ab70c4a1fe4e870de18b9013dc12fdfc5d6991f06898b6"
+  },
+  "next.drive.-1.petal.11.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -44.01923751831055,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -154.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.-1.petal.11.pivot",
+      "module": "next_propulsion",
+      "axis_local": "<bpy id property array [3]>",
+      "range_deg": "0,12",
+      "motion_state": "prepared_only"
+    }
+  },
+  "next.drive.-1.saddle.0": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [
+      "ext | Brushed bronze"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.saddle.0",
+      "module": "next_propulsion"
+    },
+    "geometry": "200fa34d26afc984b4f209de232bf538d947ad417eb1840291e171bd89e7e80f"
+  },
+  "next.drive.-1.saddle.0.strut.-1": {
+    "type": "MESH",
+    "matrix": [
+      -1.0,
+      -1.5099580252808664e-07,
+      0.0,
+      -89.0,
+      1.5099580252808664e-07,
+      -1.0,
+      0.0,
+      400.0,
+      0.0,
+      0.0,
+      1.0,
+      -97.37802124023438,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.saddle.0.strut.-1",
+      "module": "next_propulsion"
+    },
+    "geometry": "60ab293247ee31ab46b595da0f97c39089b1f3b81f0d532ce09ac791e7c9bc2f"
+  },
+  "next.drive.-1.saddle.0.strut.1": {
+    "type": "MESH",
+    "matrix": [
+      -1.0,
+      -1.5099580252808664e-07,
+      0.0,
+      -51.0,
+      1.5099580252808664e-07,
+      -1.0,
+      0.0,
+      400.0,
+      0.0,
+      0.0,
+      1.0,
+      -107.29318237304688,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.saddle.0.strut.1",
+      "module": "next_propulsion"
+    },
+    "geometry": "c2bcaaf28eff95c5c64ebd0c29a97c3883338d138241e0d4996af3fb35245497"
+  },
+  "next.drive.-1.saddle.1": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [
+      "ext | Brushed bronze"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.saddle.1",
+      "module": "next_propulsion"
+    },
+    "geometry": "357ac5cce88a36e6fe8767b4fb0d7257e5a7de53c20035ddccd2de5388ba75d9"
+  },
+  "next.drive.-1.saddle.1.strut.-1": {
+    "type": "MESH",
+    "matrix": [
+      -1.0,
+      -1.5099580252808664e-07,
+      0.0,
+      -89.0,
+      1.5099580252808664e-07,
+      -1.0,
+      0.0,
+      520.0,
+      0.0,
+      0.0,
+      1.0,
+      -84.83547973632812,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.saddle.1.strut.-1",
+      "module": "next_propulsion"
+    },
+    "geometry": "5d8d281e68811811d4734351bd4808b118bfa980d2faac24146519089dc0855f"
+  },
+  "next.drive.-1.saddle.1.strut.1": {
+    "type": "MESH",
+    "matrix": [
+      -1.0,
+      -1.5099580252808664e-07,
+      0.0,
+      -51.0,
+      1.5099580252808664e-07,
+      -1.0,
+      0.0,
+      520.0,
+      0.0,
+      0.0,
+      1.0,
+      -97.32711791992188,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.saddle.1.strut.1",
+      "module": "next_propulsion"
+    },
+    "geometry": "87bc8dca6a74e13b8de3f1e532d79c9e7f328bbb92b52fa2d66c91ff5dff9d5b"
+  },
+  "next.drive.-1.shell": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -70.0,
+      0.0,
+      1.0,
+      0.0,
+      360.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [
+      "ext | Ceramic violet"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.shell",
+      "module": "next_propulsion"
+    },
+    "geometry": "9b3461e21a6e88ebe2bcfb50a5303379200f298050746ad4f8988e74234bbc0e"
+  },
+  "next.drive.-1.status.-1": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -102.4000015258789,
+      0.0,
+      1.0,
+      0.0,
+      454.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.cover.-1.pivot",
+    "materials": [
+      "ext | Cyan signal"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.status.-1",
+      "module": "next_propulsion"
+    },
+    "geometry": "2437c1a1b0c6ca28d09749bcebc694d41110f8144566a76345425a26171213ba"
+  },
+  "next.drive.-1.status.1": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -37.599998474121094,
+      0.0,
+      1.0,
+      0.0,
+      454.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.cover.1.pivot",
+    "materials": [
+      "ext | Cyan signal"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.status.1",
+      "module": "next_propulsion"
+    },
+    "geometry": "2437c1a1b0c6ca28d09749bcebc694d41110f8144566a76345425a26171213ba"
+  },
+  "next.drive.-1.throat": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      -70.0,
+      0.0,
+      -4.371138828673793e-08,
+      -1.0,
+      532.0,
+      0.0,
+      1.0,
+      -4.371138828673793e-08,
+      -139.1307373046875,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.-1.mount",
+    "materials": [
+      "ext | Cyan signal"
+    ],
+    "properties": {
+      "asset_id": "next.drive.-1.throat",
+      "module": "next_propulsion"
+    },
+    "geometry": "c07cffd63eeb44233852472fa27f8cbb1ac7096d56e1aa98c02000a5233486e7"
+  },
+  "next.drive.1.clamp.-1.0": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      50.0,
+      0.0,
+      1.0,
+      0.0,
+      423.0,
+      0.0,
+      0.0,
+      1.0,
+      -112.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.clamp.-1.0",
+      "module": "next_propulsion"
+    },
+    "geometry": "4589043cf1dd6c0f74a91842b3fc7deaa59fb67b3784c5477a983fd0c50a216e"
+  },
+  "next.drive.1.clamp.-1.1": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      50.0,
+      0.0,
+      1.0,
+      0.0,
+      470.0,
+      0.0,
+      0.0,
+      1.0,
+      -112.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.clamp.-1.1",
+      "module": "next_propulsion"
+    },
+    "geometry": "4589043cf1dd6c0f74a91842b3fc7deaa59fb67b3784c5477a983fd0c50a216e"
+  },
+  "next.drive.1.clamp.-1.2": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      50.0,
+      0.0,
+      1.0,
+      0.0,
+      502.0,
+      0.0,
+      0.0,
+      1.0,
+      -112.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.clamp.-1.2",
+      "module": "next_propulsion"
+    },
+    "geometry": "4589043cf1dd6c0f74a91842b3fc7deaa59fb67b3784c5477a983fd0c50a216e"
+  },
+  "next.drive.1.clamp.1.0": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0,
+      1.0,
+      0.0,
+      423.0,
+      0.0,
+      0.0,
+      1.0,
+      -112.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.clamp.1.0",
+      "module": "next_propulsion"
+    },
+    "geometry": "4589043cf1dd6c0f74a91842b3fc7deaa59fb67b3784c5477a983fd0c50a216e"
+  },
+  "next.drive.1.clamp.1.1": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0,
+      1.0,
+      0.0,
+      470.0,
+      0.0,
+      0.0,
+      1.0,
+      -112.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.clamp.1.1",
+      "module": "next_propulsion"
+    },
+    "geometry": "4589043cf1dd6c0f74a91842b3fc7deaa59fb67b3784c5477a983fd0c50a216e"
+  },
+  "next.drive.1.clamp.1.2": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      90.0,
+      0.0,
+      1.0,
+      0.0,
+      502.0,
+      0.0,
+      0.0,
+      1.0,
+      -112.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.clamp.1.2",
+      "module": "next_propulsion"
+    },
+    "geometry": "4589043cf1dd6c0f74a91842b3fc7deaa59fb67b3784c5477a983fd0c50a216e"
+  },
+  "next.drive.1.cover.-1": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      39.20000076293945,
+      0.0,
+      1.0,
+      0.0,
+      454.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.cover.-1.pivot",
+    "materials": [
+      "ext | Ceramic violet"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.cover.-1",
+      "module": "next_propulsion"
+    },
+    "geometry": "24761b357b05a19358779a15a65bfb4c6dee0066418e44f151d135851bd254de"
+  },
+  "next.drive.1.cover.-1.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      40.0,
+      0.0,
+      1.0,
+      0.0,
+      454.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.1.cover.-1.pivot",
+      "module": "next_propulsion",
+      "axis": "Y",
+      "range_deg": "0,60"
+    }
+  },
+  "next.drive.1.cover.1": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      100.80000305175781,
+      0.0,
+      1.0,
+      0.0,
+      454.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.cover.1.pivot",
+    "materials": [
+      "ext | Ceramic violet"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.cover.1",
+      "module": "next_propulsion"
+    },
+    "geometry": "24761b357b05a19358779a15a65bfb4c6dee0066418e44f151d135851bd254de"
+  },
+  "next.drive.1.cover.1.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      100.0,
+      0.0,
+      1.0,
+      0.0,
+      454.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.1.cover.1.pivot",
+      "module": "next_propulsion",
+      "axis": "Y",
+      "range_deg": "0,60"
+    }
+  },
+  "next.drive.1.feed.-1": {
+    "type": "MESH",
+    "matrix": [
+      -1.0,
+      -1.5099574568466778e-07,
+      1.5099583094979607e-07,
+      50.0,
+      1.5099578831723193e-07,
+      3.139165016818879e-07,
+      1.0,
+      461.0,
+      -1.5099580252808664e-07,
+      1.0,
+      -3.1391647326017846e-07,
+      -112.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.feed.-1",
+      "module": "next_propulsion"
+    },
+    "geometry": "7767e58d90f7693c3dc45b13a8bef4be9c88a352ebc07d52d4a9f2c0dcf352a3"
+  },
+  "next.drive.1.feed.1": {
+    "type": "MESH",
+    "matrix": [
+      -1.0,
+      -1.5099574568466778e-07,
+      1.5099583094979607e-07,
+      90.0,
+      1.5099578831723193e-07,
+      3.139165016818879e-07,
+      1.0,
+      461.0,
+      -1.5099580252808664e-07,
+      1.0,
+      -3.1391647326017846e-07,
+      -112.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.feed.1",
+      "module": "next_propulsion"
+    },
+    "geometry": "7767e58d90f7693c3dc45b13a8bef4be9c88a352ebc07d52d4a9f2c0dcf352a3"
+  },
+  "next.drive.1.forward_bulkhead": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      70.0,
+      0.0,
+      -4.371138828673793e-08,
+      -1.0,
+      361.0,
+      0.0,
+      1.0,
+      -4.371138828673793e-08,
+      -139.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.forward_bulkhead",
+      "module": "next_propulsion"
+    },
+    "geometry": "a114da7dd2b6b2cc075a4caf91552a072a35430be671d2130b082cd9262b9e8e"
+  },
+  "next.drive.1.heat_ring.0": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      70.0,
+      0.0,
+      -4.371138828673793e-08,
+      -1.0,
+      395.0,
+      0.0,
+      1.0,
+      -4.371138828673793e-08,
+      -139.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [
+      "ext | Brushed bronze"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.heat_ring.0",
+      "module": "next_propulsion"
+    },
+    "geometry": "5c9e93f2da5347d2694ae11b9b791f9f1502baee8ade831bdf3c3a153b42eeaa"
+  },
+  "next.drive.1.heat_ring.1": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      70.0,
+      0.0,
+      -4.371138828673793e-08,
+      -1.0,
+      418.0,
+      0.0,
+      1.0,
+      -4.371138828673793e-08,
+      -139.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [
+      "ext | Brushed bronze"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.heat_ring.1",
+      "module": "next_propulsion"
+    },
+    "geometry": "5c9e93f2da5347d2694ae11b9b791f9f1502baee8ade831bdf3c3a153b42eeaa"
+  },
+  "next.drive.1.heat_ring.2": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      70.0,
+      0.0,
+      -4.371138828673793e-08,
+      -1.0,
+      441.0,
+      0.0,
+      1.0,
+      -4.371138828673793e-08,
+      -139.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [
+      "ext | Brushed bronze"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.heat_ring.2",
+      "module": "next_propulsion"
+    },
+    "geometry": "5c9e93f2da5347d2694ae11b9b791f9f1502baee8ade831bdf3c3a153b42eeaa"
+  },
+  "next.drive.1.heat_ring.3": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      70.0,
+      0.0,
+      -4.371138828673793e-08,
+      -1.0,
+      464.0,
+      0.0,
+      1.0,
+      -4.371138828673793e-08,
+      -139.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [
+      "ext | Brushed bronze"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.heat_ring.3",
+      "module": "next_propulsion"
+    },
+    "geometry": "5c9e93f2da5347d2694ae11b9b791f9f1502baee8ade831bdf3c3a153b42eeaa"
+  },
+  "next.drive.1.heat_ring.4": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      70.0,
+      0.0,
+      -4.371138828673793e-08,
+      -1.0,
+      487.0,
+      0.0,
+      1.0,
+      -4.371138828673793e-08,
+      -139.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [
+      "ext | Brushed bronze"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.heat_ring.4",
+      "module": "next_propulsion"
+    },
+    "geometry": "5c9e93f2da5347d2694ae11b9b791f9f1502baee8ade831bdf3c3a153b42eeaa"
+  },
+  "next.drive.1.heat_ring.5": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      70.0,
+      0.0,
+      -4.371138828673793e-08,
+      -1.0,
+      510.0,
+      0.0,
+      1.0,
+      -4.371138828673793e-08,
+      -139.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [
+      "ext | Brushed bronze"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.heat_ring.5",
+      "module": "next_propulsion"
+    },
+    "geometry": "5c9e93f2da5347d2694ae11b9b791f9f1502baee8ade831bdf3c3a153b42eeaa"
+  },
+  "next.drive.1.inner_liner": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      70.0,
+      0.0,
+      -4.371138828673793e-08,
+      -1.0,
+      559.0,
+      0.0,
+      1.0,
+      -4.371138828673793e-08,
+      -139.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.inner_liner",
+      "module": "next_propulsion"
+    },
+    "geometry": "9a7b48e3b2f7bb524c66edf86bd0b3acb4aa738c62472e97e214c25a3c0361f2"
+  },
+  "next.drive.1.mount": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      70.0,
+      0.0,
+      1.0,
+      0.0,
+      360.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": null,
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.1.mount",
+      "module": "next_propulsion",
+      "interface": "belly aft fixed cradle; thrust +Y",
+      "assembly": "independent propulsion nacelle"
+    }
+  },
+  "next.drive.1.nozzle_lip": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      70.0,
+      0.0,
+      -4.371138828673793e-08,
+      -1.0,
+      579.0,
+      0.0,
+      1.0,
+      -4.371138828673793e-08,
+      -139.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [
+      "ext | Brushed bronze"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.nozzle_lip",
+      "module": "next_propulsion"
+    },
+    "geometry": "68a955a112a8870c8e3f83ea4fb10575e3e9dbb60e6f95c5e8b3c27e408bb4de"
+  },
+  "next.drive.1.petal.00.blade": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      100.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.petal.00.pivot",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.petal.00.blade",
+      "module": "next_propulsion"
+    },
+    "geometry": "8333138161601090ea67b69fd34abcd74aff21a9d5a9b366fe39596e92a9f51f"
+  },
+  "next.drive.1.petal.00.pin": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      100.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.petal.00.pivot",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.petal.00.pin",
+      "module": "next_propulsion"
+    },
+    "geometry": "4d50ad0e8e69704334ab70c4a1fe4e870de18b9013dc12fdfc5d6991f06898b6"
+  },
+  "next.drive.1.petal.00.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      100.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.1.petal.00.pivot",
+      "module": "next_propulsion",
+      "axis_local": "<bpy id property array [3]>",
+      "range_deg": "0,12",
+      "motion_state": "prepared_only"
+    }
+  },
+  "next.drive.1.petal.01.blade": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      95.98075866699219,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -124.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.petal.01.pivot",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.petal.01.blade",
+      "module": "next_propulsion"
+    },
+    "geometry": "933601e874a9be0c6e63a827bf050107a9d77af7e889042b8e487a9ed5de8fee"
+  },
+  "next.drive.1.petal.01.pin": {
+    "type": "MESH",
+    "matrix": [
+      -4.371138828673793e-08,
+      0.8660253882408142,
+      -0.5000000596046448,
+      95.98075866699219,
+      -1.0,
+      -3.785517321830412e-08,
+      2.1855697696082643e-08,
+      567.0,
+      0.0,
+      0.5000000596046448,
+      0.8660253882408142,
+      -124.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.petal.01.pivot",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.petal.01.pin",
+      "module": "next_propulsion"
+    },
+    "geometry": "4d50ad0e8e69704334ab70c4a1fe4e870de18b9013dc12fdfc5d6991f06898b6"
+  },
+  "next.drive.1.petal.01.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      95.98075866699219,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -124.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.1.petal.01.pivot",
+      "module": "next_propulsion",
+      "axis_local": "<bpy id property array [3]>",
+      "range_deg": "0,12",
+      "motion_state": "prepared_only"
+    }
+  },
+  "next.drive.1.petal.02.blade": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      85.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -113.15003967285156,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.petal.02.pivot",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.petal.02.blade",
+      "module": "next_propulsion"
+    },
+    "geometry": "0d96cb11562a2894351f7b990783d7d1a62188f3749c58b298518794abec01e6"
+  },
+  "next.drive.1.petal.02.pin": {
+    "type": "MESH",
+    "matrix": [
+      -4.371138828673793e-08,
+      0.4999999701976776,
+      -0.866025447845459,
+      85.0,
+      -1.0,
+      -5.346582909737663e-08,
+      1.9605055356919365e-08,
+      567.0,
+      -3.650023927548318e-08,
+      0.866025447845459,
+      0.4999999701976776,
+      -113.15003967285156,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.petal.02.pivot",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.petal.02.pin",
+      "module": "next_propulsion"
+    },
+    "geometry": "4d50ad0e8e69704334ab70c4a1fe4e870de18b9013dc12fdfc5d6991f06898b6"
+  },
+  "next.drive.1.petal.02.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      85.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -113.15003967285156,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.1.petal.02.pivot",
+      "module": "next_propulsion",
+      "axis_local": "<bpy id property array [3]>",
+      "range_deg": "0,12",
+      "motion_state": "prepared_only"
+    }
+  },
+  "next.drive.1.petal.03.blade": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      70.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -109.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.petal.03.pivot",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.petal.03.blade",
+      "module": "next_propulsion"
+    },
+    "geometry": "57507e32714f1e00c9d8c45e769a84eefd105e79237373f22ea32409e47e7ad6"
+  },
+  "next.drive.1.petal.03.pin": {
+    "type": "MESH",
+    "matrix": [
+      -4.371138828673793e-08,
+      -4.371138828673793e-08,
+      -1.0,
+      70.0,
+      -1.0,
+      1.910685676922942e-15,
+      4.371138828673793e-08,
+      567.0,
+      0.0,
+      1.0,
+      -4.371138828673793e-08,
+      -109.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.petal.03.pivot",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.petal.03.pin",
+      "module": "next_propulsion"
+    },
+    "geometry": "4d50ad0e8e69704334ab70c4a1fe4e870de18b9013dc12fdfc5d6991f06898b6"
+  },
+  "next.drive.1.petal.03.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      70.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -109.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.1.petal.03.pivot",
+      "module": "next_propulsion",
+      "axis_local": "<bpy id property array [3]>",
+      "range_deg": "0,12",
+      "motion_state": "prepared_only"
+    }
+  },
+  "next.drive.1.petal.04.blade": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      55.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -113.15003967285156,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.petal.04.pivot",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.petal.04.blade",
+      "module": "next_propulsion"
+    },
+    "geometry": "4ae1ce9c69f8afa796380f1988288fae8f02439cc3ff7aa1156b3d3f6013b0ff"
+  },
+  "next.drive.1.petal.04.pin": {
+    "type": "MESH",
+    "matrix": [
+      -4.371138828673793e-08,
+      -0.5000000596046448,
+      -0.8660253882408142,
+      55.0,
+      -1.0,
+      -9.7544363697466e-09,
+      5.610529285604571e-08,
+      567.0,
+      -3.650023927548318e-08,
+      0.8660253882408142,
+      -0.5000000596046448,
+      -113.15003967285156,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.petal.04.pivot",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.petal.04.pin",
+      "module": "next_propulsion"
+    },
+    "geometry": "4d50ad0e8e69704334ab70c4a1fe4e870de18b9013dc12fdfc5d6991f06898b6"
+  },
+  "next.drive.1.petal.04.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      55.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -113.15003967285156,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.1.petal.04.pivot",
+      "module": "next_propulsion",
+      "axis_local": "<bpy id property array [3]>",
+      "range_deg": "0,12",
+      "motion_state": "prepared_only"
+    }
+  },
+  "next.drive.1.petal.05.blade": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      44.01923751831055,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -124.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.petal.05.pivot",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.petal.05.blade",
+      "module": "next_propulsion"
+    },
+    "geometry": "af517ab21ec6c8ccc5face2d62e1ed982e184a340075f9ada21d689991964301"
+  },
+  "next.drive.1.petal.05.pin": {
+    "type": "MESH",
+    "matrix": [
+      -4.371138828673793e-08,
+      -0.8660253882408142,
+      -0.5000000596046448,
+      44.01923751831055,
+      -1.0,
+      6.838821775545512e-08,
+      -3.102908507912616e-08,
+      567.0,
+      6.1066089074302e-08,
+      0.5000000596046448,
+      -0.8660253882408142,
+      -124.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.petal.05.pivot",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.petal.05.pin",
+      "module": "next_propulsion"
+    },
+    "geometry": "4d50ad0e8e69704334ab70c4a1fe4e870de18b9013dc12fdfc5d6991f06898b6"
+  },
+  "next.drive.1.petal.05.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      44.01923751831055,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -124.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.1.petal.05.pivot",
+      "module": "next_propulsion",
+      "axis_local": "<bpy id property array [3]>",
+      "range_deg": "0,12",
+      "motion_state": "prepared_only"
+    }
+  },
+  "next.drive.1.petal.06.blade": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      40.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.petal.06.pivot",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.petal.06.blade",
+      "module": "next_propulsion"
+    },
+    "geometry": "ef8418aed81408b4b9a8113e800b4c3087384c29dfff534bd1e9c88f6d68b4da"
+  },
+  "next.drive.1.petal.06.pin": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      -1.2246468525851679e-16,
+      7.575308304467376e-31,
+      40.0,
+      -1.2246468525851679e-16,
+      -1.0,
+      -1.5099580252808664e-07,
+      567.0,
+      1.8491653769405908e-23,
+      1.5099580252808664e-07,
+      -1.0,
+      -139.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.petal.06.pivot",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.petal.06.pin",
+      "module": "next_propulsion"
+    },
+    "geometry": "4d50ad0e8e69704334ab70c4a1fe4e870de18b9013dc12fdfc5d6991f06898b6"
+  },
+  "next.drive.1.petal.06.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      40.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.1.petal.06.pivot",
+      "module": "next_propulsion",
+      "axis_local": "<bpy id property array [3]>",
+      "range_deg": "0,12",
+      "motion_state": "prepared_only"
+    }
+  },
+  "next.drive.1.petal.07.blade": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      44.01923751831055,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -154.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.petal.07.pivot",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.petal.07.blade",
+      "module": "next_propulsion"
+    },
+    "geometry": "dce67e47d9baf75077b0c74d4a5f698d2845f69850e9e9c04b3ac6fa5dd47713"
+  },
+  "next.drive.1.petal.07.pin": {
+    "type": "MESH",
+    "matrix": [
+      -4.371138828673793e-08,
+      0.8660253882408142,
+      0.5000000596046448,
+      44.01923751831055,
+      1.0,
+      6.838821775545512e-08,
+      -3.102908507912616e-08,
+      567.0,
+      -6.1066089074302e-08,
+      0.5000000596046448,
+      -0.8660253882408142,
+      -154.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.petal.07.pivot",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.petal.07.pin",
+      "module": "next_propulsion"
+    },
+    "geometry": "4d50ad0e8e69704334ab70c4a1fe4e870de18b9013dc12fdfc5d6991f06898b6"
+  },
+  "next.drive.1.petal.07.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      44.01923751831055,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -154.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.1.petal.07.pivot",
+      "module": "next_propulsion",
+      "axis_local": "<bpy id property array [3]>",
+      "range_deg": "0,12",
+      "motion_state": "prepared_only"
+    }
+  },
+  "next.drive.1.petal.08.blade": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      55.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -165.11155700683594,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.petal.08.pivot",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.petal.08.blade",
+      "module": "next_propulsion"
+    },
+    "geometry": "0c351dbfe45fd05ca6f83459297b47c678e1f511121b21f98686bb550a9b22e1"
+  },
+  "next.drive.1.petal.08.pin": {
+    "type": "MESH",
+    "matrix": [
+      -4.371138828673793e-08,
+      0.5000000596046448,
+      0.8660253882408142,
+      55.0,
+      1.0,
+      -9.7544363697466e-09,
+      5.610529285604571e-08,
+      567.0,
+      3.650023927548318e-08,
+      0.8660253882408142,
+      -0.5000000596046448,
+      -165.11155700683594,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.petal.08.pivot",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.petal.08.pin",
+      "module": "next_propulsion"
+    },
+    "geometry": "4d50ad0e8e69704334ab70c4a1fe4e870de18b9013dc12fdfc5d6991f06898b6"
+  },
+  "next.drive.1.petal.08.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      55.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -165.11155700683594,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.1.petal.08.pivot",
+      "module": "next_propulsion",
+      "axis_local": "<bpy id property array [3]>",
+      "range_deg": "0,12",
+      "motion_state": "prepared_only"
+    }
+  },
+  "next.drive.1.petal.09.blade": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      70.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -169.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.petal.09.pivot",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.petal.09.blade",
+      "module": "next_propulsion"
+    },
+    "geometry": "e3f48f717acc303932b5f7a26188d31cdf0ea45ada1311b350f754dd0a7e9aaf"
+  },
+  "next.drive.1.petal.09.pin": {
+    "type": "MESH",
+    "matrix": [
+      -4.371138828673793e-08,
+      4.371138828673793e-08,
+      1.0,
+      70.0,
+      1.0,
+      1.910685676922942e-15,
+      4.371138828673793e-08,
+      567.0,
+      0.0,
+      1.0,
+      -4.371138828673793e-08,
+      -169.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.petal.09.pivot",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.petal.09.pin",
+      "module": "next_propulsion"
+    },
+    "geometry": "4d50ad0e8e69704334ab70c4a1fe4e870de18b9013dc12fdfc5d6991f06898b6"
+  },
+  "next.drive.1.petal.09.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      70.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -169.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.1.petal.09.pivot",
+      "module": "next_propulsion",
+      "axis_local": "<bpy id property array [3]>",
+      "range_deg": "0,12",
+      "motion_state": "prepared_only"
+    }
+  },
+  "next.drive.1.petal.10.blade": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      85.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -165.11155700683594,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.petal.10.pivot",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.petal.10.blade",
+      "module": "next_propulsion"
+    },
+    "geometry": "61af460a9280b45ce1b6fda3593ce066516b9e331f023218237c7995a27a33a6"
+  },
+  "next.drive.1.petal.10.pin": {
+    "type": "MESH",
+    "matrix": [
+      -4.371138828673793e-08,
+      -0.4999999701976776,
+      0.866025447845459,
+      85.0,
+      1.0,
+      -5.346582909737663e-08,
+      1.9605055356919365e-08,
+      567.0,
+      3.650023927548318e-08,
+      0.866025447845459,
+      0.4999999701976776,
+      -165.11155700683594,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.petal.10.pivot",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.petal.10.pin",
+      "module": "next_propulsion"
+    },
+    "geometry": "4d50ad0e8e69704334ab70c4a1fe4e870de18b9013dc12fdfc5d6991f06898b6"
+  },
+  "next.drive.1.petal.10.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      85.0,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -165.11155700683594,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.1.petal.10.pivot",
+      "module": "next_propulsion",
+      "axis_local": "<bpy id property array [3]>",
+      "range_deg": "0,12",
+      "motion_state": "prepared_only"
+    }
+  },
+  "next.drive.1.petal.11.blade": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      95.98075866699219,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -154.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.petal.11.pivot",
+    "materials": [
+      "ext | Graphite"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.petal.11.blade",
+      "module": "next_propulsion"
+    },
+    "geometry": "6d456a8e638fb180ecec2c74b7a1a9772dbd2535698c0989309c5bf07ae5c4a3"
+  },
+  "next.drive.1.petal.11.pin": {
+    "type": "MESH",
+    "matrix": [
+      -4.371138828673793e-08,
+      -0.8660253882408142,
+      0.5000000596046448,
+      95.98075866699219,
+      1.0,
+      -3.785517321830412e-08,
+      2.1855697696082643e-08,
+      567.0,
+      0.0,
+      0.5000000596046448,
+      0.8660253882408142,
+      -154.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.petal.11.pivot",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.petal.11.pin",
+      "module": "next_propulsion"
+    },
+    "geometry": "4d50ad0e8e69704334ab70c4a1fe4e870de18b9013dc12fdfc5d6991f06898b6"
+  },
+  "next.drive.1.petal.11.pivot": {
+    "type": "EMPTY",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      95.98075866699219,
+      0.0,
+      1.0,
+      0.0,
+      567.0,
+      0.0,
+      0.0,
+      1.0,
+      -154.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [],
+    "properties": {
+      "asset_id": "next.drive.1.petal.11.pivot",
+      "module": "next_propulsion",
+      "axis_local": "<bpy id property array [3]>",
+      "range_deg": "0,12",
+      "motion_state": "prepared_only"
+    }
+  },
+  "next.drive.1.saddle.0": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [
+      "ext | Brushed bronze"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.saddle.0",
+      "module": "next_propulsion"
+    },
+    "geometry": "b7b677ef8131cbbc149c46d1d5ac86fbdfa5f75b7446c4e45ee4cf87947a0906"
+  },
+  "next.drive.1.saddle.0.strut.-1": {
+    "type": "MESH",
+    "matrix": [
+      -1.0,
+      -1.5099580252808664e-07,
+      0.0,
+      51.0,
+      1.5099580252808664e-07,
+      -1.0,
+      0.0,
+      400.0,
+      0.0,
+      0.0,
+      1.0,
+      -107.293212890625,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.saddle.0.strut.-1",
+      "module": "next_propulsion"
+    },
+    "geometry": "9862e59f03ad12f29b1f5698f0b97823312dd0a9b6b4df898f03117e8e1bbe50"
+  },
+  "next.drive.1.saddle.0.strut.1": {
+    "type": "MESH",
+    "matrix": [
+      -1.0,
+      -1.5099580252808664e-07,
+      0.0,
+      89.0,
+      1.5099580252808664e-07,
+      -1.0,
+      0.0,
+      400.0,
+      0.0,
+      0.0,
+      1.0,
+      -97.37808227539062,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.saddle.0.strut.1",
+      "module": "next_propulsion"
+    },
+    "geometry": "60ab293247ee31ab46b595da0f97c39089b1f3b81f0d532ce09ac791e7c9bc2f"
+  },
+  "next.drive.1.saddle.1": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [
+      "ext | Brushed bronze"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.saddle.1",
+      "module": "next_propulsion"
+    },
+    "geometry": "b496c1afef820c17703895c7b5a7ee5aa066ff4bf3ccd8acfbe7d9bf8344681c"
+  },
+  "next.drive.1.saddle.1.strut.-1": {
+    "type": "MESH",
+    "matrix": [
+      -1.0,
+      -1.5099580252808664e-07,
+      0.0,
+      51.0,
+      1.5099580252808664e-07,
+      -1.0,
+      0.0,
+      520.0,
+      0.0,
+      0.0,
+      1.0,
+      -97.32705688476562,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.saddle.1.strut.-1",
+      "module": "next_propulsion"
+    },
+    "geometry": "e82e81980fa53d0e2c60f3f07af0e109872248703281caae9b34c7adcb047a8d"
+  },
+  "next.drive.1.saddle.1.strut.1": {
+    "type": "MESH",
+    "matrix": [
+      -1.0,
+      -1.5099580252808664e-07,
+      0.0,
+      89.0,
+      1.5099580252808664e-07,
+      -1.0,
+      0.0,
+      520.0,
+      0.0,
+      0.0,
+      1.0,
+      -84.83547973632812,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [
+      "ext | Titanium"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.saddle.1.strut.1",
+      "module": "next_propulsion"
+    },
+    "geometry": "19cea5c89334108adade48f8f1043a98726f5eddbc6c0327368bd422bc5b0ba1"
+  },
+  "next.drive.1.shell": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      70.0,
+      0.0,
+      1.0,
+      0.0,
+      360.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [
+      "ext | Ceramic violet"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.shell",
+      "module": "next_propulsion"
+    },
+    "geometry": "9b3461e21a6e88ebe2bcfb50a5303379200f298050746ad4f8988e74234bbc0e"
+  },
+  "next.drive.1.status.-1": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      37.599998474121094,
+      0.0,
+      1.0,
+      0.0,
+      454.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.cover.-1.pivot",
+    "materials": [
+      "ext | Cyan signal"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.status.-1",
+      "module": "next_propulsion"
+    },
+    "geometry": "2437c1a1b0c6ca28d09749bcebc694d41110f8144566a76345425a26171213ba"
+  },
+  "next.drive.1.status.1": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      102.4000015258789,
+      0.0,
+      1.0,
+      0.0,
+      454.0,
+      0.0,
+      0.0,
+      1.0,
+      -139.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.cover.1.pivot",
+    "materials": [
+      "ext | Cyan signal"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.status.1",
+      "module": "next_propulsion"
+    },
+    "geometry": "2437c1a1b0c6ca28d09749bcebc694d41110f8144566a76345425a26171213ba"
+  },
+  "next.drive.1.throat": {
+    "type": "MESH",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      70.0,
+      0.0,
+      -4.371138828673793e-08,
+      -1.0,
+      532.0,
+      0.0,
+      1.0,
+      -4.371138828673793e-08,
+      -139.13079833984375,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "parent": "next.drive.1.mount",
+    "materials": [
+      "ext | Cyan signal"
+    ],
+    "properties": {
+      "asset_id": "next.drive.1.throat",
+      "module": "next_propulsion"
+    },
+    "geometry": "c07cffd63eeb44233852472fa27f8cbb1ac7096d56e1aa98c02000a5233486e7"
+  }
+}

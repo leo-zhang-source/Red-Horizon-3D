@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-10-05_2004_alien_decks_v03",
+  "source_runs": [
+    "2026-10-05_1829_front_layout_v02"
+  ],
+  "stage": "3/4 interior structural layout",
+  "current_task": "V03_three_deck_pressure_hull_and_vertical_routes",
+  "status": "validated_architecture_user_review_pending",
+  "attempt_count": 4,
+  "repair_limit": 3,
+  "candidate": {
+    "path": "workfiles/mantis_v03_candidate.blend",
+    "sha256": "286b1f09df311a99d15f40b602d1b0023c00d9ec8d78df19b4fab5139351603c"
+  },
+  "accepted_checkpoint": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-05_2004_alien_decks_v03/models/checkpoints/mantis_lux_v03_review.blend",
+    "sha256": "525919bea994529babbf0fc84db4b0798f993985eb7ab19f33b1019dc6ff8b2d",
+    "scope": "three-deck architectural model; assistant geometry and actual visual review passed, user acceptance pending"
+  },
+  "spec_path": "reports/SPEC.md",
+  "plan_path": "reports/PLAN.md",
+  "manifest_path": "data/scene_manifest.json",
+  "validation": {
+    "structural": {
+      "status": "passed",
+      "evidence": "data/check_reopen.json",
+      "checks": 16
+    },
+    "visual": {
+      "status": "passed",
+      "evidence": "data/visual_review.json",
+      "observed_views": 13
+    },
+    "export": {
+      "status": "passed",
+      "evidence": "data/export_check.json",
+      "checks": 9
+    },
+    "standalone_module": {
+      "status": "passed",
+      "evidence": "data/hub_reopen.json"
+    },
+    "user_acceptance": "pending",
+    "gameplay": "not implemented / not tested"
+  },
+  "known_issues": [
+    "Elevator geometry parked on main deck; animation/control not implemented",
+    "Architectural and selected detail scope; full room art and engineering simulation not completed"
+  ],
+  "blocked_reason": null,
+  "next_action": "User reviews the three-deck architecture and circulation; any further refinement starts a new batch",
+  "repair_count": 3,
+  "updated_at": "2026-10-06T03:40:06.148857+00:00",
+  "evidence": [
+    "data/check_reopen.json",
+    "data/hub_reopen.json",
+    "data/export_check.json",
+    "data/visual_review.json",
+    "reports/delivery.md"
+  ]
+}

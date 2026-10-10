@@ -1,0 +1,85 @@
+{
+  "request": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/data/request_all_checks.json",
+    "sha256": "899e3bc09f6685cd5af02e8354acd150ff2f6814652882cf611210ad8ad97454"
+  },
+  "task": {
+    "operation": "check",
+    "role": "C",
+    "thread_id": "01a119ef-aef0-74e0-8cdd-26096f530faa",
+    "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+    "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+    "writes_model": false,
+    "write_scope": null,
+    "task_evidence": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38/reports/TASK_CONTRACT.md",
+      "sha256": "880705f78961c82d203efc31adb3c33d624bbe06015a332dc8fec8c821d96b76"
+    },
+    "planning_assignment_id": "P38_CORE06_C_REVIEW",
+    "planning_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38/reports/TASK_CONTRACT.md",
+      "sha256": "880705f78961c82d203efc31adb3c33d624bbe06015a332dc8fec8c821d96b76"
+    },
+    "design_contract": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-09_0100_carrier06_design_alignment_v28/reports/DESIGN_BRIEF.md",
+      "sha256": "521977a80a41d8f9d25c76b2ad2f04192a2ae7851585e28bf565c51dc2a5effa"
+    },
+    "design_references": [
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+        "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+      }
+    ],
+    "visual_acceptance": [
+      "Preserve original carrier06 thin curved footprint and Z239 top with source-relative support; no other object changes"
+    ],
+    "inputs": [
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/data/actual_scene.json",
+        "sha256": "68968cad2fd11b23f9dc5d2246558ddd5586ce82cb8686ab2fe289e2b3055929"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/scripts/run_all_checks.py",
+        "sha256": "a7472032766a570c08eb317979a9b91519f1034ab2455066573b0bd22e7f174f"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/scripts/audit_structure.py",
+        "sha256": "b25caaa9ece64da14c13bee7f9ab8113278401cc24e19d23df0aea3df21de54e"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/scripts/audit_contact.py",
+        "sha256": "e61b1d6c4a359db95d1f70b15f66de028460e9dd3154bf127d76c251455c1a0c"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/scripts/audit_pairs.py",
+        "sha256": "fd6dcdb5c06638c861462d8f8ffc08bf34cc755376e81609de7e831b65470fc4"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-09_0100_c_carrier06_trial_review_v01/data/request_all_checks.json",
+        "sha256": "899e3bc09f6685cd5af02e8354acd150ff2f6814652882cf611210ad8ad97454"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-09_0053_carrier06_trial_v57/scripts/trial_supervisor.py",
+        "sha256": "12465ba232f7ccd12574b74eaa9c27921b211db17b39bbc7ad9696ba3352f410"
+      },
+      {
+        "path": "outputs/art/assets/mantis_lux/2026-10-08_2011_main_physical_checks_v43/scripts/supervisor_support.py",
+        "sha256": "b9e70114213f3eb21471c0c6322cce8d19fcbdd55ae62402927becc16b508b7e"
+      },
+      {
+        "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38/reports/TASK_CONTRACT.md",
+        "sha256": "880705f78961c82d203efc31adb3c33d624bbe06015a332dc8fec8c821d96b76"
+      },
+      {
+        "path": "outputs/knowledge/blender_workflow/2026-10-09_0100_carrier06_design_alignment_v28/reports/DESIGN_BRIEF.md",
+        "sha256": "521977a80a41d8f9d25c76b2ad2f04192a2ae7851585e28bf565c51dc2a5effa"
+      }
+    ],
+    "commands_sha256": [
+      "3dca5521931b797fef57ca6515e37ff6eaa6865dfe542563ca60284a8dcc2f1f",
+      "c24cccda9fc066a8bb1515a1ec118d7f461a073924c594f5a76779a87706a7f0"
+    ],
+    "bounded_trial_id": "P38_CARRIER06_BOUNDED_TRIAL"
+  },
+  "registered_at": "2026-10-09T08:18:18.451447+00:00"
+}

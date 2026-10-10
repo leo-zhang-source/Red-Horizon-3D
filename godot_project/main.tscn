@@ -1,0 +1,215 @@
+[gd_scene format=3 uid="uid://c3fw0532n7krd"]
+
+[ext_resource type="PackedScene" uid="uid://gq420gon6kmk" path="res://assets/Red_Horizon_ARES07_Godot_v11.glb" id="1_glb"]
+[ext_resource type="Shape3D" path="res://collision/hangar_collision.res" id="3_col"]
+[ext_resource type="PackedScene" path="res://player/player.tscn" id="4_player"]
+[ext_resource type="Script" uid="uid://cfeewbriokivp" path="res://player/quality.gd" id="5_quality"]
+
+[sub_resource type="Environment" id="Env"]
+background_mode = 1
+background_color = Color(0.5, 0.42, 0.38, 1)
+background_energy_multiplier = 1.9
+ambient_light_source = 2
+ambient_light_color = Color(0.3, 0.26, 0.28, 1)
+tonemap_mode = 4
+tonemap_exposure = 0.90125
+tonemap_white = 6.0
+ssao_enabled = true
+ssao_radius = 0.9
+ssao_intensity = 1.4
+ssao_power = 1.6
+glow_enabled = true
+glow_intensity = 0.1
+glow_bloom = 0.02
+glow_hdr_threshold = 1.95
+fog_enabled = true
+fog_light_color = Color(0.36, 0.22, 0.15, 1)
+fog_light_energy = 0.7
+fog_density = 0.0035
+fog_sky_affect = 0.0
+adjustment_enabled = true
+adjustment_contrast = 1.04
+adjustment_saturation = 1.06
+
+[node name="RedHorizon" type="Node3D" unique_id=1556470609]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1998729136]
+environment = SubResource("Env")
+
+[node name="Aircraft_Service_Key" type="SpotLight3D" parent="." unique_id=2121908581]
+transform = Transform3D(0.857493, 0.401997, -0.321099, 6.43809e-09, 0.624104, 0.781341, 0.514496, -0.669994, 0.535165, -3, 9, 5)
+light_color = Color(0.57, 0.76, 1, 1)
+light_energy = 14.0
+shadow_enabled = true
+shadow_bias = 0.06
+spot_range = 34.0
+spot_angle = 66.0
+spot_angle_attenuation = 0.55
+
+[node name="Aircraft_Warm_Rim" type="SpotLight3D" parent="." unique_id=935000362]
+transform = Transform3D(-0.813733, -0.36686, 0.450835, -7.98417e-08, 0.775645, 0.631169, -0.581238, 0.513603, -0.631169, 5, 9, -7)
+light_color = Color(1, 0.49, 0.24, 1)
+light_energy = 6.6
+shadow_bias = 0.06
+spot_range = 30.0
+spot_angle = 70.0
+spot_angle_attenuation = 0.55
+
+[node name="ControlRoom_CeilingGlow" type="SpotLight3D" parent="." unique_id=163498353]
+transform = Transform3D(-1, 1.58347e-07, -2.45033e-09, 4.77491e-08, 0.316228, 0.948683, 1.50996e-07, 0.948683, -0.316228, 9.6, 8.5, -10)
+light_color = Color(0.18, 0.66, 0.72, 1)
+light_energy = 2.75
+shadow_bias = 0.06
+spot_range = 22.0
+spot_angle = 70.0
+spot_angle_attenuation = 0.55
+
+[node name="Hangar_SoftBounce" type="OmniLight3D" parent="." unique_id=667005140]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 12, -12)
+light_color = Color(0.51, 0.62, 0.73, 1)
+light_energy = 4.0
+shadow_bias = 0.06
+omni_range = 46.0
+
+[node name="Lamp_Area_-9_-19" type="SpotLight3D" parent="." unique_id=447860493]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -9, 10.35, 19)
+light_color = Color(1, 0.63, 0.32, 1)
+light_energy = 2.0
+shadow_bias = 0.06
+spot_range = 30.0
+spot_angle = 78.0
+spot_angle_attenuation = 0.55
+
+[node name="Lamp_Area_-9_-7" type="SpotLight3D" parent="." unique_id=226727676]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -9, 10.35, 7)
+light_color = Color(0.52, 0.76, 0.84, 1)
+light_energy = 8.5
+shadow_enabled = true
+shadow_bias = 0.06
+spot_range = 30.0
+spot_angle = 78.0
+spot_angle_attenuation = 0.55
+
+[node name="Lamp_Area_-9_6" type="SpotLight3D" parent="." unique_id=272708000]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -9, 10.35, -6)
+light_color = Color(0.52, 0.76, 0.84, 1)
+light_energy = 8.5
+shadow_bias = 0.06
+spot_range = 30.0
+spot_angle = 78.0
+spot_angle_attenuation = 0.55
+
+[node name="Lamp_Area_9_-19" type="SpotLight3D" parent="." unique_id=834442851]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 9, 10.35, 19)
+light_color = Color(1, 0.63, 0.32, 1)
+light_energy = 2.0
+shadow_bias = 0.06
+spot_range = 30.0
+spot_angle = 78.0
+spot_angle_attenuation = 0.55
+
+[node name="Lamp_Area_9_-7" type="SpotLight3D" parent="." unique_id=734432907]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 9, 10.35, 7)
+light_color = Color(0.52, 0.76, 0.84, 1)
+light_energy = 8.5
+shadow_enabled = true
+shadow_bias = 0.06
+spot_range = 30.0
+spot_angle = 78.0
+spot_angle_attenuation = 0.55
+
+[node name="Lamp_Area_9_19" type="SpotLight3D" parent="." unique_id=193181415]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 9, 10.35, -19)
+light_color = Color(0.52, 0.76, 0.84, 1)
+light_energy = 5.0
+shadow_bias = 0.06
+spot_range = 30.0
+spot_angle = 78.0
+spot_angle_attenuation = 0.55
+
+[node name="Lamp_Area_9_6" type="SpotLight3D" parent="." unique_id=1243749886]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 9, 10.35, -6)
+light_color = Color(0.52, 0.76, 0.84, 1)
+light_energy = 8.5
+shadow_bias = 0.06
+spot_range = 30.0
+spot_angle = 78.0
+spot_angle_attenuation = 0.55
+
+[node name="Mars_Entrance_Key" type="SpotLight3D" parent="." unique_id=1348840683]
+transform = Transform3D(0.99613, 0.0176582, -0.0861017, 1.69292e-08, 0.979611, 0.200904, 0.0878938, -0.200127, 0.97582, -3, 8, 34)
+light_color = Color(1, 0.48, 0.24, 1)
+light_energy = 32.0
+shadow_enabled = true
+shadow_bias = 0.06
+spot_range = 110.0
+spot_angle = 62.0
+spot_angle_attenuation = 0.55
+
+[node name="Mars_LowSun" type="DirectionalLight3D" parent="." unique_id=762718842]
+transform = Transform3D(0.838387, 0.0668806, -0.540957, 0.479426, 0.381718, 0.790217, 0.259343, -0.921856, 0.287963, 0, 0, 0)
+light_color = Color(1, 0.63, 0.38, 1)
+light_energy = 0.6
+shadow_enabled = true
+directional_shadow_blend_splits = true
+directional_shadow_max_distance = 260.0
+
+[node name="West_RoofBreach_Daylight" type="SpotLight3D" parent="." unique_id=2028428445]
+transform = Transform3D(-0.5547, 0.807783, -0.199486, 1.47275e-08, 0.239753, 0.970834, 0.83205, 0.538522, -0.132991, -16, 14.6, -21)
+light_color = Color(1, 0.48, 0.27, 1)
+light_energy = 8.4
+shadow_enabled = true
+shadow_bias = 0.06
+spot_range = 50.0
+spot_angle = 54.0
+spot_angle_attenuation = 0.55
+
+[node name="GIFill_FloorBounce_Fore" type="SpotLight3D" parent="." unique_id=55319800]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0.35, 11)
+light_color = Color(0.96, 0.9, 0.84, 1)
+light_energy = 17.0
+light_specular = 0.15
+spot_range = 34.0
+spot_attenuation = 0.9
+spot_angle = 100.0
+spot_angle_attenuation = 0.35
+
+[node name="GIFill_FloorBounce_Aft" type="SpotLight3D" parent="." unique_id=698408919]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0.35, -7)
+light_color = Color(0.86, 0.88, 0.95, 1)
+light_energy = 12.0
+light_specular = 0.15
+spot_range = 34.0
+spot_attenuation = 0.9
+spot_angle = 100.0
+spot_angle_attenuation = 0.35
+
+[node name="GIFill_BackWall" type="SpotLight3D" parent="." unique_id=1158939606]
+transform = Transform3D(1, 0, 0, 0, 0.988936, 0.14834, 0, -0.14834, 0.988936, 0, 6.5, -6)
+light_color = Color(0.8, 0.8, 0.88, 1)
+light_energy = 9.5
+light_specular = 0.15
+spot_range = 26.0
+spot_attenuation = 0.9
+spot_angle = 105.0
+spot_angle_attenuation = 0.35
+
+[node name="Camera_01_Player_175cm" type="Camera3D" parent="." unique_id=1554776545]
+transform = Transform3D(0.961524, -0.023981, -0.273672, -3.53713e-09, 0.996183, -0.0872922, 0.274721, 0.0839336, 0.957854, -5, 1.75, 17)
+fov = 47.52
+far = 900.0
+
+[node name="Scene" parent="." unique_id=1290281147 instance=ExtResource("1_glb")]
+
+[node name="WorldCollision" type="StaticBody3D" parent="." unique_id=1802715248]
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="WorldCollision" unique_id=768508915]
+shape = ExtResource("3_col")
+
+[node name="Player" parent="." unique_id=56550150 instance=ExtResource("4_player")]
+transform = Transform3D(0.961524, 0, 0.274721, 0, 1, 0, -0.274721, 0, 0.961524, -5, 0.15, 17)
+
+[node name="Quality" type="CanvasLayer" parent="." unique_id=77130681]
+script = ExtResource("5_quality")
+start_preset = 1

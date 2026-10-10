@@ -1,0 +1,86 @@
+[
+  {
+    "label": "authored logic plane stays3840x2160",
+    "pass": true
+  },
+  {
+    "label": "BGM remains Music, looping,-21.4dB",
+    "pass": true
+  },
+  {
+    "label": "main audio remains SFX",
+    "pass": true
+  },
+  {
+    "label": "Space starts without dash",
+    "pass": true
+  },
+  {
+    "label": "Esc opens legacy local pause",
+    "pass": true
+  },
+  {
+    "label": "Space resumes without accidental dash",
+    "pass": true
+  },
+  {
+    "label": "movement plus Space starts first-style dash",
+    "pass": true
+  },
+  {
+    "label": "dash recharges exactly one charge",
+    "pass": true
+  },
+  {
+    "label": "Reaper3D lock freezes height and position",
+    "pass": true
+  },
+  {
+    "label": "moving vertically escapes locked laser",
+    "pass": true
+  },
+  {
+    "label": "locked beam3D line hits core",
+    "pass": true
+  },
+  {
+    "label": "boss laser real timer reaches sweep",
+    "pass": true
+  },
+  {
+    "label": "active rendered beam and test share segment",
+    "pass": true
+  },
+  {
+    "label": "pause freezes original boss laser",
+    "pass": true
+  },
+  {
+    "label": "resize scales UI viewport",
+    "pass": true
+  },
+  {
+    "label": "resize leaves3D positions and simulation bounds stable",
+    "pass": true
+  },
+  {
+    "label": "R resets even from pause through input",
+    "pass": true
+  },
+  {
+    "label": "mouse starts and latches fire",
+    "pass": true
+  },
+  {
+    "label": "start click cannot fire until released",
+    "pass": true
+  },
+  {
+    "label": "release then press allows fire",
+    "pass": true
+  },
+  {
+    "label": "resume requires new trigger release",
+    "pass": true
+  }
+]

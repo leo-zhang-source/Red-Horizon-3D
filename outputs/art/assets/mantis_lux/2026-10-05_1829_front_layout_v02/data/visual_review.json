@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "scope": "stage 3 revised blockout, not user acceptance",
+  "observed": {
+    "hero": "Viewed actual R2 image: unchanged manta silhouette, front cannon readable, portal occupies a small fraction of the prow.",
+    "front": "Viewed actual R2 image: full laser aperture now visible, no hull strip crossing emitter; small portal sits next to central cannon.",
+    "entry": "Viewed actual R2 image: three parallel reference craft and compact deck visible; frame recessed under forward armor, no outsized wing gate.",
+    "laser": "Viewed actual R2 image: red rings unobstructed, local shell opening fits muzzle. Coarse mechanical detailing remains blockout scope.",
+    "mission": "Viewed R2 cutaway: small front tunnel opens to air gallery, landing area, multiple human map rooms and final core; shoulder walls now close the width transition.",
+    "maps": "Viewed R2 top map: nine rooms, two visibly distinct cyan intel zones, two loops, continuous corridors to core; entire nine-room portion framed, landing cropped intentionally.",
+    "cargo": "Viewed R2 eye-height image: camera now in clear aisle; walls, ceiling, cargo blocks and 1.8m figure visible. Rough placeholders, not final room art.",
+    "hangar": "Viewed R2: both 30m shoulder gaps are sealed, landing reference craft visible ahead, human exit reads as small doorway.",
+    "top": "Viewed R2: overall silhouette and four original turrets retained, central muzzle aperture replaces obstructing lip.",
+    "rear": "Viewed R2: rear and side silhouette retained, no new portal or deck on wings."
+  },
+  "pending": [],
+  "reviewer": "assistant actual image inspection",
+  "user_acceptance": "pending",
+  "limitations": [
+    "Blockout geometry and placeholders only",
+    "No animation collision sweep, gameplay or real-time engine validation"
+  ]
+}

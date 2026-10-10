@@ -1,0 +1,693 @@
+{
+  "status": "one 2D proposal only; no candidate mesh/geometry or geometry validation",
+  "definitions": {
+    "S": "highest actual valid original source surface over XY; NEVER central drawing plane",
+    "F": "exact original eight-vertex seat footprint",
+    "h": "h(t)=0 if t<=0; 3*t*t-2*t*t*t if 0<t<1; 1 if t>=1",
+    "yc": "(80.5 - 881.2836908722468)/1.005502953211931",
+    "b": "76.5+4*h((y+781)/8)",
+    "Q": "h((y+824)/(yc+824))",
+    "Wx": "1-h((abs(x)-44)/22)",
+    "Gx": "h((abs(x)-36)/6)*(1-h((abs(x)-48)/18))",
+    "Gy": "h((y+805)/10)*(1-h((y+773)/21))",
+    "T": "min(S+22.150,83.0,S+0.5+Q*Wx*max(0,b-S-0.5)+2.5*Gx*Gy)",
+    "seat_domain": "(x,y) in F; S+0.008 <= z <= T",
+    "foundation_domain": "same actual original 64-gon annulus XY A38, b(y)<=z<=83; inner/outer footprint unchanged",
+    "E38": "actual frozen B38 yaw_bridge neutral XY polygon, not refitted ideal ellipse",
+    "P36": "actual frozen B38 foundation outer XY 64-gon",
+    "Rbar": "rectangle X[-60,60], Y[-799,-779]",
+    "frame_domain": "E38 intersect (P36 union Rbar), Z[84.5,87.5]",
+    "target_contact_D": "A38 intersect {y>=yc}; endpoints/zero-area boundaries counted once",
+    "target_true_area": "Aplan = integral over target_contact_D of sqrt(1+(db/dy)^2) dX dY",
+    "target_projected_fraction": "area_XY(actual contact) / area_XY(complete original annulus A38) >= 0.55; do NOT use actual 3D lower-surface area as denominator"
+  },
+  "constants": {
+    "h_span_b_y": [
+      -781,
+      -773
+    ],
+    "foundation_bottom_range": [
+      76.5,
+      80.5
+    ],
+    "foundation_top": 83,
+    "shoulder_added_height_parameter": 2.5,
+    "fixed_seat_top_cap": 83,
+    "seat_actual_thickness_cap": 22.142,
+    "seat_bottom_gap": 0.008,
+    "seat_min_top_offset": 0.5,
+    "frame_z": [
+      84.5,
+      87.5
+    ],
+    "x_core_plateau": 44,
+    "outer_shoulder_end": 66,
+    "shoulder_x_rise": [
+      36,
+      42
+    ],
+    "shoulder_x_fall": [
+      48,
+      66
+    ],
+    "shoulder_y_rise": [
+      -805,
+      -795
+    ],
+    "shoulder_y_fall": [
+      -773,
+      -752
+    ]
+  },
+  "scope_ids": [
+    "B14.laser.fitted_plinth",
+    "B14.laser.foundation",
+    "B21.laser.support.yaw_bridge",
+    "B14.laser.yoke.-1",
+    "B14.laser.yoke.1"
+  ],
+  "unchanged": {
+    "body_ids": [
+      "B14.laser.optical_hull",
+      "B14.laser.rear_collar",
+      "B14.laser.muzzle_armor",
+      "B14.laser.focus_bezel",
+      "B14.laser.focus_outer",
+      "B14.laser.focus_red",
+      "B14.laser.recessed_lens",
+      "B14.laser.inner_optic",
+      "B14.laser.dorsal_cap"
+    ],
+    "body_delta_from_B24": [
+      0,
+      -8,
+      0
+    ],
+    "shaft_delta_from_B24": [
+      0,
+      -16,
+      -14
+    ],
+    "root_transforms": "exact B38 actual roots, including platform Z62.76020431518555 (not B34 ideal decimal)",
+    "world_yaw": [
+      -25,
+      25
+    ],
+    "pitch": [
+      0,
+      20
+    ],
+    "fixed_seat_footprint": [
+      [
+        -54,
+        -824
+      ],
+      [
+        54,
+        -824
+      ],
+      [
+        66,
+        -812
+      ],
+      [
+        66,
+        -764
+      ],
+      [
+        54,
+        -752
+      ],
+      [
+        -54,
+        -752
+      ],
+      [
+        -66,
+        -764
+      ],
+      [
+        -66,
+        -812
+      ]
+    ],
+    "fixed_seat_bottom_gap": 0.008,
+    "fixed_seat_floor_upper_minimum": 0.5,
+    "fixed_seat_max_allowed_vertical_solid_thickness": 22.142,
+    "foundation_radii": [
+      14,
+      36
+    ],
+    "bearing": {
+      "id": "B14.laser.bearing",
+      "cross_section_radius_z": [
+        [
+          14,
+          83
+        ],
+        [
+          35,
+          83
+        ],
+        [
+          35,
+          84
+        ],
+        [
+          33,
+          84
+        ],
+        [
+          33,
+          84.5
+        ],
+        [
+          14,
+          84.5
+        ]
+      ],
+      "material": "B14.titanium"
+    },
+    "inlay": {
+      "id": "B14.laser.bearing_inlay",
+      "radii": [
+        33,
+        35
+      ],
+      "z": [
+        84,
+        84.5
+      ],
+      "material": "B14.muted_bronze"
+    },
+    "yoke_x_intervals": [
+      [
+        -60,
+        -48
+      ],
+      [
+        48,
+        60
+      ]
+    ],
+    "yoke_contact_patches": [
+      {
+        "x": [
+          -60,
+          -48
+        ],
+        "y": [
+          -799,
+          -779
+        ],
+        "z": 87.5,
+        "area": 240
+      },
+      {
+        "x": [
+          48,
+          60
+        ],
+        "y": [
+          -799,
+          -779
+        ],
+        "z": 87.5,
+        "area": 240
+      }
+    ],
+    "foundation_partial_contact_fraction_min": 0.55,
+    "interface_area_tolerance_fraction": 0.01,
+    "materials": "all exact original bindings and datablocks",
+    "license_count": 10,
+    "new_ids": [],
+    "removed_ids": []
+  },
+  "yoke_yz_profile": [
+    [
+      -799,
+      87.5
+    ],
+    [
+      -779,
+      87.5
+    ],
+    [
+      -738,
+      98
+    ],
+    [
+      -732,
+      108
+    ],
+    [
+      -732,
+      126
+    ],
+    [
+      -748,
+      137
+    ],
+    [
+      -764,
+      134
+    ],
+    [
+      -782,
+      114
+    ],
+    [
+      -799,
+      106
+    ]
+  ],
+  "old_B34": {
+    "foundation": {
+      "id": "B14.laser.foundation",
+      "radii": [
+        14,
+        36
+      ],
+      "z": [
+        80.5,
+        83
+      ],
+      "material": "B14.ceramic_violet",
+      "bottom_contact": "only actual seat plateau intersection with annulus; other rear sector is genuine annular cantilever, no hidden support column"
+    },
+    "yaw_frame": {
+      "id": "B21.laser.support.yaw_bridge",
+      "ellipse": [
+        64,
+        32
+      ],
+      "z": [
+        84.5,
+        87.5
+      ],
+      "material": "B14.titanium"
+    },
+    "yokes": {
+      "ids": [
+        "B14.laser.yoke.-1",
+        "B14.laser.yoke.1"
+      ],
+      "x_intervals": [
+        [
+          -60,
+          -48
+        ],
+        [
+          48,
+          60
+        ]
+      ],
+      "yz_profile": [
+        [
+          -799,
+          87.5
+        ],
+        [
+          -779,
+          87.5
+        ],
+        [
+          -734,
+          107
+        ],
+        [
+          -732,
+          126
+        ],
+        [
+          -748,
+          137
+        ],
+        [
+          -764,
+          134
+        ],
+        [
+          -780,
+          106
+        ],
+        [
+          -803,
+          100
+        ],
+        [
+          -803,
+          94
+        ]
+      ],
+      "material": "B14.titanium",
+      "contact_patches": [
+        {
+          "x": [
+            -60,
+            -48
+          ],
+          "y": [
+            -799,
+            -779
+          ],
+          "z": 87.5,
+          "area": 240
+        },
+        {
+          "x": [
+            48,
+            60
+          ],
+          "y": [
+            -799,
+            -779
+          ],
+          "z": 87.5,
+          "area": 240
+        }
+      ]
+    }
+  },
+  "old_B34_seat": {
+    "id": "B14.laser.fitted_plinth",
+    "footprint": [
+      [
+        -54,
+        -824
+      ],
+      [
+        54,
+        -824
+      ],
+      [
+        66,
+        -812
+      ],
+      [
+        66,
+        -764
+      ],
+      [
+        54,
+        -752
+      ],
+      [
+        -54,
+        -752
+      ],
+      [
+        -66,
+        -764
+      ],
+      [
+        -66,
+        -812
+      ]
+    ],
+    "upper_planes": {
+      "plateau": [
+        0,
+        0,
+        80.5
+      ],
+      "aft_longitudinal": [
+        0,
+        1.005502953211931,
+        881.2836908722468
+      ],
+      "right_chamfer": [
+        -1.6,
+        0,
+        144.5
+      ],
+      "left_chamfer": [
+        1.6,
+        0,
+        144.5
+      ]
+    },
+    "floor_upper_minimum": 0.5,
+    "bottom_gap": 0.008,
+    "top_rule": "max(actual highest source+.5,min(declared4planes))",
+    "max_allowed_vertical_solid_thickness": 22.142,
+    "material": "B14.ceramic_violet",
+    "tail_ramp_angle_deg": 45.157215027830446
+  },
+  "old_B51_changes": [
+    {
+      "id": "B14.laser.fitted_plinth",
+      "field": "fixed_seat.upper_planes",
+      "before": {
+        "plateau": [
+          0,
+          0,
+          80.5
+        ],
+        "aft_longitudinal": [
+          0,
+          1.005502953211931,
+          881.2836908722468
+        ],
+        "right_chamfer": [
+          -1.6,
+          0,
+          144.5
+        ],
+        "left_chamfer": [
+          1.6,
+          0,
+          144.5
+        ]
+      },
+      "after": {
+        "plateau": [
+          0,
+          0,
+          74.0
+        ],
+        "aft_longitudinal": [
+          0,
+          1.005502953211931,
+          874.7836908722468
+        ],
+        "right_chamfer": [
+          -1.6,
+          0,
+          138.0
+        ],
+        "left_chamfer": [
+          1.6,
+          0,
+          138.0
+        ]
+      },
+      "effect": "降低原楔面；保留真实源域和0.5m最小座厚，不靠外包蒙皮隐藏楔台"
+    },
+    {
+      "id": "B14.laser.foundation",
+      "field": "foundation.z",
+      "before": [
+        80.5,
+        83
+      ],
+      "after": {
+        "bottom": "max(74.0, S(x,y)+0.5)",
+        "top": 83.0
+      },
+      "effect": "环壁名义最大厚9m；在升高舰面处收短，保留后扇区开放空气；S为原始全源最高有效表面，不用单一近似平面替代"
+    },
+    {
+      "id": "B21.laser.support.yaw_bridge",
+      "field": "yaw_frame.ellipse",
+      "before": [
+        64,
+        32
+      ],
+      "after": {
+        "planar_domain": "union of regular 64-gon radius 35 centred (0,-789), and rectangle [-60,60] x [-799,-779]",
+        "z": [
+          84.5,
+          87.5
+        ],
+        "polygon_phase": "theta_i=2*pi*i/64, i=0..63; exact same phase as original bearing"
+      },
+      "effect": "取消宽椭圆盘前后长边；中心圆层配横向连续托梁，非相交网格叠放"
+    },
+    {
+      "id": "B14.laser.yoke.-1",
+      "field": "yokes.yz_profile",
+      "before": [
+        [
+          -799,
+          87.5
+        ],
+        [
+          -779,
+          87.5
+        ],
+        [
+          -734,
+          107
+        ],
+        [
+          -732,
+          126
+        ],
+        [
+          -748,
+          137
+        ],
+        [
+          -764,
+          134
+        ],
+        [
+          -780,
+          106
+        ],
+        [
+          -803,
+          100
+        ],
+        [
+          -803,
+          94
+        ]
+      ],
+      "after": [
+        [
+          -799,
+          87.5
+        ],
+        [
+          -779,
+          87.5
+        ],
+        [
+          -738,
+          98
+        ],
+        [
+          -732,
+          108
+        ],
+        [
+          -732,
+          126
+        ],
+        [
+          -748,
+          137
+        ],
+        [
+          -764,
+          134
+        ],
+        [
+          -782,
+          114
+        ],
+        [
+          -799,
+          106
+        ]
+      ],
+      "effect": "后脚竖向增厚、拓宽斜臂下轮廓；足底20m和X厚12m不变，不拉动轴帽"
+    },
+    {
+      "id": "B14.laser.yoke.1",
+      "field": "yokes.yz_profile",
+      "before": [
+        [
+          -799,
+          87.5
+        ],
+        [
+          -779,
+          87.5
+        ],
+        [
+          -734,
+          107
+        ],
+        [
+          -732,
+          126
+        ],
+        [
+          -748,
+          137
+        ],
+        [
+          -764,
+          134
+        ],
+        [
+          -780,
+          106
+        ],
+        [
+          -803,
+          100
+        ],
+        [
+          -803,
+          94
+        ]
+      ],
+      "after": [
+        [
+          -799,
+          87.5
+        ],
+        [
+          -779,
+          87.5
+        ],
+        [
+          -738,
+          98
+        ],
+        [
+          -732,
+          108
+        ],
+        [
+          -732,
+          126
+        ],
+        [
+          -748,
+          137
+        ],
+        [
+          -764,
+          134
+        ],
+        [
+          -782,
+          114
+        ],
+        [
+          -799,
+          106
+        ]
+      ],
+      "effect": "后脚竖向增厚、拓宽斜臂下轮廓；足底20m和X厚12m不变，不拉动轴帽"
+    }
+  ],
+  "approval": "A2221 grants proposal exploration only, not these surface/air/area values",
+  "new_ids": [],
+  "removed_ids": [],
+  "unknown": [
+    "actual target areas",
+    "full source feasibility",
+    "exact air connectivity/visibility",
+    "95 internal pair outcomes",
+    "Mask/copper/containment",
+    "continuous E1",
+    "entry",
+    "new material/light visual result"
+  ]
+}

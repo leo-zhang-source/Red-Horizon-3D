@@ -1,0 +1,1173 @@
+{
+  "logical_tables": [
+    {
+      "table": "K_pair_coverage",
+      "maximum_rows": 2000000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 8388612194304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_representation.py",
+          "line": 68,
+          "expression": "E.emit('K_pair_coverage',r)"
+        }
+      ]
+    },
+    {
+      "table": "K_source_pair_coverage",
+      "maximum_rows": 2000000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 8388612194304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_representation.py",
+          "line": 74,
+          "expression": "E.emit('K_source_pair_coverage',r)"
+        }
+      ]
+    },
+    {
+      "table": "Q_boundary_strata",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "coherent_bridge.py",
+          "line": 163,
+          "expression": "E.emit('Q_boundary_strata',{'dimension':0,'point':p,'old_closed_owners':owners,'new_target_required':not owners,'boundary_source':sid})"
+        },
+        {
+          "script": "coherent_bridge.py",
+          "line": 165,
+          "expression": "E.emit('Q_boundary_strata',{'dimension':1,'edge':[u,v],'old_closed_owners':owners,'new_target_required':not owners,'boundary_source':sid})"
+        }
+      ]
+    },
+    {
+      "table": "arrangement_steps",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "atlas.py",
+          "line": 22,
+          "expression": "E.emit('arrangement_steps',{'constraint_id':cid,'old':poly,'new':pieces,'line':line})"
+        }
+      ]
+    },
+    {
+      "table": "atlas_cells",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "qualify.py",
+          "line": 87,
+          "expression": "E.emit('atlas_cells',cell)"
+        }
+      ]
+    },
+    {
+      "table": "atlas_domain_partition",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "qualify.py",
+          "line": 89,
+          "expression": "E.emit('atlas_domain_partition',{'id':pid+'.atlas_partition','domain':domain,'cell_ids':[c['id'] for c in qualified],'boundary_constraint_ids':[b[0] for b in boundaries],'proof':'initial exact ear triangulation plus recorded convex halfplane splits; every split preserves both closed halves and positive interiors without overlap'})"
+        }
+      ]
+    },
+    {
+      "table": "attachment_mappings",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "represent.py",
+          "line": 162,
+          "expression": "E.emit('attachment_mappings',{'id':mid,'attachment_id':a['id'],'attachment_triangle_id':tid,'domain':q,'lambda_at_vertices':lam,'image_uv':[(l[1],l[2]) for l in lam],'attachment_topology_id':a['attachment_topology_id'],'exterior_face_id':None,'reference_ids':a['reference_ids']})"
+        }
+      ]
+    },
+    {
+      "table": "attachment_topology",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_representation.py",
+          "line": 24,
+          "expression": "E.emit('attachment_topology',{'id':foot['id']+'.attachment_topology','foot_id':foot['id'],'domain':ring(foot['polygon_xy']),'attachment_ids':[a['id'] for a in attached],'area':actual,'boundary_edges':list(edges(ring(foot['polygon_xy']))),'foot_wall_faces':[f['id'] for f in R.faces if f['role']=='foot_side' and any(k.startswith(foot['id']+'.') for k in f['references'])],'plate_cutout_boundary':'same lower layer vertex IDs, complete halfedge test','exterior_face_ids_for_internal_area':[]})"
+        }
+      ]
+    },
+    {
+      "table": "attachment_triangles",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "represent.py",
+          "line": 154,
+          "expression": "E.emit('attachment_triangles',{'id':virtual[-1][0],'foot_id':fid,'domain':t,'boundary_vertex_ids':ids,'ideal':xyz,'simulated':sim,'exterior_face_id':None})"
+        }
+      ]
+    },
+    {
+      "table": "boundary_highest",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "qualify.py",
+          "line": 114,
+          "expression": "E.emit('boundary_highest',{'cell_id':cell['id'],'point':p,'highest_z':hi,'highest_ids':ids,'all_covering_heights':heights,'interior_H_at_point':height(cell['highest_field'],p)})"
+        }
+      ]
+    },
+    {
+      "table": "bridge_correspondence",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_representation.py",
+          "line": 177,
+          "expression": "E.emit('bridge_correspondence',{'id':'bridge.%04d'%s['id'],'original_surface_id':s['id'],'reference_ids':[lower,upper],'mapping_ids':[m['id'] for m in R.maps if lower in m['reference_ids'] or upper in m['reference_ids']],'target_nominal_thickness':Q(3),'component_id':'B26.inner.1'})"
+        }
+      ]
+    },
+    {
+      "table": "bridge_plane_audit",
+      "maximum_rows": 1840,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 7721713664,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "qualify.py",
+          "line": 42,
+          "expression": "E.emit('bridge_plane_audit',{'id':'bridge.audit.%04d'%s['id'],'surface':s['id'],'bottom_vertices':v,'priority_field':pl,'stored_plane':stored,'residuals':residual,'extrema':[min(residual),max(residual)]})"
+        }
+      ]
+    },
+    {
+      "table": "bridge_plate_original_interface_errors",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_coherent.py",
+          "line": 211,
+          "expression": "E.emit('bridge_plate_original_interface_errors',{'id':rid+'.'+ref['id'],'original_reference_id':ref['id'],'reference_S':S,'K_star_mapping':xyz,'domain':[uv[k] for k in inds]})"
+        }
+      ]
+    },
+    {
+      "table": "bridge_side_correspondence",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_representation.py",
+          "line": 218,
+          "expression": "E.emit('bridge_side_correspondence',{'id':'bridge.'+side+'.%04d'%si,'original_side_segment':s,'ordered_edge_segments':segments,'full_interval':[Q(0),Q(1)]})"
+        }
+      ]
+    },
+    {
+      "table": "completion_target",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "coherent_bridge.py",
+          "line": 146,
+          "expression": "E.emit('completion_target',rec)"
+        }
+      ]
+    },
+    {
+      "table": "contact_regions",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_representation.py",
+          "line": 140,
+          "expression": "E.emit('contact_regions',{'id':f['id']+'.'+r['id'],'face_id':f['id'],'source_id':r['id'],'domain':domain,'gap_values':gaps,'minimum':min(gaps),'maximum':max(gaps),'within_002_subdomain':near,'target_sole_offset':Q(1,200),'stage':'simulated'})"
+        }
+      ]
+    },
+    {
+      "table": "containment",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_representation.py",
+          "line": 91,
+          "expression": "E.emit('containment',{'point_component':i,'against_component':j,'point':p,'direction':direction,'crossings':crossings,'classification':'outside' if len(crossings)%2==0 else 'inside'})"
+        }
+      ]
+    },
+    {
+      "table": "declared_sources",
+      "maximum_rows": 87,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 369098752,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "qualify.py",
+          "line": 33,
+          "expression": "E.emit('declared_sources',{'id':base,'part_id':p['id'],'source':s['source'],'plane':tuple(Q(x) for x in s['plane']),'domain':s['polygon'],'derived_ids':[base+'.lower',base+'.upper']})"
+        }
+      ]
+    },
+    {
+      "table": "ear_collinear_removal",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "planar.py",
+          "line": 118,
+          "expression": "E.emit('ear_collinear_removal',{'atom':atom_id,'occurrence':walk[i],'retained_in_edge_ledger':True})"
+        }
+      ]
+    },
+    {
+      "table": "ear_hole_connections",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "planar.py",
+          "line": 109,
+          "expression": "E.emit('ear_hole_connections',{'atom':atom_id,'hole':ri,'selected_key':key,'candidate_keys':[x[0] for x in sorted(choices)]})"
+        }
+      ]
+    },
+    {
+      "table": "edge_classification_v2",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_coherent.py",
+          "line": 170,
+          "expression": "E.emit('edge_classification_v2',rec)"
+        },
+        {
+          "script": "check_coherent.py",
+          "line": 153,
+          "expression": "E.emit('edge_classification_v2',rec)"
+        },
+        {
+          "script": "check_coherent.py",
+          "line": 232,
+          "expression": "E.emit('edge_classification_v2',rec)"
+        },
+        {
+          "script": "check_fields.py",
+          "line": 55,
+          "expression": "E.emit('edge_classification_v2',rec)"
+        }
+      ]
+    },
+    {
+      "table": "edge_maps",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_representation.py",
+          "line": 186,
+          "expression": "E.emit('edge_maps',{'id':'edge.%d.%d'%key,'interval':[Q(0),Q(1)],'sides':sides,'shared_storage_ids':[a,b],'ideal_coefficients':[v['V_star'],sub(w['V_star'],v['V_star'])],'simulated_coefficients':[v['V32_Q'],sub(w['V32_Q'],v['V32_Q'])],'evaluated_coefficients':None,'actual_status':'unverified'})"
+        }
+      ]
+    },
+    {
+      "table": "error_bounds",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "represent.py",
+          "line": 143,
+          "expression": "E.emit('error_bounds',rec)"
+        }
+      ]
+    },
+    {
+      "table": "expected_M",
+      "maximum_rows": 1,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 8388608,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": false,
+      "locations": [
+        {
+          "script": "worker.py",
+          "line": 41,
+          "expression": "E.emit('expected_M',expected)"
+        }
+      ]
+    },
+    {
+      "table": "expected_plate_interfaces",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_fields.py",
+          "line": 30,
+          "expression": "E.emit('expected_plate_interfaces',rec)"
+        }
+      ]
+    },
+    {
+      "table": "exterior_band_actual_support",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_coherent.py",
+          "line": 338,
+          "expression": "E.emit('exterior_band_actual_support',{'id':record['id']+'.'+stage,'domain':domain,'actual_face_partition':pieces,'stage':stage,'exterior_not_virtual_internal':True})"
+        }
+      ]
+    },
+    {
+      "table": "finite_faces",
+      "maximum_rows": 20000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 83890274304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "represent.py",
+          "line": 111,
+          "expression": "E.emit('finite_faces',rec)"
+        }
+      ]
+    },
+    {
+      "table": "finite_vertices",
+      "maximum_rows": 15000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 62918754304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "represent.py",
+          "line": 107,
+          "expression": "E.emit('finite_vertices',rec)"
+        }
+      ]
+    },
+    {
+      "table": "fixed_K_region_definition",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "coherent_bridge.py",
+          "line": 132,
+          "expression": "E.emit('fixed_K_region_definition',{'method':'maximal_patch_components_across_nonprotected_edges_then_boundary_only_retriangulation_with_W_lift','patch_regions':self.region_of_patch,'no_alternate':True})"
+        }
+      ]
+    },
+    {
+      "table": "geometry_error",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_coherent.py",
+          "line": 69,
+          "expression": "E.emit('geometry_error',{'id':mid+'.'+rid,'role_id':mid,'S_values':S,'G_values':G,'K_star_values':ks,'G_minus_S':[sub(a,b) for a,b in zip(G,S)],'K_star_minus_G':[sub(a,b) for a,b in zip(ks,G)],'bernstein_vectors_Kstar_minus_S':d,'exact_norm_bound':upper_sqrt(max(dot(x,x) for x in d)),'same_cumulative_budget':True,'all_XYZ':True})"
+        }
+      ]
+    },
+    {
+      "table": "h_ear_sequence",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "planar.py",
+          "line": 135,
+          "expression": "E.emit('h_ear_sequence',{'atom':atom_id,'selected_key':key,'valid_keys':[x[0] for x in sorted(choices)],'rejections':rejections,'triangle':t})"
+        }
+      ]
+    },
+    {
+      "table": "halfedges",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_representation.py",
+          "line": 34,
+          "expression": "E.emit('halfedges',{'id':'edge.%d.%d'%e,'edge':e,'incident':v})"
+        }
+      ]
+    },
+    {
+      "table": "highest_splits",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "atlas.py",
+          "line": 39,
+          "expression": "E.emit('highest_splits',{'left':a['id'],'right':b['id'],'old':p,'new':cc,'difference':diff})"
+        }
+      ]
+    },
+    {
+      "table": "independent_Q_certificate",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_coherent.py",
+          "line": 50,
+          "expression": "E.emit('independent_Q_certificate',{'id':q['id'],'old_positive_overlap':False,'inside_L':True,'boundary_membership_separate':True})"
+        }
+      ]
+    },
+    {
+      "table": "independent_h_partition_pairs",
+      "maximum_rows": 2000000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 8388612194304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_coherent.py",
+          "line": 33,
+          "expression": "E.emit('independent_h_partition_pairs',r)"
+        }
+      ]
+    },
+    {
+      "table": "independent_original_edge_semantics",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_coherent.py",
+          "line": 59,
+          "expression": "E.emit('independent_original_edge_semantics',{'id':er['id'],'left':left,'right':right,'expected_class':expected,'side_probe_rule':'exact open halfedge side with half minimum positive intersection with all original support lines','derived_from_original_inputs_not_K':True})"
+        }
+      ]
+    },
+    {
+      "table": "internal_attachments",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "represent.py",
+          "line": 43,
+          "expression": "E.emit('internal_attachments',self.attachments[-1])"
+        }
+      ]
+    },
+    {
+      "table": "internal_shell_intersection_subset",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_coherent.py",
+          "line": 316,
+          "expression": "E.emit('internal_shell_intersection_subset',dict(subset,internal_id=a['id'],face_id=f['id']))"
+        }
+      ]
+    },
+    {
+      "table": "mappings",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "represent.py",
+          "line": 130,
+          "expression": "E.emit('mappings',record)"
+        }
+      ]
+    },
+    {
+      "table": "minimum_distance_pairs",
+      "maximum_rows": 2000000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 8388612194304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_representation.py",
+          "line": 229,
+          "expression": "E.emit('minimum_distance_pairs',rec)"
+        },
+        {
+          "script": "check_representation.py",
+          "line": 228,
+          "expression": "E.emit('minimum_distance_pairs',{'foot_id':fid,'face_id':face['id'],'source_id':r['id'],'excluded_lower_bound_squared':lower,'current_best_squared':best})"
+        }
+      ]
+    },
+    {
+      "table": "original_edge_classification",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "coherent_bridge.py",
+          "line": 115,
+          "expression": "E.emit('original_edge_classification',rec)"
+        }
+      ]
+    },
+    {
+      "table": "original_sources",
+      "maximum_rows": 3863,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 16206790656,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "qualify.py",
+          "line": 14,
+          "expression": "E.emit('original_sources',dict(rec,vertex_indices=t['vertex_indices'],vertices_binary64_hex=[[bithex(x,64) for x in p] for p in v],vertices_Q=v,z_interval=[min(p[2] for p in v),max(p[2] for p in v)]))"
+        }
+      ]
+    },
+    {
+      "table": "parameter_chart",
+      "maximum_rows": 2,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 12582912,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": false,
+      "locations": [
+        {
+          "script": "coherent_bridge.py",
+          "line": 29,
+          "expression": "E.emit('parameter_chart',chart)"
+        }
+      ]
+    },
+    {
+      "table": "parameter_segment_pair_coverage",
+      "maximum_rows": 2000000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 8388612194304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "planar.py",
+          "line": 43,
+          "expression": "E.emit('parameter_segment_pair_coverage',r)"
+        }
+      ]
+    },
+    {
+      "table": "parameter_support_edges",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "planar.py",
+          "line": 57,
+          "expression": "E.emit('parameter_support_edges',{'id':sid,'endpoints':[a,b],'ordered_nodes':seq})"
+        }
+      ]
+    },
+    {
+      "table": "parameter_zero_strata",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "planar.py",
+          "line": 68,
+          "expression": "E.emit('parameter_zero_strata',{'cycle':cycle,'dimension':'line_or_point','sources':[sorted(edge_sources.get(tuple(sorted((a,b))),[])) for a,b in edges(cycle)]})"
+        }
+      ]
+    },
+    {
+      "table": "partition_pairs",
+      "maximum_rows": 2000000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 8388612194304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_representation.py",
+          "line": 18,
+          "expression": "E.emit('partition_pairs',dict(r,face_id=f['id']))"
+        }
+      ]
+    },
+    {
+      "table": "partitions",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_representation.py",
+          "line": 19,
+          "expression": "E.emit('partitions',{'id':f['id']+'.uv_partition','kind':'face_uv','owner_id':f['id'],'member_ids':[m['id'] for m in maps],'sum_area':total,'expected_area':Q(1,2),'no_overlap':'complete exact pair tree','inside_standard_triangle':'every mapped vertex nonnegative barycentric','inverse_cover':'closed finite union of nonoverlapping triangles inside simplex with same exact area'})"
+        }
+      ]
+    },
+    {
+      "table": "physical_edges",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "represent.py",
+          "line": 38,
+          "expression": "E.emit('physical_edges',{'id':'bridge.'+side+'.%04d'%i,'class':'protected_interface','source':s,'retention_required':True,'reason':'A2048/B46 fixed18 side reference correspondences; actual retention independently checked later'})"
+        },
+        {
+          "script": "represent.py",
+          "line": 61,
+          "expression": "E.emit('physical_edges',{'id':g['id']+'.loop.%04d.edge.%05d'%(li,i),'class':'protected_field_or_support_boundary','endpoints':[a,b],'field':g['field'],'part_id':pid,'reason':'boundary of maximal exact equal-field/support/interface region','retained_parameter_curve':True})"
+        }
+      ]
+    },
+    {
+      "table": "physical_regions",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "represent.py",
+          "line": 67,
+          "expression": "E.emit('physical_regions',{'id':g['id'],'role':role,'field':g['field'],'loops':g['loops'],'triangles':ts,'members':[c['id'] for c,r in g['members']]})"
+        }
+      ]
+    },
+    {
+      "table": "protected_ring_correspondence",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_representation.py",
+          "line": 205,
+          "expression": "E.emit('protected_ring_correspondence',{'id':rid,'part_id':pid,'layer':layer,'original_endpoints':[a,b],'ordered_chain':chain,'full_interval':[Q(0),Q(1)]})"
+        }
+      ]
+    },
+    {
+      "table": "reference_coverage",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_representation.py",
+          "line": 175,
+          "expression": "E.emit('reference_coverage',{'id':rid+'.coverage','reference_id':rid,'derived_from':ref['derived_from'],'surface_role':ref['surface_role'],'expected_active_area':expected,'external_mapping_ids':[m['id'] for m in maps],'internal_attachment_ids':[a['id'] for a in attachments],'actual_active_area':actual,'bridge_priority_applied':ref['kind']=='plate_declared' and ref['part_id']=='B26.inner.1'})"
+        }
+      ]
+    },
+    {
+      "table": "references",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "qualify.py",
+          "line": 45,
+          "expression": "E.emit('references',r)"
+        },
+        {
+          "script": "qualify.py",
+          "line": 35,
+          "expression": "E.emit('references',r)"
+        },
+        {
+          "script": "qualify.py",
+          "line": 39,
+          "expression": "E.emit('references',r)"
+        },
+        {
+          "script": "qualify.py",
+          "line": 74,
+          "expression": "E.emit('references',r)"
+        },
+        {
+          "script": "coherent_bridge.py",
+          "line": 170,
+          "expression": "self.E.emit('references',rec)"
+        }
+      ]
+    },
+    {
+      "table": "role_inventory_result",
+      "maximum_rows": 1,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 8388608,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": false,
+      "locations": [
+        {
+          "script": "check_coherent.py",
+          "line": 323,
+          "expression": "self.E.emit('role_inventory_result',{'counts':dict(self.role_counts),'completion_roles_not_applicable_only_if_Q_empty':not self.B.completions,'reference_labels_never_replaced':True})"
+        }
+      ]
+    },
+    {
+      "table": "role_mapping",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_coherent.py",
+          "line": 68,
+          "expression": "E.emit('role_mapping',{'id':mid,'surface_role':role,'derived_from':rid,'reference_parameter_domain':domain,'reference_S':S,'candidate_G':G,'K_star_mapping':ks,'K_sim_mapping':sim,'actual_storage_basis_ids':ids,'weights':lams,'whole_domain_partition_piece':domain,'whole_boundary':list(edges(domain)) if len(domain)>2 else domain,'geometry_error_id':mid+'.'+rid,'exterior_or_internal':'internal' if face in R.virtual or face.get('internal') else 'exterior','extra':extra})"
+        },
+        {
+          "script": "check_coherent.py",
+          "line": 202,
+          "expression": "E.emit('role_mapping',{'surface_role':role,'derived_from':seg['id'],'full_interval_piece':[s0,s1],'reference_S':original,'candidate_G':G,'K_star_mapping':star,'K_sim_mapping':stored,'actual_storage_basis_ids':ids,'weights':[w for p,w in values],'closed_endpoints_both_kept':True})"
+        },
+        {
+          "script": "check_coherent.py",
+          "line": 206,
+          "expression": "E.emit('role_mapping',record)"
+        }
+      ]
+    },
+    {
+      "table": "role_partition_pairs",
+      "maximum_rows": 2000000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 8388612194304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_coherent.py",
+          "line": 100,
+          "expression": "E.emit('role_partition_pairs',dict(r,role=tag))"
+        }
+      ]
+    },
+    {
+      "table": "side_chain",
+      "maximum_rows": 18,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 79691776,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": false,
+      "locations": [
+        {
+          "script": "coherent_bridge.py",
+          "line": 44,
+          "expression": "E.emit('side_chain',rec)"
+        }
+      ]
+    },
+    {
+      "table": "source_relations",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "qualify.py",
+          "line": 78,
+          "expression": "E.emit('source_relations',rec)"
+        }
+      ]
+    },
+    {
+      "table": "source_sheet_connectivity",
+      "maximum_rows": 1,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 8388608,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": false,
+      "locations": [
+        {
+          "script": "qualify.py",
+          "line": 26,
+          "expression": "E.emit('source_sheet_connectivity',{'id':'original_sheets','triangles':[{'id':r['id'],'sheet_id':r['sheet_id']} for r in raw],'rule':'same source object plus transitive exact shared 3D edge; no proximity merge'})"
+        }
+      ]
+    },
+    {
+      "table": "structural_node",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "coherent_bridge.py",
+          "line": 64,
+          "expression": "E.emit('structural_node',{'node_key':u,'all_source_keys':provenance,'auxiliary_arrangement_sources':sorted(self.nodes[u]),'closed_U_container_ids':self.node_sources[u],'all_original_Z_values':[(s['id'],height(s['b'],u)) for s in owners],'selected_min_integer_id':owners[0]['id'],'h_exact':self.h[u]})"
+        }
+      ]
+    },
+    {
+      "table": "thickness_pair",
+      "maximum_rows": 2000000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 8388612194304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_coherent.py",
+          "line": 214,
+          "expression": "E.emit('thickness_pair',{'id':seg['id']+'.'+str(s0),'paired_domain':[s0,s1],'nominal_vector':[0,0,3],'ideal_vectors':[sub(u[0],l[0]) for l,u in zip(lows,ups)],'actual_vectors':[sub(self.interpolate_chain(hi,s,True)[0],self.interpolate_chain(lo,s,True)[0]) for s in (s0,s1)],'independent_thickness_budget':None})"
+        },
+        {
+          "script": "check_coherent.py",
+          "line": 275,
+          "expression": "E.emit('thickness_pair',{'id':tag+'.'+a['id']+'.'+b['id'],'domain':q,'upper_id':a['id'],'lower_id':b['id'],'nominal_vector':[0,0,thickness],'ideal_identity':True,'actual_difference_vectors':actual,'actual_residuals':[sub(tuple(x),(0,0,thickness)) for x in actual],'actual_exact_nominal':all(tuple(x)==(0,0,thickness) for x in actual),'separate_tolerance':None})"
+        }
+      ]
+    },
+    {
+      "table": "topology",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_representation.py",
+          "line": 58,
+          "expression": "E.emit('topology',{'id':'component.%d'%len(components),'part_ids':sorted(parts),'face_ids':sorted(comp),'V':len(vs),'E':len(es),'F':len(comp),'euler':2,'genus':0,'volume':vol,'expected_M_spec_sha256':R.expected_sha})"
+        }
+      ]
+    },
+    {
+      "table": "vertex_links",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_representation.py",
+          "line": 48,
+          "expression": "E.emit('vertex_links',{'vertex_id':v,'link_edges':[[a,b] for a,q in link.items() for b in q if a<b],'connected':True})"
+        }
+      ]
+    },
+    {
+      "table": "volume_side_occupancy",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_coherent.py",
+          "line": 318,
+          "expression": "E.emit('volume_side_occupancy',{'id':a['id'],'surface_role':a['role'],'actual_storage_basis_ids':a.get('actual_storage_basis_ids',a.get('vertex_ids')),'weights':a.get('weights','identity_boundary_vertices'),'simulated_triangle':xyz,'whole_boundary':boundary,'centroid':m,'inside_crossings':crossings,'proof':'nondegenerate connected triangle interior, no shell contact except approved boundary, interior sample strictly inside a closed component; hence entire open interface inside, with volume on both sides','no_exterior_face_created':True})"
+        }
+      ]
+    },
+    {
+      "table": "whole_foot_minimum_distance",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "check_representation.py",
+          "line": 231,
+          "expression": "E.emit('whole_foot_minimum_distance',{'foot_id':fid,'minimum_squared':best,'witness':best_record,'meaning':'global minimum only; full bearing proved separately'})"
+        }
+      ]
+    },
+    {
+      "table": "world_chart",
+      "maximum_rows": 200000,
+      "per_record_bytes": 4194304,
+      "descriptor_and_seal_reserve_bytes": 4194304,
+      "independent_maximum_demand_bytes": 838864994304,
+      "allowed_logical_table_bytes": 268435456,
+      "needs_resource_stop_possible": true,
+      "locations": [
+        {
+          "script": "coherent_bridge.py",
+          "line": 79,
+          "expression": "E.emit('world_chart',patch)"
+        }
+      ]
+    }
+  ],
+  "table_count": 66,
+  "inherited_limits": "P34/data/inherited_limits.json",
+  "record_bytes": 4194304,
+  "per_table_metadata_reserved_bytes": 4194304,
+  "global_terminal_reserved_bytes": 4194304,
+  "all_table_metadata_plus_global_reserved_bytes": 281018368,
+  "remaining_shared_row_and_scratch_budget_bytes": 1866465280,
+  "independent_demand_sum_bytes": 107545641353216,
+  "allowed_total_bytes": 2147483648,
+  "interpretation": "Independent conservative maxima, not simultaneously reachable geometry; no completion guarantee",
+  "geometry_errors_m": {
+    "geometry": "1/50000",
+    "storage": "1/12500",
+    "total": "1/10000",
+    "Eeval": null
+  },
+  "pair_tree_calls": [
+    {
+      "script": "planar.py",
+      "line": 43,
+      "expression": "pair_tree(order,order,boxes,boxes,lambda r:E.emit('parameter_segment_pair_coverage',r),leaf,E.reserve,'parameter_arrangement',True)"
+    },
+    {
+      "script": "check_representation.py",
+      "line": 68,
+      "expression": "pair_tree(list(fb),list(fb),fb,fb,lambda r:E.emit('K_pair_coverage',r),leaf,E.reserve,'K_self',True)"
+    },
+    {
+      "script": "check_representation.py",
+      "line": 74,
+      "expression": "pair_tree(list(fb),list(rb),fb,rb,lambda r:E.emit('K_source_pair_coverage',r),original_leaf,E.reserve,'K_source')"
+    },
+    {
+      "script": "check_representation.py",
+      "line": 18,
+      "expression": "pair_tree(list(boxes),list(boxes),boxes,boxes,lambda r:E.emit('partition_pairs',dict(r,face_id=f['id'])),leaf,E.reserve,'partition',True)"
+    },
+    {
+      "script": "check_coherent.py",
+      "line": 33,
+      "expression": "pair_tree(list(boxes),list(boxes),boxes,boxes,lambda r:E.emit('independent_h_partition_pairs',r),leaf,E.reserve,'h_partition',True)"
+    },
+    {
+      "script": "check_coherent.py",
+      "line": 100,
+      "expression": "pair_tree(list(boxes),list(boxes),boxes,boxes,lambda r:E.emit('role_partition_pairs',dict(r,role=tag)),leaf,E.reserve,'role_partition',True)"
+    }
+  ]
+}

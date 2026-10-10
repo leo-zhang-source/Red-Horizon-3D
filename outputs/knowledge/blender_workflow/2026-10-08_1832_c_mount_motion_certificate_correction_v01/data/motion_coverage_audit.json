@@ -1,0 +1,1948 @@
+{
+  "checks": {
+    "frozen_B34_packet_and_prior_C_report": true,
+    "B31_actual_parent_matches_B34_manifest_for_moving": true,
+    "25_owned_and_18_moving_rows": true,
+    "13_pitch_descendants_9_body_plus_4_joints": true,
+    "exactly_four_pitch_descendants_missed": true,
+    "other_motion_rows_cover_declared_grid": true,
+    "810_saved_vs_1090_expected_intervals": true,
+    "58809_only_saved_candidate_pairs": true
+  },
+  "passed": true,
+  "parent_counts_of_18_moving_parts": {
+    "B14.laser.yaw": 5,
+    "B14.laser.pitch": 13
+  },
+  "missing_pitch_parts": [
+    "B14.laser.axle_cap.-1",
+    "B14.laser.axle_cap.1",
+    "B14.laser.trunnion.-1",
+    "B14.laser.trunnion.1"
+  ],
+  "missing_interval_rows": 280,
+  "saved_rows": 810,
+  "full_grid_rows_if_same_numerical_scheme": 1090,
+  "saved_candidate_pairs": 58809,
+  "per_part": {
+    "B21.laser.support.yaw_bridge": {
+      "manifest_parent": "B14.laser.yaw",
+      "B31_extracted_parent": "B14.laser.yaw",
+      "is_body_id": false,
+      "inherited_pitch_required": false,
+      "actual_rows": 10,
+      "expected_rows_for_5deg_yaw_2_5deg_pitch_grid": 10,
+      "actual_pitch_pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected_pitch_pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "yaw_pairs": [
+        [
+          -25,
+          -20
+        ],
+        [
+          -20,
+          -15
+        ],
+        [
+          -15,
+          -10
+        ],
+        [
+          -10,
+          -5
+        ],
+        [
+          -5,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          20,
+          25
+        ]
+      ],
+      "recorded_candidate_pairs": 22324,
+      "recorded_uncertified_pairs": 0,
+      "missing_pitch_pairs": []
+    },
+    "B14.laser.yoke.-1": {
+      "manifest_parent": "B14.laser.yaw",
+      "B31_extracted_parent": "B14.laser.yaw",
+      "is_body_id": false,
+      "inherited_pitch_required": false,
+      "actual_rows": 10,
+      "expected_rows_for_5deg_yaw_2_5deg_pitch_grid": 10,
+      "actual_pitch_pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected_pitch_pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "yaw_pairs": [
+        [
+          -25,
+          -20
+        ],
+        [
+          -20,
+          -15
+        ],
+        [
+          -15,
+          -10
+        ],
+        [
+          -10,
+          -5
+        ],
+        [
+          -5,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          20,
+          25
+        ]
+      ],
+      "recorded_candidate_pairs": 1260,
+      "recorded_uncertified_pairs": 0,
+      "missing_pitch_pairs": []
+    },
+    "B14.laser.yoke.1": {
+      "manifest_parent": "B14.laser.yaw",
+      "B31_extracted_parent": "B14.laser.yaw",
+      "is_body_id": false,
+      "inherited_pitch_required": false,
+      "actual_rows": 10,
+      "expected_rows_for_5deg_yaw_2_5deg_pitch_grid": 10,
+      "actual_pitch_pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected_pitch_pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "yaw_pairs": [
+        [
+          -25,
+          -20
+        ],
+        [
+          -20,
+          -15
+        ],
+        [
+          -15,
+          -10
+        ],
+        [
+          -10,
+          -5
+        ],
+        [
+          -5,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          20,
+          25
+        ]
+      ],
+      "recorded_candidate_pairs": 1476,
+      "recorded_uncertified_pairs": 0,
+      "missing_pitch_pairs": []
+    },
+    "B14.laser.optical_hull": {
+      "manifest_parent": "B14.laser.pitch",
+      "B31_extracted_parent": "B14.laser.pitch",
+      "is_body_id": true,
+      "inherited_pitch_required": true,
+      "actual_rows": 80,
+      "expected_rows_for_5deg_yaw_2_5deg_pitch_grid": 80,
+      "actual_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ],
+      "expected_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ],
+      "yaw_pairs": [
+        [
+          -25,
+          -20
+        ],
+        [
+          -20,
+          -15
+        ],
+        [
+          -15,
+          -10
+        ],
+        [
+          -10,
+          -5
+        ],
+        [
+          -5,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          20,
+          25
+        ]
+      ],
+      "recorded_candidate_pairs": 10365,
+      "recorded_uncertified_pairs": 0,
+      "missing_pitch_pairs": []
+    },
+    "B14.laser.rear_collar": {
+      "manifest_parent": "B14.laser.pitch",
+      "B31_extracted_parent": "B14.laser.pitch",
+      "is_body_id": true,
+      "inherited_pitch_required": true,
+      "actual_rows": 80,
+      "expected_rows_for_5deg_yaw_2_5deg_pitch_grid": 80,
+      "actual_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ],
+      "expected_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ],
+      "yaw_pairs": [
+        [
+          -25,
+          -20
+        ],
+        [
+          -20,
+          -15
+        ],
+        [
+          -15,
+          -10
+        ],
+        [
+          -10,
+          -5
+        ],
+        [
+          -5,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          20,
+          25
+        ]
+      ],
+      "recorded_candidate_pairs": 10268,
+      "recorded_uncertified_pairs": 0,
+      "missing_pitch_pairs": []
+    },
+    "B14.laser.muzzle_armor": {
+      "manifest_parent": "B14.laser.pitch",
+      "B31_extracted_parent": "B14.laser.pitch",
+      "is_body_id": true,
+      "inherited_pitch_required": true,
+      "actual_rows": 80,
+      "expected_rows_for_5deg_yaw_2_5deg_pitch_grid": 80,
+      "actual_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ],
+      "expected_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ],
+      "yaw_pairs": [
+        [
+          -25,
+          -20
+        ],
+        [
+          -20,
+          -15
+        ],
+        [
+          -15,
+          -10
+        ],
+        [
+          -10,
+          -5
+        ],
+        [
+          -5,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          20,
+          25
+        ]
+      ],
+      "recorded_candidate_pairs": 64,
+      "recorded_uncertified_pairs": 0,
+      "missing_pitch_pairs": []
+    },
+    "B14.laser.focus_bezel": {
+      "manifest_parent": "B14.laser.pitch",
+      "B31_extracted_parent": "B14.laser.pitch",
+      "is_body_id": true,
+      "inherited_pitch_required": true,
+      "actual_rows": 80,
+      "expected_rows_for_5deg_yaw_2_5deg_pitch_grid": 80,
+      "actual_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ],
+      "expected_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ],
+      "yaw_pairs": [
+        [
+          -25,
+          -20
+        ],
+        [
+          -20,
+          -15
+        ],
+        [
+          -15,
+          -10
+        ],
+        [
+          -10,
+          -5
+        ],
+        [
+          -5,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          20,
+          25
+        ]
+      ],
+      "recorded_candidate_pairs": 0,
+      "recorded_uncertified_pairs": 0,
+      "missing_pitch_pairs": []
+    },
+    "B14.laser.focus_outer": {
+      "manifest_parent": "B14.laser.pitch",
+      "B31_extracted_parent": "B14.laser.pitch",
+      "is_body_id": true,
+      "inherited_pitch_required": true,
+      "actual_rows": 80,
+      "expected_rows_for_5deg_yaw_2_5deg_pitch_grid": 80,
+      "actual_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ],
+      "expected_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ],
+      "yaw_pairs": [
+        [
+          -25,
+          -20
+        ],
+        [
+          -20,
+          -15
+        ],
+        [
+          -15,
+          -10
+        ],
+        [
+          -10,
+          -5
+        ],
+        [
+          -5,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          20,
+          25
+        ]
+      ],
+      "recorded_candidate_pairs": 0,
+      "recorded_uncertified_pairs": 0,
+      "missing_pitch_pairs": []
+    },
+    "B14.laser.focus_red": {
+      "manifest_parent": "B14.laser.pitch",
+      "B31_extracted_parent": "B14.laser.pitch",
+      "is_body_id": true,
+      "inherited_pitch_required": true,
+      "actual_rows": 80,
+      "expected_rows_for_5deg_yaw_2_5deg_pitch_grid": 80,
+      "actual_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ],
+      "expected_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ],
+      "yaw_pairs": [
+        [
+          -25,
+          -20
+        ],
+        [
+          -20,
+          -15
+        ],
+        [
+          -15,
+          -10
+        ],
+        [
+          -10,
+          -5
+        ],
+        [
+          -5,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          20,
+          25
+        ]
+      ],
+      "recorded_candidate_pairs": 0,
+      "recorded_uncertified_pairs": 0,
+      "missing_pitch_pairs": []
+    },
+    "B14.laser.recessed_lens": {
+      "manifest_parent": "B14.laser.pitch",
+      "B31_extracted_parent": "B14.laser.pitch",
+      "is_body_id": true,
+      "inherited_pitch_required": true,
+      "actual_rows": 80,
+      "expected_rows_for_5deg_yaw_2_5deg_pitch_grid": 80,
+      "actual_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ],
+      "expected_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ],
+      "yaw_pairs": [
+        [
+          -25,
+          -20
+        ],
+        [
+          -20,
+          -15
+        ],
+        [
+          -15,
+          -10
+        ],
+        [
+          -10,
+          -5
+        ],
+        [
+          -5,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          20,
+          25
+        ]
+      ],
+      "recorded_candidate_pairs": 0,
+      "recorded_uncertified_pairs": 0,
+      "missing_pitch_pairs": []
+    },
+    "B14.laser.inner_optic": {
+      "manifest_parent": "B14.laser.pitch",
+      "B31_extracted_parent": "B14.laser.pitch",
+      "is_body_id": true,
+      "inherited_pitch_required": true,
+      "actual_rows": 80,
+      "expected_rows_for_5deg_yaw_2_5deg_pitch_grid": 80,
+      "actual_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ],
+      "expected_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ],
+      "yaw_pairs": [
+        [
+          -25,
+          -20
+        ],
+        [
+          -20,
+          -15
+        ],
+        [
+          -15,
+          -10
+        ],
+        [
+          -10,
+          -5
+        ],
+        [
+          -5,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          20,
+          25
+        ]
+      ],
+      "recorded_candidate_pairs": 0,
+      "recorded_uncertified_pairs": 0,
+      "missing_pitch_pairs": []
+    },
+    "B14.laser.dorsal_cap": {
+      "manifest_parent": "B14.laser.pitch",
+      "B31_extracted_parent": "B14.laser.pitch",
+      "is_body_id": true,
+      "inherited_pitch_required": true,
+      "actual_rows": 80,
+      "expected_rows_for_5deg_yaw_2_5deg_pitch_grid": 80,
+      "actual_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ],
+      "expected_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ],
+      "yaw_pairs": [
+        [
+          -25,
+          -20
+        ],
+        [
+          -20,
+          -15
+        ],
+        [
+          -15,
+          -10
+        ],
+        [
+          -10,
+          -5
+        ],
+        [
+          -5,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          20,
+          25
+        ]
+      ],
+      "recorded_candidate_pairs": 0,
+      "recorded_uncertified_pairs": 0,
+      "missing_pitch_pairs": []
+    },
+    "B14.laser.axle_cap.-1": {
+      "manifest_parent": "B14.laser.pitch",
+      "B31_extracted_parent": "B14.laser.pitch",
+      "is_body_id": false,
+      "inherited_pitch_required": true,
+      "actual_rows": 10,
+      "expected_rows_for_5deg_yaw_2_5deg_pitch_grid": 80,
+      "actual_pitch_pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ],
+      "yaw_pairs": [
+        [
+          -25,
+          -20
+        ],
+        [
+          -20,
+          -15
+        ],
+        [
+          -15,
+          -10
+        ],
+        [
+          -10,
+          -5
+        ],
+        [
+          -5,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          20,
+          25
+        ]
+      ],
+      "recorded_candidate_pairs": 2897,
+      "recorded_uncertified_pairs": 0,
+      "missing_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ]
+    },
+    "B14.laser.axle_cap.1": {
+      "manifest_parent": "B14.laser.pitch",
+      "B31_extracted_parent": "B14.laser.pitch",
+      "is_body_id": false,
+      "inherited_pitch_required": true,
+      "actual_rows": 10,
+      "expected_rows_for_5deg_yaw_2_5deg_pitch_grid": 80,
+      "actual_pitch_pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ],
+      "yaw_pairs": [
+        [
+          -25,
+          -20
+        ],
+        [
+          -20,
+          -15
+        ],
+        [
+          -15,
+          -10
+        ],
+        [
+          -10,
+          -5
+        ],
+        [
+          -5,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          20,
+          25
+        ]
+      ],
+      "recorded_candidate_pairs": 2638,
+      "recorded_uncertified_pairs": 0,
+      "missing_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ]
+    },
+    "B14.laser.trunnion.-1": {
+      "manifest_parent": "B14.laser.pitch",
+      "B31_extracted_parent": "B14.laser.pitch",
+      "is_body_id": false,
+      "inherited_pitch_required": true,
+      "actual_rows": 10,
+      "expected_rows_for_5deg_yaw_2_5deg_pitch_grid": 80,
+      "actual_pitch_pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ],
+      "yaw_pairs": [
+        [
+          -25,
+          -20
+        ],
+        [
+          -20,
+          -15
+        ],
+        [
+          -15,
+          -10
+        ],
+        [
+          -10,
+          -5
+        ],
+        [
+          -5,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          20,
+          25
+        ]
+      ],
+      "recorded_candidate_pairs": 0,
+      "recorded_uncertified_pairs": 0,
+      "missing_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ]
+    },
+    "B14.laser.trunnion.1": {
+      "manifest_parent": "B14.laser.pitch",
+      "B31_extracted_parent": "B14.laser.pitch",
+      "is_body_id": false,
+      "inherited_pitch_required": true,
+      "actual_rows": 10,
+      "expected_rows_for_5deg_yaw_2_5deg_pitch_grid": 80,
+      "actual_pitch_pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ],
+      "yaw_pairs": [
+        [
+          -25,
+          -20
+        ],
+        [
+          -20,
+          -15
+        ],
+        [
+          -15,
+          -10
+        ],
+        [
+          -10,
+          -5
+        ],
+        [
+          -5,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          20,
+          25
+        ]
+      ],
+      "recorded_candidate_pairs": 0,
+      "recorded_uncertified_pairs": 0,
+      "missing_pitch_pairs": [
+        [
+          0.0,
+          2.5
+        ],
+        [
+          2.5,
+          5.0
+        ],
+        [
+          5.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ],
+        [
+          10.0,
+          12.5
+        ],
+        [
+          12.5,
+          15.0
+        ],
+        [
+          15.0,
+          17.5
+        ],
+        [
+          17.5,
+          20.0
+        ]
+      ]
+    },
+    "B14.laser.yoke_trim.-1": {
+      "manifest_parent": "B14.laser.yaw",
+      "B31_extracted_parent": "B14.laser.yaw",
+      "is_body_id": false,
+      "inherited_pitch_required": false,
+      "actual_rows": 10,
+      "expected_rows_for_5deg_yaw_2_5deg_pitch_grid": 10,
+      "actual_pitch_pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected_pitch_pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "yaw_pairs": [
+        [
+          -25,
+          -20
+        ],
+        [
+          -20,
+          -15
+        ],
+        [
+          -15,
+          -10
+        ],
+        [
+          -10,
+          -5
+        ],
+        [
+          -5,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          20,
+          25
+        ]
+      ],
+      "recorded_candidate_pairs": 4039,
+      "recorded_uncertified_pairs": 0,
+      "missing_pitch_pairs": []
+    },
+    "B14.laser.yoke_trim.1": {
+      "manifest_parent": "B14.laser.yaw",
+      "B31_extracted_parent": "B14.laser.yaw",
+      "is_body_id": false,
+      "inherited_pitch_required": false,
+      "actual_rows": 10,
+      "expected_rows_for_5deg_yaw_2_5deg_pitch_grid": 10,
+      "actual_pitch_pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected_pitch_pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "yaw_pairs": [
+        [
+          -25,
+          -20
+        ],
+        [
+          -20,
+          -15
+        ],
+        [
+          -15,
+          -10
+        ],
+        [
+          -10,
+          -5
+        ],
+        [
+          -5,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          20,
+          25
+        ]
+      ],
+      "recorded_candidate_pairs": 3478,
+      "recorded_uncertified_pairs": 0,
+      "missing_pitch_pairs": []
+    }
+  },
+  "limit": "This is a coverage audit of frozen B34 records. It does not recalculate any missing collision intervals, inspect B38 model, or invalidate separately checked fixed-seat/contact/stern numbers."
+}

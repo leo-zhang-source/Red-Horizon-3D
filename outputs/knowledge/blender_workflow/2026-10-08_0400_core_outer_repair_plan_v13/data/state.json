@@ -1,0 +1,26 @@
+{
+  "role": "P",
+  "status": "C_technical_A_local_blockout_accepted_byte_checkpoint_B36",
+  "assignment": "P13_CORE_OUTER_LOCAL_REPAIR",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_0400_core_outer_repair_plan_v13/reports/TASK_CONTRACT.md",
+    "sha256": "04f48580fad6c2755bb141ce61b59a180d42450bf03e87326271cdcb6914c256"
+  },
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32",
+  "initial_candidate_budget": 1,
+  "automatic_correction_budget": 0,
+  "historical_P01_corrections": 3,
+  "P06_corrections_used": 0,
+  "model_command_registered": true,
+  "next_action": "P17 read-only sector06 diagnosis; whole core unaccepted",
+  "initial_candidates_executed": 1,
+  "candidate": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/workfiles/outer_local_initial.blend",
+    "sha256": "0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f"
+  },
+  "updated_at": "2026-10-09T00:53:23.352422+00:00",
+  "fixed_packet": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_0400_core_outer_local_repair_v32/data/fixed_handoff.json",
+    "sha256": "19485bca3f661f91708d46653ad6bce4cbc255e9e71d63be1a6e3e005ac517b0"
+  }
+}

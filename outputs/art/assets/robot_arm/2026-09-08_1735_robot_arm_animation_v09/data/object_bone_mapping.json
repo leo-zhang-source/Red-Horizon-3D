@@ -1,0 +1,554 @@
+[
+  {
+    "object": "EXP_Robot_ArmSegment_0",
+    "source": "Robot_ArmSegment_0",
+    "bone": "BasePitch",
+    "vertices": 56
+  },
+  {
+    "object": "EXP_Robot_ArmSegment_1",
+    "source": "Robot_ArmSegment_1",
+    "bone": "Shoulder",
+    "vertices": 56
+  },
+  {
+    "object": "EXP_Robot_ArmSegment_2",
+    "source": "Robot_ArmSegment_2",
+    "bone": "Elbow",
+    "vertices": 56
+  },
+  {
+    "object": "EXP_Robot_ArmSegment_3",
+    "source": "Robot_ArmSegment_3",
+    "bone": "Wrist",
+    "vertices": 56
+  },
+  {
+    "object": "EXP_Robot_Base_AnchorBolt_6.12_2.98",
+    "source": "Robot_Base_AnchorBolt_6.12_2.98",
+    "bone": "Root",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Base_AnchorBolt_6.12_4.42",
+    "source": "Robot_Base_AnchorBolt_6.12_4.42",
+    "bone": "Root",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Base_AnchorBolt_7.48_2.98",
+    "source": "Robot_Base_AnchorBolt_7.48_2.98",
+    "bone": "Root",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Base_AnchorBolt_7.48_4.42",
+    "source": "Robot_Base_AnchorBolt_7.48_4.42",
+    "bone": "Root",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Base_AnchorSeat_6.12_2.98",
+    "source": "Robot_Base_AnchorSeat_6.12_2.98",
+    "bone": "Root",
+    "vertices": 56
+  },
+  {
+    "object": "EXP_Robot_Base_AnchorSeat_6.12_4.42",
+    "source": "Robot_Base_AnchorSeat_6.12_4.42",
+    "bone": "Root",
+    "vertices": 56
+  },
+  {
+    "object": "EXP_Robot_Base_AnchorSeat_7.48_2.98",
+    "source": "Robot_Base_AnchorSeat_7.48_2.98",
+    "bone": "Root",
+    "vertices": 56
+  },
+  {
+    "object": "EXP_Robot_Base_AnchorSeat_7.48_4.42",
+    "source": "Robot_Base_AnchorSeat_7.48_4.42",
+    "bone": "Root",
+    "vertices": 56
+  },
+  {
+    "object": "EXP_Robot_Base_FixedFlange",
+    "source": "Robot_Base_FixedFlange",
+    "bone": "Root",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_Base_SlewRing",
+    "source": "Robot_Base_SlewRing",
+    "bone": "BaseYaw",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_ElbowHydraulic_Barrel",
+    "source": "Robot_ElbowHydraulic_Barrel",
+    "bone": "HYD_Elbow_Barrel",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_ElbowHydraulic_BaseEye",
+    "source": "Robot_ElbowHydraulic_BaseEye",
+    "bone": "Shoulder",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_ElbowHydraulic_BasePin.001",
+    "source": "Robot_ElbowHydraulic_BasePin.001",
+    "bone": "Shoulder",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_ElbowHydraulic_BaseStandOff",
+    "source": "Robot_ElbowHydraulic_BaseStandOff",
+    "bone": "Shoulder",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_ElbowHydraulic_Gland",
+    "source": "Robot_ElbowHydraulic_Gland",
+    "bone": "HYD_Elbow_Barrel",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_ElbowHydraulic_Rod",
+    "source": "Robot_ElbowHydraulic_Rod",
+    "bone": "HYD_Elbow_Rod",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_ElbowHydraulic_RodEye",
+    "source": "Robot_ElbowHydraulic_RodEye",
+    "bone": "Elbow",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_ElbowHydraulic_RodPin.001",
+    "source": "Robot_ElbowHydraulic_RodPin.001",
+    "bone": "Elbow",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_ElbowHydraulic_RodStandOff",
+    "source": "Robot_ElbowHydraulic_RodStandOff",
+    "bone": "Elbow",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_Joint_0_CoverBolt_01",
+    "source": "Robot_Joint_0_CoverBolt_01",
+    "bone": "BaseYaw",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Joint_0_CoverBolt_02",
+    "source": "Robot_Joint_0_CoverBolt_02",
+    "bone": "BaseYaw",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Joint_0_CoverBolt_03",
+    "source": "Robot_Joint_0_CoverBolt_03",
+    "bone": "BaseYaw",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Joint_0_CoverBolt_04",
+    "source": "Robot_Joint_0_CoverBolt_04",
+    "bone": "BaseYaw",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Joint_0_CoverBolt_05",
+    "source": "Robot_Joint_0_CoverBolt_05",
+    "bone": "BaseYaw",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Joint_0_CoverBolt_06",
+    "source": "Robot_Joint_0_CoverBolt_06",
+    "bone": "BaseYaw",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Joint_0_GearCase",
+    "source": "Robot_Joint_0_GearCase",
+    "bone": "BaseYaw",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_Joint_0_RearBearing",
+    "source": "Robot_Joint_0_RearBearing",
+    "bone": "BaseYaw",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_Joint_0_RotorCap",
+    "source": "Robot_Joint_0_RotorCap",
+    "bone": "BasePitch",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_Joint_1_CoverBolt_01",
+    "source": "Robot_Joint_1_CoverBolt_01",
+    "bone": "BasePitch",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Joint_1_CoverBolt_02",
+    "source": "Robot_Joint_1_CoverBolt_02",
+    "bone": "BasePitch",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Joint_1_CoverBolt_03",
+    "source": "Robot_Joint_1_CoverBolt_03",
+    "bone": "BasePitch",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Joint_1_CoverBolt_04",
+    "source": "Robot_Joint_1_CoverBolt_04",
+    "bone": "BasePitch",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Joint_1_CoverBolt_05",
+    "source": "Robot_Joint_1_CoverBolt_05",
+    "bone": "BasePitch",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Joint_1_CoverBolt_06",
+    "source": "Robot_Joint_1_CoverBolt_06",
+    "bone": "BasePitch",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Joint_1_GearCase",
+    "source": "Robot_Joint_1_GearCase",
+    "bone": "BasePitch",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_Joint_1_RearBearing",
+    "source": "Robot_Joint_1_RearBearing",
+    "bone": "BasePitch",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_Joint_1_RotorCap",
+    "source": "Robot_Joint_1_RotorCap",
+    "bone": "Shoulder",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_Joint_2_CoverBolt_01",
+    "source": "Robot_Joint_2_CoverBolt_01",
+    "bone": "Shoulder",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Joint_2_CoverBolt_02",
+    "source": "Robot_Joint_2_CoverBolt_02",
+    "bone": "Shoulder",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Joint_2_CoverBolt_03",
+    "source": "Robot_Joint_2_CoverBolt_03",
+    "bone": "Shoulder",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Joint_2_CoverBolt_04",
+    "source": "Robot_Joint_2_CoverBolt_04",
+    "bone": "Shoulder",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Joint_2_CoverBolt_05",
+    "source": "Robot_Joint_2_CoverBolt_05",
+    "bone": "Shoulder",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Joint_2_CoverBolt_06",
+    "source": "Robot_Joint_2_CoverBolt_06",
+    "bone": "Shoulder",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Joint_2_GearCase",
+    "source": "Robot_Joint_2_GearCase",
+    "bone": "Shoulder",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_Joint_2_RearBearing",
+    "source": "Robot_Joint_2_RearBearing",
+    "bone": "Shoulder",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_Joint_2_RotorCap",
+    "source": "Robot_Joint_2_RotorCap",
+    "bone": "Elbow",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_Joint_3_CoverBolt_01",
+    "source": "Robot_Joint_3_CoverBolt_01",
+    "bone": "Elbow",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Joint_3_CoverBolt_02",
+    "source": "Robot_Joint_3_CoverBolt_02",
+    "bone": "Elbow",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Joint_3_CoverBolt_03",
+    "source": "Robot_Joint_3_CoverBolt_03",
+    "bone": "Elbow",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Joint_3_CoverBolt_04",
+    "source": "Robot_Joint_3_CoverBolt_04",
+    "bone": "Elbow",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Joint_3_CoverBolt_05",
+    "source": "Robot_Joint_3_CoverBolt_05",
+    "bone": "Elbow",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Joint_3_CoverBolt_06",
+    "source": "Robot_Joint_3_CoverBolt_06",
+    "bone": "Elbow",
+    "vertices": 84
+  },
+  {
+    "object": "EXP_Robot_Joint_3_GearCase",
+    "source": "Robot_Joint_3_GearCase",
+    "bone": "Elbow",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_Joint_3_RearBearing",
+    "source": "Robot_Joint_3_RearBearing",
+    "bone": "Elbow",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_Joint_3_RotorCap",
+    "source": "Robot_Joint_3_RotorCap",
+    "bone": "Wrist",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_Link_0_Clevis_-1",
+    "source": "Robot_Link_0_Clevis_-1",
+    "bone": "BasePitch",
+    "vertices": 56
+  },
+  {
+    "object": "EXP_Robot_Link_0_Clevis_1",
+    "source": "Robot_Link_0_Clevis_1",
+    "bone": "BasePitch",
+    "vertices": 56
+  },
+  {
+    "object": "EXP_Robot_Link_0_ServiceLid",
+    "source": "Robot_Link_0_ServiceLid",
+    "bone": "BasePitch",
+    "vertices": 56
+  },
+  {
+    "object": "EXP_Robot_Link_1_Clevis_-1",
+    "source": "Robot_Link_1_Clevis_-1",
+    "bone": "Shoulder",
+    "vertices": 56
+  },
+  {
+    "object": "EXP_Robot_Link_1_Clevis_1",
+    "source": "Robot_Link_1_Clevis_1",
+    "bone": "Shoulder",
+    "vertices": 56
+  },
+  {
+    "object": "EXP_Robot_Link_1_ServiceLid",
+    "source": "Robot_Link_1_ServiceLid",
+    "bone": "Shoulder",
+    "vertices": 56
+  },
+  {
+    "object": "EXP_Robot_Link_2_Clevis_-1",
+    "source": "Robot_Link_2_Clevis_-1",
+    "bone": "Elbow",
+    "vertices": 56
+  },
+  {
+    "object": "EXP_Robot_Link_2_Clevis_1",
+    "source": "Robot_Link_2_Clevis_1",
+    "bone": "Elbow",
+    "vertices": 56
+  },
+  {
+    "object": "EXP_Robot_Link_2_ServiceLid",
+    "source": "Robot_Link_2_ServiceLid",
+    "bone": "Elbow",
+    "vertices": 56
+  },
+  {
+    "object": "EXP_Robot_Link_3_Clevis_-1",
+    "source": "Robot_Link_3_Clevis_-1",
+    "bone": "Wrist",
+    "vertices": 56
+  },
+  {
+    "object": "EXP_Robot_Link_3_Clevis_1",
+    "source": "Robot_Link_3_Clevis_1",
+    "bone": "Wrist",
+    "vertices": 56
+  },
+  {
+    "object": "EXP_Robot_Link_3_ServiceLid",
+    "source": "Robot_Link_3_ServiceLid",
+    "bone": "Wrist",
+    "vertices": 56
+  },
+  {
+    "object": "EXP_Robot_Pivot_0",
+    "source": "Robot_Pivot_0",
+    "bone": "BasePitch",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_Pivot_1",
+    "source": "Robot_Pivot_1",
+    "bone": "Shoulder",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_Pivot_2",
+    "source": "Robot_Pivot_2",
+    "bone": "Elbow",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_Pivot_3",
+    "source": "Robot_Pivot_3",
+    "bone": "Wrist",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_RotaryBase",
+    "source": "Robot_RotaryBase",
+    "bone": "BaseYaw",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_ServiceBase",
+    "source": "Robot_ServiceBase",
+    "bone": "Root",
+    "vertices": 56
+  },
+  {
+    "object": "EXP_Robot_ShoulderHydraulic_Barrel",
+    "source": "Robot_ShoulderHydraulic_Barrel",
+    "bone": "HYD_Shoulder_Barrel",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_ShoulderHydraulic_BaseEye",
+    "source": "Robot_ShoulderHydraulic_BaseEye",
+    "bone": "BasePitch",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_ShoulderHydraulic_BasePin.001",
+    "source": "Robot_ShoulderHydraulic_BasePin.001",
+    "bone": "BasePitch",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_ShoulderHydraulic_BaseStandOff",
+    "source": "Robot_ShoulderHydraulic_BaseStandOff",
+    "bone": "BasePitch",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_ShoulderHydraulic_Gland",
+    "source": "Robot_ShoulderHydraulic_Gland",
+    "bone": "HYD_Shoulder_Barrel",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_ShoulderHydraulic_Rod",
+    "source": "Robot_ShoulderHydraulic_Rod",
+    "bone": "HYD_Shoulder_Rod",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_ShoulderHydraulic_RodEye",
+    "source": "Robot_ShoulderHydraulic_RodEye",
+    "bone": "Shoulder",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_ShoulderHydraulic_RodPin.001",
+    "source": "Robot_ShoulderHydraulic_RodPin.001",
+    "bone": "Shoulder",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_ShoulderHydraulic_RodStandOff",
+    "source": "Robot_ShoulderHydraulic_RodStandOff",
+    "bone": "Shoulder",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_Tool_GuideRail",
+    "source": "Robot_Tool_GuideRail",
+    "bone": "ToolRoll",
+    "vertices": 96
+  },
+  {
+    "object": "EXP_Robot_Tool_JawCarriage_0",
+    "source": "Robot_Tool_JawCarriage_0",
+    "bone": "Jaw_L",
+    "vertices": 56
+  },
+  {
+    "object": "EXP_Robot_Tool_JawCarriage_1",
+    "source": "Robot_Tool_JawCarriage_1",
+    "bone": "Jaw_R",
+    "vertices": 56
+  },
+  {
+    "object": "EXP_Robot_Tool_SlideHousing",
+    "source": "Robot_Tool_SlideHousing",
+    "bone": "ToolRoll",
+    "vertices": 56
+  },
+  {
+    "object": "EXP_Robot_ToolJaw",
+    "source": "Robot_ToolJaw",
+    "bone": "Jaw_L",
+    "vertices": 56
+  },
+  {
+    "object": "EXP_Robot_ToolJaw.001",
+    "source": "Robot_ToolJaw.001",
+    "bone": "Jaw_R",
+    "vertices": 56
+  }
+]

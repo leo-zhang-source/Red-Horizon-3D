@@ -1,0 +1,72 @@
+{
+ "checks": 16,
+ "failures": [
+  "A4 muzzle behind a pillar: reported blocked, no hit through the pillar"
+ ],
+ "results": {
+  "A3 assist selects near, keeps inside release radius, releases beyond it": {
+   "detail": "[true, true, true, true, false, false]",
+   "ok": true
+  },
+  "A3 moving left while hitting a right-front target": {
+   "detail": "{ \"hits\": 21, \"shots\": 24, \"arc\": 22.3255029532041, \"states\": { 1: 120 } }",
+   "ok": true
+  },
+  "A3 no round leaves outside the fire arc": {
+   "detail": "22.33 deg",
+   "ok": true
+  },
+  "A3 out-of-arc aim is reported and rounds stay inside the arc": {
+   "detail": "{ \"hits\": 0, \"shots\": 8, \"arc\": 28.0000019175358, \"states\": { 2: 40 } }",
+   "ok": true
+  },
+  "A3 tracking a sweeping target while climbing/descending": {
+   "detail": "[{ \"hits\": 27, \"shots\": 30, \"arc\": 9.92637197738748, \"states\": { 1: 150 } }, { \"hits\": 21, \"shots\": 30, \"arc\": 11.637739053184, \"states\": { 1: 150 } }]",
+   "ok": true
+  },
+  "A4 muzzle behind a pillar: reported blocked, no hit through the pillar": {
+   "detail": "[{ \"hits\": 0, \"shots\": 18, \"arc\": 10.6683798231556, \"states\": { 1: 90 } }, 16]",
+   "ok": false
+  },
+  "A7 10 fast restarts leave no rounds, HP, cooldown, pause or input residue": {
+   "detail": "[]",
+   "ok": true
+  },
+  "A7 a win is declared exactly once": {
+   "detail": "state 2 results 1",
+   "ok": true
+  },
+  "A7 both destroyed in the same tick counts as a loss (player must survive to win)": {
+   "detail": "state 3",
+   "ok": true
+  },
+  "A7 each restart returns to READY": {
+   "detail": "",
+   "ok": true
+  },
+  "A7 firing works again after release and press": {
+   "detail": "",
+   "ok": true
+  },
+  "A7 no damage after the result": {
+   "detail": "",
+   "ok": true
+  },
+  "A7 no rounds survive the result": {
+   "detail": "",
+   "ok": true
+  },
+  "A7 paused: timer, rounds and aircraft do not advance": {
+   "detail": "",
+   "ok": true
+  },
+  "A7 restart clears hit/explosion flashes": {
+   "detail": "0",
+   "ok": true
+  },
+  "A7 resuming with the button held does not fire": {
+   "detail": "",
+   "ok": true
+  }
+ }
+}

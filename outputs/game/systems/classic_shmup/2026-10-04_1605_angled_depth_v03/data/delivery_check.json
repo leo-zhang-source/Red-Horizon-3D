@@ -1,0 +1,43 @@
+{
+  "all_pass": true,
+  "checks": {
+    "only_allowed_gameplay_files_changed": true,
+    "tested_source_matches_delivery": true,
+    "depth_checks": true,
+    "runtime_checks": true,
+    "06_depth_final.log": true,
+    "07_gameplay_regression.log": true
+  },
+  "runtime_checks": 85,
+  "changed_files": [
+    "godot_project/场景/传统弹幕测试/classic_shmup_test.gd",
+    "godot_project/战斗/传统弹幕/classic_config.gd",
+    "godot_project/战斗/传统弹幕/classic_hud.gd",
+    "godot_project/战斗/传统弹幕/classic_model.gd",
+    "godot_project/战斗/传统弹幕/classic_view.gd"
+  ],
+  "unexpected_changes": [],
+  "source_files": [
+    {
+      "path": "godot_project/场景/传统弹幕测试/classic_shmup_test.gd",
+      "sha256": "52f07fe49bb3efc45f1fe2889b180e8d34920327d743ca4d4986640e0e7682e6"
+    },
+    {
+      "path": "godot_project/战斗/传统弹幕/classic_config.gd",
+      "sha256": "df77e4d964bebfc54f2a1093c96effdcb1e3b4d01d971f823466ae0d720ac7a9"
+    },
+    {
+      "path": "godot_project/战斗/传统弹幕/classic_hud.gd",
+      "sha256": "1801d31a7160629fddaccfcc3c8047bb7f0fc6c09d1ca9c1353d618327b6663e"
+    },
+    {
+      "path": "godot_project/战斗/传统弹幕/classic_model.gd",
+      "sha256": "5bb07fd89e8dce386a42f88adcfe01c1dab888f02541bd00ef1e5403c64e80b5"
+    },
+    {
+      "path": "godot_project/战斗/传统弹幕/classic_view.gd",
+      "sha256": "4b97f4c9be7527cfb0490179ba143cd9839d25f8dc609188ed05a63d362b398e"
+    }
+  ],
+  "visual_accepted": false
+}

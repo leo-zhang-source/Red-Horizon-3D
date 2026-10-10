@@ -1,0 +1,59 @@
+# Local editor/import state and OS files (keep Godot .uid and .import sidecars).
+.DS_Store
+._*
+.godot/
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.cleanup_quarantine/
+
+# Secrets, signing material, and machine-local configuration.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+export_credentials.cfg
+.godot/export_credentials.cfg
+
+# Historical working copies and diagnostics stay on the original machine.
+/outputs/**/temp/
+/outputs/**/backups/
+/outputs/**/workfiles/
+/outputs/**/logs/
+/outputs/**/godot_project/
+/outputs/**/godot/
+/outputs/**/renders/preview/
+/outputs/**/renders/comparison/
+/outputs/**/*.avi
+/outputs/**/*.mp4
+/outputs/**/*.mov
+*.blend[0-9]
+*.tmp
+*.lock
+
+# Per-machine append-only journal offsets are regenerated locally.
+/docs/learning/state.json
+
+# Historical shortcut targets excluded with local-only previews.
+/outputs/game/levels/red_horizon_hangar/hub/2026-09-10_2357_hub_improvement_analysis_v01/previews/img
+/outputs/game/levels/red_horizon_hangar/intro/2026-09-13_1459_distance_limit_off_v12/previews
+
+# Large raw diagnostic dumps are listed explicitly below after inventory.
+/outputs/art/assets/mantis_lux/2026-10-08_0012_surface_contact_sample_v20/data/contact_a4.json
+/outputs/art/assets/mantis_lux/2026-10-08_0135_shield_source_probe_v23/data/source_probe.json
+/outputs/art/assets/mantis_lux/2026-10-08_0305_carrier_checkpoint_base_probe_v28/data/actual_base_geometry.json
+/outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36/data/actual_sector06.json
+/outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/actual_geometry.json
+/outputs/art/assets/mantis_lux/2026-10-08_1821_main_mount_correction2_v38/data/actual_geometry_r3.json
+/outputs/art/assets/mantis_lux/2026-10-08_1921_shield_finite_execution_v41/data/evidence/arrangement_steps.jsonl
+/outputs/art/assets/mantis_lux/2026-10-08_1921_shield_finite_execution_v41/data/evidence/boundary_highest.jsonl
+/outputs/game/levels/red_horizon_hangar/intro/2026-09-11_1644_preflight_stage3_v07/data/geometry_samples.json
+/outputs/game/levels/red_horizon_hangar/intro/2026-09-11_1644_preflight_stage3_v07/data/geometry_samples_sequential.json
+/outputs/game/levels/red_horizon_hangar/intro/2026-09-12_1355_preflight_repair_v08/data/arm_pose_sweep.json
+/outputs/game/levels/red_horizon_hangar/intro/2026-09-12_1355_preflight_repair_v08/data/chock_sweep.json
+/outputs/game/levels/red_horizon_hangar/intro/2026-09-12_1355_preflight_repair_v08/data/geometry_samples_candidate1.json
+/outputs/game/levels/red_horizon_hangar/intro/2026-09-12_1355_preflight_repair_v08/data/geometry_samples_sequential.json

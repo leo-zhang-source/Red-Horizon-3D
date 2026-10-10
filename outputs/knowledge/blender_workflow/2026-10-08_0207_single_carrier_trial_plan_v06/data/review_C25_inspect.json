@@ -1,0 +1,15 @@
+{
+  "task_id": "C25_INSPECT_CARRIER_T0",
+  "registration_sha256": "7dc042510d4fc9e94a996c48c84e90867e5ab38aa7f75bd1ede161f5b3f81005",
+  "scope_review": "accepted_C_readonly_inspection",
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-08_0237_c_single_carrier_t0_review_v01",
+  "findings": [
+    "P read complete final e68e C-authored script. Only opens frozen source/candidate, reads snapshots/evaluated geometry and performs short BVH queries.",
+    "No creation of persistent model objects, geometry/material/light edits, render or model save; output actual_scene.json only in C run.",
+    "Independent raw mesh/modifier/object/material/world snapshots protect1942 non-targets and target nonmesh; independent actual target/base/backing and whole evaluated triangle count.",
+    "Actual lower/top selection completeness, full domain/provenance, topology and exhaustive self-intersection remain C numerical audit after extraction. Extraction success alone is not C acceptance."
+  ],
+  "guard_preflight": "passed",
+  "registered_at": "2026-10-08T09:49:35.956460+00:00",
+  "execution": "C only; P did not run Blender"
+}

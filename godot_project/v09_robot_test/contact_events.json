@@ -1,0 +1,30 @@
+{
+  "socket": "SOCKET_FX_EngineContact",
+  "events": [
+    {
+      "clip": "Robot_Work_Loop",
+      "frame": 25,
+      "time_seconds": 1.0,
+      "event": "FX_CONTACT"
+    },
+    {
+      "clip": "Robot_Work_Loop",
+      "frame": 73,
+      "time_seconds": 3.0,
+      "event": "FX_CONTACT"
+    },
+    {
+      "clip": "Robot_Maintenance_Full_OneShot",
+      "frame": 121,
+      "time_seconds": 5.0,
+      "event": "FX_CONTACT"
+    },
+    {
+      "clip": "Robot_Maintenance_Full_OneShot",
+      "frame": 169,
+      "time_seconds": 7.0,
+      "event": "FX_CONTACT"
+    }
+  ],
+  "effects_created": false
+}

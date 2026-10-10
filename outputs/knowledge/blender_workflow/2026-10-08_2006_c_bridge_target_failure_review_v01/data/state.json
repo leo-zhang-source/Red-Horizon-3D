@@ -1,0 +1,15 @@
+{
+  "task": "C_P22_B41_BRIDGE_TARGET_FIRST_FAILURE",
+  "role": "C",
+  "status": "independent_first_failure_diagnosis_complete_B41_stopped",
+  "fixed_handoff_sha256": "882fcc94776735bdaaefe7cf855cf125a92cb1e23af47c612a2d51033defbd88",
+  "verified_references": 256,
+  "B41_production_numeric_reruns_by_C": 0,
+  "C_independent_read_only_numeric_audits": "exact witness and edge calculations completed; see logs/05, 09 and 11",
+  "blender_executions": 0,
+  "model_writes": 0,
+  "report": "reports/INDEPENDENT_BRIDGE_TARGET_DIAGNOSIS.md",
+  "evidence": ["data/independent_witness_geometry_v2.json", "data/edge_coordinate_coherence.json"],
+  "finding": "exact_positive_area_4.037453376187537e-16_m2_entirely_inside_bridge_and_physical_domain_with_zero_frozen_bottom_target_overlap;_end_edge_numeric_coherence_gap",
+  "next_action": "send_to_A_and_P; P/A choose explicit target coherence rule and any new budget; no B41 retry or model/design change by C"
+}

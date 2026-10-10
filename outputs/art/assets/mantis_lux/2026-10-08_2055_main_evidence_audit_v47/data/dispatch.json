@@ -1,0 +1,39 @@
+{
+  "assignment": "P28_MAIN_EVIDENCE_AUDIT",
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-08_2055_main_evidence_audit_plan_v28/reports/TASK_CONTRACT.md",
+    "sha256": "cd3eeb18cd814b8a57139847a6766d18d306db1ca79860b8e812416d516db1b7"
+  },
+  "inputs": [
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2050_c_continuous_method_review_v01/reports/INDEPENDENT_METHOD_REVIEW.md",
+      "sha256": "fd5ac8d8c6bce242b9c8911393e6413f2cda6951aa31c2983d7b17e0a02301ee"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2050_c_continuous_method_review_v01/data/static_method_audit.json",
+      "sha256": "dbca3aa3c000733a8d74775b9915925b936dbca59afc150114438d0e75b7fb35"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2030_continuous_method_v45/data/fixed_handoff_v2.json",
+      "sha256": "9451daedffd62eff412763ca54584bb63f4e39344a45de7b0ae5e50df9b4c055"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_1935_main_pose_validation_v42/data/fixed_handoff.json",
+      "sha256": "fbefda77e05e6c5eb3ca8d13dedcc5f19411355b9bc02044679bca51109537fa"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-08_2011_main_physical_checks_v43/data/fixed_handoff.json",
+      "sha256": "d2491a38d9019ecd4ea28d266700f2456d6139600d8e79991e0292179885336c"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2029_c_main_front3_independent_review_v01/reports/INDEPENDENT_FRONT3_REVIEW.md",
+      "sha256": "05e9cd8692e595a53934941427a09df03584b4d6dab13bb8a610a5084b198a0e"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-08_2011_main_physical_checks_plan_v24/reports/ENTRY_DIMENSION_ERRATUM.md",
+      "sha256": "bf8067c519e6eae9488ec9a97bd8a19852a7762bd5289613c739ee62ce694053"
+    }
+  ],
+  "model_budget": 0,
+  "status": "prepare_E0_and_G0_separate_registration_required"
+}

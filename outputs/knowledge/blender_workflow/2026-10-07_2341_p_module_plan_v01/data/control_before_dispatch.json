@@ -1,0 +1,1127 @@
+{
+  "schema_version": 1,
+  "task_id": "mantis_exterior",
+  "project_plan": "docs/BLENDER_MODELING_PLAN.md",
+  "project_phase": "blockout",
+  "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+  "authorization": {
+    "id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+    "kind": "confirmed_design",
+    "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+    "user_quote": "可以可以。那么就直接按照这些设计开干吧",
+    "source": "当前聊天01a1149d-1e3e-70b0-958c-31c56f941ff9，用户在v09整体方案与v10核心补充交付后的最新消息",
+    "evidence": {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2202_approved_blockout_v11/data/user_authorization.json",
+      "sha256": "6658f75629d2d7d87f91e712a7e865820db7587e519f676cd710ba6b6709c4bd"
+    },
+    "design": {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2202_approved_blockout_v11/reports/APPROVED_DESIGN.md",
+      "sha256": "6680bf4feefbcbc0c3dccdf6dd9f86320d1fee385b58e3b9ba0b156f0844da2d"
+    }
+  },
+  "tasks": {
+    "B14_probe": {
+      "operation": "inspect",
+      "role": "B",
+      "thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+      "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+      "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+      "writes_model": false,
+      "write_scope": null,
+      "task_evidence": {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/reports/SPEC.md",
+        "sha256": "e244ffaadc9a10fb525787d157f785d9a496a53fcf1ce4736c69c389c220981a"
+      },
+      "inputs": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+          "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/probe.py",
+          "sha256": "364d414285a6cf26e2e4210897d6fb0349682bd31c3d04f0d9d51331e841ccb4"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/register_command.py",
+          "sha256": "f2f61f9c91ff5ca36d15e01cb73fedb48c4f38eddc4a875fa9a7eccda6983e33"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/scene_records.py",
+          "sha256": "afb13e14b768ba3c93e385994ebd56480f7e17d72816a281ef217172e5f96bd1"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/data/removal_targets.json",
+          "sha256": "361ae1038911d34c435625c251349063b6d8de898d83fb7f6cc23330a3cff572"
+        }
+      ],
+      "commands_sha256": [
+        "1323be14ba97e1dbef69c1e99049cdf900f6ef5d141988a9c2dcc9ce2ad58659"
+      ],
+      "design_contract": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+        "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+      },
+      "design_references": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+          "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+          "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+          "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+          "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+        }
+      ],
+      "visual_acceptance": [
+        "Wide recessed exhaust and continuous shoulder",
+        "Faceted optical weapons with visible U support",
+        "Swept broad-root fins and three distinct armor regions",
+        "Segmented core compression ring and broad multi-level braces"
+      ]
+    },
+    "B14_build_r0": {
+      "operation": "blockout",
+      "role": "B",
+      "thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+      "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+      "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+      "writes_model": true,
+      "write_scope": "mother_scene",
+      "task_evidence": {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/reports/SPEC.md",
+        "sha256": "e244ffaadc9a10fb525787d157f785d9a496a53fcf1ce4736c69c389c220981a"
+      },
+      "inputs": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+          "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/build.py",
+          "sha256": "99748f7fb661be643955525c2122143c0ebd8b580a5aad6110f3f84871ef8d1d"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/probe.py",
+          "sha256": "364d414285a6cf26e2e4210897d6fb0349682bd31c3d04f0d9d51331e841ccb4"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/register_command.py",
+          "sha256": "f2f61f9c91ff5ca36d15e01cb73fedb48c4f38eddc4a875fa9a7eccda6983e33"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/scene_records.py",
+          "sha256": "afb13e14b768ba3c93e385994ebd56480f7e17d72816a281ef217172e5f96bd1"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/data/removal_targets.json",
+          "sha256": "361ae1038911d34c435625c251349063b6d8de898d83fb7f6cc23330a3cff572"
+        }
+      ],
+      "commands_sha256": [
+        "485c647f25087362f25dfd79caaeb78b1f5f7761d2b5f9f28413ce27f3c1f231"
+      ],
+      "design_contract": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+        "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+      },
+      "design_references": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+          "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+          "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+          "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+          "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+        }
+      ],
+      "visual_acceptance": [
+        "Wide recessed exhaust and continuous shoulder",
+        "Faceted optical weapons with visible U support",
+        "Swept broad-root fins and three distinct armor regions",
+        "Segmented core compression ring and broad multi-level braces"
+      ]
+    },
+    "B14_build_r0_fix1": {
+      "operation": "blockout",
+      "role": "B",
+      "thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+      "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+      "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+      "writes_model": true,
+      "write_scope": "mother_scene",
+      "task_evidence": {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/reports/SPEC.md",
+        "sha256": "e244ffaadc9a10fb525787d157f785d9a496a53fcf1ce4736c69c389c220981a"
+      },
+      "inputs": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+          "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/build.py",
+          "sha256": "a9909da15f0a7a5b0f736c5df9ef1e4f7be829f32ba671383f4992f51f318c42"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/check.py",
+          "sha256": "22058886dd24185285239ba66ca5be8c976c5531a380e5d2afc4fe6db508c3b5"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/probe.py",
+          "sha256": "364d414285a6cf26e2e4210897d6fb0349682bd31c3d04f0d9d51331e841ccb4"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/register_command.py",
+          "sha256": "f2f61f9c91ff5ca36d15e01cb73fedb48c4f38eddc4a875fa9a7eccda6983e33"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/render.py",
+          "sha256": "396d4b58d8726a7d19f9957136585eea808670b418f0b377a13c6465689efce5"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/scene_records.py",
+          "sha256": "afb13e14b768ba3c93e385994ebd56480f7e17d72816a281ef217172e5f96bd1"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/data/removal_targets.json",
+          "sha256": "361ae1038911d34c435625c251349063b6d8de898d83fb7f6cc23330a3cff572"
+        }
+      ],
+      "commands_sha256": [
+        "485c647f25087362f25dfd79caaeb78b1f5f7761d2b5f9f28413ce27f3c1f231"
+      ],
+      "design_contract": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+        "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+      },
+      "design_references": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+          "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+          "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+          "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+          "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+        }
+      ],
+      "visual_acceptance": [
+        "Wide recessed exhaust and continuous shoulder",
+        "Faceted optical weapons with visible U support",
+        "Swept broad-root fins and three distinct armor regions",
+        "Segmented core compression ring and broad multi-level braces"
+      ]
+    },
+    "B14_render_r0": {
+      "operation": "render",
+      "role": "B",
+      "thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+      "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+      "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+      "writes_model": false,
+      "write_scope": null,
+      "task_evidence": {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/reports/SPEC.md",
+        "sha256": "e244ffaadc9a10fb525787d157f785d9a496a53fcf1ce4736c69c389c220981a"
+      },
+      "inputs": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r0.blend",
+          "sha256": "24dd404a0543ae377d7a36528c1bafefaac82f3c12698e965133057e9b68024e"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/build.py",
+          "sha256": "a9909da15f0a7a5b0f736c5df9ef1e4f7be829f32ba671383f4992f51f318c42"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/check.py",
+          "sha256": "22058886dd24185285239ba66ca5be8c976c5531a380e5d2afc4fe6db508c3b5"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/probe.py",
+          "sha256": "364d414285a6cf26e2e4210897d6fb0349682bd31c3d04f0d9d51331e841ccb4"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/register_command.py",
+          "sha256": "f2f61f9c91ff5ca36d15e01cb73fedb48c4f38eddc4a875fa9a7eccda6983e33"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/render.py",
+          "sha256": "396d4b58d8726a7d19f9957136585eea808670b418f0b377a13c6465689efce5"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/scene_records.py",
+          "sha256": "afb13e14b768ba3c93e385994ebd56480f7e17d72816a281ef217172e5f96bd1"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/data/removal_targets.json",
+          "sha256": "361ae1038911d34c435625c251349063b6d8de898d83fb7f6cc23330a3cff572"
+        }
+      ],
+      "commands_sha256": [
+        "f6afeb6e9d6f036858e0d1cffcb8af3708047180028d2a72837a50f587ad5a5f"
+      ],
+      "design_contract": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+        "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+      },
+      "design_references": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+          "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+          "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+          "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+          "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+        }
+      ],
+      "visual_acceptance": [
+        "Wide recessed exhaust and continuous shoulder",
+        "Faceted optical weapons with visible U support",
+        "Swept broad-root fins and three distinct armor regions",
+        "Segmented core compression ring and broad multi-level braces"
+      ]
+    },
+    "B14_check_r0": {
+      "operation": "check",
+      "role": "B",
+      "thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+      "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+      "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+      "writes_model": false,
+      "write_scope": null,
+      "task_evidence": {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/reports/SPEC.md",
+        "sha256": "e244ffaadc9a10fb525787d157f785d9a496a53fcf1ce4736c69c389c220981a"
+      },
+      "inputs": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r0.blend",
+          "sha256": "24dd404a0543ae377d7a36528c1bafefaac82f3c12698e965133057e9b68024e"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/build.py",
+          "sha256": "a9909da15f0a7a5b0f736c5df9ef1e4f7be829f32ba671383f4992f51f318c42"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/check.py",
+          "sha256": "22058886dd24185285239ba66ca5be8c976c5531a380e5d2afc4fe6db508c3b5"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/probe.py",
+          "sha256": "364d414285a6cf26e2e4210897d6fb0349682bd31c3d04f0d9d51331e841ccb4"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/register_command.py",
+          "sha256": "f2f61f9c91ff5ca36d15e01cb73fedb48c4f38eddc4a875fa9a7eccda6983e33"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/render.py",
+          "sha256": "396d4b58d8726a7d19f9957136585eea808670b418f0b377a13c6465689efce5"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/scene_records.py",
+          "sha256": "afb13e14b768ba3c93e385994ebd56480f7e17d72816a281ef217172e5f96bd1"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/data/removal_targets.json",
+          "sha256": "361ae1038911d34c435625c251349063b6d8de898d83fb7f6cc23330a3cff572"
+        }
+      ],
+      "commands_sha256": [
+        "b5b54801df751f5fd21ae41575aaf96a4c74bdc6f7c8cfe39e3d35e735a713ab"
+      ],
+      "design_contract": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+        "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+      },
+      "design_references": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+          "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+          "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+          "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+          "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+        }
+      ],
+      "visual_acceptance": [
+        "Wide recessed exhaust and continuous shoulder",
+        "Faceted optical weapons with visible U support",
+        "Swept broad-root fins and three distinct armor regions",
+        "Segmented core compression ring and broad multi-level braces"
+      ]
+    },
+    "B14_build_r1": {
+      "operation": "blockout",
+      "role": "B",
+      "thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+      "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+      "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+      "writes_model": true,
+      "write_scope": "mother_scene",
+      "task_evidence": {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/reports/SPEC.md",
+        "sha256": "e244ffaadc9a10fb525787d157f785d9a496a53fcf1ce4736c69c389c220981a"
+      },
+      "inputs": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+          "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/build.py",
+          "sha256": "95aab000c4d850499dfc6ab8b10fbc1648cffa4456fd26245d660d346759241a"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/check.py",
+          "sha256": "22058886dd24185285239ba66ca5be8c976c5531a380e5d2afc4fe6db508c3b5"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/probe.py",
+          "sha256": "364d414285a6cf26e2e4210897d6fb0349682bd31c3d04f0d9d51331e841ccb4"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/register_command.py",
+          "sha256": "f2f61f9c91ff5ca36d15e01cb73fedb48c4f38eddc4a875fa9a7eccda6983e33"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/render.py",
+          "sha256": "396d4b58d8726a7d19f9957136585eea808670b418f0b377a13c6465689efce5"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/scene_records.py",
+          "sha256": "8472fd5ac734cbc801cfcb308bb2b9b76b041f69f5dc30dc95d08699b3c6ce44"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/data/removal_targets.json",
+          "sha256": "361ae1038911d34c435625c251349063b6d8de898d83fb7f6cc23330a3cff572"
+        }
+      ],
+      "commands_sha256": [
+        "485c647f25087362f25dfd79caaeb78b1f5f7761d2b5f9f28413ce27f3c1f231"
+      ],
+      "design_contract": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+        "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+      },
+      "design_references": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+          "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+          "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+          "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+          "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+        }
+      ],
+      "visual_acceptance": [
+        "Wide recessed exhaust and continuous shoulder",
+        "Faceted optical weapons with visible U support",
+        "Swept broad-root fins and three distinct armor regions",
+        "Segmented core compression ring and broad multi-level braces"
+      ]
+    },
+    "B14_render_r1": {
+      "operation": "render",
+      "role": "B",
+      "thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+      "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+      "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+      "writes_model": false,
+      "write_scope": null,
+      "task_evidence": {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/reports/SPEC.md",
+        "sha256": "e244ffaadc9a10fb525787d157f785d9a496a53fcf1ce4736c69c389c220981a"
+      },
+      "inputs": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r1.blend",
+          "sha256": "09198cde5fe1ac37e1f94491ed4030da4305681cfa748f1a65af2ad24e21506c"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/build.py",
+          "sha256": "95aab000c4d850499dfc6ab8b10fbc1648cffa4456fd26245d660d346759241a"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/check.py",
+          "sha256": "22058886dd24185285239ba66ca5be8c976c5531a380e5d2afc4fe6db508c3b5"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/probe.py",
+          "sha256": "364d414285a6cf26e2e4210897d6fb0349682bd31c3d04f0d9d51331e841ccb4"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/register_command.py",
+          "sha256": "f2f61f9c91ff5ca36d15e01cb73fedb48c4f38eddc4a875fa9a7eccda6983e33"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/render.py",
+          "sha256": "396d4b58d8726a7d19f9957136585eea808670b418f0b377a13c6465689efce5"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/scene_records.py",
+          "sha256": "8472fd5ac734cbc801cfcb308bb2b9b76b041f69f5dc30dc95d08699b3c6ce44"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/data/removal_targets.json",
+          "sha256": "361ae1038911d34c435625c251349063b6d8de898d83fb7f6cc23330a3cff572"
+        }
+      ],
+      "commands_sha256": [
+        "2b150d9da1cc5f46ee8f64d93e397855636fd15119c2eff47a1b94869c840e7e"
+      ],
+      "design_contract": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+        "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+      },
+      "design_references": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+          "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+          "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+          "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+          "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+        }
+      ],
+      "visual_acceptance": [
+        "Wide recessed exhaust and continuous shoulder",
+        "Faceted optical weapons with visible U support",
+        "Swept broad-root fins and three distinct armor regions",
+        "Segmented core compression ring and broad multi-level braces"
+      ]
+    },
+    "B14_check_r1": {
+      "operation": "check",
+      "role": "B",
+      "thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+      "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+      "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+      "writes_model": false,
+      "write_scope": null,
+      "task_evidence": {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/reports/SPEC.md",
+        "sha256": "e244ffaadc9a10fb525787d157f785d9a496a53fcf1ce4736c69c389c220981a"
+      },
+      "inputs": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r1.blend",
+          "sha256": "09198cde5fe1ac37e1f94491ed4030da4305681cfa748f1a65af2ad24e21506c"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/build.py",
+          "sha256": "95aab000c4d850499dfc6ab8b10fbc1648cffa4456fd26245d660d346759241a"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/check.py",
+          "sha256": "22058886dd24185285239ba66ca5be8c976c5531a380e5d2afc4fe6db508c3b5"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/probe.py",
+          "sha256": "364d414285a6cf26e2e4210897d6fb0349682bd31c3d04f0d9d51331e841ccb4"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/register_command.py",
+          "sha256": "f2f61f9c91ff5ca36d15e01cb73fedb48c4f38eddc4a875fa9a7eccda6983e33"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/render.py",
+          "sha256": "396d4b58d8726a7d19f9957136585eea808670b418f0b377a13c6465689efce5"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/scene_records.py",
+          "sha256": "8472fd5ac734cbc801cfcb308bb2b9b76b041f69f5dc30dc95d08699b3c6ce44"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/data/removal_targets.json",
+          "sha256": "361ae1038911d34c435625c251349063b6d8de898d83fb7f6cc23330a3cff572"
+        }
+      ],
+      "commands_sha256": [
+        "ea5205118faaafae64e5308d09c26a57b49f91ab85c7089072675d4185565df4"
+      ],
+      "design_contract": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+        "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+      },
+      "design_references": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+          "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+          "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+          "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+          "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+        }
+      ],
+      "visual_acceptance": [
+        "Wide recessed exhaust and continuous shoulder",
+        "Faceted optical weapons with visible U support",
+        "Swept broad-root fins and three distinct armor regions",
+        "Segmented core compression ring and broad multi-level braces"
+      ]
+    },
+    "B14_build_r2": {
+      "operation": "blockout",
+      "role": "B",
+      "thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+      "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+      "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+      "writes_model": true,
+      "write_scope": "mother_scene",
+      "task_evidence": {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/reports/SPEC.md",
+        "sha256": "e244ffaadc9a10fb525787d157f785d9a496a53fcf1ce4736c69c389c220981a"
+      },
+      "inputs": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+          "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/build.py",
+          "sha256": "07ddd9d703a355b25fb5d80cfb8cb539c518b31589728e9f8e59e1b6cf55c2e3"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/check.py",
+          "sha256": "22058886dd24185285239ba66ca5be8c976c5531a380e5d2afc4fe6db508c3b5"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/probe.py",
+          "sha256": "364d414285a6cf26e2e4210897d6fb0349682bd31c3d04f0d9d51331e841ccb4"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/register_command.py",
+          "sha256": "f2f61f9c91ff5ca36d15e01cb73fedb48c4f38eddc4a875fa9a7eccda6983e33"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/render.py",
+          "sha256": "396d4b58d8726a7d19f9957136585eea808670b418f0b377a13c6465689efce5"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/scene_records.py",
+          "sha256": "8472fd5ac734cbc801cfcb308bb2b9b76b041f69f5dc30dc95d08699b3c6ce44"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/data/removal_targets.json",
+          "sha256": "361ae1038911d34c435625c251349063b6d8de898d83fb7f6cc23330a3cff572"
+        }
+      ],
+      "commands_sha256": [
+        "485c647f25087362f25dfd79caaeb78b1f5f7761d2b5f9f28413ce27f3c1f231"
+      ],
+      "design_contract": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+        "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+      },
+      "design_references": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+          "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+          "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+          "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+          "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+        }
+      ],
+      "visual_acceptance": [
+        "Wide recessed exhaust and continuous shoulder",
+        "Faceted optical weapons with visible U support",
+        "Swept broad-root fins and three distinct armor regions",
+        "Segmented core compression ring and broad multi-level braces"
+      ]
+    },
+    "B14_render_r2": {
+      "operation": "render",
+      "role": "B",
+      "thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+      "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+      "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+      "writes_model": false,
+      "write_scope": null,
+      "task_evidence": {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/reports/SPEC.md",
+        "sha256": "e244ffaadc9a10fb525787d157f785d9a496a53fcf1ce4736c69c389c220981a"
+      },
+      "inputs": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r2.blend",
+          "sha256": "e7eb608ced688434a28653d8b31ced2c21af662bb9e928816a5c64d45d95b1d2"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/build.py",
+          "sha256": "07ddd9d703a355b25fb5d80cfb8cb539c518b31589728e9f8e59e1b6cf55c2e3"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/check.py",
+          "sha256": "22058886dd24185285239ba66ca5be8c976c5531a380e5d2afc4fe6db508c3b5"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/probe.py",
+          "sha256": "364d414285a6cf26e2e4210897d6fb0349682bd31c3d04f0d9d51331e841ccb4"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/register_command.py",
+          "sha256": "f2f61f9c91ff5ca36d15e01cb73fedb48c4f38eddc4a875fa9a7eccda6983e33"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/render.py",
+          "sha256": "396d4b58d8726a7d19f9957136585eea808670b418f0b377a13c6465689efce5"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/scene_records.py",
+          "sha256": "8472fd5ac734cbc801cfcb308bb2b9b76b041f69f5dc30dc95d08699b3c6ce44"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/data/removal_targets.json",
+          "sha256": "361ae1038911d34c435625c251349063b6d8de898d83fb7f6cc23330a3cff572"
+        }
+      ],
+      "commands_sha256": [
+        "4ea384c77406537b234ef652da6c0f9bd4a74ce9e3496ba6ac607202dd5fcfaf"
+      ],
+      "design_contract": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+        "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+      },
+      "design_references": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+          "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+          "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+          "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+          "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+        }
+      ],
+      "visual_acceptance": [
+        "Wide recessed exhaust and continuous shoulder",
+        "Faceted optical weapons with visible U support",
+        "Swept broad-root fins and three distinct armor regions",
+        "Segmented core compression ring and broad multi-level braces"
+      ]
+    },
+    "B14_check_r2": {
+      "operation": "check",
+      "role": "B",
+      "thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+      "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+      "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+      "writes_model": false,
+      "write_scope": null,
+      "task_evidence": {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/reports/SPEC.md",
+        "sha256": "e244ffaadc9a10fb525787d157f785d9a496a53fcf1ce4736c69c389c220981a"
+      },
+      "inputs": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r2.blend",
+          "sha256": "e7eb608ced688434a28653d8b31ced2c21af662bb9e928816a5c64d45d95b1d2"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/build.py",
+          "sha256": "07ddd9d703a355b25fb5d80cfb8cb539c518b31589728e9f8e59e1b6cf55c2e3"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/check.py",
+          "sha256": "22058886dd24185285239ba66ca5be8c976c5531a380e5d2afc4fe6db508c3b5"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/probe.py",
+          "sha256": "364d414285a6cf26e2e4210897d6fb0349682bd31c3d04f0d9d51331e841ccb4"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/register_command.py",
+          "sha256": "f2f61f9c91ff5ca36d15e01cb73fedb48c4f38eddc4a875fa9a7eccda6983e33"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/render.py",
+          "sha256": "396d4b58d8726a7d19f9957136585eea808670b418f0b377a13c6465689efce5"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/scene_records.py",
+          "sha256": "8472fd5ac734cbc801cfcb308bb2b9b76b041f69f5dc30dc95d08699b3c6ce44"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/data/removal_targets.json",
+          "sha256": "361ae1038911d34c435625c251349063b6d8de898d83fb7f6cc23330a3cff572"
+        }
+      ],
+      "commands_sha256": [
+        "ba69404ba58e8338ebcea0310719dc6040b7d900008cfa489a0ca43e07af1fb5"
+      ],
+      "design_contract": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+        "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+      },
+      "design_references": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+          "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+          "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+          "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+          "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+        }
+      ],
+      "visual_acceptance": [
+        "Wide recessed exhaust and continuous shoulder",
+        "Faceted optical weapons with visible U support",
+        "Swept broad-root fins and three distinct armor regions",
+        "Segmented core compression ring and broad multi-level braces"
+      ]
+    },
+    "B14_spatial_r2": {
+      "operation": "check",
+      "role": "B",
+      "thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+      "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+      "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+      "writes_model": false,
+      "write_scope": null,
+      "task_evidence": {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/reports/SPEC.md",
+        "sha256": "e244ffaadc9a10fb525787d157f785d9a496a53fcf1ce4736c69c389c220981a"
+      },
+      "inputs": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r2.blend",
+          "sha256": "e7eb608ced688434a28653d8b31ced2c21af662bb9e928816a5c64d45d95b1d2"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/build.py",
+          "sha256": "07ddd9d703a355b25fb5d80cfb8cb539c518b31589728e9f8e59e1b6cf55c2e3"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/check.py",
+          "sha256": "22058886dd24185285239ba66ca5be8c976c5531a380e5d2afc4fe6db508c3b5"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/probe.py",
+          "sha256": "364d414285a6cf26e2e4210897d6fb0349682bd31c3d04f0d9d51331e841ccb4"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/register_command.py",
+          "sha256": "f2f61f9c91ff5ca36d15e01cb73fedb48c4f38eddc4a875fa9a7eccda6983e33"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/render.py",
+          "sha256": "396d4b58d8726a7d19f9957136585eea808670b418f0b377a13c6465689efce5"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/scene_records.py",
+          "sha256": "8472fd5ac734cbc801cfcb308bb2b9b76b041f69f5dc30dc95d08699b3c6ce44"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/spatial_check.py",
+          "sha256": "a91b5b2afa8188e15c486e78766b84649cee83af7435ea11ded63cd879686ff8"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/data/removal_targets.json",
+          "sha256": "361ae1038911d34c435625c251349063b6d8de898d83fb7f6cc23330a3cff572"
+        }
+      ],
+      "commands_sha256": [
+        "41510b1a04a698ff23e082919ec0750fdafe245cd2bde97caef7cb45f8be6d89"
+      ],
+      "design_contract": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+        "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+      },
+      "design_references": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+          "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+          "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+          "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+          "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+        }
+      ],
+      "visual_acceptance": [
+        "Wide recessed exhaust and continuous shoulder",
+        "Faceted optical weapons with visible U support",
+        "Swept broad-root fins and three distinct armor regions",
+        "Segmented core compression ring and broad multi-level braces"
+      ]
+    },
+    "B14_build_r3": {
+      "operation": "blockout",
+      "role": "B",
+      "thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+      "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+      "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+      "writes_model": true,
+      "write_scope": "mother_scene",
+      "task_evidence": {
+        "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/reports/SPEC.md",
+        "sha256": "e244ffaadc9a10fb525787d157f785d9a496a53fcf1ce4736c69c389c220981a"
+      },
+      "inputs": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+          "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/build.py",
+          "sha256": "81f3aabae427c119414847f570913e98da22e4a202ff964a665b3f8cc57e822b"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/check.py",
+          "sha256": "22058886dd24185285239ba66ca5be8c976c5531a380e5d2afc4fe6db508c3b5"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/probe.py",
+          "sha256": "364d414285a6cf26e2e4210897d6fb0349682bd31c3d04f0d9d51331e841ccb4"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/register_command.py",
+          "sha256": "f2f61f9c91ff5ca36d15e01cb73fedb48c4f38eddc4a875fa9a7eccda6983e33"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/render.py",
+          "sha256": "396d4b58d8726a7d19f9957136585eea808670b418f0b377a13c6465689efce5"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/scene_records.py",
+          "sha256": "8472fd5ac734cbc801cfcb308bb2b9b76b041f69f5dc30dc95d08699b3c6ce44"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/scripts/spatial_check.py",
+          "sha256": "e13679d4bade075f9a1063c8a25fd5c310b53b196e4709e915fb2262ca1f8206"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/data/removal_targets.json",
+          "sha256": "361ae1038911d34c435625c251349063b6d8de898d83fb7f6cc23330a3cff572"
+        }
+      ],
+      "commands_sha256": [
+        "485c647f25087362f25dfd79caaeb78b1f5f7761d2b5f9f28413ce27f3c1f231"
+      ],
+      "design_contract": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+        "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+      },
+      "design_references": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+          "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+          "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+          "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+          "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+        }
+      ],
+      "visual_acceptance": [
+        "Wide recessed exhaust and continuous shoulder",
+        "Faceted optical weapons with visible U support",
+        "Swept broad-root fins and three distinct armor regions",
+        "Segmented core compression ring and broad multi-level braces"
+      ]
+    }
+  },
+  "current_role": "A",
+  "A_thread": "01a1149d-1e3e-70b0-958c-31c56f941ff9",
+  "mother_scene_writer": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+  "B_threads": [
+    "01a11a29-9f49-7192-bd0a-cb0fe370a73c"
+  ],
+  "C_thread": "01a119ef-aef0-74e0-8cdd-26096f530faa",
+  "user_basis": "可以可以。那么就直接按照这些设计开干吧",
+  "next_action": "P inventories frozen B14 handoff and publishes modular plan/self-checks; P dispatches multiple isolated B tasks and C; preserve all prior work",
+  "current_proposal_ref": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+  "proposal_state_ref": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/data/state.json",
+  "withdrawal_ref": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/data/withdrawal.json",
+  "current_implementation_ref": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/data/coordination.json",
+  "withdrawn_candidate_record": "outputs/art/assets/mantis_lux/2026-10-06_2216_propulsion_rework_v08/data/state.json",
+  "frozen_candidate_record": "outputs/art/assets/mantis_lux/2026-10-07_2202_approved_blockout_v11/data/c_handoff.json",
+  "candidate_review": {
+    "status": "rejected_design_conformance",
+    "reason_ref": "outputs/art/assets/mantis_lux/2026-10-07_2202_approved_blockout_v11/reports/DESIGN_DEVIATIONS.md",
+    "approved_design_unchanged": true,
+    "C_review_ref": "outputs/art/assets/mantis_lux/2026-10-07_2240_c_blockout_review_v13/reports/DESIGN_CONFORMANCE_REVIEW.md"
+  },
+  "role_policy": "A_design_P_plan_dispatch_multi_B_model_C_independent_review_v3",
+  "role_policy_source": "docs/BLENDER_MODELING_PLAN.md",
+  "workflow_revision": "2026-10-07_immediate_planner_parallel",
+  "require_concept_reference": true,
+  "approved_design_references": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+      "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+      "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
+      "sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/renders/concept/energy_core_proposal.png",
+      "sha256": "d805cce9abfe56a79fef8bc80a1b9ba8486ffe2f8e179403312b45222f73941d"
+    }
+  ],
+  "approved_design_briefs": [
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+      "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+    }
+  ],
+  "role_instruction_evidence": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/data/user_role_instruction.json",
+    "sha256": "4b86a66e97c726403fe78b450b2da1be2606262b6297bacfdb2735ca25061954"
+  },
+  "assignments": {
+    "B_MANTIS_DESIGN_BLOCKOUT": {
+      "role": "B",
+      "thread_id": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+      "project_phase": "blockout",
+      "status": "dispatched",
+      "design_brief": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+        "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+      },
+      "authorization_id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+      "scope": "v06基础上制作v09/v10外观整体粗模；B自定技术行动，C检查交A；未派精建或游戏",
+      "baseline": {
+        "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+        "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a"
+      }
+    }
+  },
+  "P_thread": "01a11a3c-0039-74d2-bbd6-3ea560c215ce",
+  "planner_required": true,
+  "approved_planning_contracts": [],
+  "planning_assignments": {},
+  "planner_transition": {
+    "status": "await_P_plan_release",
+    "immediate": true,
+    "preserve_previous_files": true,
+    "instruction_evidence": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2339_planner_parallel_v07/data/user_instruction.json",
+      "sha256": "d872e326386d8520a54d3021edf7c14be2121f06269aa62d950ccd258695a9e2"
+    },
+    "B_handoff": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/reports/P_HANDOFF.md",
+    "previous_authorization_retained": true,
+    "old_task_ids_retained": [
+      "B14_probe",
+      "B14_build_r0",
+      "B14_build_r0_fix1",
+      "B14_render_r0",
+      "B14_check_r0",
+      "B14_build_r1",
+      "B14_render_r1",
+      "B14_check_r1",
+      "B14_build_r2",
+      "B14_render_r2",
+      "B14_check_r2",
+      "B14_spatial_r2",
+      "B14_build_r3"
+    ]
+  }
+}

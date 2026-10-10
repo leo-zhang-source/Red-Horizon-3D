@@ -1,0 +1,15 @@
+{
+  "role": "C_independent_targeted_visual_and_scope_review",
+  "candidate_sha256": "85b7a24633dc6d658dc16fe224641a6d552afe731807a552c00c0d031c583215",
+  "handoff_sha256": "e4627bf833e1d283f6a4cab13df0014579db8afa59f094fc9cc87d922767d44a",
+  "views_seen": ["core_low_sample_front", "core_top", "inner_landing", "outer_foot", "sample_side", "section_x6"],
+  "comparisons_seen": ["v10 energy_core_proposal", "R3 core_low", "R3 core_top"],
+  "first_piece_result": "failed_with_retainable_method_direction",
+  "retain": ["localized +Y layered support readability", "dark backing under two adjacent ring segments", "low wide overall core and visible red emitter band"],
+  "visual_rework": ["outer shoe looks like a narrow black vertical post on sloped deck", "long thin facets and irregular shading at shoe/base", "keep low broad span and visible band during geometry repair"],
+  "author_reported_failures_not_remeasured_by_C": ["topology", "bottom contact", "brace crossings", "36/150 local emission rays blocked", "material/world comparison unresolved"],
+  "scope_claim": "fixed manifest matches ten allowed IDs and six new prefixes; non-target 1927 exact is author self-check only",
+  "blender_run_by_C": false,
+  "whole_core_acceptance": false,
+  "user_acceptance": "pending"
+}

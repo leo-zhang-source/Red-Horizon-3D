@@ -1,0 +1,30 @@
+{
+  "assignment": "P17_CORE_CHECKPOINT_SECTOR06_PROBE",
+  "status": "byte_checkpoint_archived_sector06_readonly_diagnosis_complete_pending_C_P_review",
+  "model_attempt_budget": 0,
+  "model_attempts": 0,
+  "P13_initial_used": 1,
+  "P13_automatic_corrections": 0,
+  "P01_corrections": 3,
+  "v14_visual_repairs": 3,
+  "P06_corrections": 0,
+  "spec": "reports/SPEC.md",
+  "plan": "reports/PLAN.md",
+  "manifest": "data/scene_manifest.json",
+  "next": "P/C review fixed diagnosis and one carrier06-only proposed task; separate P authorization before any model work",
+  "checkpoint": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-08_1741_core_checkpoint_sector06_probe_v36/models/checkpoints/core05_outer_context_stage_checkpoint.blend",
+    "sha256": "0380b3f2496012a190714c2a6daed9c47646acbea4f341836f0aa23b5746674f"
+  },
+  "checkpoint_acceptance": "A1739 limited local coarse effect; C32 technical; full/final/user not accepted",
+  "sector06_status": "carrier06_6nonmanifold_10selfhits_unaccepted",
+  "program_checks": "source/extraction hashes and1943-object snapshots exact; full-domain and near-layer/pair analyses completed",
+  "visual_review": "actual-data failure map v2 viewed, no new Blender render",
+  "evidence": [
+    "data/diagnosis.json",
+    "data/contact_layer_audit.json",
+    "data/pair_audit06.json",
+    "reports/SECTOR06_DIAGNOSIS.md",
+    "reports/NEXT_LOCAL_TASK.md"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "task": "C_P19_B38_ACTUAL_MOTION_DIAGNOSIS",
+  "role": "C",
+  "status": "independent_diagnosis_complete_B38_failure_retained",
+  "fixed_handoff_sha256": "8f7b40be1cd40993c8d85e40c61522b8ba1afa172dc36f8c79375b6967f5a44d",
+  "candidate_sha256": "fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a",
+  "verified_frozen_files": 245,
+  "model_executions": 0,
+  "blender_executions": 0,
+  "report": "reports/INDEPENDENT_MOTION_DIAGNOSIS.md",
+  "evidence": "data/independent_motion_decomposition.json",
+  "result": "100_of_2574_pose_mesh_comparisons_exceed_1e-4_all_pitch;_temporary_extractor_pose_matrix_chain_dominant;_saved_model_defect_unproved",
+  "next_action": "P_register_bounded_readonly_pose_method_validation_on_unchanged_candidate_before_any_model_correction;_B38_validation_remains_failed"
+}

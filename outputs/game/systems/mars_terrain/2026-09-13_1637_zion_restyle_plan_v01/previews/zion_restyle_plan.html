@@ -1,0 +1,354 @@
+<title>Zion 地表改造计划</title>
+<meta name="description" content="把火星无限地表改成 Zion / Bryce 的侵蚀地貌和岩层配色：原型截图、测量结果和需要拍板的选项。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;700&display=swap">
+<style>
+:root {
+  --paper: #eef0ef;
+  --paper-2: #e3e7e6;
+  --ink: #1e2629;
+  --muted: #5c686c;
+  --rule: #c9d0d0;
+  --accent: #b4532b;
+  --accent-soft: #f1ddd2;
+  --slate: #3d5864;
+  --ok: #2f6b4f;
+  --warn: #9a5b12;
+  --serif: "Noto Serif SC", "Songti SC", "STSong", serif;
+  --sans: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", system-ui, sans-serif;
+  --mono: "JetBrains Mono", "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #131a1c;
+    --paper-2: #1b2427;
+    --ink: #e3e6e3;
+    --muted: #97a3a6;
+    --rule: #2e3a3d;
+    --accent: #e68a5f;
+    --accent-soft: #3a2519;
+    --slate: #8fb2c0;
+    --ok: #7cc3a0;
+    --warn: #e0a95a;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #131a1c;
+  --paper-2: #1b2427;
+  --ink: #e3e6e3;
+  --muted: #97a3a6;
+  --rule: #2e3a3d;
+  --accent: #e68a5f;
+  --accent-soft: #3a2519;
+  --slate: #8fb2c0;
+  --ok: #7cc3a0;
+  --warn: #e0a95a;
+}
+* { box-sizing: border-box; }
+body { background: var(--paper); color: var(--ink); font: 16px/1.75 var(--sans); margin: 0; }
+main { max-width: 1180px; margin: 0 auto; padding: 48px 24px 96px; display: grid; gap: 56px; }
+.prose { max-width: 42em; }
+h1, h2, h3 { font-family: var(--serif); text-wrap: balance; line-height: 1.3; margin: 0; }
+h1 { font-size: 2.35rem; letter-spacing: .01em; }
+h2 { font-size: 1.6rem; }
+h3 { font-size: 1.15rem; }
+p { margin: 0; }
+.stack { display: grid; gap: 16px; }
+.eyebrow { font: 500 .78rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+header.top { display: grid; gap: 14px; border-bottom: 1px solid var(--rule); padding-bottom: 28px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font: 500 .8rem/1 var(--mono); padding: 6px 10px; border-radius: 999px; border: 1px solid var(--rule); color: var(--muted); }
+.chip.accent { border-color: var(--accent); color: var(--accent); }
+.lede { font-size: 1.12rem; max-width: 40em; }
+.verdict { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; background: var(--paper-2); }
+.verdict > div { padding: 20px 22px; display: grid; gap: 8px; align-content: start; }
+.verdict > div + div { border-left: 1px solid var(--rule); }
+.tag { font: 500 .78rem/1 var(--mono); letter-spacing: .08em; }
+.tag.yes { color: var(--ok); }
+.tag.no { color: var(--warn); }
+.tag.rec { color: var(--accent); }
+figure { margin: 0; display: grid; gap: 10px; }
+figcaption { font-size: .9rem; color: var(--muted); max-width: 60em; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.quad { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.photos { display: grid; grid-template-columns: 1.6fr 1fr; gap: 12px; align-items: start; max-width: 760px; }
+.shot { position: relative; margin: 0; }
+.shot img, .photos img, .wide { display: block; width: 100%; height: auto; border-radius: 6px; background: var(--paper-2); }
+.shot .lab { position: absolute; left: 8px; top: 8px; font: 500 .75rem/1 var(--mono); background: rgba(20, 26, 28, .72); color: #f2efe9; padding: 5px 8px; border-radius: 4px; }
+.shot .lab.new { background: rgba(160, 70, 34, .9); }
+.cam { font: .78rem/1.5 var(--mono); color: var(--muted); }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font: 500 .78rem/1.2 var(--mono); letter-spacing: .06em; color: var(--muted); text-transform: uppercase; }
+td.n { font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+tr.pick td:first-child { color: var(--accent); font-weight: 700; }
+.scroll { overflow-x: auto; }
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+.sw { display: grid; gap: 6px; }
+.sw i { display: block; height: 56px; border-radius: 6px; border: 1px solid var(--rule); }
+.sw span { font: .78rem/1.35 var(--mono); color: var(--muted); }
+.decisions { display: grid; gap: 18px; }
+.decision { border: 1px solid var(--rule); border-radius: 10px; padding: 20px 22px; display: grid; gap: 12px; background: var(--paper-2); }
+.options { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
+.opt { border: 1px solid var(--rule); border-radius: 8px; padding: 12px 14px; display: grid; gap: 4px; background: var(--paper); }
+.opt.rec { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.opt b { font-weight: 700; }
+.opt .why { font-size: .9rem; color: var(--muted); }
+.reply { font: 500 1.05rem/1.6 var(--sans); background: var(--accent-soft); border-radius: 8px; padding: 16px 18px; }
+.reply code { font-family: var(--mono); color: var(--accent); }
+details { border-top: 1px solid var(--rule); padding-top: 14px; }
+summary { cursor: pointer; font-weight: 500; }
+summary:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+@media (max-width: 760px) {
+  .pair, .trio, .quad, .photos { grid-template-columns: 1fr; }
+  .verdict > div + div { border-left: 0; border-top: 1px solid var(--rule); }
+  h1 { font-size: 1.8rem; }
+}
+</style>
+
+<main>
+  <header class="top">
+    <span class="eyebrow">Red Horizon 3D · 火星地表 · 计划批次 2026-09-13_1637</span>
+    <h1>Zion 地表改造计划</h1>
+    <p class="lede">照着你发的两张照片（Bryce 的侵蚀土丘、Zion Checkerboard Mesa 的砂岩坡）重做门外的无限地形：去掉一排排的沙丘波纹，换成随机的土丘、冲沟、砂岩穹丘和带色带的台地，不要树。下面的图都是在工程<b>副本</b>里做的原型，游戏本身一个字节都没改。</p>
+    <div class="chips">
+      <span class="chip accent">等你确认后才动游戏</span>
+      <span class="chip">只改 场景/火星地表/</span>
+      <span class="chip">天空、太阳、机库灯光不动</span>
+      <span class="chip">种子仍为 20260912</span>
+    </div>
+  </header>
+
+  <section class="stack">
+    <span class="eyebrow">一句话结论</span>
+    <div class="verdict">
+      <div>
+        <span class="tag yes">能做到</span>
+        <p>地形形状照照片改；重复的波纹去掉：同一片地的“重复度”从 <span class="num">0.49</span> 降到 <span class="num">0.21–0.25</span>（1 表示完全重复）。</p>
+      </div>
+      <div>
+        <span class="tag no">做不到</span>
+        <p>照片里的亮度和白色。机库的橙色太阳和粉色天空不动，纯白的石头放在地上也只能显示成 <span class="num">#B47D5C</span> 这样的浅橙色。</p>
+      </div>
+      <div>
+        <span class="tag rec">推荐</span>
+        <p>用照片里的颜色当岩石本色，再把岩层之间的色差拉大一点（方案 R+），让火星的光自然地把它染暖。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="stack">
+    <div class="prose stack">
+      <span class="eyebrow">参照</span>
+      <p>你发的两张照片。原图后来从桌面消失了，取色用的是第一次测量时存下的缩略图。</p>
+    </div>
+    <div class="photos">
+      <img src="assets/bryce_badlands.jpg" alt="照片 1：Bryce 的橙白侵蚀土丘和冲沟">
+      <img src="assets/zion_slickrock.jpg" alt="照片 2：Zion Checkerboard Mesa 带交错层理条纹的砂岩坡">
+    </div>
+  </section>
+
+  <section class="stack prose">
+    <span class="eyebrow">你已经拍板的</span>
+    <ul>
+      <li><b>只改地形</b>：main.tscn 的天空、太阳、雾和机库室内光一律不动。</li>
+      <li><b>陨石坑</b>：保留少量、做淡。</li>
+      <li><b>不要树</b>，去掉明显、重复的波纹，随机性增强。</li>
+    </ul>
+  </section>
+
+  <section class="stack">
+    <div class="prose stack">
+      <span class="eyebrow">问题出在哪</span>
+      <h2>“波纹”是一个每 90 米重复一次的锯齿</h2>
+      <p>旧地形在沙地区沿风向叠了一个固定周期的锯齿形状。从上往下打光看，就是一排排平行的脊线。新地形里没有任何固定周期的形状，所有起伏都是先把坐标“推歪”、再取的随机噪声。</p>
+    </div>
+    <figure>
+      <img class="wide" src="assets/heightmap_repetition_r4.png" alt="五块 1 公里见方的地形俯视光照图：左边三块是新地形，右边两块是旧地形，旧地形有明显的平行脊线">
+      <figcaption>1 × 1 公里、每 2 米一个点的俯视光照图。右边两块是旧地形（沙丘区、土丘区），左边三块是新原型（土丘区、旧沙丘所在地、砂岩区）。红字 “repeat” 是重复度：把地形挪开一段距离后和自己有多像。旧地形 <span class="num">0.48–0.49</span>，新原型 <span class="num">0.21–0.25</span>。</figcaption>
+    </figure>
+  </section>
+
+  <section class="stack">
+    <div class="prose stack">
+      <span class="eyebrow">新地形由什么组成</span>
+      <h2>五种地貌，按几公里的尺度随机混在一起</h2>
+      <p>同一种地貌在不同地方的起伏高低也不一样（0.35–1.15 倍），所以飞过去不会一直是同一副样子。</p>
+    </div>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>地貌</th><th>对应照片</th><th>大小</th><th>怎么做的</th></tr></thead>
+        <tbody>
+          <tr><td>侵蚀土丘 + 冲沟</td><td>照片 1 近景</td><td class="n">丘高 5–25 m<br>间距 60–200 m</td><td>圆顶的小丘之间夹着沟，大、中、小三层叠加，大小不一；谷底铺浅色碎屑</td></tr>
+          <tr><td>砂岩穹丘</td><td>照片 2</td><td class="n">宽 200–500 m<br>高 ≤ 55 m</td><td>光滑的大圆包，下部橙粉、顶部发白；近看有弯曲的层理细纹</td></tr>
+          <tr><td>台地 / 断崖</td><td>照片 1 远景</td><td class="n">每级 22–40 m</td><td>一级级的平台和陡壁，岩层色带在立面上最明显；离机库 900 m 以外才出现</td></tr>
+          <tr><td>干河床</td><td>照片 1 谷底</td><td class="n">宽 10–60 m</td><td>缓坡 U 形浅沟，底部铺浅色碎屑，时有时无、宽窄不一</td></tr>
+          <tr><td>陨石坑</td><td>—（火星特征）</td><td class="n">约 1.7 个 / km²<br>原来 112 个</td><td>只留大、中两种，深度约为原来的 40%，边缘更圆</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="trio">
+      <figure class="shot"><img src="assets/Rp_20_badlands_close.jpg" alt="土丘区近景"><span class="lab new">土丘区 · 近</span></figure>
+      <figure class="shot"><img src="assets/Rp_21_slickrock_mid.jpg" alt="砂岩区中景"><span class="lab new">砂岩区 · 中</span></figure>
+      <figure class="shot"><img src="assets/Rp_21_mesa_mid.jpg" alt="台地中景"><span class="lab new">台地 · 中</span></figure>
+      <figure class="shot"><img src="assets/Rp_21_canyon_mid.jpg" alt="峡谷中景"><span class="lab new">峡谷 · 中</span></figure>
+      <figure class="shot"><img src="assets/Rp_21_crater_mid.jpg" alt="淡化后的陨石坑"><span class="lab new">淡化的陨石坑</span></figure>
+      <figure class="shot"><img src="assets/Rp_21_old_dune_site_mid.jpg" alt="旧沙丘所在地的新样子"><span class="lab new">旧沙丘所在地</span></figure>
+    </div>
+    <p class="cam">近景：离目标 70 m、高 14 m；中景：离目标 340 m、高 110 m。这些地点离机库 9–27 km。</p>
+  </section>
+
+  <section class="stack">
+    <div class="prose stack">
+      <span class="eyebrow">颜色</span>
+      <h2>照片的颜色为什么不能直接搬过来</h2>
+      <p>我在门前平地上摆了一排从黑到白的色卡，用<b>游戏里真实的灯光</b>拍下来。纯白色卡在地上只显示成 <span class="num">(0.71, 0.49, 0.36)</span>，而照片里的岩石大多比这还亮，蓝色差得最多。原因是太阳本身是橙色、亮度只有 0.6，天空是粉色。所以只要不改天空和太阳，地面就一定比照片暗一档、偏橙。</p>
+    </div>
+    <div class="swatches">
+      <div class="sw"><i style="background:#f2d7b6"></i><span>照片 · 奶白岩层<br>#F2D7B6</span></div>
+      <div class="sw"><i style="background:#d3ac8c"></i><span>照片 · 土丘中位色<br>#D3AC8C</span></div>
+      <div class="sw"><i style="background:#c59e83"></i><span>照片 · 砂岩坡<br>#C59E83</span></div>
+      <div class="sw"><i style="background:#b47d5c"></i><span>游戏 · 纯白最多显示成<br>#B47D5C</span></div>
+      <div class="sw"><i style="background:#a25a36"></i><span>游戏 · R+ 实拍平均色<br>#A25A36</span></div>
+      <div class="sw"><i style="background:#581400"></i><span>游戏 · 现在的沙土色<br>#581400</span></div>
+    </div>
+    <p class="prose">我试了四套配色，都在同样的灯光、同一个机位下渲染：</p>
+    <div class="quad">
+      <figure class="shot"><img src="assets/P_13_flight_low.jpg" alt="方案 P：发灰发绿"><span class="lab">P · 抵消橙光</span></figure>
+      <figure class="shot"><img src="assets/W_13_flight_low.jpg" alt="方案 W：均匀沙黄"><span class="lab">W · 提亮</span></figure>
+      <figure class="shot"><img src="assets/R_13_flight_low.jpg" alt="方案 R：照片色当本色"><span class="lab new">R · 照片色当本色</span></figure>
+      <figure class="shot"><img src="assets/Rp_13_flight_low.jpg" alt="方案 R+：加强岩层对比"><span class="lab new">R+ · 加强岩层对比</span></figure>
+    </div>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>方案</th><th>做法</th><th>结果</th></tr></thead>
+        <tbody>
+          <tr><td>P</td><td>把岩石调成偏蓝，抵消橙光，让屏幕上的色相和照片一样</td><td>发灰发绿，像卡其布。不采用</td></tr>
+          <tr><td>W</td><td>只抵消一半，整体提亮</td><td>一片均匀的沙黄色，岩层色带几乎看不见。不采用</td></tr>
+          <tr><td>R</td><td>照片里的颜色本来就是“石头本色 × 白天的白光”，所以直接当石头本色用，让火星的光去染色</td><td>色带清楚，整体偏橙</td></tr>
+          <tr class="pick"><td>R+</td><td>R 的基础上把岩层之间的颜色差拉大 35%</td><td>色带更显眼，更接近照片 1 远处橙白相间的感觉。推荐</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="cam">机位 13：距机库 380 m、高 45 m，朝外看。色卡预测和实拍的差：平均 0.019、最大 0.034（满分 1）。</p>
+  </section>
+
+  <section class="stack">
+    <div class="prose stack">
+      <span class="eyebrow">从机库看出去、飞出去</span>
+      <h2>同一机位，现在和原型（R+）</h2>
+      <p>机库一圈和门前 80 × 200 m 的起飞平地保持平坦（高度 −0.2 m），离机库 900 m 以内起伏逐渐变小，所以门口附近变化最温和，飞出去以后变化最大。</p>
+    </div>
+    <div class="pair">
+      <figure class="shot"><img src="assets/v01_01_door_eye.jpg" alt="现在：机库门口"><span class="lab">现在</span></figure>
+      <figure class="shot"><img src="assets/Rp_01_door_eye.jpg" alt="原型：机库门口"><span class="lab new">原型</span></figure>
+    </div>
+    <p class="cam">机位 01：门内 16 m、眼高 1.7 m。</p>
+    <div class="pair">
+      <figure class="shot"><img src="assets/v01_13_flight_low.jpg" alt="现在：低空飞行"><span class="lab">现在</span></figure>
+      <figure class="shot"><img src="assets/Rp_13_flight_low.jpg" alt="原型：低空飞行"><span class="lab new">原型</span></figure>
+    </div>
+    <p class="cam">机位 13：距机库 380 m、高 45 m。</p>
+    <div class="pair">
+      <figure class="shot"><img src="assets/v01_14_flight_high.jpg" alt="现在：高空"><span class="lab">现在</span></figure>
+      <figure class="shot"><img src="assets/Rp_14_flight_high.jpg" alt="原型：高空"><span class="lab new">原型</span></figure>
+    </div>
+    <p class="cam">机位 14：高 180 m，朝 1.2 km 外看。</p>
+    <div class="pair">
+      <figure class="shot"><img src="assets/v01_05_back_at_hangar.jpg" alt="现在：回望机库"><span class="lab">现在</span></figure>
+      <figure class="shot"><img src="assets/Rp_05_back_at_hangar.jpg" alt="原型：回望机库"><span class="lab new">原型</span></figure>
+    </div>
+    <p class="cam">机位 05：距机库 200 m、高 28 m，回头看机库。所有对比图都在同一个 1280 × 720 窗口里拍。</p>
+  </section>
+
+  <section class="stack">
+    <div class="prose stack">
+      <span class="eyebrow">会改哪些文件</span>
+      <h2>只动火星地表一个文件夹</h2>
+    </div>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>文件（场景/火星地表/）</th><th>改动</th></tr></thead>
+        <tbody>
+          <tr><td>mars_terrain_generator.gd</td><td>重写地形形状、颜色、陨石坑、碎石；对外接口不变</td></tr>
+          <tr><td>mars_terrain.gdshader</td><td>砂岩层理细纹、更通透的远景</td></tr>
+          <tr><td>mars_rock.gdshader（新）</td><td>碎石和地面用同一种雾，不会比地面更“雾”</td></tr>
+          <tr><td>mars_terrain_settings.gd / .tres</td><td>删掉沙丘三项和旧五色；新增“地貌”“岩层颜色”“空气”三组，可在 Inspector 里调</td></tr>
+          <tr><td>mars_terrain_streamer.gd</td><td>小改：碎石换材质</td></tr>
+          <tr><td>README.md</td><td>参数说明同步</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="prose">不动：main.tscn、hangar_intro_3d.tscn、飞行脚本、登机和起飞准备、机库外观。飞行用来防撞的“查地面高度”接口保持原样。</p>
+  </section>
+
+  <section class="stack">
+    <div class="prose stack">
+      <span class="eyebrow">代价</span>
+      <h2>性能与已知限制</h2>
+    </div>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>项</th><th>现在</th><th>原型</th><th>说明</th></tr></thead>
+        <tbody>
+          <tr><td>生成一块近处地形（128 m）</td><td class="n">8.2 ms</td><td class="n">12.7 ms</td><td>在后台线程做，不卡画面；高速低飞时，最细的地块会晚一点出现</td></tr>
+          <tr><td>飞行查一次地面高度</td><td class="n">10.6 µs</td><td class="n">6.9 µs</td><td>反而更快：小陨石坑少了</td></tr>
+          <tr><td>每帧时间（7 个机位）</td><td class="n">8.3–8.4 ms</td><td class="n">8.3–8.4 ms</td><td>被屏幕 120 Hz 刷新率封顶，测不出差别</td></tr>
+          <tr><td>屏幕上的三角形（野外机位）</td><td class="n">0.13 M</td><td class="n">0.19 M</td><td>多了细节和碎石，总量仍然很小</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="prose">
+      <li>地形仍然不投射阴影（打开后机库机位会慢 4–12 ms）；冲沟、谷底的明暗是提前算进颜色里的。</li>
+      <li>贴地近看（约 30 m 以内）地面是平滑的颜色，还没有照片 1 那种碎石颗粒和冲刷小沟；以后可以单独加细节纹理。</li>
+      <li>换了形状函数，门外的景色会整体变样；同一个种子仍然永远是同一个世界。</li>
+    </ul>
+  </section>
+
+  <section class="stack">
+    <span class="eyebrow">需要你拍板</span>
+    <div class="decisions">
+      <div class="decision">
+        <h3>1. 配色用哪套</h3>
+        <div class="options">
+          <div class="opt rec"><b>R+ · 加强岩层对比（推荐）</b><span class="why">色带更显眼，更像照片 1 远处的橙白相间</span></div>
+          <div class="opt"><b>R · 照片色原样当本色</b><span class="why">最“写实”，但色带在火星光下偏淡</span></div>
+        </div>
+      </div>
+      <div class="decision">
+        <h3>2. 接受“比照片暗一档、偏橙”吗</h3>
+        <div class="options">
+          <div class="opt rec"><b>接受（推荐）</b><span class="why">机库、飞机和地面在同一套光下，看起来是一个世界</span></div>
+          <div class="opt"><b>给地形单独提亮</b><span class="why">地面会比旁边的机库、飞机更亮，靠近机库时容易穿帮</span></div>
+        </div>
+      </div>
+      <div class="decision">
+        <h3>3. 砂岩上的细纹</h3>
+        <div class="options">
+          <div class="opt rec"><b>只留层理细纹，去掉裂缝（推荐）</b><span class="why">原型里的裂缝近看会绕成圈，像涂鸦，不像照片 2 的直裂缝</span></div>
+          <div class="opt"><b>细纹也不要</b><span class="why">砂岩区只有平滑的颜色过渡</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="reply">直接回复 <code>按推荐执行</code> 就行；想换某一项，写上编号和选项，比如 <code>1 选 R</code>。</p>
+  </section>
+
+  <section class="stack prose">
+    <details>
+      <summary>测量方法和文件位置</summary>
+      <div class="stack" style="margin-top:12px">
+        <p>批次：<span class="num">outputs/game/systems/mars_terrain/2026-09-13_1637_zion_restyle_plan_v01/</span>；技术计划在 <span class="num">reports/technical_plan.md</span>。</p>
+        <ul>
+          <li>照片取色：只取晒得到太阳的地面像素（排除天空、云、树和阴影），做聚类，另取最鲜艳的 3%。</li>
+          <li>重复度：1 km 地块，先去掉 60 m 以上的大起伏，再算“挪开 40–300 m 后和自己有多像”的最大值。一维剖面和两种频谱指标都试过，会把旧沙丘误判成“不重复”，已弃用。</li>
+          <li>色卡：12 级灰阶平放在起飞平地上，关闭色卡自身的雾，在游戏原灯光下拍摄，逐通道反推；再把 R、R+ 的 20 块色卡放回去实拍验证。</li>
+          <li>所有截图都在改了名字的工程副本里、窗口置顶拍摄，0 次“窗口没画”的等待；正式工程的 main.tscn、机库场景、飞行脚本和地表文件哈希前后一致。</li>
+        </ul>
+      </div>
+    </details>
+  </section>
+</main>

@@ -1,0 +1,1703 @@
+{
+  "packet": {
+    "files": 150,
+    "inputs": 190,
+    "paths_hashed": 331,
+    "differences": []
+  },
+  "coverage": {
+    "poses": 117,
+    "mesh_comparisons": 2574,
+    "groups": {
+      "pitch": {
+        "comparisons": 1521,
+        "actual_world_over_1e4": 0
+      },
+      "yaw": {
+        "comparisons": 585,
+        "actual_world_over_1e4": 0
+      },
+      "fixed": {
+        "comparisons": 468,
+        "actual_world_over_1e4": 0
+      }
+    },
+    "root_comparisons": 351
+  },
+  "summary": {
+    "actual_world": {
+      "coordinate_m": 8.767430676925869e-05,
+      "distance_m": 8.769222805817833e-05,
+      "over_1e4": 0,
+      "vertex": 2,
+      "axis": "y",
+      "signed_m": -8.767430676925869e-05,
+      "object": "B14.laser.focus_outer",
+      "yaw": -25,
+      "pitch": 5
+    },
+    "matrix_world": {
+      "coordinate_m": 5.4696431448064686e-05,
+      "distance_m": 5.4823163297068345e-05,
+      "over_1e4": 0,
+      "vertex": 3,
+      "axis": "y",
+      "signed_m": -5.4696431448064686e-05,
+      "object": "B14.laser.focus_outer",
+      "yaw": -25,
+      "pitch": 5
+    },
+    "pose_matrix_chain": {
+      "coordinate_m": 5.431273791600688e-05,
+      "distance_m": 5.4380647089187705e-05,
+      "over_1e4": 0,
+      "vertex": 3,
+      "axis": "y",
+      "signed_m": -5.431273791600688e-05,
+      "object": "B14.laser.focus_bezel",
+      "yaw": -25,
+      "pitch": 5
+    },
+    "neutral_world_chain": {
+      "coordinate_m": 7.62939453125e-06,
+      "distance_m": 7.629394612214659e-06,
+      "over_1e4": 0,
+      "vertex": 10,
+      "axis": "z",
+      "signed_m": -7.62939453125e-06,
+      "object": "B14.laser.dorsal_cap",
+      "yaw": -25,
+      "pitch": 0
+    },
+    "world_extraction": {
+      "coordinate_m": 3.376898314400023e-05,
+      "distance_m": 3.4071394969734e-05,
+      "over_1e4": 0,
+      "vertex": 24,
+      "axis": "y",
+      "signed_m": -3.376898314400023e-05,
+      "object": "B14.laser.focus_outer",
+      "yaw": -25,
+      "pitch": 5
+    },
+    "old_B38_matrix": {
+      "coordinate_m": 0.00015934330008349207,
+      "distance_m": 0.0001619337254710196,
+      "over_1e4": 100,
+      "vertex": 83,
+      "axis": "y",
+      "signed_m": -0.00015934330008349207,
+      "object": "B14.laser.trunnion.1",
+      "yaw": 25,
+      "pitch": 20
+    }
+  },
+  "root_origin_max_coordinate_m": {
+    "B14.laser.platform": 0.0,
+    "B14.laser.yaw": 0.0,
+    "B14.laser.pitch": 2.7458750082587358e-05
+  },
+  "pose_summaries": [
+    {
+      "index": 0,
+      "yaw": -25,
+      "pitch": 0,
+      "actual_world_max_m": 6.253175104120601e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 1,
+      "yaw": -25,
+      "pitch": 2.5,
+      "actual_world_max_m": 6.254798518057214e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 2,
+      "yaw": -25,
+      "pitch": 5,
+      "actual_world_max_m": 8.767430676925869e-05,
+      "old_over_1e4": 9
+    },
+    {
+      "index": 3,
+      "yaw": -25,
+      "pitch": 7.5,
+      "actual_world_max_m": 6.256063488763175e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 4,
+      "yaw": -25,
+      "pitch": 10,
+      "actual_world_max_m": 6.333641761102626e-05,
+      "old_over_1e4": 12
+    },
+    {
+      "index": 5,
+      "yaw": -25,
+      "pitch": 12.5,
+      "actual_world_max_m": 6.346917984956235e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 6,
+      "yaw": -25,
+      "pitch": 15,
+      "actual_world_max_m": 6.574599751729693e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 7,
+      "yaw": -25,
+      "pitch": 17.5,
+      "actual_world_max_m": 6.349378600134514e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 8,
+      "yaw": -25,
+      "pitch": 20,
+      "actual_world_max_m": 6.294317688571027e-05,
+      "old_over_1e4": 12
+    },
+    {
+      "index": 9,
+      "yaw": -20,
+      "pitch": 0,
+      "actual_world_max_m": 6.803026201396278e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 10,
+      "yaw": -20,
+      "pitch": 2.5,
+      "actual_world_max_m": 6.779624311548105e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 11,
+      "yaw": -20,
+      "pitch": 5,
+      "actual_world_max_m": 6.792554734147416e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 12,
+      "yaw": -20,
+      "pitch": 7.5,
+      "actual_world_max_m": 6.540068227423035e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 13,
+      "yaw": -20,
+      "pitch": 10,
+      "actual_world_max_m": 6.805680538946035e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 14,
+      "yaw": -20,
+      "pitch": 12.5,
+      "actual_world_max_m": 6.760632163604896e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 15,
+      "yaw": -20,
+      "pitch": 15,
+      "actual_world_max_m": 7.489136669391883e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 16,
+      "yaw": -20,
+      "pitch": 17.5,
+      "actual_world_max_m": 6.823380942933e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 17,
+      "yaw": -20,
+      "pitch": 20,
+      "actual_world_max_m": 6.780516537219228e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 18,
+      "yaw": -15,
+      "pitch": 0,
+      "actual_world_max_m": 5.8275903029425535e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 19,
+      "yaw": -15,
+      "pitch": 2.5,
+      "actual_world_max_m": 5.8886566421278985e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 20,
+      "yaw": -15,
+      "pitch": 5,
+      "actual_world_max_m": 5.914860150824097e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 21,
+      "yaw": -15,
+      "pitch": 7.5,
+      "actual_world_max_m": 5.861882198132662e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 22,
+      "yaw": -15,
+      "pitch": 10,
+      "actual_world_max_m": 5.9397902305136085e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 23,
+      "yaw": -15,
+      "pitch": 12.5,
+      "actual_world_max_m": 5.9101740589539986e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 24,
+      "yaw": -15,
+      "pitch": 15,
+      "actual_world_max_m": 5.876926934433868e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 25,
+      "yaw": -15,
+      "pitch": 17.5,
+      "actual_world_max_m": 5.9592468119262776e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 26,
+      "yaw": -15,
+      "pitch": 20,
+      "actual_world_max_m": 6.023752087003231e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 27,
+      "yaw": -12.5,
+      "pitch": 0,
+      "actual_world_max_m": 8.047985193115892e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 28,
+      "yaw": -12.5,
+      "pitch": 2.5,
+      "actual_world_max_m": 6.287657697612303e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 29,
+      "yaw": -12.5,
+      "pitch": 5,
+      "actual_world_max_m": 6.245848226171802e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 30,
+      "yaw": -12.5,
+      "pitch": 7.5,
+      "actual_world_max_m": 6.248052102364454e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 31,
+      "yaw": -12.5,
+      "pitch": 10,
+      "actual_world_max_m": 6.244005885491788e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 32,
+      "yaw": -12.5,
+      "pitch": 12.5,
+      "actual_world_max_m": 8.292399115816806e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 33,
+      "yaw": -12.5,
+      "pitch": 15,
+      "actual_world_max_m": 6.254115339743294e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 34,
+      "yaw": -12.5,
+      "pitch": 17.5,
+      "actual_world_max_m": 6.264691319302074e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 35,
+      "yaw": -12.5,
+      "pitch": 20,
+      "actual_world_max_m": 6.352227592287818e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 36,
+      "yaw": -10,
+      "pitch": 0,
+      "actual_world_max_m": 8.044302148846327e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 37,
+      "yaw": -10,
+      "pitch": 2.5,
+      "actual_world_max_m": 8.097880913737754e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 38,
+      "yaw": -10,
+      "pitch": 5,
+      "actual_world_max_m": 8.003359675967658e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 39,
+      "yaw": -10,
+      "pitch": 7.5,
+      "actual_world_max_m": 7.971181184984744e-05,
+      "old_over_1e4": 1
+    },
+    {
+      "index": 40,
+      "yaw": -10,
+      "pitch": 10,
+      "actual_world_max_m": 8.099887645585113e-05,
+      "old_over_1e4": 7
+    },
+    {
+      "index": 41,
+      "yaw": -10,
+      "pitch": 12.5,
+      "actual_world_max_m": 8.029225273276097e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 42,
+      "yaw": -10,
+      "pitch": 15,
+      "actual_world_max_m": 7.963531777477328e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 43,
+      "yaw": -10,
+      "pitch": 17.5,
+      "actual_world_max_m": 7.992149937763315e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 44,
+      "yaw": -10,
+      "pitch": 20,
+      "actual_world_max_m": 8.070670139659342e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 45,
+      "yaw": -5,
+      "pitch": 0,
+      "actual_world_max_m": 5.554266567742161e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 46,
+      "yaw": -5,
+      "pitch": 2.5,
+      "actual_world_max_m": 5.5998535231083224e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 47,
+      "yaw": -5,
+      "pitch": 5,
+      "actual_world_max_m": 7.629302933764848e-05,
+      "old_over_1e4": 9
+    },
+    {
+      "index": 48,
+      "yaw": -5,
+      "pitch": 7.5,
+      "actual_world_max_m": 5.554266567742161e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 49,
+      "yaw": -5,
+      "pitch": 10,
+      "actual_world_max_m": 5.554266567742161e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 50,
+      "yaw": -5,
+      "pitch": 12.5,
+      "actual_world_max_m": 5.554266567742161e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 51,
+      "yaw": -5,
+      "pitch": 15,
+      "actual_world_max_m": 5.554266567742161e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 52,
+      "yaw": -5,
+      "pitch": 17.5,
+      "actual_world_max_m": 5.842504685915628e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 53,
+      "yaw": -5,
+      "pitch": 20,
+      "actual_world_max_m": 5.554266567742161e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 54,
+      "yaw": 0,
+      "pitch": 0,
+      "actual_world_max_m": 0.0,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 55,
+      "yaw": 0,
+      "pitch": 2.5,
+      "actual_world_max_m": 4.1577641582080105e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 56,
+      "yaw": 0,
+      "pitch": 5,
+      "actual_world_max_m": 3.176837083174178e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 57,
+      "yaw": 0,
+      "pitch": 7.5,
+      "actual_world_max_m": 5.484232508479181e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 58,
+      "yaw": 0,
+      "pitch": 10,
+      "actual_world_max_m": 3.724658438386541e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 59,
+      "yaw": 0,
+      "pitch": 12.5,
+      "actual_world_max_m": 5.75217891309876e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 60,
+      "yaw": 0,
+      "pitch": 15,
+      "actual_world_max_m": 4.771245505708066e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 61,
+      "yaw": 0,
+      "pitch": 17.5,
+      "actual_world_max_m": 6.942008462829108e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 62,
+      "yaw": 0,
+      "pitch": 20,
+      "actual_world_max_m": 5.6371291748291696e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 63,
+      "yaw": 5,
+      "pitch": 0,
+      "actual_world_max_m": 5.554266567742161e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 64,
+      "yaw": 5,
+      "pitch": 2.5,
+      "actual_world_max_m": 5.5998535231083224e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 65,
+      "yaw": 5,
+      "pitch": 5,
+      "actual_world_max_m": 7.629302933764848e-05,
+      "old_over_1e4": 9
+    },
+    {
+      "index": 66,
+      "yaw": 5,
+      "pitch": 7.5,
+      "actual_world_max_m": 5.615038071482559e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 67,
+      "yaw": 5,
+      "pitch": 10,
+      "actual_world_max_m": 5.64669669529394e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 68,
+      "yaw": 5,
+      "pitch": 12.5,
+      "actual_world_max_m": 5.641839516101754e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 69,
+      "yaw": 5,
+      "pitch": 15,
+      "actual_world_max_m": 5.6196764489868656e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 70,
+      "yaw": 5,
+      "pitch": 17.5,
+      "actual_world_max_m": 5.842504685915628e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 71,
+      "yaw": 5,
+      "pitch": 20,
+      "actual_world_max_m": 5.668191329277761e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 72,
+      "yaw": 10,
+      "pitch": 0,
+      "actual_world_max_m": 8.044302148846327e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 73,
+      "yaw": 10,
+      "pitch": 2.5,
+      "actual_world_max_m": 8.097880913737754e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 74,
+      "yaw": 10,
+      "pitch": 5,
+      "actual_world_max_m": 8.10314182899674e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 75,
+      "yaw": 10,
+      "pitch": 7.5,
+      "actual_world_max_m": 8.060478990046249e-05,
+      "old_over_1e4": 1
+    },
+    {
+      "index": 76,
+      "yaw": 10,
+      "pitch": 10,
+      "actual_world_max_m": 8.070736043919169e-05,
+      "old_over_1e4": 7
+    },
+    {
+      "index": 77,
+      "yaw": 10,
+      "pitch": 12.5,
+      "actual_world_max_m": 8.086126831585716e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 78,
+      "yaw": 10,
+      "pitch": 15,
+      "actual_world_max_m": 8.161164680586808e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 79,
+      "yaw": 10,
+      "pitch": 17.5,
+      "actual_world_max_m": 8.110035935260385e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 80,
+      "yaw": 10,
+      "pitch": 20,
+      "actual_world_max_m": 8.157832132837939e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 81,
+      "yaw": 12.5,
+      "pitch": 0,
+      "actual_world_max_m": 8.047985193115892e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 82,
+      "yaw": 12.5,
+      "pitch": 2.5,
+      "actual_world_max_m": 6.156835274850891e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 83,
+      "yaw": 12.5,
+      "pitch": 5,
+      "actual_world_max_m": 6.16913248450146e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 84,
+      "yaw": 12.5,
+      "pitch": 7.5,
+      "actual_world_max_m": 6.141041842511186e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 85,
+      "yaw": 12.5,
+      "pitch": 10,
+      "actual_world_max_m": 6.140697871614975e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 86,
+      "yaw": 12.5,
+      "pitch": 12.5,
+      "actual_world_max_m": 8.292399115816806e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 87,
+      "yaw": 12.5,
+      "pitch": 15,
+      "actual_world_max_m": 6.10441866228939e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 88,
+      "yaw": 12.5,
+      "pitch": 17.5,
+      "actual_world_max_m": 6.0428160054470936e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 89,
+      "yaw": 12.5,
+      "pitch": 20,
+      "actual_world_max_m": 6.095695061958395e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 90,
+      "yaw": 15,
+      "pitch": 0,
+      "actual_world_max_m": 5.887245640678884e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 91,
+      "yaw": 15,
+      "pitch": 2.5,
+      "actual_world_max_m": 5.791558214696124e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 92,
+      "yaw": 15,
+      "pitch": 5,
+      "actual_world_max_m": 5.843459894094849e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 93,
+      "yaw": 15,
+      "pitch": 7.5,
+      "actual_world_max_m": 5.899717177726416e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 94,
+      "yaw": 15,
+      "pitch": 10,
+      "actual_world_max_m": 5.706801198357425e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 95,
+      "yaw": 15,
+      "pitch": 12.5,
+      "actual_world_max_m": 5.749488968831429e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 96,
+      "yaw": 15,
+      "pitch": 15,
+      "actual_world_max_m": 5.8598627902028966e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 97,
+      "yaw": 15,
+      "pitch": 17.5,
+      "actual_world_max_m": 5.843893461587868e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 98,
+      "yaw": 15,
+      "pitch": 20,
+      "actual_world_max_m": 6.023752087003231e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 99,
+      "yaw": 20,
+      "pitch": 0,
+      "actual_world_max_m": 6.702162750116258e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 100,
+      "yaw": 20,
+      "pitch": 2.5,
+      "actual_world_max_m": 6.718736767652445e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 101,
+      "yaw": 20,
+      "pitch": 5,
+      "actual_world_max_m": 6.793834381824126e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 102,
+      "yaw": 20,
+      "pitch": 7.5,
+      "actual_world_max_m": 6.801008896673011e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 103,
+      "yaw": 20,
+      "pitch": 10,
+      "actual_world_max_m": 6.765174668998952e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 104,
+      "yaw": 20,
+      "pitch": 12.5,
+      "actual_world_max_m": 6.718739928146533e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 105,
+      "yaw": 20,
+      "pitch": 15,
+      "actual_world_max_m": 7.489136669391883e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 106,
+      "yaw": 20,
+      "pitch": 17.5,
+      "actual_world_max_m": 6.755167999017431e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 107,
+      "yaw": 20,
+      "pitch": 20,
+      "actual_world_max_m": 6.746472013219318e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 108,
+      "yaw": 25,
+      "pitch": 0,
+      "actual_world_max_m": 6.092687294767529e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 109,
+      "yaw": 25,
+      "pitch": 2.5,
+      "actual_world_max_m": 6.188963038766815e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 110,
+      "yaw": 25,
+      "pitch": 5,
+      "actual_world_max_m": 8.767430676925869e-05,
+      "old_over_1e4": 9
+    },
+    {
+      "index": 111,
+      "yaw": 25,
+      "pitch": 7.5,
+      "actual_world_max_m": 6.165371348743065e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 112,
+      "yaw": 25,
+      "pitch": 10,
+      "actual_world_max_m": 6.150922399683623e-05,
+      "old_over_1e4": 12
+    },
+    {
+      "index": 113,
+      "yaw": 25,
+      "pitch": 12.5,
+      "actual_world_max_m": 6.204448709468124e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 114,
+      "yaw": 25,
+      "pitch": 15,
+      "actual_world_max_m": 6.574599751729693e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 115,
+      "yaw": 25,
+      "pitch": 17.5,
+      "actual_world_max_m": 6.104553631303133e-05,
+      "old_over_1e4": 0
+    },
+    {
+      "index": 116,
+      "yaw": 25,
+      "pitch": 20,
+      "actual_world_max_m": 6.158274095469096e-05,
+      "old_over_1e4": 12
+    }
+  ],
+  "old_over_records": [
+    [
+      2,
+      "B14.laser.optical_hull",
+      0.00011866558349993284
+    ],
+    [
+      2,
+      "B14.laser.rear_collar",
+      0.00011756915023397596
+    ],
+    [
+      2,
+      "B14.laser.muzzle_armor",
+      0.00011996463649666111
+    ],
+    [
+      2,
+      "B14.laser.focus_bezel",
+      0.00011882236981364258
+    ],
+    [
+      2,
+      "B14.laser.focus_outer",
+      0.00011879021747063234
+    ],
+    [
+      2,
+      "B14.laser.focus_red",
+      0.00011797814897818171
+    ],
+    [
+      2,
+      "B14.laser.recessed_lens",
+      0.00011690060625824117
+    ],
+    [
+      2,
+      "B14.laser.inner_optic",
+      0.00011635321800440579
+    ],
+    [
+      2,
+      "B14.laser.dorsal_cap",
+      0.00011797724346251925
+    ],
+    [
+      4,
+      "B14.laser.trunnion.-1",
+      0.00015810766012691602
+    ],
+    [
+      4,
+      "B14.laser.axle_cap.-1",
+      0.00011271420305547508
+    ],
+    [
+      4,
+      "B14.laser.axle_cap.1",
+      0.00013811996075219213
+    ],
+    [
+      4,
+      "B14.laser.optical_hull",
+      0.00012274376717869018
+    ],
+    [
+      4,
+      "B14.laser.rear_collar",
+      0.0001221108558411288
+    ],
+    [
+      4,
+      "B14.laser.muzzle_armor",
+      0.00011961763982526463
+    ],
+    [
+      4,
+      "B14.laser.focus_bezel",
+      0.00011756638730275881
+    ],
+    [
+      4,
+      "B14.laser.focus_outer",
+      0.00011830596929485182
+    ],
+    [
+      4,
+      "B14.laser.focus_red",
+      0.00011762431802253559
+    ],
+    [
+      4,
+      "B14.laser.recessed_lens",
+      0.00011670157437038142
+    ],
+    [
+      4,
+      "B14.laser.inner_optic",
+      0.00011632683231255214
+    ],
+    [
+      4,
+      "B14.laser.dorsal_cap",
+      0.00012193754855616135
+    ],
+    [
+      8,
+      "B14.laser.trunnion.-1",
+      0.00015827433696813387
+    ],
+    [
+      8,
+      "B14.laser.axle_cap.-1",
+      0.00011389014503038197
+    ],
+    [
+      8,
+      "B14.laser.axle_cap.1",
+      0.00013793258801797492
+    ],
+    [
+      8,
+      "B14.laser.optical_hull",
+      0.00014597822325868037
+    ],
+    [
+      8,
+      "B14.laser.rear_collar",
+      0.00014347366322908783
+    ],
+    [
+      8,
+      "B14.laser.muzzle_armor",
+      0.00014837320895821904
+    ],
+    [
+      8,
+      "B14.laser.focus_bezel",
+      0.00014637804167705326
+    ],
+    [
+      8,
+      "B14.laser.focus_outer",
+      0.0001470592749228672
+    ],
+    [
+      8,
+      "B14.laser.focus_red",
+      0.0001458096355690941
+    ],
+    [
+      8,
+      "B14.laser.recessed_lens",
+      0.0001436213486840643
+    ],
+    [
+      8,
+      "B14.laser.inner_optic",
+      0.0001434778806697068
+    ],
+    [
+      8,
+      "B14.laser.dorsal_cap",
+      0.00014700066208206408
+    ],
+    [
+      39,
+      "B14.laser.trunnion.-1",
+      0.00011202279472399823
+    ],
+    [
+      40,
+      "B14.laser.optical_hull",
+      0.00010085327471642813
+    ],
+    [
+      40,
+      "B14.laser.muzzle_armor",
+      0.00010475843532731233
+    ],
+    [
+      40,
+      "B14.laser.focus_bezel",
+      0.00010488031375643914
+    ],
+    [
+      40,
+      "B14.laser.focus_outer",
+      0.00010453316917846678
+    ],
+    [
+      40,
+      "B14.laser.focus_red",
+      0.00010245925773233466
+    ],
+    [
+      40,
+      "B14.laser.recessed_lens",
+      0.00010051822289369738
+    ],
+    [
+      40,
+      "B14.laser.inner_optic",
+      0.00010043663928627211
+    ],
+    [
+      47,
+      "B14.laser.optical_hull",
+      0.00010538471235577163
+    ],
+    [
+      47,
+      "B14.laser.rear_collar",
+      0.00010119360308635805
+    ],
+    [
+      47,
+      "B14.laser.muzzle_armor",
+      0.00010665531294762332
+    ],
+    [
+      47,
+      "B14.laser.focus_bezel",
+      0.00010640657728799852
+    ],
+    [
+      47,
+      "B14.laser.focus_outer",
+      0.00010665506533769076
+    ],
+    [
+      47,
+      "B14.laser.focus_red",
+      0.0001059584960785287
+    ],
+    [
+      47,
+      "B14.laser.recessed_lens",
+      0.00010504457827664737
+    ],
+    [
+      47,
+      "B14.laser.inner_optic",
+      0.00010514571670228179
+    ],
+    [
+      47,
+      "B14.laser.dorsal_cap",
+      0.00010477138494024985
+    ],
+    [
+      65,
+      "B14.laser.optical_hull",
+      0.00010538471235577163
+    ],
+    [
+      65,
+      "B14.laser.rear_collar",
+      0.00010119360308635805
+    ],
+    [
+      65,
+      "B14.laser.muzzle_armor",
+      0.00010665531294762332
+    ],
+    [
+      65,
+      "B14.laser.focus_bezel",
+      0.00010640657728799852
+    ],
+    [
+      65,
+      "B14.laser.focus_outer",
+      0.00010665506533769076
+    ],
+    [
+      65,
+      "B14.laser.focus_red",
+      0.0001059584960785287
+    ],
+    [
+      65,
+      "B14.laser.recessed_lens",
+      0.00010504457827664737
+    ],
+    [
+      65,
+      "B14.laser.inner_optic",
+      0.00010514571670228179
+    ],
+    [
+      65,
+      "B14.laser.dorsal_cap",
+      0.00010477138494024985
+    ],
+    [
+      75,
+      "B14.laser.trunnion.1",
+      0.00011233039106173237
+    ],
+    [
+      76,
+      "B14.laser.optical_hull",
+      0.00010085327471642813
+    ],
+    [
+      76,
+      "B14.laser.muzzle_armor",
+      0.00010475843532731233
+    ],
+    [
+      76,
+      "B14.laser.focus_bezel",
+      0.00010488031375643914
+    ],
+    [
+      76,
+      "B14.laser.focus_outer",
+      0.00010453316917846678
+    ],
+    [
+      76,
+      "B14.laser.focus_red",
+      0.00010245925773233466
+    ],
+    [
+      76,
+      "B14.laser.recessed_lens",
+      0.00010051822289369738
+    ],
+    [
+      76,
+      "B14.laser.inner_optic",
+      0.00010043663928627211
+    ],
+    [
+      110,
+      "B14.laser.optical_hull",
+      0.00011866558349993284
+    ],
+    [
+      110,
+      "B14.laser.rear_collar",
+      0.00011756915023397596
+    ],
+    [
+      110,
+      "B14.laser.muzzle_armor",
+      0.00011996463649666111
+    ],
+    [
+      110,
+      "B14.laser.focus_bezel",
+      0.00011882236981364258
+    ],
+    [
+      110,
+      "B14.laser.focus_outer",
+      0.00011879021747063234
+    ],
+    [
+      110,
+      "B14.laser.focus_red",
+      0.00011797814897818171
+    ],
+    [
+      110,
+      "B14.laser.recessed_lens",
+      0.00011690060625824117
+    ],
+    [
+      110,
+      "B14.laser.inner_optic",
+      0.00011635321800440579
+    ],
+    [
+      110,
+      "B14.laser.dorsal_cap",
+      0.00011797724346251925
+    ],
+    [
+      112,
+      "B14.laser.trunnion.1",
+      0.00015831292250823026
+    ],
+    [
+      112,
+      "B14.laser.axle_cap.-1",
+      0.0001389757387642021
+    ],
+    [
+      112,
+      "B14.laser.axle_cap.1",
+      0.00011132406064007228
+    ],
+    [
+      112,
+      "B14.laser.optical_hull",
+      0.00012274376717869018
+    ],
+    [
+      112,
+      "B14.laser.rear_collar",
+      0.0001221108558411288
+    ],
+    [
+      112,
+      "B14.laser.muzzle_armor",
+      0.00011961763982526463
+    ],
+    [
+      112,
+      "B14.laser.focus_bezel",
+      0.00011756638730275881
+    ],
+    [
+      112,
+      "B14.laser.focus_outer",
+      0.00011830596929485182
+    ],
+    [
+      112,
+      "B14.laser.focus_red",
+      0.00011762431802253559
+    ],
+    [
+      112,
+      "B14.laser.recessed_lens",
+      0.00011670157437038142
+    ],
+    [
+      112,
+      "B14.laser.inner_optic",
+      0.00011632683231255214
+    ],
+    [
+      112,
+      "B14.laser.dorsal_cap",
+      0.00012193754855616135
+    ],
+    [
+      116,
+      "B14.laser.trunnion.1",
+      0.00015934330008349207
+    ],
+    [
+      116,
+      "B14.laser.axle_cap.-1",
+      0.0001399489461846315
+    ],
+    [
+      116,
+      "B14.laser.axle_cap.1",
+      0.00011133569194043957
+    ],
+    [
+      116,
+      "B14.laser.optical_hull",
+      0.00014597822325868037
+    ],
+    [
+      116,
+      "B14.laser.rear_collar",
+      0.00014347366322908783
+    ],
+    [
+      116,
+      "B14.laser.muzzle_armor",
+      0.00014837320895821904
+    ],
+    [
+      116,
+      "B14.laser.focus_bezel",
+      0.00014637804167705326
+    ],
+    [
+      116,
+      "B14.laser.focus_outer",
+      0.0001470592749228672
+    ],
+    [
+      116,
+      "B14.laser.focus_red",
+      0.0001458096355690941
+    ],
+    [
+      116,
+      "B14.laser.recessed_lens",
+      0.0001436213486840643
+    ],
+    [
+      116,
+      "B14.laser.inner_optic",
+      0.0001434778806697068
+    ],
+    [
+      116,
+      "B14.laser.dorsal_cap",
+      0.00014700066208206408
+    ]
+  ],
+  "parent_issues": [],
+  "geometry_issues": [],
+  "root_channel_issues": [],
+  "protected_author_flags": [],
+  "neutral_full_snapshot_equal_to_B38": true,
+  "restoration_author_record": {
+    "root_channels": {
+      "B14.laser.yaw": {
+        "rotation_mode": "XYZ",
+        "rotation_euler": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_axis_angle": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "location": [
+          0.0,
+          0.0,
+          21.739795684814453
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "delta_location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "delta_rotation_euler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "delta_rotation_quaternion": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "delta_scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B14.laser.platform",
+        "parent_inverse": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "basis": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            21.739795684814453
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "world": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            -789.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            84.5
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "B14.laser.pitch": {
+        "rotation_mode": "XYZ",
+        "rotation_euler": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "rotation_quaternion": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_axis_angle": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "location": [
+          0.0,
+          37.0,
+          31.5
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "delta_location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "delta_rotation_euler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "delta_rotation_quaternion": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "delta_scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B14.laser.yaw",
+        "parent_inverse": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "basis": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            37.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            31.5
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "world": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            -752.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            116.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "exact_channels_restored": true,
+    "snapshot_equal": true,
+    "changed_objects": [],
+    "candidate_sha256_after": "fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a",
+    "candidate_same": true
+  },
+  "candidate_sha256": "fdd7299bd0f6db63ad80cac0d4c8c87657a7bac2b3738cc4145fdc84b9eac41a",
+  "limitations": [
+    "Pose files contain only 25 owned object matrices; 1913 protected pose matrices are absent, so C cannot independently recompute per-pose protected matrix equality.",
+    "Restoration record has booleans and changed-object names but no post-restoration full snapshot; C cannot independently compare the whole post snapshot.",
+    "117 discrete poses do not prove continuous kinematics, collision, contacts, source domains or visual effect."
+  ]
+}

@@ -1,0 +1,522 @@
+{
+  "after_e_message": "登机交互成功 · 第二阶段检查完成\n步行输入和地面角色碰撞已关闭，禁止重复登机。\n起飞准备演出将在第三阶段接入；按 R 可重新测试上楼。",
+  "after_e_state": 1,
+  "animation_players": 0,
+  "boarding_samples": [
+    {
+      "first_hit": "none",
+      "in_boarding_area": false,
+      "look_down_degrees": 0,
+      "on_floor": true,
+      "prompt": false,
+      "z": 2.25
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": false,
+      "look_down_degrees": 15,
+      "on_floor": true,
+      "prompt": false,
+      "z": 2.25
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": false,
+      "look_down_degrees": 30,
+      "on_floor": true,
+      "prompt": false,
+      "z": 2.25
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": false,
+      "look_down_degrees": 45,
+      "on_floor": true,
+      "prompt": false,
+      "z": 2.25
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": false,
+      "look_down_degrees": 55,
+      "on_floor": true,
+      "prompt": false,
+      "z": 2.25
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": false,
+      "look_down_degrees": 65,
+      "on_floor": true,
+      "prompt": false,
+      "z": 2.25
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": false,
+      "look_down_degrees": 0,
+      "on_floor": true,
+      "prompt": false,
+      "z": 1.0
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": false,
+      "look_down_degrees": 15,
+      "on_floor": true,
+      "prompt": false,
+      "z": 1.0
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": false,
+      "look_down_degrees": 30,
+      "on_floor": true,
+      "prompt": false,
+      "z": 1.0
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": false,
+      "look_down_degrees": 45,
+      "on_floor": true,
+      "prompt": false,
+      "z": 1.0
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": false,
+      "look_down_degrees": 55,
+      "on_floor": true,
+      "prompt": false,
+      "z": 1.0
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": false,
+      "look_down_degrees": 65,
+      "on_floor": true,
+      "prompt": false,
+      "z": 1.0
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": false,
+      "look_down_degrees": 0,
+      "on_floor": true,
+      "prompt": false,
+      "z": 0.0
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": false,
+      "look_down_degrees": 15,
+      "on_floor": true,
+      "prompt": false,
+      "z": 0.0
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": false,
+      "look_down_degrees": 30,
+      "on_floor": true,
+      "prompt": false,
+      "z": 0.0
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": false,
+      "look_down_degrees": 45,
+      "on_floor": true,
+      "prompt": false,
+      "z": 0.0
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": false,
+      "look_down_degrees": 55,
+      "on_floor": true,
+      "prompt": false,
+      "z": 0.0
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": false,
+      "look_down_degrees": 65,
+      "on_floor": true,
+      "prompt": false,
+      "z": 0.0
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": true,
+      "look_down_degrees": 0,
+      "on_floor": true,
+      "prompt": false,
+      "z": -1.0
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": true,
+      "look_down_degrees": 15,
+      "on_floor": true,
+      "prompt": false,
+      "z": -1.0
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": true,
+      "look_down_degrees": 30,
+      "on_floor": true,
+      "prompt": false,
+      "z": -1.0
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": true,
+      "look_down_degrees": 45,
+      "on_floor": true,
+      "prompt": false,
+      "z": -1.0
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": true,
+      "look_down_degrees": 55,
+      "on_floor": true,
+      "prompt": false,
+      "z": -1.0
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": true,
+      "look_down_degrees": 65,
+      "on_floor": true,
+      "prompt": false,
+      "z": -1.0
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": true,
+      "look_down_degrees": 0,
+      "on_floor": true,
+      "prompt": false,
+      "z": -1.91
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": true,
+      "look_down_degrees": 15,
+      "on_floor": true,
+      "prompt": false,
+      "z": -1.91
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": true,
+      "look_down_degrees": 30,
+      "on_floor": true,
+      "prompt": false,
+      "z": -1.91
+    },
+    {
+      "first_hit": "/root/HangarIntro3D/Model/Aircraft_Root_Gameplay/GroundCollision",
+      "in_boarding_area": true,
+      "look_down_degrees": 45,
+      "on_floor": true,
+      "prompt": true,
+      "z": -1.91
+    },
+    {
+      "first_hit": "/root/HangarIntro3D/Model/Aircraft_Root_Gameplay/GroundCollision",
+      "in_boarding_area": true,
+      "look_down_degrees": 55,
+      "on_floor": true,
+      "prompt": true,
+      "z": -1.91
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": true,
+      "look_down_degrees": 65,
+      "on_floor": true,
+      "prompt": false,
+      "z": -1.91
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": true,
+      "look_down_degrees": 0,
+      "on_floor": true,
+      "prompt": false,
+      "z": -2.5
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": true,
+      "look_down_degrees": 15,
+      "on_floor": true,
+      "prompt": false,
+      "z": -2.5
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": true,
+      "look_down_degrees": 30,
+      "on_floor": true,
+      "prompt": false,
+      "z": -2.5
+    },
+    {
+      "first_hit": "/root/HangarIntro3D/Model/Aircraft_Root_Gameplay/GroundCollision",
+      "in_boarding_area": true,
+      "look_down_degrees": 45,
+      "on_floor": true,
+      "prompt": true,
+      "z": -2.5
+    },
+    {
+      "first_hit": "/root/HangarIntro3D/Model/Aircraft_Root_Gameplay/GroundCollision",
+      "in_boarding_area": true,
+      "look_down_degrees": 55,
+      "on_floor": true,
+      "prompt": true,
+      "z": -2.5
+    },
+    {
+      "first_hit": "none",
+      "in_boarding_area": true,
+      "look_down_degrees": 65,
+      "on_floor": true,
+      "prompt": false,
+      "z": -2.5
+    }
+  ],
+  "new_jump": {
+    "grounded_after": true,
+    "grounded_before": true,
+    "rise_m": 0.0
+  },
+  "new_lighting": {
+    "environment": {
+      "ambient_color": "(0.75, 0.8, 0.9, 1.0)",
+      "ambient_energy": 0.550000011920929,
+      "background_color": "(0.12, 0.075, 0.055, 1.0)",
+      "background_energy": 1.0,
+      "exposure": 1.0,
+      "fog": false,
+      "glow": false,
+      "ssao": false,
+      "tonemap_mode": 2
+    },
+    "lights": [
+      {
+        "energy": 1.0,
+        "name": "ControlRoom_CeilingGlow",
+        "shadows": false,
+        "type": "OmniLight3D"
+      },
+      {
+        "energy": 1.0,
+        "name": "Lamp_Area_-9_-19",
+        "shadows": false,
+        "type": "OmniLight3D"
+      },
+      {
+        "energy": 1.0,
+        "name": "Lamp_Area_9_-19",
+        "shadows": false,
+        "type": "OmniLight3D"
+      },
+      {
+        "energy": 1.0,
+        "name": "Lamp_Area_-9_-7",
+        "shadows": false,
+        "type": "OmniLight3D"
+      },
+      {
+        "energy": 1.0,
+        "name": "Lamp_Area_9_-7",
+        "shadows": false,
+        "type": "OmniLight3D"
+      },
+      {
+        "energy": 1.0,
+        "name": "Lamp_Area_-9_6",
+        "shadows": false,
+        "type": "OmniLight3D"
+      },
+      {
+        "energy": 1.0,
+        "name": "Lamp_Area_9_6",
+        "shadows": false,
+        "type": "OmniLight3D"
+      },
+      {
+        "energy": 1.0,
+        "name": "Lamp_Area_9_19",
+        "shadows": false,
+        "type": "OmniLight3D"
+      },
+      {
+        "energy": 1.0,
+        "name": "Mars_Entrance_Key",
+        "shadows": false,
+        "type": "OmniLight3D"
+      },
+      {
+        "energy": 1.0,
+        "name": "Aircraft_Service_Key",
+        "shadows": false,
+        "type": "OmniLight3D"
+      },
+      {
+        "energy": 1.0,
+        "name": "Aircraft_Warm_Rim",
+        "shadows": false,
+        "type": "OmniLight3D"
+      },
+      {
+        "energy": 1.0,
+        "name": "West_RoofBreach_Daylight",
+        "shadows": false,
+        "type": "OmniLight3D"
+      },
+      {
+        "energy": 1.0,
+        "name": "Hangar_SoftBounce",
+        "shadows": false,
+        "type": "OmniLight3D"
+      },
+      {
+        "energy": 1.0,
+        "name": "Mars_LowSun",
+        "shadows": false,
+        "type": "OmniLight3D"
+      }
+    ]
+  },
+  "old_jump": {
+    "grounded_after": true,
+    "grounded_before": true,
+    "rise_m": 0.851499237120152
+  },
+  "old_lighting": {
+    "environment": {
+      "ambient_color": "(0.3, 0.26, 0.28, 1.0)",
+      "ambient_energy": 1.0,
+      "background_color": "(0.5, 0.42, 0.38, 1.0)",
+      "background_energy": 1.89999997615814,
+      "exposure": 0.901250004768372,
+      "fog": true,
+      "glow": true,
+      "ssao": false,
+      "tonemap_mode": 4
+    },
+    "lights": [
+      {
+        "energy": 14.0,
+        "name": "Aircraft_Service_Key",
+        "shadows": true,
+        "type": "SpotLight3D"
+      },
+      {
+        "energy": 6.59999990463257,
+        "name": "Aircraft_Warm_Rim",
+        "shadows": false,
+        "type": "SpotLight3D"
+      },
+      {
+        "energy": 2.75,
+        "name": "ControlRoom_CeilingGlow",
+        "shadows": false,
+        "type": "SpotLight3D"
+      },
+      {
+        "energy": 4.0,
+        "name": "Hangar_SoftBounce",
+        "shadows": false,
+        "type": "OmniLight3D"
+      },
+      {
+        "energy": 2.0,
+        "name": "Lamp_Area_-9_-19",
+        "shadows": false,
+        "type": "SpotLight3D"
+      },
+      {
+        "energy": 8.5,
+        "name": "Lamp_Area_-9_-7",
+        "shadows": false,
+        "type": "SpotLight3D"
+      },
+      {
+        "energy": 8.5,
+        "name": "Lamp_Area_-9_6",
+        "shadows": false,
+        "type": "SpotLight3D"
+      },
+      {
+        "energy": 2.0,
+        "name": "Lamp_Area_9_-19",
+        "shadows": false,
+        "type": "SpotLight3D"
+      },
+      {
+        "energy": 8.5,
+        "name": "Lamp_Area_9_-7",
+        "shadows": false,
+        "type": "SpotLight3D"
+      },
+      {
+        "energy": 5.0,
+        "name": "Lamp_Area_9_19",
+        "shadows": false,
+        "type": "SpotLight3D"
+      },
+      {
+        "energy": 8.5,
+        "name": "Lamp_Area_9_6",
+        "shadows": false,
+        "type": "SpotLight3D"
+      },
+      {
+        "energy": 32.0,
+        "name": "Mars_Entrance_Key",
+        "shadows": true,
+        "type": "SpotLight3D"
+      },
+      {
+        "energy": 0.600000023841858,
+        "name": "Mars_LowSun",
+        "shadows": true,
+        "type": "DirectionalLight3D"
+      },
+      {
+        "energy": 8.39999961853027,
+        "name": "West_RoofBreach_Daylight",
+        "shadows": false,
+        "type": "SpotLight3D"
+      },
+      {
+        "energy": 17.0,
+        "name": "GIFill_FloorBounce_Fore",
+        "shadows": false,
+        "type": "SpotLight3D"
+      },
+      {
+        "energy": 12.0,
+        "name": "GIFill_FloorBounce_Aft",
+        "shadows": false,
+        "type": "SpotLight3D"
+      },
+      {
+        "energy": 9.5,
+        "name": "GIFill_BackWall",
+        "shadows": false,
+        "type": "SpotLight3D"
+      }
+    ]
+  },
+  "precisely_aimed_can_board": true
+}

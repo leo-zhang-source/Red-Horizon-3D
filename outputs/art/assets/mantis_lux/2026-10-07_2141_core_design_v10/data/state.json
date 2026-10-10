@@ -1,0 +1,28 @@
+{
+  "run_id": "2026-10-07_2141_core_design_v10",
+  "project_stage": "proposal",
+  "method_stage": "not_entered",
+  "role": "A",
+  "model_execution": false,
+  "B": [],
+  "C": null,
+  "mother_scene_writer": null,
+  "status": "design_proposal_ready_user_review_pending",
+  "user_design_acceptance": "pending",
+  "next_action": "用户审阅核心方案；A继续吸收反馈，未取得模型任务授权前不进入技术建模阶段",
+  "project_stage_ref": "config/blender_workflow_control.json",
+  "proposal": "reports/DESIGN_PROPOSAL.md",
+  "proposal_sha256": "f35d6d9ce0ade14e87903b97d311202cfa6ab926a13da13f97dab565e720d410",
+  "concept": "renders/concept/energy_core_proposal.png",
+  "previous_proposal": "2026-10-06_2324_design_proposal_v09",
+  "approved_design": null,
+  "model_candidate": null,
+  "program_checks": {
+    "status": "passed",
+    "count": 14,
+    "evidence": "data/package_check.json",
+    "scope": "proposal files and read-only source integrity; not model validation"
+  },
+  "visual_review": "A概念图已实际查看，局限见reports/VISUAL_REVIEW.md",
+  "independent_C_check": "not_started"
+}
