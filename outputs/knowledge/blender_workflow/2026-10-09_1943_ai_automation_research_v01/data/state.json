@@ -1,0 +1,36 @@
+{
+  "status": "completed_research_and_three_proposals_not_implemented",
+  "recorded_at": "2026-10-09T19:54:04.611014-07:00",
+  "authorization": "Research official AI automation practices and write three documents only",
+  "production_status": "user_paused",
+  "website_stage": "last_not_started",
+  "workflow_implemented": false,
+  "model_operations": false,
+  "chat_management_actions": false,
+  "frameworks_installed": false,
+  "sources": "data/sources.json",
+  "source_count": 17,
+  "organization_count": 4,
+  "source_review": "related official prose and example source read; not full repository audit; no upstream code run",
+  "independent_review_performed": false,
+  "user_acceptance": "pending_discussion",
+  "document_validation": "passed",
+  "input_manifest": "data/input_manifest.json",
+  "primary_outputs": [
+    {
+      "path": "reports/01_给你看的AI自动化调研报告.md",
+      "sha256": "f3fa33333d0b1d6854431a07070352a3a7e0b5e28e1b57603cb4354c7608e7d3"
+    },
+    {
+      "path": "reports/02_独立检查与聊天交接优化方案_v02.md",
+      "sha256": "a05c4f459aa524d5b3f6d2f8d9d618636ba0bf4ef3cd3d22a06452e309f5a00e"
+    },
+    {
+      "path": "reports/03_整体AI自动化流程优化方案_v01.md",
+      "sha256": "c43c28e1c7113e2571e9ce64bf63bf8fa30758b164e6a8fe038e8f23398b9da7"
+    }
+  ],
+  "next_action": "用户审阅三份文件并讨论方案；不据本稿启用流程或恢复生产。",
+  "document_check_evidence": "data/document_checks.json",
+  "registration": "completed_own_entry_other_work_preserved"
+}

@@ -6569,3 +6569,27 @@
 - 编号：`7b41bd3ee4fd`
 
 > exit_code=1
+
+## 2026-10-10T02:55:11+00:00 · AI自动化调研登记遇到已存在批次条目
+
+- 状态：已停止覆盖，待读取核对
+- 证据：本聊天登记命令Traceback回执；outputs/knowledge/blender_workflow/2026-10-09_1943_ai_automation_research_v01/data/state.json
+- 编号：`03e731ed38f6`
+
+> 写入本批次state后，追加run_registry时发现同run_id已存在，断言停止且未覆盖registry。接下来只读核对现有条目及来源，保留旧登记并合并本批次三份主产物；文件报告与生产控制未受影响。
+
+## 2026-10-10T02:56:15+00:00 · 命令返回失败
+
+- 状态：待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/project_maintenance/2026-10-09_1945_github_initial_upload_v01/logs/09_clone_integrity.log
+- 编号：`7cd85a73b920`
+
+> exit_code=2
+
+## 2026-10-10T02:56:55+00:00 · AI调研来源路径与并行登记问题已核对
+
+- 状态：当前来源读取与本批次登记已恢复，原失败保留
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_1943_ai_automation_research_v01/data/sources.json;outputs/knowledge/blender_workflow/2026-10-09_1943_ai_automation_research_v01/data/document_checks.json;outputs/knowledge/blender_workflow/2026-10-09_1943_ai_automation_research_v01/logs/02_rebuild_index.log
+- 编号：`03c73879235d`
+
+> 对eaeaae6d1d77：已实际读到GitHub官方现行 risks-and-mitigations 正文，旧路径失败保留。对03e731ed38f6：现有条目是并行上传任务盘点时生成的working snapshot，已在最新registry上仅补全本批次条目，其他条目与current保留；01_document_checks_and_registry.log和document_checks.json通过，02_rebuild_index.log成功。未处理或改变另一任务的Git上传。

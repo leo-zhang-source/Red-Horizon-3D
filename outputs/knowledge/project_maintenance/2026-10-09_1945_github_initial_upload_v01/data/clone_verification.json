@@ -1,0 +1,17 @@
+{
+  "clone_commit": "092019c50d68e34bb1e4c234792f75676d464983",
+  "remote_main_commit": "092019c50d68e34bb1e4c234792f75676d464983",
+  "checked_game_files": 732,
+  "mismatches": [],
+  "checks": {
+    "git_fsck": {
+      "exit_code": 0,
+      "output": ""
+    },
+    "lfs_fsck": {
+      "exit_code": 0,
+      "output": "Git LFS fsck OK"
+    }
+  },
+  "passed": true
+}

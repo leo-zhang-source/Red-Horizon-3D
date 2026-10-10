@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "scope": "Document/source-link integrity and protected-file hashes; not independent review or runtime validation",
+  "source_count": 17,
+  "source_organizations": [
+    "Anthropic",
+    "GitHub",
+    "LangChain",
+    "OpenHands"
+  ],
+  "external_sources_cited": 17,
+  "local_links_checked": 9,
+  "protected_paths_unchanged": [
+    "AGENTS.md",
+    "docs/BLENDER_MODELING_PLAN.md",
+    "docs/MODELING_GOVERNANCE.md",
+    "docs/C_MODEL_REVIEW_GUIDANCE.md",
+    "config/blender_workflow_control.json",
+    "tools/project_journal.py",
+    "tools/blender_workflow_guard.py",
+    "outputs/knowledge/blender_workflow/2026-10-09_1933_fresh_review_chat_plan_v01/reports/给AI的执行Prompt与详细计划.md",
+    "outputs/knowledge/blender_workflow/2026-10-09_1933_fresh_review_chat_plan_v01/reports/给你看的简明计划.md",
+    "outputs/knowledge/blender_workflow/2026-10-09_1933_fresh_review_chat_plan_v01/data/state.json",
+    "outputs/knowledge/blender_workflow/2026-10-09_0053_bounded_workflow_trial_v01/reports/EVALUATION.md"
+  ],
+  "registry_previous_own_entry": {
+    "title": "AI automation research (working snapshot discovered during repository inventory)",
+    "status": "in_progress_unverified_snapshot",
+    "version": "v01",
+    "source_runs": [],
+    "primary_outputs": [
+      "data/input_manifest.json",
+      "data/sources.json"
+    ],
+    "tags": [
+      "research",
+      "workflow",
+      "working_snapshot"
+    ]
+  },
+  "other_registry_entries_preserved": true,
+  "current_preserved": true,
+  "production_paused": true,
+  "not_verified": [
+    "upstream runtimes",
+    "fresh chat isolation",
+    "handoff execution",
+    "review quality",
+    "production efficiency",
+    "website"
+  ],
+  "note": "Existing temporary inventory entry updated only for this batch; unrelated concurrent work retained."
+}

@@ -5032,7 +5032,7 @@
     },
     "2026-10-09_1945_github_initial_upload_v01": {
       "title": "Red Horizon 3D GitHub initial public repository upload",
-      "status": "publication_prepared",
+      "status": "completed_publication_verified",
       "version": "v01",
       "source_runs": [
         "2026-10-07_2215_arc_handling_v06",
@@ -5042,7 +5042,9 @@
       "primary_outputs": [
         "reports/delivery.md",
         "data/upload_audit.json",
-        "data/source_baseline.json"
+        "data/clone_verification.json",
+        "data/godot_import_verification.json",
+        "data/publication_scope.json"
       ],
       "tags": [
         "github",
@@ -5052,18 +5054,28 @@
       ]
     },
     "2026-10-09_1943_ai_automation_research_v01": {
-      "title": "AI automation research (working snapshot discovered during repository inventory)",
-      "status": "in_progress_unverified_snapshot",
+      "title": "专业AI自动化流程一手调研与三份优化文件（入门报告、聊天交接、整体流程）",
+      "status": "completed_research_and_proposals_not_implemented",
       "version": "v01",
-      "source_runs": [],
+      "source_runs": [
+        "2026-10-09_1933_fresh_review_chat_plan_v01",
+        "2026-10-09_0053_bounded_workflow_trial_v01"
+      ],
       "primary_outputs": [
-        "data/input_manifest.json",
-        "data/sources.json"
+        "reports/01_给你看的AI自动化调研报告.md",
+        "reports/02_独立检查与聊天交接优化方案_v02.md",
+        "reports/03_整体AI自动化流程优化方案_v01.md",
+        "data/sources.json",
+        "data/state.json"
       ],
       "tags": [
-        "research",
-        "workflow",
-        "working_snapshot"
+        "knowledge",
+        "ai_automation",
+        "primary_sources",
+        "workflow_proposal",
+        "fresh_review",
+        "handoff",
+        "website_last"
       ]
     }
   }

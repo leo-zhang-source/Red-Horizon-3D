@@ -2553,3 +2553,19 @@
 - 编号：`46d51855b2ac`
 
 > 适用本次Red Horizon 3D公开源文件归档：732份正式工程文件哈希不变，537条静态资源引用完整，凭据模式扫描无匹配。两个已排除预览的历史快捷链接同步排除，本地文件全部保留。索引发现一个未登记研究批次，只以in_progress_unverified_snapshot登记，未宣称研究完成。远端与重新克隆验证仍待进行；模式扫描不能保证识别所有隐私，源码核对不代表视觉或手感验收。
+
+## 2026-10-10T02:56:55+00:00 · AI自动化调研应区分提示约束、实际权限、产品默认与教学示例
+
+- 状态：来源与文档完整性已核；方案未实施，用户审阅待进行
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_1943_ai_automation_research_v01/reports/01_给你看的AI自动化调研报告.md;outputs/knowledge/blender_workflow/2026-10-09_1943_ai_automation_research_v01/data/sources.json;outputs/knowledge/blender_workflow/2026-10-09_1943_ai_automation_research_v01/data/document_checks.json
+- 编号：`b5449ba16606`
+
+> 本批次核对Anthropic、GitHub、LangChain、OpenHands四方17份官方相关正文/源码，交付入门报告、聊天轮换交接v02、整体优化提案。官方fresh-context示例承认Bash非硬只读及证据钩子缺口；gh-aw默认安全写路径可配置，OpenHands直接工具路径不受对话确认覆盖；LangGraph跨会话存储与恢复副作用需单独处理。本项目适配为权限核对、版本绑定、所有权交接、防重复执行和有界停止，未安装或实测框架，未证明提效。17个来源均引用、9个本地链接及11个受保护输入SHA核对通过；生产暂停不变。并行任务自动登记临时条目时，应读取最新内容只更新本批次，不覆盖其他条目。
+
+## 2026-10-10T02:57:32+00:00 · 公开仓库以实际远端克隆和Godot导入验证交付
+
+- 状态：上传与可下载源工程验证通过
+- 证据：outputs/knowledge/project_maintenance/2026-10-09_1945_github_initial_upload_v01/data/clone_verification.json;outputs/knowledge/project_maintenance/2026-10-09_1945_github_initial_upload_v01/data/godot_import_verification.json
+- 编号：`ff883cb48171`
+
+> 适用Red Horizon 3D首次公开归档：远端重新克隆成功，Git和LFS完整性检查通过；732份正式工程文件SHA-256全部匹配整理前基线，Godot 4.6.3在Mac隔离副本首次导入无错误无警告。初次clone验证漏参数未执行，补参回归09b才是有效证据。原工程与制作暂停保持不变，不代表真人体验、全屏帧率或Windows实机通过。

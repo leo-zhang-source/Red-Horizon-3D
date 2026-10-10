@@ -1,0 +1,40 @@
+{
+  "own_entry": {
+    "title": "AI automation research (working snapshot discovered during repository inventory)",
+    "status": "in_progress_unverified_snapshot",
+    "version": "v01",
+    "source_runs": [],
+    "primary_outputs": [
+      "data/input_manifest.json",
+      "data/sources.json"
+    ],
+    "tags": [
+      "research",
+      "workflow",
+      "working_snapshot"
+    ]
+  },
+  "other_new_entries": {
+    "2026-10-09_1945_github_initial_upload_v01": {
+      "title": "Red Horizon 3D GitHub initial public repository upload",
+      "status": "publication_prepared",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-07_2215_arc_handling_v06",
+        "2026-09-15_1546_arc_dogfight_v03",
+        "2026-09-09_1539_texture_tiling_fix_v11"
+      ],
+      "primary_outputs": [
+        "reports/delivery.md",
+        "data/upload_audit.json",
+        "data/source_baseline.json"
+      ],
+      "tags": [
+        "github",
+        "publication",
+        "repository",
+        "maintenance"
+      ]
+    }
+  }
+}

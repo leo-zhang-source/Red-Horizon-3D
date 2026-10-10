@@ -45,6 +45,6 @@ git lfs pull
 
 后续提交前查看 `git status` 和差异，确认没有工作候选、凭据或无关资料；正常提交会自动上传新增 LFS 对象。若要调整上传范围，先审查再修改 `.gitignore`，不要直接强制添加整个忽略目录。
 
-首次整理核验记录位于 `outputs/knowledge/project_maintenance/2026-10-09_1945_github_initial_upload_v01/`。本次不声明玩家体验、画面、帧率或 Windows 实机验收通过，也不发布可执行安装包。
+首次上传后已从 GitHub 独立克隆，Git 与 Git LFS 完整性检查通过，732 份正式工程文件与上传前 SHA-256 一致；Mac 上 Godot 4.6.3 首次无图形编辑器导入无错误／警告。详细核验记录位于 `outputs/knowledge/project_maintenance/2026-10-09_1945_github_initial_upload_v01/`。本次不声明玩家体验、画面、帧率或 Windows 实机验收通过，也不发布可执行安装包。
 
 大文件规则参考：[GitHub 大文件说明](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github)、[Git LFS 说明](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-git-large-file-storage)。
