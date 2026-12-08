@@ -1,0 +1,23 @@
+{
+  "model_created": false,
+  "status": "shared_boundaries_diagnosed_not_mesh_pass",
+  "metrics": {
+    "local_triangles": 122,
+    "cells": 503,
+    "profile_area": 12109.378814697266,
+    "envelope_area": 12109.378814697266,
+    "max_fragments": 4
+  },
+  "points": 377,
+  "edges": 879,
+  "edge_incidence": {
+    "1": 67,
+    "2": 812
+  },
+  "inserted_nodes": 3,
+  "max_shared_height_spread": 0.0,
+  "float32_collapsed_projected_edges": 0,
+  "collapsed_examples": [],
+  "remaining": "No closed mesh, upper anchors, visual, reopen, or complete contact validation has run",
+  "seconds": 5.051897209
+}

@@ -1,0 +1,127 @@
+{
+  "id": "6aba2cd7d30444058a941948dda8ced8",
+  "task_id": "P51_probe_H",
+  "command": [
+    "/Library/Developer/CommandLineTools/usr/bin/python3",
+    "-B",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+    "H",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+  ],
+  "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g4_initial_04.worker.log",
+  "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+  "status": "completed",
+  "confirmed": true,
+  "pid": 74051,
+  "pgid": 74051,
+  "started": 1791672168.6567822,
+  "control_metrics": [
+    {
+      "control_read_s": 0.0072559999999999986
+    },
+    {
+      "control_read_s": 0.006489250000000002
+    },
+    {
+      "control_read_s": 0.006407542000000002
+    },
+    {
+      "control_read_s": 0.006927875
+    },
+    {
+      "control_read_s": 0.008351291999999996
+    },
+    {
+      "control_read_s": 0.007405417000000025
+    },
+    {
+      "control_read_s": 0.007144083999999995
+    },
+    {
+      "control_read_s": 0.0075392080000000194
+    },
+    {
+      "control_read_s": 0.007457125000000009
+    },
+    {
+      "control_read_s": 0.007073333999999987
+    },
+    {
+      "control_read_s": 0.00693587499999998
+    },
+    {
+      "control_read_s": 0.0072887500000000105
+    },
+    {
+      "control_read_s": 0.007065125000000005
+    },
+    {
+      "control_read_s": 0.007249916999999995
+    },
+    {
+      "control_read_s": 0.008897208000000045
+    },
+    {
+      "control_read_s": 0.007612082999999936
+    },
+    {
+      "control_read_s": 0.0073825000000000696
+    }
+  ],
+  "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390",
+  "exitcode": 0,
+  "finished": 1791672169.442537,
+  "elapsed_s": 0.7857529169999999,
+  "sampled_peak_group_rss_bytes": 18956288,
+  "query_times": [
+    0.019439332999999996,
+    0.018701833000000015,
+    0.018692124999999976,
+    0.019493291999999995,
+    0.017206832999999977,
+    0.01739425,
+    0.017204874999999953,
+    0.015538416,
+    0.01697554200000001,
+    0.016609415999999988,
+    0.018687750000000003,
+    0.019757333000000044,
+    0.017944832999999938,
+    0.01831462500000003,
+    0.018165499999999946
+  ],
+  "refresh_intervals": [
+    0.05372662499999999,
+    0.05813120800000002,
+    0.05717212499999999,
+    0.05388158300000001,
+    0.05616349999999998,
+    0.05461125,
+    0.055276667,
+    0.04931258300000002,
+    0.05530929200000001,
+    0.05431683300000001,
+    0.056962124999999975,
+    0.05506958399999995,
+    0.054215708000000085
+  ],
+  "metadata_locks": [
+    {
+      "wait_s": 4.7499999999978115e-06,
+      "held_s": 0.000671708
+    },
+    {
+      "wait_s": 1.6659999999973918e-06,
+      "held_s": 0.00042049999999999726
+    },
+    {
+      "wait_s": 1.5000000000015001e-06,
+      "held_s": 0.008985167000000002
+    },
+    {
+      "wait_s": 5.8750000000440394e-06,
+      "held_s": 0.00071549999999998
+    }
+  ],
+  "exit_code": 0
+}

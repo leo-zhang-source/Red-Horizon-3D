@@ -1,0 +1,78 @@
+{
+  "id": "3210dc85083348f79c30d5c9ea513a2b",
+  "task_id": "P51_probe_H",
+  "command": [
+    "/Library/Developer/CommandLineTools/usr/bin/python3",
+    "-B",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+    "H",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+  ],
+  "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g4_initial_02.worker.log",
+  "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+  "status": "cancelled",
+  "confirmed": true,
+  "pid": 74034,
+  "pgid": 74034,
+  "started": 1791672168.406625,
+  "control_metrics": [
+    {
+      "control_read_s": 0.006960333999999999
+    },
+    {
+      "control_read_s": 0.006654040999999999
+    },
+    {
+      "control_read_s": 0.0073557079999999955
+    },
+    {
+      "control_read_s": 0.007067958999999999
+    }
+  ],
+  "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390",
+  "reason": "Rejected('leader exited with remaining group')",
+  "cleanup": {
+    "pid": 74034,
+    "pgid": 74034,
+    "actions": [
+      "TERM"
+    ],
+    "confirmed": true,
+    "started": 0.09954425,
+    "remaining": [],
+    "exitcode": -9,
+    "finished": 0.133103333
+  },
+  "exitcode": -9,
+  "finished": 1791672168.5131478,
+  "elapsed_s": 0.10652299999999998,
+  "sampled_peak_group_rss_bytes": 8372224,
+  "query_times": [
+    0.018336541999999997,
+    0.017307541999999995
+  ],
+  "refresh_intervals": [],
+  "metadata_locks": [
+    {
+      "wait_s": 5.541999999997271e-06,
+      "held_s": 0.000731417000000005
+    },
+    {
+      "wait_s": 2.54200000000121e-06,
+      "held_s": 0.0006954159999999973
+    },
+    {
+      "wait_s": 1.1669999999963654e-06,
+      "held_s": 0.009852083000000005
+    },
+    {
+      "wait_s": 6.499999999992623e-06,
+      "held_s": 0.00013074999999999892
+    },
+    {
+      "wait_s": 5.0000000000050004e-06,
+      "held_s": 0.0005414589999999941
+    }
+  ],
+  "exit_code": 3
+}

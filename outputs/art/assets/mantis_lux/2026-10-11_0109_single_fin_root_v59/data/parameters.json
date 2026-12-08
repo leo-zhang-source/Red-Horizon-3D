@@ -1,0 +1,36 @@
+{
+  "target": "B14.fin.1.2",
+  "legacy": "fin.1.2",
+  "base": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+  "base_sha": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a",
+  "reference": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+  "reference_sha": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749",
+  "shell": [
+    "hull.upper",
+    "hull.lower",
+    "ext.repair_skin.upper",
+    "ext.repair_skin.lower"
+  ],
+  "support_offset_m": 0.005,
+  "xy_merge_digits": 6,
+  "profile_u": [
+    -1,
+    -0.9,
+    -0.75,
+    -0.6,
+    -0.4,
+    0,
+    0.4,
+    0.6,
+    0.75,
+    0.9,
+    1
+  ],
+  "contract": "outputs/knowledge/blender_workflow/2026-10-11_0101_modeling_resume_plan_v53/reports/MODEL_TASK.md",
+  "contract_sha": "057370d2331638c73cdffb9bd4cdd7bbca7cef38d37e2e4db406aa7360b61d97",
+  "brief": "outputs/knowledge/blender_workflow/2026-10-11_0101_single_fin_design_brief_v01/reports/DESIGN_BRIEF.md",
+  "brief_sha": "980d3a63815fe6e887c3cb29af501952a0e2af2aae42da829566a67452c48c1b",
+  "candidate": "workfiles/fin_initial.blend",
+  "initial_attempt": 1,
+  "correction_authorized": false
+}

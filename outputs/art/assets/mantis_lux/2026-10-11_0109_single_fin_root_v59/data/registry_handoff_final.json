@@ -1,0 +1,28 @@
+{
+  "run_id": "2026-10-11_0109_single_fin_root_v59",
+  "title": "P53单鳍：初始失败后精确源分区诊断完成，修正准备到限",
+  "status": "stopped_preparation_cap_no_correction_candidate",
+  "source_runs": [
+    "2026-10-06_2021_orientation_fix_v06",
+    "2026-10-07_2319_b_design_blockout_v14",
+    "2026-10-11_0101_modeling_resume_plan_v53"
+  ],
+  "primary_outputs": [
+    "reports/INITIAL_RESULT.md",
+    "data/registration_initial.json",
+    "data/build_failure.json",
+    "data/supplemental_freeze.json",
+    "reports/CORRECTION_PREPARATION_HANDOFF.md",
+    "data/correction_preparation_freeze.json",
+    "data/shared_edges_preparation.json",
+    "reports/CLOSEOUT_ADDENDUM.md",
+    "data/cost_closeout.json",
+    "data/closeout_manifest.json"
+  ],
+  "tags": [
+    "b1",
+    "fin",
+    "initial_failed"
+  ],
+  "registry_owner": "P"
+}

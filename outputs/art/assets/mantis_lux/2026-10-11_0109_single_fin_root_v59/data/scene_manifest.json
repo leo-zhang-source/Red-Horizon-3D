@@ -1,0 +1,17 @@
+{
+  "target": "B14.fin.1.2",
+  "source_legacy": "fin.1.2",
+  "candidate": null,
+  "source_shell": [
+    "hull.upper",
+    "hull.lower",
+    "ext.repair_skin.upper",
+    "ext.repair_skin.lower"
+  ],
+  "actual_reference": "data/reference_target.json",
+  "preserved_region": "data/preserved_upper_region.json",
+  "support_source": "data/source_shell_geometry.json",
+  "protection_before": "data/protection_before.json",
+  "model_replacement_performed": false,
+  "reason": "failure occurred before replacement code; append for readonly reference extraction occurred in temporary process only"
+}

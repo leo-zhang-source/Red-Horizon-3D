@@ -1,0 +1,50 @@
+{
+  "checks": [
+    {
+      "name": "fresh process another store refuses admission",
+      "passed": true
+    },
+    {
+      "name": "original Unknown bytes retained",
+      "passed": true
+    }
+  ],
+  "receipt": {
+    "id": "8fefae5043234756b6a9f27f028dcdd0",
+    "task_id": "P52_probe_H",
+    "command": [
+      "/Library/Developer/CommandLineTools/usr/bin/python3",
+      "-B",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/scripts/tests/p52_probe_worker.py",
+      "H",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/probe_markers/H"
+    ],
+    "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/review/reopen_oserror.log",
+    "backend_sha256": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+    "status": "rejected",
+    "confirmed": true,
+    "pid": null,
+    "pgid": null,
+    "started": 1791698769.7356238,
+    "control_metrics": [
+      {
+        "control_read_s": 0.006143541999999998
+      }
+    ],
+    "reason": "canonical or journal admission denied",
+    "exitcode": 3,
+    "finished": 1791698769.7428658,
+    "elapsed_s": 0.007240791,
+    "sampled_peak_group_rss_bytes": 0,
+    "query_times": [],
+    "refresh_intervals": [],
+    "metadata_locks": [
+      {
+        "wait_s": 4.416000000000142e-06,
+        "held_s": 0.00011312499999999864
+      }
+    ],
+    "exit_code": 3
+  },
+  "elapsed_s": 0.012948499999999998
+}

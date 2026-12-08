@@ -1,0 +1,70 @@
+{
+  "id": "de368ccd44b54cf39073e202138e25a6",
+  "task_id": "P51_probe_H",
+  "command": [
+    "/Library/Developer/CommandLineTools/usr/bin/python3",
+    "-B",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+    "H",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+  ],
+  "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g2_initial_02.worker.log",
+  "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+  "status": "cancelled",
+  "confirmed": true,
+  "pid": null,
+  "pgid": null,
+  "started": 1791671961.3880498,
+  "control_metrics": [
+    {
+      "control_read_s": 0.013154874999999996
+    },
+    {
+      "control_read_s": 0.013264250000000005
+    },
+    {
+      "control_read_s": 0.013081542000000002
+    },
+    {
+      "control_read_s": 0.013673125000000008
+    },
+    {
+      "control_read_s": 0.015521208000000009
+    }
+  ],
+  "reason": "Rejected('trial inactive')",
+  "cleanup": null,
+  "exitcode": null,
+  "finished": 1791671961.61109,
+  "elapsed_s": 0.22303825,
+  "sampled_peak_group_rss_bytes": 0,
+  "query_times": [],
+  "refresh_intervals": [],
+  "metadata_locks": [
+    {
+      "wait_s": 5.333000000010135e-06,
+      "held_s": 0.0011453749999999902
+    },
+    {
+      "wait_s": 5.290999999990609e-06,
+      "held_s": 0.0003607500000000069
+    },
+    {
+      "wait_s": 4.624999999994217e-06,
+      "held_s": 0.0003160000000000107
+    },
+    {
+      "wait_s": 0.05894695899999999,
+      "held_s": 0.0005722910000000025
+    },
+    {
+      "wait_s": 5.708999999964881e-06,
+      "held_s": 0.0002719160000000387
+    },
+    {
+      "wait_s": 2.9999999999752447e-06,
+      "held_s": 0.0008064580000000099
+    }
+  ],
+  "exit_code": 3
+}

@@ -1,0 +1,107 @@
+{
+  "id": "c437ecaeddd14f5a87daba6d895160f7",
+  "task_id": "P51_probe_L1",
+  "command": [
+    "/Library/Developer/CommandLineTools/usr/bin/python3",
+    "-B",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+    "L1",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/L1"
+  ],
+  "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g1_initial_03.worker.log",
+  "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+  "status": "completed",
+  "confirmed": true,
+  "pid": 72982,
+  "pgid": 72982,
+  "started": 1791671944.246022,
+  "control_metrics": [
+    {
+      "control_read_s": 0.010482125000000002
+    },
+    {
+      "control_read_s": 0.010024958
+    },
+    {
+      "control_read_s": 0.010078292000000003
+    },
+    {
+      "control_read_s": 0.010436540999999994
+    },
+    {
+      "control_read_s": 0.01354050000000001
+    },
+    {
+      "control_read_s": 0.013608166999999977
+    },
+    {
+      "control_read_s": 0.011976334000000033
+    },
+    {
+      "control_read_s": 0.014207000000000025
+    },
+    {
+      "control_read_s": 0.013803583000000008
+    },
+    {
+      "control_read_s": 0.016112834000000076
+    },
+    {
+      "control_read_s": 0.015764582999999943
+    },
+    {
+      "control_read_s": 0.015059249999999968
+    },
+    {
+      "control_read_s": 0.01570704200000006
+    }
+  ],
+  "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390",
+  "exitcode": 0,
+  "finished": 1791671945.139791,
+  "elapsed_s": 0.893766333,
+  "sampled_peak_group_rss_bytes": 19169280,
+  "query_times": [
+    0.028963332999999994,
+    0.030803166999999992,
+    0.030309292000000043,
+    0.03174925000000001,
+    0.03428479200000001,
+    0.03461599999999998,
+    0.038234416999999965,
+    0.04127445800000007,
+    0.03598641600000008,
+    0.04083370799999997,
+    0.04742745800000003
+  ],
+  "refresh_intervals": [
+    0.06812679199999999,
+    0.07412254100000001,
+    0.075568834,
+    0.07522537499999998,
+    0.08051862500000001,
+    0.07782199999999995,
+    0.08638254100000009,
+    0.08860316699999993,
+    0.083092583
+  ],
+  "metadata_locks": [
+    {
+      "wait_s": 0.006280583999999999,
+      "held_s": 0.0012388750000000004
+    },
+    {
+      "wait_s": 0.011518874999999998,
+      "held_s": 0.0013220840000000011
+    },
+    {
+      "wait_s": 2.750000000009689e-06,
+      "held_s": 0.013875707999999987
+    },
+    {
+      "wait_s": 0.01810404199999993,
+      "held_s": 0.001501625000000062
+    }
+  ],
+  "exit_code": 0
+}

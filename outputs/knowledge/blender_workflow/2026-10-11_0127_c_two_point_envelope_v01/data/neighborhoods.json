@@ -1,0 +1,513 @@
+{
+  "input": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/data/source_shell_geometry.json",
+  "sha256_before": "c98c5e974ef46061c4adb6cc6abf0d82fa65f69566ec56480f9c00921a7e78ac",
+  "sha256_after": "c98c5e974ef46061c4adb6cc6abf0d82fa65f69566ec56480f9c00921a7e78ac",
+  "coordinates": "given rounded decimal centers plus exact decimal +/-0.001; not unrounded B coordinates",
+  "groups": [
+    {
+      "point": "A",
+      "samples": [
+        {
+          "sample": "center",
+          "xy_decimal": [
+            "834.241229",
+            "-341.584499"
+          ],
+          "top": {
+            "object": "hull.upper",
+            "triangle": 1459,
+            "z_m": 100.26140000239937,
+            "z_exact": "50266731120409332/501356764609375",
+            "barycentric_min": 1.46676934614796e-09,
+            "winding_sign": -1
+          },
+          "hits": [
+            {
+              "object": "hull.upper",
+              "triangle": 1459,
+              "z_m": 100.26140000239937,
+              "z_exact": "50266731120409332/501356764609375",
+              "barycentric_min": 1.46676934614796e-09,
+              "winding_sign": -1
+            },
+            {
+              "object": "hull.upper",
+              "triangle": 1461,
+              "z_m": 89.76139818770051,
+              "z_exact": "90004933896021789/1002713145218750",
+              "barycentric_min": 0.050952707659134254,
+              "winding_sign": 1
+            },
+            {
+              "object": "hull.lower",
+              "triangle": 1459,
+              "z_m": -47.789980646786674,
+              "z_exact": "-23959830077817612/501356764609375",
+              "barycentric_min": 1.46676934614796e-09,
+              "winding_sign": -1
+            },
+            {
+              "object": "hull.lower",
+              "triangle": 1461,
+              "z_m": -56.78997941747454,
+              "z_exact": "-4067432777043141/71622367515625",
+              "barycentric_min": 0.050952707659134254,
+              "winding_sign": 1
+            }
+          ]
+        },
+        {
+          "sample": "x_minus",
+          "xy_decimal": [
+            "834.240229",
+            "-341.584499"
+          ],
+          "top": {
+            "object": "hull.upper",
+            "triangle": 1459,
+            "z_m": 100.26186262213919,
+            "z_exact": "50266963057945332/501356764609375",
+            "barycentric_min": 9.146787996721817e-06,
+            "winding_sign": -1
+          },
+          "hits": [
+            {
+              "object": "hull.upper",
+              "triangle": 1459,
+              "z_m": 100.26186262213919,
+              "z_exact": "50266963057945332/501356764609375",
+              "barycentric_min": 9.146787996721817e-06,
+              "winding_sign": -1
+            },
+            {
+              "object": "hull.upper",
+              "triangle": 1461,
+              "z_m": 89.7618608076175,
+              "z_exact": "90005397771093789/1002713145218750",
+              "barycentric_min": 0.050947733251424744,
+              "winding_sign": 1
+            },
+            {
+              "object": "hull.lower",
+              "triangle": 1459,
+              "z_m": -47.79029403435236,
+              "z_exact": "-23959987196793612/501356764609375",
+              "barycentric_min": 9.146787996721817e-06,
+              "winding_sign": -1
+            },
+            {
+              "object": "hull.lower",
+              "triangle": 1461,
+              "z_m": -56.79029280516024,
+              "z_exact": "-4067455222611141/71622367515625",
+              "barycentric_min": 0.050947733251424744,
+              "winding_sign": 1
+            }
+          ]
+        },
+        {
+          "sample": "x_plus",
+          "xy_decimal": [
+            "834.242229",
+            "-341.584499"
+          ],
+          "top": {
+            "object": "hull.upper",
+            "triangle": 1458,
+            "z_m": 100.26093738241205,
+            "z_exact": "748166545003908/7462193796875",
+            "barycentric_min": 6.949335159382576e-06,
+            "winding_sign": -1
+          },
+          "hits": [
+            {
+              "object": "hull.upper",
+              "triangle": 1458,
+              "z_m": 100.26093738241205,
+              "z_exact": "748166545003908/7462193796875",
+              "barycentric_min": 6.949335159382576e-06,
+              "winding_sign": -1
+            },
+            {
+              "object": "hull.upper",
+              "triangle": 1461,
+              "z_m": 89.76093556778353,
+              "z_exact": "90004470020949789/1002713145218750",
+              "barycentric_min": 0.05095768206684376,
+              "winding_sign": 1
+            },
+            {
+              "object": "hull.lower",
+              "triangle": 1458,
+              "z_m": -47.789667259053324,
+              "z_exact": "-356615758575228/7462193796875",
+              "barycentric_min": 6.949335159382576e-06,
+              "winding_sign": -1
+            },
+            {
+              "object": "hull.lower",
+              "triangle": 1461,
+              "z_m": -56.78966602978884,
+              "z_exact": "-4067410331475141/71622367515625",
+              "barycentric_min": 0.05095768206684376,
+              "winding_sign": 1
+            }
+          ]
+        },
+        {
+          "sample": "y_minus",
+          "xy_decimal": [
+            "834.241229",
+            "-341.585499"
+          ],
+          "top": {
+            "object": "hull.upper",
+            "triangle": 1459,
+            "z_m": 100.26169990744627,
+            "z_exact": "1733340740683908/17288164296875",
+            "barycentric_min": 1.1979759523406113e-05,
+            "winding_sign": -1
+          },
+          "hits": [
+            {
+              "object": "hull.upper",
+              "triangle": 1459,
+              "z_m": 100.26169990744627,
+              "z_exact": "1733340740683908/17288164296875",
+              "barycentric_min": 1.1979759523406113e-05,
+              "winding_sign": -1
+            },
+            {
+              "object": "hull.upper",
+              "triangle": 1461,
+              "z_m": 89.76169809286226,
+              "z_exact": "90005234614869789/1002713145218750",
+              "barycentric_min": 0.05094948287244883,
+              "winding_sign": 1
+            },
+            {
+              "object": "hull.lower",
+              "triangle": 1459,
+              "z_m": -47.79018380827005,
+              "z_exact": "-826204549455228/17288164296875",
+              "barycentric_min": 1.1979759523406113e-05,
+              "winding_sign": -1
+            },
+            {
+              "object": "hull.lower",
+              "triangle": 1461,
+              "z_m": -56.79018257903572,
+              "z_exact": "-4067447327955141/71622367515625",
+              "barycentric_min": 0.05094948287244883,
+              "winding_sign": 1
+            }
+          ]
+        },
+        {
+          "sample": "y_plus",
+          "xy_decimal": [
+            "834.241229",
+            "-341.583499"
+          ],
+          "top": {
+            "object": "hull.upper",
+            "triangle": 1458,
+            "z_m": 100.26110009702829,
+            "z_exact": "748167759211908/7462193796875",
+            "barycentric_min": 9.10239530773488e-06,
+            "winding_sign": -1
+          },
+          "hits": [
+            {
+              "object": "hull.upper",
+              "triangle": 1458,
+              "z_m": 100.26110009702829,
+              "z_exact": "748167759211908/7462193796875",
+              "barycentric_min": 9.10239530773488e-06,
+              "winding_sign": -1
+            },
+            {
+              "object": "hull.upper",
+              "triangle": 1461,
+              "z_m": 89.76109828253877,
+              "z_exact": "90004633177173789/1002713145218750",
+              "barycentric_min": 0.050955932445819675,
+              "winding_sign": 1
+            },
+            {
+              "object": "hull.lower",
+              "triangle": 1458,
+              "z_m": -47.78977748508368,
+              "z_exact": "-356616581103228/7462193796875",
+              "barycentric_min": 9.10239530773488e-06,
+              "winding_sign": -1
+            },
+            {
+              "object": "hull.lower",
+              "triangle": 1461,
+              "z_m": -56.78977625591336,
+              "z_exact": "-4067418226131141/71622367515625",
+              "barycentric_min": 0.050955932445819675,
+              "winding_sign": 1
+            }
+          ]
+        }
+      ],
+      "neighborhood_top_height_range_m": 0.0009252397271382051
+    },
+    {
+      "point": "B",
+      "samples": [
+        {
+          "sample": "center",
+          "xy_decimal": [
+            "711.327101",
+            "-271.825371"
+          ],
+          "top": {
+            "object": "hull.upper",
+            "triangle": 1097,
+            "z_m": 126.72655759340809,
+            "z_exact": "57011634824487/449879140625",
+            "barycentric_min": 7.462982776026054e-09,
+            "winding_sign": -1
+          },
+          "hits": [
+            {
+              "object": "hull.upper",
+              "triangle": 1097,
+              "z_m": 126.72655759340809,
+              "z_exact": "57011634824487/449879140625",
+              "barycentric_min": 7.462982776026054e-09,
+              "winding_sign": -1
+            },
+            {
+              "object": "hull.upper",
+              "triangle": 1098,
+              "z_m": 116.22655610407145,
+              "z_exact": "29298618365433853719/252081962569718750",
+              "barycentric_min": 0.1832537412113949,
+              "winding_sign": 1
+            },
+            {
+              "object": "hull.lower",
+              "triangle": 1097,
+              "z_m": -63.11673404247759,
+              "z_exact": "-56789804140173/899758281250",
+              "barycentric_min": 7.462982776026054e-09,
+              "winding_sign": -1
+            },
+            {
+              "object": "hull.lower",
+              "triangle": 1098,
+              "z_m": -72.116733211886,
+              "z_exact": "-18179327642169038913/252081962569718750",
+              "barycentric_min": 0.1832537412113949,
+              "winding_sign": 1
+            }
+          ]
+        },
+        {
+          "sample": "x_minus",
+          "xy_decimal": [
+            "711.326101",
+            "-271.825371"
+          ],
+          "top": {
+            "object": "hull.upper",
+            "triangle": 1097,
+            "z_m": 126.72695706069557,
+            "z_exact": "57011814536487/449879140625",
+            "barycentric_min": 9.863264339301623e-06,
+            "winding_sign": -1
+          },
+          "hits": [
+            {
+              "object": "hull.upper",
+              "triangle": 1097,
+              "z_m": 126.72695706069557,
+              "z_exact": "57011814536487/449879140625",
+              "barycentric_min": 9.863264339301623e-06,
+              "winding_sign": -1
+            },
+            {
+              "object": "hull.upper",
+              "triangle": 1098,
+              "z_m": 116.22695557138424,
+              "z_exact": "29298719063938045719/252081962569718750",
+              "barycentric_min": 0.18325062645659057,
+              "winding_sign": 1
+            },
+            {
+              "object": "hull.lower",
+              "triangle": 1097,
+              "z_m": -63.11695682231099,
+              "z_exact": "-56790004588173/899758281250",
+              "barycentric_min": 9.863264339301623e-06,
+              "winding_sign": -1
+            },
+            {
+              "object": "hull.lower",
+              "triangle": 1098,
+              "z_m": -72.11695599173352,
+              "z_exact": "-18179383800950222913/252081962569718750",
+              "barycentric_min": 0.18325062645659057,
+              "winding_sign": 1
+            }
+          ]
+        },
+        {
+          "sample": "x_plus",
+          "xy_decimal": [
+            "711.328101",
+            "-271.825371"
+          ],
+          "top": {
+            "object": "hull.upper",
+            "triangle": 1096,
+            "z_m": 126.72615812606796,
+            "z_exact": "15972688229755854297/126040972644859375",
+            "barycentric_min": 6.4791723791994e-06,
+            "winding_sign": -1
+          },
+          "hits": [
+            {
+              "object": "hull.upper",
+              "triangle": 1096,
+              "z_m": 126.72615812606796,
+              "z_exact": "15972688229755854297/126040972644859375",
+              "barycentric_min": 6.4791723791994e-06,
+              "winding_sign": -1
+            },
+            {
+              "object": "hull.upper",
+              "triangle": 1098,
+              "z_m": 116.22615663675865,
+              "z_exact": "29298517666929661719/252081962569718750",
+              "barycentric_min": 0.18325685596619923,
+              "winding_sign": 1
+            },
+            {
+              "object": "hull.lower",
+              "triangle": 1096,
+              "z_m": -63.11651126261482,
+              "z_exact": "-15910532938980386163/252081945289718750",
+              "barycentric_min": 6.4791723791994e-06,
+              "winding_sign": -1
+            },
+            {
+              "object": "hull.lower",
+              "triangle": 1098,
+              "z_m": -72.11651043203848,
+              "z_exact": "-18179271483387854913/252081962569718750",
+              "barycentric_min": 0.18325685596619923,
+              "winding_sign": 1
+            }
+          ]
+        },
+        {
+          "sample": "y_minus",
+          "xy_decimal": [
+            "711.327101",
+            "-271.826371"
+          ],
+          "top": {
+            "object": "hull.upper",
+            "triangle": 1097,
+            "z_m": 126.72691267544141,
+            "z_exact": "57011794568487/449879140625",
+            "barycentric_min": 1.864471850956421e-05,
+            "winding_sign": -1
+          },
+          "hits": [
+            {
+              "object": "hull.upper",
+              "triangle": 1097,
+              "z_m": 126.72691267544141,
+              "z_exact": "57011794568487/449879140625",
+              "barycentric_min": 1.864471850956421e-05,
+              "winding_sign": -1
+            },
+            {
+              "object": "hull.upper",
+              "triangle": 1098,
+              "z_m": 116.22691118618008,
+              "z_exact": "29298707875228669719/252081962569718750",
+              "barycentric_min": 0.18324447481270384,
+              "winding_sign": 1
+            },
+            {
+              "object": "hull.lower",
+              "triangle": 1097,
+              "z_m": -63.11693206899617,
+              "z_exact": "-56789982316173/899758281250",
+              "barycentric_min": 1.864471850956421e-05,
+              "winding_sign": -1
+            },
+            {
+              "object": "hull.lower",
+              "triangle": 1098,
+              "z_m": -72.11693123844658,
+              "z_exact": "-18179377561093070913/252081962569718750",
+              "barycentric_min": 0.18324447481270384,
+              "winding_sign": 1
+            }
+          ]
+        },
+        {
+          "sample": "y_plus",
+          "xy_decimal": [
+            "711.327101",
+            "-271.824371"
+          ],
+          "top": {
+            "object": "hull.upper",
+            "triangle": 1096,
+            "z_m": 126.72620251127516,
+            "z_exact": "15972693824110542297/126040972644859375",
+            "barycentric_min": 1.2256446996491864e-05,
+            "winding_sign": -1
+          },
+          "hits": [
+            {
+              "object": "hull.upper",
+              "triangle": 1096,
+              "z_m": 126.72620251127516,
+              "z_exact": "15972693824110542297/126040972644859375",
+              "barycentric_min": 1.2256446996491864e-05,
+              "winding_sign": -1
+            },
+            {
+              "object": "hull.upper",
+              "triangle": 1098,
+              "z_m": 116.22620102196282,
+              "z_exact": "29298528855639037719/252081962569718750",
+              "barycentric_min": 0.183263007610086,
+              "winding_sign": 1
+            },
+            {
+              "object": "hull.lower",
+              "triangle": 1096,
+              "z_m": -63.116536015903456,
+              "z_exact": "-15910539178837538163/252081945289718750",
+              "barycentric_min": 1.2256446996491864e-05,
+              "winding_sign": -1
+            },
+            {
+              "object": "hull.lower",
+              "triangle": 1098,
+              "z_m": -72.11653518532542,
+              "z_exact": "-18179277723245006913/252081962569718750",
+              "barycentric_min": 0.183263007610086,
+              "winding_sign": 1
+            }
+          ]
+        }
+      ],
+      "neighborhood_top_height_range_m": 0.0007989346276104925
+    }
+  ],
+  "elapsed_seconds": 0.105638667,
+  "scope": "all four exported world shells, exact rational barycentric inclusion, no normal filtering, no B algorithm/Blender",
+  "limits": "finite neighborhood samples; no proof of entire source envelope continuity or B unrounded vertex position"
+}

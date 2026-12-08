@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "checks": [
+    "project_journal.py syntax",
+    "resource_runtime.py syntax",
+    "p51_probe_worker.py syntax",
+    "omitted managed identity denied",
+    "ordinary route preserved",
+    "old scoped task denied",
+    "inactive real trial denied",
+    "bounded empty ledger",
+    "old_code unknown",
+    "slot unknown",
+    "nan unknown",
+    "three probe records plus independent token"
+  ],
+  "elapsed_s": 0.02492525,
+  "source_hashes": {
+    "project_journal.py": "2026902e5f4cd03f24552b748316c85e81f0da6af12edab0a3cecb7b6771374e",
+    "resource_runtime.py": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+    "p51_probe_worker.py": "1722fe76cd8a64c48ba2d7bd0387cabbd09b62362f0a846f78f59d5f55fcfbcf"
+  },
+  "control_metrics": [
+    {
+      "control_read_s": 0.0077799580000000035
+    }
+  ],
+  "no_workload_started": true
+}

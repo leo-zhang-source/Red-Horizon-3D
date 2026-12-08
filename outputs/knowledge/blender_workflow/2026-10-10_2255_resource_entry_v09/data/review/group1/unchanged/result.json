@@ -1,0 +1,154 @@
+{
+  "passed": true,
+  "evidence_kind": "private backend execution; not installed CLI",
+  "source_sha256": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+  "checks": [
+    {
+      "name": "unchanged registered input executes",
+      "passed": true
+    },
+    {
+      "name": "unchanged execution frees slots",
+      "passed": true
+    },
+    {
+      "name": "successful owned process group exited",
+      "passed": true
+    }
+  ],
+  "receipt": {
+    "id": "af204638e2e04d75922ffe0bdada2846",
+    "task_id": "P52_probe_H",
+    "command": [
+      "/Library/Developer/CommandLineTools/usr/bin/python3",
+      "-B",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/scripts/tests/p52_probe_worker.py",
+      "H",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/probe_markers/H"
+    ],
+    "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/review/private_unchanged.log",
+    "backend_sha256": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+    "status": "completed",
+    "confirmed": true,
+    "pid": 94111,
+    "pgid": 94111,
+    "started": 1791698769.7892401,
+    "control_metrics": [
+      {
+        "control_read_s": 0.005976124999999999
+      },
+      {
+        "control_read_s": 0.0056954580000000005
+      },
+      {
+        "control_read_s": 0.005597917000000001
+      },
+      {
+        "control_read_s": 0.006128250000000002
+      },
+      {
+        "control_read_s": 0.006758082999999998
+      },
+      {
+        "control_read_s": 0.006999958000000001
+      },
+      {
+        "control_read_s": 0.0071565409999999885
+      },
+      {
+        "control_read_s": 0.007291291000000033
+      },
+      {
+        "control_read_s": 0.007372084000000001
+      },
+      {
+        "control_read_s": 0.00750237499999995
+      },
+      {
+        "control_read_s": 0.007691499999999962
+      },
+      {
+        "control_read_s": 0.007633041000000007
+      },
+      {
+        "control_read_s": 0.007457584000000073
+      },
+      {
+        "control_read_s": 0.008754625000000016
+      },
+      {
+        "control_read_s": 0.007390582999999951
+      },
+      {
+        "control_read_s": 0.007677749999999928
+      },
+      {
+        "control_read_s": 0.006611083000000018
+      },
+      {
+        "control_read_s": 0.007004707999999971
+      }
+    ],
+    "control_sha256": "6fa62c28cdf2966b2465b25eb3ff89defa48dcbe7edf2361363237513bcfa2bc",
+    "exitcode": 0,
+    "finished": 1791698770.593861,
+    "elapsed_s": 0.8046202499999999,
+    "sampled_peak_group_rss_bytes": 18939904,
+    "query_times": [
+      0.015694167000000002,
+      0.015388334000000004,
+      0.015567166999999993,
+      0.016053458999999992,
+      0.01644212500000003,
+      0.015607333000000001,
+      0.01649174999999997,
+      0.016020832999999957,
+      0.01571441699999998,
+      0.01583991699999998,
+      0.016065541000000017,
+      0.016186249999999958,
+      0.01600437499999996,
+      0.014630625000000008,
+      0.015648667000000005,
+      0.015215582999999921
+    ],
+    "refresh_intervals": [
+      0.051991709,
+      0.053104291,
+      0.050073708999999994,
+      0.0543515,
+      0.05401275,
+      0.05390145800000001,
+      0.05489983300000001,
+      0.053875542,
+      0.050054125000000005,
+      0.05006083299999997,
+      0.05567395900000005,
+      0.05449245800000002,
+      0.05460104199999993,
+      0.052107000000000014
+    ],
+    "metadata_locks": [
+      {
+        "wait_s": 3.875000000000406e-06,
+        "held_s": 0.0004895000000000038
+      },
+      {
+        "wait_s": 1.2079999999956015e-06,
+        "held_s": 0.00033516700000000427
+      },
+      {
+        "wait_s": 9.579999999953515e-07,
+        "held_s": 0.0076960000000000015
+      },
+      {
+        "wait_s": 2.8330000000353905e-06,
+        "held_s": 0.0006832500000000241
+      }
+    ],
+    "exit_code": 0
+  },
+  "elapsed_s": 0.8391342500000001,
+  "popen_attempts": 0,
+  "injected": []
+}

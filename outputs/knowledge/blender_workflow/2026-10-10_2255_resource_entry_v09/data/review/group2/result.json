@@ -1,0 +1,190 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "whole-token complete",
+      "passed": true
+    },
+    {
+      "name": "whole-token completed",
+      "passed": true
+    },
+    {
+      "name": "whole-token delivered",
+      "passed": true
+    },
+    {
+      "name": "whole-token validated",
+      "passed": true
+    },
+    {
+      "name": "whole-token analysis_complete",
+      "passed": true
+    },
+    {
+      "name": "whole-token stage1_complete",
+      "passed": true
+    },
+    {
+      "name": "whole-token failed-boundary-test-completed",
+      "passed": true
+    },
+    {
+      "name": "whole-token completed_failure_method_audit_no_candidate_or_repair_authorization",
+      "passed": true
+    },
+    {
+      "name": "whole-token completed_pending_playtest",
+      "passed": true
+    },
+    {
+      "name": "whole-token delivered_journal_subset_full_workflow_incomplete_production_paused",
+      "passed": true
+    },
+    {
+      "name": "whole-token completed_not_validated",
+      "passed": true
+    },
+    {
+      "name": "whole-token incomplete",
+      "passed": true
+    },
+    {
+      "name": "whole-token failed_incomplete_rolled_back",
+      "passed": true
+    },
+    {
+      "name": "whole-token closed_failed_incomplete_rolled_back",
+      "passed": true
+    },
+    {
+      "name": "whole-token failed_incomplete_not_installed",
+      "passed": true
+    },
+    {
+      "name": "whole-token not_completed",
+      "passed": true
+    },
+    {
+      "name": "whole-token not_validated",
+      "passed": true
+    },
+    {
+      "name": "whole-token not-delivered",
+      "passed": true
+    },
+    {
+      "name": "whole-token unvalidated",
+      "passed": true
+    },
+    {
+      "name": "whole-token autocomplete",
+      "passed": true
+    },
+    {
+      "name": "whole-token not_completed_not_validated",
+      "passed": true
+    },
+    {
+      "name": "whole-token COMPLETE",
+      "passed": true
+    },
+    {
+      "name": "whole-token xcompletedx",
+      "passed": true
+    },
+    {
+      "name": "whole-token ",
+      "passed": true
+    },
+    {
+      "name": "wrong-type status rejected",
+      "passed": true
+    },
+    {
+      "name": "private sync executes",
+      "passed": true
+    },
+    {
+      "name": "exact positive run identities",
+      "passed": true
+    },
+    {
+      "name": "historical seen and lesson preserved",
+      "passed": true
+    },
+    {
+      "name": "historical errors unchanged",
+      "passed": true
+    },
+    {
+      "name": "original status recorded",
+      "passed": true
+    },
+    {
+      "name": "metadata not acceptance explanation",
+      "passed": true
+    },
+    {
+      "name": "second sync executes",
+      "passed": true
+    },
+    {
+      "name": "second sync no historical rewrite",
+      "passed": true
+    },
+    {
+      "name": "real ordinary CLI compatibility",
+      "passed": true
+    }
+  ],
+  "cases": {
+    "complete": true,
+    "completed": true,
+    "delivered": true,
+    "validated": true,
+    "analysis_complete": true,
+    "stage1_complete": true,
+    "failed-boundary-test-completed": true,
+    "completed_failure_method_audit_no_candidate_or_repair_authorization": true,
+    "completed_pending_playtest": true,
+    "delivered_journal_subset_full_workflow_incomplete_production_paused": true,
+    "completed_not_validated": true,
+    "incomplete": false,
+    "failed_incomplete_rolled_back": false,
+    "closed_failed_incomplete_rolled_back": false,
+    "failed_incomplete_not_installed": false,
+    "not_completed": false,
+    "not_validated": false,
+    "not-delivered": false,
+    "unvalidated": false,
+    "autocomplete": false,
+    "not_completed_not_validated": false,
+    "COMPLETE": true,
+    "xcompletedx": false,
+    "": false
+  },
+  "source_sha256": "41765a76ce1142a6d30fe7932612170d863f71dae0332f7e8681cef46275a9e1",
+  "ordinary_cli": {
+    "argv": [
+      "/Library/Developer/CommandLineTools/usr/bin/python3",
+      "-B",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/scripts/candidate/project_journal.py",
+      "--store",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group2/ordinary_store",
+      "run",
+      "--log",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/review/group2_ordinary.log",
+      "--timeout",
+      "1",
+      "--",
+      "/Library/Developer/CommandLineTools/usr/bin/python3",
+      "-c",
+      "print(\"P52 ordinary compatibility\")"
+    ],
+    "exit": 0,
+    "stdout": "{\"added\": [], \"exit_code\": 0, \"metadata_locks\": [{\"wait_s\": 2.6249999999991558e-06, \"held_s\": 0.0016709999999999989}, {\"wait_s\": 2.3340000000066086e-06, \"held_s\": 0.0003447500000000048}], \"operation\": \"b16825166fba40e08920c957f80f5d4e\", \"runtime_status\": \"completed\"}\n",
+    "stderr": ""
+  },
+  "elapsed_s": 0.118500292
+}

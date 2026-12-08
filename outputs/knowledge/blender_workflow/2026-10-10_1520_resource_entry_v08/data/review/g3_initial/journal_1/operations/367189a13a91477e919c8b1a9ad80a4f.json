@@ -1,0 +1,16 @@
+{
+  "id": "367189a13a91477e919c8b1a9ad80a4f",
+  "command": [
+    "/Library/Developer/CommandLineTools/usr/bin/python3",
+    "-B",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+    "H",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+  ],
+  "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_01.worker.log",
+  "status": "guard_rejected",
+  "admission_closed": true,
+  "started": 1791672156.595537,
+  "exitcode": 3,
+  "finished": 1791672156.596755
+}

@@ -1,0 +1,16 @@
+{
+  "phase": "baseline",
+  "observed_utc": "2026-10-11T06:09:19.618560+00:00",
+  "passed": true,
+  "failures": [],
+  "actual_hashes": {
+    "tools/project_journal.py": "3e316d29eaf09a9311ca2063d1fe92a72196d54ef0be47e2aeeb7f8933715565",
+    "tools/journal_runtime.py": "ab0be9a468726f0adc7be45977d64879c2816162e294af9dc4629576a39ecf58",
+    "tools/blender_workflow_guard.py": "4cca924657c855f3a20bde13bff94e76a4e58ab7ae04cc008535a9a95cd67101"
+  },
+  "control_sha256": "3c80320f284917265d011c501cd15a31f7782b81669c2a2cb1548ecb508c256b",
+  "control_bytes": 1267860,
+  "old_task_count": 102,
+  "protected_fields_equal": true,
+  "elapsed_s": 0.040199208
+}

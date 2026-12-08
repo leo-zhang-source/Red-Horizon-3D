@@ -1,0 +1,186 @@
+{
+  "task": "P51_REAL_ENTRY",
+  "reviewer": "/root/runtime_review",
+  "signed_utc": "2026-10-10T22:46:56.067748+00:00",
+  "decision": "FAIL_INCOMPLETE_STATIC_INPUT_PERSISTENCE",
+  "accepted_for_integration": false,
+  "reason": "Final locked input identity-change/stat-failure branch may become confirmed cancelled and clear stopping without durable Unknown. Static source finding, not an executed timing-window counterexample.",
+  "contract_sha256": "30a69223038c1f37e0832e4eb76f8c0cf244d7f61e75262b1cda3fd91204e34d",
+  "source_hashes": {
+    "project_journal.py": "2026902e5f4cd03f24552b748316c85e81f0da6af12edab0a3cecb7b6771374e",
+    "resource_runtime.py": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+    "p51_probe_worker.py": "1722fe76cd8a64c48ba2d7bd0387cabbd09b62362f0a846f78f59d5f55fcfbcf"
+  },
+  "dependency_hashes": {
+    "tools/journal_runtime.py": "ab0be9a468726f0adc7be45977d64879c2816162e294af9dc4629576a39ecf58",
+    "tools/blender_workflow_guard.py": "4cca924657c855f3a20bde13bff94e76a4e58ab7ae04cc008535a9a95cd67101",
+    "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/binding_token.txt": "c66c2add9efa77f0f995b04a60d6de942f5f4f1b11e3f4ce96109df882b59059",
+    "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/root/user_authorization.json": "63b027a1db51b2c3a548bea71b9c97c9653e432f19787e158747b0b3a33554aa",
+    "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_plan_v51/reports/TASK_CONTRACT.md": "30a69223038c1f37e0832e4eb76f8c0cf244d7f61e75262b1cda3fd91204e34d"
+  },
+  "author_freeze_sha256": "2bb9fa3ed39aee65cfbafeaf912941ffa2b2aaec8879e18a34b915e513ed6ddd",
+  "candidate_initial_versions": 1,
+  "candidate_code_corrections": 0,
+  "sole_tool_correction_used": 1,
+  "tool_correction_window_sha256": "a0b0f0a91791997dd8b3c363f068b2563b4fed0dba5bb61b79d9b3b53e1fb149",
+  "tool_correction_original_script_sha256": "1ca653a60c8803fb390f08e9e9e77261eb4ae2ce287a734c9d28a3e96e393e0c",
+  "tool_correction_current_script_sha256": "c4c775ab5764c8005496621770caa1bd74b616db6d4d09abdf9800e065d1d88b",
+  "observer_process_script_sha256": "0433dd080c43b45fbcec1a2e5794e50e88431ce0282f6ee75096d4a54d075459",
+  "tool_correction_basis_sha256": "96ac1c3a9aeaf6a8bfa3c701422b44aa646abdcd8534a529752419db2e7f5d58",
+  "executed_group_results": [
+    {
+      "name": "g1_initial",
+      "passed": true,
+      "elapsed_s": 1.951660542,
+      "failure": null,
+      "assertions": 20,
+      "result_sha256": "7c397df993c11103f73b09b4079321ecf99b10c23df6c7907548fc28ed645de8",
+      "remaining_owned_groups": [],
+      "observer_joined": true,
+      "observer_process": null
+    },
+    {
+      "name": "g2_initial",
+      "passed": false,
+      "elapsed_s": 1.120688166,
+      "failure": "AssertionError('observer gap exceeded.10')",
+      "assertions": 14,
+      "result_sha256": "67c8c50b8a597097cc2cee5a89185f9eadaf28917096efc747f59160d84a9c24",
+      "remaining_owned_groups": [],
+      "observer_joined": true,
+      "observer_process": null
+    },
+    {
+      "name": "g2_observer_fixed",
+      "passed": true,
+      "elapsed_s": 0.6087286249999999,
+      "failure": null,
+      "assertions": 14,
+      "result_sha256": "4371a3e1655bb91e6afb963409c5449ac873da345455f3a940e75fcb1e7e0c2f",
+      "remaining_owned_groups": [],
+      "observer_joined": true,
+      "observer_process": {
+        "pid": 73784,
+        "exitcode": 0,
+        "stdout": "{\"pid\": 73784, \"error\": null, \"samples\": 12}\n",
+        "stderr": "",
+        "clock": "observer process monotonic; never subtracted from coordinator or workload clocks"
+      }
+    },
+    {
+      "name": "g3_initial",
+      "passed": true,
+      "elapsed_s": 0.824835041,
+      "failure": null,
+      "assertions": 27,
+      "result_sha256": "0d4a0b60e1cd9e8f6ad4f871369bdd7dfdf7235e2f1ee8774d077b6cd279f317",
+      "remaining_owned_groups": [],
+      "observer_joined": true,
+      "observer_process": {
+        "pid": 73923,
+        "exitcode": 0,
+        "stdout": "{\"pid\": 73923, \"error\": null, \"samples\": 17}\n",
+        "stderr": "",
+        "clock": "observer process monotonic; never subtracted from coordinator or workload clocks"
+      }
+    },
+    {
+      "name": "g4_initial",
+      "passed": true,
+      "elapsed_s": 1.219072458,
+      "failure": null,
+      "assertions": 10,
+      "result_sha256": "4f3e32f072ec4957d6940eabbc9c8f7c15251f4f64035a2e0e69cc238565db40",
+      "remaining_owned_groups": [],
+      "observer_joined": true,
+      "observer_process": {
+        "pid": 74028,
+        "exitcode": 0,
+        "stdout": "{\"pid\": 74028, \"error\": null, \"samples\": 26}\n",
+        "stderr": "",
+        "clock": "observer process monotonic; never subtracted from coordinator or workload clocks"
+      }
+    }
+  ],
+  "final_selected_passed_groups": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "final_selected_assertions": 71,
+  "unrun_groups": [
+    {
+      "group": 5,
+      "status": "NOT_RUN",
+      "reason": "First static contract blocker; later root safety rollback is not group5 acceptance."
+    },
+    {
+      "group": 6,
+      "status": "NOT_RUN",
+      "reason": "First static contract blocker; no deliberate Unknown/control/lock/stale-binding tests executed."
+    }
+  ],
+  "unverified_subcases": [
+    "Exact reserved-to-final-Popen window was not observed directly; only source check and actual gate-before-launch refusal.",
+    "Group3 registered real input/reference damage deferred to group6 and remains unrun.",
+    "Persistent Unknown after final input identity-change/stat failure is statically unmet.",
+    "Actual rollback/reinstallation complete cycle, stale backend SHA, Unknown cross-store/control restoration are unrun."
+  ],
+  "static_finding_sha256": "577987f9bfea182b05426807106f2a54c484fc78bf22b8b3b9641c0d3d82ccb7",
+  "original_observer_failure_preserved": true,
+  "original_observer_gap_s": 0.11383891699999993,
+  "observer_root_cause": "Shared coordinator-thread blocking is a hypothesis, not established sole cause. Separate observer process removes that shared path without changing thresholds.",
+  "metrics": {
+    "final_selected_observer_gap_s": 0.047146375000000074,
+    "final_selected_observer_query_s": 0.045840042000000025,
+    "sampled_workload_process_peak": 6,
+    "sampled_workload_rss_kib_peak": 56144,
+    "backend_query_s": 0.04742745800000003,
+    "backend_refresh_s": 0.09128483300000012,
+    "backend_gate_wait_s": 0.05894695899999999,
+    "backend_gate_hold_s": 0.020440874999999997,
+    "control_read_parse_s": 0.01761725000000003,
+    "original_failed_observer_gap_s": 0.11383891699999993
+  },
+  "actual_trial_control_bytes": 1273091,
+  "cost": {
+    "prior_execution_s": 46.508891223,
+    "author_p51_execution_s": 0.02492525,
+    "review_p51_execution_s": 5.724984832,
+    "p51_new_execution_s": 5.7499100819999995,
+    "cumulative_execution_s": 52.258801305,
+    "group2_cumulative_s": 1.729416791
+  },
+  "metadata_maintenance_inner_s": 0.037632249,
+  "metadata_components_inner_s": {
+    "initial_syntax": 0.0033399580000000005,
+    "observer_fix_syntax": 0.0033786660000000007,
+    "close_audit": 0.030913625
+  },
+  "outer_and_inner_overlapping_times_not_added": true,
+  "root_safety_rollback_sha256": "41765e17bfacad66c845c1b3c4434993111361dac86434f9579bc67f628801ca",
+  "root_safety_rollback_operation_sha256": "3c54ccdbc4f1763e2db22608a7ecc0392e7c5877bc9c82e95796a2cb5c9e5e48",
+  "safety_rollback_is_not_acceptance_group5": true,
+  "installed_baseline_restored": true,
+  "formal_backend_removed_and_preserved_in_backup": true,
+  "canonical_ledger_sha256": "d7ed0b1b51e35c59a0b5d394c8b25a1b511e3584934a1acbcc21467d7b3d269c",
+  "canonical_denials": [],
+  "remaining_owned_processes": [],
+  "all_registered_children_reaped": true,
+  "protected_input_count": 11,
+  "protected_inputs_restored_or_unchanged": true,
+  "close_audit_sha256": "7798b790ad733b7c504d876359330ab80bd7130042b47a7ce234f3af003dae75",
+  "close_audit_operation": {
+    "id": "87e555afd5ac409db89248ef8d68b3e1",
+    "status": "completed",
+    "confirmed": true,
+    "exitcode": 0,
+    "sha256": "b17916a88afcf0d61e0843e60816c856550a8cc7d9e472aa83ad537bf951619d"
+  },
+  "report_sha256": "ecfed7392656f545b5d6b059381276656f085d183f11194f977d2f161f7c3b72",
+  "batch_bytes_before_receipt": 3205873,
+  "hard_isolation": "deferred, not passed",
+  "production_models": "not authorized or executed; paused",
+  "no_further_tests_or_corrections": true
+}

@@ -1,0 +1,39 @@
+{
+  "frozen_utc": "2026-10-11T06:04:42.355025+00:00",
+  "source_hashes": {
+    "project_journal.py": "41765a76ce1142a6d30fe7932612170d863f71dae0332f7e8681cef46275a9e1",
+    "resource_runtime.py": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+    "p52_probe_worker.py": "c039ac6fed051326bed6e8ffd39c04b11f5a6a8af02b545e3f9eadbafe5d77cb"
+  },
+  "source_paths": {
+    "project_journal.py": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/scripts/candidate/project_journal.py",
+    "resource_runtime.py": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/scripts/candidate/resource_runtime.py",
+    "p52_probe_worker.py": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/scripts/tests/p52_probe_worker.py"
+  },
+  "dependency_hashes": {
+    "tools/journal_runtime.py": "ab0be9a468726f0adc7be45977d64879c2816162e294af9dc4629576a39ecf58",
+    "tools/blender_workflow_guard.py": "4cca924657c855f3a20bde13bff94e76a4e58ab7ae04cc008535a9a95cd67101",
+    "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/binding_token.txt": "c3e33174b131c80cd3a835b894b941eb8bde1daf941d156a76f218f6c3c99fe1",
+    "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/root/user_authorization.json": "e193d1082a36902f12303031eab3ff2d12c4801306d500372d76794882c2e331",
+    "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_plan_v52/reports/TASK_CONTRACT.md": "ac056a425251628b044157fe0d38d750a71e3c3781cc477b04b1a86292680ba8",
+    "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_plan_v52/data/inputs_v2.json": "4291d6a976215a7c3ccdc3267805f08b0588045e265aa3b77773614a2aa18b4d"
+  },
+  "probe_registration_path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/author/probe_registration.json",
+  "probe_registration_sha256": "b547c686bc81438f64eaa7b2b59b9a1f732ac436293d92bd4771d137aac9aea8",
+  "author_result_sha256": "05b10a37a5c51eff204088ecf974e35b07dfc1ec016f4580cace80cb78e42e46",
+  "diff_sha256": "c01eb7b9a43ff9cf13052e441faf4e4f87cd0485c7f0482caec38a3a7b14b3c8",
+  "author_execution_seconds": 0.034357625,
+  "journal_operation": "cf645536359044b0a0578e9dd7f4dcf5",
+  "journal_exit": 0,
+  "owned_workloads_started": 0,
+  "owned_processes_remaining": 0,
+  "read_only_hold": true,
+  "candidate_corrections_used": 0,
+  "tool_maintenance_used": 0,
+  "installation": {
+    "project_journal.py": "tools/project_journal.py",
+    "resource_runtime.py": "tools/resource_runtime.py",
+    "canonical_action": "root gated migrate clean existing binding; no initialize/reset/old operation removal"
+  },
+  "prior_execution_seconds": 52.258801305
+}

@@ -1,0 +1,609 @@
+{
+  "passed": true,
+  "errors": [],
+  "checks": [
+    {
+      "name": "all frozen sources unchanged",
+      "passed": true
+    },
+    {
+      "name": "installed reviewed project_journal.py",
+      "passed": true
+    },
+    {
+      "name": "installed reviewed resource_runtime.py",
+      "passed": true
+    },
+    {
+      "name": "protected input contract",
+      "passed": true
+    },
+    {
+      "name": "protected input control",
+      "passed": true
+    },
+    {
+      "name": "protected input journal",
+      "passed": true
+    },
+    {
+      "name": "protected input journal_helper",
+      "passed": true
+    },
+    {
+      "name": "protected input guard",
+      "passed": true
+    },
+    {
+      "name": "protected input P51_contract",
+      "passed": true
+    },
+    {
+      "name": "protected input P51_signed",
+      "passed": true
+    },
+    {
+      "name": "protected input P51_P_receipt",
+      "passed": true
+    },
+    {
+      "name": "protected input P51_cost",
+      "passed": true
+    },
+    {
+      "name": "protected input P51_freeze",
+      "passed": true
+    },
+    {
+      "name": "protected input P51_backend",
+      "passed": true
+    },
+    {
+      "name": "protected input P51_journal",
+      "passed": true
+    },
+    {
+      "name": "protected input P51_registration",
+      "passed": true
+    },
+    {
+      "name": "protected input P50_signed",
+      "passed": true
+    },
+    {
+      "name": "protected input canonical_ledger",
+      "passed": true
+    },
+    {
+      "name": "old canonical byte preservation journal.lock",
+      "passed": true
+    },
+    {
+      "name": "old canonical byte preservation operations/e0e064126f74484d839e966315fde224.json",
+      "passed": true
+    },
+    {
+      "name": "old canonical byte preservation operations/0d0ccf6e261f4b26a225011d514b32ee.json",
+      "passed": true
+    },
+    {
+      "name": "old canonical byte preservation operations/761530052b1444c3874e14eabad005f5.json",
+      "passed": true
+    },
+    {
+      "name": "old canonical byte preservation operations/53c97693b14848788cd4d2ab428c4951.json",
+      "passed": true
+    },
+    {
+      "name": "old canonical byte preservation operations/c437ecaeddd14f5a87daba6d895160f7.json",
+      "passed": true
+    },
+    {
+      "name": "old canonical byte preservation operations/cba8823400364e17b09d69348bafacf8.json",
+      "passed": true
+    },
+    {
+      "name": "old canonical byte preservation operations/49cd509425ae4ccb83cae4a3fc902f6d.json",
+      "passed": true
+    },
+    {
+      "name": "old canonical byte preservation operations/34c35a5630e84756831f708ae57bc40b.json",
+      "passed": true
+    },
+    {
+      "name": "old canonical byte preservation operations/d377434812504c358cb579a074da2716.json",
+      "passed": true
+    },
+    {
+      "name": "old canonical byte preservation operations/9f25d20b00824410976c6304bd97e3f9.json",
+      "passed": true
+    },
+    {
+      "name": "old canonical byte preservation operations/3d42f09a7f8c43e981b6b2e9ce22b2da.json",
+      "passed": true
+    },
+    {
+      "name": "old canonical byte preservation operations/6aba2cd7d30444058a941948dda8ced8.json",
+      "passed": true
+    },
+    {
+      "name": "old canonical byte preservation operations/3bfecb52e8754c72b3357a9b54bea45b.json",
+      "passed": true
+    },
+    {
+      "name": "old canonical byte preservation operations/608ba588cd6548e38d5a29f0d200e2ef.json",
+      "passed": true
+    },
+    {
+      "name": "old canonical byte preservation operations/de368ccd44b54cf39073e202138e25a6.json",
+      "passed": true
+    },
+    {
+      "name": "old canonical byte preservation operations/32b90767a09949b493417aacd3c00f89.json",
+      "passed": true
+    },
+    {
+      "name": "old canonical byte preservation operations/49f13ab3e7c54b1b8f968dcfb6c059a1.json",
+      "passed": true
+    },
+    {
+      "name": "old canonical byte preservation operations/fe535581ee7847ca8ff6de1a3df75745.json",
+      "passed": true
+    },
+    {
+      "name": "old canonical byte preservation operations/ef25f7f693c3437f97b2a097684043b1.json",
+      "passed": true
+    },
+    {
+      "name": "old canonical byte preservation operations/07495cba7de84ffca97bc5a653720bc7.json",
+      "passed": true
+    },
+    {
+      "name": "old canonical byte preservation operations/3210dc85083348f79c30d5c9ea513a2b.json",
+      "passed": true
+    },
+    {
+      "name": "old canonical byte preservation operations/4f5a6c3206004f439b6a671540c2b30c.json",
+      "passed": true
+    },
+    {
+      "name": "old canonical byte preservation operations/d57ea03ec8a54b2abd8e8f6382589dff.json",
+      "passed": true
+    },
+    {
+      "name": "clean canonical source binding",
+      "passed": true
+    },
+    {
+      "name": "settled canonical",
+      "passed": true
+    },
+    {
+      "name": "production paused no temporary probes",
+      "passed": true
+    },
+    {
+      "name": "root final control restoration passed",
+      "passed": true
+    },
+    {
+      "name": "root command finished d2f3cce3b40f4175803ea98d44ce08ad",
+      "passed": true
+    },
+    {
+      "name": "root command finished c00dbf8481454aa1b41371533bfadd2c",
+      "passed": true
+    },
+    {
+      "name": "root command finished 937c5583bb3644d99746de5f0501dcff",
+      "passed": true
+    },
+    {
+      "name": "root command finished 3d6c33c9356947aa9e6a9390ef981aa4",
+      "passed": true
+    },
+    {
+      "name": "each log <= 1 MiB",
+      "passed": true
+    },
+    {
+      "name": "batch <= 8 MiB at audit",
+      "passed": true
+    },
+    {
+      "name": "owned workload groups and observer gone",
+      "passed": true
+    },
+    {
+      "name": "readonly Unknown archive 8e9ca42e024241d995d488fc6610fd8a operations",
+      "passed": true
+    },
+    {
+      "name": "readonly Unknown archive 8e9ca42e024241d995d488fc6610fd8a denials",
+      "passed": true
+    },
+    {
+      "name": "readonly Unknown archive 8e9ca42e024241d995d488fc6610fd8a stopping",
+      "passed": true
+    },
+    {
+      "name": "original canonical Unknown retained 8e9ca42e024241d995d488fc6610fd8a",
+      "passed": true
+    },
+    {
+      "name": "readonly Unknown archive 8179e6b15679427c909746dbaab95f7f operations",
+      "passed": true
+    },
+    {
+      "name": "readonly Unknown archive 8179e6b15679427c909746dbaab95f7f denials",
+      "passed": true
+    },
+    {
+      "name": "readonly Unknown archive 8179e6b15679427c909746dbaab95f7f stopping",
+      "passed": true
+    },
+    {
+      "name": "original canonical Unknown retained 8179e6b15679427c909746dbaab95f7f",
+      "passed": true
+    },
+    {
+      "name": "readonly Unknown archive 6281597e5c6f45cf96885e005fb6b99a operations",
+      "passed": true
+    },
+    {
+      "name": "readonly Unknown archive 6281597e5c6f45cf96885e005fb6b99a denials",
+      "passed": true
+    },
+    {
+      "name": "readonly Unknown archive 6281597e5c6f45cf96885e005fb6b99a stopping",
+      "passed": true
+    },
+    {
+      "name": "original canonical Unknown retained 6281597e5c6f45cf96885e005fb6b99a",
+      "passed": true
+    },
+    {
+      "name": "readonly Unknown archive 178974914c2e41548d8bf0cc3616508f operations",
+      "passed": true
+    },
+    {
+      "name": "readonly Unknown archive 178974914c2e41548d8bf0cc3616508f denials",
+      "passed": true
+    },
+    {
+      "name": "readonly Unknown archive 178974914c2e41548d8bf0cc3616508f stopping",
+      "passed": true
+    },
+    {
+      "name": "original canonical Unknown retained 178974914c2e41548d8bf0cc3616508f",
+      "passed": true
+    },
+    {
+      "name": "private original Unknown retained mismatch",
+      "passed": true
+    },
+    {
+      "name": "private original Unknown retained missing",
+      "passed": true
+    },
+    {
+      "name": "private original Unknown retained oserror",
+      "passed": true
+    },
+    {
+      "name": "completed review wrapper 70b7bdd7889f47a9b6303404df4fa28a",
+      "passed": true
+    },
+    {
+      "name": "completed review wrapper 20fa7a8334004c06a44c57277634b361",
+      "passed": true
+    },
+    {
+      "name": "completed review wrapper c403f67bbae64791ac8b13ae0348163f",
+      "passed": true
+    },
+    {
+      "name": "audit exclusion is current running command",
+      "passed": true
+    },
+    {
+      "name": "exact one active audit exclusion",
+      "passed": true
+    },
+    {
+      "name": "group cumulative caps",
+      "passed": true
+    },
+    {
+      "name": "review cumulative cap",
+      "passed": true
+    }
+  ],
+  "source_hashes": {
+    "project_journal.py": "41765a76ce1142a6d30fe7932612170d863f71dae0332f7e8681cef46275a9e1",
+    "resource_runtime.py": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+    "p52_probe_worker.py": "c039ac6fed051326bed6e8ffd39c04b11f5a6a8af02b545e3f9eadbafe5d77cb"
+  },
+  "protected_inputs": [
+    {
+      "name": "contract",
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_plan_v52/reports/TASK_CONTRACT.md",
+      "original_sha256": "ac056a425251628b044157fe0d38d750a71e3c3781cc477b04b1a86292680ba8",
+      "actual_sha256": "ac056a425251628b044157fe0d38d750a71e3c3781cc477b04b1a86292680ba8",
+      "authorized_change": false
+    },
+    {
+      "name": "control",
+      "path": "config/blender_workflow_control.json",
+      "original_sha256": "3c80320f284917265d011c501cd15a31f7782b81669c2a2cb1548ecb508c256b",
+      "actual_sha256": "3c80320f284917265d011c501cd15a31f7782b81669c2a2cb1548ecb508c256b",
+      "authorized_change": false
+    },
+    {
+      "name": "journal",
+      "path": "tools/project_journal.py",
+      "original_sha256": "3e316d29eaf09a9311ca2063d1fe92a72196d54ef0be47e2aeeb7f8933715565",
+      "actual_sha256": "41765a76ce1142a6d30fe7932612170d863f71dae0332f7e8681cef46275a9e1",
+      "authorized_change": true
+    },
+    {
+      "name": "journal_helper",
+      "path": "tools/journal_runtime.py",
+      "original_sha256": "ab0be9a468726f0adc7be45977d64879c2816162e294af9dc4629576a39ecf58",
+      "actual_sha256": "ab0be9a468726f0adc7be45977d64879c2816162e294af9dc4629576a39ecf58",
+      "authorized_change": false
+    },
+    {
+      "name": "guard",
+      "path": "tools/blender_workflow_guard.py",
+      "original_sha256": "4cca924657c855f3a20bde13bff94e76a4e58ab7ae04cc008535a9a95cd67101",
+      "actual_sha256": "4cca924657c855f3a20bde13bff94e76a4e58ab7ae04cc008535a9a95cd67101",
+      "authorized_change": false
+    },
+    {
+      "name": "P51_contract",
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_plan_v51/reports/TASK_CONTRACT.md",
+      "original_sha256": "30a69223038c1f37e0832e4eb76f8c0cf244d7f61e75262b1cda3fd91204e34d",
+      "actual_sha256": "30a69223038c1f37e0832e4eb76f8c0cf244d7f61e75262b1cda3fd91204e34d",
+      "authorized_change": false
+    },
+    {
+      "name": "P51_signed",
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/FINAL_REVIEW_RECEIPT.json",
+      "original_sha256": "f32ec7d2201810db6b007dd97a552f9ada5de33cb84b931230e6db70f0c338ad",
+      "actual_sha256": "f32ec7d2201810db6b007dd97a552f9ada5de33cb84b931230e6db70f0c338ad",
+      "authorized_change": false
+    },
+    {
+      "name": "P51_P_receipt",
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_plan_v51/data/final_handoff_receipt.json",
+      "original_sha256": "d72ef04482abb2bb9514560e557e978c485eaf077d0b633ade9a9ce711f30e63",
+      "actual_sha256": "d72ef04482abb2bb9514560e557e978c485eaf077d0b633ade9a9ce711f30e63",
+      "authorized_change": false
+    },
+    {
+      "name": "P51_cost",
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_plan_v51/data/state.json",
+      "original_sha256": "ae5975d1c240514c590d141bc65776a3c91b531f205c211befccf35d80d9d5db",
+      "actual_sha256": "ae5975d1c240514c590d141bc65776a3c91b531f205c211befccf35d80d9d5db",
+      "authorized_change": false
+    },
+    {
+      "name": "P51_freeze",
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/author/freeze_initial.json",
+      "original_sha256": "2bb9fa3ed39aee65cfbafeaf912941ffa2b2aaec8879e18a34b915e513ed6ddd",
+      "actual_sha256": "2bb9fa3ed39aee65cfbafeaf912941ffa2b2aaec8879e18a34b915e513ed6ddd",
+      "authorized_change": false
+    },
+    {
+      "name": "P51_backend",
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/candidate/resource_runtime.py",
+      "original_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+      "actual_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+      "authorized_change": false
+    },
+    {
+      "name": "P51_journal",
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/candidate/project_journal.py",
+      "original_sha256": "2026902e5f4cd03f24552b748316c85e81f0da6af12edab0a3cecb7b6771374e",
+      "actual_sha256": "2026902e5f4cd03f24552b748316c85e81f0da6af12edab0a3cecb7b6771374e",
+      "authorized_change": false
+    },
+    {
+      "name": "P51_registration",
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/root/registration_receipt.json",
+      "original_sha256": "37caa937896cead69a90f59a222f40dc8e58a319a4467026cac2b851a20abf1a",
+      "actual_sha256": "37caa937896cead69a90f59a222f40dc8e58a319a4467026cac2b851a20abf1a",
+      "authorized_change": false
+    },
+    {
+      "name": "P50_signed",
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_1502_resource_validation_v07/data/review/FINAL_REVIEW_RECEIPT.json",
+      "original_sha256": "4cb7734a0ceea490004f87b52fa7bdc25ff36ed86426c198ad158f1e0bd7ef53",
+      "actual_sha256": "4cb7734a0ceea490004f87b52fa7bdc25ff36ed86426c198ad158f1e0bd7ef53",
+      "authorized_change": false
+    },
+    {
+      "name": "canonical_ledger",
+      "path": "config/resource_runtime/ledger.json",
+      "original_sha256": "d7ed0b1b51e35c59a0b5d394c8b25a1b511e3584934a1acbcc21467d7b3d269c",
+      "actual_sha256": "a760e7a9d90f37e49649b4a5615b3188d3cee22b953a692f51c6439f367a3e96",
+      "authorized_change": true
+    }
+  ],
+  "old_canonical_manifest_count": 25,
+  "control_sha256": "3c80320f284917265d011c501cd15a31f7782b81669c2a2cb1548ecb508c256b",
+  "ledger_sha256": "a760e7a9d90f37e49649b4a5615b3188d3cee22b953a692f51c6439f367a3e96",
+  "root_operations": {
+    "d2f3cce3b40f4175803ea98d44ce08ad": {
+      "sha256": "d2743bb46c4522557d4cfbfcd142de3917ef95abda8ae755e96f0a401aa618e4",
+      "status": "completed",
+      "exitcode": 0
+    },
+    "c00dbf8481454aa1b41371533bfadd2c": {
+      "sha256": "5f316f512134df0d2188928ad755331c73cbbfc335b956be33a1a58684c21e55",
+      "status": "completed",
+      "exitcode": 0
+    },
+    "937c5583bb3644d99746de5f0501dcff": {
+      "sha256": "5aae995ebeeaa1402c8c420cb3daf41a41919132a5cd535afab370adc1545b9f",
+      "status": "completed",
+      "exitcode": 0
+    },
+    "3d6c33c9356947aa9e6a9390ef981aa4": {
+      "sha256": "0f47cad540b4aa9a159839661e9df1d9f07203468e4943d5f76fadcd8e27cb42",
+      "status": "completed",
+      "exitcode": 0
+    }
+  },
+  "archive_evidence": [
+    {
+      "id": "8e9ca42e024241d995d488fc6610fd8a",
+      "reason": "invalid canonical ledger",
+      "kind": "operations",
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/synthetic_unknown/stale/operations/8e9ca42e024241d995d488fc6610fd8a.json",
+      "sha256": "63327a9904af00c5fc957d33869ebc190a6e5da724f7286b8b608b7992dfdc9c"
+    },
+    {
+      "id": "8e9ca42e024241d995d488fc6610fd8a",
+      "reason": "invalid canonical ledger",
+      "kind": "denials",
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/synthetic_unknown/stale/denials/8e9ca42e024241d995d488fc6610fd8a.json",
+      "sha256": "fbed5a34b63f8fb95e629bfd3671c689005e77283220c3a103879923ce07c02d"
+    },
+    {
+      "id": "8e9ca42e024241d995d488fc6610fd8a",
+      "reason": "invalid canonical ledger",
+      "kind": "stopping",
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/synthetic_unknown/stale/stopping/8e9ca42e024241d995d488fc6610fd8a.json",
+      "sha256": "e8281bd4b77ae87d82df6c6a92084af40610fbcb4a546705d6a0f5946f1b1336"
+    },
+    {
+      "id": "8179e6b15679427c909746dbaab95f7f",
+      "reason": "registered evidence unavailable or changed",
+      "kind": "operations",
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/synthetic_unknown/input/operations/8179e6b15679427c909746dbaab95f7f.json",
+      "sha256": "129ebb9f1cffe5fe3e9e061b145b7cf1ce31d999149f33aa3e1d2d5f3cb9d912"
+    },
+    {
+      "id": "8179e6b15679427c909746dbaab95f7f",
+      "reason": "registered evidence unavailable or changed",
+      "kind": "denials",
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/synthetic_unknown/input/denials/8179e6b15679427c909746dbaab95f7f.json",
+      "sha256": "7ce7ff469b62607dd2f61694630b108370701067e07c731288898f7a158d59f8"
+    },
+    {
+      "id": "8179e6b15679427c909746dbaab95f7f",
+      "reason": "registered evidence unavailable or changed",
+      "kind": "stopping",
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/synthetic_unknown/input/stopping/8179e6b15679427c909746dbaab95f7f.json",
+      "sha256": "6c86be15756c0724364918d8a7043005a1b3a8f0413a21d960c77b198446b96d"
+    },
+    {
+      "id": "6281597e5c6f45cf96885e005fb6b99a",
+      "reason": "unreadable durable record: /Users/leozhang/Desktop/red horizon 3D/config/blender_workflow_control.json",
+      "kind": "operations",
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/synthetic_unknown/control/operations/6281597e5c6f45cf96885e005fb6b99a.json",
+      "sha256": "b71e57673d3c11f705c2064a3d30bc6331f44d91ddc4c8c914a9d962cfb073ee"
+    },
+    {
+      "id": "6281597e5c6f45cf96885e005fb6b99a",
+      "reason": "unreadable durable record: /Users/leozhang/Desktop/red horizon 3D/config/blender_workflow_control.json",
+      "kind": "denials",
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/synthetic_unknown/control/denials/6281597e5c6f45cf96885e005fb6b99a.json",
+      "sha256": "c34a602258ba7243f15e618ca9188130138ad15baf9000b7451ae2b133d08d46"
+    },
+    {
+      "id": "6281597e5c6f45cf96885e005fb6b99a",
+      "reason": "unreadable durable record: /Users/leozhang/Desktop/red horizon 3D/config/blender_workflow_control.json",
+      "kind": "stopping",
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/synthetic_unknown/control/stopping/6281597e5c6f45cf96885e005fb6b99a.json",
+      "sha256": "eebed7180cefc8d58470538351b08cc6668f218bb311d41b454b0f2ca9792c99"
+    },
+    {
+      "id": "178974914c2e41548d8bf0cc3616508f",
+      "reason": "journal metadata lock unavailable",
+      "kind": "operations",
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/synthetic_unknown/lock/operations/178974914c2e41548d8bf0cc3616508f.json",
+      "sha256": "49295427a48246ed0670381c6545a45f00913f3d8dd2239d2e3be0fefa32064a"
+    },
+    {
+      "id": "178974914c2e41548d8bf0cc3616508f",
+      "reason": "journal metadata lock unavailable",
+      "kind": "denials",
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/synthetic_unknown/lock/denials/178974914c2e41548d8bf0cc3616508f.json",
+      "sha256": "9f88d6e5be43ff4c641f562be789189feb86a33cca9a3a6c1cbca76930ccbc74"
+    },
+    {
+      "id": "178974914c2e41548d8bf0cc3616508f",
+      "reason": "journal metadata lock unavailable",
+      "kind": "stopping",
+      "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/synthetic_unknown/lock/stopping/178974914c2e41548d8bf0cc3616508f.json",
+      "sha256": "e3025573f420d6222690f10c1b47bae03dffe34053dae28fab6daa69dbb71a7d"
+    }
+  ],
+  "owned_groups": [
+    94111,
+    94567
+  ],
+  "observer_pid": 94564,
+  "remaining_processes": [],
+  "log_sizes": {
+    "logs/author/01_initial.log": 57,
+    "logs/review/group2_ordinary.log": 27,
+    "logs/review/03_actual_cli_smoke.log": 43,
+    "logs/review/group3_actual.log": 0,
+    "logs/review/baseline_ordinary.log": 25,
+    "logs/review/private_unchanged.log": 0,
+    "logs/review/02_sync_metadata.log": 72,
+    "logs/review/04_close_audit.log": 0,
+    "logs/review/01_private_final_gate.log": 79,
+    "logs/review/baseline_model.log": 56,
+    "logs/root/03_install.log": 1544,
+    "logs/root/04_rollback_exercise.log": 7573,
+    "logs/root/02_activate_frozen_inputs.log": 311,
+    "logs/root/01_activate.log": 384,
+    "logs/root/05_canonical_faults.log": 182,
+    "logs/root/06_restore_control.log": 1086
+  },
+  "batch_bytes_at_audit": 8129551,
+  "metrics": {
+    "observer_max_gap_s": 0.04509583400000006,
+    "observer_max_query_s": 0.025335332999999998,
+    "observer_peak_workload_count": 2,
+    "observer_peak_rss_kib": 18544
+  },
+  "review_wrappers": [
+    {
+      "id": "70b7bdd7889f47a9b6303404df4fa28a",
+      "sha256": "f836882ae1fcf3dc7947ad77c4c0c1f578a2af0e2757b57049420a8a12bdbac7"
+    },
+    {
+      "id": "20fa7a8334004c06a44c57277634b361",
+      "sha256": "e9f03d0b1b4e7faf36b65aad810cb3e82ce295b5c41cefe63f71cf5d16c2ec5b"
+    },
+    {
+      "id": "c403f67bbae64791ac8b13ae0348163f",
+      "sha256": "9f5e8f138d966dd9d5a17f6880d1456b7f95c7716eb3953050cd9d1a24541162"
+    }
+  ],
+  "current_audit_exclusion": [
+    {
+      "id": "ce67664a13b446949a33d286afac24cb",
+      "reason": "this active metadata close audit; terminal receipt checked after return",
+      "sha256_while_running": "99aa26805645bdda5883f45a900cc0a88b7ac0692e873876505f3d9aef15eabd"
+    }
+  ],
+  "group_seconds": [
+    1.1711796669999999,
+    0.142305375,
+    1.5082713339999998,
+    1.900541166
+  ],
+  "review_execution_seconds": 4.722297542,
+  "author_execution_seconds": 0.034357625,
+  "combined_new_seconds": 4.756655167,
+  "cumulative_seconds": 57.015456472,
+  "metadata_audit_seconds": 0.042667166,
+  "utc": "2026-10-11T06:11:06.465414+00:00"
+}

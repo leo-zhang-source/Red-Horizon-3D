@@ -45,3 +45,9 @@ python3 tools/project_journal.py record --kind lesson --title '经验标题' --d
 9 月 11 日截图中的中断属于历史进度。目前运行时捕获组件已注册，验证包装器、同步去重和错误／经验 MD 均已存在；本次 `sync` 返回 `added: []`。当前定时任务为每日 09:00，并非截图中的每小时；本次只同步说明，没有更改调度配置。任务仍只归档，开发阶段需在用户工作请求中推进。
 
 机库阶段 3–5 已有后续实现与回归记录，运行方式见 [机库进度](../HANGAR_INTRO_PROGRESS.md)；阶段 6 独立测试场见 [战斗计划](../STAGE6_COMBAT_PLAN.md)。这些历史结果不代表本次重新完成了实机体验验收。
+
+## 2026-10-09 journal update
+
+Commands now run outside the shared metadata lock. Completion reloads and merges the current state. Exclusive logs, Blender preflight, default timeout (300 seconds), and project-root command execution remain. Relative store/log paths still use the caller directory. Timeout or interruption sends TERM and, if needed, KILL to the command process group with bounded waits. Operation receipts live under store/operations. Unknown exit leaves a blocking marker: verify its receipt and actual remaining processes before recovery; do not remove it merely to retry. A completed leader also triggers a check for remaining group members.
+
+This is not a machine-wide resource scheduler or hard permissions boundary. Model work still requires P dispatch, existing resource budgets and control approval. See [delivery and independent evidence](../../outputs/knowledge/blender_workflow/2026-10-09_2305_workflow_runtime_v02/reports/DELIVERY.md).

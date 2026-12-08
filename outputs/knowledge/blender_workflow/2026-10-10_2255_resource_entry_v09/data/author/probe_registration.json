@@ -1,0 +1,180 @@
+{
+  "trial": {
+    "id": "P52_RESOURCE_ENTRY_TRIAL",
+    "active": true,
+    "hard_stop_at": "2026-10-11T06:20:11.910095+00:00",
+    "allowed_task_ids": [
+      "P52_probe_H",
+      "P52_probe_L1",
+      "P52_probe_L2"
+    ],
+    "authorization_evidence": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/root/user_authorization.json",
+      "sha256": "e193d1082a36902f12303031eab3ff2d12c4801306d500372d76794882c2e331"
+    },
+    "plan": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_plan_v52/reports/TASK_CONTRACT.md",
+      "sha256": "ac056a425251628b044157fe0d38d750a71e3c3781cc477b04b1a86292680ba8"
+    },
+    "scope": "P52 harmless technical probes only; old modeling tasks remain paused"
+  },
+  "tasks": {
+    "P52_probe_H": {
+      "operation": "runtime_probe",
+      "role": "technical",
+      "thread_id": "01a1242b-5d4d-7003-8516-06c839552852",
+      "writes_model": false,
+      "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+      "commands_sha256": [
+        "075dc1557968261ef24afc02ee017a09b8de4d8ddaba4fe5f6673793bf12396c"
+      ],
+      "inputs": [
+        {
+          "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/scripts/tests/p52_probe_worker.py",
+          "sha256": "c039ac6fed051326bed6e8ffd39c04b11f5a6a8af02b545e3f9eadbafe5d77cb"
+        },
+        {
+          "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/binding_token.txt",
+          "sha256": "c3e33174b131c80cd3a835b894b941eb8bde1daf941d156a76f218f6c3c99fe1"
+        }
+      ],
+      "task_evidence": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_plan_v52/reports/TASK_CONTRACT.md",
+        "sha256": "ac056a425251628b044157fe0d38d750a71e3c3781cc477b04b1a86292680ba8"
+      },
+      "authorization_evidence": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/root/user_authorization.json",
+        "sha256": "e193d1082a36902f12303031eab3ff2d12c4801306d500372d76794882c2e331"
+      },
+      "output_roots": [
+        "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/probe_markers/H"
+      ],
+      "log_roots": [
+        "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/review"
+      ],
+      "resource": {
+        "kind": "heavy",
+        "queue_seconds": 4,
+        "worker_seconds": 4,
+        "total_seconds": 10,
+        "rss_bytes": 536870912
+      }
+    },
+    "P52_probe_L1": {
+      "operation": "runtime_probe",
+      "role": "technical",
+      "thread_id": "01a1242b-5d4d-7003-8516-06c839552852",
+      "writes_model": false,
+      "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+      "commands_sha256": [
+        "c59bedab6cb73a5016117546a80477d82cd65c895c1f7b21028b94a61d408f5b"
+      ],
+      "inputs": [
+        {
+          "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/scripts/tests/p52_probe_worker.py",
+          "sha256": "c039ac6fed051326bed6e8ffd39c04b11f5a6a8af02b545e3f9eadbafe5d77cb"
+        },
+        {
+          "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/binding_token.txt",
+          "sha256": "c3e33174b131c80cd3a835b894b941eb8bde1daf941d156a76f218f6c3c99fe1"
+        }
+      ],
+      "task_evidence": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_plan_v52/reports/TASK_CONTRACT.md",
+        "sha256": "ac056a425251628b044157fe0d38d750a71e3c3781cc477b04b1a86292680ba8"
+      },
+      "authorization_evidence": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/root/user_authorization.json",
+        "sha256": "e193d1082a36902f12303031eab3ff2d12c4801306d500372d76794882c2e331"
+      },
+      "output_roots": [
+        "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/probe_markers/L1"
+      ],
+      "log_roots": [
+        "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/review"
+      ],
+      "resource": {
+        "kind": "light",
+        "queue_seconds": 4,
+        "worker_seconds": 4,
+        "total_seconds": 10,
+        "rss_bytes": 536870912
+      }
+    },
+    "P52_probe_L2": {
+      "operation": "runtime_probe",
+      "role": "technical",
+      "thread_id": "01a1242b-5d4d-7003-8516-06c839552852",
+      "writes_model": false,
+      "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+      "commands_sha256": [
+        "c4f36ef0c61793472078052f02b7d0bf8ac20133d9fcdd63c58d0b15dcd85a89"
+      ],
+      "inputs": [
+        {
+          "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/scripts/tests/p52_probe_worker.py",
+          "sha256": "c039ac6fed051326bed6e8ffd39c04b11f5a6a8af02b545e3f9eadbafe5d77cb"
+        },
+        {
+          "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/binding_token.txt",
+          "sha256": "c3e33174b131c80cd3a835b894b941eb8bde1daf941d156a76f218f6c3c99fe1"
+        }
+      ],
+      "task_evidence": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_plan_v52/reports/TASK_CONTRACT.md",
+        "sha256": "ac056a425251628b044157fe0d38d750a71e3c3781cc477b04b1a86292680ba8"
+      },
+      "authorization_evidence": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/root/user_authorization.json",
+        "sha256": "e193d1082a36902f12303031eab3ff2d12c4801306d500372d76794882c2e331"
+      },
+      "output_roots": [
+        "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/probe_markers/L2"
+      ],
+      "log_roots": [
+        "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/review"
+      ],
+      "resource": {
+        "kind": "light",
+        "queue_seconds": 4,
+        "worker_seconds": 4,
+        "total_seconds": 10,
+        "rss_bytes": 536870912
+      }
+    }
+  },
+  "commands": {
+    "P52_probe_H": [
+      "/Library/Developer/CommandLineTools/usr/bin/python3",
+      "-B",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/scripts/tests/p52_probe_worker.py",
+      "H",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/probe_markers/H"
+    ],
+    "P52_probe_L1": [
+      "/Library/Developer/CommandLineTools/usr/bin/python3",
+      "-B",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/scripts/tests/p52_probe_worker.py",
+      "L1",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/probe_markers/L1"
+    ],
+    "P52_probe_L2": [
+      "/Library/Developer/CommandLineTools/usr/bin/python3",
+      "-B",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/scripts/tests/p52_probe_worker.py",
+      "L2",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/probe_markers/L2"
+    ]
+  },
+  "source_hashes": {
+    "project_journal.py": "41765a76ce1142a6d30fe7932612170d863f71dae0332f7e8681cef46275a9e1",
+    "resource_runtime.py": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+    "p52_probe_worker.py": "c039ac6fed051326bed6e8ffd39c04b11f5a6a8af02b545e3f9eadbafe5d77cb"
+  },
+  "dependency_hashes": {
+    "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/binding_token.txt": "c3e33174b131c80cd3a835b894b941eb8bde1daf941d156a76f218f6c3c99fe1"
+  },
+  "gate": "config/resource_runtime/journal.lock",
+  "ledger": "config/resource_runtime/ledger.json",
+  "recorded_utc": "2026-10-11T06:04:42.352532+00:00"
+}

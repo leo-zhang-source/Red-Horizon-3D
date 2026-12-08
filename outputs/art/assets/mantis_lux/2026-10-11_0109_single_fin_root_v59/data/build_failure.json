@@ -1,0 +1,6 @@
+{
+  "error": "Mixed source authority within patch; no guessed bridge",
+  "traceback": "Traceback (most recent call last):\n  File \"/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/scripts/build_initial.py\", line 126, in <module>\n    try:main()\n        ~~~~^^\n  File \"/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/scripts/build_initial.py\", line 85, in main\n    assert max(abs(v) for v in delta)<.002,'Mixed source authority within patch; no guessed bridge'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Mixed source authority within patch; no guessed bridge\n",
+  "elapsed_seconds": 0.7850945840473287,
+  "model_pass": false
+}

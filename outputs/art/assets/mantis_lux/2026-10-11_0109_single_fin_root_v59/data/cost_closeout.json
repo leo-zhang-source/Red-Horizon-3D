@@ -1,0 +1,91 @@
+{
+  "operations": [
+    {
+      "operation": "178852149c664329951dc1b0c87d49f1",
+      "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/logs/05_saved_envelope_symmetric_planes.log",
+      "started_utc": "2026-10-11T08:25:24.751098+00:00",
+      "finished_utc": "2026-10-11T08:25:24.988634+00:00",
+      "supervision_seconds": 0.23753595352172852,
+      "status": "completed",
+      "worker_exitcode": 0,
+      "sha256": "fe7e2be92b14830ae619540ba251bc8243c41a0dc70880a6509d667eed35dc47"
+    },
+    {
+      "operation": "389a8e282f0e469fb0bb07087e6f714d",
+      "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/logs/06_saved_envelope_exact_local.log",
+      "started_utc": "2026-10-11T08:27:15.143719+00:00",
+      "finished_utc": "2026-10-11T08:27:18.543584+00:00",
+      "supervision_seconds": 3.39986515045166,
+      "status": "completed",
+      "worker_exitcode": 0,
+      "sha256": "66568fa097b554008433360b374807071cf8eecddab4361d480179dd55f211ea"
+    },
+    {
+      "operation": "439487cdec57471b86ea7c54befe1fff",
+      "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/logs/00_static_syntax.log",
+      "started_utc": "2026-10-11T08:16:06.096281+00:00",
+      "finished_utc": "2026-10-11T08:16:06.171583+00:00",
+      "supervision_seconds": 0.0753018856048584,
+      "status": "completed",
+      "worker_exitcode": 0,
+      "sha256": "a4563f188123572fb06157db53a13b38e58843b11b1ca792c1eb21fc14ade8fd"
+    },
+    {
+      "operation": "a35f56c1d7334184acfbfbf40ea9da3d",
+      "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/logs/01_build_initial.log",
+      "started_utc": "2026-10-11T08:16:21.483751+00:00",
+      "finished_utc": "2026-10-11T08:16:24.012922+00:00",
+      "supervision_seconds": 2.5291703340000002,
+      "status": "cancelled",
+      "worker_exitcode": 1,
+      "sha256": "8f65154104f4af7ce7e144396eb44de54d03791a1bb3145c5eeeb5a1aa0be85b"
+    },
+    {
+      "operation": "a817f81a78cf48329033e6495ee9c849",
+      "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/logs/07_shared_edge_feasibility.log",
+      "started_utc": "2026-10-11T08:30:11.131313+00:00",
+      "finished_utc": "2026-10-11T08:30:16.251902+00:00",
+      "supervision_seconds": 5.120589017868042,
+      "status": "completed",
+      "worker_exitcode": 0,
+      "sha256": "86fc25dda32eeec76103ae35d3252c7e57d22e6c2846273b7ecc74541443043f"
+    },
+    {
+      "operation": "cb542a2bff034473862f2aebe5c4465b",
+      "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/logs/02_saved_source_diagnostic.log",
+      "started_utc": "2026-10-11T08:19:34.670884+00:00",
+      "finished_utc": "2026-10-11T08:19:35.011047+00:00",
+      "supervision_seconds": 0.3401627540588379,
+      "status": "completed",
+      "worker_exitcode": 0,
+      "sha256": "dd732efb4c350bfb7576a15e93f8bbdcb9f637e9480c1be7343ee4deb2a7c50f"
+    },
+    {
+      "operation": "cd0004c8842e421dbaa850af9e733d56",
+      "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/logs/03_saved_envelope_preparation.log",
+      "started_utc": "2026-10-11T08:23:22.575213+00:00",
+      "finished_utc": "2026-10-11T08:23:23.022916+00:00",
+      "supervision_seconds": 0.44770312309265137,
+      "status": "completed",
+      "worker_exitcode": 0,
+      "sha256": "3f6d4acbe4dc5ca518b065eec9b97e30336e723cb33968a62809822b1fb4002f"
+    },
+    {
+      "operation": "f7073ac286b04a0f9cd5dee11d359cfa",
+      "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/logs/04_saved_envelope_detail.log",
+      "started_utc": "2026-10-11T08:24:06.779818+00:00",
+      "finished_utc": "2026-10-11T08:24:07.239530+00:00",
+      "supervision_seconds": 0.45971202850341797,
+      "status": "completed",
+      "worker_exitcode": 0,
+      "sha256": "ba06e04bdec51b864353714c46aee36f2d3ef2a7926822b9e8b7d6d41b3a7ded"
+    }
+  ],
+  "total_supervision_seconds": 12.610040247101196,
+  "includes": "initial Blender, syntax check, witness diagnostic, floating partitions v1/v2/v3, exact partition, shared-edge source feasibility",
+  "does_not_include": "reading/coding/coordination wall-clock, older work or this metadata closeout",
+  "correction_preparation_received_utc": "2026-10-11T08:23:28Z",
+  "P_confirmed_preparation_deadline_utc": "2026-10-11T08:31:28Z",
+  "new_implementation_stopped_no_later_than_utc": "2026-10-11T08:30:21Z",
+  "unknown_prior_history_not_zero": true
+}

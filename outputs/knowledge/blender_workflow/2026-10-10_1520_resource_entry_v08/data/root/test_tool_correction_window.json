@@ -1,0 +1,13 @@
+{
+  "kind": "single_bounded_test_tool_correction",
+  "started_utc": "2026-10-10T22:40:22.705537+00:00",
+  "deadline_utc": "2026-10-10T22:43:22.705537+00:00",
+  "seconds": 180,
+  "candidate_source_change_allowed": false,
+  "scope": "One independent observer process instead of in-process thread, preserve .10s gap and all original failures; rerun only group2 same frozen source, then continue remaining groups within original caps.",
+  "candidate_corrections_used": 0,
+  "test_tool_corrections_allocated": 1,
+  "prior_P51_execution_seconds": 3.097273958,
+  "prior_cumulative_seconds": 49.606165181,
+  "needs_concrete_review_fix_before_rerun": true
+}

@@ -1,0 +1,68 @@
+{
+  "role": "A",
+  "task": "design_select_single_fin",
+  "start": "2026-10-11T00:58:57-07:00",
+  "report_finished": "2026-10-11T08:02:16.989286+00:00",
+  "preparation_and_design_wall_seconds": 199.989286,
+  "limit_seconds": 300,
+  "production_seconds": 0,
+  "render_seconds": 0,
+  "historical_preparation_total": "unknown; inherited, not reset",
+  "target": "B14.fin.1.2",
+  "sources": [
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-11_0056_modeling_resume_v01/data/resume_authorization.json",
+      "sha256": "56079aab3c268a649c26c68e14d8978a442f7bdf6dc6411d1bb6d1edce1eaa80"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+      "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+      "sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+      "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+      "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2255_designer_modeler_roles_v06/reports/B_DESIGN_BRIEF.md",
+      "sha256": "cf531169c97076cffcb54d4adeaf71b0022e6feec3fce871e731358e83461c86"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/ISSUE_LEDGER.md",
+      "sha256": "727bb4ca445023e3d70185039c909b9dec52e3ae7a3089895b11155434bfe968"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/reports/LOCAL_SURFACE_RESTORE_SHIELD_SAMPLE.md",
+      "sha256": "eeedb04154666839e403a0960c4e2a2c236d1bec2d86c1dc2b05ac7014621771"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2351_surface_propulsion_v17/reports/METHOD_REVIEW.md",
+      "sha256": "615c167dcfad595e803ae449b7e16885105f2b72e3b54c84238f93ea49c2dbd0"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2351_surface_propulsion_v17/renders/preview/fin.png",
+      "sha256": "ca3aa59db3f456bfc1075abac9247cfd7dc7f04644e7bbb2991556fe6b241555"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2351_surface_propulsion_v17/data/interfaces_diagnostic.json",
+      "sha256": "bdc83913a48b3692e699d32422a94879aea7c9874a2fa47d81b6edecc39a4522"
+    }
+  ],
+  "report_sha256": "980d3a63815fe6e887c3cb29af501952a0e2af2aae42da829566a67452c48c1b",
+  "status": "design_scope_selected_pending_P_same_version_contract",
+  "limits": "No model reopened, no geometry validated, no control modified, no execution budget released.",
+  "handoff_complete_at": "2026-10-11T08:03:07.022076+00:00",
+  "total_including_handoff_seconds": 250.022076,
+  "handoff_and_archival_wall_seconds": 50.032790000000006,
+  "recipients_confirmed": [
+    "01a1246e-e8ba-7d52-a620-b696e15ade16",
+    "01a129f5-8a82-7102-8182-7ead658efb22"
+  ]
+}

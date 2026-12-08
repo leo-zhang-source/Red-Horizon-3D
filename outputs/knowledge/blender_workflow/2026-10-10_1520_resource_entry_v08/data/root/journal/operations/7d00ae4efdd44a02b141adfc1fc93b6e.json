@@ -1,0 +1,17 @@
+{
+  "id": "7d00ae4efdd44a02b141adfc1fc93b6e",
+  "command": [
+    "python3",
+    "-B",
+    "tools/rebuild_project_index.py"
+  ],
+  "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/root/07_index.log",
+  "status": "completed",
+  "admission_closed": true,
+  "started": 1791672580.025753,
+  "pid": 75083,
+  "pgid": 75083,
+  "exitcode": 0,
+  "confirmed": true,
+  "finished": 1791672581.5472598
+}

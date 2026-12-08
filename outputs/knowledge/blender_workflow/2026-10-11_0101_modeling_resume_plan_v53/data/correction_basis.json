@@ -1,0 +1,26 @@
+{
+  "at": "2026-10-11T08:22:40.970581+00:00",
+  "supplement": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-11_0101_modeling_resume_plan_v53/reports/CORRECTION1_PLAN.md",
+    "sha256": "a2039f9e483cc6c0a9c98a4d0a905753c7561eee74d953da9adca50181f40839"
+  },
+  "witness": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/data/source_witness_v1.json",
+    "sha256": "990511f5a1cc730d8b9582fb3f888c10a2b2427fc44b9257cb38c3fa160eae25"
+  },
+  "correction_execution_released": false,
+  "deadline_unchanged": "2026-10-11T08:45:37.912438+00:00",
+  "initial_used": 1,
+  "correction_remaining": 1,
+  "preparation_adjustment": "new specific correction preparation <=8min; prior costs retained; original 8min subcap not claimed met",
+  "A_design_review": {
+    "decision": "pass",
+    "source_thread": "01a1246f-18bb-7212-aac0-2007b43c38cb",
+    "contract_sha256": "a2039f9e483cc6c0a9c98a4d0a905753c7561eee74d953da9adca50181f40839"
+  },
+  "C_witness_evidence": "outputs/knowledge/blender_workflow/2026-10-11_0121_c_witness_crosscheck_v01/data/witness_crosscheck.json",
+  "B_reported_actual_preparation_received_at": "2026-10-11T08:23:28Z",
+  "B_preparation_deadline": "2026-10-11T08:31:28Z",
+  "B_timing_source": "B1 direct message; P issue time not substituted for B receipt",
+  "latest_verified_preparation": "exact 503-cell area/identical-coordinate height checks pass on saved data; full edge noding, closure and float storage remain"
+}

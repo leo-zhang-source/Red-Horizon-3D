@@ -1,0 +1,415 @@
+{
+  "pid": 73784,
+  "samples": [
+    {
+      "time": 0.013307541,
+      "query_s": 0.020429459000000004,
+      "gap_s": null,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.055806083,
+      "query_s": 0.020771459,
+      "gap_s": 0.042498542,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "4f5a6c3206004f439b6a671540c2b30c",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "4f5a6c3206004f439b6a671540c2b30c": {
+            "id": "4f5a6c3206004f439b6a671540c2b30c",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 73786,
+            "queued": 0.025453791,
+            "started": 0.053424583,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.100447666,
+      "query_s": 0.02508249999999998,
+      "gap_s": 0.044641583000000006,
+      "work": [
+        {
+          "pid": 73786,
+          "ppid": 73783,
+          "pgid": 73786,
+          "stat": "Ss",
+          "rss_kib": 10656
+        },
+        {
+          "pid": 73790,
+          "ppid": 73786,
+          "pgid": 73786,
+          "stat": "S",
+          "rss_kib": 7904
+        }
+      ],
+      "rss_kib": 18560,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "4f5a6c3206004f439b6a671540c2b30c",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "4f5a6c3206004f439b6a671540c2b30c": {
+            "id": "4f5a6c3206004f439b6a671540c2b30c",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 73786,
+            "queued": 0.025453791,
+            "started": 0.053424583,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          },
+          "34c35a5630e84756831f708ae57bc40b": {
+            "id": "34c35a5630e84756831f708ae57bc40b",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": null,
+            "status": "queued",
+            "pid": null,
+            "queued": 0.027818166,
+            "started": null,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.140536833,
+      "query_s": 0.020640832999999997,
+      "gap_s": 0.040089166999999995,
+      "work": [
+        {
+          "pid": 73786,
+          "ppid": 73783,
+          "pgid": 73786,
+          "stat": "Ss",
+          "rss_kib": 10656
+        },
+        {
+          "pid": 73790,
+          "ppid": 73786,
+          "pgid": 73786,
+          "stat": "S",
+          "rss_kib": 7904
+        }
+      ],
+      "rss_kib": 18560,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "4f5a6c3206004f439b6a671540c2b30c",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "4f5a6c3206004f439b6a671540c2b30c": {
+            "id": "4f5a6c3206004f439b6a671540c2b30c",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 73786,
+            "queued": 0.025453791,
+            "started": 0.053424583,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          },
+          "34c35a5630e84756831f708ae57bc40b": {
+            "id": "34c35a5630e84756831f708ae57bc40b",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": null,
+            "status": "queued",
+            "pid": null,
+            "queued": 0.027818166,
+            "started": null,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.185211958,
+      "query_s": 0.020076333000000002,
+      "gap_s": 0.04467512500000001,
+      "work": [
+        {
+          "pid": 73786,
+          "ppid": 73783,
+          "pgid": 73786,
+          "stat": "Ss",
+          "rss_kib": 10656
+        },
+        {
+          "pid": 73790,
+          "ppid": 73786,
+          "pgid": 73786,
+          "stat": "S",
+          "rss_kib": 7904
+        }
+      ],
+      "rss_kib": 18560,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "4f5a6c3206004f439b6a671540c2b30c",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "4f5a6c3206004f439b6a671540c2b30c": {
+            "id": "4f5a6c3206004f439b6a671540c2b30c",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 73786,
+            "queued": 0.025453791,
+            "started": 0.053424583,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          },
+          "34c35a5630e84756831f708ae57bc40b": {
+            "id": "34c35a5630e84756831f708ae57bc40b",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": null,
+            "status": "queued",
+            "pid": null,
+            "queued": 0.027818166,
+            "started": null,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.225643416,
+      "query_s": 0.017956250000000007,
+      "gap_s": 0.040431458,
+      "work": [
+        {
+          "pid": 73786,
+          "ppid": 73783,
+          "pgid": 73786,
+          "stat": "Ss",
+          "rss_kib": 10656
+        },
+        {
+          "pid": 73790,
+          "ppid": 73786,
+          "pgid": 73786,
+          "stat": "S",
+          "rss_kib": 7904
+        }
+      ],
+      "rss_kib": 18560,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "4f5a6c3206004f439b6a671540c2b30c",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "4f5a6c3206004f439b6a671540c2b30c": {
+            "id": "4f5a6c3206004f439b6a671540c2b30c",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 73786,
+            "queued": 0.025453791,
+            "started": 0.053424583,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.270702583,
+      "query_s": 0.017162624999999987,
+      "gap_s": 0.04505916699999998,
+      "work": [
+        {
+          "pid": 73786,
+          "ppid": 73783,
+          "pgid": 73786,
+          "stat": "Z",
+          "rss_kib": 0
+        }
+      ],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "4f5a6c3206004f439b6a671540c2b30c",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "4f5a6c3206004f439b6a671540c2b30c": {
+            "id": "4f5a6c3206004f439b6a671540c2b30c",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 73786,
+            "queued": 0.025453791,
+            "started": 0.053424583,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.315749208,
+      "query_s": 0.016872249999999978,
+      "gap_s": 0.04504662500000001,
+      "work": [
+        {
+          "pid": 73786,
+          "ppid": 73783,
+          "pgid": 73786,
+          "stat": "Z",
+          "rss_kib": 0
+        }
+      ],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "4f5a6c3206004f439b6a671540c2b30c",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "4f5a6c3206004f439b6a671540c2b30c": {
+            "id": "4f5a6c3206004f439b6a671540c2b30c",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 73786,
+            "queued": 0.025453791,
+            "started": 0.053424583,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.360790791,
+      "query_s": 0.01696562500000004,
+      "gap_s": 0.045041582999999996,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.405552416,
+      "query_s": 0.01810025000000004,
+      "gap_s": 0.04476162500000003,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.446531,
+      "query_s": 0.01779291700000002,
+      "gap_s": 0.040978583999999985,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.490737666,
+      "query_s": 0.01946683399999999,
+      "gap_s": 0.044206666000000006,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    }
+  ],
+  "error": null,
+  "elapsed_s": 0.520761584,
+  "clock": "observer process monotonic; never subtracted from coordinator or workload clocks"
+}

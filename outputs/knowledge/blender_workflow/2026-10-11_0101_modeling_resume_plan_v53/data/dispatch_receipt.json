@@ -1,0 +1,33 @@
+{
+  "registered_at": "2026-10-11T08:15:37.912438+00:00",
+  "hard_stop_at": "2026-10-11T08:45:37.912438+00:00",
+  "task_id": "P53_B1_FIN_INITIAL",
+  "control_sha256": "61105237f371879975342fc91f4cf467d02a1e97f72595b432d3f35134dd054d",
+  "request": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/data/registration_initial.json",
+    "sha256": "0c4bfa19ca1d630d1530ef6ceb0c37a9f6195bb9674c1f422fdf48214f21284a"
+  },
+  "contract": {
+    "path": "outputs/knowledge/blender_workflow/2026-10-11_0101_modeling_resume_plan_v53/reports/MODEL_TASK.md",
+    "sha256": "057370d2331638c73cdffb9bd4cdd7bbca7cef38d37e2e4db406aa7360b61d97"
+  },
+  "guard_passed": true,
+  "resource_authorization_passed": true,
+  "old_task_count_preserved": 102,
+  "old_tasks_allowed": false,
+  "Blender_started": false,
+  "dispatch_pending": false,
+  "argv": [
+    "/Applications/Blender.app/Contents/MacOS/Blender",
+    "--background",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/scripts/build_initial.py"
+  ],
+  "log": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/logs/01_build_initial.log",
+  "journal_store": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/data/private_journal",
+  "dispatch_message_sent": true,
+  "dispatch_recorded_at": "2026-10-11T08:16:12.376363+00:00"
+}

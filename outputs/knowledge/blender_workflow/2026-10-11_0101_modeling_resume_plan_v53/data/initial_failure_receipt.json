@@ -1,0 +1,17 @@
+{
+  "at": "2026-10-11T08:17:58.382025+00:00",
+  "operation": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/data/private_journal/operations/a35f56c1d7334184acfbfbf40ea9da3d.json",
+    "sha256": "8f65154104f4af7ce7e144396eb44de54d03791a1bb3145c5eeeb5a1aa0be85b"
+  },
+  "actual_Blender_started": true,
+  "pid": 3797,
+  "started_at": "2026-10-11T08:16:21.483751Z",
+  "model_candidate_saved": false,
+  "initial_used": 1,
+  "correction_remaining": 1,
+  "correction_released": false,
+  "canonical_empty": true,
+  "failure": "Mixed source authority within patch; failure before object replacement/save",
+  "no_repeated_initial_task": true
+}

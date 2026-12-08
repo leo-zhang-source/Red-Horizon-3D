@@ -1,0 +1,33 @@
+{
+  "registered_at": "2026-10-10T22:49:39.910402+00:00",
+  "batches": [
+    {
+      "batch": "2026-10-10_1520_resource_entry_v08",
+      "status": "closed_failed_incomplete_rolled_back",
+      "primary_output_sha256": {
+        "reports/DELIVERY.md": "533917053d916866de23a1b1b13dc85589efa659695c2cf97539f28b2765718d",
+        "reports/IMPLEMENTATION.md": "7668de6454ea4aec38bddfccf4cb85da585e56dc87c80b25a5a5dae8412a8f7b",
+        "reports/REVIEW.md": "ecfed7392656f545b5d6b059381276656f085d183f11194f977d2f161f7c3b72",
+        "data/review/FINAL_REVIEW_RECEIPT.json": "f32ec7d2201810db6b007dd97a552f9ada5de33cb84b931230e6db70f0c338ad",
+        "data/closeout_receipt.json": "8838135b599f1f678d7417717e1b0f55ac9a46a96db684807e4c30779a2bf12f",
+        "data/state.json": "2aae88e4b75ca4e092b00c5eb8da8b127729fd8e7134c99a1d22c722411d433e"
+      }
+    },
+    {
+      "batch": "2026-10-10_1520_resource_entry_plan_v51",
+      "status": "failed_incomplete_rolled_back",
+      "primary_output_sha256": {
+        "reports/TASK_CONTRACT.md": "30a69223038c1f37e0832e4eb76f8c0cf244d7f61e75262b1cda3fd91204e34d",
+        "data/inputs.json": "ae4eb7ff7d6a7e8163996f60bfae63cf96ed34be295cc5bfad58a983f2c885a1",
+        "data/state.json": "ae5975d1c240514c590d141bc65776a3c91b531f205c211befccf35d80d9d5db",
+        "data/final_handoff_receipt.json": "d72ef04482abb2bb9514560e557e978c485eaf077d0b633ade9a9ce711f30e63",
+        "data/activation_receipt.json": "a4b52a22b161ef3dc2afc8ef5caf73147e0b92fbe3f92c201c98a0d9d38e9cc6"
+      }
+    }
+  ],
+  "decision": "FAIL_INCOMPLETE_STATIC_INPUT_PERSISTENCE",
+  "P_handoff_sha256": "d72ef04482abb2bb9514560e557e978c485eaf077d0b633ade9a9ce711f30e63",
+  "installed": false,
+  "production_paused": true,
+  "model_operations": 0
+}

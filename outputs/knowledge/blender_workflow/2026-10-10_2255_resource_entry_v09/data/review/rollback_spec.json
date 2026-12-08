@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "checker": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/check_transition.py",
+  "checks": [
+    {
+      "id": "baseline_managed",
+      "argv": [
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+        "--store",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/rollback_journal",
+        "run",
+        "--log",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/review/baseline_managed.log",
+        "--timeout",
+        "1",
+        "--managed-task",
+        "P52_probe_H",
+        "--",
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-c",
+        "print(\"P52_managed_must_not_run\")"
+      ],
+      "expected_exit": 2,
+      "log_path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/review/baseline_managed.log",
+      "log_contains": null
+    },
+    {
+      "id": "baseline_model",
+      "argv": [
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+        "--store",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/rollback_journal",
+        "run",
+        "--log",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/review/baseline_model.log",
+        "--timeout",
+        "1",
+        "--blender-task",
+        "P52_probe_H",
+        "--",
+        "blender",
+        "--version"
+      ],
+      "expected_exit": 3,
+      "log_path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/review/baseline_model.log",
+      "log_contains": "WORKFLOW_BLOCKED"
+    },
+    {
+      "id": "baseline_ordinary",
+      "argv": [
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+        "--store",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/rollback_journal",
+        "run",
+        "--log",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/review/baseline_ordinary.log",
+        "--timeout",
+        "1",
+        "--",
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-c",
+        "print(\"P52_rollback_ordinary_ok\")"
+      ],
+      "expected_exit": 0,
+      "log_path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/review/baseline_ordinary.log",
+      "log_contains": "P52_rollback_ordinary_ok"
+    }
+  ],
+  "baseline_control_sha256": "3c80320f284917265d011c501cd15a31f7782b81669c2a2cb1548ecb508c256b",
+  "candidate_freeze": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/author/freeze_initial.json",
+  "protect_snapshot": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/root/activation.json",
+  "root_only_tools_writer": true,
+  "group_cap_s": 6,
+  "missing_log_allowed_for_parser_rejection": [
+    "baseline_managed"
+  ],
+  "checker_interface": "--phase baseline|candidate --control-sha SHA --freeze PATH --out PATH",
+  "expected_nodes": [
+    "baseline_restored",
+    "baseline_checks",
+    "candidate_restored",
+    "probe_control_reinstated"
+  ],
+  "unknown_ledger_must_not_be_reset": true,
+  "canonical_migration": "root gate: empty confirmed ledger only; preserve prior operations; source binding migration receipt; never initialize/reset"
+}

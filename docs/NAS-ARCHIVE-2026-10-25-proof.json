@@ -1,0 +1,236 @@
+{
+  "preservation": {
+    "tracked_output_files_sha256_unchanged": 4658,
+    "current_links_local_and_valid": [
+      {
+        "name": "animation_guide",
+        "target": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/animation_workflows/2026-09-09_1532_animation_workflow_lessons_v01/reports/animation_workflow_lessons.md"
+      },
+      {
+        "name": "progress_dashboard",
+        "target": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1256_dashboard_readability_v02"
+      },
+      {
+        "name": "godot_project",
+        "target": "/Users/leozhang/Desktop/red horizon 3D/godot_project"
+      },
+      {
+        "name": "robot_integration",
+        "target": "/Users/leozhang/Desktop/red horizon 3D/outputs/game/levels/red_horizon_hangar/robot_arm/2026-09-09_1648_robot_autoplay_sparks_v02"
+      },
+      {
+        "name": "hangar_exterior",
+        "target": "/Users/leozhang/Desktop/red horizon 3D/outputs/game/levels/red_horizon_hangar/exterior/2026-09-13_1341_exterior_v01"
+      },
+      {
+        "name": "world",
+        "target": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/worlds/red_horizon_hangar/2026-09-09_1539_texture_tiling_fix_v11"
+      },
+      {
+        "name": "frontal_combat",
+        "target": "/Users/leozhang/Desktop/red horizon 3D/outputs/game/systems/frontal_combat/2026-09-15_1546_arc_dogfight_v03"
+      },
+      {
+        "name": "mars_terrain",
+        "target": "/Users/leozhang/Desktop/red horizon 3D/outputs/game/systems/mars_terrain/2026-09-13_1804_zion_restyle_v02"
+      },
+      {
+        "name": "classic_shmup",
+        "target": "/Users/leozhang/Desktop/red horizon 3D/outputs/game/systems/classic_shmup/2026-10-07_2215_arc_handling_v06"
+      },
+      {
+        "name": "hangar_intro",
+        "target": "/Users/leozhang/Desktop/red horizon 3D/outputs/game/levels/red_horizon_hangar/intro/2026-09-13_1459_distance_limit_off_v12"
+      },
+      {
+        "name": "robot_arm",
+        "target": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/robot_arm/2026-09-08_1735_robot_arm_animation_v09"
+      }
+    ],
+    "godot_project_exists": true
+  },
+  "archive_receipt": {
+    "item": "red-outputs",
+    "status": "complete",
+    "archived_batches": [
+      "outputs/art/assets/mantis_lux/2026-10-05_1758_mantis_blockout_v01",
+      "outputs/art/assets/mantis_lux/2026-10-05_1829_front_layout_v02",
+      "outputs/art/assets/mantis_lux/2026-10-05_2004_alien_decks_v03",
+      "outputs/art/assets/mantis_lux/2026-10-06_1734_exterior_detail_v04",
+      "outputs/art/assets/mantis_lux/2026-10-06_2009_bow_propulsion_v05",
+      "outputs/art/assets/mantis_lux/2026-10-06_2127_motion_design_v07",
+      "outputs/art/assets/mantis_lux/2026-10-07_2217_c_review_prep_v12",
+      "outputs/art/assets/mantis_lux/2026-10-08_0049_c_core_a1_review_v01",
+      "outputs/art/assets/mantis_lux/2026-10-08_0119_c_core_a3_review_v02",
+      "outputs/art/assets/mantis_lux/2026-10-08_0134_c_surface_a4_review_v02",
+      "outputs/art/assets/robot_arm/2026-09-08_1713_robot_arm_animation_plan_v09",
+      "outputs/art/worlds/red_horizon_hangar/2026-09-06_2009_base_build_v01",
+      "outputs/art/worlds/red_horizon_hangar/2026-09-07_0219_aircraft_refinement_v02",
+      "outputs/art/worlds/red_horizon_hangar/2026-09-07_1217_door_stair_refinement_v03",
+      "outputs/art/worlds/red_horizon_hangar/2026-09-07_1342_local_connections_v04",
+      "outputs/art/worlds/red_horizon_hangar/2026-09-07_1826_exhaust_cannon_detail_v05",
+      "outputs/art/worlds/red_horizon_hangar/2026-09-07_2223_airframe_shape_v06",
+      "outputs/art/worlds/red_horizon_hangar/2026-09-08_0759_material_surface_refinement_v07",
+      "outputs/art/worlds/red_horizon_hangar/2026-09-08_1612_mechanical_articulation_v08",
+      "outputs/art/worlds/red_horizon_hangar/2026-09-08_2308_hangar_detail_aging_v10",
+      "outputs/game/levels/red_horizon_hangar/exterior/2026-09-13_0020_exterior_plan_v01",
+      "outputs/game/levels/red_horizon_hangar/intro/2026-09-09_2139_hangar_intro_stage1_v01",
+      "outputs/game/levels/red_horizon_hangar/intro/2026-09-10_1553_hangar_intro_stage2_v02",
+      "outputs/game/levels/red_horizon_hangar/intro/2026-09-10_1655_hangar_latest_main_v03",
+      "outputs/game/levels/red_horizon_hangar/intro/2026-09-10_2138_project_separation_v04",
+      "outputs/game/levels/red_horizon_hangar/intro/2026-09-10_2149_regression_audit_v05",
+      "outputs/game/levels/red_horizon_hangar/intro/2026-09-10_2306_restore_boarding_view_v06",
+      "outputs/game/levels/red_horizon_hangar/intro/2026-09-11_1644_preflight_stage3_v07",
+      "outputs/game/levels/red_horizon_hangar/intro/2026-09-12_1355_preflight_repair_v08",
+      "outputs/game/levels/red_horizon_hangar/intro/2026-09-12_1409_boarding_cinematic_v09",
+      "outputs/game/levels/red_horizon_hangar/intro/2026-09-12_2330_launch_assist_v10",
+      "outputs/game/levels/red_horizon_hangar/intro/2026-09-12_2356_free_flight_v11",
+      "outputs/game/levels/red_horizon_hangar/lighting/2026-09-08_1732_godot_lighting_v01",
+      "outputs/game/levels/red_horizon_hangar/robot_arm/2026-09-09_1541_robot_godot_integration_v01",
+      "outputs/game/levels/red_horizon_hangar/robot_arm/2026-09-09_1642_robot_mac_controls_v01",
+      "outputs/game/systems/classic_shmup/2026-10-04_1500_classic_shmup_plan_v01",
+      "outputs/game/systems/classic_shmup/2026-10-04_1513_classic_shmup_v02",
+      "outputs/game/systems/classic_shmup/2026-10-04_1605_angled_depth_v03",
+      "outputs/game/systems/classic_shmup/2026-10-04_1628_legacy_parity_v04",
+      "outputs/game/systems/classic_shmup/2026-10-06_2315_frontal_bridge_v05",
+      "outputs/game/systems/frontal_combat/2026-09-13_2251_frontal_combat_v01",
+      "outputs/game/systems/frontal_combat/2026-09-14_2115_m5_validation_v02",
+      "outputs/game/systems/mars_terrain/2026-09-12_1426_infinite_terrain_plan_v01",
+      "outputs/game/systems/mars_terrain/2026-09-12_1824_infinite_terrain_v01",
+      "outputs/game/systems/mars_terrain/2026-09-13_1637_zion_restyle_plan_v01",
+      "outputs/knowledge/blender_workflow/2026-10-05_1735_blender_workflow_v01",
+      "outputs/knowledge/blender_workflow/2026-10-05_1739_blender_skill_v02",
+      "outputs/knowledge/blender_workflow/2026-10-06_2054_multi_chat_workflow_v03",
+      "outputs/knowledge/blender_workflow/2026-10-06_2207_workflow_guard_v04",
+      "outputs/knowledge/blender_workflow/2026-10-06_2257_proposal_boundary_v05",
+      "outputs/knowledge/blender_workflow/2026-10-07_2348_c_plan_coverage_v01",
+      "outputs/knowledge/blender_workflow/2026-10-08_0159_main_gun_height_note_v01",
+      "outputs/knowledge/blender_workflow/2026-10-08_1727_c_actionable_review_format_v17",
+      "outputs/knowledge/blender_workflow/2026-10-08_1934_main_motion_correction3_scope_v22",
+      "outputs/knowledge/blender_workflow/2026-10-08_2214_c_b51_support_proposal_review_v01",
+      "outputs/knowledge/blender_workflow/2026-10-08_2221_c_b48_r2_resource_stop_review_v01",
+      "outputs/knowledge/blender_workflow/2026-10-08_2244_c_b52_integrated_support_static_review_v01",
+      "outputs/knowledge/blender_workflow/2026-10-08_2251_c_b53_evidence_protocol_review_v01",
+      "outputs/knowledge/blender_workflow/2026-10-08_2326_c_b55_definition_review_v01",
+      "outputs/knowledge/blender_workflow/2026-10-09_0023_d_role_guardrails_v01",
+      "outputs/knowledge/blender_workflow/2026-10-09_0031_professional_workflow_review_v01",
+      "outputs/knowledge/blender_workflow/2026-10-09_0044_professional_workflow_revision_v01",
+      "outputs/knowledge/blender_workflow/2026-10-09_0053_bounded_workflow_trial_v01",
+      "outputs/knowledge/blender_workflow/2026-10-09_0116_carrier06_early_visual_v29",
+      "outputs/knowledge/blender_workflow/2026-10-09_1933_fresh_review_chat_plan_v01",
+      "outputs/knowledge/blender_workflow/2026-10-09_1943_ai_automation_research_v01",
+      "outputs/knowledge/blender_workflow/2026-10-09_2009_conversational_workflow_explainer_v02",
+      "outputs/knowledge/blender_workflow/2026-10-09_2017_workflow_proposal_correction_v01",
+      "outputs/knowledge/blender_workflow/2026-10-09_2027_workflow_source_audit_v01",
+      "outputs/knowledge/blender_workflow/2026-10-09_2038_review_isolation_rotation_v01",
+      "outputs/knowledge/blender_workflow/2026-10-09_2114_workflow_critical_audit_v01",
+      "outputs/knowledge/blender_workflow/2026-10-09_2141_workflow_revision_v04",
+      "outputs/knowledge/blender_workflow/2026-10-09_2158_workflow_runtime_v01",
+      "outputs/knowledge/blender_workflow/2026-10-09_2200_s1_runtime_contract_v39",
+      "outputs/knowledge/blender_workflow/2026-10-09_2305_runtime_continuation_plan_v40",
+      "outputs/knowledge/blender_workflow/2026-10-09_2305_workflow_runtime_v02",
+      "outputs/knowledge/blender_workflow/2026-10-09_2308_live_progress_dashboard_v01",
+      "outputs/knowledge/blender_workflow/2026-10-09_2310_p41_fresh_roles_handoff_v41",
+      "outputs/knowledge/blender_workflow/2026-10-09_2311_a_design_handoff_v01",
+      "outputs/knowledge/blender_workflow/2026-10-09_2313_d_boundary_diagnostic_v01",
+      "outputs/knowledge/blender_workflow/2026-10-09_2314_b2_weapons_handoff_v01",
+      "outputs/knowledge/blender_workflow/2026-10-09_2314_b3_core_handoff_v01",
+      "outputs/knowledge/blender_workflow/2026-10-09_2315_b1_surface_handoff_v01",
+      "outputs/knowledge/blender_workflow/2026-10-09_2338_state_publish_contract_v42",
+      "outputs/knowledge/blender_workflow/2026-10-09_2338_state_publish_fixture_v03",
+      "outputs/knowledge/blender_workflow/2026-10-10_0006_schema_method_assessment_v43",
+      "outputs/knowledge/blender_workflow/2026-10-10_0011_schema_first_contract_v44",
+      "outputs/knowledge/blender_workflow/2026-10-10_0011_schema_first_fixture_v04",
+      "outputs/knowledge/blender_workflow/2026-10-10_0032_resource_stop_contract_v45",
+      "outputs/knowledge/blender_workflow/2026-10-10_0032_resource_stop_fixture_v05",
+      "outputs/knowledge/blender_workflow/2026-10-10_0051_public_entry_assessment_v46",
+      "outputs/knowledge/blender_workflow/2026-10-10_0057_public_adapter_contract_v47",
+      "outputs/knowledge/blender_workflow/2026-10-10_0057_public_adapter_fixture_v06",
+      "outputs/knowledge/blender_workflow/2026-10-10_1231_visible_c_isolation_scope_v48",
+      "outputs/knowledge/blender_workflow/2026-10-10_1331_projectless_c_probe_v49",
+      "outputs/knowledge/blender_workflow/2026-10-10_1502_resource_repair_plan_v50",
+      "outputs/knowledge/blender_workflow/2026-10-10_1502_resource_validation_v07",
+      "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_plan_v51",
+      "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_plan_v52",
+      "outputs/knowledge/blender_workflow/2026-10-11_0101_b1_propulsion_readiness_v02",
+      "outputs/knowledge/blender_workflow/2026-10-11_0101_resource_production_entry_v10",
+      "outputs/knowledge/blender_workflow/2026-10-11_0104_b1_fin_readiness_v03",
+      "outputs/knowledge/blender_workflow/2026-10-11_0104_c_single_fin_preparation_v01",
+      "outputs/knowledge/blender_workflow/2026-10-11_0118_c_source_overlap_diagnosis_v01",
+      "outputs/knowledge/blender_workflow/2026-10-11_0121_c_witness_crosscheck_v01",
+      "outputs/knowledge/game_design/2026-09-13_2208_combat_direction_v01",
+      "outputs/knowledge/game_design/2026-09-13_2222_frontal_combat_v02",
+      "outputs/knowledge/game_design/2026-09-13_2225_read_dodge_aim_v03",
+      "outputs/knowledge/project_learning/2026-09-10_2334_automatic_learning_v01",
+      "outputs/knowledge/project_learning/2026-09-11_1644_automatic_learning_v02",
+      "outputs/knowledge/project_maintenance/2026-09-13_1504_safe_cleanup_v01",
+      "outputs/knowledge/project_maintenance/2026-09-20_0401_safe_cleanup_weekly_v02",
+      "outputs/knowledge/project_maintenance/2026-09-27_0437_safe_cleanup_weekly_v03",
+      "outputs/knowledge/project_maintenance/2026-10-07_2227_folder_organization_v01",
+      "outputs/knowledge/remote_rendering/2026-09-14_0859_gpu_streaming_setup_v01"
+    ],
+    "retained_batches": 168,
+    "retained_tracked_files": 4658,
+    "linked_individual_files": 7865,
+    "skipped": [],
+    "allocated_bytes_removed": 5299331072,
+    "current_links": [
+      {
+        "path": "/Users/leozhang/Desktop/red horizon 3D/current/animation_guide",
+        "exists": true,
+        "target": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/animation_workflows/2026-09-09_1532_animation_workflow_lessons_v01/reports/animation_workflow_lessons.md"
+      },
+      {
+        "path": "/Users/leozhang/Desktop/red horizon 3D/current/progress_dashboard",
+        "exists": true,
+        "target": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1256_dashboard_readability_v02"
+      },
+      {
+        "path": "/Users/leozhang/Desktop/red horizon 3D/current/godot_project",
+        "exists": true,
+        "target": "/Users/leozhang/Desktop/red horizon 3D/godot_project"
+      },
+      {
+        "path": "/Users/leozhang/Desktop/red horizon 3D/current/robot_integration",
+        "exists": true,
+        "target": "/Users/leozhang/Desktop/red horizon 3D/outputs/game/levels/red_horizon_hangar/robot_arm/2026-09-09_1648_robot_autoplay_sparks_v02"
+      },
+      {
+        "path": "/Users/leozhang/Desktop/red horizon 3D/current/hangar_exterior",
+        "exists": true,
+        "target": "/Users/leozhang/Desktop/red horizon 3D/outputs/game/levels/red_horizon_hangar/exterior/2026-09-13_1341_exterior_v01"
+      },
+      {
+        "path": "/Users/leozhang/Desktop/red horizon 3D/current/world",
+        "exists": true,
+        "target": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/worlds/red_horizon_hangar/2026-09-09_1539_texture_tiling_fix_v11"
+      },
+      {
+        "path": "/Users/leozhang/Desktop/red horizon 3D/current/frontal_combat",
+        "exists": true,
+        "target": "/Users/leozhang/Desktop/red horizon 3D/outputs/game/systems/frontal_combat/2026-09-15_1546_arc_dogfight_v03"
+      },
+      {
+        "path": "/Users/leozhang/Desktop/red horizon 3D/current/mars_terrain",
+        "exists": true,
+        "target": "/Users/leozhang/Desktop/red horizon 3D/outputs/game/systems/mars_terrain/2026-09-13_1804_zion_restyle_v02"
+      },
+      {
+        "path": "/Users/leozhang/Desktop/red horizon 3D/current/classic_shmup",
+        "exists": true,
+        "target": "/Users/leozhang/Desktop/red horizon 3D/outputs/game/systems/classic_shmup/2026-10-07_2215_arc_handling_v06"
+      },
+      {
+        "path": "/Users/leozhang/Desktop/red horizon 3D/current/hangar_intro",
+        "exists": true,
+        "target": "/Users/leozhang/Desktop/red horizon 3D/outputs/game/levels/red_horizon_hangar/intro/2026-09-13_1459_distance_limit_off_v12"
+      },
+      {
+        "path": "/Users/leozhang/Desktop/red horizon 3D/current/robot_arm",
+        "exists": true,
+        "target": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/robot_arm/2026-09-08_1735_robot_arm_animation_v09"
+      }
+    ],
+    "nas": "nas:/volume1/leo/Mac-archives/2026-10-25/projects/red-horizon-3d/outputs"
+  }
+}

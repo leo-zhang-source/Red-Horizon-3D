@@ -1,0 +1,36 @@
+{
+  "reason": "registered input identity changed before launch",
+  "receipt": {
+    "id": "2ea1360bd28547a7a1053990d8efcf34",
+    "task_id": "P52_probe_H",
+    "command": [
+      "/Library/Developer/CommandLineTools/usr/bin/python3",
+      "-B",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/scripts/tests/p52_probe_worker.py",
+      "H",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/probe_markers/H"
+    ],
+    "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/review/private_mismatch.log",
+    "backend_sha256": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+    "status": "stop_unconfirmed",
+    "confirmed": false,
+    "pid": null,
+    "pgid": null,
+    "started": 1791698769.484832,
+    "control_metrics": [
+      {
+        "control_read_s": 0.005802333999999999
+      },
+      {
+        "control_read_s": 0.005640583999999997
+      },
+      {
+        "control_read_s": 0.0057070419999999955
+      }
+    ],
+    "reason": "registered input identity changed before launch",
+    "cleanup": null,
+    "exitcode": null
+  },
+  "backend_sha256": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a"
+}

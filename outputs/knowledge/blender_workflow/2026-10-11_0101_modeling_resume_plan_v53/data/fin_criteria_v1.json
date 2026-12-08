@@ -1,0 +1,17 @@
+{
+  "criteria_version": "P53_FIN_STAGE_LOCAL_V1",
+  "target": "B14.fin.1.2",
+  "bearing_distance_method": "vertical_upper_envelope",
+  "bearing_signed_gap_interval_m": [
+    0,
+    0.02
+  ],
+  "interpretation": "Actual top-bearing domain only; C confirms projection/semantic applicability. Side contact, coverage gaps or incomplete classification are evidence insufficient. No full-perimeter/free-edge distance rule. No invented carrier06 area threshold.",
+  "source_basis": [
+    "P01 INTERFACE_CONTRACT.md contact <=0.02m",
+    "A single-fin DESIGN_BRIEF.md complete hull+repair_skin and no penetration",
+    "P53 MODEL_TASK.md and CORRECTION1_PLAN.md"
+  ],
+  "candidate_bound_in": "future immutable C packet",
+  "model_verdict": "not issued"
+}

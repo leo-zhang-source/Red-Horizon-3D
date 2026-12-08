@@ -1,0 +1,18 @@
+{
+  "id": "531ea89156924b9592bac1b76b88ffeb",
+  "command": [
+    "python3",
+    "-B",
+    "-c",
+    "import ast,pathlib,time,json;t=time.monotonic();d=pathlib.Path(\"outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review\");[ast.parse(p.read_text()) for p in d.glob(\"*.py\")];print(json.dumps({\"syntax_checked\":2,\"candidate_executed\":False,\"metadata_inner_s\":time.monotonic()-t}))"
+  ],
+  "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/00_prepare.log",
+  "status": "completed",
+  "admission_closed": true,
+  "started": 1791671943.951415,
+  "pid": 72969,
+  "pgid": 72969,
+  "exitcode": 0,
+  "confirmed": true,
+  "finished": 1791671944.029522
+}

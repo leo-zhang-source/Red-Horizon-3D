@@ -1,0 +1,33 @@
+{
+  "registered_at": "2026-10-11T06:16:14.579227+00:00",
+  "batches": [
+    {
+      "batch": "2026-10-10_2255_resource_entry_v09",
+      "status": "validated_bounded_entry_production_paused",
+      "primary_output_sha256": {
+        "reports/DELIVERY.md": "b708a14a7fa209135e119903838fcd4cd2efc4e5d7f3ca8479efaaa9ada5bfb5",
+        "reports/IMPLEMENTATION.md": "4bbe7a44e31c0f7250cfba6ac4ec66efdc1d6df30df5a1a9a08dda04035f44ba",
+        "reports/REVIEW.md": "0e586e442041386341ddb9f900cd09bb8f308447e06a9ab880e89aceb0e1bf79",
+        "data/review/FINAL_REVIEW_RECEIPT.json": "4657f6c47cc179276e395ba9d3843750316002291fd1372a867d2d88c91b9926",
+        "data/closeout_receipt.json": "5c5a9142d2b6b350fd550d9f7dff6de3848667df1a224a6ff70b7ce4d563b5fd",
+        "data/state.json": "c9364274f351a41960ce5bf398219f7894fad5e32c058da480e3cbc4594eb9d7"
+      }
+    },
+    {
+      "batch": "2026-10-10_2255_resource_entry_plan_v52",
+      "status": "completed_finite_repair_installed_production_paused",
+      "primary_output_sha256": {
+        "reports/TASK_CONTRACT.md": "ac056a425251628b044157fe0d38d750a71e3c3781cc477b04b1a86292680ba8",
+        "data/inputs_v2.json": "4291d6a976215a7c3ccdc3267805f08b0588045e265aa3b77773614a2aa18b4d",
+        "data/state.json": "d8dbf714c2b7892256a81105b9c190782a3def372fd7a3c1e8d956d7dac81b72",
+        "data/activation_receipt.json": "2d951688603df2d4428e8e8e26ee2c2d2fcb9093f10d93d9b03b083bcc9f1304",
+        "data/final_handoff_receipt.json": "422d9a0e6b74772067f1d47a36ff2a3c515c8e637143b1c2fe8e19caba806fa1"
+      }
+    }
+  ],
+  "decision": "PASS_P52_FINITE_REPAIR",
+  "P_handoff_sha256": "422d9a0e6b74772067f1d47a36ff2a3c515c8e637143b1c2fe8e19caba806fa1",
+  "installed": true,
+  "production_paused": true,
+  "model_operations": 0
+}

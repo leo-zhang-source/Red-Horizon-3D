@@ -1,0 +1,37 @@
+{
+  "id": "3bfecb52e8754c72b3357a9b54bea45b",
+  "task_id": "P51_probe_H",
+  "command": [
+    "/Library/Developer/CommandLineTools/usr/bin/python3",
+    "-B",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+    "H",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+  ],
+  "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g4_initial_existing.log",
+  "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+  "status": "rejected",
+  "confirmed": true,
+  "pid": null,
+  "pgid": null,
+  "started": 1791672168.35416,
+  "control_metrics": [
+    {
+      "control_read_s": 0.0074508330000000005
+    }
+  ],
+  "reason": "exclusive log already exists",
+  "exitcode": 3,
+  "finished": 1791672168.363212,
+  "elapsed_s": 0.009051125,
+  "sampled_peak_group_rss_bytes": 0,
+  "query_times": [],
+  "refresh_intervals": [],
+  "metadata_locks": [
+    {
+      "wait_s": 4.7499999999978115e-06,
+      "held_s": 0.0003362499999999963
+    }
+  ],
+  "exit_code": 3
+}

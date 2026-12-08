@@ -1,0 +1,72 @@
+{
+  "actual_acceptance_utc": "2026-10-11T06:01:38.058856+00:00",
+  "agent": "/root/runtime_implementation",
+  "inputs_v2_sha256": "4291d6a976215a7c3ccdc3267805f08b0588045e265aa3b77773614a2aa18b4d",
+  "observed_inputs": {
+    "contract": {
+      "sha256": "ac056a425251628b044157fe0d38d750a71e3c3781cc477b04b1a86292680ba8",
+      "match": true
+    },
+    "control": {
+      "sha256": "3c80320f284917265d011c501cd15a31f7782b81669c2a2cb1548ecb508c256b",
+      "match": true
+    },
+    "journal": {
+      "sha256": "3e316d29eaf09a9311ca2063d1fe92a72196d54ef0be47e2aeeb7f8933715565",
+      "match": true
+    },
+    "journal_helper": {
+      "sha256": "ab0be9a468726f0adc7be45977d64879c2816162e294af9dc4629576a39ecf58",
+      "match": true
+    },
+    "guard": {
+      "sha256": "4cca924657c855f3a20bde13bff94e76a4e58ab7ae04cc008535a9a95cd67101",
+      "match": true
+    },
+    "P51_contract": {
+      "sha256": "30a69223038c1f37e0832e4eb76f8c0cf244d7f61e75262b1cda3fd91204e34d",
+      "match": true
+    },
+    "P51_signed": {
+      "sha256": "f32ec7d2201810db6b007dd97a552f9ada5de33cb84b931230e6db70f0c338ad",
+      "match": true
+    },
+    "P51_P_receipt": {
+      "sha256": "d72ef04482abb2bb9514560e557e978c485eaf077d0b633ade9a9ce711f30e63",
+      "match": true
+    },
+    "P51_cost": {
+      "sha256": "ae5975d1c240514c590d141bc65776a3c91b531f205c211befccf35d80d9d5db",
+      "match": true
+    },
+    "P51_freeze": {
+      "sha256": "2bb9fa3ed39aee65cfbafeaf912941ffa2b2aaec8879e18a34b915e513ed6ddd",
+      "match": true
+    },
+    "P51_backend": {
+      "sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+      "match": true
+    },
+    "P51_journal": {
+      "sha256": "2026902e5f4cd03f24552b748316c85e81f0da6af12edab0a3cecb7b6771374e",
+      "match": true
+    },
+    "P51_registration": {
+      "sha256": "37caa937896cead69a90f59a222f40dc8e58a319a4467026cac2b851a20abf1a",
+      "match": true
+    },
+    "P50_signed": {
+      "sha256": "4cb7734a0ceea490004f87b52fa7bdc25ff36ed86426c198ad158f1e0bd7ef53",
+      "match": true
+    },
+    "canonical_ledger": {
+      "sha256": "d7ed0b1b51e35c59a0b5d394c8b25a1b511e3584934a1acbcc21467d7b3d269c",
+      "match": true
+    }
+  },
+  "mismatches": [],
+  "prior_execution_seconds": 52.258801305,
+  "author_execution_cap_seconds": 4,
+  "code_corrections": 0,
+  "tool_corrections": 0
+}

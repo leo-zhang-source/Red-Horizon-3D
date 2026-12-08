@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark"><title>工作进展 · Red Horizon 3D</title>
+  <link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#overview" aria-label="回到总览"><span class="brand-icon">R<span>H</span></span><span>RED HORIZON<small>3D · 工作现场</small></span></a>
+      <div class="nav-label">你的项目</div>
+      <nav aria-label="页面导航">
+        <a class="nav-link selected" href="#overview"><span>◉</span>整体进展</a>
+        <a class="nav-link" href="#team"><span>▦</span>每个人的工作</a>
+        <a class="nav-link" href="#attention"><span>◇</span>卡住的地方</a>
+        <a class="nav-link" href="#recent"><span>◷</span>最近发生了什么</a>
+      </nav>
+      <div class="sidebar-note"><span class="tiny-dot"></span> 本机实时看板<p>自动读取项目记录<br>每 2 秒查看一次变化</p><button id="about-button" class="quiet">这页的信息从哪来 ↗</button></div>
+      <div class="sidebar-footer">让进展看得见。</div>
+    </aside>
+    <main>
+      <header class="topbar"><div class="breadcrumb">Red Horizon 3D <span>/</span> AI 协作进度</div><div class="connection" id="connection" role="status"><i></i><span>连接中</span></div></header>
+      <section id="overview" class="overview">
+        <div class="page-heading"><div><div class="eyebrow">一眼看清 · 现在做到哪了</div><h1>工作进展</h1></div><button id="refresh-button" class="refresh" aria-label="立即刷新数据">↻ <span>立即刷新</span></button></div>
+        <div id="data-warning" class="warning" hidden></div>
+        <article class="hero">
+          <div class="hero-copy"><div class="hero-kicker"><span class="badge pause" id="hero-status">正在读取</span><span>母舰建模流程</span></div><h2 id="hero-title">正在读取最新记录…</h2><p id="hero-description">稍等一下，进度来自这个项目实际保存的文件。</p><div class="next-step"><span>接下来</span><p id="next-step">读取后显示</p></div></div>
+          <div class="orbit-art" aria-hidden="true"><div class="orbit one"></div><div class="orbit two"></div><div class="orbit three"></div><div class="orbital-core"><span>Ⅱ</span></div><div class="art-label">MANTIS LUX <span>WORK IN PROGRESS</span></div></div>
+        </article>
+        <div class="flow-header"><span>从想法到成品</span><span>制作与检查会来回几轮</span></div>
+        <div id="steps" class="steps"></div>
+        <div class="freshness"><span id="model-time">模型记录：读取中</span><span id="workflow-time">流程改进记录：读取中</span></div>
+      </section>
+      <section id="team" class="section">
+        <div class="section-heading"><div><span class="eyebrow">分工一览</span><h2>每个人做到哪里了</h2></div><span class="section-hint">点开卡片，看具体依据</span></div>
+        <div id="roles" class="roles"></div>
+      </section>
+      <div class="lower-grid">
+        <section id="attention" class="section"><div class="section-heading"><div><span class="eyebrow">现在需要解决</span><h2>卡住的地方</h2></div><span id="issue-count" class="count">—</span></div><div id="issues" class="issues"></div></section>
+        <section id="recent" class="section"><div class="section-heading"><div><span class="eyebrow">有记录的变化</span><h2>最近发生了什么</h2></div></div><div id="events" class="events"></div></section>
+      </div>
+      <section id="preview-section" class="section" hidden><div class="section-heading"><div><span class="eyebrow">留存画面</span><h2>上次模型试验的样子</h2></div><span class="section-hint">历史候选 · 不是已验收成品</span></div><div class="preview-grid" id="previews"></div></section>
+      <footer class="page-footer"><span>显示的是实际记录，没有推算完成百分比。</span><span id="last-checked">等待首次读取</span></footer>
+    </main>
+  </div>
+  <dialog id="detail-dialog"><div class="dialog-top"><span class="eyebrow">记录详情</span><button class="close-dialog" aria-label="关闭详情">×</button></div><h2 id="detail-title"></h2><div id="detail-content"></div></dialog>
+  <dialog id="image-dialog"><div class="dialog-top"><span id="image-title">历史候选</span><button class="close-dialog" aria-label="关闭图片">×</button></div><img id="large-image" alt="历史候选模型预览"><p>这是上次试验留下的画面，不能当成最终验收结果。</p></dialog>
+  <noscript>这个看板需要浏览器启用 JavaScript 才能自动更新。</noscript>
+</body></html>

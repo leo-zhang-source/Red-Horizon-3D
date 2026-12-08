@@ -1,0 +1,13 @@
+{
+  "id": "9f25d20b00824410976c6304bd97e3f9",
+  "kind": "pause_request",
+  "trial": "P51_RESOURCE_ENTRY_TRIAL",
+  "status": "request_committed",
+  "active": false,
+  "group_exit_confirmed": false,
+  "control_before_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390",
+  "control_after_sha256": "3d07ee781008c1a6ff4108df9959ad86538bbae31fc82ba42530bc59c30aba04",
+  "committed_utc": "2026-10-10T22:39:21.559568+00:00",
+  "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+  "gate": "/Users/leozhang/Desktop/red horizon 3D/config/resource_runtime/journal.lock"
+}

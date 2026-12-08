@@ -1,0 +1,11 @@
+{
+  "recorded_utc": "2026-10-10T22:43:54.419178+00:00",
+  "kind": "static_contract_mismatch_not_executed_race",
+  "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+  "source_range_description": "final-launch transaction inputs sig comparison; exception classification; finally confirmed-slot/stopping removal",
+  "observation": "An input identity change after authorize hashes but before final locked Popen uses need(all(sig(...))) and raises Rejected; missing-file stat may raise OSError. Since operation is registered/reserved with proc=None, quiescent+exited is true and exception is neither Unknown nor TimeoutError, so cancelled/confirmed clears slot and stopping file. No persistent canonical denial is produced.",
+  "contract": "Missing/corrupt/stale input closes admission, preserves Unknown across store/reopen.",
+  "distinction": "Launch is rejected safely in this branch; persistence contract is not met. No actual timing-window counterexample was run. Existing regular evidence() read-damage Unknown path is separate.",
+  "candidate_changed": false,
+  "following_tests_on_hold_pending_root": true
+}

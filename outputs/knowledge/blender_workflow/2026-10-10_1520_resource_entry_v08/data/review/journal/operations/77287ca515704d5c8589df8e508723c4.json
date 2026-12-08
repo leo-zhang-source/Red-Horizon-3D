@@ -1,0 +1,25 @@
+{
+  "id": "77287ca515704d5c8589df8e508723c4",
+  "command": [
+    "python3",
+    "-B",
+    "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/run_entry_group.py",
+    "--group",
+    "1",
+    "--version",
+    "initial",
+    "--freeze",
+    "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/author/freeze_initial.json",
+    "--lease",
+    "root 22:38 installed initial group1-4 lease"
+  ],
+  "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/01_group1_initial.log",
+  "status": "completed",
+  "admission_closed": true,
+  "started": 1791671944.1169238,
+  "pid": 72972,
+  "pgid": 72972,
+  "exitcode": 0,
+  "confirmed": true,
+  "finished": 1791671946.175433
+}

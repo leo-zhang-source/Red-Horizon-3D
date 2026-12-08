@@ -1,0 +1,20 @@
+{
+  "id": "d2f3cce3b40f4175803ea98d44ce08ad",
+  "command": [
+    "python3",
+    "-B",
+    "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/scripts/root_transition.py",
+    "install",
+    "--receipt",
+    "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/root/install_receipt.json"
+  ],
+  "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/root/03_install.log",
+  "status": "completed",
+  "admission_closed": true,
+  "started": 1791698779.908319,
+  "pid": 94172,
+  "pgid": 94172,
+  "exitcode": 0,
+  "confirmed": true,
+  "finished": 1791698780.090782
+}

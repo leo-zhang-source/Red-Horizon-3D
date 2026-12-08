@@ -1,0 +1,36 @@
+{
+  "frozen_utc": "2026-10-10T22:38:04.392800+00:00",
+  "source_hashes": {
+    "project_journal.py": "2026902e5f4cd03f24552b748316c85e81f0da6af12edab0a3cecb7b6771374e",
+    "resource_runtime.py": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+    "p51_probe_worker.py": "1722fe76cd8a64c48ba2d7bd0387cabbd09b62362f0a846f78f59d5f55fcfbcf"
+  },
+  "source_paths": {
+    "project_journal.py": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/candidate/project_journal.py",
+    "resource_runtime.py": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/candidate/resource_runtime.py",
+    "p51_probe_worker.py": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py"
+  },
+  "dependency_hashes": {
+    "tools/journal_runtime.py": "ab0be9a468726f0adc7be45977d64879c2816162e294af9dc4629576a39ecf58",
+    "tools/blender_workflow_guard.py": "4cca924657c855f3a20bde13bff94e76a4e58ab7ae04cc008535a9a95cd67101",
+    "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/binding_token.txt": "c66c2add9efa77f0f995b04a60d6de942f5f4f1b11e3f4ce96109df882b59059",
+    "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/root/user_authorization.json": "63b027a1db51b2c3a548bea71b9c97c9653e432f19787e158747b0b3a33554aa",
+    "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_plan_v51/reports/TASK_CONTRACT.md": "30a69223038c1f37e0832e4eb76f8c0cf244d7f61e75262b1cda3fd91204e34d"
+  },
+  "probe_registration_path": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/author/probe_registration.json",
+  "probe_registration_sha256": "40dd869045f86bcf852c321c9bb5f365d99f5671db855c30dacca8977e7d6d15",
+  "author_result_sha256": "b8019fe16cc20a35b99cc546ae8f8afb7e733a21ff9f91bfdee5dc0d551e5af1",
+  "author_execution_seconds": 0.02492525,
+  "journal_operation": "f5d46af20c8a4acfb2cfadfed0652e98",
+  "journal_exit": 0,
+  "owned_workloads_started": 0,
+  "owned_processes_remaining": 0,
+  "read_only_hold": true,
+  "candidate_corrections_used": 0,
+  "installation": {
+    "project_journal.py": "tools/project_journal.py",
+    "resource_runtime.py": "tools/resource_runtime.py",
+    "initialization": "resource_runtime.initialize() once only after exact install; never reset existing canonical evidence"
+  },
+  "prior_execution_seconds": 46.508891223
+}

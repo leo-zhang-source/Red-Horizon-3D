@@ -1,0 +1,20 @@
+{
+  "id": "3d6c33c9356947aa9e6a9390ef981aa4",
+  "command": [
+    "python3",
+    "-B",
+    "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/scripts/root_transition.py",
+    "restore_control",
+    "--receipt",
+    "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/root/final_control_receipt.json"
+  ],
+  "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/root/06_restore_control.log",
+  "status": "completed",
+  "admission_closed": true,
+  "started": 1791698989.0864189,
+  "pid": 94827,
+  "pgid": 94827,
+  "exitcode": 0,
+  "confirmed": true,
+  "finished": 1791698989.2144032
+}

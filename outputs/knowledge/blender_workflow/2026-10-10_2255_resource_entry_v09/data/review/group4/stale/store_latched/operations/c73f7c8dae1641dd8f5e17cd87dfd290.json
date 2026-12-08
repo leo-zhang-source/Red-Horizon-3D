@@ -1,0 +1,37 @@
+{
+  "id": "c73f7c8dae1641dd8f5e17cd87dfd290",
+  "task_id": "P52_probe_H",
+  "command": [
+    "/Library/Developer/CommandLineTools/usr/bin/python3",
+    "-B",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/scripts/tests/p52_probe_worker.py",
+    "H",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/probe_markers/H"
+  ],
+  "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/review/g4_stale_latched.log",
+  "backend_sha256": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+  "status": "rejected",
+  "confirmed": true,
+  "pid": null,
+  "pgid": null,
+  "started": 1791698969.288085,
+  "control_metrics": [
+    {
+      "control_read_s": 0.006755208000000002
+    }
+  ],
+  "reason": "canonical or journal admission denied",
+  "exitcode": 3,
+  "finished": 1791698969.296109,
+  "elapsed_s": 0.008023707999999997,
+  "sampled_peak_group_rss_bytes": 0,
+  "query_times": [],
+  "refresh_intervals": [],
+  "metadata_locks": [
+    {
+      "wait_s": 4.083999999994481e-06,
+      "held_s": 9.2333e-05
+    }
+  ],
+  "exit_code": 3
+}

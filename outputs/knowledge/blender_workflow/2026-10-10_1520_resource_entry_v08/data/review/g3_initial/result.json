@@ -1,0 +1,1593 @@
+{
+  "group": 3,
+  "version": "initial",
+  "started_utc": "2026-10-10T22:42:36.538638+00:00",
+  "finished_utc": "2026-10-10T22:42:37.363495+00:00",
+  "elapsed_s": 0.824835041,
+  "lease": "root initial group1-4 lease",
+  "installed_hashes_before": {
+    "project_journal.py": "2026902e5f4cd03f24552b748316c85e81f0da6af12edab0a3cecb7b6771374e",
+    "resource_runtime.py": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+    "p51_probe_worker.py": "1722fe76cd8a64c48ba2d7bd0387cabbd09b62362f0a846f78f59d5f55fcfbcf"
+  },
+  "installed_hashes_after": {
+    "project_journal.py": "2026902e5f4cd03f24552b748316c85e81f0da6af12edab0a3cecb7b6771374e",
+    "resource_runtime.py": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+    "p51_probe_worker.py": "1722fe76cd8a64c48ba2d7bd0387cabbd09b62362f0a846f78f59d5f55fcfbcf"
+  },
+  "checks": [
+    {
+      "name": "installed full freeze",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen manifest and dependencies",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "helper and guard unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "lease supplied",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "old control invariants",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "omitted managed identification refused",
+      "passed": true,
+      "detail": {
+        "cli_pid": 73924,
+        "exitcode": 3,
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "-B",
+          "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+          "--store",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g3_initial/journal_1",
+          "run",
+          "--log",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_01.worker.log",
+          "--timeout",
+          "3",
+          "--",
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "-B",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+          "H",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+        ],
+        "stdout": "{\"added\": [{\"kind\": \"error\", \"title\": \"\u5efa\u6a21\u547d\u4ee4\u672a\u83b7\u5916\u5c42\u6d41\u7a0b\u653e\u884c\", \"id\": \"e770e6797119\"}, {\"kind\": \"error\", \"title\": \"\u547d\u4ee4\u8fd4\u56de\u5931\u8d25\", \"id\": \"fc006f5eeb88\"}], \"exit_code\": 3, \"metadata_locks\": [{\"wait_s\": 7.625000000000687e-06, \"held_s\": 0.0007919169999999996}, {\"wait_s\": 2.458000000000321e-06, \"held_s\": 0.0004910829999999998}], \"operation\": \"367189a13a91477e919c8b1a9ad80a4f\", \"runtime_status\": \"guard_rejected\"}\n",
+        "stderr": "",
+        "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_01.worker.log",
+        "log_sha256": "56c625dcdda4d08d61753b1a9139fbf78c1e0bcb07b6455e68453006ab3fb031",
+        "receipts": [
+          {
+            "id": "367189a13a91477e919c8b1a9ad80a4f",
+            "command": [
+              "/Library/Developer/CommandLineTools/usr/bin/python3",
+              "-B",
+              "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+              "H",
+              "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+            ],
+            "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_01.worker.log",
+            "status": "guard_rejected",
+            "admission_closed": true,
+            "started": 1791672156.595537,
+            "exitcode": 3,
+            "finished": 1791672156.596755
+          }
+        ]
+      }
+    },
+    {
+      "name": "caller timeout zero refused",
+      "passed": true,
+      "detail": {
+        "cli_pid": 73926,
+        "exitcode": 3,
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "-B",
+          "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+          "--store",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g3_initial/journal_2",
+          "run",
+          "--log",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_02.worker.log",
+          "--timeout",
+          "0",
+          "--managed-task",
+          "P51_probe_H",
+          "--",
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "-B",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+          "H",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+        ],
+        "stdout": "{\"added\": [{\"kind\": \"error\", \"title\": \"\u547d\u4ee4\u8fd4\u56de\u5931\u8d25\", \"id\": \"c9b182b5ffe1\"}], \"exit_code\": 3, \"metadata_locks\": [{\"wait_s\": 6.750000000006751e-06, \"held_s\": 0.00038924999999999377}], \"operation\": \"49cd509425ae4ccb83cae4a3fc902f6d\", \"runtime_status\": \"rejected\"}\n",
+        "stderr": "",
+        "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_02.worker.log",
+        "log_sha256": null,
+        "receipts": [
+          {
+            "id": "49cd509425ae4ccb83cae4a3fc902f6d",
+            "task_id": "P51_probe_H",
+            "command": [
+              "/Library/Developer/CommandLineTools/usr/bin/python3",
+              "-B",
+              "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+              "H",
+              "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+            ],
+            "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_02.worker.log",
+            "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+            "status": "rejected",
+            "confirmed": true,
+            "pid": null,
+            "pgid": null,
+            "started": 1791672156.641883,
+            "control_metrics": [
+              {
+                "control_read_s": 0.007253167000000005
+              }
+            ],
+            "reason": "caller timeout",
+            "exitcode": 3,
+            "finished": 1791672156.650321,
+            "elapsed_s": 0.008438165999999997,
+            "sampled_peak_group_rss_bytes": 0,
+            "query_times": [],
+            "refresh_intervals": [],
+            "metadata_locks": [],
+            "exit_code": 3
+          }
+        ]
+      }
+    },
+    {
+      "name": "unknown task ID refused",
+      "passed": true,
+      "detail": {
+        "cli_pid": 73928,
+        "exitcode": 3,
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "-B",
+          "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+          "--store",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g3_initial/journal_3",
+          "run",
+          "--log",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_03.worker.log",
+          "--timeout",
+          "3",
+          "--managed-task",
+          "P51_not_registered",
+          "--",
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "-B",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+          "H",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+        ],
+        "stdout": "{\"added\": [{\"kind\": \"error\", \"title\": \"\u547d\u4ee4\u8fd4\u56de\u5931\u8d25\", \"id\": \"26d03be6400e\"}], \"exit_code\": 3, \"metadata_locks\": [{\"wait_s\": 3.4589999999973253e-06, \"held_s\": 0.00046283300000000277}], \"operation\": \"d377434812504c358cb579a074da2716\", \"runtime_status\": \"rejected\"}\n",
+        "stderr": "",
+        "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_03.worker.log",
+        "log_sha256": null,
+        "receipts": [
+          {
+            "id": "d377434812504c358cb579a074da2716",
+            "task_id": "P51_not_registered",
+            "command": [
+              "/Library/Developer/CommandLineTools/usr/bin/python3",
+              "-B",
+              "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+              "H",
+              "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+            ],
+            "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_03.worker.log",
+            "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+            "status": "rejected",
+            "confirmed": true,
+            "pid": null,
+            "pgid": null,
+            "started": 1791672156.689278,
+            "control_metrics": [
+              {
+                "control_read_s": 0.007068708
+              }
+            ],
+            "reason": "managed task ID",
+            "exitcode": 3,
+            "finished": 1791672156.696985,
+            "elapsed_s": 0.007706000000000001,
+            "sampled_peak_group_rss_bytes": 0,
+            "query_times": [],
+            "refresh_intervals": [],
+            "metadata_locks": [],
+            "exit_code": 3
+          }
+        ]
+      }
+    },
+    {
+      "name": "altered real argv refused",
+      "passed": true,
+      "detail": {
+        "cli_pid": 73930,
+        "exitcode": 3,
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "-B",
+          "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+          "--store",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g3_initial/journal_4",
+          "run",
+          "--log",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_04.worker.log",
+          "--timeout",
+          "3",
+          "--managed-task",
+          "P51_probe_H",
+          "--",
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "-B",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+          "H",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H",
+          "unregistered"
+        ],
+        "stdout": "{\"added\": [{\"kind\": \"error\", \"title\": \"\u547d\u4ee4\u8fd4\u56de\u5931\u8d25\", \"id\": \"3a3d3ba1e3a5\"}], \"exit_code\": 3, \"metadata_locks\": [{\"wait_s\": 4.54200000000321e-06, \"held_s\": 0.00035166699999999995}], \"operation\": \"53c97693b14848788cd4d2ab428c4951\", \"runtime_status\": \"rejected\"}\n",
+        "stderr": "",
+        "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_04.worker.log",
+        "log_sha256": null,
+        "receipts": [
+          {
+            "id": "53c97693b14848788cd4d2ab428c4951",
+            "task_id": "P51_probe_H",
+            "command": [
+              "/Library/Developer/CommandLineTools/usr/bin/python3",
+              "-B",
+              "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+              "H",
+              "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H",
+              "unregistered"
+            ],
+            "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_04.worker.log",
+            "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+            "status": "rejected",
+            "confirmed": true,
+            "pid": null,
+            "pgid": null,
+            "started": 1791672156.7348511,
+            "control_metrics": [
+              {
+                "control_read_s": 0.006753916999999998
+              }
+            ],
+            "reason": "actual argv binding",
+            "exitcode": 3,
+            "finished": 1791672156.742164,
+            "elapsed_s": 0.0073127919999999985,
+            "sampled_peak_group_rss_bytes": 0,
+            "query_times": [],
+            "refresh_intervals": [],
+            "metadata_locks": [],
+            "exit_code": 3
+          }
+        ]
+      }
+    },
+    {
+      "name": "probe ID cannot authorize Blender",
+      "passed": true,
+      "detail": {
+        "cli_pid": 73932,
+        "exitcode": 3,
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "-B",
+          "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+          "--store",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g3_initial/journal_5",
+          "run",
+          "--log",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_05.worker.log",
+          "--timeout",
+          "3",
+          "--managed-task",
+          "P51_probe_H",
+          "--",
+          "blender",
+          "--version"
+        ],
+        "stdout": "{\"added\": [{\"kind\": \"error\", \"title\": \"\u547d\u4ee4\u8fd4\u56de\u5931\u8d25\", \"id\": \"19f47aa63000\"}], \"exit_code\": 3, \"metadata_locks\": [{\"wait_s\": 3.7500000000037503e-06, \"held_s\": 0.0004868749999999977}], \"operation\": \"761530052b1444c3874e14eabad005f5\", \"runtime_status\": \"rejected\"}\n",
+        "stderr": "",
+        "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_05.worker.log",
+        "log_sha256": null,
+        "receipts": [
+          {
+            "id": "761530052b1444c3874e14eabad005f5",
+            "task_id": "P51_probe_H",
+            "command": [
+              "blender",
+              "--version"
+            ],
+            "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_05.worker.log",
+            "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+            "status": "rejected",
+            "confirmed": true,
+            "pid": null,
+            "pgid": null,
+            "started": 1791672156.781152,
+            "control_metrics": [
+              {
+                "control_read_s": 0.006890959000000002
+              }
+            ],
+            "reason": "no Blender pilot",
+            "exitcode": 3,
+            "finished": 1791672156.788609,
+            "elapsed_s": 0.007456792000000004,
+            "sampled_peak_group_rss_bytes": 0,
+            "query_times": [],
+            "refresh_intervals": [],
+            "metadata_locks": [],
+            "exit_code": 3
+          }
+        ]
+      }
+    },
+    {
+      "name": "outside registered log root refused",
+      "passed": true,
+      "detail": {
+        "cli_pid": 73934,
+        "exitcode": 3,
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "-B",
+          "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+          "--store",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g3_initial/journal_6",
+          "run",
+          "--log",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g3_initial/wrong_root.log",
+          "--timeout",
+          "3",
+          "--managed-task",
+          "P51_probe_H",
+          "--",
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "-B",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+          "H",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+        ],
+        "stdout": "{\"added\": [{\"kind\": \"error\", \"title\": \"\u547d\u4ee4\u8fd4\u56de\u5931\u8d25\", \"id\": \"ddee79eeda55\"}], \"exit_code\": 3, \"metadata_locks\": [{\"wait_s\": 3.124999999999656e-06, \"held_s\": 0.00036308399999999963}], \"operation\": \"3d42f09a7f8c43e981b6b2e9ce22b2da\", \"runtime_status\": \"rejected\"}\n",
+        "stderr": "",
+        "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g3_initial/wrong_root.log",
+        "log_sha256": null,
+        "receipts": [
+          {
+            "id": "3d42f09a7f8c43e981b6b2e9ce22b2da",
+            "task_id": "P51_probe_H",
+            "command": [
+              "/Library/Developer/CommandLineTools/usr/bin/python3",
+              "-B",
+              "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+              "H",
+              "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+            ],
+            "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g3_initial/wrong_root.log",
+            "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+            "status": "rejected",
+            "confirmed": true,
+            "pid": null,
+            "pgid": null,
+            "started": 1791672156.826273,
+            "control_metrics": [
+              {
+                "control_read_s": 0.00717775
+              }
+            ],
+            "reason": "log root",
+            "exitcode": 3,
+            "finished": 1791672156.834466,
+            "elapsed_s": 0.008191917,
+            "sampled_peak_group_rss_bytes": 0,
+            "query_times": [],
+            "refresh_intervals": [],
+            "metadata_locks": [],
+            "exit_code": 3
+          }
+        ]
+      }
+    },
+    {
+      "name": "control protected fields before mutation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "control protected fields after mutation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "known expired trial refused",
+      "passed": true,
+      "detail": {
+        "cli_pid": 73938,
+        "exitcode": 3,
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "-B",
+          "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+          "--store",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g3_initial/journal_7",
+          "run",
+          "--log",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_07.worker.log",
+          "--timeout",
+          "3",
+          "--managed-task",
+          "P51_probe_H",
+          "--",
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "-B",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+          "H",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+        ],
+        "stdout": "{\"added\": [{\"kind\": \"error\", \"title\": \"\u547d\u4ee4\u8fd4\u56de\u5931\u8d25\", \"id\": \"1b9ece65ed8d\"}], \"exit_code\": 3, \"metadata_locks\": [{\"wait_s\": 3.54200000000221e-06, \"held_s\": 0.00037800000000000333}], \"operation\": \"e0e064126f74484d839e966315fde224\", \"runtime_status\": \"rejected\"}\n",
+        "stderr": "",
+        "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_07.worker.log",
+        "log_sha256": null,
+        "receipts": [
+          {
+            "id": "e0e064126f74484d839e966315fde224",
+            "task_id": "P51_probe_H",
+            "command": [
+              "/Library/Developer/CommandLineTools/usr/bin/python3",
+              "-B",
+              "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+              "H",
+              "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+            ],
+            "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_07.worker.log",
+            "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+            "status": "rejected",
+            "confirmed": true,
+            "pid": null,
+            "pgid": null,
+            "started": 1791672156.927158,
+            "control_metrics": [
+              {
+                "control_read_s": 0.007311957999999997
+              }
+            ],
+            "reason": "trial expired or exceeds activation bound",
+            "exitcode": 3,
+            "finished": 1791672156.9348989,
+            "elapsed_s": 0.007740832999999999,
+            "sampled_peak_group_rss_bytes": 0,
+            "query_times": [],
+            "refresh_intervals": [],
+            "metadata_locks": [],
+            "exit_code": 3
+          }
+        ]
+      }
+    },
+    {
+      "name": "control protected fields before mutation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "control protected fields after mutation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "control protected fields before mutation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "control protected fields after mutation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "wrong trial refused",
+      "passed": true,
+      "detail": {
+        "cli_pid": 73942,
+        "exitcode": 3,
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "-B",
+          "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+          "--store",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g3_initial/journal_8",
+          "run",
+          "--log",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_08.worker.log",
+          "--timeout",
+          "3",
+          "--managed-task",
+          "P51_probe_H",
+          "--",
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "-B",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+          "H",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+        ],
+        "stdout": "{\"added\": [{\"kind\": \"error\", \"title\": \"\u547d\u4ee4\u8fd4\u56de\u5931\u8d25\", \"id\": \"ff8a8db646cd\"}], \"exit_code\": 3, \"metadata_locks\": [{\"wait_s\": 5.2499999999983116e-06, \"held_s\": 0.0003997079999999986}], \"operation\": \"d57ea03ec8a54b2abd8e8f6382589dff\", \"runtime_status\": \"rejected\"}\n",
+        "stderr": "",
+        "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_08.worker.log",
+        "log_sha256": null,
+        "receipts": [
+          {
+            "id": "d57ea03ec8a54b2abd8e8f6382589dff",
+            "task_id": "P51_probe_H",
+            "command": [
+              "/Library/Developer/CommandLineTools/usr/bin/python3",
+              "-B",
+              "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+              "H",
+              "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+            ],
+            "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_08.worker.log",
+            "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+            "status": "rejected",
+            "confirmed": true,
+            "pid": null,
+            "pgid": null,
+            "started": 1791672157.076677,
+            "control_metrics": [
+              {
+                "control_read_s": 0.007213834000000002
+              }
+            ],
+            "reason": "trial inactive",
+            "exitcode": 3,
+            "finished": 1791672157.0841658,
+            "elapsed_s": 0.007487833999999999,
+            "sampled_peak_group_rss_bytes": 0,
+            "query_times": [],
+            "refresh_intervals": [],
+            "metadata_locks": [],
+            "exit_code": 3
+          }
+        ]
+      }
+    },
+    {
+      "name": "control protected fields before mutation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "control protected fields after mutation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "control protected fields before mutation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "control protected fields after mutation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "output root binding refused",
+      "passed": true,
+      "detail": {
+        "cli_pid": 73948,
+        "exitcode": 3,
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "-B",
+          "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+          "--store",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g3_initial/journal_9",
+          "run",
+          "--log",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_09.worker.log",
+          "--timeout",
+          "3",
+          "--managed-task",
+          "P51_probe_H",
+          "--",
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "-B",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+          "H",
+          "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+        ],
+        "stdout": "{\"added\": [{\"kind\": \"error\", \"title\": \"\u547d\u4ee4\u8fd4\u56de\u5931\u8d25\", \"id\": \"ea83e5949d0f\"}], \"exit_code\": 3, \"metadata_locks\": [{\"wait_s\": 3.4169999999986156e-06, \"held_s\": 0.00038749999999999896}], \"operation\": \"cba8823400364e17b09d69348bafacf8\", \"runtime_status\": \"rejected\"}\n",
+        "stderr": "",
+        "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_09.worker.log",
+        "log_sha256": null,
+        "receipts": [
+          {
+            "id": "cba8823400364e17b09d69348bafacf8",
+            "task_id": "P51_probe_H",
+            "command": [
+              "/Library/Developer/CommandLineTools/usr/bin/python3",
+              "-B",
+              "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+              "H",
+              "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+            ],
+            "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_09.worker.log",
+            "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+            "status": "rejected",
+            "confirmed": true,
+            "pid": null,
+            "pgid": null,
+            "started": 1791672157.218459,
+            "control_metrics": [
+              {
+                "control_read_s": 0.006943708
+              }
+            ],
+            "reason": "output argv root binding",
+            "exitcode": 3,
+            "finished": 1791672157.226488,
+            "elapsed_s": 0.008029000000000001,
+            "sampled_peak_group_rss_bytes": 0,
+            "query_times": [],
+            "refresh_intervals": [],
+            "metadata_locks": [],
+            "exit_code": 3
+          }
+        ]
+      }
+    },
+    {
+      "name": "control protected fields before mutation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "control protected fields after mutation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "request errors did not latch unknown",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "evidence": [
+    {
+      "cli_pid": 73924,
+      "exitcode": 3,
+      "command": [
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+        "--store",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g3_initial/journal_1",
+        "run",
+        "--log",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_01.worker.log",
+        "--timeout",
+        "3",
+        "--",
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+        "H",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+      ],
+      "stdout": "{\"added\": [{\"kind\": \"error\", \"title\": \"\u5efa\u6a21\u547d\u4ee4\u672a\u83b7\u5916\u5c42\u6d41\u7a0b\u653e\u884c\", \"id\": \"e770e6797119\"}, {\"kind\": \"error\", \"title\": \"\u547d\u4ee4\u8fd4\u56de\u5931\u8d25\", \"id\": \"fc006f5eeb88\"}], \"exit_code\": 3, \"metadata_locks\": [{\"wait_s\": 7.625000000000687e-06, \"held_s\": 0.0007919169999999996}, {\"wait_s\": 2.458000000000321e-06, \"held_s\": 0.0004910829999999998}], \"operation\": \"367189a13a91477e919c8b1a9ad80a4f\", \"runtime_status\": \"guard_rejected\"}\n",
+      "stderr": "",
+      "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_01.worker.log",
+      "log_sha256": "56c625dcdda4d08d61753b1a9139fbf78c1e0bcb07b6455e68453006ab3fb031",
+      "receipts": [
+        {
+          "id": "367189a13a91477e919c8b1a9ad80a4f",
+          "command": [
+            "/Library/Developer/CommandLineTools/usr/bin/python3",
+            "-B",
+            "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+            "H",
+            "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+          ],
+          "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_01.worker.log",
+          "status": "guard_rejected",
+          "admission_closed": true,
+          "started": 1791672156.595537,
+          "exitcode": 3,
+          "finished": 1791672156.596755
+        }
+      ]
+    },
+    {
+      "cli_pid": 73926,
+      "exitcode": 3,
+      "command": [
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+        "--store",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g3_initial/journal_2",
+        "run",
+        "--log",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_02.worker.log",
+        "--timeout",
+        "0",
+        "--managed-task",
+        "P51_probe_H",
+        "--",
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+        "H",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+      ],
+      "stdout": "{\"added\": [{\"kind\": \"error\", \"title\": \"\u547d\u4ee4\u8fd4\u56de\u5931\u8d25\", \"id\": \"c9b182b5ffe1\"}], \"exit_code\": 3, \"metadata_locks\": [{\"wait_s\": 6.750000000006751e-06, \"held_s\": 0.00038924999999999377}], \"operation\": \"49cd509425ae4ccb83cae4a3fc902f6d\", \"runtime_status\": \"rejected\"}\n",
+      "stderr": "",
+      "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_02.worker.log",
+      "log_sha256": null,
+      "receipts": [
+        {
+          "id": "49cd509425ae4ccb83cae4a3fc902f6d",
+          "task_id": "P51_probe_H",
+          "command": [
+            "/Library/Developer/CommandLineTools/usr/bin/python3",
+            "-B",
+            "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+            "H",
+            "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+          ],
+          "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_02.worker.log",
+          "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+          "status": "rejected",
+          "confirmed": true,
+          "pid": null,
+          "pgid": null,
+          "started": 1791672156.641883,
+          "control_metrics": [
+            {
+              "control_read_s": 0.007253167000000005
+            }
+          ],
+          "reason": "caller timeout",
+          "exitcode": 3,
+          "finished": 1791672156.650321,
+          "elapsed_s": 0.008438165999999997,
+          "sampled_peak_group_rss_bytes": 0,
+          "query_times": [],
+          "refresh_intervals": [],
+          "metadata_locks": [],
+          "exit_code": 3
+        }
+      ]
+    },
+    {
+      "cli_pid": 73928,
+      "exitcode": 3,
+      "command": [
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+        "--store",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g3_initial/journal_3",
+        "run",
+        "--log",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_03.worker.log",
+        "--timeout",
+        "3",
+        "--managed-task",
+        "P51_not_registered",
+        "--",
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+        "H",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+      ],
+      "stdout": "{\"added\": [{\"kind\": \"error\", \"title\": \"\u547d\u4ee4\u8fd4\u56de\u5931\u8d25\", \"id\": \"26d03be6400e\"}], \"exit_code\": 3, \"metadata_locks\": [{\"wait_s\": 3.4589999999973253e-06, \"held_s\": 0.00046283300000000277}], \"operation\": \"d377434812504c358cb579a074da2716\", \"runtime_status\": \"rejected\"}\n",
+      "stderr": "",
+      "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_03.worker.log",
+      "log_sha256": null,
+      "receipts": [
+        {
+          "id": "d377434812504c358cb579a074da2716",
+          "task_id": "P51_not_registered",
+          "command": [
+            "/Library/Developer/CommandLineTools/usr/bin/python3",
+            "-B",
+            "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+            "H",
+            "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+          ],
+          "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_03.worker.log",
+          "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+          "status": "rejected",
+          "confirmed": true,
+          "pid": null,
+          "pgid": null,
+          "started": 1791672156.689278,
+          "control_metrics": [
+            {
+              "control_read_s": 0.007068708
+            }
+          ],
+          "reason": "managed task ID",
+          "exitcode": 3,
+          "finished": 1791672156.696985,
+          "elapsed_s": 0.007706000000000001,
+          "sampled_peak_group_rss_bytes": 0,
+          "query_times": [],
+          "refresh_intervals": [],
+          "metadata_locks": [],
+          "exit_code": 3
+        }
+      ]
+    },
+    {
+      "cli_pid": 73930,
+      "exitcode": 3,
+      "command": [
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+        "--store",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g3_initial/journal_4",
+        "run",
+        "--log",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_04.worker.log",
+        "--timeout",
+        "3",
+        "--managed-task",
+        "P51_probe_H",
+        "--",
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+        "H",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H",
+        "unregistered"
+      ],
+      "stdout": "{\"added\": [{\"kind\": \"error\", \"title\": \"\u547d\u4ee4\u8fd4\u56de\u5931\u8d25\", \"id\": \"3a3d3ba1e3a5\"}], \"exit_code\": 3, \"metadata_locks\": [{\"wait_s\": 4.54200000000321e-06, \"held_s\": 0.00035166699999999995}], \"operation\": \"53c97693b14848788cd4d2ab428c4951\", \"runtime_status\": \"rejected\"}\n",
+      "stderr": "",
+      "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_04.worker.log",
+      "log_sha256": null,
+      "receipts": [
+        {
+          "id": "53c97693b14848788cd4d2ab428c4951",
+          "task_id": "P51_probe_H",
+          "command": [
+            "/Library/Developer/CommandLineTools/usr/bin/python3",
+            "-B",
+            "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+            "H",
+            "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H",
+            "unregistered"
+          ],
+          "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_04.worker.log",
+          "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+          "status": "rejected",
+          "confirmed": true,
+          "pid": null,
+          "pgid": null,
+          "started": 1791672156.7348511,
+          "control_metrics": [
+            {
+              "control_read_s": 0.006753916999999998
+            }
+          ],
+          "reason": "actual argv binding",
+          "exitcode": 3,
+          "finished": 1791672156.742164,
+          "elapsed_s": 0.0073127919999999985,
+          "sampled_peak_group_rss_bytes": 0,
+          "query_times": [],
+          "refresh_intervals": [],
+          "metadata_locks": [],
+          "exit_code": 3
+        }
+      ]
+    },
+    {
+      "cli_pid": 73932,
+      "exitcode": 3,
+      "command": [
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+        "--store",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g3_initial/journal_5",
+        "run",
+        "--log",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_05.worker.log",
+        "--timeout",
+        "3",
+        "--managed-task",
+        "P51_probe_H",
+        "--",
+        "blender",
+        "--version"
+      ],
+      "stdout": "{\"added\": [{\"kind\": \"error\", \"title\": \"\u547d\u4ee4\u8fd4\u56de\u5931\u8d25\", \"id\": \"19f47aa63000\"}], \"exit_code\": 3, \"metadata_locks\": [{\"wait_s\": 3.7500000000037503e-06, \"held_s\": 0.0004868749999999977}], \"operation\": \"761530052b1444c3874e14eabad005f5\", \"runtime_status\": \"rejected\"}\n",
+      "stderr": "",
+      "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_05.worker.log",
+      "log_sha256": null,
+      "receipts": [
+        {
+          "id": "761530052b1444c3874e14eabad005f5",
+          "task_id": "P51_probe_H",
+          "command": [
+            "blender",
+            "--version"
+          ],
+          "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_05.worker.log",
+          "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+          "status": "rejected",
+          "confirmed": true,
+          "pid": null,
+          "pgid": null,
+          "started": 1791672156.781152,
+          "control_metrics": [
+            {
+              "control_read_s": 0.006890959000000002
+            }
+          ],
+          "reason": "no Blender pilot",
+          "exitcode": 3,
+          "finished": 1791672156.788609,
+          "elapsed_s": 0.007456792000000004,
+          "sampled_peak_group_rss_bytes": 0,
+          "query_times": [],
+          "refresh_intervals": [],
+          "metadata_locks": [],
+          "exit_code": 3
+        }
+      ]
+    },
+    {
+      "cli_pid": 73934,
+      "exitcode": 3,
+      "command": [
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+        "--store",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g3_initial/journal_6",
+        "run",
+        "--log",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g3_initial/wrong_root.log",
+        "--timeout",
+        "3",
+        "--managed-task",
+        "P51_probe_H",
+        "--",
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+        "H",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+      ],
+      "stdout": "{\"added\": [{\"kind\": \"error\", \"title\": \"\u547d\u4ee4\u8fd4\u56de\u5931\u8d25\", \"id\": \"ddee79eeda55\"}], \"exit_code\": 3, \"metadata_locks\": [{\"wait_s\": 3.124999999999656e-06, \"held_s\": 0.00036308399999999963}], \"operation\": \"3d42f09a7f8c43e981b6b2e9ce22b2da\", \"runtime_status\": \"rejected\"}\n",
+      "stderr": "",
+      "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g3_initial/wrong_root.log",
+      "log_sha256": null,
+      "receipts": [
+        {
+          "id": "3d42f09a7f8c43e981b6b2e9ce22b2da",
+          "task_id": "P51_probe_H",
+          "command": [
+            "/Library/Developer/CommandLineTools/usr/bin/python3",
+            "-B",
+            "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+            "H",
+            "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+          ],
+          "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g3_initial/wrong_root.log",
+          "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+          "status": "rejected",
+          "confirmed": true,
+          "pid": null,
+          "pgid": null,
+          "started": 1791672156.826273,
+          "control_metrics": [
+            {
+              "control_read_s": 0.00717775
+            }
+          ],
+          "reason": "log root",
+          "exitcode": 3,
+          "finished": 1791672156.834466,
+          "elapsed_s": 0.008191917,
+          "sampled_peak_group_rss_bytes": 0,
+          "query_times": [],
+          "refresh_intervals": [],
+          "metadata_locks": [],
+          "exit_code": 3
+        }
+      ]
+    },
+    {
+      "cli_pid": 73938,
+      "exitcode": 3,
+      "command": [
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+        "--store",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g3_initial/journal_7",
+        "run",
+        "--log",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_07.worker.log",
+        "--timeout",
+        "3",
+        "--managed-task",
+        "P51_probe_H",
+        "--",
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+        "H",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+      ],
+      "stdout": "{\"added\": [{\"kind\": \"error\", \"title\": \"\u547d\u4ee4\u8fd4\u56de\u5931\u8d25\", \"id\": \"1b9ece65ed8d\"}], \"exit_code\": 3, \"metadata_locks\": [{\"wait_s\": 3.54200000000221e-06, \"held_s\": 0.00037800000000000333}], \"operation\": \"e0e064126f74484d839e966315fde224\", \"runtime_status\": \"rejected\"}\n",
+      "stderr": "",
+      "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_07.worker.log",
+      "log_sha256": null,
+      "receipts": [
+        {
+          "id": "e0e064126f74484d839e966315fde224",
+          "task_id": "P51_probe_H",
+          "command": [
+            "/Library/Developer/CommandLineTools/usr/bin/python3",
+            "-B",
+            "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+            "H",
+            "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+          ],
+          "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_07.worker.log",
+          "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+          "status": "rejected",
+          "confirmed": true,
+          "pid": null,
+          "pgid": null,
+          "started": 1791672156.927158,
+          "control_metrics": [
+            {
+              "control_read_s": 0.007311957999999997
+            }
+          ],
+          "reason": "trial expired or exceeds activation bound",
+          "exitcode": 3,
+          "finished": 1791672156.9348989,
+          "elapsed_s": 0.007740832999999999,
+          "sampled_peak_group_rss_bytes": 0,
+          "query_times": [],
+          "refresh_intervals": [],
+          "metadata_locks": [],
+          "exit_code": 3
+        }
+      ]
+    },
+    {
+      "cli_pid": 73942,
+      "exitcode": 3,
+      "command": [
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+        "--store",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g3_initial/journal_8",
+        "run",
+        "--log",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_08.worker.log",
+        "--timeout",
+        "3",
+        "--managed-task",
+        "P51_probe_H",
+        "--",
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+        "H",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+      ],
+      "stdout": "{\"added\": [{\"kind\": \"error\", \"title\": \"\u547d\u4ee4\u8fd4\u56de\u5931\u8d25\", \"id\": \"ff8a8db646cd\"}], \"exit_code\": 3, \"metadata_locks\": [{\"wait_s\": 5.2499999999983116e-06, \"held_s\": 0.0003997079999999986}], \"operation\": \"d57ea03ec8a54b2abd8e8f6382589dff\", \"runtime_status\": \"rejected\"}\n",
+      "stderr": "",
+      "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_08.worker.log",
+      "log_sha256": null,
+      "receipts": [
+        {
+          "id": "d57ea03ec8a54b2abd8e8f6382589dff",
+          "task_id": "P51_probe_H",
+          "command": [
+            "/Library/Developer/CommandLineTools/usr/bin/python3",
+            "-B",
+            "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+            "H",
+            "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+          ],
+          "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_08.worker.log",
+          "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+          "status": "rejected",
+          "confirmed": true,
+          "pid": null,
+          "pgid": null,
+          "started": 1791672157.076677,
+          "control_metrics": [
+            {
+              "control_read_s": 0.007213834000000002
+            }
+          ],
+          "reason": "trial inactive",
+          "exitcode": 3,
+          "finished": 1791672157.0841658,
+          "elapsed_s": 0.007487833999999999,
+          "sampled_peak_group_rss_bytes": 0,
+          "query_times": [],
+          "refresh_intervals": [],
+          "metadata_locks": [],
+          "exit_code": 3
+        }
+      ]
+    },
+    {
+      "cli_pid": 73948,
+      "exitcode": 3,
+      "command": [
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+        "--store",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g3_initial/journal_9",
+        "run",
+        "--log",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_09.worker.log",
+        "--timeout",
+        "3",
+        "--managed-task",
+        "P51_probe_H",
+        "--",
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+        "H",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+      ],
+      "stdout": "{\"added\": [{\"kind\": \"error\", \"title\": \"\u547d\u4ee4\u8fd4\u56de\u5931\u8d25\", \"id\": \"ea83e5949d0f\"}], \"exit_code\": 3, \"metadata_locks\": [{\"wait_s\": 3.4169999999986156e-06, \"held_s\": 0.00038749999999999896}], \"operation\": \"cba8823400364e17b09d69348bafacf8\", \"runtime_status\": \"rejected\"}\n",
+      "stderr": "",
+      "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_09.worker.log",
+      "log_sha256": null,
+      "receipts": [
+        {
+          "id": "cba8823400364e17b09d69348bafacf8",
+          "task_id": "P51_probe_H",
+          "command": [
+            "/Library/Developer/CommandLineTools/usr/bin/python3",
+            "-B",
+            "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+            "H",
+            "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+          ],
+          "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_09.worker.log",
+          "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+          "status": "rejected",
+          "confirmed": true,
+          "pid": null,
+          "pgid": null,
+          "started": 1791672157.218459,
+          "control_metrics": [
+            {
+              "control_read_s": 0.006943708
+            }
+          ],
+          "reason": "output argv root binding",
+          "exitcode": 3,
+          "finished": 1791672157.226488,
+          "elapsed_s": 0.008029000000000001,
+          "sampled_peak_group_rss_bytes": 0,
+          "query_times": [],
+          "refresh_intervals": [],
+          "metadata_locks": [],
+          "exit_code": 3
+        }
+      ]
+    }
+  ],
+  "samples": [
+    {
+      "time": 0.013869583,
+      "query_s": 0.018772334,
+      "gap_s": null,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.056237125,
+      "query_s": 0.023456667,
+      "gap_s": 0.042367542,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.100244125,
+      "query_s": 0.017319916000000005,
+      "gap_s": 0.044007000000000004,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.143074791,
+      "query_s": 0.018129375000000003,
+      "gap_s": 0.042830666,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.187943166,
+      "query_s": 0.01831633299999999,
+      "gap_s": 0.04486837499999999,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.232982666,
+      "query_s": 0.01656966600000001,
+      "gap_s": 0.04503950000000001,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.276380375,
+      "query_s": 0.017849958,
+      "gap_s": 0.043397709000000007,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.31805225,
+      "query_s": 0.019167957999999985,
+      "gap_s": 0.04167187499999997,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.363110625,
+      "query_s": 0.019119125000000015,
+      "gap_s": 0.04505837500000004,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.407515291,
+      "query_s": 0.018471249999999995,
+      "gap_s": 0.04440466599999998,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.449372,
+      "query_s": 0.01884137500000005,
+      "gap_s": 0.04185670899999999,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.492171958,
+      "query_s": 0.01837779199999995,
+      "gap_s": 0.04279995800000003,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.533469291,
+      "query_s": 0.017265874999999986,
+      "gap_s": 0.041297332999999936,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.578533666,
+      "query_s": 0.017318583,
+      "gap_s": 0.045064375000000045,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.62278975,
+      "query_s": 0.017132458000000073,
+      "gap_s": 0.04425608400000003,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.667841875,
+      "query_s": 0.016992125000000025,
+      "gap_s": 0.045052125,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.709721458,
+      "query_s": 0.018822832999999983,
+      "gap_s": 0.04187958299999994,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    }
+  ],
+  "observer_error": [],
+  "observer_joined": true,
+  "observer_process": {
+    "pid": 73923,
+    "exitcode": 0,
+    "stdout": "{\"pid\": 73923, \"error\": null, \"samples\": 17}\n",
+    "stderr": "",
+    "clock": "observer process monotonic; never subtracted from coordinator or workload clocks"
+  },
+  "cleanup": [
+    {
+      "pid": 73924,
+      "exitcode": 3
+    },
+    {
+      "pid": 73926,
+      "exitcode": 3
+    },
+    {
+      "pid": 73928,
+      "exitcode": 3
+    },
+    {
+      "pid": 73930,
+      "exitcode": 3
+    },
+    {
+      "pid": 73932,
+      "exitcode": 3
+    },
+    {
+      "pid": 73934,
+      "exitcode": 3
+    },
+    {
+      "pid": 73938,
+      "exitcode": 3
+    },
+    {
+      "pid": 73942,
+      "exitcode": 3
+    },
+    {
+      "pid": 73948,
+      "exitcode": 3
+    }
+  ],
+  "remaining_owned_groups": [],
+  "control_original_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390",
+  "control_final_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390",
+  "gate_metrics": [
+    {
+      "wait_s": 5.45800000001373e-06,
+      "held_s": 0.04834791699999996
+    },
+    {
+      "wait_s": 1.0791999999981705e-05,
+      "held_s": 0.051600541
+    },
+    {
+      "wait_s": 2.4160000000050808e-06,
+      "held_s": 0.04895662500000003
+    },
+    {
+      "wait_s": 4.583999999918653e-06,
+      "held_s": 0.04892724999999998
+    },
+    {
+      "wait_s": 2.500000000016378e-06,
+      "held_s": 0.04701787499999999
+    },
+    {
+      "wait_s": 5.416000000035837e-06,
+      "held_s": 0.04972479200000002
+    },
+    {
+      "wait_s": 3.87500000009755e-06,
+      "held_s": 0.019662499999999916
+    }
+  ],
+  "failure": null,
+  "passed": true
+}

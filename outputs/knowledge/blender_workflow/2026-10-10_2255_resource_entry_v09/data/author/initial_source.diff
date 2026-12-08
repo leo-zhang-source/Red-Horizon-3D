@@ -1,0 +1,96 @@
+--- P51/project_journal.py
++++ P52/project_journal.py
+@@ -45,6 +45,14 @@
+         atomic(state_path,state)
+     return added
+ 
++def status_is_complete(status):
++    # Each positive whole token is independent; an immediately preceding "not"
++    # negates that token. Other failure/pending qualifiers describe its scope.
++    if not isinstance(status,str):return False
++    tokens=re.findall(r'[a-z0-9]+',status.casefold())
++    return any(token in {'complete','completed','delivered','validated'} and
++               (i==0 or tokens[i-1]!='not') for i,token in enumerate(tokens))
++
+ def main():
+     parser=argparse.ArgumentParser();parser.add_argument('--store',type=Path,default=DEFAULT)
+     sub=parser.add_subparsers(dest='action',required=True)
+@@ -89,11 +97,11 @@
+         registry=json.loads((ROOT/'docs/run_registry.json').read_text())
+         for run_id,meta in registry['runs'].items():
+             if run_id in prior['runs']:continue
+-            if not any(word in meta.get('status','') for word in ['complete','delivered','validated']):continue
++            if not status_is_complete(meta.get('status','')):continue
+             candidates=list((ROOT/'outputs').glob('**/'+run_id))
+             if len(candidates)!=1:continue
+             batch=candidates[0];evidence=[str(batch/q) for q in meta.get('primary_outputs',[]) if (batch/q).exists()]
+-            records.append(note('lesson','批次完成：'+meta.get('title',run_id),'已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。','；'.join(evidence),status='完成元数据已记录，经验待核实',identity='run:'+run_id))
++            records.append(note('lesson','批次完成：'+meta.get('title',run_id),f"登记原始状态：{meta.get('status','')}。这只是元数据中的完成标记，不代表验收通过；可复用经验须根据报告核实后补充。",'；'.join(evidence),status='完成元数据已记录，经验待核实',identity='run:'+run_id))
+             for path in (batch/'logs').glob('*.log'):records.extend(scan_log(path))
+             run_ids.append(run_id)
+     added=commit(store,records,run_ids)
+--- P51/resource_runtime.py
++++ P52/resource_runtime.py
+@@ -1,4 +1,4 @@
+-"""P51 bounded managed command entry; cooperative control, not an OS sandbox."""
++"""P52 bounded managed command entry; cooperative control, not an OS sandbox."""
+ from pathlib import Path
+ from datetime import datetime,timezone
+ import copy,hashlib,json,math,os,signal,subprocess,sys,time,uuid
+@@ -7,10 +7,10 @@
+ import journal_runtime as J
+ from blender_workflow_guard import command_hash
+ BASE=ROOT/'config/resource_runtime';CONTROL=ROOT/'config/blender_workflow_control.json'
+-BATCH=ROOT/'outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08'
+-PROBE=BATCH/'scripts/tests/p51_probe_worker.py'
+-IDS={'P51_probe_H':'heavy','P51_probe_L1':'light','P51_probe_L2':'light'}
+-OWNER='01a1242b-5d4d-7003-8516-06c839552852';TRIAL='P51_RESOURCE_ENTRY_TRIAL'
++BATCH=ROOT/'outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09'
++PROBE=BATCH/'scripts/tests/p52_probe_worker.py'
++IDS={'P52_probe_H':'heavy','P52_probe_L1':'light','P52_probe_L2':'light'}
++OWNER='01a1242b-5d4d-7003-8516-06c839552852';TRIAL='P52_RESOURCE_ENTRY_TRIAL'
+ CODE=hashlib.sha256(Path(__file__).read_bytes()).hexdigest();METRICS=[]
+ class Rejected(Exception):pass
+ class Unknown(Exception):pass
+@@ -42,6 +42,14 @@
+  payload(v,cap);J.atomic(path,v)
+ def sig(p):
+  s=p.stat();return (s.st_dev,s.st_ino,s.st_size,s.st_mtime_ns,s.st_ctime_ns)
++def verify_binding_identities(bindings):
++ # The input was already authorized and hashed. Losing that binding is Unknown,
++ # even before Popen; it must not take the confirmed-cancellation branch.
++ try:
++  for path,expected in bindings:
++   if sig(path)!=expected:raise Unknown('registered input identity changed before launch')
++ except OSError as exc:raise Unknown('registered input stat unavailable before launch') from exc
++
+ def evidence(e):
+  try:return _evidence(e)
+  except (Rejected,OSError,ValueError,TypeError,KeyError) as exc:raise Unknown('registered evidence unavailable or changed') from exc
+@@ -57,7 +65,7 @@
+  try:
+   need(type(d) is dict and type(d.get('schema_version')) is int and d['schema_version']==1,'control schema');need(d.get('project_phase')=='user_paused' and d.get('user_pause',{}).get('active') is True,'production pause invariant')
+   trial=d.get('bounded_trial');need(type(trial) is dict and trial.get('active') is True and trial.get('id')==TRIAL,'trial inactive');need(trial.get('allowed_task_ids')==list(IDS),'trial IDs')
+-  deadline=datetime.fromisoformat(trial['hard_stop_at']);need(deadline.tzinfo is not None and datetime.now(timezone.utc)<deadline<=datetime.fromisoformat('2026-10-10T22:51:45.195498+00:00'),'trial expired or exceeds activation bound');bindings=[evidence(trial['authorization_evidence']),evidence(trial['plan'])]
++  deadline=datetime.fromisoformat(trial['hard_stop_at']);need(deadline.tzinfo is not None and datetime.now(timezone.utc)<deadline<=datetime.fromisoformat('2026-10-11T06:20:11.910095+00:00'),'trial expired or exceeds activation bound');bindings=[evidence(trial['authorization_evidence']),evidence(trial['plan'])]
+   need(task_id in IDS and type(d.get('tasks')) is dict,'managed task ID');t=d['tasks'].get(task_id);need(type(t) is dict,'registered managed task')
+   required={'operation','role','thread_id','writes_model','scope_revision','commands_sha256','inputs','task_evidence','authorization_evidence','output_roots','log_roots','resource'};need(set(t)==required,'task fields')
+   need(t['operation']=='runtime_probe' and t['role']=='technical' and t['thread_id']==OWNER and t['writes_model'] is False and t['scope_revision']==d.get('scope_revision'),'task role/scope')
+@@ -116,7 +124,7 @@
+ def pause_trial():
+  op=uuid.uuid4().hex
+  with J.transaction(BASE):
+-  d,before=read(CONTROL,4194304);need(type(d.get('bounded_trial')) is dict and d['bounded_trial'].get('id')==TRIAL,'P51 trial required');d['bounded_trial']['active']=False;raw=payload(d,4194304);J.atomic(CONTROL,d)
++  d,before=read(CONTROL,4194304);need(type(d.get('bounded_trial')) is dict and d['bounded_trial'].get('id')==TRIAL,'P52 trial required');d['bounded_trial']['active']=False;raw=payload(d,4194304);J.atomic(CONTROL,d)
+   receipt={'id':op,'kind':'pause_request','trial':TRIAL,'status':'request_committed','active':False,'group_exit_confirmed':False,'control_before_sha256':before,'control_after_sha256':hashlib.sha256(raw).hexdigest(),'committed_utc':datetime.now(timezone.utc).isoformat(),'backend_sha256':CODE,'gate':str(BASE/'journal.lock')};put(BASE/'operations'/(op+'.json'),receipt)
+  return receipt
+ def execute(store,command,log,timeout,task_id,rejection=None,cwd=None):
+@@ -136,7 +144,7 @@
+      s['slots'][slot]=op;s['operations'][op].update(slot=slot,status='reserved',control_sha256=digest);put(BASE/'ledger.json',s)
+    if slot is None:time.sleep(.025)
+   with J.transaction(BASE):
+-   s=load_ledger();need(not denied() and not store_denied(store),'canonical or journal admission denied');_,actual_digest=read(CONTROL,4194304);need(actual_digest==digest,'control changed at launch');need(datetime.now(timezone.utc)<deadline,'trial expired at launch');need(all(sig(p)==a for p,a in bindings),'inputs changed at launch')
++   s=load_ledger();need(not denied() and not store_denied(store),'canonical or journal admission denied');_,actual_digest=read(CONTROL,4194304);need(actual_digest==digest,'control changed at launch');need(datetime.now(timezone.utc)<deadline,'trial expired at launch');verify_binding_identities(bindings)
+    out=log.open('x');proc=subprocess.Popen(command,cwd=cwd or ROOT,stdout=out,stderr=subprocess.STDOUT,start_new_session=True,env={**os.environ,'PYTHONDONTWRITEBYTECODE':'1'});launched=time.monotonic();s['operations'][op].update(status='running',pid=proc.pid,started=launched);put(BASE/'ledger.json',s);receipt.update(status='running',pid=proc.pid,pgid=proc.pid,control_sha256=digest)
+   while True:
+    refreshed=time.monotonic()

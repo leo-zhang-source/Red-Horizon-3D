@@ -1,0 +1,24 @@
+{
+  "title": "真实资源执行入口试验：输入异常持久拒绝未满足，已回滚",
+  "version": "v08",
+  "status": "closed_failed_incomplete_rolled_back",
+  "source_runs": [
+    "2026-10-10_1502_resource_validation_v07",
+    "2026-10-10_1520_resource_entry_plan_v51"
+  ],
+  "primary_outputs": [
+    "reports/DELIVERY.md",
+    "reports/IMPLEMENTATION.md",
+    "reports/REVIEW.md",
+    "data/review/FINAL_REVIEW_RECEIPT.json",
+    "data/closeout_receipt.json",
+    "data/state.json"
+  ],
+  "tags": [
+    "blender_workflow",
+    "resource_entry",
+    "bounded_failure",
+    "rollback"
+  ],
+  "global_registration": "root_on_delivery"
+}

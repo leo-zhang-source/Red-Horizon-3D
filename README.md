@@ -19,6 +19,10 @@ git lfs pull
 
 此仓库目前交付源码和资源，未发布 macOS／Windows 可执行安装包。
 
+## 实时工作进度
+
+在 Mac 上打开 `current/progress_dashboard/打开进度网站.command`，即可启动本机进度网页。它每两秒读取现有工作记录，用中文显示母舰建模的整体进展、各分工最后做到哪里、阻塞和历史预览。它不会启动模型制作；记录的时间与网页连接时间分别显示。重启电脑后再次双击即可。详见 [进度网站使用说明](outputs/knowledge/blender_workflow/2026-10-10_1256_dashboard_readability_v02/reports/修改说明.md)。
+
 ## 当前玩法
 
 游戏名称：**Red Horizon 3D**。打开 [Godot 工程](godot_project/project.godot)，F5 进入 v11 机库；上左侧楼梯，平视飞机按 E／点击，自动完成约6.8秒登机与准备。然后按住 W／RT 沿中央路线飞出机库，机库内松开减速；机尾与追尾镜头出门后自动开放自由飞行：W/S加减速、A/D转向、↑/↓俯仰、Q/E滚转，R重来。目前暂时取消水平飞行距离限制，保留高度保护。详见 [本轮交付](outputs/game/levels/red_horizon_hangar/intro/2026-09-13_1459_distance_limit_off_v12/reports/delivery.md) 和 [阶段进度](docs/HANGAR_INTRO_PROGRESS.md)。

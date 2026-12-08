@@ -1,0 +1,24 @@
+{
+  "task": "P51_REAL_JOURNAL_ENTRY_INTEGRATION",
+  "status": "closed_failed_incomplete_rolled_back",
+  "decision": "FAIL_INCOMPLETE_STATIC_INPUT_PERSISTENCE",
+  "program_checks": "groups1_to4_partial_evidence; groups5_to6_not_run",
+  "visual_review": "not_applicable_no_models",
+  "user_acceptance": "not_requested_no_delivery",
+  "installed": false,
+  "production_paused": true,
+  "isolation": "deferred_by_user_not_passed",
+  "source_freeze": "data/author/freeze_initial.json",
+  "review": "data/review/FINAL_REVIEW_RECEIPT.json",
+  "closeout": "data/closeout_receipt.json",
+  "cost": {
+    "prior_execution_s": 46.508891223,
+    "author_p51_execution_s": 0.02492525,
+    "review_p51_execution_s": 5.724984832,
+    "p51_new_execution_s": 5.7499100819999995,
+    "cumulative_execution_s": 52.258801305,
+    "group2_cumulative_s": 1.729416791
+  },
+  "failure": "Final locked input identity-change/stat-failure branch may become confirmed cancelled and clear stopping without durable Unknown. Static source finding, not an executed timing-window counterexample.",
+  "next": "P must select and bind a limited input-persistence repair before any new attempt; no task dispatched."
+}

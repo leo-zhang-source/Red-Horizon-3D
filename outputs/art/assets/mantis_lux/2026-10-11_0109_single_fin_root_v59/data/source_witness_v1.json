@@ -1,0 +1,211 @@
+{
+  "scope": "saved actual Blender arrays only; no model rebuild",
+  "source_counts": {
+    "hull.upper": 1909,
+    "hull.lower": 1910,
+    "ext.repair_skin.upper": 22,
+    "ext.repair_skin.lower": 22
+  },
+  "local_source_candidates": 122,
+  "processed_polygons": 676,
+  "witness": {
+    "profile_cell": [
+      12,
+      0
+    ],
+    "source": {
+      "object": "hull.upper",
+      "triangle": 1100,
+      "world_vertices": [
+        [
+          535.5,
+          -232.5,
+          183.0
+        ],
+        [
+          813.9600219726562,
+          -326.0999755859375,
+          105.0
+        ],
+        [
+          921.1199951171875,
+          -491.4000244140625,
+          105.0
+        ]
+      ],
+      "signed_xy_area": -35999.284358642995
+    },
+    "polygon": [
+      [
+        785.5394287109375,
+        -345.5,
+        120.48359680175781,
+        0
+      ],
+      [
+        788.2479858398438,
+        -345.5,
+        124.52192433675131,
+        0.07407407407407406
+      ],
+      [
+        807.8482666015625,
+        -361.125,
+        122.22869110107422,
+        0.07407407407407406
+      ]
+    ],
+    "area": 21.160602569580078,
+    "probes": [
+      {
+        "xy": [
+          785.5394287109375,
+          -345.5
+        ],
+        "source_z": 119.68342691381686,
+        "delta": 0.0,
+        "hits": [
+          {
+            "object": "hull.upper",
+            "triangle": 1100,
+            "z": 119.68342691381686,
+            "normal_xy_area_signed": -35999.284358642995
+          },
+          {
+            "object": "hull.upper",
+            "triangle": 1102,
+            "z": 109.18342950912997,
+            "normal_xy_area_signed": 35999.277995727956
+          },
+          {
+            "object": "hull.lower",
+            "triangle": 1100,
+            "z": -59.18883424039787,
+            "normal_xy_area_signed": -35999.284358642995
+          },
+          {
+            "object": "hull.lower",
+            "triangle": 1102,
+            "z": -68.18883568778402,
+            "normal_xy_area_signed": 35999.277995727956
+          }
+        ]
+      },
+      {
+        "xy": [
+          788.2479858398438,
+          -345.5
+        ],
+        "source_z": 118.71333760721517,
+        "delta": 0.0,
+        "hits": [
+          {
+            "object": "hull.upper",
+            "triangle": 1100,
+            "z": 118.71333760721517,
+            "normal_xy_area_signed": -35999.284358642995
+          },
+          {
+            "object": "hull.upper",
+            "triangle": 1102,
+            "z": 108.21334003106384,
+            "normal_xy_area_signed": 35999.277995727956
+          },
+          {
+            "object": "hull.lower",
+            "triangle": 1100,
+            "z": -58.64782289633153,
+            "normal_xy_area_signed": -35999.284358642995
+          },
+          {
+            "object": "hull.lower",
+            "triangle": 1102,
+            "z": -67.64782424809329,
+            "normal_xy_area_signed": 35999.277995727956
+          }
+        ]
+      },
+      {
+        "xy": [
+          807.8482666015625,
+          -361.125
+        ],
+        "source_z": 115.32123913836223,
+        "delta": -0.011759573547834634,
+        "hits": [
+          {
+            "object": "hull.upper",
+            "triangle": 1112,
+            "z": 115.33299871191007,
+            "normal_xy_area_signed": 5435.690963964909
+          },
+          {
+            "object": "hull.upper",
+            "triangle": 1100,
+            "z": 115.32123913836223,
+            "normal_xy_area_signed": -35999.284358642995
+          },
+          {
+            "object": "hull.upper",
+            "triangle": 1114,
+            "z": 104.83299175041314,
+            "normal_xy_area_signed": -5435.694626074284
+          },
+          {
+            "object": "hull.upper",
+            "triangle": 1102,
+            "z": 104.82124096265349,
+            "normal_xy_area_signed": 35999.277995727956
+          },
+          {
+            "object": "hull.upper",
+            "triangle": 1475,
+            "z": 101.45929135594248,
+            "normal_xy_area_signed": -7436.455315429717
+          },
+          {
+            "object": "hull.upper",
+            "triangle": 1477,
+            "z": 90.9592936662571,
+            "normal_xy_area_signed": 7436.460167724639
+          }
+        ]
+      },
+      {
+        "xy": [
+          793.8785603841146,
+          -350.7083333333333
+        ],
+        "source_z": 117.90600121979806,
+        "delta": 0.0,
+        "hits": [
+          {
+            "object": "hull.upper",
+            "triangle": 1100,
+            "z": 117.90600121979806,
+            "normal_xy_area_signed": -35999.284358642995
+          },
+          {
+            "object": "hull.upper",
+            "triangle": 1102,
+            "z": 107.40600350094908,
+            "normal_xy_area_signed": 35999.277995727956
+          },
+          {
+            "object": "hull.lower",
+            "triangle": 1100,
+            "z": -58.19757760334891,
+            "normal_xy_area_signed": -35999.284358642995
+          },
+          {
+            "object": "hull.lower",
+            "triangle": 1102,
+            "z": -67.1975788755293,
+            "normal_xy_area_signed": 35999.277995727956
+          }
+        ]
+      }
+    ]
+  },
+  "seconds": 0.269448959
+}

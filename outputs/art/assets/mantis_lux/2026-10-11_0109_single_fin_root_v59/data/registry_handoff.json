@@ -1,0 +1,22 @@
+{
+  "run_id": "2026-10-11_0109_single_fin_root_v59",
+  "title": "P53单鳍根部初始执行：源包络资格失败未保存候选",
+  "status": "closed_initial_failed_waiting_P_correction",
+  "source_runs": [
+    "2026-10-06_2021_orientation_fix_v06",
+    "2026-10-07_2319_b_design_blockout_v14",
+    "2026-10-11_0101_modeling_resume_plan_v53"
+  ],
+  "primary_outputs": [
+    "reports/INITIAL_RESULT.md",
+    "data/registration_initial.json",
+    "data/build_failure.json",
+    "data/supplemental_freeze.json"
+  ],
+  "tags": [
+    "b1",
+    "fin",
+    "initial_failed"
+  ],
+  "registry_owner": "P"
+}

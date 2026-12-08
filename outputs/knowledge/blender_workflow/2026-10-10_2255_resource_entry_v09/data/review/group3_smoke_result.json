@@ -1,0 +1,209 @@
+{
+  "source_hashes": {
+    "project_journal.py": "41765a76ce1142a6d30fe7932612170d863f71dae0332f7e8681cef46275a9e1",
+    "resource_runtime.py": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+    "p52_probe_worker.py": "c039ac6fed051326bed6e8ffd39c04b11f5a6a8af02b545e3f9eadbafe5d77cb"
+  },
+  "checks": [
+    {
+      "name": "installed exact project_journal.py",
+      "passed": true
+    },
+    {
+      "name": "installed exact resource_runtime.py",
+      "passed": true
+    },
+    {
+      "name": "actual CLI completes",
+      "passed": true
+    },
+    {
+      "name": "backend binding and confirmed success",
+      "passed": true
+    },
+    {
+      "name": "actual command and exclusive log",
+      "passed": true
+    },
+    {
+      "name": "actual leader marker bound",
+      "passed": true
+    },
+    {
+      "name": "independent observer exited clean",
+      "passed": true
+    },
+    {
+      "name": "observer saw actual worker/child",
+      "passed": true
+    },
+    {
+      "name": "owned process group empty",
+      "passed": true
+    },
+    {
+      "name": "canonical slots settled",
+      "passed": true
+    },
+    {
+      "name": "backend query/refresh/lock bounds",
+      "passed": true
+    }
+  ],
+  "receipt": {
+    "id": "72f846e0895543e7bd63da902ab7f665",
+    "task_id": "P52_probe_H",
+    "command": [
+      "/Library/Developer/CommandLineTools/usr/bin/python3",
+      "-B",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/scripts/tests/p52_probe_worker.py",
+      "H",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/probe_markers/H"
+    ],
+    "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/review/group3_actual.log",
+    "backend_sha256": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+    "status": "completed",
+    "confirmed": true,
+    "pid": 94567,
+    "pgid": 94567,
+    "started": 1791698929.222518,
+    "control_metrics": [
+      {
+        "control_read_s": 0.008056374999999998
+      },
+      {
+        "control_read_s": 0.006467792
+      },
+      {
+        "control_read_s": 0.006597791000000006
+      },
+      {
+        "control_read_s": 0.007653875000000004
+      },
+      {
+        "control_read_s": 0.008232249999999997
+      },
+      {
+        "control_read_s": 0.006993791999999999
+      },
+      {
+        "control_read_s": 0.006875041000000026
+      },
+      {
+        "control_read_s": 0.007318708000000007
+      },
+      {
+        "control_read_s": 0.006724167000000003
+      },
+      {
+        "control_read_s": 0.006935375000000021
+      },
+      {
+        "control_read_s": 0.007207291999999976
+      },
+      {
+        "control_read_s": 0.007893416000000042
+      },
+      {
+        "control_read_s": 0.006927457999999942
+      },
+      {
+        "control_read_s": 0.006865582999999953
+      },
+      {
+        "control_read_s": 0.00856458399999993
+      },
+      {
+        "control_read_s": 0.006985415999999911
+      },
+      {
+        "control_read_s": 0.006752332999999999
+      }
+    ],
+    "control_sha256": "03315caedab2487850f6e49c6086989e1fa36f2a6dc2a77bfeac34fc3257961d",
+    "exitcode": 0,
+    "finished": 1791698930.010688,
+    "elapsed_s": 0.788169667,
+    "sampled_peak_group_rss_bytes": 18989056,
+    "query_times": [
+      0.02054808300000001,
+      0.017413082999999996,
+      0.01720454199999999,
+      0.015316083000000008,
+      0.02487337500000003,
+      0.017012250000000007,
+      0.01764154200000001,
+      0.016816790999999998,
+      0.019661750000000033,
+      0.01742233400000004,
+      0.018939916999999973,
+      0.016466416999999955,
+      0.015948290999999948,
+      0.016248249999999964,
+      0.017701333999999957
+    ],
+    "refresh_intervals": [
+      0.05777183300000001,
+      0.05446200000000001,
+      0.054755708999999986,
+      0.052196874999999976,
+      0.06039533300000005,
+      0.05455879199999997,
+      0.05285054100000003,
+      0.05514712500000002,
+      0.05869379199999991,
+      0.053751667,
+      0.056207833000000096,
+      0.052101167000000004,
+      0.053262166
+    ],
+    "metadata_locks": [
+      {
+        "wait_s": 5.083000000002946e-06,
+        "held_s": 0.0011099999999999999
+      },
+      {
+        "wait_s": 3.374999999999906e-06,
+        "held_s": 0.0005992499999999956
+      },
+      {
+        "wait_s": 1.5000000000015001e-06,
+        "held_s": 0.009668207999999998
+      },
+      {
+        "wait_s": 5.667000000042499e-06,
+        "held_s": 0.000501541999999966
+      }
+    ],
+    "exit_code": 0
+  },
+  "cli": {
+    "argv": [
+      "/Library/Developer/CommandLineTools/usr/bin/python3",
+      "-B",
+      "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+      "--store",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group3/cli_store",
+      "run",
+      "--log",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/review/group3_actual.log",
+      "--timeout",
+      "3",
+      "--managed-task",
+      "P52_probe_H",
+      "--",
+      "/Library/Developer/CommandLineTools/usr/bin/python3",
+      "-B",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/scripts/tests/p52_probe_worker.py",
+      "H",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/probe_markers/H"
+    ],
+    "stdout": "{\"added\": [], \"exit_code\": 0, \"metadata_locks\": [{\"wait_s\": 5.083000000002946e-06, \"held_s\": 0.0011099999999999999}, {\"wait_s\": 3.374999999999906e-06, \"held_s\": 0.0005992499999999956}, {\"wait_s\": 1.5000000000015001e-06, \"held_s\": 0.009668207999999998}, {\"wait_s\": 5.667000000042499e-06, \"held_s\": 0.000501541999999966}, {\"wait_s\": 1.792000000055971e-06, \"held_s\": 0.00039204199999998135}], \"operation\": \"72f846e0895543e7bd63da902ab7f665\", \"runtime_status\": \"completed\"}\n",
+    "stderr": "",
+    "exit": 0
+  },
+  "observer_sha256": "8dbf6ca4b1bf8f866f2671c8d0c4a93320efcbfc2925df146db72d19fabab11e",
+  "remaining_groups": [],
+  "passed": true,
+  "elapsed_s": 0.892007334
+}

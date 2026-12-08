@@ -1,0 +1,32 @@
+{
+  "id": "d57ea03ec8a54b2abd8e8f6382589dff",
+  "task_id": "P51_probe_H",
+  "command": [
+    "/Library/Developer/CommandLineTools/usr/bin/python3",
+    "-B",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+    "H",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+  ],
+  "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_08.worker.log",
+  "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+  "status": "rejected",
+  "confirmed": true,
+  "pid": null,
+  "pgid": null,
+  "started": 1791672157.076677,
+  "control_metrics": [
+    {
+      "control_read_s": 0.007213834000000002
+    }
+  ],
+  "reason": "trial inactive",
+  "exitcode": 3,
+  "finished": 1791672157.0841658,
+  "elapsed_s": 0.007487833999999999,
+  "sampled_peak_group_rss_bytes": 0,
+  "query_times": [],
+  "refresh_intervals": [],
+  "metadata_locks": [],
+  "exit_code": 3
+}

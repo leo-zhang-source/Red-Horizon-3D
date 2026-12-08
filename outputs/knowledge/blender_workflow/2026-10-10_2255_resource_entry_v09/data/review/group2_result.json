@@ -1,0 +1,26 @@
+{
+  "group": "2",
+  "passed": true,
+  "checks": [],
+  "calls": [
+    {
+      "case": "sync",
+      "exit": 0,
+      "stdout": "{\"passed\": true, \"checks\": 34, \"elapsed_s\": 0.11891287499999999}\n",
+      "stderr": ""
+    }
+  ],
+  "error": null,
+  "source_hashes": {
+    "project_journal.py": "41765a76ce1142a6d30fe7932612170d863f71dae0332f7e8681cef46275a9e1",
+    "resource_runtime.py": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+    "p52_probe_worker.py": "c039ac6fed051326bed6e8ffd39c04b11f5a6a8af02b545e3f9eadbafe5d77cb"
+  },
+  "source_after": {
+    "project_journal.py": "41765a76ce1142a6d30fe7932612170d863f71dae0332f7e8681cef46275a9e1",
+    "resource_runtime.py": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+    "p52_probe_worker.py": "c039ac6fed051326bed6e8ffd39c04b11f5a6a8af02b545e3f9eadbafe5d77cb"
+  },
+  "elapsed_s": 0.142305375,
+  "finished_utc": "2026-10-11T06:06:17.831056+00:00"
+}

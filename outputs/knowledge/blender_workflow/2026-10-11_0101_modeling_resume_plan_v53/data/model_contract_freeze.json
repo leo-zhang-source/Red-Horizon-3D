@@ -1,0 +1,25 @@
+{
+  "at": "2026-10-11T08:10:24.216743+00:00",
+  "refs": [
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-11_0101_modeling_resume_plan_v53/reports/MODEL_TASK.md",
+      "sha256": "057370d2331638c73cdffb9bd4cdd7bbca7cef38d37e2e4db406aa7360b61d97",
+      "bytes": 8411
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-11_0101_single_fin_design_brief_v01/reports/DESIGN_BRIEF.md",
+      "sha256": "980d3a63815fe6e887c3cb29af501952a0e2af2aae42da829566a67452c48c1b",
+      "bytes": 5238
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-11_0056_modeling_resume_v01/data/resume_authorization.json",
+      "sha256": "56079aab3c268a649c26c68e14d8978a442f7bdf6dc6411d1bb6d1edce1eaa80"
+    }
+  ],
+  "A_review": {
+    "thread": "01a1246f-18bb-7212-aac0-2007b43c38cb",
+    "decision": "passed_design_conformance",
+    "contract_sha256": "057370d2331638c73cdffb9bd4cdd7bbca7cef38d37e2e4db406aa7360b61d97"
+  },
+  "Blender_started": false
+}

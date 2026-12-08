@@ -1,0 +1,79 @@
+{
+  "closed_at": "2026-10-11T06:13:36.032479+00:00",
+  "decision": "PASS_P52_FINITE_REPAIR",
+  "accepted_for_integration": true,
+  "scope": "P52 bounded resource entry input-Unknown persistence and truthful sync only",
+  "signed_review_sha256": "4657f6c47cc179276e395ba9d3843750316002291fd1372a867d2d88c91b9926",
+  "review_report_sha256": "0e586e442041386341ddb9f900cd09bb8f308447e06a9ab880e89aceb0e1bf79",
+  "author_receipt_sha256": "ba814bf3b54fc110de63fcebfa18ce1331269ac8acbb513b65a8d9f99cabad2b",
+  "source_hashes": {
+    "project_journal.py": "41765a76ce1142a6d30fe7932612170d863f71dae0332f7e8681cef46275a9e1",
+    "resource_runtime.py": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+    "p52_probe_worker.py": "c039ac6fed051326bed6e8ffd39c04b11f5a6a8af02b545e3f9eadbafe5d77cb"
+  },
+  "evidence_sha256": {
+    "data/review/group1_result.json": "094c0cce73c1ed2f1ab2391eefa48542913633cccb489ee64aec50bc029195f3",
+    "data/review/group2_result.json": "b7fe00ea5062211b92345ae5e55617f6aead639857eca70f32d980d7ef880fdd",
+    "data/review/group3_smoke_result.json": "99585d0800fdcaf4de941bc5b0f31c43f45d418cbe61cf501f0809c3032af33b",
+    "data/root/rollback_exercise_receipt.json": "c2114c36b44f5db4fdd9f9074f3405acbd3b5aa65b201ccd3e2ba47e98ee76a8",
+    "data/root/canonical_faults_receipt.json": "2762e9c6a84d6fc96610c1070bf6e514ba612d7d10f74abe1ca1a2f4c5faace5",
+    "data/root/final_control_receipt.json": "9e36a6d3efa0fe162798c49c5877889d200eaac016f59bf89418c0b97e451d43"
+  },
+  "installed": true,
+  "control_restored_exact": true,
+  "production_paused": true,
+  "models_started": 0,
+  "hard_isolation": "deferred_by_user_not_passed",
+  "initial_candidates": 1,
+  "code_corrections": 0,
+  "test_tool_maintenance": 0,
+  "preparation_error_retained": "logs/root/01_activate.log; draft inputs selected before any production mutation; corrected to frozen inputs_v2 before T0",
+  "cost": {
+    "author_s": 0.034357625,
+    "review_s": 4.722297542,
+    "group_s": [
+      1.1711796669999999,
+      0.142305375,
+      1.5082713339999998,
+      1.900541166
+    ],
+    "new_total_s": 4.756655167,
+    "prior_s": 52.258801305,
+    "lineage_total_s": 57.015456472,
+    "lineage_cap_s": 120,
+    "root_admin_install_s": 0.09015912499999999,
+    "root_admin_restore_control_s": 0.048915041000000006
+  },
+  "preT0_preparation_s": 295.910095,
+  "shared_wall_s_from_T0": 804.122384,
+  "overlapping_wall_not_added": true,
+  "metadata_close_s": 0.029763166,
+  "canonical_original_receipts_preserved": true,
+  "synthetic_reconciled_ids": [
+    "8e9ca42e024241d995d488fc6610fd8a",
+    "8179e6b15679427c909746dbaab95f7f",
+    "6281597e5c6f45cf96885e005fb6b99a",
+    "178974914c2e41548d8bf0cc3616508f"
+  ],
+  "batch_bytes_before_close": 8181705,
+  "log_bytes": {
+    "logs/author/01_initial.log": 57,
+    "logs/review/group2_ordinary.log": 27,
+    "logs/review/03_actual_cli_smoke.log": 43,
+    "logs/review/group3_actual.log": 0,
+    "logs/review/baseline_ordinary.log": 25,
+    "logs/review/private_unchanged.log": 0,
+    "logs/review/02_sync_metadata.log": 72,
+    "logs/review/04_close_audit.log": 265,
+    "logs/review/01_private_final_gate.log": 79,
+    "logs/review/baseline_model.log": 56,
+    "logs/root/03_install.log": 1544,
+    "logs/root/07_close.log": 0,
+    "logs/root/04_rollback_exercise.log": 7573,
+    "logs/root/02_activate_frozen_inputs.log": 311,
+    "logs/root/01_activate.log": 384,
+    "logs/root/05_canonical_faults.log": 182,
+    "logs/root/06_restore_control.log": 1086
+  },
+  "next": "P receives; v04 role migration, checker calibration and real modeling pilot remain separate incomplete work; no new task dispatched by this receipt."
+}

@@ -1,0 +1,76 @@
+{
+  "task_id": "P53_B1_FIN_INITIAL",
+  "argv": [
+    "/Applications/Blender.app/Contents/MacOS/Blender",
+    "--background",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/scripts/build_initial.py"
+  ],
+  "commands_sha256": [
+    "b623b999735326200fbadb93920046ab2678c90e27e232e5c1cb0264b79abff3"
+  ],
+  "task_evidence": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/data/task_evidence_initial.json",
+    "sha256": "cf7368f4cb77b19022fd4b4cffd13521ee81349804314bd49a78878eeccec854"
+  },
+  "inputs": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/scripts/build_initial.py",
+      "sha256": "11d3bcb4654ad7dc1a64f05cdad0272975dc4981859c09a28a419a63bcf67e42"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/scripts/common.py",
+      "sha256": "0979f0e70453be90d218566fe4154e3d3be085b0906679f9036f1cd8621682b6"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/data/parameters.json",
+      "sha256": "138ab880e889821f16f8a192dd471b8099d82204bb08aaedd319632709596b0d"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/reports/SPEC.md",
+      "sha256": "3315b563638e915028e80fc5e28714320357867ec8cc1a4df0bb66ce95d72a2d"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/reports/PLAN.md",
+      "sha256": "e781c3c0fc308376ac189d88454a84b8286ddcf1fe50a35a095d05bb502aac9e"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+      "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+      "sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-11_0101_modeling_resume_plan_v53/reports/MODEL_TASK.md",
+      "sha256": "057370d2331638c73cdffb9bd4cdd7bbca7cef38d37e2e4db406aa7360b61d97"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-11_0101_single_fin_design_brief_v01/reports/DESIGN_BRIEF.md",
+      "sha256": "980d3a63815fe6e887c3cb29af501952a0e2af2aae42da829566a67452c48c1b"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+      "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+      "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+    }
+  ],
+  "output_root": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59",
+  "log": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/logs/01_build_initial.log",
+  "journal_store": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/data/private_journal",
+  "limits": {
+    "queue_seconds": 120,
+    "worker_seconds": 300,
+    "total_seconds": 420,
+    "rss_bytes": 4294967296,
+    "max_asset_bytes": 67108864
+  },
+  "status": "frozen_request_not_authorization"
+}

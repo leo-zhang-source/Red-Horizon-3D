@@ -1,0 +1,82 @@
+{
+  "status": "scripts_prepared_not_execution_authorization",
+  "initial_registration_unchanged": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/data/registration_initial.json",
+    "sha256": "0c4bfa19ca1d630d1530ef6ceb0c37a9f6195bb9674c1f422fdf48214f21284a"
+  },
+  "files": [
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/scripts/build_initial.py",
+      "sha256": "11d3bcb4654ad7dc1a64f05cdad0272975dc4981859c09a28a419a63bcf67e42",
+      "bytes": 9300
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/scripts/check_initial.py",
+      "sha256": "0cefbd8ddaf5133859a3b7df79670cb6de97574524aa45851997cc852ccfdcc1",
+      "bytes": 3357
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/scripts/common.py",
+      "sha256": "0979f0e70453be90d218566fe4154e3d3be085b0906679f9036f1cd8621682b6",
+      "bytes": 3681
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/scripts/freeze_domain.py",
+      "sha256": "288e5b3ee9dfb58e5f5a1604c7d4f8af24714b62a4859179fb06f16e53ac4c0a",
+      "bytes": 1377
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/scripts/render_initial.py",
+      "sha256": "6d2d0c29007bc2726ea5ab946041d0a32803289e3b8242be0044b966107dd40a",
+      "bytes": 2164
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/data/build_failure.json",
+      "sha256": "a6fc2e1b0e5192bfae2328b0818a63e7176977c02ee589d31cfe3e74db3db9db",
+      "bytes": 765
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/data/parameters.json",
+      "sha256": "138ab880e889821f16f8a192dd471b8099d82204bb08aaedd319632709596b0d",
+      "bytes": 1255
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/data/preserved_upper_region.json",
+      "sha256": "1523f7c68774c86210a17a45d9a8fac9027ac6627ae2e0643fb3a1003d21a6d1",
+      "bytes": 6908
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/data/protection_before.json",
+      "sha256": "0048815cb38fa27366c87555642a92bc4d8b117a30bd97b38b5eef2d7374d214",
+      "bytes": 5378937
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/data/reference_target.json",
+      "sha256": "ec798dbaeb5914d023582c57968a93c2a7361b1bda68c9ebb222976390814f30",
+      "bytes": 47046
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/data/registration_initial.json",
+      "sha256": "0c4bfa19ca1d630d1530ef6ceb0c37a9f6195bb9674c1f422fdf48214f21284a",
+      "bytes": 3601
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/data/scene_manifest.json",
+      "sha256": "c5f11e1eac6dc19b56e81b92b2ad77735e90846d4bd16f2d6f69cb6a32b0abdb",
+      "bytes": 591
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/data/source_shell_geometry.json",
+      "sha256": "c98c5e974ef46061c4adb6cc6abf0d82fa65f69566ec56480f9c00921a7e78ac",
+      "bytes": 861188
+    },
+    {
+      "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/data/task_evidence_initial.json",
+      "sha256": "cf7368f4cb77b19022fd4b4cffd13521ee81349804314bd49a78878eeccec854",
+      "bytes": 1098
+    }
+  ],
+  "C_domain_schema": "freeze_domain.py produces candidate_sha256,target,world_geometry_sha256,triangle_classes.bearing/free_surface; hash excludes polygon_indices and uses C exact default json separators",
+  "post_save_domain_conversion": "not_run_no_candidate",
+  "render_and_check_registration": "not_issued_no_candidate"
+}

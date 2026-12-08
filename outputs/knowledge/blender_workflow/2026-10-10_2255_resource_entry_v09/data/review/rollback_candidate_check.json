@@ -1,0 +1,17 @@
+{
+  "phase": "candidate",
+  "observed_utc": "2026-10-11T06:09:20.062631+00:00",
+  "passed": true,
+  "failures": [],
+  "actual_hashes": {
+    "tools/project_journal.py": "41765a76ce1142a6d30fe7932612170d863f71dae0332f7e8681cef46275a9e1",
+    "tools/journal_runtime.py": "ab0be9a468726f0adc7be45977d64879c2816162e294af9dc4629576a39ecf58",
+    "tools/blender_workflow_guard.py": "4cca924657c855f3a20bde13bff94e76a4e58ab7ae04cc008535a9a95cd67101",
+    "tools/resource_runtime.py": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a"
+  },
+  "control_sha256": "03315caedab2487850f6e49c6086989e1fa36f2a6dc2a77bfeac34fc3257961d",
+  "control_bytes": 1273089,
+  "old_task_count": 102,
+  "protected_fields_equal": true,
+  "elapsed_s": 0.046706250000000005
+}

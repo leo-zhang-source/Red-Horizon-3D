@@ -1,0 +1,19 @@
+{
+  "installation_approved": true,
+  "approved_at": "2026-10-11T08:12:25.979316+00:00",
+  "review_sha256": "40748626945db09a5147fd40f96e3a9c5c9bfd95063e2c40b290b1b0552cefe7",
+  "source_hashes": {
+    "project_journal.py": "8120b535cc1fa6ac6f75e25418035ad00597c685f560053fac2a7c80a91a2113",
+    "resource_runtime.py": "922d5e432bf765f49cb88c950a43a690b9467d8af983d4d19790e7a4a24f8cdd"
+  },
+  "scope": "Existing technical root installs only these two sources; P alone migrates empty canonical binding and registers exact model task. No Blender release in this receipt.",
+  "limitations_retained": [
+    "Only isolated byte-identical candidate fixtures; no installed-source or real Blender execution in this contract.",
+    "Routing uses actual candidate main argv and unchanged guard, with backend recording spy to prevent Blender execution.",
+    "Final-gate pause positioned deterministically through a private dependency wrapper; not production-race observation.",
+    "Current role identity and output declarations are cooperative, not OS isolation.",
+    "Original guard retains one whole-file read_bytes evidence hash; backend stream-once improvement does not change guard memory behavior.",
+    "P must approve exact signature, migrate empty canonical binding under gate and register actual model task before managed production use.",
+    "P52 applicable finite evidence reused, not full P50/P51/P52 rerun."
+  ]
+}

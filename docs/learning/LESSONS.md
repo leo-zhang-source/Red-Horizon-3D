@@ -2569,3 +2569,515 @@
 - 编号：`ff883cb48171`
 
 > 适用Red Horizon 3D首次公开归档：远端重新克隆成功，Git和LFS完整性检查通过；732份正式工程文件SHA-256全部匹配整理前基线，Godot 4.6.3在Mac隔离副本首次导入无错误无警告。初次clone验证漏参数未执行，补参回归09b才是有效证据。原工程与制作暂停保持不变，不代表真人体验、全屏帧率或Windows实机通过。
+
+## 2026-10-10T03:15:36+00:00 · 批次完成：聊天版说明：专业做法、原有机制与真正新增建议（纠正重复计为优化）
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2009_conversational_workflow_explainer_v02/reports/给你看的聊天版说明_已有流程与新增建议.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2009_conversational_workflow_explainer_v02/data/state.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2009_conversational_workflow_explainer_v02/data/document_checks.json
+- 编号：`899c311d6875`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T03:15:36+00:00 · 流程建议须先区分现有机制与真实改动，用户说明用连续对话
+
+- 状态：说明归因已修正，方案未实施，用户审阅待进行
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_2009_conversational_workflow_explainer_v02/reports/给你看的聊天版说明_已有流程与新增建议.md；outputs/knowledge/blender_workflow/2026-10-09_2009_conversational_workflow_explainer_v02/data/document_checks.json
+- 编号：`ac354a49985a`
+
+> 用户指出已有设计图、P具体派工及D排障，不能把通用专业做法重复算成优化。本次对照现行计划/治理和原试运行报告：已有独检与停止在该次生效，同时存在自检漏项及检查员越合同加标准。新聊天方向来自用户；本次只细化上下文、权限和换班建议，尚未实施。聊天版无列表/表格/标题，10项输入SHA保持，5个已核官方来源和1个本地证据链接核对通过。文字格式检查不代表用户已理解或认可。
+
+## 2026-10-10T03:23:28+00:00 · 批次完成：AI自动化流程优化方案合并修正版（沿用与新增分开、Prompt纠错、保留D完整职责）
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2017_workflow_proposal_correction_v01/reports/AI自动化流程优化方案_合并修正版.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2017_workflow_proposal_correction_v01/data/state.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2017_workflow_proposal_correction_v01/data/document_checks.json
+- 编号：`27b816624538`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T03:23:28+00:00 · 两份优化方案合并时同步修正正文和角色Prompt
+
+- 状态：文档已合并并自核，实施和用户审阅待进行
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_2017_workflow_proposal_correction_v01/reports/AI自动化流程优化方案_合并修正版.md；outputs/knowledge/blender_workflow/2026-10-09_2017_workflow_proposal_correction_v01/data/document_checks.json
+- 编号：`e37737f38903`
+
+> 按用户要求合并整体流程与聊天交接为一个主文档。将已有机制、用户新增要求和实现建议分开；可选先初判后旧评语在C Prompt中改为review_mode条件分支；D保留排障及主动提效提质；明确保留早期诊断试装。文档自核：11项先前输入SHA不变，3份本轮草稿原字节保留，1份主计划、3个本地链接与3个已核官方来源有效，生产暂停不变。上述只证明文档一致性修正，不代表独立验收、已部署或实际效率提升。
+
+## 2026-10-10T03:30:48+00:00 · 批次完成：合并优化方案v02：现行流程与六份官方原文对照核查
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2027_workflow_source_audit_v01/reports/AI自动化流程优化方案_合并修正版.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2027_workflow_source_audit_v01/data/source_alignment_audit.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2027_workflow_source_audit_v01/data/document_checks.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2027_workflow_source_audit_v01/data/state.json
+- 编号：`eb1e5b3ef7b1`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T03:30:48+00:00 · 合并流程方案需按项目事实与来源适用边界分别核查
+
+- 状态：文档与来源对照已完成，实施未验证
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_2027_workflow_source_audit_v01/reports/AI自动化流程优化方案_合并修正版.md；outputs/knowledge/blender_workflow/2026-10-09_2027_workflow_source_audit_v01/data/source_alignment_audit.json；outputs/knowledge/blender_workflow/2026-10-09_2027_workflow_source_audit_v01/logs/01_source_audit_document_checks.log
+- 编号：`eb0430877991`
+
+> 本轮逐段对照现行角色计划/治理、P38具体派单/设计对齐/已耗额度和暂停控制，重开6份官方材料，支持文档所述记忆边界、示例非硬只读和恢复副作用。补明B完整获派写区、P沿用A同版设计核对、轮换频率不是通用研究结论；仍保持单一方案。11项当前输入与11项上一批次输入SHA、3个本地链接和6个官方来源链接核对通过。对1135be7787e7的正式SHA复核现已通过journal另留日志；对baf2fbb05f8e的表述修正见报告。结论仅是作者对照核查范围内的文档相容性，未运行新流程或独立C，不能保证提效或实际隔离。
+
+## 2026-10-10T03:42:03+00:00 · 批次完成：合并优化方案v03：检查材料隔离，按周期或任务批次换聊天
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2038_review_isolation_rotation_v01/reports/AI自动化流程优化方案_合并修正版.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2038_review_isolation_rotation_v01/data/policy_change.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2038_review_isolation_rotation_v01/data/state.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2038_review_isolation_rotation_v01/data/document_checks.json
+- 编号：`696f2769d2c7`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T03:42:03+00:00 · 独立检查的材料隔离与聊天轮换频率分开
+
+- 状态：已按最新要求修订方案，实际能力待验证
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_2038_review_isolation_rotation_v01/reports/AI自动化流程优化方案_合并修正版.md；outputs/knowledge/blender_workflow/2026-10-09_2038_review_isolation_rotation_v01/data/policy_change.json；outputs/knowledge/blender_workflow/2026-10-09_2038_review_isolation_rotation_v01/data/document_checks.json
+- 编号：`4215a17da4c3`
+
+> 用户撤回每轮必开新C，保留独立检查和定期/几项任务后换班。合并稿v03同步改正文、检查编号、C/P Prompt和工作期结束清理；同一C可做多项，但会记得本工作期内容，不能声称每次盲检。未交付项目历史/长期记忆应隔开，必要模型/设计/标准仍须显式提供；需要从零复核且已见旧结论时再换上下文。4份官方正文回读显示存在独立评估案例，不能泛化为所有项目都全文件隔离。7项输入SHA未变，3个本地链接及7个既有官方来源链接核对通过；无生产或聊天管理操作，隔离效果与成本未测。
+
+## 2026-10-10T04:26:04+00:00 · 批次完成：AI自动建模流程与优化方案全面审查：18项意见、运行证据及12份专业来源
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2114_workflow_critical_audit_v01/reports/AI自动建模流程优化方案_全面审查.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2114_workflow_critical_audit_v01/data/findings.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2114_workflow_critical_audit_v01/data/sources.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2114_workflow_critical_audit_v01/data/delivery_checks.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2114_workflow_critical_audit_v01/data/state.json
+- 编号：`db5aaaaa31da`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T04:26:04+00:00 · 自动建模流程审查须核执行入口、最新状态与检查器可靠性
+
+- 状态：审查及局部无模型验证完成；生产改进未实施
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_2114_workflow_critical_audit_v01/reports/AI自动建模流程优化方案_全面审查.md；outputs/knowledge/blender_workflow/2026-10-09_2114_workflow_critical_audit_v01/data/lock_probe_v2.json；outputs/knowledge/blender_workflow/2026-10-09_2114_workflow_critical_audit_v01/data/delivery_checks.json
+- 编号：`fc5153cadd72`
+
+> 本轮对2038优化提案完成18项审查，复核角色最近记录、P01/P38、B48资源停止、三张历史图及源/候选SHA；读12份专业一手来源，Blender Studio仅官方索引正文可读。有效因果探针确认journal全命令锁串行化；当前计划指针仍指P01旧协调，须与暂停及P38回执分开。首次探针跨进程monotonic比较有缺陷，原证据保留，v2已修正测量方式且通过；未修生产代码。交付核对7份保护输入不变、9处本地链接、12个来源及18项编号一致，生产保持暂停。经验适用流程与文档审查：角色独立不等于硬隔离，脚本exit0不等于检查正确，优先用已知失败校准和小型无模型验证，不把历史回执当本轮重跑或量化提效。
+
+## 2026-10-10T04:49:27+00:00 · 批次完成：AI自动化流程合并实施计划v04：落实18项审查意见，分阶段改造与验证
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2141_workflow_revision_v04/reports/AI自动化流程优化方案_合并实施计划_v04.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2141_workflow_revision_v04/data/revision_traceability.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2141_workflow_revision_v04/data/document_checks.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2141_workflow_revision_v04/data/state.json
+- 编号：`c01b2886f00c`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T04:49:27+00:00 · 流程优化计划要区分纳入方案与运行修复
+
+- 状态：文档修订已核实，运行改造未实施
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_2141_workflow_revision_v04/reports/AI自动化流程优化方案_合并实施计划_v04.md；outputs/knowledge/blender_workflow/2026-10-09_2141_workflow_revision_v04/data/document_checks.json
+- 编号：`77f4467bdb8e`
+
+> v04将全面审查18项意见分别对应最小改动、责任、阶段退出条件、故障验证和撤回办法；文档检查核对10份输入哈希未变、18项追溯完整及本地链接有效，生产仍为user_paused。此经验仅适用于方案修订：文档完整性通过不证明隔离、取消、换班或发布机制已实现，也不证明提效。具体运行结论仍须在真实授权下按固定输入与预算取得证据。
+
+## 2026-10-10T05:12:03+00:00 · 批次完成：P39：流程工具S0事实核对与S1局部候选技术合同
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2200_s1_runtime_contract_v39/reports/TASK_CONTRACT.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2200_s1_runtime_contract_v39/data/state.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2200_s1_runtime_contract_v39/data/final_handoff.json
+- 编号：`22bfa9a14b2c`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T05:12:03+00:00 · 批次完成：流程优化首轮实施：S0能力核对、S1候选与独立复核；失败未推广
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2158_workflow_runtime_v01/reports/实施结果.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2158_workflow_runtime_v01/reports/S1_CANDIDATE_RESULT.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2158_workflow_runtime_v01/reports/S1_REVIEW.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2158_workflow_runtime_v01/reports/CAPABILITIES.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2158_workflow_runtime_v01/data/state.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2158_workflow_runtime_v01/data/s1_fixture/delivery.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2158_workflow_runtime_v01/data/delivery_checks.json
+- 编号：`f0f98489814d`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T05:12:04+00:00 · 流程候选需验证失败收尾和真实反例，初测计数不能替代放行
+
+- 状态：局部修复已核实；整体候选失败未推广
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_2158_workflow_runtime_v01/reports/实施结果.md；outputs/knowledge/blender_workflow/2026-10-09_2158_workflow_runtime_v01/reports/S1_REVIEW.md；outputs/knowledge/blender_workflow/2026-10-09_2158_workflow_runtime_v01/data/delivery_checks.json
+- 编号：`105ae5fb5069`
+
+> 本轮按v04完成S0事实/能力核对及P39 T01/T04/T05候选。独立技术反例查出空payload重复事件覆盖，修订后独立确认修复；初测采样和测试覆盖缺口纠正，但唯一修订T01暴露清理未先关闭admission、失败后排队任务再启动。因修正额度已用停止候选，未改正式工具/控制，54项交付元数据核对仅证明证据一致不代表运行通过。适用于流程工具夹具：先关闭准入再清理，实际活进程与原始事件胜于作者通过数；当前可见C隔离/身份未建立，不能声称硬隔离、提效或模型完成。全部失败/源快照保留，后续由P带累计额度复盘，不换批次清零。
+
+## 2026-10-10T06:20:14+00:00 · 批次完成：实时进度网站：本机只读看板与大白话状态
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2308_live_progress_dashboard_v01/打开进度网站.command；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2308_live_progress_dashboard_v01/停止进度网站.command；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2308_live_progress_dashboard_v01/previews/index.html；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2308_live_progress_dashboard_v01/previews/dashboard.png；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2308_live_progress_dashboard_v01/scripts/dashboard.py；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2308_live_progress_dashboard_v01/reports/使用说明.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2308_live_progress_dashboard_v01/reports/IMPLEMENTATION.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2308_live_progress_dashboard_v01/data/state.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2308_live_progress_dashboard_v01/data/delivery_checks.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2308_live_progress_dashboard_v01/data/browser_checks.json
+- 编号：`aecf38772ba2`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T06:20:14+00:00 · 实时进度网站区分文件记录、页面连接和实际工作
+
+- 状态：网站已验证运行；生产暂停不变
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_2308_live_progress_dashboard_v01/data/delivery_checks.json；outputs/knowledge/blender_workflow/2026-10-09_2308_live_progress_dashboard_v01/data/browser_checks.json；outputs/knowledge/blender_workflow/2026-10-09_2308_live_progress_dashboard_v01/logs/04_dashboard_checks_after_review.log
+- 编号：`c82af34d015d`
+
+> 本轮交付本机只读网站，每两秒轮询现有控制、派工和任务状态。9项行为测试验证暂停优先、失败不被completed掩盖、文件与新批次更新、写入中缓存提示、只读与路径边界；19项交付核对与浏览器实际页面/弹窗/图片/自动读取时间核验完成。模型保持暂停，正式控制与规则哈希未变。适用范围是现有记录格式的可视化，不是各聊天实时运行遥测、C隔离实现或模型验收。
+
+## 2026-10-10T06:24:10+00:00 · 实时看板必须发现未登记的并行交接记录
+
+- 状态：网站可用；项目总索引待并行任务登记后重建
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_2308_live_progress_dashboard_v01/logs/11_active_handoff_tests.log；outputs/knowledge/blender_workflow/2026-10-09_2308_live_progress_dashboard_v01/data/delivery_checks_live02.json；outputs/knowledge/blender_workflow/2026-10-09_2308_live_progress_dashboard_v01/logs/16_rebuild_index_retry.log
+- 编号：`49391a6ddb96`
+
+> 网站收尾期间另一工作线产生v02及新A/P/B/C/D聊天回执，正式控制仍保留旧角色且总索引尚未登记这些批次。已为现有严格命名和fresh_roles交接格式补充只读发现，浏览器确认新D排障结果可见且模型仍暂停；新增两项测试后11项行为测试、19项交付检查通过。初始D未登记展示仅对应早先读取的旧控制，不再作为当前结论。总索引重建两次因并行未登记批次失败，日志保留，未篡造其他任务登记。适用于并行流程：身份交接、正式控制迁移、制作开工分别呈现；未登记不等于不存在。
+
+## 2026-10-10T06:29:13+00:00 · 批次完成：新A设计接续：v09/v10批准范围、保护项与局部未验边界
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2311_a_design_handoff_v01/reports/DESIGN_HANDOFF.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2311_a_design_handoff_v01/data/design_sources.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2311_a_design_handoff_v01/data/state.json
+- 编号：`e3f57e5ce3a2`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T06:29:13+00:00 · 批次完成：P41新角色只读接续盘点：三B模块、真实基线、累计预算与待派S4
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2310_p41_fresh_roles_handoff_v41/reports/CURRENT_SUMMARY.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2310_p41_fresh_roles_handoff_v41/data/state.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2310_p41_fresh_roles_handoff_v41/data/inputs.json
+- 编号：`f3df1d726dc5`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T06:29:13+00:00 · 批次完成：新B2武器模块只读交接
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2314_b2_weapons_handoff_v01/reports/HANDOFF.md
+- 编号：`a5b217df8b0a`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T06:29:13+00:00 · 批次完成：新B1表面/推进及唯一装配交接准备
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2315_b1_surface_handoff_v01/reports/HANDOFF.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2315_b1_surface_handoff_v01/data/artifact_refs.json
+- 编号：`89f9ca1fe2a1`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T06:29:13+00:00 · 批次完成：D：可见C隔离与身份的有界只读诊断
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2313_d_boundary_diagnostic_v01/reports/D_BOUNDARY_DIAGNOSIS.md
+- 编号：`696973a902d0`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T06:29:13+00:00 · 批次完成：New core B3 handoff, preserved failures and budgets
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2314_b3_core_handoff_v01/reports/HANDOFF.md
+- 编号：`8f9a2bbbfd5a`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T06:29:14+00:00 · 批次完成：P40 bounded workflow repair and journal contract
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2305_runtime_continuation_plan_v40/reports/TASK_CONTRACT.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2305_runtime_continuation_plan_v40/data/state.json
+- 编号：`e65d33f398ce`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T06:29:14+00:00 · 批次完成：Workflow continuation: journal deployed, seven fresh roles, full gates incomplete
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2305_workflow_runtime_v02/reports/DELIVERY.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2305_workflow_runtime_v02/reports/IMPLEMENTATION.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2305_workflow_runtime_v02/reports/REVIEW.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2305_workflow_runtime_v02/data/integration_result.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2305_workflow_runtime_v02/data/fresh_roles.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2305_workflow_runtime_v02/data/state.json
+- 编号：`91226b6e3413`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T06:29:14+00:00 · Independently reviewed journal subset can ship without claiming full workflow completion
+
+- 状态：Verified for the exact deployed journal subset
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_2305_workflow_runtime_v02/reports/DELIVERY.md
+- 编号：`cca10ecb162e`
+
+> The deployed patch releases the metadata lock during commands and reloads current deduplication state on commit. Independent counterexamples exposed a non-project-cwd regression missed by root-directory tests. The final cwd-only diff was rechecked through the real CLI and exact approved bytes passed installed smoke. Limits remain: no machine-wide slots, no hard chat identity/isolation, no model resume. Fresh role handoffs retain failed candidates and cumulative budgets.
+
+## 2026-10-10T06:41:05+00:00 · Native API schema does not prove control of a desktop chat
+
+- 状态：verified within tested route
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_2305_workflow_runtime_v02/data/desktop_native_followup/result.json
+- 编号：`5345c92b5d60`
+
+> The installed desktop binary advertises permission profiles, but its separate app-server was refused when resuming the already-owned reviewer thread. Thread read and matching CLI version do not prove access to the owning host or a recoverable settings route. Keep the subprocess sandbox result separate from visible-chat isolation. No session overrides were applied; the owned server exited.
+
+## 2026-10-10T07:02:36+00:00 · Validate every committed receipt before recovery
+
+- 状态：verified failure lesson; implementation unresolved
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_2338_state_publish_fixture_v03/reports/REVIEW.md
+- 编号：`d4823fa58c2d`
+
+> A correct file checksum proves byte integrity, not a valid state structure. P42 independently passed races, crash recovery and current-release binding but accepted a noncurrent committed receipt without action/request_sha256. Recovery must validate every receipt schema and required binding, then include that failure as a fixed regression before a later bounded method can be accepted. This candidate was not promoted; no reliability or performance claim follows from the green test count.
+
+## 2026-10-10T07:12:38+00:00 · Compare every persistence entry before another repair
+
+- 状态：source assessment verified; proposed method not implemented
+- 证据：outputs/knowledge/blender_workflow/2026-10-10_0006_schema_method_assessment_v43/reports/METHOD_ASSESSMENT.md
+- 编号：`a4f7292925cc`
+
+> D and P mapped state, receipt, ticket and manifest validation across load, recovery, lookup and replay. The observed receipt failure and static differences justify a shared bounded validation method for a later finite implementation. Static gaps remain untested; this assessment alone proves no fix, reliability or production readiness. Preserve valid historical replay and define retention/transition scope before imposing new gates.
+
+## 2026-10-10T07:28:52+00:00 · Shared state validation passed the retained corruption counterexample
+
+- 状态：verified_fixture_scope_only
+- 证据：outputs/knowledge/blender_workflow/2026-10-10_0011_schema_first_fixture_v04/data/closeout_receipt.json
+- 编号：`789b9417d3cc`
+
+> P44 validates durable structures and request/receipt bindings through one bounded path and reconstructs state from an explicit initial basis. Final exact SHA passed 12 independent finite families, including missing committed receipt fields across six readers/replays and historical replay after source removal. Preserve these counterexamples. This proves only the isolated synthetic mechanism; no production integration, host identity, hard chat isolation or performance improvement is claimed. Production stays paused.
+
+## 2026-10-10T07:55:50+00:00 · 批次完成：Resource and pause fixture: independent interface failure; not installed
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_0032_resource_stop_fixture_v05/reports/DELIVERY.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_0032_resource_stop_fixture_v05/reports/IMPLEMENTATION.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_0032_resource_stop_fixture_v05/reports/REVIEW.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_0032_resource_stop_fixture_v05/data/state.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_0032_resource_stop_fixture_v05/data/closeout_receipt.json
+- 编号：`34629f5b43ab`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T07:55:50+00:00 · Public dispatch must be part of the validation boundary
+
+- 状态：verified_failure_lesson_only
+- 证据：outputs/knowledge/blender_workflow/2026-10-10_0032_resource_stop_fixture_v05/reports/REVIEW.md
+- 编号：`11d744655b9c`
+
+> P45 strict argument validation on selected methods did not cover the generic CLI dispatch path. The independent contained counterexample succeeded through an internal helper. Define the allowed command surface and per-command schema before accepting the interface; retain the failing action/ID regression. This is evidence of one interface defect, not a passing runtime/resource result or host security boundary.
+
+## 2026-10-10T07:56:40+00:00 · 批次完成：P46 bounded public-entry method assessment after P45 failure
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_0051_public_entry_assessment_v46/reports/METHOD_ASSESSMENT.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_0051_public_entry_assessment_v46/data/state.json
+- 编号：`7b25bb708a1c`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T07:56:40+00:00 · P46 finite entry and transition inventory precedes any new resource adapter
+
+- 状态：read_only_assessment_complete
+- 证据：outputs/knowledge/blender_workflow/2026-10-10_0051_public_entry_assessment_v46/reports/METHOD_ASSESSMENT.md
+- 编号：`a7935c6702ca`
+
+> D and P completed a bounded read-only assessment, preserving the confirmed CLI failure and marking other findings static. The next viable method requires an explicit command/role/schema/transition/side-effect matrix, centralized pre/post checks, and all seven independent families. A dispatcher-only patch is insufficient; replacing the core state machine would exceed the proposed scope. No implementation or modeling was authorized by the assessment.
+
+## 2026-10-10T08:14:22+00:00 · P47: closed dispatch does not prove durable state validity
+
+- 状态：evidence-bound; unresolved limitation retained
+- 证据：outputs/knowledge/blender_workflow/2026-10-10_0057_public_adapter_fixture_v06/reports/REVIEW.md; outputs/knowledge/blender_workflow/2026-10-10_0057_public_adapter_fixture_v06/data/closeout_receipt.json
+- 编号：`317e2a175293`
+
+> In this cooperative fixture, explicit role entrypoints and exact argument dispatch fixed the measured traversal and duplicate-conflict problems, but the independent final pass still accepted an Infinity timestamp. Durable numeric fields must reject non-finite values through the same loader and transition validation. This is a remaining requirement, not an implemented fix. Binding a frozen source before a test must precede edits: the source guard correctly halted a race; the subsequent old-adapter snapshot probe did not record the in-place worker SHA and cannot validate old worker behavior. Six resource families remained unrun, so no concurrency or pause benefit is claimed. Preserve failed evidence and exhausted initial1/correction1.
+
+## 2026-10-10T19:35:26+00:00 · 批次完成：P48 supported visible C isolation capability and bounded task scope
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1231_visible_c_isolation_scope_v48/reports/CAPABILITY_TASK.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1231_visible_c_isolation_scope_v48/data/inputs.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1231_visible_c_isolation_scope_v48/data/state.json
+- 编号：`699c3ed82b27`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T19:35:26+00:00 · P48: supported per-chat binding must precede visible-reviewer isolation claims
+
+- 状态：evidence-bound capability gap; no isolation pass
+- 证据：outputs/knowledge/blender_workflow/2026-10-10_1231_visible_c_isolation_scope_v48/reports/CAPABILITY_TASK.md; outputs/knowledge/blender_workflow/2026-10-10_1231_visible_c_isolation_scope_v48/data/root_receipt.json
+- 编号：`87d9bfef4165`
+
+> Official permission profiles govern sandboxed local commands, while plugins, web, browser and memory need separate controls. The native UI route was expressly denied by the computer-use tool; exposed thread tools have no per-chat permission setter. Existing C has recorded prior-context exposure. No configuration or test was executed and isolation remains unverified. Retain the user order isolation first, resource repair second; request actual supported menu/endpoint evidence instead of repeating standalone sandbox probes or bypassing the UI denial. This is a capability limitation, not a proven impossibility across every product configuration.
+
+## 2026-10-10T19:58:58+00:00 · 批次完成：实时进度网站v02：放大状态标识，补充大白话说明
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1256_dashboard_readability_v02/previews/index.html；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1256_dashboard_readability_v02/previews/readability.png；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1256_dashboard_readability_v02/打开进度网站.command；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1256_dashboard_readability_v02/scripts/dashboard.py；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1256_dashboard_readability_v02/reports/修改说明.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1256_dashboard_readability_v02/data/state.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1256_dashboard_readability_v02/data/delivery_checks.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1256_dashboard_readability_v02/data/browser_checks.json
+- 编号：`ccea71588482`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T19:58:58+00:00 · 进度看板状态需要足够字号并留出说明空间
+
+- 状态：网页已更新并实测
+- 证据：outputs/knowledge/blender_workflow/2026-10-10_1256_dashboard_readability_v02/data/browser_checks.json；outputs/knowledge/blender_workflow/2026-10-10_1256_dashboard_readability_v02/data/delivery_checks.json；outputs/knowledge/blender_workflow/2026-10-10_1256_dashboard_readability_v02/previews/readability.png
+- 编号：`8fff17efd2c0`
+
+> 按用户反馈，网站状态从9–10px改为18px加粗、最低42px高，正文16px，补充说明15px；增加交接意义、后续任务条件与问题说明，保持深色简单卡片。真实浏览器核对7个状态、7段补充说明、973×984窗口无横向溢出、无警告错误；JS语法和来源/服务检查通过。仅网页显示与解释调整，服务数据读取源码未改，模型制作控制哈希未变。字号是否舒适仍以用户实际阅读反馈为准。
+
+## 2026-10-10T20:38:42+00:00 · 批次完成：P49 one projectless C bounded synthetic isolation probe
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1331_projectless_c_probe_v49/reports/TASK_CONTRACT.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1331_projectless_c_probe_v49/data/inputs.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1331_projectless_c_probe_v49/data/state.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1331_projectless_c_probe_v49/data/root_probe/result.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1331_projectless_c_probe_v49/data/root_probe/test_native_turn.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1331_projectless_c_probe_v49/reports/DELIVERY.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1331_projectless_c_probe_v49/data/root_probe/initial_native_turn.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1331_projectless_c_probe_v49/data/root_probe/creation_receipt.json
+- 编号：`0a9501788fe2`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T20:38:42+00:00 · Projectless visible chat separation needs an enforced tool boundary
+
+- 状态：Verified limited counterexample; isolation remains incomplete
+- 证据：outputs/knowledge/blender_workflow/2026-10-10_1331_projectless_c_probe_v49/reports/DELIVERY.md; outputs/knowledge/blender_workflow/2026-10-10_1331_projectless_c_probe_v49/data/root_probe/result.json
+- 编号：`5b87c953075c`
+
+> P49 created a fresh visible C outside the game project. The native tool trail proves an allowed image read and own report creation, followed by a successful read of a synthetic forbidden-project PNG. The withheld visual marker matched and all five protected file hashes stayed unchanged. Testing stopped after that first counterexample; no global or per-chat permissions were changed. A new directory and absent visible old dialogue did not establish hard isolation under this default configuration. This result covers native view_image only; stricter profiles, shell, network, cross-chat/context controls and continuation remain untested. Do not repeat the default-directory test as progress or generalize it into proof that all projectless configurations are impossible.
+
+## 2026-10-10T22:25:36+00:00 · 批次完成：资源状态修复与七类独立验证
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1502_resource_validation_v07/reports/DELIVERY.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1502_resource_validation_v07/reports/IMPLEMENTATION.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1502_resource_validation_v07/reports/REVIEW.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1502_resource_validation_v07/data/review/FINAL_REVIEW_RECEIPT.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1502_resource_validation_v07/data/closeout_receipt.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1502_resource_validation_v07/data/state.json
+- 编号：`9e50923570c9`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T22:25:37+00:00 · 批次完成：P50 finite durable-state repair and complete resource validation plan
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1502_resource_repair_plan_v50/reports/TASK_CONTRACT.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1502_resource_repair_plan_v50/data/inputs.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1502_resource_repair_plan_v50/data/state.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1502_resource_repair_plan_v50/data/final_handoff_receipt.json
+- 编号：`ee711290f735`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T22:25:37+00:00 · P50有限状态统一校验与七类资源验证
+
+- 状态：有限夹具独检通过；正式接入待验证
+- 证据：outputs/knowledge/blender_workflow/2026-10-10_1502_resource_validation_v07/data/review/FINAL_REVIEW_RECEIPT.json
+- 编号：`09a711d676cf`
+
+> 同7源码完成904项独立检查，覆盖有限数字、状态/清理证据、旧结果绑定、真实并发、暂停、子进程与故障救援。独检指标必须用实际执行PID和组标记绑定，不能把故意损坏的拒绝数据计入性能；日志应输出摘要，完整样本单独保留。原超限日志及其他工具失败保留，仅受影响running同源复验，不能反称历史全合格。累计资源执行46.508891223/120秒，非完整工时。正式入口接入及模型试点未完成，硬隔离按用户要求延期，不能外推生产可靠性。
+
+## 2026-10-10T22:48:41+00:00 · P51：正常拒绝与输入不确定性必须在最后启动检查中一致分类
+
+- 状态：适用于本次有限入口试验；仍有未修复与未测项
+- 证据：outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/reports/DELIVERY.md; outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/FINAL_REVIEW_RECEIPT.json; outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/closeout_receipt.json
+- 编号：`841b4911c741`
+
+> 真实入口前4组留下71项有限通过证据，但最后锁内的input身份变化/读取异常仍落入confirmed cancelled，静态检查证明未满足持久Unknown要求；尚未跑该窄窗口反例，不能以其它绿灯代替。唯一修正窗口已用于observer工具，按合同停止5/6并恢复正式journal/control原字节。观察器原0.113838917秒超限保留，独立进程同源复验0.045059167秒通过；共享线程阻塞只是可能因素，不声称唯一根因或生产提效。累计资源测试52.258801305/120秒；模型未开工，硬隔离延期。
+
+## 2026-10-10T22:49:50+00:00 · 批次完成：真实资源执行入口试验：输入异常持久拒绝未满足，已回滚
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/reports/DELIVERY.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/reports/IMPLEMENTATION.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/reports/REVIEW.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/FINAL_REVIEW_RECEIPT.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/closeout_receipt.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/state.json
+- 编号：`1497ce5a08de`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T22:49:50+00:00 · 批次完成：P51 reversible real journal entry integration plan
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_plan_v51/reports/TASK_CONTRACT.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_plan_v51/data/inputs.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_plan_v51/data/state.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_plan_v51/data/final_handoff_receipt.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_plan_v51/data/activation_receipt.json
+- 编号：`dfd526ce14ba`
+
+> 已检测到登记完成。这里只记录完成事实；可复用经验须根据报告核实后补充。
+
+## 2026-10-10T22:50:15+00:00 · P51收尾验收与归档已完成，接入仍失败
+
+- 状态：收尾完成；接入失败且检查未齐
+- 证据：outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/root/registration_receipt.json; outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/FINAL_REVIEW_RECEIPT.json; outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_plan_v51/data/final_handoff_receipt.json
+- 编号：`59f87c72de92`
+
+> 双批次登记、索引重建及sync均已执行；独立签审、P收件和root收尾均绑定失败结论及精确恢复证据。可靠结论来自签审与真实状态，不来自自动标题或通过项计数。下一轮需先处理最后启动前输入异常的持久拒绝，再补未测入口检查；已有71项有限证据、原观察者失败和累计52.258801305秒成本全部保留，不自动重开尝试。
+
+## 2026-10-11T06:16:16+00:00 · 批次完成：资源入口窄修通过：输入异常持久拒绝与归档状态纠正
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/reports/DELIVERY.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/reports/IMPLEMENTATION.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/reports/REVIEW.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/FINAL_REVIEW_RECEIPT.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/closeout_receipt.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/state.json
+- 编号：`5bbeb00becf1`
+
+> 登记原始状态：validated_bounded_entry_production_paused。这只是元数据中的完成标记，不代表验收通过；可复用经验须根据报告核实后补充。
+
+## 2026-10-11T06:16:16+00:00 · 批次完成：P52 limited final-input persistence and sync classification repair plan
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_plan_v52/reports/TASK_CONTRACT.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_plan_v52/data/inputs_v2.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_plan_v52/data/state.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_plan_v52/data/activation_receipt.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_plan_v52/data/final_handoff_receipt.json
+- 编号：`d9ab9d09016f`
+
+> 登记原始状态：completed_finite_repair_installed_production_paused。这只是元数据中的完成标记，不代表验收通过；可复用经验须根据报告核实后补充。
+
+## 2026-10-11T06:16:16+00:00 · P52：未知输入保持拒绝，归档状态按完整词判断
+
+- 状态：有限范围已验证，限制保留
+- 证据：outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/FINAL_REVIEW_RECEIPT.json
+- 编号：`0d3a41bee8bc`
+
+> 适用于P52窄范围资源入口。启动前已绑定文件变化、缺失或stat失败走Unknown，并经确定性实际后端检查证明无Popen、槽和拒绝保留；恢复输入或换store仍不能自行放行。实际CLI另外验证旧绑定、输入损坏、坏控制和锁超时，四个合成Unknown只凭独立no-spawn证据逐ID归档对账，历史保留；不据此推广为通用未知进程恢复。sync完整词和相邻否定判定修正incomplete误匹配，保存原status并说明登记不等于验收。四组独检通过，新执行4.756655167秒、历史累计57.015456472秒；此数字不含准备/协同墙钟，不是提效幅度。硬隔离延期，角色接入/校准/真实模型试点仍未完成。
+
+## 2026-10-11T08:13:12+00:00 · P53：正式任务入口与一次大资产绑定通过有限验证
+
+- 状态：有限入口范围已验证并安装，模型接续另验
+- 证据：outputs/knowledge/blender_workflow/2026-10-11_0101_resource_production_entry_v10/data/closeout_receipt.json
+- 编号：`1df6efdc11f1`
+
+> P53去掉P52探针硬编码，按当前精确白名单、登记角色和六项显式限额执行；两种任务参数统一经原guard，冲突ID拒绝。后端对大于4MiB资产首次流SHA并去重，后续stat监测；同门锁暂停和输入Unknown前后处置经70项独检验证。原guard首次read_bytes内存行为保留，合作身份/输出声明不等于OS隔离。作者12项通过；同初冻源码经P核收已精确安装，技术团队未改控制/canonical、未运行Blender。生产账迁移、正式任务登记与实际模型仍交P和B。新执行1.146663666秒，累计58.162120138秒，准备和墙钟另计，不宣称提效幅度。
+
+## 2026-10-11T08:20:13+00:00 · 批次完成：P53正式建模入口最小接入与大文件绑定验证
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-11_0101_resource_production_entry_v10/reports/DELIVERY.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-11_0101_resource_production_entry_v10/reports/REVIEW.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-11_0101_resource_production_entry_v10/data/review/FINAL_REVIEW_RECEIPT.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-11_0101_resource_production_entry_v10/data/closeout_receipt.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-11_0101_resource_production_entry_v10/data/state.json
+- 编号：`d64140573a8c`
+
+> 登记原始状态：validated_entry_installed_pending_P_model_release。这只是元数据中的完成标记，不代表验收通过；可复用经验须根据报告核实后补充。
+
+## 2026-10-11T08:20:13+00:00 · 批次完成：A恢复建模首件选择：右侧中段单鳍宽根过渡
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-11_0101_single_fin_design_brief_v01/reports/DESIGN_BRIEF.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-11_0101_single_fin_design_brief_v01/data/design_selection.json
+- 编号：`a9dc5e2c8c01`
+
+> 登记原始状态：design_selection_complete_pending_P_contract。这只是元数据中的完成标记，不代表验收通过；可复用经验须根据报告核实后补充。
+
+## 2026-10-11T08:20:13+00:00 · 批次完成：B1单片右中鳍首件准备：旧件替换与完整壳上下文
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-11_0104_b1_fin_readiness_v03/reports/READINESS.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-11_0104_b1_fin_readiness_v03/data/inputs.json
+- 编号：`2a162d0fe953`
+
+> 登记原始状态：completed_readonly_preparation_execution_not_released。这只是元数据中的完成标记，不代表验收通过；可复用经验须根据报告核实后补充。
+
+## 2026-10-11T08:20:13+00:00 · 批次完成：B1负X推进肩与下承托首件只读建议
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-11_0101_b1_propulsion_readiness_v02/reports/READINESS.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-11_0101_b1_propulsion_readiness_v02/data/inputs.json
+- 编号：`d34909fe79e9`
+
+> 登记原始状态：completed_readonly_readiness_no_model_authorization。这只是元数据中的完成标记，不代表验收通过；可复用经验须根据报告核实后补充。
+
+## 2026-10-11T08:20:14+00:00 · 批次完成：C SURF-C05单鳍独检脚本与视图准备
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-11_0104_c_single_fin_preparation_v01/reports/SPEC_PLAN.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-11_0104_c_single_fin_preparation_v01/data/registration_request.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-11_0104_c_single_fin_preparation_v01/scripts/inspect_fin.py；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-11_0104_c_single_fin_preparation_v01/scripts/contact_math.py
+- 编号：`593379e69990`
+
+> 登记原始状态：prepared_pending_registration_not_model_validated。这只是元数据中的完成标记，不代表验收通过；可复用经验须根据报告核实后补充。
+
+## 2026-10-11T08:20:14+00:00 · P53 real entry readiness and first model attempt are separate evidence
+
+- 状态：verified entry/start and registry scope only; model unresolved
+- 证据：outputs/knowledge/blender_workflow/2026-10-11_0101_modeling_resume_plan_v53/data/initial_failure_receipt.json; logs/09_index_closed_preparation.log; logs/11_index_complete_inventory.log
+- 编号：`05c9a7f747fa`
+
+> Current-role registration and empty canonical source migration allowed a real Blender5.2.1 LTS process to start. Initial task a35f56c1d7334184acfbfbf40ea9da3d then stopped at source-envelope qualification, before model replacement/save. Entry success is not geometry or visual acceptance. Failed log and initial quota retained; one correction remains pending specific diagnosis. Registry rebuild requires active as well as closed discovered batches; missing active entries were added and rebuild passed without deleting outputs.
+
+## 2026-10-11T08:35:07+00:00 · 批次完成：C单鳍初次断言失败后导出源面风险核对
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-11_0118_c_source_overlap_diagnosis_v01/reports/SOURCE_RISK_NOTE.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-11_0118_c_source_overlap_diagnosis_v01/data/overlap_diagnosis.json；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-11_0118_c_source_overlap_diagnosis_v01/logs/01_exported_source_diagnosis.log
+- 编号：`e6e653705f4a`
+
+> 登记原始状态：diagnostic_complete_no_model_verdict。这只是元数据中的完成标记，不代表验收通过；可复用经验须根据报告核实后补充。
+
+## 2026-10-11T08:35:07+00:00 · 批次完成：C核对单鳍首次源面变化见证
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-11_0121_c_witness_crosscheck_v01/reports/RESULT.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-11_0121_c_witness_crosscheck_v01/data/witness_crosscheck.json
+- 编号：`e289dc03f141`
+
+> 登记原始状态：diagnostic_complete_no_model_verdict。这只是元数据中的完成标记，不代表验收通过；可复用经验须根据报告核实后补充。
+
+## 2026-10-11T08:35:07+00:00 · 批次完成：C两点毫米邻域最高源面风险核对
+
+- 状态：完成元数据已记录，经验待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-11_0127_c_two_point_envelope_v01/reports/RESULT.md；/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-11_0127_c_two_point_envelope_v01/data/neighborhoods.json
+- 编号：`38a65fc3ad1b`
+
+> 登记原始状态：diagnostic_complete_no_model_verdict。这只是元数据中的完成标记，不代表验收通过；可复用经验须根据报告核实后补充。
+
+## 2026-10-11T08:35:35+00:00 · P53 source partition evidence is not a closed model
+
+- 状态：verified diagnostic progress; model and full preparation timing unresolved
+- 证据：outputs/knowledge/blender_workflow/2026-10-11_0101_modeling_resume_plan_v53/reports/FINAL_HANDOFF.md; outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/data/cost_closeout.json; outputs/knowledge/blender_workflow/2026-10-11_0121_c_witness_crosscheck_v01/data/witness_crosscheck.json
+- 编号：`7bb9a198a000`
+
+> The initial Blender build failed before save because a projected source patch changed upper-surface owner internally. Independent C evidence supports the specific 0.01175957355m switch. Exact saved-data partition and edge preparation improved coverage and shared-node heights, but no correction build, closed solid, candidate images or C model verdict exist. Future integration should reuse the frozen 503-cell/377-node evidence and preserve upper-blade anchors, with explicit time for actual mesh construction and independent checks. Preparation receipt times reported after compaction must be compared with journal timestamps; first diagnostic execution here predates the reported receipt by about six seconds, so complete active preparation duration is not proven.
+
+## 2026-10-25T21:01:41+00:00 · NAS 历史输出归档并保留当前工程
+
+- 状态：已核实
+- 证据：docs/NAS-ARCHIVE-2026-10-25.md; docs/NAS-ARCHIVE-2026-10-25-proof.json
+- 编号：`e945dc0a6edc`
+
+> 按用户明确搬迁指令，历史输出先传 NAS 并逐文件核验，再用原路径链接访问；全部 Git 跟踪输出文件和当前入口保留在本机，SHA-256 复核通过。访问归档需 NAS 在线；当前生产状态不变。

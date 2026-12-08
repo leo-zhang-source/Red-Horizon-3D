@@ -1,0 +1,115 @@
+{
+  "case": "stale",
+  "phase": "fault",
+  "source_hashes": {
+    "project_journal.py": "41765a76ce1142a6d30fe7932612170d863f71dae0332f7e8681cef46275a9e1",
+    "resource_runtime.py": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+    "p52_probe_worker.py": "c039ac6fed051326bed6e8ffd39c04b11f5a6a8af02b545e3f9eadbafe5d77cb"
+  },
+  "checks": [
+    {
+      "name": "installed exact project_journal.py",
+      "passed": true
+    },
+    {
+      "name": "installed exact resource_runtime.py",
+      "passed": true
+    },
+    {
+      "name": "exactly one real CLI receipt",
+      "passed": true
+    },
+    {
+      "name": "no actual workload spawned",
+      "passed": true
+    },
+    {
+      "name": "no workload log reserved",
+      "passed": true
+    },
+    {
+      "name": "specific fault reason observed",
+      "passed": true
+    },
+    {
+      "name": "unconfirmed typed result",
+      "passed": true
+    },
+    {
+      "name": "canonical denial persisted",
+      "passed": true
+    }
+  ],
+  "argv": [
+    "/Library/Developer/CommandLineTools/usr/bin/python3",
+    "-B",
+    "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+    "--store",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/stale/store_fault",
+    "run",
+    "--log",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/review/g4_stale_fault.log",
+    "--timeout",
+    "2",
+    "--managed-task",
+    "P52_probe_H",
+    "--",
+    "/Library/Developer/CommandLineTools/usr/bin/python3",
+    "-B",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/scripts/tests/p52_probe_worker.py",
+    "H",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/probe_markers/H"
+  ],
+  "cli_exit": 125,
+  "stdout": "{\"added\": [{\"kind\": \"error\", \"title\": \"\u547d\u4ee4\u8fd4\u56de\u5931\u8d25\", \"id\": \"54bc9b818c42\"}], \"exit_code\": 125, \"metadata_locks\": [{\"wait_s\": 7.125000000003656e-06, \"held_s\": 6.0707999999999596e-05}, {\"wait_s\": 1.2920000000068987e-06, \"held_s\": 4.324999999999468e-05}, {\"wait_s\": 1.1670000000033043e-06, \"held_s\": 0.00031091700000000083}], \"operation\": \"8e9ca42e024241d995d488fc6610fd8a\", \"runtime_status\": \"stop_unconfirmed\"}\n",
+  "stderr": "",
+  "receipt": {
+    "id": "8e9ca42e024241d995d488fc6610fd8a",
+    "task_id": "P52_probe_H",
+    "command": [
+      "/Library/Developer/CommandLineTools/usr/bin/python3",
+      "-B",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/scripts/tests/p52_probe_worker.py",
+      "H",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/probe_markers/H"
+    ],
+    "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/review/g4_stale_fault.log",
+    "backend_sha256": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+    "status": "stop_unconfirmed",
+    "confirmed": false,
+    "pid": null,
+    "pgid": null,
+    "started": 1791698969.20719,
+    "control_metrics": [
+      {
+        "control_read_s": 0.007649791999999999
+      }
+    ],
+    "reason": "invalid canonical ledger",
+    "cleanup": null,
+    "exitcode": null,
+    "finished": 1791698969.21757,
+    "elapsed_s": 0.010378917000000001,
+    "sampled_peak_group_rss_bytes": 0,
+    "query_times": [],
+    "refresh_intervals": [],
+    "metadata_locks": [
+      {
+        "wait_s": 7.125000000003656e-06,
+        "held_s": 6.0707999999999596e-05
+      },
+      {
+        "wait_s": 1.2920000000068987e-06,
+        "held_s": 4.324999999999468e-05
+      }
+    ],
+    "exit_code": 125
+  },
+  "receipt_path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/stale/store_fault/operations/8e9ca42e024241d995d488fc6610fd8a.json",
+  "receipt_sha256": "63327a9904af00c5fc957d33869ebc190a6e5da724f7286b8b608b7992dfdc9c",
+  "denial_path": "/Users/leozhang/Desktop/red horizon 3D/config/resource_runtime/denials/8e9ca42e024241d995d488fc6610fd8a.json",
+  "denial_sha256": "fbed5a34b63f8fb95e629bfd3671c689005e77283220c3a103879923ce07c02d",
+  "passed": true,
+  "elapsed_s": 0.05236020799999999,
+  "utc": "2026-10-11T06:09:29.221959+00:00"
+}

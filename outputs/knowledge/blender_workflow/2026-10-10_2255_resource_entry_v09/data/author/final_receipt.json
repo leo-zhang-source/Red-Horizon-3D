@@ -1,0 +1,39 @@
+{
+  "closed_utc": "2026-10-11T06:09:40.911074+00:00",
+  "status": "author_complete_independent_final_pending",
+  "freeze_path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/author/freeze_initial.json",
+  "freeze_sha256": "1addc9342d208f87492ad096723911e6de603e824334925537091cce2cab52a4",
+  "source_hashes": {
+    "project_journal.py": "41765a76ce1142a6d30fe7932612170d863f71dae0332f7e8681cef46275a9e1",
+    "resource_runtime.py": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+    "p52_probe_worker.py": "c039ac6fed051326bed6e8ffd39c04b11f5a6a8af02b545e3f9eadbafe5d77cb"
+  },
+  "source_unchanged": true,
+  "probe_registration_sha256": "b547c686bc81438f64eaa7b2b59b9a1f732ac436293d92bd4771d137aac9aea8",
+  "author_result_sha256": "05b10a37a5c51eff204088ecf974e35b07dfc1ec016f4580cace80cb78e42e46",
+  "author_checks": 35,
+  "author_passed": true,
+  "author_execution_seconds": 0.034357625,
+  "journal_operation": "cf645536359044b0a0578e9dd7f4dcf5",
+  "journal_exitcode": 0,
+  "journal_runtime_status": "completed",
+  "owned_workloads_started": 0,
+  "owned_processes_remaining": 0,
+  "post_freeze_tests": 0,
+  "candidate_initial_versions": 1,
+  "code_corrections": 0,
+  "tool_maintenance": 0,
+  "changes": [
+    "final locked input identity/stat mismatch raises persistent Unknown before Popen",
+    "whole completion tokens, immediately preceding not negates that token, original status and non-acceptance wording",
+    "authorized P52 batch/task/probe/evidence/deadline rebinding"
+  ],
+  "independent_status_at_handoff": {
+    "groups_1_2": "root reported passed",
+    "groups_3_4_and_recovery": "pending independent/root completion; not author acceptance"
+  },
+  "author_modified_installed_tools_control_canonical": false,
+  "read_only_hold": true,
+  "prior_execution_seconds": 52.258801305,
+  "report_sha256": "4bbe7a44e31c0f7250cfba6ac4ec66efdc1d6df30df5a1a9a08dda04035f44ba"
+}

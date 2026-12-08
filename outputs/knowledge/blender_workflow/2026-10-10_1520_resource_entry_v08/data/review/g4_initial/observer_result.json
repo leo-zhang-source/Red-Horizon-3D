@@ -1,0 +1,945 @@
+{
+  "pid": 74028,
+  "samples": [
+    {
+      "time": 0.016695916,
+      "query_s": 0.021179833,
+      "gap_s": null,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.057482833,
+      "query_s": 0.021623458000000005,
+      "gap_s": 0.04078691699999999,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.101812708,
+      "query_s": 0.019743042000000002,
+      "gap_s": 0.044329875000000005,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "3210dc85083348f79c30d5c9ea513a2b",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "3210dc85083348f79c30d5c9ea513a2b": {
+            "id": "3210dc85083348f79c30d5c9ea513a2b",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 74034,
+            "queued": 0.027374583,
+            "started": 0.054169875,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.146715791,
+      "query_s": 0.016778125000000005,
+      "gap_s": 0.04490308300000001,
+      "work": [
+        {
+          "pid": 74036,
+          "ppid": 1,
+          "pgid": 74034,
+          "stat": "S",
+          "rss_kib": 7952
+        }
+      ],
+      "rss_kib": 7952,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "3210dc85083348f79c30d5c9ea513a2b",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "3210dc85083348f79c30d5c9ea513a2b": {
+            "id": "3210dc85083348f79c30d5c9ea513a2b",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 74034,
+            "queued": 0.027374583,
+            "started": 0.054169875,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.191756833,
+      "query_s": 0.018157250000000014,
+      "gap_s": 0.045041041999999976,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.233292458,
+      "query_s": 0.018357709000000028,
+      "gap_s": 0.04153562500000002,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.278414916,
+      "query_s": 0.017128915999999994,
+      "gap_s": 0.045122458000000004,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.323463083,
+      "query_s": 0.01759883299999998,
+      "gap_s": 0.04504816699999997,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.368468166,
+      "query_s": 0.018442541000000034,
+      "gap_s": 0.045005083,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "6aba2cd7d30444058a941948dda8ced8",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "6aba2cd7d30444058a941948dda8ced8": {
+            "id": "6aba2cd7d30444058a941948dda8ced8",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 74051,
+            "queued": 0.023021708,
+            "started": 0.048276,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.41179825,
+      "query_s": 0.023660457999999995,
+      "gap_s": 0.04333008399999999,
+      "work": [
+        {
+          "pid": 74051,
+          "ppid": 74049,
+          "pgid": 74051,
+          "stat": "Ss",
+          "rss_kib": 10560
+        },
+        {
+          "pid": 74054,
+          "ppid": 74051,
+          "pgid": 74051,
+          "stat": "S",
+          "rss_kib": 7952
+        }
+      ],
+      "rss_kib": 18512,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "6aba2cd7d30444058a941948dda8ced8",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "6aba2cd7d30444058a941948dda8ced8": {
+            "id": "6aba2cd7d30444058a941948dda8ced8",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 74051,
+            "queued": 0.023021708,
+            "started": 0.048276,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.455704666,
+      "query_s": 0.017817042000000005,
+      "gap_s": 0.043906416000000004,
+      "work": [
+        {
+          "pid": 74051,
+          "ppid": 74049,
+          "pgid": 74051,
+          "stat": "Ss",
+          "rss_kib": 10560
+        },
+        {
+          "pid": 74054,
+          "ppid": 74051,
+          "pgid": 74051,
+          "stat": "S",
+          "rss_kib": 7952
+        }
+      ],
+      "rss_kib": 18512,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "6aba2cd7d30444058a941948dda8ced8",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "6aba2cd7d30444058a941948dda8ced8": {
+            "id": "6aba2cd7d30444058a941948dda8ced8",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 74051,
+            "queued": 0.023021708,
+            "started": 0.048276,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.496297125,
+      "query_s": 0.017649625000000002,
+      "gap_s": 0.040592459000000025,
+      "work": [
+        {
+          "pid": 74051,
+          "ppid": 74049,
+          "pgid": 74051,
+          "stat": "Ss",
+          "rss_kib": 10560
+        },
+        {
+          "pid": 74054,
+          "ppid": 74051,
+          "pgid": 74051,
+          "stat": "S",
+          "rss_kib": 7952
+        }
+      ],
+      "rss_kib": 18512,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "6aba2cd7d30444058a941948dda8ced8",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "6aba2cd7d30444058a941948dda8ced8": {
+            "id": "6aba2cd7d30444058a941948dda8ced8",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 74051,
+            "queued": 0.023021708,
+            "started": 0.048276,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.541370083,
+      "query_s": 0.018482749999999992,
+      "gap_s": 0.045072957999999996,
+      "work": [
+        {
+          "pid": 74051,
+          "ppid": 74049,
+          "pgid": 74051,
+          "stat": "Ss",
+          "rss_kib": 10560
+        },
+        {
+          "pid": 74054,
+          "ppid": 74051,
+          "pgid": 74051,
+          "stat": "S",
+          "rss_kib": 7952
+        }
+      ],
+      "rss_kib": 18512,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "6aba2cd7d30444058a941948dda8ced8",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "6aba2cd7d30444058a941948dda8ced8": {
+            "id": "6aba2cd7d30444058a941948dda8ced8",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 74051,
+            "queued": 0.023021708,
+            "started": 0.048276,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.583071875,
+      "query_s": 0.01973162500000003,
+      "gap_s": 0.041701792000000015,
+      "work": [
+        {
+          "pid": 74051,
+          "ppid": 74049,
+          "pgid": 74051,
+          "stat": "Ss",
+          "rss_kib": 10560
+        },
+        {
+          "pid": 74054,
+          "ppid": 74051,
+          "pgid": 74051,
+          "stat": "S",
+          "rss_kib": 7952
+        }
+      ],
+      "rss_kib": 18512,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "6aba2cd7d30444058a941948dda8ced8",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "6aba2cd7d30444058a941948dda8ced8": {
+            "id": "6aba2cd7d30444058a941948dda8ced8",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 74051,
+            "queued": 0.023021708,
+            "started": 0.048276,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.624123291,
+      "query_s": 0.017019707999999967,
+      "gap_s": 0.04105141599999995,
+      "work": [
+        {
+          "pid": 74051,
+          "ppid": 74049,
+          "pgid": 74051,
+          "stat": "Ss",
+          "rss_kib": 10560
+        },
+        {
+          "pid": 74054,
+          "ppid": 74051,
+          "pgid": 74051,
+          "stat": "S",
+          "rss_kib": 7952
+        }
+      ],
+      "rss_kib": 18512,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "6aba2cd7d30444058a941948dda8ced8",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "6aba2cd7d30444058a941948dda8ced8": {
+            "id": "6aba2cd7d30444058a941948dda8ced8",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 74051,
+            "queued": 0.023021708,
+            "started": 0.048276,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.664595375,
+      "query_s": 0.01681783400000003,
+      "gap_s": 0.04047208400000002,
+      "work": [
+        {
+          "pid": 74051,
+          "ppid": 74049,
+          "pgid": 74051,
+          "stat": "Ss",
+          "rss_kib": 10560
+        },
+        {
+          "pid": 74054,
+          "ppid": 74051,
+          "pgid": 74051,
+          "stat": "S",
+          "rss_kib": 7952
+        }
+      ],
+      "rss_kib": 18512,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "6aba2cd7d30444058a941948dda8ced8",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "6aba2cd7d30444058a941948dda8ced8": {
+            "id": "6aba2cd7d30444058a941948dda8ced8",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 74051,
+            "queued": 0.023021708,
+            "started": 0.048276,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.708610916,
+      "query_s": 0.015768875000000016,
+      "gap_s": 0.04401554100000005,
+      "work": [
+        {
+          "pid": 74051,
+          "ppid": 74049,
+          "pgid": 74051,
+          "stat": "Ss",
+          "rss_kib": 10560
+        },
+        {
+          "pid": 74054,
+          "ppid": 74051,
+          "pgid": 74051,
+          "stat": "S",
+          "rss_kib": 7952
+        }
+      ],
+      "rss_kib": 18512,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "6aba2cd7d30444058a941948dda8ced8",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "6aba2cd7d30444058a941948dda8ced8": {
+            "id": "6aba2cd7d30444058a941948dda8ced8",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 74051,
+            "queued": 0.023021708,
+            "started": 0.048276,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.753643625,
+      "query_s": 0.01765899999999998,
+      "gap_s": 0.045032709000000004,
+      "work": [
+        {
+          "pid": 74051,
+          "ppid": 74049,
+          "pgid": 74051,
+          "stat": "Ss",
+          "rss_kib": 10560
+        },
+        {
+          "pid": 74054,
+          "ppid": 74051,
+          "pgid": 74051,
+          "stat": "S",
+          "rss_kib": 7952
+        }
+      ],
+      "rss_kib": 18512,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "6aba2cd7d30444058a941948dda8ced8",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "6aba2cd7d30444058a941948dda8ced8": {
+            "id": "6aba2cd7d30444058a941948dda8ced8",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 74051,
+            "queued": 0.023021708,
+            "started": 0.048276,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.797442625,
+      "query_s": 0.017700042000000082,
+      "gap_s": 0.04379899999999992,
+      "work": [
+        {
+          "pid": 74051,
+          "ppid": 74049,
+          "pgid": 74051,
+          "stat": "Ss",
+          "rss_kib": 10560
+        },
+        {
+          "pid": 74054,
+          "ppid": 74051,
+          "pgid": 74051,
+          "stat": "S",
+          "rss_kib": 7952
+        }
+      ],
+      "rss_kib": 18512,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "6aba2cd7d30444058a941948dda8ced8",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "6aba2cd7d30444058a941948dda8ced8": {
+            "id": "6aba2cd7d30444058a941948dda8ced8",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 74051,
+            "queued": 0.023021708,
+            "started": 0.048276,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.8425395,
+      "query_s": 0.016899500000000067,
+      "gap_s": 0.045096875000000036,
+      "work": [
+        {
+          "pid": 74051,
+          "ppid": 74049,
+          "pgid": 74051,
+          "stat": "Ss",
+          "rss_kib": 10560
+        },
+        {
+          "pid": 74054,
+          "ppid": 74051,
+          "pgid": 74051,
+          "stat": "S",
+          "rss_kib": 7952
+        }
+      ],
+      "rss_kib": 18512,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "6aba2cd7d30444058a941948dda8ced8",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "6aba2cd7d30444058a941948dda8ced8": {
+            "id": "6aba2cd7d30444058a941948dda8ced8",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 74051,
+            "queued": 0.023021708,
+            "started": 0.048276,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.887658333,
+      "query_s": 0.01745741600000006,
+      "gap_s": 0.04511883299999997,
+      "work": [
+        {
+          "pid": 74051,
+          "ppid": 74049,
+          "pgid": 74051,
+          "stat": "Ss",
+          "rss_kib": 10560
+        },
+        {
+          "pid": 74054,
+          "ppid": 74051,
+          "pgid": 74051,
+          "stat": "S",
+          "rss_kib": 7952
+        }
+      ],
+      "rss_kib": 18512,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "6aba2cd7d30444058a941948dda8ced8",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "6aba2cd7d30444058a941948dda8ced8": {
+            "id": "6aba2cd7d30444058a941948dda8ced8",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 74051,
+            "queued": 0.023021708,
+            "started": 0.048276,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.93002275,
+      "query_s": 0.018281250000000027,
+      "gap_s": 0.04236441700000004,
+      "work": [
+        {
+          "pid": 74051,
+          "ppid": 74049,
+          "pgid": 74051,
+          "stat": "Ss",
+          "rss_kib": 10560
+        },
+        {
+          "pid": 74054,
+          "ppid": 74051,
+          "pgid": 74051,
+          "stat": "S",
+          "rss_kib": 7952
+        }
+      ],
+      "rss_kib": 18512,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "6aba2cd7d30444058a941948dda8ced8",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "6aba2cd7d30444058a941948dda8ced8": {
+            "id": "6aba2cd7d30444058a941948dda8ced8",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 74051,
+            "queued": 0.023021708,
+            "started": 0.048276,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.974768208,
+      "query_s": 0.019297958999999976,
+      "gap_s": 0.04474545799999996,
+      "work": [
+        {
+          "pid": 74051,
+          "ppid": 74049,
+          "pgid": 74051,
+          "stat": "Ss",
+          "rss_kib": 10560
+        },
+        {
+          "pid": 74054,
+          "ppid": 74051,
+          "pgid": 74051,
+          "stat": "S",
+          "rss_kib": 7952
+        }
+      ],
+      "rss_kib": 18512,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "6aba2cd7d30444058a941948dda8ced8",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "6aba2cd7d30444058a941948dda8ced8": {
+            "id": "6aba2cd7d30444058a941948dda8ced8",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 74051,
+            "queued": 0.023021708,
+            "started": 0.048276,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 1.016418208,
+      "query_s": 0.018496290999999943,
+      "gap_s": 0.041649999999999965,
+      "work": [
+        {
+          "pid": 74051,
+          "ppid": 74049,
+          "pgid": 74051,
+          "stat": "Ss",
+          "rss_kib": 10560
+        },
+        {
+          "pid": 74054,
+          "ppid": 74051,
+          "pgid": 74051,
+          "stat": "S",
+          "rss_kib": 7952
+        }
+      ],
+      "rss_kib": 18512,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "6aba2cd7d30444058a941948dda8ced8",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "6aba2cd7d30444058a941948dda8ced8": {
+            "id": "6aba2cd7d30444058a941948dda8ced8",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 74051,
+            "queued": 0.023021708,
+            "started": 0.048276,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 1.059528875,
+      "query_s": 0.0184340409999999,
+      "gap_s": 0.0431106670000001,
+      "work": [
+        {
+          "pid": 74051,
+          "ppid": 74049,
+          "pgid": 74051,
+          "stat": "Ss",
+          "rss_kib": 10560
+        },
+        {
+          "pid": 74054,
+          "ppid": 74051,
+          "pgid": 74051,
+          "stat": "Z",
+          "rss_kib": 0
+        }
+      ],
+      "rss_kib": 10560,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "6aba2cd7d30444058a941948dda8ced8",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "6aba2cd7d30444058a941948dda8ced8": {
+            "id": "6aba2cd7d30444058a941948dda8ced8",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 74051,
+            "queued": 0.023021708,
+            "started": 0.048276,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 1.103951583,
+      "query_s": 0.01705737500000004,
+      "gap_s": 0.04442270799999992,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    }
+  ],
+  "error": null,
+  "elapsed_s": 1.128285833,
+  "clock": "observer process monotonic; never subtracted from coordinator or workload clocks"
+}

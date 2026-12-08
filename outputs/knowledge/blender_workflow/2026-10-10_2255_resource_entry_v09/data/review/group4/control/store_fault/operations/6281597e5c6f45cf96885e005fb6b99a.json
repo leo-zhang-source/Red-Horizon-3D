@@ -1,0 +1,38 @@
+{
+  "id": "6281597e5c6f45cf96885e005fb6b99a",
+  "task_id": "P52_probe_H",
+  "command": [
+    "/Library/Developer/CommandLineTools/usr/bin/python3",
+    "-B",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/scripts/tests/p52_probe_worker.py",
+    "H",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/probe_markers/H"
+  ],
+  "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/review/g4_control_fault.log",
+  "backend_sha256": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+  "status": "stop_unconfirmed",
+  "confirmed": false,
+  "pid": null,
+  "pgid": null,
+  "started": 1791698969.60576,
+  "control_metrics": [
+    {
+      "control_read_s": 4.7167000000000736e-05
+    }
+  ],
+  "reason": "unreadable durable record: /Users/leozhang/Desktop/red horizon 3D/config/blender_workflow_control.json",
+  "cleanup": null,
+  "exitcode": null,
+  "finished": 1791698969.606336,
+  "elapsed_s": 0.000575375000000003,
+  "sampled_peak_group_rss_bytes": 0,
+  "query_times": [],
+  "refresh_intervals": [],
+  "metadata_locks": [
+    {
+      "wait_s": 2.958000000000821e-06,
+      "held_s": 5.312500000000109e-05
+    }
+  ],
+  "exit_code": 125
+}

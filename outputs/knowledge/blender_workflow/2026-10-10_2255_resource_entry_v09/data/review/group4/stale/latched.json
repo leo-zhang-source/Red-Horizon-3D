@@ -1,0 +1,240 @@
+{
+  "case": "stale",
+  "phase": "latched",
+  "source_hashes": {
+    "project_journal.py": "41765a76ce1142a6d30fe7932612170d863f71dae0332f7e8681cef46275a9e1",
+    "resource_runtime.py": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+    "p52_probe_worker.py": "c039ac6fed051326bed6e8ffd39c04b11f5a6a8af02b545e3f9eadbafe5d77cb"
+  },
+  "checks": [
+    {
+      "name": "installed exact project_journal.py",
+      "passed": true
+    },
+    {
+      "name": "installed exact resource_runtime.py",
+      "passed": true
+    },
+    {
+      "name": "exactly one real CLI receipt",
+      "passed": true
+    },
+    {
+      "name": "no actual workload spawned",
+      "passed": true
+    },
+    {
+      "name": "no workload log reserved",
+      "passed": true
+    },
+    {
+      "name": "restored dependency does not clear Unknown",
+      "passed": true
+    },
+    {
+      "name": "original denial bytes preserved",
+      "passed": true
+    },
+    {
+      "name": "different store fresh CLI",
+      "passed": true
+    },
+    {
+      "name": "pre-registration fault leaves empty ledger",
+      "passed": true
+    },
+    {
+      "name": "source binding restored before recovery",
+      "passed": true
+    },
+    {
+      "name": "original probe control bytes restored",
+      "passed": true
+    },
+    {
+      "name": "input token restored",
+      "passed": true
+    },
+    {
+      "name": "old receipt retained operations/e0e064126f74484d839e966315fde224.json",
+      "passed": true
+    },
+    {
+      "name": "old receipt retained operations/0d0ccf6e261f4b26a225011d514b32ee.json",
+      "passed": true
+    },
+    {
+      "name": "old receipt retained operations/761530052b1444c3874e14eabad005f5.json",
+      "passed": true
+    },
+    {
+      "name": "old receipt retained operations/53c97693b14848788cd4d2ab428c4951.json",
+      "passed": true
+    },
+    {
+      "name": "old receipt retained operations/c437ecaeddd14f5a87daba6d895160f7.json",
+      "passed": true
+    },
+    {
+      "name": "old receipt retained operations/cba8823400364e17b09d69348bafacf8.json",
+      "passed": true
+    },
+    {
+      "name": "old receipt retained operations/49cd509425ae4ccb83cae4a3fc902f6d.json",
+      "passed": true
+    },
+    {
+      "name": "old receipt retained operations/34c35a5630e84756831f708ae57bc40b.json",
+      "passed": true
+    },
+    {
+      "name": "old receipt retained operations/d377434812504c358cb579a074da2716.json",
+      "passed": true
+    },
+    {
+      "name": "old receipt retained operations/9f25d20b00824410976c6304bd97e3f9.json",
+      "passed": true
+    },
+    {
+      "name": "old receipt retained operations/3d42f09a7f8c43e981b6b2e9ce22b2da.json",
+      "passed": true
+    },
+    {
+      "name": "old receipt retained operations/6aba2cd7d30444058a941948dda8ced8.json",
+      "passed": true
+    },
+    {
+      "name": "old receipt retained operations/3bfecb52e8754c72b3357a9b54bea45b.json",
+      "passed": true
+    },
+    {
+      "name": "old receipt retained operations/608ba588cd6548e38d5a29f0d200e2ef.json",
+      "passed": true
+    },
+    {
+      "name": "old receipt retained operations/de368ccd44b54cf39073e202138e25a6.json",
+      "passed": true
+    },
+    {
+      "name": "old receipt retained operations/32b90767a09949b493417aacd3c00f89.json",
+      "passed": true
+    },
+    {
+      "name": "old receipt retained operations/49f13ab3e7c54b1b8f968dcfb6c059a1.json",
+      "passed": true
+    },
+    {
+      "name": "old receipt retained operations/fe535581ee7847ca8ff6de1a3df75745.json",
+      "passed": true
+    },
+    {
+      "name": "old receipt retained operations/ef25f7f693c3437f97b2a097684043b1.json",
+      "passed": true
+    },
+    {
+      "name": "old receipt retained operations/07495cba7de84ffca97bc5a653720bc7.json",
+      "passed": true
+    },
+    {
+      "name": "old receipt retained operations/3210dc85083348f79c30d5c9ea513a2b.json",
+      "passed": true
+    },
+    {
+      "name": "old receipt retained operations/4f5a6c3206004f439b6a671540c2b30c.json",
+      "passed": true
+    },
+    {
+      "name": "old receipt retained operations/d57ea03ec8a54b2abd8e8f6382589dff.json",
+      "passed": true
+    },
+    {
+      "name": "exact synthetic Unknown eligible 8e9ca42e024241d995d488fc6610fd8a",
+      "passed": true
+    },
+    {
+      "name": "no unrelated denial",
+      "passed": true
+    },
+    {
+      "name": "no unrelated stopping",
+      "passed": true
+    }
+  ],
+  "argv": [
+    "/Library/Developer/CommandLineTools/usr/bin/python3",
+    "-B",
+    "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+    "--store",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/stale/store_latched",
+    "run",
+    "--log",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/review/g4_stale_latched.log",
+    "--timeout",
+    "2",
+    "--managed-task",
+    "P52_probe_H",
+    "--",
+    "/Library/Developer/CommandLineTools/usr/bin/python3",
+    "-B",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/scripts/tests/p52_probe_worker.py",
+    "H",
+    "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/probe_markers/H"
+  ],
+  "cli_exit": 3,
+  "stdout": "{\"added\": [{\"kind\": \"error\", \"title\": \"\u547d\u4ee4\u8fd4\u56de\u5931\u8d25\", \"id\": \"cf9b4e11fb8b\"}], \"exit_code\": 3, \"metadata_locks\": [{\"wait_s\": 4.083999999994481e-06, \"held_s\": 9.2333e-05}, {\"wait_s\": 1.6670000000038043e-06, \"held_s\": 0.0003536249999999963}], \"operation\": \"c73f7c8dae1641dd8f5e17cd87dfd290\", \"runtime_status\": \"rejected\"}\n",
+  "stderr": "",
+  "receipt": {
+    "id": "c73f7c8dae1641dd8f5e17cd87dfd290",
+    "task_id": "P52_probe_H",
+    "command": [
+      "/Library/Developer/CommandLineTools/usr/bin/python3",
+      "-B",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/scripts/tests/p52_probe_worker.py",
+      "H",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/probe_markers/H"
+    ],
+    "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/review/g4_stale_latched.log",
+    "backend_sha256": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+    "status": "rejected",
+    "confirmed": true,
+    "pid": null,
+    "pgid": null,
+    "started": 1791698969.288085,
+    "control_metrics": [
+      {
+        "control_read_s": 0.006755208000000002
+      }
+    ],
+    "reason": "canonical or journal admission denied",
+    "exitcode": 3,
+    "finished": 1791698969.296109,
+    "elapsed_s": 0.008023707999999997,
+    "sampled_peak_group_rss_bytes": 0,
+    "query_times": [],
+    "refresh_intervals": [],
+    "metadata_locks": [
+      {
+        "wait_s": 4.083999999994481e-06,
+        "held_s": 9.2333e-05
+      }
+    ],
+    "exit_code": 3
+  },
+  "receipt_path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/stale/store_latched/operations/c73f7c8dae1641dd8f5e17cd87dfd290.json",
+  "receipt_sha256": "5c8ded8ab2fcb878a2b14a091dbf27e5a70467e62a40a6782c991ea09d417b89",
+  "recovery_approved_ids": [
+    "8e9ca42e024241d995d488fc6610fd8a"
+  ],
+  "recovery_evidence": {
+    "8e9ca42e024241d995d488fc6610fd8a": {
+      "operations_sha256": "63327a9904af00c5fc957d33869ebc190a6e5da724f7286b8b608b7992dfdc9c",
+      "denials_sha256": "fbed5a34b63f8fb95e629bfd3671c689005e77283220c3a103879923ce07c02d",
+      "stopping_sha256": "e8281bd4b77ae87d82df6c6a92084af40610fbcb4a546705d6a0f5946f1b1336"
+    }
+  },
+  "ledger_sha256": "a760e7a9d90f37e49649b4a5615b3188d3cee22b953a692f51c6439f367a3e96",
+  "control_sha256": "03315caedab2487850f6e49c6086989e1fa36f2a6dc2a77bfeac34fc3257961d",
+  "passed": true,
+  "elapsed_s": 0.047902166999999996,
+  "utc": "2026-10-11T06:09:29.302947+00:00"
+}

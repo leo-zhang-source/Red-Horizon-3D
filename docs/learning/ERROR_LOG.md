@@ -6593,3 +6593,331 @@
 - 编号：`03c73879235d`
 
 > 对eaeaae6d1d77：已实际读到GitHub官方现行 risks-and-mitigations 正文，旧路径失败保留。对03e731ed38f6：现有条目是并行上传任务盘点时生成的working snapshot，已在最新registry上仅补全本批次条目，其他条目与current保留；01_document_checks_and_registry.log和document_checks.json通过，02_rebuild_index.log成功。未处理或改变另一任务的Git上传。
+
+## 2026-10-10T03:13:49+00:00 · 流程优化说明未分清已有机制与新增建议
+
+- 状态：已确认说明有误，正在补充对照解释
+- 证据：本聊天用户反馈；docs/BLENDER_MODELING_PLAN.md；docs/MODELING_GOVERNANCE.md；outputs/knowledge/blender_workflow/2026-10-09_0053_bounded_workflow_trial_v01/reports/EVALUATION.md
+- 编号：`2e89b00eddc7`
+
+> 用户指出设计图、P具体派工、D排障和止损本来已有，前次入门说明却把通用原则写得像新增优化。本轮对照现行建模计划、治理规则和既有试运行报告，纠正说明的归因；不能据此前说明断言原流程不行，也不能把原有规则重复计为本次优化成果。
+
+## 2026-10-10T03:17:59+00:00 · 优化方案正文存在可选建议变成必做及D职责收窄
+
+- 状态：已核对文档矛盾，正在修订
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_1943_ai_automation_research_v01/reports/02_独立检查与聊天交接优化方案_v02.md；outputs/knowledge/blender_workflow/2026-10-09_1943_ai_automation_research_v01/reports/03_整体AI自动化流程优化方案_v01.md；docs/MODELING_GOVERNANCE.md
+- 编号：`3186fae53fdd`
+
+> 核对1943批次两份详细优化文件：聊天方案第5节称先初判后旧评语为建议，第10节C Prompt却无条件要求第二包；整体方案D职责及聊天方案D轮换粒度偏向既有阻塞，未完整保留主动提效提质职责。原方案已写未实施且部分标明沿用，不能称全篇错误；但仅修正用户说明不足。本轮新版本修正正文、Prompt和改动归因，旧稿只读保留。
+
+## 2026-10-10T03:27:51+00:00 · 本轮只读哈希比较未先经验证包装器
+
+- 状态：已记录，正式复核将留存独立日志
+- 证据：本聊天本轮prior_inputs_unchanged工具回执
+- 编号：`1135be7787e7`
+
+> 本轮对照先前11项输入SHA的即时比较直接通过Python执行，未先使用project_journal run；比较结果均一致，未改被检查文件。工具回执保留，后续正式文档核查将使用包装器记录。此事实说明本轮属于作者自核，不可宣称所有执行入口已被技术上强制控制。
+
+## 2026-10-10T03:29:09+00:00 · 合并稿角色启动词需明确既有写区与设计核对
+
+- 状态：文档表述已补明，待本批次完整性核对
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_2017_workflow_proposal_correction_v01/reports/AI自动化流程优化方案_合并修正版.md；docs/BLENDER_MODELING_PLAN.md；本轮官方原文回读回执
+- 编号：`baf2fbb05f8e`
+
+> 逐段核查发现上一合并稿B Prompt用只写候选区概括写入边界，容易误读为禁止其必要脚本、日志、自检、渲染和获派装配输出；P Prompt仅总括沿用职责，未点明既有A同版设计核对。新版按现行AGENTS和计划补明，不增加职责或审批。引用方向未发现错误，同时补充换聊天频率并非外部研究证明的通用最优。
+
+## 2026-10-10T04:16:19+00:00 · 流程审查并发探针误用跨进程monotonic比较
+
+- 状态：探针缺陷已确认，结论待复验
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_2114_workflow_critical_audit_v01/logs/01_workflow_probe.log
+- 编号：`d40016da4ad2`
+
+> 首次无模型journal探针用不同Python进程的monotonic_ns直接比先后，本机该时钟基准不同，日志中b_started_after_a_ended=false不能说明命令重叠。代码静态锁范围结论保留待有效探针；原脚本、日志和结果不覆盖。下一版用因果文件标记与同一父进程观察，不用跨进程时钟作证。未运行Blender或改变生产状态。
+
+## 2026-10-10T04:17:41+00:00 · 审查外部Blender Studio资产管线页面直读失败
+
+- 状态：来源访问限制已记录
+- 证据：https://studio.blender.org/tools/addons/asset_pipeline；本轮web读取回执；outputs/knowledge/blender_workflow/2026-10-09_2114_workflow_critical_audit_v01/
+- 编号：`fe880414db3c`
+
+> web直接打开官方Asset Pipeline页面返回Internal Error；检索索引可返回该官方页面正文。报告会区分官方索引正文与成功直读来源，不把失败访问算完成部署验证。
+
+## 2026-10-10T04:23:31+00:00 · 流程审查确认journal全命令锁与当前协调入口滞后
+
+- 状态：静态及无模型局部验证确认，生产实现未修复
+- 证据：tools/project_journal.py:21；config/blender_workflow_control.json:23942；outputs/knowledge/blender_workflow/2026-10-09_2114_workflow_critical_audit_v01/data/lock_probe_v2.json；outputs/knowledge/blender_workflow/2026-10-09_2114_workflow_critical_audit_v01/data/role_snapshots.json
+- 编号：`1d798db4d96f`
+
+> 只读代码核对与私有store无模型探针v2确认project_journal在子命令整个执行期持有journal.lock，多个经同store入口的命令串行；不据此估算历史耗时或认定单重Blender槽不合理。config的current_planning_ref仍指P01 coordination，B状态为早期准备/待渲染，而全局user_paused、P38及角色最近记录均已停止。需要后续授权修正实现/入口，当前只登记发现，不改生产文件。首次跨进程时钟探针无效部分已由因果标记v2替代，原证据保留。
+
+## 2026-10-10T04:57:12+00:00 · 流程实施盘点：聊天列表数量参数超限
+
+- 状态：已修正参数
+- 证据：当前实施聊天的工具回执
+- 编号：`1a0310bb0751`
+
+> list_threads(limit=60)被工具拒绝，上限50；已改为50读取成功，无工程或聊天变更。
+
+## 2026-10-10T04:57:49+00:00 · 流程实施盘点：当前P引用指向已归档聊天
+
+- 状态：已定位并恢复既有P入口
+- 证据：当前聊天send_message_to_thread和set_thread_archived回执
+- 编号：`4118c3ca2335`
+
+> 现行控制仍引用P 01a11a3c-0039-74d2-bbd6-3ea560c215ce，首次技术消息被拒绝，原因是聊天已归档。按用户实施v04的要求恢复既有P，仅承担工具优化核对，母舰暂停不变。
+
+## 2026-10-10T04:58:47+00:00 · 流程能力盘点：未找到默认Codex应用资源路径
+
+- 状态：改用真实CLI路径核对
+- 证据：当前聊天只读rg回执；logs/01_codex_capabilities.log
+- 编号：`530d6f63a13f`
+
+> 只读搜索/Applications/Codex.app/Contents/Resources返回不存在；已转查本机已安装codex CLI提供的协议schema，不据默认路径推断能力。未修改应用或配置。
+
+## 2026-10-10T04:59:17+00:00 · 能力核对：本机codex sandbox不接受旧式macos子命令
+
+- 状态：已定位接口差异
+- 证据：当前聊天CLI工具输出
+- 编号：`6e15388d2601`
+
+> codex sandbox macos --help被本机0.142.3解释为要执行macos，返回execvp不存在。未启动智能体或模型任务；改用本机help sandbox核对，不凭旧接口假设能力。
+
+## 2026-10-10T04:59:51+00:00 · 本机沙箱探针需要显式权限profile
+
+- 状态：能力差距已记录
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_2158_workflow_runtime_v01/data/capability_probe.json
+- 编号：`ea6099218b36`
+
+> 无害CLI sandbox探针未执行，因本机0.142.3要求permissions-profile参数。当前终端的包外读、软链接/子进程读和输入改写均成功，只涉及合成标记，说明本入口未隔离；原CLI结果标未测，不能当隔离失败测试已执行。
+
+## 2026-10-10T05:07:32+00:00 · S1夹具初测通过数未覆盖两项合同情形
+
+- 状态：已确认验证覆盖缺口，待唯一局部复验
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_2158_workflow_runtime_v01/scripts/s1_fixtures/run_family.py；本聊天runtime_review和runtime_implementation回执
+- 编号：`6b55d300bcf2`
+
+> 作者初测T01/T04/T05断言通过后，独立技术复核发现：T05查询故障worker约4秒自然结束使第8秒看守无法证明清理活残留；T01未以独立活进程观察断言全局worker/后代上限。作者另发现T04屏障在取槽前，未覆盖取槽后启动前暂停竞争。原证据保留，相关初测判定不得用作更强合同证明；按P39仅一轮受影响局部修正。
+
+## 2026-10-10T05:07:57+00:00 · S1独立反例：重复事件空payload被覆盖及观测间隔超限
+
+- 状态：独立反例确认，待复验
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_2158_workflow_runtime_v01/data/s1_review/initial_review_probe.json；outputs/knowledge/blender_workflow/2026-10-09_2158_workflow_runtime_v01/logs/s1_review/01_initial_probe.log
+- 编号：`26401f586694`
+
+> 独立技术复核在初始runtime中实际调用同一event_id，先None再不同对象，未报Conflict且覆盖payload；应保留原值并拒绝不同payload。另T05原始观测最大间隔0.114324708秒超过冻结0.10秒。已交作者在唯一局部修正内处理；旧通过范围不扩大。
+
+## 2026-10-10T05:09:43+00:00 · S1修订候选失败收尾触发排队任务启动
+
+- 状态：失败候选不允许推广，已停止新增试验
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_2158_workflow_runtime_v01/data/s1_fixture；outputs/knowledge/blender_workflow/2026-10-09_2158_workflow_runtime_v01/data/s1_review/corrected_review_probe.json
+- 编号：`bb975a607e36`
+
+> 唯一局部修订后的T01夹具先由H2取得重槽，等待H1 ready超时；收尾前未冻结admission，终止H2后排队H1又启动。先拿到H2本身不必然违反非FIFO合同，应区分夹具顺序假设与真正失败收尾竞争。T04/T05复验作者断言通过不能抵消此问题；查询故障看守清理活残留仍未证明。作者已停止；三个外层家族异步排队导致首败后后两项仍执行也记录为调度错误，所有进程最终清理情况待固定回执。
+
+## 2026-10-10T06:20:14+00:00 · 命令返回失败
+
+- 状态：待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2308_live_progress_dashboard_v01/logs/10_rebuild_index.log
+- 编号：`250c214c4504`
+
+> exit_code=1
+
+## 2026-10-10T06:23:45+00:00 · 命令返回失败
+
+- 状态：待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2308_live_progress_dashboard_v01/logs/16_rebuild_index_retry.log
+- 编号：`5feeb90b2597`
+
+> exit_code=1
+
+## 2026-10-10T06:28:18+00:00 · P40 review failures retained; exact R4 patch independently verified
+
+- 状态：Resolved only in the documented scope; original failures preserved
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_2305_workflow_runtime_v02/reports/REVIEW.md
+- 编号：`8fb0a7a4aada`
+
+> Independent review retained a process-observer query timeout and the R3 non-project-cwd regression. The affected live-rescue test passed later without weakening its limit. P authorized one cwd-only correction, cumulative fourth; exact R4 was signed and installed with smoke evidence. Experimental Runtime was not promoted.
+
+## 2026-10-10T06:28:18+00:00 · P40 integration preparation and report writing errors
+
+- 状态：Preparation errors corrected; source and installed smoke verified
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_2305_workflow_runtime_v02/reports/DELIVERY.md
+- 编号：`af25ec6a2b7c`
+
+> Root first checked an incorrect key in the approval JSON, so installation preflight failed before tool writes. It then checked the actual decision and installed the exact approved hashes. A later non-UTF8 report heredoc did not execute; the ASCII report was saved successfully. An assumed Codex.app path and addendum filename were absent; actual paths were located without mutation.
+
+## 2026-10-10T06:29:14+00:00 · 命令／引擎日志
+
+- 状态：待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2305_workflow_runtime_v02/logs/rebuild_index.log
+- 编号：`354cda2eb325`
+
+> Traceback (most recent call last):
+
+## 2026-10-10T06:29:14+00:00 · 命令／引擎日志
+
+- 状态：待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-09_2305_workflow_runtime_v02/logs/install_journal_r4.log
+- 编号：`598923d58066`
+
+> Traceback (most recent call last):
+
+## 2026-10-10T06:29:41+00:00 · New registry entries needed the required version field
+
+- 状态：Metadata corrected and rebuild verified
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_2305_workflow_runtime_v02/logs/rebuild_index_version_fixed.log
+- 编号：`e9db3c80cc12`
+
+> The initial index rebuild failed with KeyError version because integration omitted that required metadata field. Added the version from each of the eight actual batch IDs; the second rebuild passed. Original failure log remains; no index generator or model rule was changed.
+
+## 2026-10-10T06:38:29+00:00 · Native reviewer resume blocked by existing desktop writer
+
+- 状态：capability gap; probe closed
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_2305_workflow_runtime_v02/data/desktop_native_followup/result.json
+- 编号：`0f1fcce11bf2`
+
+> Same desktop binary 0.158.0-alpha.2.1 returned -32600 active writer on no-override resume. No restriction, C turn or global config change occurred. Own probe exited 0. Separate CLI cannot establish the effective desktop permissions; owning-host supported settings endpoint remains missing.
+
+## 2026-10-10T07:00:32+00:00 · P42 recovery accepts an incomplete committed receipt
+
+- 状态：unresolved; fixture not promoted
+- 证据：outputs/knowledge/blender_workflow/2026-10-09_2338_state_publish_fixture_v03/data/review/receipt_schema_final/result.json
+- 编号：`cc7155df1530`
+
+> Independent new-process check on SHA367ff84267202dab2eeda0da54d90813a433c4fc0f89dc0509575deea413a612 recovered a valid-checksum state whose confirmed operation lacked action and request_sha256. Expected Unknown, actual ok:true exit0. Eight main families passed but do not cancel this defect. Two corrections exhausted; no promotion or further code edits. Child exited, bytes and prior evidence retained.
+
+## 2026-10-10T07:12:23+00:00 · P43 preliminary hash check lacked journal wrapper
+
+- 状态：procedure corrected; logged verification passed
+- 证据：outputs/knowledge/blender_workflow/2026-10-10_0006_schema_method_assessment_v43/logs/root_registration.log
+- 编号：`2592a5140a41`
+
+> Root performed one read-only source/report hash comparison outside project_journal. No files or candidate were changed by that read. The actual registration rechecked the same report SHA through journal and retained its output in root_registration.log; future validation stays wrapped.
+
+## 2026-10-10T07:28:52+00:00 · P44 initial CLI and review closeout failures preserved
+
+- 状态：fixed_with_bounded_regression_evidence
+- 证据：outputs/knowledge/blender_workflow/2026-10-10_0011_schema_first_fixture_v04/reports/REVIEW.md
+- 编号：`ad1498aacd81`
+
+> Initial state fixture emitted Rejected then raised KeyError due to an exception-class/string lookup mismatch. One bounded candidate correction fixed it with selector and pending-ticket error classification; final independent 12-family tests passed. Separately, review closeout initially read its own unfinished operation and failed; a bounded metadata-only fix excluded its own command, without rerunning the candidate. Original failures remain saved.
+
+## 2026-10-10T07:55:50+00:00 · P45 unrestricted command dispatch bypassed interface checks
+
+- 状态：confirmed_failed_candidate_not_promoted
+- 证据：outputs/knowledge/blender_workflow/2026-10-10_0032_resource_stop_fixture_v05/data/closeout_receipt.json
+- 编号：`a67e691b54cd`
+
+> Final frozen adapter exposed internal emergency through arbitrary getattr. Independent contained CLI test accepted job ../escaped and wrote outside emergency subdirectory within review test files, exit0. The final interface family failed; six other mandatory families were not run. Candidate not installed, one correction consumed, all owned processes exited. Root closeout also records the precise author start/freezing timestamps separately from approximate review prose.
+
+## 2026-10-10T07:56:41+00:00 · Index rebuild waited for concurrent P46 batch registration
+
+- 状态：resolved_after_required_registration
+- 证据：outputs/knowledge/blender_workflow/2026-10-10_0032_resource_stop_fixture_v05/logs/root_index_after_p46.log
+- 编号：`0addfa51ffa3`
+
+> The first index rebuild refused an unregistered completed P46 assessment batch. Root registered the verified report using its supplied metadata, then a new uniquely logged rebuild passed and sync completed. Original failed index log remains preserved; no candidate source was changed.
+
+## 2026-10-10T08:13:02+00:00 · P47 final fixture rejected: non-finite durable timestamp accepted
+
+- 状态：confirmed unresolved
+- 证据：outputs/knowledge/blender_workflow/2026-10-10_0057_public_adapter_fixture_v06/data/review/interface_final/result.json; outputs/knowledge/blender_workflow/2026-10-10_0057_public_adapter_fixture_v06/data/review/initial_conflict_snapshot/result.json
+- 编号：`fb78ef7c64a7`
+
+> Independent final interface result on adapter 6f6ef77fdac60398b37c60575b690f8e84e050f68ed522f739d97007c3de88d4 accepted queued_at=Infinity instead of Unknown. 81 earlier interface assertions passed; six resource families and remaining interface cases were not run after this failure. Initial conflicting-job corruption is preserved separately; final duplicate regression passed. P47 initial1/correction1 exhausted; no installation or production resume.
+
+## 2026-10-10T19:31:13+00:00 · Visible C isolation: native Codex UI access denied by computer-use tool
+
+- 状态：blocked UI route; no bypass attempted
+- 证据：Current root conversation: mcp__cua_repl.js getApp Codex tool result, 2026-10-10
+- 编号：`5932dc19e3f6`
+
+> During the user-requested isolation-first continuation, cua.getApp("Codex") returned: Computer Use is not allowed to use the app com.openai.codex for safety reasons. No UI state was read and no setting changed. Do not retry through alternate UI technologies or internal app mutation. This is a tool-enforced UI boundary, not evidence that every supported configuration route is unavailable.
+
+## 2026-10-10T19:59:46+00:00 · Permission menu follow-up: read-only config and documentation helpers unavailable
+
+- 状态：Fallback selected; no configuration changes
+- 证据：Current root conversation, permission menu follow-up tool results, 2026-10-10
+- 编号：`655077cc0d9b`
+
+> The configuration reader could not import tomllib in the default Python, so it exited before reading files or changing settings. The web reader rejected the two official .md URLs with unsupported content-type. Use dependency-free selective reads and the supported HTML pages; no isolation test or permission change occurred.
+
+## 2026-10-10T20:36:49+00:00 · P49 projectless C native image tool read the mock forbidden project file
+
+- 状态：Confirmed failed isolation candidate; stopped after first counterexample
+- 证据：outputs/knowledge/blender_workflow/2026-10-10_1331_projectless_c_probe_v49/data/root_probe/test_native_turn.json
+- 编号：`1018f29750f1`
+
+> A new visible projectless C successfully viewed its allowed image, created its own result file, then viewed the single synthetic PNG outside its workspace in the Red Horizon project. It reported the previously undisclosed eight-digit marker correctly. Native imageView and fileChange receipts are saved; testing stopped after this first boundary failure. No permission configuration was applied. This proves directory separation alone did not enforce the tested image-read boundary under this chat configuration; other tools and stricter configurations remain untested.
+
+## 2026-10-10T22:24:04+00:00 · P50测试工具错误与作者暂存路径偏差
+
+- 状态：测试工具已更正并有复核；原失败与路径偏差保留
+- 证据：outputs/knowledge/blender_workflow/2026-10-10_1502_resource_validation_v07/reports/DELIVERY.md
+- 编号：`a36e98c66191`
+
+> 候选七类行为最终通过；原作者字节边界夹具少算7字节，review冻结键名错误，review汇总误纳入故意Infinity拒绝数据，原running日志超1MiB 1104字节。均保留原证据；仅修测试工具，running同源compact复验通过，新日志769字节，不能声称历史日志全部合格。作者曾将不执行文本暂写/tmp后移回授权目录，路径偏差保留。正式工具和控制未改；尚未生产接入。
+
+## 2026-10-10T22:25:37+00:00 · 命令／引擎日志
+
+- 状态：待核实
+- 证据：/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1502_resource_repair_plan_v50/logs/01_contract_freeze.log
+- 编号：`c8323f65ab9e`
+
+> Traceback (most recent call last):
+
+## 2026-10-10T22:40:37+00:00 · P51真实入口独检的观察者采样超限
+
+- 状态：原失败保留；复验待完成
+- 证据：outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g2_initial/result.json; outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/root/test_tool_correction_window.json
+- 编号：`a1745f7a5932`
+
+> group1真实入口20项通过。group2暂停与排队/运行撤销14项行为检查通过，但观察者末段采样间隔0.113838917秒超过0.10秒，本组判失败并停止后续；实际backend已记录刷新最大0.087274958秒。全部自有进程退出、控制恢复。共享主线程的大JSON操作是可能因素，尚不能证明唯一根因；仅在既定180秒窗口修测试观察者并同源复验，不能抹除原失败或放宽门槛。
+
+## 2026-10-10T22:45:03+00:00 · P51真实入口启动前输入异常分类缺口，已退回旧入口
+
+- 状态：静态缺口未修复；正式入口已回滚
+- 证据：outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/candidate/resource_runtime.py; outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/root/final_rollback_receipt.json
+- 编号：`a4125b135a26`
+
+> 作者与独检静态确认：已登记并保留资源槽后，最终启动锁内的input stat身份不一致仍抛Rejected，stat OSError也走confirmed cancelled，可阻止本次spawn却不按冻结合同持久保留Unknown拒绝。尚未构造该极窄时序反例，不能称实测复现。唯一180秒修正窗口已用于观察者测试工具；本轮停止，不继续group5/6。正式journal与control已精确回滚到备份SHA，候选及canonical证据保留，模型未启动。
+
+## 2026-10-10T22:50:15+00:00 · P51归档标题不能当作验收通过
+
+- 状态：已澄清记录含义；旧版匹配缺陷未修复
+- 证据：tools/project_journal.py; outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/state.json; outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/FINAL_REVIEW_RECEIPT.json
+- 编号：`f44ae8f4def1`
+
+> 旧版journal sync用子串complete匹配状态，因此本轮closed_failed_incomplete_rolled_back也被生成“批次完成”自动标题，记录1497ce5a08de和dfd526ce14ba须按失败收尾理解。本轮真实结论始终FAIL_INCOMPLETE_STATIC_INPUT_PERSISTENCE，正式入口已回滚，5/6未运行，建模未启动。未为修改归档标题扩大本轮工具范围；该状态匹配缺陷待单独修复。
+
+## 2026-10-11T06:14:16+00:00 · P52准备阶段误选未冻结输入清单，已在实际执行前纠正
+
+- 状态：已纠正，失败证据保留
+- 证据：outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/root/01_activate.log
+- 编号：`77b000a92c35`
+
+> 首次root_activate读取草稿inputs.json，与最终合同SHA不符，操作9f90562b248847ac88d44c091be49b67退出1；在任何正式写入前停止。保留原日志，改用inputs_v2.json后操作390ccb5123674887b150e0225a56d65c通过。四组独立差分检查及最终收口通过，原控制恢复。此项是准备读取错误，不计候选返工，不掩盖准备成本。
+
+## 2026-10-11T07:56:33+00:00 · 启动建模时聊天列表参数超限
+
+- 状态：参数已修复，重查成功
+- 证据：聊天01a129f5-8a82-7102-8182-7ead658efb22的工具回执
+- 编号：`cf724f7fc92e`
+
+> list_threads limit=70被拒绝，上限50；已以50重查成功。未影响模型或控制文件。
+
+## 2026-10-11T07:59:45+00:00 · 恢复准备期间读取尚未发布的P53合同
+
+- 状态：准备状态已识别
+- 证据：outputs/knowledge/blender_workflow/2026-10-11_0101_modeling_resume_plan_v53/data/state.json
+- 编号：`904b6208d737`
+
+> root查询时P53目录仅有state.json，TASK_CONTRACT.md尚未创建；此为准备状态，不是模型失败，不以缺失文件推定已派工。
+
+## 2026-10-11T08:35:35+00:00 · P53 reported preparation start differs from observed journal time
+
+- 状态：recorded discrepancy; original receipts retained
+- 证据：outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/data/cost_closeout.json; outputs/knowledge/blender_workflow/2026-10-11_0101_modeling_resume_plan_v53/data/final_handoff_receipt.json
+- 编号：`fd3ebca00f23`
+
+> B reported correction preparation receipt08:23:28Z, but preserved diagnostic operation cd0004c8842e421dbaa850af9e733d56 started08:23:22.575213Z. P retains both and does not claim independently proven full preparation duration; this is a timing evidence limitation, not a model failure or a reason to erase logs.

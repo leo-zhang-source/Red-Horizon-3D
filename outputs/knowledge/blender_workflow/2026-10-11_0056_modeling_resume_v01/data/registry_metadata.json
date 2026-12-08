@@ -1,0 +1,18 @@
+{
+  "title": "用户恢复母舰建模并接续现有P角色",
+  "version": "v01",
+  "status": "modeling_started_first_attempt_failed_P_followup",
+  "source_runs": [
+    "2026-10-10_2255_resource_entry_plan_v52"
+  ],
+  "primary_outputs": [
+    "data/resume_authorization.json",
+    "reports/RESUME.md",
+    "data/actual_start_receipt.json"
+  ],
+  "tags": [
+    "blender_workflow",
+    "modeling_resume",
+    "user_authorization"
+  ]
+}

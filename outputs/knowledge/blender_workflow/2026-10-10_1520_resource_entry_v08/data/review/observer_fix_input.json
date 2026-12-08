@@ -1,0 +1,10 @@
+{
+  "started_utc": "2026-10-10T22:41:25.912024+00:00",
+  "original_script_sha256": "1ca653a60c8803fb390f08e9e9e77261eb4ae2ce287a734c9d28a3e96e393e0c",
+  "original_result_sha256": "67c8c50b8a597097cc2cee5a89185f9eadaf28917096efc747f59160d84a9c24",
+  "original_observer_joined": true,
+  "original_owned_groups": [],
+  "old_group2_s": 1.120688166,
+  "remaining_group2_s": 6.879311834,
+  "reason": "Shared-thread blocking is a hypothesis, not a proven sole cause. Separate single observer process removes shared coordinator JSON/GIL path; original .10 threshold remains."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "439487cdec57471b86ea7c54befe1fff",
+  "command": [
+    "python3",
+    "-c",
+    "import ast,json; from pathlib import Path; b=Path(\"outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59\"); files=sorted((b/\"scripts\").glob(\"*.py\")); [ast.parse(p.read_text(),filename=str(p)) for p in files]; print(json.dumps({\"syntax_only\":True,\"files\":[str(p) for p in files],\"Blender_executed\":False}))"
+  ],
+  "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/logs/00_static_syntax.log",
+  "status": "completed",
+  "admission_closed": true,
+  "started": 1791706566.096281,
+  "pid": 3766,
+  "pgid": 3766,
+  "exitcode": 0,
+  "confirmed": true,
+  "finished": 1791706566.171583
+}

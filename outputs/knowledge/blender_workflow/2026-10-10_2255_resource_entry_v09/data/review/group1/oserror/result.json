@@ -1,0 +1,100 @@
+{
+  "passed": true,
+  "evidence_kind": "private backend execution; not installed CLI",
+  "source_sha256": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+  "checks": [
+    {
+      "name": "injection reached actual reserved final gate",
+      "passed": true
+    },
+    {
+      "name": "no workload spawn attempted",
+      "passed": true
+    },
+    {
+      "name": "unknown not confirmed cancellation",
+      "passed": true
+    },
+    {
+      "name": "reservation retained",
+      "passed": true
+    },
+    {
+      "name": "durable denial retained",
+      "passed": true
+    },
+    {
+      "name": "no log opened before final input verification",
+      "passed": true
+    },
+    {
+      "name": "fresh process reopens persisted denial",
+      "passed": true
+    }
+  ],
+  "receipt": {
+    "id": "97f36d9b205243209a56237dd8675cfa",
+    "task_id": "P52_probe_H",
+    "command": [
+      "/Library/Developer/CommandLineTools/usr/bin/python3",
+      "-B",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/scripts/tests/p52_probe_worker.py",
+      "H",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/probe_markers/H"
+    ],
+    "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/review/private_oserror.log",
+    "backend_sha256": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+    "status": "stop_unconfirmed",
+    "confirmed": false,
+    "pid": null,
+    "pgid": null,
+    "started": 1791698769.687913,
+    "control_metrics": [
+      {
+        "control_read_s": 0.005845083000000001
+      },
+      {
+        "control_read_s": 0.005827208
+      },
+      {
+        "control_read_s": 0.005765667000000002
+      }
+    ],
+    "reason": "registered input stat unavailable before launch",
+    "cleanup": null,
+    "exitcode": null,
+    "finished": 1791698769.708983,
+    "elapsed_s": 0.021069209000000005,
+    "sampled_peak_group_rss_bytes": 0,
+    "query_times": [],
+    "refresh_intervals": [],
+    "metadata_locks": [
+      {
+        "wait_s": 4.416000000000142e-06,
+        "held_s": 0.0004780839999999967
+      },
+      {
+        "wait_s": 1.2079999999956015e-06,
+        "held_s": 0.00033516700000000427
+      },
+      {
+        "wait_s": 9.169999999961154e-07,
+        "held_s": 0.006030708000000003
+      },
+      {
+        "wait_s": 9.999999999940612e-07,
+        "held_s": 5.862499999999965e-05
+      },
+      {
+        "wait_s": 9.170000000030543e-07,
+        "held_s": 0.000282290999999997
+      }
+    ],
+    "exit_code": 125
+  },
+  "elapsed_s": 0.078005333,
+  "popen_attempts": 0,
+  "injected": [
+    "oserror"
+  ]
+}

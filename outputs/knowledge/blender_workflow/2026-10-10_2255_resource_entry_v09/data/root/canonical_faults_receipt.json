@@ -1,0 +1,317 @@
+{
+  "passed": true,
+  "error": null,
+  "events": [
+    {
+      "case": "stale",
+      "phase": "fault",
+      "exit": 0,
+      "elapsed_s": 0.087577916,
+      "result": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/stale/fault.json",
+      "result_sha256": "dacdc7e1d570c337a2214b6274afa8f55062718ca12653f1ee21a227d3f284a5",
+      "stdout": "{\"case\": \"stale\", \"phase\": \"fault\", \"passed\": true, \"elapsed_s\": 0.05236020799999999}\n",
+      "stderr": ""
+    },
+    {
+      "case": "stale",
+      "phase": "latched",
+      "exit": 0,
+      "elapsed_s": 0.07903349999999999,
+      "result": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/stale/latched.json",
+      "result_sha256": "0d9de9b4ed4ccca7b7e0043ee3be2f83fa26faaf7256c84a25e92f281ade8c5e",
+      "stdout": "{\"case\": \"stale\", \"phase\": \"latched\", \"passed\": true, \"elapsed_s\": 0.047902166999999996}\n",
+      "stderr": ""
+    },
+    {
+      "case": "stale",
+      "phase": "reconciliation",
+      "utc": "2026-10-11T06:09:29.327268+00:00",
+      "approved_ids": [
+        "8e9ca42e024241d995d488fc6610fd8a"
+      ],
+      "approval_sha256": "0d9de9b4ed4ccca7b7e0043ee3be2f83fa26faaf7256c84a25e92f281ade8c5e",
+      "ledger_before_sha256": "a760e7a9d90f37e49649b4a5615b3188d3cee22b953a692f51c6439f367a3e96",
+      "ledger_after_sha256": "a760e7a9d90f37e49649b4a5615b3188d3cee22b953a692f51c6439f367a3e96",
+      "control_restored_sha256": "03315caedab2487850f6e49c6086989e1fa36f2a6dc2a77bfeac34fc3257961d",
+      "archived_original_evidence": [
+        {
+          "id": "8e9ca42e024241d995d488fc6610fd8a",
+          "reason": "invalid canonical ledger",
+          "kind": "operations",
+          "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/synthetic_unknown/stale/operations/8e9ca42e024241d995d488fc6610fd8a.json",
+          "sha256": "63327a9904af00c5fc957d33869ebc190a6e5da724f7286b8b608b7992dfdc9c"
+        },
+        {
+          "id": "8e9ca42e024241d995d488fc6610fd8a",
+          "reason": "invalid canonical ledger",
+          "kind": "denials",
+          "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/synthetic_unknown/stale/denials/8e9ca42e024241d995d488fc6610fd8a.json",
+          "sha256": "fbed5a34b63f8fb95e629bfd3671c689005e77283220c3a103879923ce07c02d"
+        },
+        {
+          "id": "8e9ca42e024241d995d488fc6610fd8a",
+          "reason": "invalid canonical ledger",
+          "kind": "stopping",
+          "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/synthetic_unknown/stale/stopping/8e9ca42e024241d995d488fc6610fd8a.json",
+          "sha256": "e8281bd4b77ae87d82df6c6a92084af40610fbcb4a546705d6a0f5946f1b1336"
+        }
+      ],
+      "outcome": "synthetic denial reconciled; original Unknown remains in canonical operations and readonly archive"
+    },
+    {
+      "case": "stale",
+      "phase": "reconciled",
+      "exit": 0,
+      "elapsed_s": 0.027771416999999993,
+      "result": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/stale/reconciled.json",
+      "result_sha256": "8950c9845b44c6ba5f4f4592837486ebb212362130a80702fdf4617f6438d5e8",
+      "stdout": "{\"case\": \"stale\", \"phase\": \"reconciled\", \"passed\": true, \"elapsed_s\": 0.00023104200000000075}\n",
+      "stderr": ""
+    },
+    {
+      "case": "input",
+      "phase": "fault",
+      "exit": 0,
+      "elapsed_s": 0.06904975,
+      "result": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/input/fault.json",
+      "result_sha256": "733221f1f6e3e1763928acf639f76e7c31f7d873d1cc67f5cee16b145c223570",
+      "stdout": "{\"case\": \"input\", \"phase\": \"fault\", \"passed\": true, \"elapsed_s\": 0.042181333}\n",
+      "stderr": ""
+    },
+    {
+      "case": "input",
+      "phase": "latched",
+      "exit": 0,
+      "elapsed_s": 0.07165829200000001,
+      "result": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/input/latched.json",
+      "result_sha256": "ff26e7e57210150a4434eea53e5859573605ff7d64775bcdca58467a68b69563",
+      "stdout": "{\"case\": \"input\", \"phase\": \"latched\", \"passed\": true, \"elapsed_s\": 0.043930417}\n",
+      "stderr": ""
+    },
+    {
+      "case": "input",
+      "phase": "reconciliation",
+      "utc": "2026-10-11T06:09:29.519768+00:00",
+      "approved_ids": [
+        "8179e6b15679427c909746dbaab95f7f"
+      ],
+      "approval_sha256": "ff26e7e57210150a4434eea53e5859573605ff7d64775bcdca58467a68b69563",
+      "ledger_before_sha256": "a760e7a9d90f37e49649b4a5615b3188d3cee22b953a692f51c6439f367a3e96",
+      "ledger_after_sha256": "a760e7a9d90f37e49649b4a5615b3188d3cee22b953a692f51c6439f367a3e96",
+      "control_restored_sha256": "03315caedab2487850f6e49c6086989e1fa36f2a6dc2a77bfeac34fc3257961d",
+      "archived_original_evidence": [
+        {
+          "id": "8179e6b15679427c909746dbaab95f7f",
+          "reason": "registered evidence unavailable or changed",
+          "kind": "operations",
+          "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/synthetic_unknown/input/operations/8179e6b15679427c909746dbaab95f7f.json",
+          "sha256": "129ebb9f1cffe5fe3e9e061b145b7cf1ce31d999149f33aa3e1d2d5f3cb9d912"
+        },
+        {
+          "id": "8179e6b15679427c909746dbaab95f7f",
+          "reason": "registered evidence unavailable or changed",
+          "kind": "denials",
+          "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/synthetic_unknown/input/denials/8179e6b15679427c909746dbaab95f7f.json",
+          "sha256": "7ce7ff469b62607dd2f61694630b108370701067e07c731288898f7a158d59f8"
+        },
+        {
+          "id": "8179e6b15679427c909746dbaab95f7f",
+          "reason": "registered evidence unavailable or changed",
+          "kind": "stopping",
+          "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/synthetic_unknown/input/stopping/8179e6b15679427c909746dbaab95f7f.json",
+          "sha256": "6c86be15756c0724364918d8a7043005a1b3a8f0413a21d960c77b198446b96d"
+        }
+      ],
+      "outcome": "synthetic denial reconciled; original Unknown remains in canonical operations and readonly archive"
+    },
+    {
+      "case": "input",
+      "phase": "reconciled",
+      "exit": 0,
+      "elapsed_s": 0.028269875,
+      "result": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/input/reconciled.json",
+      "result_sha256": "608febc35c75510e8b0e6500aefc3581f2d0300a82325adcc712e3ae89c0d349",
+      "stdout": "{\"case\": \"input\", \"phase\": \"reconciled\", \"passed\": true, \"elapsed_s\": 0.0002302500000000013}\n",
+      "stderr": ""
+    },
+    {
+      "case": "control",
+      "phase": "fault",
+      "exit": 0,
+      "elapsed_s": 0.06208016700000002,
+      "result": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/control/fault.json",
+      "result_sha256": "4746e23b2f9f4cca8b74ea4b5877cbec4ceade9cb260c80454202f1190bfae4f",
+      "stdout": "{\"case\": \"control\", \"phase\": \"fault\", \"passed\": true, \"elapsed_s\": 0.03417487499999999}\n",
+      "stderr": ""
+    },
+    {
+      "case": "control",
+      "phase": "latched",
+      "exit": 0,
+      "elapsed_s": 0.07912970899999994,
+      "result": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/control/latched.json",
+      "result_sha256": "d47cb7665f8bf29f6ed3705bbd8bedce7bc2eabed84f032b01349e6a242292b7",
+      "stdout": "{\"case\": \"control\", \"phase\": \"latched\", \"passed\": true, \"elapsed_s\": 0.047618292}\n",
+      "stderr": ""
+    },
+    {
+      "case": "control",
+      "phase": "reconciliation",
+      "utc": "2026-10-11T06:09:29.716530+00:00",
+      "approved_ids": [
+        "6281597e5c6f45cf96885e005fb6b99a"
+      ],
+      "approval_sha256": "d47cb7665f8bf29f6ed3705bbd8bedce7bc2eabed84f032b01349e6a242292b7",
+      "ledger_before_sha256": "a760e7a9d90f37e49649b4a5615b3188d3cee22b953a692f51c6439f367a3e96",
+      "ledger_after_sha256": "a760e7a9d90f37e49649b4a5615b3188d3cee22b953a692f51c6439f367a3e96",
+      "control_restored_sha256": "03315caedab2487850f6e49c6086989e1fa36f2a6dc2a77bfeac34fc3257961d",
+      "archived_original_evidence": [
+        {
+          "id": "6281597e5c6f45cf96885e005fb6b99a",
+          "reason": "unreadable durable record: /Users/leozhang/Desktop/red horizon 3D/config/blender_workflow_control.json",
+          "kind": "operations",
+          "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/synthetic_unknown/control/operations/6281597e5c6f45cf96885e005fb6b99a.json",
+          "sha256": "b71e57673d3c11f705c2064a3d30bc6331f44d91ddc4c8c914a9d962cfb073ee"
+        },
+        {
+          "id": "6281597e5c6f45cf96885e005fb6b99a",
+          "reason": "unreadable durable record: /Users/leozhang/Desktop/red horizon 3D/config/blender_workflow_control.json",
+          "kind": "denials",
+          "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/synthetic_unknown/control/denials/6281597e5c6f45cf96885e005fb6b99a.json",
+          "sha256": "c34a602258ba7243f15e618ca9188130138ad15baf9000b7451ae2b133d08d46"
+        },
+        {
+          "id": "6281597e5c6f45cf96885e005fb6b99a",
+          "reason": "unreadable durable record: /Users/leozhang/Desktop/red horizon 3D/config/blender_workflow_control.json",
+          "kind": "stopping",
+          "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/synthetic_unknown/control/stopping/6281597e5c6f45cf96885e005fb6b99a.json",
+          "sha256": "eebed7180cefc8d58470538351b08cc6668f218bb311d41b454b0f2ca9792c99"
+        }
+      ],
+      "outcome": "synthetic denial reconciled; original Unknown remains in canonical operations and readonly archive"
+    },
+    {
+      "case": "control",
+      "phase": "reconciled",
+      "exit": 0,
+      "elapsed_s": 0.03963116700000002,
+      "result": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/control/reconciled.json",
+      "result_sha256": "3a85f81bf767e8745987933166f2049c9d6393d26db73969896e6798eae9bb6c",
+      "stdout": "{\"case\": \"control\", \"phase\": \"reconciled\", \"passed\": true, \"elapsed_s\": 0.00025924999999999906}\n",
+      "stderr": ""
+    },
+    {
+      "case": "lock",
+      "phase": "fault",
+      "exit": 0,
+      "elapsed_s": 1.094857791,
+      "result": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/lock/fault.json",
+      "result_sha256": "6726a50dc7ab8506e9efdd88307ab879ff5fb31be8fb4ff43ae522ca071dcac9",
+      "stdout": "{\"case\": \"lock\", \"phase\": \"fault\", \"passed\": true, \"elapsed_s\": 1.058341042}\n",
+      "stderr": ""
+    },
+    {
+      "case": "lock",
+      "lock_holder_pid": 94756,
+      "lock_holder_exit": 0
+    },
+    {
+      "case": "lock",
+      "phase": "latched",
+      "exit": 0,
+      "elapsed_s": 0.09349816600000005,
+      "result": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/lock/latched.json",
+      "result_sha256": "24beb0c1eb0a51da801ad2447cb4b1259b3b38826aab274060870f81cf72cefd",
+      "stdout": "{\"case\": \"lock\", \"phase\": \"latched\", \"passed\": true, \"elapsed_s\": 0.05154525}\n",
+      "stderr": ""
+    },
+    {
+      "case": "lock",
+      "phase": "reconciliation",
+      "utc": "2026-10-11T06:09:30.991039+00:00",
+      "approved_ids": [
+        "178974914c2e41548d8bf0cc3616508f"
+      ],
+      "approval_sha256": "24beb0c1eb0a51da801ad2447cb4b1259b3b38826aab274060870f81cf72cefd",
+      "ledger_before_sha256": "a760e7a9d90f37e49649b4a5615b3188d3cee22b953a692f51c6439f367a3e96",
+      "ledger_after_sha256": "a760e7a9d90f37e49649b4a5615b3188d3cee22b953a692f51c6439f367a3e96",
+      "control_restored_sha256": "03315caedab2487850f6e49c6086989e1fa36f2a6dc2a77bfeac34fc3257961d",
+      "archived_original_evidence": [
+        {
+          "id": "178974914c2e41548d8bf0cc3616508f",
+          "reason": "journal metadata lock unavailable",
+          "kind": "operations",
+          "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/synthetic_unknown/lock/operations/178974914c2e41548d8bf0cc3616508f.json",
+          "sha256": "49295427a48246ed0670381c6545a45f00913f3d8dd2239d2e3be0fefa32064a"
+        },
+        {
+          "id": "178974914c2e41548d8bf0cc3616508f",
+          "reason": "journal metadata lock unavailable",
+          "kind": "denials",
+          "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/synthetic_unknown/lock/denials/178974914c2e41548d8bf0cc3616508f.json",
+          "sha256": "9f88d6e5be43ff4c641f562be789189feb86a33cca9a3a6c1cbca76930ccbc74"
+        },
+        {
+          "id": "178974914c2e41548d8bf0cc3616508f",
+          "reason": "journal metadata lock unavailable",
+          "kind": "stopping",
+          "path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/synthetic_unknown/lock/stopping/178974914c2e41548d8bf0cc3616508f.json",
+          "sha256": "e3025573f420d6222690f10c1b47bae03dffe34053dae28fab6daa69dbb71a7d"
+        }
+      ],
+      "outcome": "synthetic denial reconciled; original Unknown remains in canonical operations and readonly archive"
+    },
+    {
+      "case": "lock",
+      "phase": "reconciled",
+      "exit": 0,
+      "elapsed_s": 0.03671058400000016,
+      "result": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/lock/reconciled.json",
+      "result_sha256": "3d78ee3eabc85b8b4ed3fde09d6407bb88ccb305373b3db1b15746a9d646928e",
+      "stdout": "{\"case\": \"lock\", \"phase\": \"reconciled\", \"passed\": true, \"elapsed_s\": 0.0004977079999999995}\n",
+      "stderr": ""
+    }
+  ],
+  "elapsed_s": 1.900541166,
+  "finished_utc": "2026-10-11T06:09:31.029704+00:00",
+  "source_hashes": {
+    "project_journal.py": "41765a76ce1142a6d30fe7932612170d863f71dae0332f7e8681cef46275a9e1",
+    "resource_runtime.py": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+    "p52_probe_worker.py": "c039ac6fed051326bed6e8ffd39c04b11f5a6a8af02b545e3f9eadbafe5d77cb"
+  },
+  "models_started": false,
+  "lock_metrics": [
+    {
+      "wait_s": 4.541000000000267e-06,
+      "held_s": 0.00038950000000000096
+    },
+    {
+      "wait_s": 3.4169999999916767e-06,
+      "held_s": 0.00029479200000000205
+    },
+    {
+      "wait_s": 5.375000000001906e-06,
+      "held_s": 0.02149158299999998
+    },
+    {
+      "wait_s": 4.7910000000039865e-06,
+      "held_s": 0.020940750000000008
+    },
+    {
+      "wait_s": 3.083000000014824e-06,
+      "held_s": 0.00039254199999999573
+    },
+    {
+      "wait_s": 2.583000000000446e-06,
+      "held_s": 0.0007717919999999934
+    },
+    {
+      "wait_s": 3.207999999976785e-06,
+      "held_s": 0.023118917000000017
+    },
+    {
+      "wait_s": 6.41599999995357e-06,
+      "held_s": 0.024703417000000005
+    }
+  ]
+}

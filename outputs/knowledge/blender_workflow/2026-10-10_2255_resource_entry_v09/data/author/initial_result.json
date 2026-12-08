@@ -1,0 +1,155 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "same identity succeeds",
+      "passed": true
+    },
+    {
+      "name": "changed identity is Unknown",
+      "passed": true
+    },
+    {
+      "name": "missing input is Unknown",
+      "passed": true
+    },
+    {
+      "name": "stat OSError is Unknown",
+      "passed": true
+    },
+    {
+      "name": "status complete",
+      "passed": true
+    },
+    {
+      "name": "status completed",
+      "passed": true
+    },
+    {
+      "name": "status delivered",
+      "passed": true
+    },
+    {
+      "name": "status validated",
+      "passed": true
+    },
+    {
+      "name": "status analysis_complete",
+      "passed": true
+    },
+    {
+      "name": "status stage1_complete",
+      "passed": true
+    },
+    {
+      "name": "status failed-boundary-test-completed",
+      "passed": true
+    },
+    {
+      "name": "status completed_failure_method_audit",
+      "passed": true
+    },
+    {
+      "name": "status completed_pending_playtest",
+      "passed": true
+    },
+    {
+      "name": "status delivered_journal_subset_full_workflow_incomplete_production_paused",
+      "passed": true
+    },
+    {
+      "name": "status completed_not_validated",
+      "passed": true
+    },
+    {
+      "name": "status COMPLETE",
+      "passed": true
+    },
+    {
+      "name": "status incomplete",
+      "passed": true
+    },
+    {
+      "name": "status closed_failed_incomplete_rolled_back",
+      "passed": true
+    },
+    {
+      "name": "status failed_incomplete_rolled_back",
+      "passed": true
+    },
+    {
+      "name": "status failed_incomplete_not_installed",
+      "passed": true
+    },
+    {
+      "name": "status not_completed",
+      "passed": true
+    },
+    {
+      "name": "status not_validated",
+      "passed": true
+    },
+    {
+      "name": "status not-delivered",
+      "passed": true
+    },
+    {
+      "name": "status unvalidated",
+      "passed": true
+    },
+    {
+      "name": "status autocomplete",
+      "passed": true
+    },
+    {
+      "name": "status not_completed_not_validated",
+      "passed": true
+    },
+    {
+      "name": "status prevalidated",
+      "passed": true
+    },
+    {
+      "name": "status not.complete",
+      "passed": true
+    },
+    {
+      "name": "nonstring status false",
+      "passed": true
+    },
+    {
+      "name": "private actual sync exit0",
+      "passed": true
+    },
+    {
+      "name": "only affirmative rows recorded",
+      "passed": true
+    },
+    {
+      "name": "old seen/runs retained",
+      "passed": true
+    },
+    {
+      "name": "old note bytes prefix retained",
+      "passed": true
+    },
+    {
+      "name": "original status included",
+      "passed": true
+    },
+    {
+      "name": "metadata not acceptance text included",
+      "passed": true
+    }
+  ],
+  "elapsed_s": 0.034357625,
+  "source_hashes": {
+    "project_journal.py": "41765a76ce1142a6d30fe7932612170d863f71dae0332f7e8681cef46275a9e1",
+    "resource_runtime.py": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+    "p52_probe_worker.py": "c039ac6fed051326bed6e8ffd39c04b11f5a6a8af02b545e3f9eadbafe5d77cb"
+  },
+  "workloads_started": 0,
+  "helper_tests": "direct function tests, not full registered execution/real CLI race evidence",
+  "sync_test": "actual candidate main with private ROOT/store/registry inside this test process",
+  "fixture_root": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/author/initial"
+}

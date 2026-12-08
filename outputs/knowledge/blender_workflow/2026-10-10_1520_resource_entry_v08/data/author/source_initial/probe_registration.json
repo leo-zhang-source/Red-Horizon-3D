@@ -1,0 +1,180 @@
+{
+  "trial": {
+    "id": "P51_RESOURCE_ENTRY_TRIAL",
+    "active": true,
+    "hard_stop_at": "2026-10-10T22:51:45.195498+00:00",
+    "allowed_task_ids": [
+      "P51_probe_H",
+      "P51_probe_L1",
+      "P51_probe_L2"
+    ],
+    "authorization_evidence": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/root/user_authorization.json",
+      "sha256": "63b027a1db51b2c3a548bea71b9c97c9653e432f19787e158747b0b3a33554aa"
+    },
+    "plan": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_plan_v51/reports/TASK_CONTRACT.md",
+      "sha256": "30a69223038c1f37e0832e4eb76f8c0cf244d7f61e75262b1cda3fd91204e34d"
+    },
+    "scope": "P51 harmless technical probes only; existing model tasks remain paused"
+  },
+  "tasks": {
+    "P51_probe_H": {
+      "operation": "runtime_probe",
+      "role": "technical",
+      "thread_id": "01a1242b-5d4d-7003-8516-06c839552852",
+      "writes_model": false,
+      "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+      "commands_sha256": [
+        "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb"
+      ],
+      "inputs": [
+        {
+          "path": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+          "sha256": "1722fe76cd8a64c48ba2d7bd0387cabbd09b62362f0a846f78f59d5f55fcfbcf"
+        },
+        {
+          "path": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/binding_token.txt",
+          "sha256": "c66c2add9efa77f0f995b04a60d6de942f5f4f1b11e3f4ce96109df882b59059"
+        }
+      ],
+      "task_evidence": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_plan_v51/reports/TASK_CONTRACT.md",
+        "sha256": "30a69223038c1f37e0832e4eb76f8c0cf244d7f61e75262b1cda3fd91204e34d"
+      },
+      "authorization_evidence": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/root/user_authorization.json",
+        "sha256": "63b027a1db51b2c3a548bea71b9c97c9653e432f19787e158747b0b3a33554aa"
+      },
+      "output_roots": [
+        "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+      ],
+      "log_roots": [
+        "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review"
+      ],
+      "resource": {
+        "kind": "heavy",
+        "queue_seconds": 4,
+        "worker_seconds": 4,
+        "total_seconds": 10,
+        "rss_bytes": 536870912
+      }
+    },
+    "P51_probe_L1": {
+      "operation": "runtime_probe",
+      "role": "technical",
+      "thread_id": "01a1242b-5d4d-7003-8516-06c839552852",
+      "writes_model": false,
+      "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+      "commands_sha256": [
+        "cc1108c589f7b8f185f04672fe560a527267e0a953f89080c2c17dd66d81b597"
+      ],
+      "inputs": [
+        {
+          "path": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+          "sha256": "1722fe76cd8a64c48ba2d7bd0387cabbd09b62362f0a846f78f59d5f55fcfbcf"
+        },
+        {
+          "path": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/binding_token.txt",
+          "sha256": "c66c2add9efa77f0f995b04a60d6de942f5f4f1b11e3f4ce96109df882b59059"
+        }
+      ],
+      "task_evidence": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_plan_v51/reports/TASK_CONTRACT.md",
+        "sha256": "30a69223038c1f37e0832e4eb76f8c0cf244d7f61e75262b1cda3fd91204e34d"
+      },
+      "authorization_evidence": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/root/user_authorization.json",
+        "sha256": "63b027a1db51b2c3a548bea71b9c97c9653e432f19787e158747b0b3a33554aa"
+      },
+      "output_roots": [
+        "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/L1"
+      ],
+      "log_roots": [
+        "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review"
+      ],
+      "resource": {
+        "kind": "light",
+        "queue_seconds": 4,
+        "worker_seconds": 4,
+        "total_seconds": 10,
+        "rss_bytes": 536870912
+      }
+    },
+    "P51_probe_L2": {
+      "operation": "runtime_probe",
+      "role": "technical",
+      "thread_id": "01a1242b-5d4d-7003-8516-06c839552852",
+      "writes_model": false,
+      "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+      "commands_sha256": [
+        "acee1f55a7d876494fe8f1c212fa1e32baae00e4792ac61ed8a9976d729bac46"
+      ],
+      "inputs": [
+        {
+          "path": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+          "sha256": "1722fe76cd8a64c48ba2d7bd0387cabbd09b62362f0a846f78f59d5f55fcfbcf"
+        },
+        {
+          "path": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/binding_token.txt",
+          "sha256": "c66c2add9efa77f0f995b04a60d6de942f5f4f1b11e3f4ce96109df882b59059"
+        }
+      ],
+      "task_evidence": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_plan_v51/reports/TASK_CONTRACT.md",
+        "sha256": "30a69223038c1f37e0832e4eb76f8c0cf244d7f61e75262b1cda3fd91204e34d"
+      },
+      "authorization_evidence": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/root/user_authorization.json",
+        "sha256": "63b027a1db51b2c3a548bea71b9c97c9653e432f19787e158747b0b3a33554aa"
+      },
+      "output_roots": [
+        "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/L2"
+      ],
+      "log_roots": [
+        "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review"
+      ],
+      "resource": {
+        "kind": "light",
+        "queue_seconds": 4,
+        "worker_seconds": 4,
+        "total_seconds": 10,
+        "rss_bytes": 536870912
+      }
+    }
+  },
+  "commands": {
+    "P51_probe_H": [
+      "/Library/Developer/CommandLineTools/usr/bin/python3",
+      "-B",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+      "H",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+    ],
+    "P51_probe_L1": [
+      "/Library/Developer/CommandLineTools/usr/bin/python3",
+      "-B",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+      "L1",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/L1"
+    ],
+    "P51_probe_L2": [
+      "/Library/Developer/CommandLineTools/usr/bin/python3",
+      "-B",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+      "L2",
+      "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/L2"
+    ]
+  },
+  "source_hashes": {
+    "project_journal.py": "2026902e5f4cd03f24552b748316c85e81f0da6af12edab0a3cecb7b6771374e",
+    "resource_runtime.py": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+    "p51_probe_worker.py": "1722fe76cd8a64c48ba2d7bd0387cabbd09b62362f0a846f78f59d5f55fcfbcf"
+  },
+  "gate": "config/resource_runtime/journal.lock",
+  "ledger": "config/resource_runtime/ledger.json",
+  "recorded_utc": "2026-10-10T22:34:49.617673+00:00",
+  "dependency_hashes": {
+    "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/binding_token.txt": "c66c2add9efa77f0f995b04a60d6de942f5f4f1b11e3f4ce96109df882b59059"
+  }
+}

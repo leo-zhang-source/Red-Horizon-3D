@@ -1,0 +1,29 @@
+{
+  "id": "761530052b1444c3874e14eabad005f5",
+  "task_id": "P51_probe_H",
+  "command": [
+    "blender",
+    "--version"
+  ],
+  "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g3_initial_05.worker.log",
+  "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+  "status": "rejected",
+  "confirmed": true,
+  "pid": null,
+  "pgid": null,
+  "started": 1791672156.781152,
+  "control_metrics": [
+    {
+      "control_read_s": 0.006890959000000002
+    }
+  ],
+  "reason": "no Blender pilot",
+  "exitcode": 3,
+  "finished": 1791672156.788609,
+  "elapsed_s": 0.007456792000000004,
+  "sampled_peak_group_rss_bytes": 0,
+  "query_times": [],
+  "refresh_intervals": [],
+  "metadata_locks": [],
+  "exit_code": 3
+}

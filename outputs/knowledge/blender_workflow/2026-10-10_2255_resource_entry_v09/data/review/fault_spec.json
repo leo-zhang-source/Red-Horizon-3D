@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "group_cap_s": 10,
+  "checker": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/check_fault.py",
+  "checker_interface": "--case ID --phase fault|latched|reconciled --out PATH",
+  "cases": [
+    {
+      "id": "stale",
+      "mutation": "under gate change only ledger.backend_sha256 to prior P51 hash",
+      "fault_out": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/stale/fault.json",
+      "latched_out": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/stale/latched.json",
+      "reconciled_out": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/stale/reconciled.json"
+    },
+    {
+      "id": "input",
+      "mutation": "replace review binding_token.txt bytes; preserve original bytes",
+      "fault_out": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/input/fault.json",
+      "latched_out": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/input/latched.json",
+      "reconciled_out": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/input/reconciled.json"
+    },
+    {
+      "id": "control",
+      "mutation": "replace control with invalid JSON temporarily; preserve exact original bytes",
+      "fault_out": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/control/fault.json",
+      "latched_out": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/control/latched.json",
+      "reconciled_out": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/control/reconciled.json"
+    },
+    {
+      "id": "lock",
+      "mutation": "hold canonical gate from own separate holder until fault checker CLI exits",
+      "fault_out": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/lock/fault.json",
+      "latched_out": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/lock/latched.json",
+      "reconciled_out": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/lock/reconciled.json"
+    }
+  ],
+  "sequence": "for each: apply mutation; checker fault; restore original bytes/release holder; checker latched; root archive and reconcile exact synthetic IDs with no-pid receipt evidence; checker reconciled; stop on first failure",
+  "root_only": true,
+  "never_initialize_reset_or_drop_history": true
+}

@@ -1,0 +1,18 @@
+from pathlib import Path
+import hashlib,json,subprocess,sys,time
+B=Path(__file__).resolve().parents[2];ROOT=next(x for x in B.parents if (x/'AGENTS.md').is_file());R=B/'data/review';D=R/'group3';D.mkdir(exist_ok=True);start=time.monotonic();checks=[];observer=None;cli=None
+sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+def load(p):return json.loads(p.read_text())
+def ck(n,v):checks.append({'name':n,'passed':bool(v)});assert v,n
+f=load(B/'data/author/freeze_initial.json');manifest=load(B/'data/author/probe_registration.json');result={'source_hashes':f['source_hashes'],'checks':checks};passed=False
+try:
+ for n in ['project_journal.py','resource_runtime.py']:ck('installed exact '+n,sha(ROOT/'tools'/n)==f['source_hashes'][n])
+ markerroot=R/'probe_markers';prior=[load(p)['leader'] for p in markerroot.rglob('*.ready.json')];config={'markers':str(markerroot),'base':str(ROOT/'config/resource_runtime'),'stop':str(D/'stop'),'result':str(D/'observer.json'),'prior':prior};(D/'observer_config.json').write_text(json.dumps(config));observer=subprocess.Popen([sys.executable,'-B',str(R/'entry_observer.py'),str(D/'observer_config.json')],stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True)
+ log=B/'logs/review/group3_actual.log';store=D/'cli_store';argv=[sys.executable,'-B',str(ROOT/'tools/project_journal.py'),'--store',str(store),'run','--log',str(log),'--timeout','3','--managed-task','P52_probe_H','--',*manifest['commands']['P52_probe_H']];cli=subprocess.Popen(argv,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True);out,err=cli.communicate(timeout=2);ck('actual CLI completes',cli.returncode==0);receipt=load(next((store/'operations').glob('*.json')));ck('backend binding and confirmed success',receipt['backend_sha256']==f['source_hashes']['resource_runtime.py'] and receipt['confirmed'] is True and receipt['status']=='completed');ck('actual command and exclusive log',receipt['command']==manifest['commands']['P52_probe_H'] and Path(receipt['log'])==log and log.is_file());new=[load(p) for p in markerroot.rglob('*.ready.json') if load(p)['leader'] not in prior];ck('actual leader marker bound',len(new)==1 and new[0]['leader']==receipt['pid'] and new[0]['pgid']==receipt['pgid']);(D/'stop').touch();observer.communicate(timeout=.4);ck('independent observer exited clean',observer.returncode==0);observed=load(D/'observer.json');ck('observer saw actual worker/child',any(len(x['work'])==2 for x in observed['samples']));q=subprocess.run(['/bin/ps','-axo','pid=,pgid='],capture_output=True,text=True,timeout=.2,check=True);remaining=[x for x in q.stdout.splitlines() if int(x.split()[1])==receipt['pgid']];ck('owned process group empty',not remaining);ledger=load(ROOT/'config/resource_runtime/ledger.json');ck('canonical slots settled',not ledger['operations'] and all(x is None for x in ledger['slots'].values()));ck('backend query/refresh/lock bounds',max(receipt['query_times'],default=0)<=.2 and max(receipt['refresh_intervals'],default=0)<=.1 and max([x['held_s'] for x in receipt['metadata_locks']],default=0)<=.2);result.update(receipt=receipt,cli={'argv':argv,'stdout':out,'stderr':err,'exit':cli.returncode},observer_sha256=sha(D/'observer.json'),remaining_groups=remaining);passed=True
+except BaseException as e:result['error']=repr(e)
+finally:
+ (D/'stop').touch()
+ if cli and cli.poll() is None:cli.wait(timeout=4)
+ if observer and observer.poll() is None:observer.communicate(timeout=.5)
+ result.update(passed=passed,elapsed_s=time.monotonic()-start);(R/'group3_smoke_result.json').write_text(json.dumps(result,indent=2)+'\n');print(json.dumps({k:result[k] for k in ['passed','elapsed_s']}))
+sys.exit(0 if passed else 1)

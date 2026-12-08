@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "backend_sha256": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+  "slots": {
+    "H1": "4d2bdba89a3f4da9a4963364d6be5a83",
+    "L1": null,
+    "L2": null
+  },
+  "operations": {
+    "4d2bdba89a3f4da9a4963364d6be5a83": {
+      "id": "4d2bdba89a3f4da9a4963364d6be5a83",
+      "task": "P52_probe_H",
+      "argv_sha256": "075dc1557968261ef24afc02ee017a09b8de4d8ddaba4fe5f6673793bf12396c",
+      "kind": "heavy",
+      "slot": "H1",
+      "status": "reserved",
+      "pid": null,
+      "queued": 0.031997625,
+      "started": null,
+      "control_sha256": "5b56511d1d3916088d2f11995d3b8a08263bc9f0aeb45801aa478cc8e922984f"
+    }
+  }
+}

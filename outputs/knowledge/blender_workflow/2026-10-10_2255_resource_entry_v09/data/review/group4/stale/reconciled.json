@@ -1,0 +1,42 @@
+{
+  "case": "stale",
+  "phase": "reconciled",
+  "source_hashes": {
+    "project_journal.py": "41765a76ce1142a6d30fe7932612170d863f71dae0332f7e8681cef46275a9e1",
+    "resource_runtime.py": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+    "p52_probe_worker.py": "c039ac6fed051326bed6e8ffd39c04b11f5a6a8af02b545e3f9eadbafe5d77cb"
+  },
+  "checks": [
+    {
+      "name": "installed exact project_journal.py",
+      "passed": true
+    },
+    {
+      "name": "installed exact resource_runtime.py",
+      "passed": true
+    },
+    {
+      "name": "no outstanding operations",
+      "passed": true
+    },
+    {
+      "name": "all slots free",
+      "passed": true
+    },
+    {
+      "name": "no unaccounted denial",
+      "passed": true
+    },
+    {
+      "name": "no stopping residue",
+      "passed": true
+    },
+    {
+      "name": "new source binding retained",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "elapsed_s": 0.00023104200000000075,
+  "utc": "2026-10-11T06:09:29.354136+00:00"
+}

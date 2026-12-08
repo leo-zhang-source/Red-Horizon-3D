@@ -1,0 +1,25 @@
+{
+  "title": "资源入口窄修通过：输入异常持久拒绝与归档状态纠正",
+  "version": "v09",
+  "status": "validated_bounded_entry_production_paused",
+  "source_runs": [
+    "2026-10-10_1520_resource_entry_v08",
+    "2026-10-10_2255_resource_entry_plan_v52"
+  ],
+  "primary_outputs": [
+    "reports/DELIVERY.md",
+    "reports/IMPLEMENTATION.md",
+    "reports/REVIEW.md",
+    "data/review/FINAL_REVIEW_RECEIPT.json",
+    "data/closeout_receipt.json",
+    "data/state.json"
+  ],
+  "tags": [
+    "blender_workflow",
+    "resource_entry",
+    "bounded_validation",
+    "unknown_persistence",
+    "truthful_sync"
+  ],
+  "global_registration": "root_on_delivery"
+}

@@ -1,0 +1,12 @@
+{
+  "operation_id": "a35f56c1d7334184acfbfbf40ea9da3d",
+  "task_id": "P53_B1_FIN_INITIAL",
+  "pid": 3797,
+  "confirmed": true,
+  "exitcode": 1,
+  "receipt_path": "config/resource_runtime/operations/a35f56c1d7334184acfbfbf40ea9da3d.json",
+  "receipt_sha256": "8f65154104f4af7ce7e144396eb44de54d03791a1bb3145c5eeeb5a1aa0be85b",
+  "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/logs/01_build_initial.log",
+  "result": "Actual Blender execution confirmed; first attempt stopped at mixed source authority assertion before candidate save. P coordinates bounded correction.",
+  "candidate_passed": false
+}

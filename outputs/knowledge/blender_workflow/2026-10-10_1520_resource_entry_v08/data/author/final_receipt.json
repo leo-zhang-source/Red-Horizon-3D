@@ -1,0 +1,39 @@
+{
+  "closed_utc": "2026-10-10T22:45:14.182710+00:00",
+  "status": "failed_incomplete_static_contract_gap",
+  "source_hashes": {
+    "project_journal.py": "2026902e5f4cd03f24552b748316c85e81f0da6af12edab0a3cecb7b6771374e",
+    "resource_runtime.py": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+    "p51_probe_worker.py": "1722fe76cd8a64c48ba2d7bd0387cabbd09b62362f0a846f78f59d5f55fcfbcf"
+  },
+  "source_unchanged_from_initial": true,
+  "candidate_initial_versions": 1,
+  "candidate_corrections": 0,
+  "tool_correction_window": "parent reports sole 180s window used for reviewer tool correction; no further candidate correction authorized",
+  "author_execution_seconds": 0.02492525,
+  "owned_author_workloads_started": 0,
+  "owned_author_processes_remaining": 0,
+  "new_author_execution_after_freeze": false,
+  "static_gap": {
+    "source": "outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/candidate/resource_runtime.py",
+    "lines": {
+      "input_recheck": 139,
+      "known_cleanup_branch": 166,
+      "cancelled": 167,
+      "evidence_reader": 45,
+      "unknown_writer": 97
+    },
+    "behavior": "A changed final-launch file identity causes Rejected; sig OSError similarly reaches registered cleanup. With quiescent admission and empty owned group, code chooses cancelled and removes stopping marker instead of persistent Unknown. No actual race counterexample was run.",
+    "safe_property": "This branch does not Popen the changed-input workload.",
+    "minimal_next_fix": "In a newly dispatched bounded task, translate final input identity mismatch and stat/read failures to Unknown before spawn, retain canonical denial/receipt across another store, and independently exercise that actual boundary. Keep ordinary valid trial closure a known rejection."
+  },
+  "independent_disposition": {
+    "groups_1_to_4": "reviewer reported pass, with preserved group2 observer failure and same-source corrected-tool rerun",
+    "groups_5_to_6": "NOT RUN after static contract failure",
+    "reserved_window": "not directly observed as separate barrier case; do not claim it was"
+  },
+  "root_rollback": "parent confirmed baseline entry/control restored; candidate backend parked at backups/resource_runtime.final_rollback.py; rollback was safety restoration, not group5 acceptance",
+  "production": "paused; no models; hard isolation remains deferred",
+  "read_only_hold": true,
+  "report_sha256": "7668de6454ea4aec38bddfccf4cb85da585e56dc87c80b25a5a5dae8412a8f7b"
+}

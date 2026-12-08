@@ -2,17 +2,17 @@
   "schema_version": 1,
   "task_id": "mantis_exterior",
   "project_plan": "docs/BLENDER_MODELING_PLAN.md",
-  "project_phase": "user_paused",
+  "project_phase": "blockout",
   "scope_revision": "2026-10-07_2202_approved_blockout_v11",
   "authorization": {
-    "id": "2026-10-07_2202_approved_blockout_v11_user_confirmed",
+    "id": "P53_USER_RESUME_SINGLE_FIN",
     "kind": "confirmed_design",
     "scope_revision": "2026-10-07_2202_approved_blockout_v11",
-    "user_quote": "可以可以。那么就直接按照这些设计开干吧",
-    "source": "当前聊天01a1149d-1e3e-70b0-958c-31c56f941ff9，用户在v09整体方案与v10核心补充交付后的最新消息",
+    "user_quote": "启动建模",
+    "source": "User instruction relayed with saved authorization by source thread 01a129f5-8a82-7102-8182-7ead658efb22",
     "evidence": {
-      "path": "outputs/art/assets/mantis_lux/2026-10-07_2202_approved_blockout_v11/data/user_authorization.json",
-      "sha256": "6658f75629d2d7d87f91e712a7e865820db7587e519f676cd710ba6b6709c4bd"
+      "path": "outputs/knowledge/blender_workflow/2026-10-11_0056_modeling_resume_v01/data/resume_authorization.json",
+      "sha256": "56079aab3c268a649c26c68e14d8978a442f7bdf6dc6411d1bb6d1edce1eaa80"
     },
     "design": {
       "path": "outputs/art/assets/mantis_lux/2026-10-07_2202_approved_blockout_v11/reports/APPROVED_DESIGN.md",
@@ -19922,19 +19922,128 @@
         "6754b12260c8bc18a3915a3d2867342a3fd0564dc9754ed2d013d1d97d55c6ce"
       ],
       "bounded_trial_id": "P38_CARRIER06_BOUNDED_TRIAL"
+    },
+    "P53_B1_FIN_INITIAL": {
+      "operation": "module",
+      "role": "B",
+      "thread_id": "01a12472-0a7a-71b0-98b8-393d3a141a61",
+      "scope_revision": "2026-10-07_2202_approved_blockout_v11",
+      "authorization_id": "P53_USER_RESUME_SINGLE_FIN",
+      "writes_model": true,
+      "write_scope": "isolated_module",
+      "planning_assignment_id": "P53_SURF_C05",
+      "planning_contract": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-11_0101_modeling_resume_plan_v53/reports/MODEL_TASK.md",
+        "sha256": "057370d2331638c73cdffb9bd4cdd7bbca7cef38d37e2e4db406aa7360b61d97"
+      },
+      "design_contract": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-11_0101_single_fin_design_brief_v01/reports/DESIGN_BRIEF.md",
+        "sha256": "980d3a63815fe6e887c3cb29af501952a0e2af2aae42da829566a67452c48c1b"
+      },
+      "design_references": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+          "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+          "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+        }
+      ],
+      "task_evidence": {
+        "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/data/task_evidence_initial.json",
+        "sha256": "cf7368f4cb77b19022fd4b4cffd13521ee81349804314bd49a78878eeccec854"
+      },
+      "inputs": [
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/scripts/build_initial.py",
+          "sha256": "11d3bcb4654ad7dc1a64f05cdad0272975dc4981859c09a28a419a63bcf67e42"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/scripts/common.py",
+          "sha256": "0979f0e70453be90d218566fe4154e3d3be085b0906679f9036f1cd8621682b6"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/data/parameters.json",
+          "sha256": "138ab880e889821f16f8a192dd471b8099d82204bb08aaedd319632709596b0d"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/reports/SPEC.md",
+          "sha256": "3315b563638e915028e80fc5e28714320357867ec8cc1a4df0bb66ce95d72a2d"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/reports/PLAN.md",
+          "sha256": "e781c3c0fc308376ac189d88454a84b8286ddcf1fe50a35a095d05bb502aac9e"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2021_orientation_fix_v06/models/checkpoints/mantis_lux_exterior_v06.blend",
+          "sha256": "a052ad3da2686bdf2bef557c763c5b9e51bb593930d994c2012a626cbda4988a"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-07_2319_b_design_blockout_v14/workfiles/candidate_r3.blend",
+          "sha256": "a71df660d14d2745116829f671b6ebde88621e9d4ae9f28595e56fb753685749"
+        },
+        {
+          "path": "outputs/knowledge/blender_workflow/2026-10-11_0101_modeling_resume_plan_v53/reports/MODEL_TASK.md",
+          "sha256": "057370d2331638c73cdffb9bd4cdd7bbca7cef38d37e2e4db406aa7360b61d97"
+        },
+        {
+          "path": "outputs/knowledge/blender_workflow/2026-10-11_0101_single_fin_design_brief_v01/reports/DESIGN_BRIEF.md",
+          "sha256": "980d3a63815fe6e887c3cb29af501952a0e2af2aae42da829566a67452c48c1b"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/renders/concept/exterior_proposal.png",
+          "sha256": "ce2c7a286e6b48865e2d92f4d2d0e6179841c592fdca25572dc26ab85e7bff7a"
+        },
+        {
+          "path": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/reports/DESIGN_PROPOSAL.md",
+          "sha256": "8793d18457be74d159d450815ad692b649b049ec46487e153af6764162fe8798"
+        },
+        {
+          "path": "tools/resource_runtime.py",
+          "sha256": "922d5e432bf765f49cb88c950a43a690b9467d8af983d4d19790e7a4a24f8cdd"
+        },
+        {
+          "path": "tools/project_journal.py",
+          "sha256": "8120b535cc1fa6ac6f75e25418035ad00597c685f560053fac2a7c80a91a2113"
+        }
+      ],
+      "commands_sha256": [
+        "b623b999735326200fbadb93920046ab2678c90e27e232e5c1cb0264b79abff3"
+      ],
+      "visual_acceptance": [
+        "Wide continuous root on complete original hull; no jagged root transitions",
+        "Original sweep upper blade tip and position retained",
+        "Original full context preserved except declared one-for-one exterior fin replacement",
+        "Four original-light views reviewed by A/C before stage release"
+      ],
+      "output_roots": [
+        "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59"
+      ],
+      "log_roots": [
+        "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/logs"
+      ],
+      "resource": {
+        "queue_seconds": 120,
+        "worker_seconds": 300,
+        "total_seconds": 420,
+        "rss_bytes": 4294967296,
+        "max_asset_bytes": 67108864,
+        "kind": "heavy"
+      }
     }
   },
-  "current_role": "A",
-  "A_thread": "01a1149d-1e3e-70b0-958c-31c56f941ff9",
-  "mother_scene_writer": "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
+  "current_role": "P",
+  "A_thread": "01a1246f-18bb-7212-aac0-2007b43c38cb",
+  "mother_scene_writer": "01a12472-0a7a-71b0-98b8-393d3a141a61",
   "B_threads": [
-    "01a11a29-9f49-7192-bd0a-cb0fe370a73c",
-    "01a11a48-c1a8-7c22-a651-aa3e545ca499",
-    "01a11a48-c47c-7eb3-8021-e089b2447a10"
+    "01a12472-0a7a-71b0-98b8-393d3a141a61",
+    "01a12472-3050-77a3-9888-528cb85fb118",
+    "01a12472-5afc-7fc0-b650-73ec5baa55a0"
   ],
-  "C_thread": "01a119ef-aef0-74e0-8cdd-26096f530faa",
-  "user_basis": "可以可以。那么就直接按照这些设计开干吧",
-  "next_action": "P38阶段失败已停止；等待用户明确指示，不恢复旧线或继续试验。",
+  "C_thread": "01a12472-91b6-7190-8785-9104abfe4dce",
+  "user_basis": "Explicit user resume: start modeling; only new bounded single-fin task",
+  "next_action": "P53 closed with no candidate; preserve exact partition/shared-edge evidence for separately bounded integration plan, no automatic next execution",
   "current_proposal_ref": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/reports/DESIGN_PROPOSAL.md",
   "proposal_state_ref": "outputs/art/assets/mantis_lux/2026-10-07_2141_core_design_v10/data/state.json",
   "withdrawal_ref": "outputs/art/assets/mantis_lux/2026-10-06_2324_design_proposal_v09/data/withdrawal.json",
@@ -20013,6 +20122,10 @@
     {
       "path": "outputs/knowledge/blender_workflow/2026-10-09_0100_carrier06_design_alignment_v28/reports/DESIGN_BRIEF.md",
       "sha256": "521977a80a41d8f9d25c76b2ad2f04192a2ae7851585e28bf565c51dc2a5effa"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-11_0101_single_fin_design_brief_v01/reports/DESIGN_BRIEF.md",
+      "sha256": "980d3a63815fe6e887c3cb29af501952a0e2af2aae42da829566a67452c48c1b"
     }
   ],
   "role_instruction_evidence": {
@@ -20037,7 +20150,7 @@
       }
     }
   },
-  "P_thread": "01a11a3c-0039-74d2-bbd6-3ea560c215ce",
+  "P_thread": "01a1246e-e8ba-7d52-a620-b696e15ade16",
   "planner_required": true,
   "approved_planning_contracts": [
     {
@@ -20203,6 +20316,10 @@
     {
       "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38/reports/TASK_CONTRACT.md",
       "sha256": "880705f78961c82d203efc31adb3c33d624bbe06015a332dc8fec8c821d96b76"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-11_0101_modeling_resume_plan_v53/reports/MODEL_TASK.md",
+      "sha256": "057370d2331638c73cdffb9bd4cdd7bbca7cef38d37e2e4db406aa7360b61d97"
     }
   ],
   "planning_assignments": {
@@ -23905,6 +24022,34 @@
       "new_model_attempt_budget": 0,
       "local_correction_budget": 0,
       "hard_stop_at": "2026-10-09T01:53:48-07:00"
+    },
+    "P53_SURF_C05": {
+      "status": "released",
+      "planner_thread_id": "01a1246e-e8ba-7d52-a620-b696e15ade16",
+      "B_thread_id": "01a12472-0a7a-71b0-98b8-393d3a141a61",
+      "project_phase": "blockout",
+      "operations": [
+        "module",
+        "check",
+        "render"
+      ],
+      "write_scope": "isolated_module",
+      "planning_contract": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-11_0101_modeling_resume_plan_v53/reports/MODEL_TASK.md",
+        "sha256": "057370d2331638c73cdffb9bd4cdd7bbca7cef38d37e2e4db406aa7360b61d97"
+      },
+      "design_contract": {
+        "path": "outputs/knowledge/blender_workflow/2026-10-11_0101_single_fin_design_brief_v01/reports/DESIGN_BRIEF.md",
+        "sha256": "980d3a63815fe6e887c3cb29af501952a0e2af2aae42da829566a67452c48c1b"
+      },
+      "module_ids": [
+        "B14.fin.1.2"
+      ],
+      "output_root": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59",
+      "initial_allowed": 1,
+      "correction_allowed": 1,
+      "correction_released": false,
+      "old_global_visual_rounds_retained": 3
     }
   },
   "planner_transition": {
@@ -23939,35 +24084,33 @@
       "01a11a48-c47c-7eb3-8021-e089b2447a10"
     ]
   },
-  "current_planning_ref": "outputs/knowledge/blender_workflow/2026-10-07_2341_p_module_plan_v01/data/coordination.json",
+  "current_planning_ref": "outputs/knowledge/blender_workflow/2026-10-11_0101_modeling_resume_plan_v53/data/state.json",
   "user_pause": {
-    "active": true,
-    "at": "2026-10-09T06:41:02.105867+00:00",
-    "source_thread": "01a1149d-1e3e-70b0-958c-31c56f941ff9",
-    "user_quote": "先把流程全都停下来。",
-    "previous_phase": "blockout",
-    "previous_next_action": "Three B parallel fixed R3 diagnosis/method review; P releases localized module production from evidence; C reviews fixed outputs; assembly writer remains original B",
-    "resume_requires": "explicit_user_resume",
-    "P_processes_running": false,
-    "B54_production_marker_exists": false,
-    "P37_status": "prepared_not_dispatched_before_stop",
-    "trial_stop_at": "2026-10-09T08:20:11.063723+00:00"
+    "active": false,
+    "resumed_at": "2026-10-11T08:15:37.912438+00:00",
+    "resume_evidence": {
+      "path": "outputs/knowledge/blender_workflow/2026-10-11_0056_modeling_resume_v01/data/resume_authorization.json",
+      "sha256": "56079aab3c268a649c26c68e14d8978a442f7bdf6dc6411d1bb6d1edce1eaa80"
+    },
+    "previous_pause_preserved_in": "outputs/knowledge/blender_workflow/2026-10-11_0101_modeling_resume_plan_v53/backups/control_before_P53.json"
   },
   "bounded_trial": {
     "active": false,
-    "id": "P38_CARRIER06_BOUNDED_TRIAL",
-    "hard_stop_at": "2026-10-09T01:53:48-07:00",
+    "paused": false,
+    "id": "P53_SINGLE_FIN_LOCAL",
+    "started_at": "2026-10-11T08:15:37.912438+00:00",
+    "hard_stop_at": "2026-10-11T08:45:37.912438+00:00",
     "allowed_task_ids": [],
     "authorization_evidence": {
-      "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_bounded_workflow_trial_v01/data/user_authorization.json",
-      "sha256": "f09fcdf46cafd47f6fd2f8b535a962f8bc30c6220c21220619d478ef024cc519"
+      "path": "outputs/knowledge/blender_workflow/2026-10-11_0056_modeling_resume_v01/data/resume_authorization.json",
+      "sha256": "56079aab3c268a649c26c68e14d8978a442f7bdf6dc6411d1bb6d1edce1eaa80"
     },
     "plan": {
-      "path": "outputs/knowledge/blender_workflow/2026-10-09_0053_carrier06_bounded_trial_plan_v38/reports/TASK_CONTRACT.md",
-      "sha256": "880705f78961c82d203efc31adb3c33d624bbe06015a332dc8fec8c821d96b76"
+      "path": "outputs/knowledge/blender_workflow/2026-10-11_0101_modeling_resume_plan_v53/reports/MODEL_TASK.md",
+      "sha256": "057370d2331638c73cdffb9bd4cdd7bbca7cef38d37e2e4db406aa7360b61d97"
     },
-    "scope": "carrier06 only; all old tasks paused",
-    "stopped_at": "2026-10-09T08:20:11.063723+00:00",
-    "stop_reason": "C actual structural failure with initial1+correction1 exhausted; no further execution"
+    "scope": "SURF-C05 single B14.fin.1.2 only; initial1/correction1; old tasks excluded",
+    "stopped_at": "2026-10-11T08:33:39.988214+00:00",
+    "stop_reason": "Initial failed; correction preparation stopped at bounded method budget without executable candidate; no additional task released"
   }
 }

@@ -1,0 +1,19 @@
+{
+  "id": "3298ee7e915248199104b64cb2327905",
+  "command": [
+    "python3",
+    "-B",
+    "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/scripts/root_register.py",
+    "--handoff-sha",
+    "422d9a0e6b74772067f1d47a36ff2a3c515c8e637143b1c2fe8e19caba806fa1"
+  ],
+  "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/logs/root/08_register.log",
+  "status": "completed",
+  "admission_closed": true,
+  "started": 1791699374.547405,
+  "pid": 95649,
+  "pgid": 95649,
+  "exitcode": 0,
+  "confirmed": true,
+  "finished": 1791699374.621564
+}

@@ -1,0 +1,77 @@
+{
+  "task": "P52_INPUT_PERSISTENCE_AND_SYNC",
+  "T0": "2026-10-11T06:00:11.910095+00:00",
+  "contract_sha256": "ac056a425251628b044157fe0d38d750a71e3c3781cc477b04b1a86292680ba8",
+  "inputs_sha256": "4291d6a976215a7c3ccdc3267805f08b0588045e265aa3b77773614a2aa18b4d",
+  "inputs_path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_plan_v52/data/inputs_v2.json",
+  "pre_activation_failure": "logs/root/01_activate.log: selected pre-T0 draft inputs.json; actual frozen contract uses inputs_v2.json. Failed before backup or production mutation.",
+  "root": "01a1242b-5d4d-7003-8516-06c839552852",
+  "preparation_start": "2026-10-11T05:55:16Z",
+  "pre_T0_preparation_wall_seconds": 295.910095,
+  "initial_freeze_target": "2026-10-11T06:08:11.910095+00:00",
+  "first_defect_collection_by": "2026-10-11T06:11:11.910095+00:00",
+  "repair_latest_end": "2026-10-11T06:17:11.910095+00:00",
+  "validation_end": "2026-10-11T06:20:11.910095+00:00",
+  "hard_stop": "2026-10-11T06:25:11.910095+00:00",
+  "prior_execution_seconds": 52.258801305,
+  "new_execution_cap_seconds": 30,
+  "author_execution_cap_seconds": 4,
+  "review_execution_cap_seconds": 26,
+  "group_caps_seconds": [
+    7,
+    3,
+    6,
+    10
+  ],
+  "code_correction_cap": 1,
+  "tool_maintenance_cap": 1,
+  "protected_baselines": {
+    "tools/project_journal.py": {
+      "sha256": "3e316d29eaf09a9311ca2063d1fe92a72196d54ef0be47e2aeeb7f8933715565",
+      "backup": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/project_journal.py"
+    },
+    "tools/journal_runtime.py": {
+      "sha256": "ab0be9a468726f0adc7be45977d64879c2816162e294af9dc4629576a39ecf58",
+      "backup": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/journal_runtime.py"
+    },
+    "tools/blender_workflow_guard.py": {
+      "sha256": "4cca924657c855f3a20bde13bff94e76a4e58ab7ae04cc008535a9a95cd67101",
+      "backup": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/blender_workflow_guard.py"
+    },
+    "config/blender_workflow_control.json": {
+      "sha256": "3c80320f284917265d011c501cd15a31f7782b81669c2a2cb1548ecb508c256b",
+      "backup": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/backups/blender_workflow_control.json"
+    }
+  },
+  "prior_canonical_manifest": {
+    "journal.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ledger.json": "d7ed0b1b51e35c59a0b5d394c8b25a1b511e3584934a1acbcc21467d7b3d269c",
+    "operations/e0e064126f74484d839e966315fde224.json": "dc7e48241663641b6700d10558f0f7e2ec1dfd39cf71ddc133740f17a1d02b94",
+    "operations/0d0ccf6e261f4b26a225011d514b32ee.json": "f868b6ebf11b63ba02e31a677a32f8269dd36b849a3b4d5b2387fa16e43cf037",
+    "operations/761530052b1444c3874e14eabad005f5.json": "20dae240b68d57cb4cdf7fab7f287a1adcb8b18b9d41e8d447d0786a893ff61f",
+    "operations/53c97693b14848788cd4d2ab428c4951.json": "65040b47df8532174601af3645f6389340fcbfcfc23e8d5d413bf38a7da949d3",
+    "operations/c437ecaeddd14f5a87daba6d895160f7.json": "34acffe8346f0795a99f8387d58aef9aa5e4d9684cfe1848cb4dd7579af09f40",
+    "operations/cba8823400364e17b09d69348bafacf8.json": "56fa52b32a16afb9d15ed9c2f1e49dd10655958b75a79e89ba599e84ab4a2c7e",
+    "operations/49cd509425ae4ccb83cae4a3fc902f6d.json": "5dd9e41290a1ebaa379866fb2e84d2be79f59328eda5330971ef83264dcd3a81",
+    "operations/34c35a5630e84756831f708ae57bc40b.json": "dc1deea2258f521d0f5048ce66dc3a9c0ba1bc5737105ed6d5f1e6ec2082c017",
+    "operations/d377434812504c358cb579a074da2716.json": "bb2f624a4ed7f9a03b453f5679b168c7bb1ee4713b43e3047fbc8c44508e7f64",
+    "operations/9f25d20b00824410976c6304bd97e3f9.json": "af3c5def009c4cac33ea63c0a9ddca083414f769437c19897ff5197a7c299435",
+    "operations/3d42f09a7f8c43e981b6b2e9ce22b2da.json": "a241af84512f8a5d010f2e4943f85720376c876a96bcfb6b9c855cf4518381b8",
+    "operations/6aba2cd7d30444058a941948dda8ced8.json": "2794ddf4588c8cdeb2cc6e9bfb8a27561930618190041c3d6534c99c9c0b8e91",
+    "operations/3bfecb52e8754c72b3357a9b54bea45b.json": "fa3f3f31d9ae0833959425c792f0f4ee1b0267a2e9530f8fbff9337bd3c9eeff",
+    "operations/608ba588cd6548e38d5a29f0d200e2ef.json": "d1084a6b1b69984d8544a117c6b2fd5fd4d98c79d2f6639e5f2d2a1cb5232510",
+    "operations/de368ccd44b54cf39073e202138e25a6.json": "e49c87f03f008308d9c7fc939a8c16dac495fab0e9914e59c8cadc035400cf2c",
+    "operations/32b90767a09949b493417aacd3c00f89.json": "19c3723f871e91b93344134e2b1abc3f3c49f4ad6d003b7eb8650ecc766e2342",
+    "operations/49f13ab3e7c54b1b8f968dcfb6c059a1.json": "8949da401869ac8275638ad19b4dd5cab78e34a40ba128f872524f148457cf4f",
+    "operations/fe535581ee7847ca8ff6de1a3df75745.json": "9ed53a5e42a9a8563213e2a138462e0bb7062b83f7f8c590ba77021ed7ad7832",
+    "operations/ef25f7f693c3437f97b2a097684043b1.json": "daf6f275dc641640290efdde76af08069d7764f23987aff6120c4ad0b1717495",
+    "operations/07495cba7de84ffca97bc5a653720bc7.json": "37ff22e9d5bfc965d3af7efbe101e0d99ddc9af65e3ff46d3547caffd5f30269",
+    "operations/3210dc85083348f79c30d5c9ea513a2b.json": "988b71ce797467efcc045beb19cba91db48ec2508fe2f503c11fa63105fe1284",
+    "operations/4f5a6c3206004f439b6a671540c2b30c.json": "ceedbb996741538b145e4e541c4c31e723db2c0cd3aef370a1be1bd31b913885",
+    "operations/d57ea03ec8a54b2abd8e8f6382589dff.json": "fdb8f41c86d7e703c995fd7e5200c5c2d669ed01c85577c7826443075a5e3134"
+  },
+  "prior_canonical_ledger_sha256": "d7ed0b1b51e35c59a0b5d394c8b25a1b511e3584934a1acbcc21467d7b3d269c",
+  "production_paused": true,
+  "models_allowed": false,
+  "hard_isolation": "deferred_by_user"
+}

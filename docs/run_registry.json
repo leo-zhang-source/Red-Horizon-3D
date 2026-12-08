@@ -11,7 +11,8 @@
     "hangar_exterior": "2026-09-13_1341_exterior_v01",
     "frontal_combat": "2026-09-15_1546_arc_dogfight_v03",
     "classic_shmup": "2026-10-07_2215_arc_handling_v06",
-    "mantis_lux": "2026-10-06_2021_orientation_fix_v06"
+    "mantis_lux": "2026-10-06_2021_orientation_fix_v06",
+    "progress_dashboard": "2026-10-10_1256_dashboard_readability_v02"
   },
   "runs": {
     "2026-09-06_2009_base_build_v01": {
@@ -5076,6 +5077,1027 @@
         "fresh_review",
         "handoff",
         "website_last"
+      ]
+    },
+    "2026-10-09_2009_conversational_workflow_explainer_v02": {
+      "title": "聊天版说明：专业做法、原有机制与真正新增建议（纠正重复计为优化）",
+      "status": "completed_conversational_explanation_not_implemented",
+      "version": "v02",
+      "source_runs": [
+        "2026-10-09_1943_ai_automation_research_v01",
+        "2026-10-09_0053_bounded_workflow_trial_v01"
+      ],
+      "primary_outputs": [
+        "reports/给你看的聊天版说明_已有流程与新增建议.md",
+        "data/state.json",
+        "data/document_checks.json"
+      ],
+      "tags": [
+        "knowledge",
+        "blender_workflow",
+        "conversational_explanation",
+        "existing_vs_new",
+        "proposal_only"
+      ]
+    },
+    "2026-10-09_2017_workflow_proposal_correction_v01": {
+      "title": "AI自动化流程优化方案合并修正版（沿用与新增分开、Prompt纠错、保留D完整职责）",
+      "status": "completed_merged_corrected_proposal_not_implemented",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-09_1943_ai_automation_research_v01",
+        "2026-10-09_2009_conversational_workflow_explainer_v02",
+        "2026-10-09_1933_fresh_review_chat_plan_v01"
+      ],
+      "primary_outputs": [
+        "reports/AI自动化流程优化方案_合并修正版.md",
+        "data/state.json",
+        "data/document_checks.json"
+      ],
+      "tags": [
+        "knowledge",
+        "blender_workflow",
+        "merged_proposal",
+        "prompt_correction",
+        "not_implemented"
+      ]
+    },
+    "2026-10-09_2027_workflow_source_audit_v01": {
+      "title": "合并优化方案v02：现行流程与六份官方原文对照核查",
+      "status": "completed_source_aligned_proposal_review_not_implemented",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-09_2017_workflow_proposal_correction_v01",
+        "2026-10-09_1943_ai_automation_research_v01",
+        "2026-10-09_0053_bounded_workflow_trial_v01"
+      ],
+      "primary_outputs": [
+        "reports/AI自动化流程优化方案_合并修正版.md",
+        "data/source_alignment_audit.json",
+        "data/document_checks.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "knowledge",
+        "blender_workflow",
+        "source_audit",
+        "merged_proposal",
+        "not_implemented"
+      ]
+    },
+    "2026-10-09_2038_review_isolation_rotation_v01": {
+      "title": "合并优化方案v03：检查材料隔离，按周期或任务批次换聊天",
+      "status": "completed_isolation_and_periodic_rotation_proposal_not_implemented",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-09_2027_workflow_source_audit_v01"
+      ],
+      "primary_outputs": [
+        "reports/AI自动化流程优化方案_合并修正版.md",
+        "data/policy_change.json",
+        "data/state.json",
+        "data/document_checks.json"
+      ],
+      "tags": [
+        "knowledge",
+        "blender_workflow",
+        "context_isolation",
+        "periodic_rotation",
+        "proposal_only"
+      ]
+    },
+    "2026-10-09_2114_workflow_critical_audit_v01": {
+      "title": "AI自动建模流程与优化方案全面审查：18项意见、运行证据及12份专业来源",
+      "status": "completed_audit_no_production_changes",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-09_2038_review_isolation_rotation_v01",
+        "2026-10-09_0053_carrier06_bounded_trial_plan_v38",
+        "2026-10-09_0053_bounded_workflow_trial_v01",
+        "2026-10-08_2221_c_b48_r2_resource_stop_review_v01"
+      ],
+      "primary_outputs": [
+        "reports/AI自动建模流程优化方案_全面审查.md",
+        "data/findings.json",
+        "data/sources.json",
+        "data/delivery_checks.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "critical_audit",
+        "architecture",
+        "runtime_evidence",
+        "proposal_review",
+        "research",
+        "no_production_changes"
+      ]
+    },
+    "2026-10-09_2141_workflow_revision_v04": {
+      "title": "AI自动化流程合并实施计划v04：落实18项审查意见，分阶段改造与验证",
+      "status": "completed_plan_revision_not_implemented",
+      "version": "v04",
+      "source_runs": [
+        "2026-10-09_2038_review_isolation_rotation_v01",
+        "2026-10-09_2114_workflow_critical_audit_v01"
+      ],
+      "primary_outputs": [
+        "reports/AI自动化流程优化方案_合并实施计划_v04.md",
+        "data/revision_traceability.json",
+        "data/document_checks.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "knowledge",
+        "blender_workflow",
+        "implementation_plan",
+        "proposal_revision",
+        "context_isolation",
+        "workflow_reliability",
+        "not_implemented",
+        "production_paused"
+      ]
+    },
+    "2026-10-09_2200_s1_runtime_contract_v39": {
+      "title": "P39：流程工具S0事实核对与S1局部候选技术合同",
+      "status": "completed_contract_only_production_paused",
+      "version": "v39",
+      "source_runs": [
+        "2026-10-09_2141_workflow_revision_v04"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/state.json",
+        "data/final_handoff.json"
+      ],
+      "tags": [
+        "knowledge",
+        "blender_workflow",
+        "technical_contract",
+        "candidate_only",
+        "production_paused"
+      ]
+    },
+    "2026-10-09_2158_workflow_runtime_v01": {
+      "title": "流程优化首轮实施：S0能力核对、S1候选与独立复核；失败未推广",
+      "status": "completed_scoped_trial_failed_not_promoted",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-09_2141_workflow_revision_v04",
+        "2026-10-09_2200_s1_runtime_contract_v39"
+      ],
+      "primary_outputs": [
+        "reports/实施结果.md",
+        "reports/S1_CANDIDATE_RESULT.md",
+        "reports/S1_REVIEW.md",
+        "reports/CAPABILITIES.md",
+        "data/state.json",
+        "data/s1_fixture/delivery.json",
+        "data/delivery_checks.json"
+      ],
+      "tags": [
+        "knowledge",
+        "blender_workflow",
+        "runtime_candidate",
+        "independent_technical_review",
+        "failed_candidate",
+        "not_promoted",
+        "production_paused"
+      ]
+    },
+    "2026-10-09_2308_live_progress_dashboard_v01": {
+      "title": "实时进度网站：本机只读看板与大白话状态",
+      "status": "completed_local_dashboard_running",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-09_2158_workflow_runtime_v01",
+        "2026-10-09_0053_carrier06_bounded_trial_plan_v38"
+      ],
+      "primary_outputs": [
+        "打开进度网站.command",
+        "停止进度网站.command",
+        "previews/index.html",
+        "previews/dashboard.png",
+        "scripts/dashboard.py",
+        "reports/使用说明.md",
+        "reports/IMPLEMENTATION.md",
+        "data/state.json",
+        "data/delivery_checks.json",
+        "data/browser_checks.json",
+        "data/delivery_checks_live02.json"
+      ],
+      "tags": [
+        "knowledge",
+        "blender_workflow",
+        "live_dashboard",
+        "read_only",
+        "production_paused"
+      ]
+    },
+    "2026-10-09_2311_a_design_handoff_v01": {
+      "title": "新A设计接续：v09/v10批准范围、保护项与局部未验边界",
+      "status": "design_handoff_complete_production_paused",
+      "source_runs": [
+        "2026-10-06_2324_design_proposal_v09",
+        "2026-10-07_2141_core_design_v10",
+        "2026-10-07_2255_designer_modeler_roles_v06",
+        "2026-10-08_2253_b52_direction_numeric_gate_v27",
+        "2026-10-09_0100_carrier06_design_alignment_v28"
+      ],
+      "primary_outputs": [
+        "reports/DESIGN_HANDOFF.md",
+        "data/design_sources.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "mantis_lux",
+        "design_handoff",
+        "A",
+        "production_paused"
+      ],
+      "version": "v01"
+    },
+    "2026-10-09_2310_p41_fresh_roles_handoff_v41": {
+      "title": "P41新角色只读接续盘点：三B模块、真实基线、累计预算与待派S4",
+      "status": "completed_readonly_handoff_production_paused",
+      "source_runs": [
+        "2026-10-09_0053_carrier06_bounded_trial_plan_v38",
+        "2026-10-09_2305_runtime_continuation_plan_v40"
+      ],
+      "primary_outputs": [
+        "reports/CURRENT_SUMMARY.md",
+        "data/state.json",
+        "data/inputs.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "planner",
+        "handoff",
+        "paused"
+      ],
+      "version": "v41"
+    },
+    "2026-10-09_2314_b2_weapons_handoff_v01": {
+      "title": "新B2武器模块只读交接",
+      "status": "handoff_complete_production_not_authorized",
+      "source_runs": [
+        "2026-10-08_1821_main_mount_correction2_v38",
+        "2026-10-08_2223_integrated_support_proposal_v52",
+        "2026-10-08_2255_support_target_freeze_v54"
+      ],
+      "primary_outputs": [
+        "reports/HANDOFF.md"
+      ],
+      "tags": [
+        "mantis_lux",
+        "weapons",
+        "B2",
+        "handoff",
+        "read_only"
+      ],
+      "version": "v01"
+    },
+    "2026-10-09_2315_b1_surface_handoff_v01": {
+      "title": "新B1表面/推进及唯一装配交接准备",
+      "status": "handoff_complete_production_paused",
+      "source_runs": [
+        "2026-10-06_2021_orientation_fix_v06",
+        "2026-10-07_2319_b_design_blockout_v14",
+        "2026-10-08_0012_surface_contact_sample_v20",
+        "2026-10-08_0354_shield_final_correction_v30",
+        "2026-10-08_2118_bridge_coherent_numeric_v48",
+        "2026-10-09_0053_carrier06_context_trial_v58"
+      ],
+      "primary_outputs": [
+        "reports/HANDOFF.md",
+        "data/artifact_refs.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "b1",
+        "handoff",
+        "readonly"
+      ],
+      "version": "v01"
+    },
+    "2026-10-09_2313_d_boundary_diagnostic_v01": {
+      "title": "D：可见C隔离与身份的有界只读诊断",
+      "status": "delivered_diagnostic_only",
+      "source_runs": [
+        "2026-10-09_2141_workflow_revision_v04",
+        "2026-10-09_2158_workflow_runtime_v01",
+        "2026-10-09_2305_workflow_runtime_v02"
+      ],
+      "primary_outputs": [
+        "reports/D_BOUNDARY_DIAGNOSIS.md"
+      ],
+      "tags": [
+        "blender_workflow",
+        "D",
+        "isolation",
+        "identity",
+        "read_only"
+      ],
+      "version": "v01"
+    },
+    "2026-10-09_2314_b3_core_handoff_v01": {
+      "title": "New core B3 handoff, preserved failures and budgets",
+      "status": "completed_handoff_production_paused",
+      "source_runs": [
+        "2026-10-09_0053_carrier06_bounded_trial_plan_v38"
+      ],
+      "primary_outputs": [
+        "reports/HANDOFF.md"
+      ],
+      "tags": [
+        "blender_workflow",
+        "core",
+        "handoff",
+        "paused"
+      ],
+      "version": "v01"
+    },
+    "2026-10-09_2305_runtime_continuation_plan_v40": {
+      "title": "P40 bounded workflow repair and journal contract",
+      "status": "completed_contract_journal_subset_deployed",
+      "source_runs": [
+        "2026-10-09_2200_s1_runtime_contract_v39"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/state.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "contract",
+        "journal"
+      ],
+      "version": "v40"
+    },
+    "2026-10-09_2305_workflow_runtime_v02": {
+      "title": "Workflow continuation: journal deployed, seven fresh roles, full gates incomplete",
+      "status": "delivered_journal_subset_full_workflow_incomplete_production_paused",
+      "source_runs": [
+        "2026-10-09_2158_workflow_runtime_v01",
+        "2026-10-09_2305_runtime_continuation_plan_v40",
+        "2026-10-09_2310_p41_fresh_roles_handoff_v41"
+      ],
+      "primary_outputs": [
+        "reports/DELIVERY.md",
+        "reports/IMPLEMENTATION.md",
+        "reports/REVIEW.md",
+        "data/integration_result.json",
+        "data/fresh_roles.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "journal",
+        "independent_review",
+        "fresh_chats",
+        "partial_delivery"
+      ],
+      "version": "v02"
+    },
+    "2026-10-09_2338_state_publish_contract_v42": {
+      "title": "P42 S1 versioned state and recoverable publication contract",
+      "status": "closed_contract_fixture_failed_not_promoted",
+      "version": "v42",
+      "source_runs": [
+        "2026-10-09_2310_p41_fresh_roles_handoff_v41",
+        "2026-10-09_2305_workflow_runtime_v02"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/state.json",
+        "data/inputs.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "S1",
+        "CAS",
+        "epochs",
+        "publication"
+      ]
+    },
+    "2026-10-09_2338_state_publish_fixture_v03": {
+      "title": "State and publication fixture: independent review failed; not promoted",
+      "status": "failed_fixture_not_promoted_production_paused",
+      "version": "v03",
+      "source_runs": [
+        "2026-10-09_2338_state_publish_contract_v42",
+        "2026-10-09_2305_workflow_runtime_v02"
+      ],
+      "primary_outputs": [
+        "reports/DELIVERY.md",
+        "reports/IMPLEMENTATION.md",
+        "reports/REVIEW.md",
+        "data/state.json",
+        "data/review/FINAL_REVIEW_RECEIPT.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "state",
+        "CAS",
+        "publication",
+        "independent_review",
+        "failed_candidate",
+        "paused"
+      ]
+    },
+    "2026-10-10_0006_schema_method_assessment_v43": {
+      "title": "P43 D bounded read-only persistent schema method assessment",
+      "status": "read_only_assessed_implementation_not_authorized",
+      "version": "v43",
+      "source_runs": [
+        "2026-10-09_2338_state_publish_contract_v42",
+        "2026-10-09_2338_state_publish_fixture_v03"
+      ],
+      "primary_outputs": [
+        "reports/METHOD_ASSESSMENT.md",
+        "data/state.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "method_review",
+        "schema"
+      ]
+    },
+    "2026-10-10_0011_schema_first_contract_v44": {
+      "title": "P44 bounded shared-schema state fixture contract",
+      "status": "closed_contract_isolated_fixture_passed_no_promotion",
+      "version": "v44",
+      "source_runs": [
+        "2026-10-10_0006_schema_method_assessment_v43"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/state.json",
+        "data/inputs.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "schema",
+        "bounded_contract"
+      ]
+    },
+    "2026-10-10_0011_schema_first_fixture_v04": {
+      "title": "Shared-schema state and publication fixture: independent finite tests passed",
+      "status": "passed_isolated_fixture_not_installed",
+      "version": "v04",
+      "source_runs": [
+        "2026-10-10_0011_schema_first_contract_v44",
+        "2026-10-09_2338_state_publish_fixture_v03"
+      ],
+      "primary_outputs": [
+        "reports/DELIVERY.md",
+        "reports/IMPLEMENTATION.md",
+        "reports/REVIEW.md",
+        "data/state.json",
+        "data/closeout_receipt.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "state",
+        "publication",
+        "independent_review",
+        "fixture_only",
+        "paused"
+      ]
+    },
+    "2026-10-10_0032_resource_stop_contract_v45": {
+      "title": "P45 bounded shared-slot and live-revocation contract",
+      "status": "closed_contract_fixture_failed_not_promoted",
+      "version": "v45",
+      "source_runs": [
+        "2026-10-10_0011_schema_first_fixture_v04",
+        "2026-10-09_2305_workflow_runtime_v02"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/state.json",
+        "data/inputs.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "resource_slots",
+        "live_revocation",
+        "bounded_contract"
+      ]
+    },
+    "2026-10-10_0032_resource_stop_fixture_v05": {
+      "title": "Resource and pause fixture: independent interface failure; not installed",
+      "status": "failed_incomplete_not_installed",
+      "version": "v05",
+      "source_runs": [
+        "2026-10-10_0032_resource_stop_contract_v45"
+      ],
+      "primary_outputs": [
+        "reports/DELIVERY.md",
+        "reports/IMPLEMENTATION.md",
+        "reports/REVIEW.md",
+        "data/state.json",
+        "data/closeout_receipt.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "resource_slots",
+        "pause",
+        "failed_candidate",
+        "independent_review",
+        "paused"
+      ]
+    },
+    "2026-10-10_0051_public_entry_assessment_v46": {
+      "title": "P46 bounded public-entry method assessment after P45 failure",
+      "version": "v46",
+      "status": "read_only_method_assessment_complete_no_implementation",
+      "source_runs": [
+        "2026-10-10_0032_resource_stop_contract_v45",
+        "2026-10-10_0032_resource_stop_fixture_v05"
+      ],
+      "primary_outputs": [
+        "reports/METHOD_ASSESSMENT.md",
+        "data/state.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "method_assessment",
+        "public_interface"
+      ]
+    },
+    "2026-10-10_0057_public_adapter_contract_v47": {
+      "title": "P47 closed public entry and transition contract",
+      "status": "closed_contract_fixture_failed_not_promoted",
+      "version": "v47",
+      "source_runs": [
+        "2026-10-10_0032_resource_stop_fixture_v05",
+        "2026-10-10_0051_public_entry_assessment_v46"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/state.json",
+        "data/inputs.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "resource_slots",
+        "bounded_contract"
+      ]
+    },
+    "2026-10-10_0057_public_adapter_fixture_v06": {
+      "title": "P47 public adapter: invalid timestamp accepted; rejected fixture",
+      "status": "failed_not_promotable_closed",
+      "version": "v06",
+      "source_runs": [
+        "2026-10-10_0057_public_adapter_contract_v47"
+      ],
+      "primary_outputs": [
+        "reports/DELIVERY.md",
+        "reports/IMPLEMENTATION.md",
+        "reports/REVIEW.md",
+        "data/state.json",
+        "data/closeout_receipt.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "failed_candidate",
+        "independent_review",
+        "paused"
+      ]
+    },
+    "2026-10-10_1231_visible_c_isolation_scope_v48": {
+      "title": "P48 supported visible C isolation capability and bounded task scope",
+      "version": "v48",
+      "status": "completed_capability_assessment_blocked",
+      "source_runs": [
+        "2026-10-09_2141_workflow_revision_v04",
+        "2026-10-09_2305_workflow_runtime_v02",
+        "2026-10-10_0057_public_adapter_contract_v47"
+      ],
+      "primary_outputs": [
+        "reports/CAPABILITY_TASK.md",
+        "data/inputs.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "visible_c",
+        "isolation",
+        "capability"
+      ],
+      "closed_at": "2026-10-10T19:34:39.382455+00:00"
+    },
+    "2026-10-10_1256_dashboard_readability_v02": {
+      "title": "实时进度网站v02：放大状态标识，补充大白话说明",
+      "status": "completed_readability_update_running",
+      "version": "v02",
+      "source_runs": [
+        "2026-10-09_2308_live_progress_dashboard_v01"
+      ],
+      "primary_outputs": [
+        "previews/index.html",
+        "previews/readability.png",
+        "打开进度网站.command",
+        "scripts/dashboard.py",
+        "reports/修改说明.md",
+        "data/state.json",
+        "data/delivery_checks.json",
+        "data/browser_checks.json"
+      ],
+      "tags": [
+        "knowledge",
+        "blender_workflow",
+        "live_dashboard",
+        "readability",
+        "read_only"
+      ]
+    },
+    "2026-10-10_1331_projectless_c_probe_v49": {
+      "title": "P49 one projectless C bounded synthetic isolation probe",
+      "version": "v49",
+      "status": "failed-boundary-test-completed",
+      "source_runs": [
+        "2026-10-09_2141_workflow_revision_v04",
+        "2026-10-10_1231_visible_c_isolation_scope_v48",
+        "2026-10-10_0057_public_adapter_contract_v47"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/inputs.json",
+        "data/state.json",
+        "data/root_probe/result.json",
+        "data/root_probe/test_native_turn.json",
+        "reports/DELIVERY.md",
+        "data/root_probe/initial_native_turn.json",
+        "data/root_probe/creation_receipt.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "projectless_c",
+        "isolation_probe"
+      ],
+      "decision": "FAILED_ISOLATION_BOUNDARY",
+      "closed_at": "2026-10-10T20:38:21.590112+00:00"
+    },
+    "2026-10-10_1502_resource_validation_v07": {
+      "title": "资源状态修复与七类独立验证",
+      "version": "v07",
+      "status": "completed_validated_fixture_not_installed",
+      "source_runs": [
+        "2026-10-10_1502_resource_repair_plan_v50",
+        "2026-10-10_0057_public_adapter_fixture_v06"
+      ],
+      "primary_outputs": [
+        "reports/DELIVERY.md",
+        "reports/IMPLEMENTATION.md",
+        "reports/REVIEW.md",
+        "data/review/FINAL_REVIEW_RECEIPT.json",
+        "data/closeout_receipt.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "resource_control",
+        "finite_validation",
+        "isolation_deferred"
+      ]
+    },
+    "2026-10-10_1502_resource_repair_plan_v50": {
+      "title": "P50 finite durable-state repair and complete resource validation plan",
+      "version": "v50",
+      "status": "completed_passed_finite_fixture_not_installed",
+      "source_runs": [
+        "2026-10-10_0057_public_adapter_contract_v47",
+        "2026-10-10_0057_public_adapter_fixture_v06",
+        "2026-10-10_1331_projectless_c_probe_v49"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/inputs.json",
+        "data/state.json",
+        "data/final_handoff_receipt.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "resource_validation",
+        "durable_state"
+      ],
+      "closed_at": "2026-10-10T22:25:06.805509+00:00"
+    },
+    "2026-10-10_1520_resource_entry_v08": {
+      "title": "真实资源执行入口试验：输入异常持久拒绝未满足，已回滚",
+      "version": "v08",
+      "status": "closed_failed_incomplete_rolled_back",
+      "source_runs": [
+        "2026-10-10_1502_resource_validation_v07",
+        "2026-10-10_1520_resource_entry_plan_v51"
+      ],
+      "primary_outputs": [
+        "reports/DELIVERY.md",
+        "reports/IMPLEMENTATION.md",
+        "reports/REVIEW.md",
+        "data/review/FINAL_REVIEW_RECEIPT.json",
+        "data/closeout_receipt.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "resource_entry",
+        "bounded_failure",
+        "rollback"
+      ]
+    },
+    "2026-10-10_1520_resource_entry_plan_v51": {
+      "title": "P51 reversible real journal entry integration plan",
+      "version": "v51",
+      "status": "failed_incomplete_rolled_back",
+      "source_runs": [
+        "2026-10-10_1502_resource_validation_v07",
+        "2026-10-10_1502_resource_repair_plan_v50"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/inputs.json",
+        "data/state.json",
+        "data/final_handoff_receipt.json",
+        "data/activation_receipt.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "real_entry",
+        "integration",
+        "rollback"
+      ],
+      "closed_at": "2026-10-10T22:48:49.151244+00:00",
+      "result": "FAIL_INCOMPLETE_STATIC_INPUT_PERSISTENCE",
+      "final_handoff_sha256": "d72ef04482abb2bb9514560e557e978c485eaf077d0b633ade9a9ce711f30e63"
+    },
+    "2026-10-10_2255_resource_entry_v09": {
+      "title": "资源入口窄修通过：输入异常持久拒绝与归档状态纠正",
+      "version": "v09",
+      "status": "validated_bounded_entry_production_paused",
+      "source_runs": [
+        "2026-10-10_1520_resource_entry_v08",
+        "2026-10-10_2255_resource_entry_plan_v52"
+      ],
+      "primary_outputs": [
+        "reports/DELIVERY.md",
+        "reports/IMPLEMENTATION.md",
+        "reports/REVIEW.md",
+        "data/review/FINAL_REVIEW_RECEIPT.json",
+        "data/closeout_receipt.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "resource_entry",
+        "bounded_validation",
+        "unknown_persistence",
+        "truthful_sync"
+      ]
+    },
+    "2026-10-10_2255_resource_entry_plan_v52": {
+      "title": "P52 limited final-input persistence and sync classification repair plan",
+      "version": "v52",
+      "status": "completed_finite_repair_installed_production_paused",
+      "source_runs": [
+        "2026-10-10_1520_resource_entry_v08",
+        "2026-10-10_1520_resource_entry_plan_v51"
+      ],
+      "primary_outputs": [
+        "reports/TASK_CONTRACT.md",
+        "data/inputs_v2.json",
+        "data/state.json",
+        "data/activation_receipt.json",
+        "data/final_handoff_receipt.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "real_entry",
+        "input_persistence",
+        "sync_classification"
+      ],
+      "closed_at": "2026-10-11T06:15:31.341404+00:00",
+      "result": "PASS_P52_FINITE_REPAIR",
+      "final_handoff_sha256": "422d9a0e6b74772067f1d47a36ff2a3c515c8e637143b1c2fe8e19caba806fa1"
+    },
+    "2026-10-11_0056_modeling_resume_v01": {
+      "title": "用户恢复母舰建模并接续现有P角色",
+      "status": "modeling_started_first_attempt_failed_P_followup",
+      "version": "v01",
+      "source_runs": [
+        "2026-10-10_2255_resource_entry_plan_v52"
+      ],
+      "primary_outputs": [
+        "data/resume_authorization.json",
+        "reports/RESUME.md",
+        "data/actual_start_receipt.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "modeling_resume",
+        "user_authorization"
+      ]
+    },
+    "2026-10-11_0101_resource_production_entry_v10": {
+      "title": "P53正式建模入口最小接入与大文件绑定验证",
+      "status": "validated_entry_installed_pending_P_model_release",
+      "version": "v10",
+      "source_runs": [
+        "2026-10-10_2255_resource_entry_v09",
+        "2026-10-11_0101_modeling_resume_plan_v53"
+      ],
+      "primary_outputs": [
+        "reports/DELIVERY.md",
+        "reports/REVIEW.md",
+        "data/review/FINAL_REVIEW_RECEIPT.json",
+        "data/closeout_receipt.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "production_entry",
+        "bounded_validation"
+      ]
+    },
+    "2026-10-11_0101_single_fin_design_brief_v01": {
+      "title": "A恢复建模首件选择：右侧中段单鳍宽根过渡",
+      "status": "design_selection_complete_pending_P_contract",
+      "source_runs": [
+        "2026-10-06_2324_design_proposal_v09",
+        "2026-10-07_2351_surface_propulsion_v17"
+      ],
+      "primary_outputs": [
+        "reports/DESIGN_BRIEF.md",
+        "data/design_selection.json"
+      ],
+      "tags": [
+        "blender_workflow",
+        "mantis_lux",
+        "design",
+        "single_fin"
+      ],
+      "version": "v01"
+    },
+    "2026-10-11_0104_b1_fin_readiness_v03": {
+      "title": "B1单片右中鳍首件准备：旧件替换与完整壳上下文",
+      "status": "completed_readonly_preparation_execution_not_released",
+      "source_runs": [
+        "2026-10-07_2341_p_module_plan_v01",
+        "2026-10-07_2351_surface_propulsion_v17",
+        "2026-10-11_0101_b1_propulsion_readiness_v02"
+      ],
+      "primary_outputs": [
+        "reports/READINESS.md",
+        "data/inputs.json"
+      ],
+      "tags": [
+        "b1",
+        "fin",
+        "readiness"
+      ],
+      "version": "v03"
+    },
+    "2026-10-11_0101_b1_propulsion_readiness_v02": {
+      "title": "B1负X推进肩与下承托首件只读建议",
+      "status": "completed_readonly_readiness_no_model_authorization",
+      "source_runs": [
+        "2026-10-07_2341_p_module_plan_v01",
+        "2026-10-07_2351_surface_propulsion_v17",
+        "2026-10-09_2315_b1_surface_handoff_v01"
+      ],
+      "primary_outputs": [
+        "reports/READINESS.md",
+        "data/inputs.json"
+      ],
+      "tags": [
+        "b1",
+        "propulsion",
+        "readiness"
+      ],
+      "version": "v02"
+    },
+    "2026-10-11_0101_modeling_resume_plan_v53": {
+      "title": "P53恢复建模：实际首轮失败，单鳍修正准备停止并留存恢复点",
+      "status": "closed_incomplete_single_fin_no_candidate",
+      "version": "v53",
+      "source_runs": [
+        "2026-10-11_0056_modeling_resume_v01",
+        "2026-10-11_0101_single_fin_design_brief_v01",
+        "2026-10-11_0101_resource_production_entry_v10",
+        "2026-10-11_0109_single_fin_root_v59"
+      ],
+      "primary_outputs": [
+        "reports/FINAL_HANDOFF.md",
+        "reports/MODEL_TASK.md",
+        "reports/CORRECTION1_PLAN.md",
+        "data/final_handoff_receipt.json",
+        "data/state.json"
+      ],
+      "tags": [
+        "P",
+        "bounded_modeling",
+        "single_fin",
+        "incomplete"
+      ]
+    },
+    "2026-10-11_0109_single_fin_root_v59": {
+      "title": "P53单鳍：初始失败后精确源分区诊断完成，修正准备到限",
+      "status": "stopped_preparation_cap_no_correction_candidate",
+      "source_runs": [
+        "2026-10-06_2021_orientation_fix_v06",
+        "2026-10-07_2319_b_design_blockout_v14",
+        "2026-10-11_0101_modeling_resume_plan_v53"
+      ],
+      "primary_outputs": [
+        "reports/INITIAL_RESULT.md",
+        "data/registration_initial.json",
+        "data/build_failure.json",
+        "data/supplemental_freeze.json",
+        "reports/CORRECTION_PREPARATION_HANDOFF.md",
+        "data/correction_preparation_freeze.json",
+        "data/shared_edges_preparation.json",
+        "reports/CLOSEOUT_ADDENDUM.md",
+        "data/cost_closeout.json",
+        "data/closeout_manifest.json"
+      ],
+      "tags": [
+        "b1",
+        "fin",
+        "initial_failed"
+      ],
+      "version": "v59"
+    },
+    "2026-10-11_0118_c_source_overlap_diagnosis_v01": {
+      "title": "C单鳍初次断言失败后导出源面风险核对",
+      "status": "diagnostic_complete_no_model_verdict",
+      "primary_outputs": [
+        "reports/SOURCE_RISK_NOTE.md",
+        "data/overlap_diagnosis.json",
+        "logs/01_exported_source_diagnosis.log"
+      ],
+      "tags": [
+        "C",
+        "readonly",
+        "single_fin",
+        "source_overlap"
+      ],
+      "version": "v01",
+      "source_runs": [
+        "2026-10-11_0101_modeling_resume_plan_v53"
+      ]
+    },
+    "2026-10-11_0104_c_single_fin_preparation_v01": {
+      "title": "C SURF-C05单鳍独检脚本与视图准备",
+      "status": "prepared_not_executed_no_candidate",
+      "source_runs": [
+        "2026-10-11_0101_modeling_resume_plan_v53"
+      ],
+      "primary_outputs": [
+        "reports/SPEC_PLAN.md",
+        "data/registration_request.json",
+        "scripts/inspect_fin.py",
+        "scripts/contact_math.py"
+      ],
+      "tags": [
+        "C",
+        "single_fin",
+        "readonly_preparation"
+      ],
+      "version": "v01"
+    },
+    "2026-10-11_0121_c_witness_crosscheck_v01": {
+      "title": "C核对单鳍首次源面变化见证",
+      "status": "diagnostic_complete_no_model_verdict",
+      "primary_outputs": [
+        "reports/RESULT.md",
+        "data/witness_crosscheck.json"
+      ],
+      "version": "v01",
+      "source_runs": [
+        "2026-10-11_0101_modeling_resume_plan_v53"
+      ],
+      "tags": [
+        "C",
+        "readonly_diagnosis"
+      ]
+    },
+    "2026-10-11_0127_c_two_point_envelope_v01": {
+      "title": "C两点毫米邻域最高源面风险核对",
+      "status": "diagnostic_complete_no_model_verdict",
+      "primary_outputs": [
+        "reports/RESULT.md",
+        "data/neighborhoods.json"
+      ],
+      "version": "v01",
+      "source_runs": [
+        "2026-10-11_0101_modeling_resume_plan_v53"
+      ],
+      "tags": [
+        "C",
+        "readonly_diagnosis"
       ]
     }
   }

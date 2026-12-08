@@ -1,0 +1,18 @@
+{
+  "id": "67306ccc460a47408dd8a27ea90dbe95",
+  "command": [
+    "python3",
+    "-B",
+    "-c",
+    "from pathlib import Path\nfrom datetime import datetime, timezone, timedelta\nimport json\nb=Path(\"outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08\")\nnow=datetime.now(timezone.utc)\na=json.loads((b/\"data/root/activation.json\").read_text())\nend=now+timedelta(seconds=180)\nassert end<=datetime.fromisoformat(a[\"correction_latest_end\"])\nr={\"kind\":\"single_bounded_test_tool_correction\",\"started_utc\":now.isoformat(),\"deadline_utc\":end.isoformat(),\"seconds\":180,\"candidate_source_change_allowed\":False,\"scope\":\"One independent observer process instead of in-process thread, preserve .10s gap and all original failures; rerun only group2 same frozen source, then continue remaining groups within original caps.\",\"candidate_corrections_used\":0,\"test_tool_corrections_allocated\":1,\"prior_P51_execution_seconds\":3.097273958,\"prior_cumulative_seconds\":49.606165181,\"needs_concrete_review_fix_before_rerun\":True}\nwith (b/\"data/root/test_tool_correction_window.json\").open(\"x\") as f:json.dump(r,f,indent=2);f.write(\"\\n\")\nprint(json.dumps(r))\n"
+  ],
+  "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/root/03_correction_window.log",
+  "status": "completed",
+  "admission_closed": true,
+  "started": 1791672022.6702452,
+  "pid": 73486,
+  "pgid": 73486,
+  "exitcode": 0,
+  "confirmed": true,
+  "finished": 1791672022.753375
+}

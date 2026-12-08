@@ -1,0 +1,37 @@
+{
+  "closed_at": "2026-10-11T08:33:39.988214+00:00",
+  "status": "closed_incomplete_single_fin_no_candidate",
+  "actual_Blender_runs": 1,
+  "initial_used": 1,
+  "correction_used": 0,
+  "correction_remaining_not_automatically_released": 1,
+  "B_manifest": {
+    "path": "outputs/art/assets/mantis_lux/2026-10-11_0109_single_fin_root_v59/data/closeout_manifest.json",
+    "sha256": "52d81c02eecac532350aa2915da13647a3b882e9e6875f91acab200a55262b50"
+  },
+  "B_verified_files": 24,
+  "B_verified_operation_receipts": 8,
+  "B_supervision_seconds": 12.610040247101196,
+  "candidate_saved": false,
+  "views_created": false,
+  "C_model_verdict": "not_run_no_candidate",
+  "original_102_tasks_unchanged": true,
+  "source_blends_and_guard_unchanged": true,
+  "canonical_empty_no_active_denials": true,
+  "old_canonical_evidence_retained": true,
+  "control_sha256": "97fb9e0f70c14815072ff3d390d0962ec6c8dde9109294e85d271479d21e18a7",
+  "user_resume_authorization_retained": true,
+  "user_pause_active": false,
+  "trial_active": false,
+  "original_production_deadline_retained": "2026-10-11T08:45:37.912438+00:00",
+  "timing_limitations": [
+    "B reported correction preparation receipt08:23:28Z; first saved-data diagnostic operation actually begins08:23:22.575213Z, so reported receipt time is not an independently verified full preparation start. Preserve both; complete coding/reading effort not precisely instrumented.",
+    "B reports new implementation stopped08:30:21Z. Actual last diagnostic process ended08:30:16.251902Z. Final metadata closeout is separate."
+  ],
+  "remaining": [
+    "integrate exact partition into a closed single-fin solid",
+    "verify67 single edges are intended outer boundary",
+    "actual Blender float storage and unchanged upper blade/anchors",
+    "saved candidate, four real views, C full bearing/topology/protection checks, A visual review"
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "task": "P52_INPUT_PERSISTENCE_AND_SYNC",
+  "reviewer": "runtime_review",
+  "decision": "PASS_P52_FINITE_REPAIR",
+  "accepted_for_integration": true,
+  "acceptance_scope": "Only frozen P52 narrow input-persistence repair, truthful sync and bounded real-entry/rollback/synthetic-recovery proof; production modeling remains paused.",
+  "signed_utc": "2026-10-11T06:13:00.395802+00:00",
+  "contract_sha256": "ac056a425251628b044157fe0d38d750a71e3c3781cc477b04b1a86292680ba8",
+  "inputs_sha256": "4291d6a976215a7c3ccdc3267805f08b0588045e265aa3b77773614a2aa18b4d",
+  "source_hashes": {
+    "project_journal.py": "41765a76ce1142a6d30fe7932612170d863f71dae0332f7e8681cef46275a9e1",
+    "resource_runtime.py": "370e1bd9d288c3836ffa98f6da992599af1c068d218048da894ca08845d3164a",
+    "p52_probe_worker.py": "c039ac6fed051326bed6e8ffd39c04b11f5a6a8af02b545e3f9eadbafe5d77cb"
+  },
+  "dependency_hashes": {
+    "tools/journal_runtime.py": "ab0be9a468726f0adc7be45977d64879c2816162e294af9dc4629576a39ecf58",
+    "tools/blender_workflow_guard.py": "4cca924657c855f3a20bde13bff94e76a4e58ab7ae04cc008535a9a95cd67101",
+    "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/binding_token.txt": "c3e33174b131c80cd3a835b894b941eb8bde1daf941d156a76f218f6c3c99fe1",
+    "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/root/user_authorization.json": "e193d1082a36902f12303031eab3ff2d12c4801306d500372d76794882c2e331",
+    "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_plan_v52/reports/TASK_CONTRACT.md": "ac056a425251628b044157fe0d38d750a71e3c3781cc477b04b1a86292680ba8",
+    "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_plan_v52/data/inputs_v2.json": "4291d6a976215a7c3ccdc3267805f08b0588045e265aa3b77773614a2aa18b4d"
+  },
+  "author_freeze_sha256": "1addc9342d208f87492ad096723911e6de603e824334925537091cce2cab52a4",
+  "report_sha256": "0e586e442041386341ddb9f900cd09bb8f308447e06a9ab880e89aceb0e1bf79",
+  "close_audit_sha256": "fa85187a3a743373d5ed73acac790e1e3590971d38a2cfb382fe562c5ce4fd6a",
+  "root_final_control_receipt_sha256": "9e36a6d3efa0fe162798c49c5877889d200eaac016f59bf89418c0b97e451d43",
+  "original_control_sha256": "3c80320f284917265d011c501cd15a31f7782b81669c2a2cb1548ecb508c256b",
+  "canonical_ledger_sha256": "a760e7a9d90f37e49649b4a5615b3188d3cee22b953a692f51c6439f367a3e96",
+  "executed_groups": [
+    {
+      "id": 1,
+      "passed": true,
+      "execution_seconds": 1.1711796669999999,
+      "cap_seconds": 7
+    },
+    {
+      "id": 2,
+      "passed": true,
+      "execution_seconds": 0.142305375,
+      "cap_seconds": 3
+    },
+    {
+      "id": 3,
+      "passed": true,
+      "execution_seconds": 1.5082713339999998,
+      "cap_seconds": 6
+    },
+    {
+      "id": 4,
+      "passed": true,
+      "execution_seconds": 1.900541166,
+      "cap_seconds": 10
+    }
+  ],
+  "cost": {
+    "author_s": 0.034357625,
+    "review_s": 4.722297542,
+    "new_total_s": 4.756655167,
+    "lineage_total_s": 57.015456472,
+    "prior_s": 52.258801305,
+    "review_metadata_audit_s": 0.042667166,
+    "review_cap_s": 26,
+    "new_cap_s": 30,
+    "lineage_cap_s": 120,
+    "overlapping_outer_not_added": true
+  },
+  "attempts": {
+    "initial_candidate": 1,
+    "candidate_corrections": 0,
+    "test_tool_maintenance": 0,
+    "unexpected_behavioral_failures": 0,
+    "preparation_error": "Root pre-T0 draft input selection preserved in activation/log; no backup or production mutation before failure."
+  },
+  "evidence": [
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group1_result.json",
+      "sha256": "094c0cce73c1ed2f1ab2391eefa48542913633cccb489ee64aec50bc029195f3"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group2_result.json",
+      "sha256": "b7fe00ea5062211b92345ae5e55617f6aead639857eca70f32d980d7ef880fdd"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group2/result.json",
+      "sha256": "1a465bed50041c1287aa7c0e571f61d16fb812dc67dd328fdaeb24801c700dba"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group3_smoke_result.json",
+      "sha256": "99585d0800fdcaf4de941bc5b0f31c43f45d418cbe61cf501f0809c3032af33b"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group3/observer.json",
+      "sha256": "8dbf6ca4b1bf8f866f2671c8d0c4a93320efcbfc2925df146db72d19fabab11e"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/rollback_baseline_check.json",
+      "sha256": "ca4ee0623d7d9756752463ff2d8ab24086b22eeb5bfd6227c013bee2677bedc0"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/rollback_candidate_check.json",
+      "sha256": "dba958cc78fd003e70c786cd47df0bcb98ca13029a42f13b9de6a4ddc127100e"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/root/rollback_exercise_receipt.json",
+      "sha256": "c2114c36b44f5db4fdd9f9074f3405acbd3b5aa65b201ccd3e2ba47e98ee76a8"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/root/canonical_faults_receipt.json",
+      "sha256": "2762e9c6a84d6fc96610c1070bf6e514ba612d7d10f74abe1ca1a2f4c5faace5"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/root/final_control_receipt.json",
+      "sha256": "9e36a6d3efa0fe162798c49c5877889d200eaac016f59bf89418c0b97e451d43"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group1/mismatch/result.json",
+      "sha256": "7a0b942d1cdcb0de7e9d05a3f13e5f9eaa3fb34a89212e642106debb3ac36d34"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group1/missing/result.json",
+      "sha256": "16d36f73718de99c5a4a8b611597bc602d09707fca7c4bfd5e99a345620887ee"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group1/oserror/result.json",
+      "sha256": "1abd4534f21e1e570ed738f84c58843c240f08d8daeb8d8a14c1645854200772"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group1/unchanged/result.json",
+      "sha256": "f959b71010e0087125b1b94a0d64ee4ed2c0d165b2e10e032786364345e7c35b"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group1/mismatch/reopen.json",
+      "sha256": "22903bb13cabaa501eab193c21779874a58bc3229f4bc1fb499f3c796e5cab2d"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group1/missing/reopen.json",
+      "sha256": "51d276c8bdb91215ba2aac7d73ae4e46a9381bb5607cb2099bbaf884ecd17278"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group1/oserror/reopen.json",
+      "sha256": "20f15c583880d145e573ba653460b46868aacf44536f2673de2d6e7b00619d04"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/control/fault.json",
+      "sha256": "4746e23b2f9f4cca8b74ea4b5877cbec4ceade9cb260c80454202f1190bfae4f"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/control/latched.json",
+      "sha256": "d47cb7665f8bf29f6ed3705bbd8bedce7bc2eabed84f032b01349e6a242292b7"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/control/reconciled.json",
+      "sha256": "3a85f81bf767e8745987933166f2049c9d6393d26db73969896e6798eae9bb6c"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/input/fault.json",
+      "sha256": "733221f1f6e3e1763928acf639f76e7c31f7d873d1cc67f5cee16b145c223570"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/input/latched.json",
+      "sha256": "ff26e7e57210150a4434eea53e5859573605ff7d64775bcdca58467a68b69563"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/input/reconciled.json",
+      "sha256": "608febc35c75510e8b0e6500aefc3581f2d0300a82325adcc712e3ae89c0d349"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/lock/fault.json",
+      "sha256": "6726a50dc7ab8506e9efdd88307ab879ff5fb31be8fb4ff43ae522ca071dcac9"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/lock/latched.json",
+      "sha256": "24beb0c1eb0a51da801ad2447cb4b1259b3b38826aab274060870f81cf72cefd"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/lock/reconciled.json",
+      "sha256": "3d78ee3eabc85b8b4ed3fde09d6407bb88ccb305373b3db1b15746a9d646928e"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/stale/fault.json",
+      "sha256": "dacdc7e1d570c337a2214b6274afa8f55062718ca12653f1ee21a227d3f284a5"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/stale/latched.json",
+      "sha256": "0d9de9b4ed4ccca7b7e0043ee3be2f83fa26faaf7256c84a25e92f281ade8c5e"
+    },
+    {
+      "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/group4/stale/reconciled.json",
+      "sha256": "8950c9845b44c6ba5f4f4592837486ebb212362130a80702fdf4617f6438d5e8"
+    }
+  ],
+  "carried_forward_signed_evidence": {
+    "P50": "4cb7734a0ceea490004f87b52fa7bdc25ff36ed86426c198ad158f1e0bd7ef53",
+    "P51": "f32ec7d2201810db6b007dd97a552f9ada5de33cb84b931230e6db70f0c338ad"
+  },
+  "cleanup": {
+    "remaining_processes": [],
+    "canonical_slots_settled": true,
+    "canonical_denials_stopping_empty": true,
+    "original_unknown_receipts_retained": true,
+    "readonly_archived_synthetic_fault_count": 4,
+    "private_unknown_fixtures_retained": 3,
+    "root_restored_original_control": true
+  },
+  "observer_metrics": {
+    "observer_max_gap_s": 0.04509583400000006,
+    "observer_max_query_s": 0.025335332999999998,
+    "observer_peak_workload_count": 2,
+    "observer_peak_rss_kib": 18544
+  },
+  "resource_output": {
+    "batch_bytes_at_audit": 8129551,
+    "batch_cap_bytes": 8388608,
+    "max_log_bytes_at_audit": 7573,
+    "log_cap_bytes": 1048576,
+    "later_root_closeout_must_recheck": true
+  },
+  "audit_terminal_receipt": {
+    "operation": "ce67664a13b446949a33d286afac24cb",
+    "path": "outputs/knowledge/blender_workflow/2026-10-10_2255_resource_entry_v09/data/review/journal/operations/ce67664a13b446949a33d286afac24cb.json",
+    "sha256": "b6a144805faed07c04caefda3d60c0a7263a8c929214629fec24e36a6466bf4a",
+    "status": "completed",
+    "exitcode": 0,
+    "confirmed": true
+  },
+  "limitations": [
+    "Private final-gate mismatch/missing/OSError evidence is direct backend execution, not real CLI timing injection; OSError explicitly injected.",
+    "No new P50 or complete P51 capacity/control suite; only applicable signed finite evidence carried forward.",
+    "P51 exact reserved-to-spawn pause window remains not independently observed.",
+    "No hard same-user isolation, model C, modeling authorization, role migration or production readiness claim.",
+    "No guarantee for deliberately escaping process sessions or arbitrary races outside measured finite cases.",
+    "Historical incorrect sync records remain with prior corrections; new classifier does not rewrite history.",
+    "Synthetic Unknown reconciliation preserves original fault evidence and is not general unattended recovery."
+  ]
+}

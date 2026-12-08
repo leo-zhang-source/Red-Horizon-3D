@@ -1,0 +1,28 @@
+{
+  "action": "install",
+  "passed": true,
+  "failure": null,
+  "events": [
+    {
+      "node": "initial_installed",
+      "utc": "2026-10-10T22:38:17.268755+00:00",
+      "elapsed_s": 0.13250066700000002,
+      "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390",
+      "journal_sha256": "2026902e5f4cd03f24552b748316c85e81f0da6af12edab0a3cecb7b6771374e",
+      "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+      "ledger_sha256": "d7ed0b1b51e35c59a0b5d394c8b25a1b511e3584934a1acbcc21467d7b3d269c"
+    }
+  ],
+  "elapsed_s": 0.13369674999999998,
+  "lock_metrics": [
+    {
+      "wait_s": 5.707999999993163e-06,
+      "held_s": 0.022399833999999993
+    }
+  ],
+  "models_started": false,
+  "freeze_path": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/author/freeze_initial.json",
+  "freeze_sha256": "2bb9fa3ed39aee65cfbafeaf912941ffa2b2aaec8879e18a34b915e513ed6ddd",
+  "registration_sha256": "40dd869045f86bcf852c321c9bb5f365d99f5671db855c30dacca8977e7d6d15",
+  "activation_sha256": "ec29440512ddd3edbfd0efad71e32afca9d61a5009ae6e70cbf7fa61a9f3cf8e"
+}

@@ -1,0 +1,829 @@
+{
+  "group": 2,
+  "version": "observer_fixed",
+  "started_utc": "2026-10-10T22:41:55.902056+00:00",
+  "finished_utc": "2026-10-10T22:41:56.510820+00:00",
+  "elapsed_s": 0.6087286249999999,
+  "lease": "root initial group1-4 lease; sole observer correction window",
+  "installed_hashes_before": {
+    "project_journal.py": "2026902e5f4cd03f24552b748316c85e81f0da6af12edab0a3cecb7b6771374e",
+    "resource_runtime.py": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+    "p51_probe_worker.py": "1722fe76cd8a64c48ba2d7bd0387cabbd09b62362f0a846f78f59d5f55fcfbcf"
+  },
+  "installed_hashes_after": {
+    "project_journal.py": "2026902e5f4cd03f24552b748316c85e81f0da6af12edab0a3cecb7b6771374e",
+    "resource_runtime.py": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+    "p51_probe_worker.py": "1722fe76cd8a64c48ba2d7bd0387cabbd09b62362f0a846f78f59d5f55fcfbcf"
+  },
+  "checks": [
+    {
+      "name": "installed full freeze",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen manifest and dependencies",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "helper and guard unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "lease supplied",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "old control invariants",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "real managed pause closes sole trial",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "running and queued revoked",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no actual start after committed pause",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pause keeps production invariant",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "control protected fields before mutation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "control protected fields after mutation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "same gate closure wins blocked final admission",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "control protected fields before mutation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "control protected fields after mutation",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "evidence": [
+    {
+      "pause_exit": 0,
+      "stdout": "{\"id\": \"07495cba7de84ffca97bc5a653720bc7\", \"kind\": \"pause_request\", \"trial\": \"P51_RESOURCE_ENTRY_TRIAL\", \"status\": \"request_committed\", \"active\": false, \"group_exit_confirmed\": false, \"control_before_sha256\": \"b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390\", \"control_after_sha256\": \"3d07ee781008c1a6ff4108df9959ad86538bbae31fc82ba42530bc59c30aba04\", \"committed_utc\": \"2026-10-10T22:41:56.129373+00:00\", \"backend_sha256\": \"4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b\", \"gate\": \"/Users/leozhang/Desktop/red horizon 3D/config/resource_runtime/journal.lock\"}\n",
+      "stderr": ""
+    },
+    {
+      "cli_pid": 73783,
+      "exitcode": 3,
+      "command": [
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+        "--store",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g2_observer_fixed/journal_1",
+        "run",
+        "--log",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g2_observer_fixed_01.worker.log",
+        "--timeout",
+        "3",
+        "--managed-task",
+        "P51_probe_H",
+        "--",
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+        "H",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+      ],
+      "stdout": "{\"added\": [{\"kind\": \"error\", \"title\": \"\u547d\u4ee4\u8fd4\u56de\u5931\u8d25\", \"id\": \"4c4b512afefc\"}], \"exit_code\": 3, \"metadata_locks\": [{\"wait_s\": 5.540999999997798e-06, \"held_s\": 0.0007784590000000022}, {\"wait_s\": 2.959000000003764e-06, \"held_s\": 0.0005201249999999963}, {\"wait_s\": 1.332999999999196e-06, \"held_s\": 0.009681750000000003}, {\"wait_s\": 4.291999999989082e-06, \"held_s\": 0.00011416600000002664}, {\"wait_s\": 5.124999999994717e-06, \"held_s\": 0.0007351250000000031}, {\"wait_s\": 1.3750000000256613e-06, \"held_s\": 0.0003914999999999891}], \"operation\": \"4f5a6c3206004f439b6a671540c2b30c\", \"runtime_status\": \"cancelled\"}\n",
+      "stderr": "",
+      "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g2_observer_fixed_01.worker.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "receipts": [
+        {
+          "id": "4f5a6c3206004f439b6a671540c2b30c",
+          "task_id": "P51_probe_H",
+          "command": [
+            "/Library/Developer/CommandLineTools/usr/bin/python3",
+            "-B",
+            "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+            "H",
+            "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+          ],
+          "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g2_observer_fixed_01.worker.log",
+          "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+          "status": "cancelled",
+          "confirmed": true,
+          "pid": 73786,
+          "pgid": 73786,
+          "started": 1791672115.958614,
+          "control_metrics": [
+            {
+              "control_read_s": 0.008348957999999997
+            },
+            {
+              "control_read_s": 0.006861624999999996
+            },
+            {
+              "control_read_s": 0.006936999999999999
+            },
+            {
+              "control_read_s": 0.007547125000000002
+            },
+            {
+              "control_read_s": 0.008356833999999994
+            },
+            {
+              "control_read_s": 0.007475624999999986
+            },
+            {
+              "control_read_s": 0.007241166999999993
+            }
+          ],
+          "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390",
+          "reason": "Rejected('trial inactive')",
+          "cleanup": {
+            "pid": 73786,
+            "pgid": 73786,
+            "actions": [
+              "TERM"
+            ],
+            "confirmed": true,
+            "started": 0.241648041,
+            "remaining": [],
+            "exitcode": -15,
+            "finished": 0.349824291
+          },
+          "exitcode": -15,
+          "finished": 1791672116.284373,
+          "elapsed_s": 0.325758167,
+          "sampled_peak_group_rss_bytes": 19005440,
+          "query_times": [
+            0.022981709000000003,
+            0.018761374999999997,
+            0.02142050000000001
+          ],
+          "refresh_intervals": [
+            0.060097374999999995,
+            0.058739417,
+            0.060942542000000016
+          ],
+          "metadata_locks": [
+            {
+              "wait_s": 5.540999999997798e-06,
+              "held_s": 0.0007784590000000022
+            },
+            {
+              "wait_s": 2.959000000003764e-06,
+              "held_s": 0.0005201249999999963
+            },
+            {
+              "wait_s": 1.332999999999196e-06,
+              "held_s": 0.009681750000000003
+            },
+            {
+              "wait_s": 4.291999999989082e-06,
+              "held_s": 0.00011416600000002664
+            },
+            {
+              "wait_s": 5.124999999994717e-06,
+              "held_s": 0.0007351250000000031
+            }
+          ],
+          "exit_code": 3
+        }
+      ]
+    },
+    {
+      "cli_pid": 73789,
+      "exitcode": 3,
+      "command": [
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+        "--store",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g2_observer_fixed/journal_2",
+        "run",
+        "--log",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g2_observer_fixed_02.worker.log",
+        "--timeout",
+        "3",
+        "--managed-task",
+        "P51_probe_H",
+        "--",
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+        "H",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+      ],
+      "stdout": "{\"added\": [{\"kind\": \"error\", \"title\": \"\u547d\u4ee4\u8fd4\u56de\u5931\u8d25\", \"id\": \"14368f5df337\"}], \"exit_code\": 3, \"metadata_locks\": [{\"wait_s\": 6.208000000000602e-06, \"held_s\": 0.0008184999999999998}, {\"wait_s\": 5.2499999999983116e-06, \"held_s\": 0.0002841250000000031}, {\"wait_s\": 0.04163491600000001, \"held_s\": 0.0003001249999999983}, {\"wait_s\": 3.333000000022013e-06, \"held_s\": 0.0001259169999999754}, {\"wait_s\": 2.0829999999860682e-06, \"held_s\": 0.00042733300000000196}, {\"wait_s\": 1.4170000000035543e-06, \"held_s\": 0.0003924999999999901}], \"operation\": \"34c35a5630e84756831f708ae57bc40b\", \"runtime_status\": \"cancelled\"}\n",
+      "stderr": "",
+      "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g2_observer_fixed_02.worker.log",
+      "log_sha256": null,
+      "receipts": [
+        {
+          "id": "34c35a5630e84756831f708ae57bc40b",
+          "task_id": "P51_probe_H",
+          "command": [
+            "/Library/Developer/CommandLineTools/usr/bin/python3",
+            "-B",
+            "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+            "H",
+            "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+          ],
+          "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g2_observer_fixed_02.worker.log",
+          "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+          "status": "cancelled",
+          "confirmed": true,
+          "pid": null,
+          "pgid": null,
+          "started": 1791672116.034827,
+          "control_metrics": [
+            {
+              "control_read_s": 0.0078097079999999985
+            },
+            {
+              "control_read_s": 0.007667874999999998
+            },
+            {
+              "control_read_s": 0.007042791999999992
+            },
+            {
+              "control_read_s": 0.006656124999999985
+            }
+          ],
+          "reason": "Rejected('trial inactive')",
+          "cleanup": null,
+          "exitcode": null,
+          "finished": 1791672116.1638029,
+          "elapsed_s": 0.128975375,
+          "sampled_peak_group_rss_bytes": 0,
+          "query_times": [],
+          "refresh_intervals": [],
+          "metadata_locks": [
+            {
+              "wait_s": 6.208000000000602e-06,
+              "held_s": 0.0008184999999999998
+            },
+            {
+              "wait_s": 5.2499999999983116e-06,
+              "held_s": 0.0002841250000000031
+            },
+            {
+              "wait_s": 0.04163491600000001,
+              "held_s": 0.0003001249999999983
+            },
+            {
+              "wait_s": 3.333000000022013e-06,
+              "held_s": 0.0001259169999999754
+            },
+            {
+              "wait_s": 2.0829999999860682e-06,
+              "held_s": 0.00042733300000000196
+            }
+          ],
+          "exit_code": 3
+        }
+      ]
+    },
+    {
+      "cli_pid": 73805,
+      "exitcode": 3,
+      "command": [
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/tools/project_journal.py",
+        "--store",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/g2_observer_fixed/journal_3",
+        "run",
+        "--log",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g2_observer_fixed_03.worker.log",
+        "--timeout",
+        "3",
+        "--managed-task",
+        "P51_probe_H",
+        "--",
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "-B",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+        "H",
+        "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+      ],
+      "stdout": "{\"added\": [{\"kind\": \"error\", \"title\": \"\u547d\u4ee4\u8fd4\u56de\u5931\u8d25\", \"id\": \"10a50840b7e8\"}], \"exit_code\": 3, \"metadata_locks\": [{\"wait_s\": 4.166999999999366e-06, \"held_s\": 0.0004182910000000012}], \"operation\": \"608ba588cd6548e38d5a29f0d200e2ef\", \"runtime_status\": \"rejected\"}\n",
+      "stderr": "",
+      "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g2_observer_fixed_03.worker.log",
+      "log_sha256": null,
+      "receipts": [
+        {
+          "id": "608ba588cd6548e38d5a29f0d200e2ef",
+          "task_id": "P51_probe_H",
+          "command": [
+            "/Library/Developer/CommandLineTools/usr/bin/python3",
+            "-B",
+            "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/scripts/tests/p51_probe_worker.py",
+            "H",
+            "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/data/review/probe_markers/H"
+          ],
+          "log": "/Users/leozhang/Desktop/red horizon 3D/outputs/knowledge/blender_workflow/2026-10-10_1520_resource_entry_v08/logs/review/g2_observer_fixed_03.worker.log",
+          "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+          "status": "rejected",
+          "confirmed": true,
+          "pid": null,
+          "pgid": null,
+          "started": 1791672116.37479,
+          "control_metrics": [
+            {
+              "control_read_s": 0.0069460419999999995
+            }
+          ],
+          "reason": "trial inactive",
+          "exitcode": 3,
+          "finished": 1791672116.38204,
+          "elapsed_s": 0.007250125000000003,
+          "sampled_peak_group_rss_bytes": 0,
+          "query_times": [],
+          "refresh_intervals": [],
+          "metadata_locks": [],
+          "exit_code": 3
+        }
+      ]
+    }
+  ],
+  "samples": [
+    {
+      "time": 0.013307541,
+      "query_s": 0.020429459000000004,
+      "gap_s": null,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.055806083,
+      "query_s": 0.020771459,
+      "gap_s": 0.042498542,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "4f5a6c3206004f439b6a671540c2b30c",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "4f5a6c3206004f439b6a671540c2b30c": {
+            "id": "4f5a6c3206004f439b6a671540c2b30c",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 73786,
+            "queued": 0.025453791,
+            "started": 0.053424583,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.100447666,
+      "query_s": 0.02508249999999998,
+      "gap_s": 0.044641583000000006,
+      "work": [
+        {
+          "pid": 73786,
+          "ppid": 73783,
+          "pgid": 73786,
+          "stat": "Ss",
+          "rss_kib": 10656
+        },
+        {
+          "pid": 73790,
+          "ppid": 73786,
+          "pgid": 73786,
+          "stat": "S",
+          "rss_kib": 7904
+        }
+      ],
+      "rss_kib": 18560,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "4f5a6c3206004f439b6a671540c2b30c",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "4f5a6c3206004f439b6a671540c2b30c": {
+            "id": "4f5a6c3206004f439b6a671540c2b30c",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 73786,
+            "queued": 0.025453791,
+            "started": 0.053424583,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          },
+          "34c35a5630e84756831f708ae57bc40b": {
+            "id": "34c35a5630e84756831f708ae57bc40b",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": null,
+            "status": "queued",
+            "pid": null,
+            "queued": 0.027818166,
+            "started": null,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.140536833,
+      "query_s": 0.020640832999999997,
+      "gap_s": 0.040089166999999995,
+      "work": [
+        {
+          "pid": 73786,
+          "ppid": 73783,
+          "pgid": 73786,
+          "stat": "Ss",
+          "rss_kib": 10656
+        },
+        {
+          "pid": 73790,
+          "ppid": 73786,
+          "pgid": 73786,
+          "stat": "S",
+          "rss_kib": 7904
+        }
+      ],
+      "rss_kib": 18560,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "4f5a6c3206004f439b6a671540c2b30c",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "4f5a6c3206004f439b6a671540c2b30c": {
+            "id": "4f5a6c3206004f439b6a671540c2b30c",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 73786,
+            "queued": 0.025453791,
+            "started": 0.053424583,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          },
+          "34c35a5630e84756831f708ae57bc40b": {
+            "id": "34c35a5630e84756831f708ae57bc40b",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": null,
+            "status": "queued",
+            "pid": null,
+            "queued": 0.027818166,
+            "started": null,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.185211958,
+      "query_s": 0.020076333000000002,
+      "gap_s": 0.04467512500000001,
+      "work": [
+        {
+          "pid": 73786,
+          "ppid": 73783,
+          "pgid": 73786,
+          "stat": "Ss",
+          "rss_kib": 10656
+        },
+        {
+          "pid": 73790,
+          "ppid": 73786,
+          "pgid": 73786,
+          "stat": "S",
+          "rss_kib": 7904
+        }
+      ],
+      "rss_kib": 18560,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "4f5a6c3206004f439b6a671540c2b30c",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "4f5a6c3206004f439b6a671540c2b30c": {
+            "id": "4f5a6c3206004f439b6a671540c2b30c",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 73786,
+            "queued": 0.025453791,
+            "started": 0.053424583,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          },
+          "34c35a5630e84756831f708ae57bc40b": {
+            "id": "34c35a5630e84756831f708ae57bc40b",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": null,
+            "status": "queued",
+            "pid": null,
+            "queued": 0.027818166,
+            "started": null,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.225643416,
+      "query_s": 0.017956250000000007,
+      "gap_s": 0.040431458,
+      "work": [
+        {
+          "pid": 73786,
+          "ppid": 73783,
+          "pgid": 73786,
+          "stat": "Ss",
+          "rss_kib": 10656
+        },
+        {
+          "pid": 73790,
+          "ppid": 73786,
+          "pgid": 73786,
+          "stat": "S",
+          "rss_kib": 7904
+        }
+      ],
+      "rss_kib": 18560,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "4f5a6c3206004f439b6a671540c2b30c",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "4f5a6c3206004f439b6a671540c2b30c": {
+            "id": "4f5a6c3206004f439b6a671540c2b30c",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 73786,
+            "queued": 0.025453791,
+            "started": 0.053424583,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.270702583,
+      "query_s": 0.017162624999999987,
+      "gap_s": 0.04505916699999998,
+      "work": [
+        {
+          "pid": 73786,
+          "ppid": 73783,
+          "pgid": 73786,
+          "stat": "Z",
+          "rss_kib": 0
+        }
+      ],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "4f5a6c3206004f439b6a671540c2b30c",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "4f5a6c3206004f439b6a671540c2b30c": {
+            "id": "4f5a6c3206004f439b6a671540c2b30c",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 73786,
+            "queued": 0.025453791,
+            "started": 0.053424583,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.315749208,
+      "query_s": 0.016872249999999978,
+      "gap_s": 0.04504662500000001,
+      "work": [
+        {
+          "pid": 73786,
+          "ppid": 73783,
+          "pgid": 73786,
+          "stat": "Z",
+          "rss_kib": 0
+        }
+      ],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": "4f5a6c3206004f439b6a671540c2b30c",
+          "L1": null,
+          "L2": null
+        },
+        "operations": {
+          "4f5a6c3206004f439b6a671540c2b30c": {
+            "id": "4f5a6c3206004f439b6a671540c2b30c",
+            "task": "P51_probe_H",
+            "argv_sha256": "01acbc96d9bbc52f05876fc62bb94e1ad5a904cf4c72c515b8eaec4252facddb",
+            "kind": "heavy",
+            "slot": "H1",
+            "status": "running",
+            "pid": 73786,
+            "queued": 0.025453791,
+            "started": 0.053424583,
+            "control_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390"
+          }
+        }
+      }
+    },
+    {
+      "time": 0.360790791,
+      "query_s": 0.01696562500000004,
+      "gap_s": 0.045041582999999996,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.405552416,
+      "query_s": 0.01810025000000004,
+      "gap_s": 0.04476162500000003,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.446531,
+      "query_s": 0.01779291700000002,
+      "gap_s": 0.040978583999999985,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    },
+    {
+      "time": 0.490737666,
+      "query_s": 0.01946683399999999,
+      "gap_s": 0.044206666000000006,
+      "work": [],
+      "rss_kib": 0,
+      "ledger": {
+        "schema": 1,
+        "backend_sha256": "4f5d796c33ed698920c0beef7acb2bdc1e33466a827856c6902d72fed150c28b",
+        "slots": {
+          "H1": null,
+          "L1": null,
+          "L2": null
+        },
+        "operations": {}
+      }
+    }
+  ],
+  "observer_error": [],
+  "observer_joined": true,
+  "observer_process": {
+    "pid": 73784,
+    "exitcode": 0,
+    "stdout": "{\"pid\": 73784, \"error\": null, \"samples\": 12}\n",
+    "stderr": "",
+    "clock": "observer process monotonic; never subtracted from coordinator or workload clocks"
+  },
+  "cleanup": [
+    {
+      "pid": 73783,
+      "exitcode": 3
+    },
+    {
+      "pid": 73789,
+      "exitcode": 3
+    },
+    {
+      "pid": 73805,
+      "exitcode": 3
+    }
+  ],
+  "remaining_owned_groups": [],
+  "control_original_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390",
+  "control_final_sha256": "b5bc019235271cd97e04f16b54a42100c439fbf6c0afdd749319be701c8a6390",
+  "gate_metrics": [
+    {
+      "wait_s": 8.957999999947841e-06,
+      "held_s": 0.04789858400000002
+    },
+    {
+      "wait_s": 2.1249999999639613e-06,
+      "held_s": 0.02011425
+    },
+    {
+      "wait_s": 2.8750000000687947e-06,
+      "held_s": 0.05002629199999997
+    },
+    {
+      "wait_s": 5.707999999993163e-06,
+      "held_s": 0.020663834000000048
+    }
+  ],
+  "failure": null,
+  "passed": true
+}
